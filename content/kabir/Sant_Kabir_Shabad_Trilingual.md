@@ -12,7 +12,7 @@
 | 3 | [शब्द 3: किआ जपु किआ तपु किआ ब्रत पूजा](#shabad-3) | द्वैत में जप-तप व्यर्थ: निष्कपट प्रेम से रघुनाथ की प्राप्ति |
 | 4 | [शब्द 4: गरभ वास महि कुलु नही जाती](#shabad-4) | जाति-वर्ण का खंडन: रक्त और दुग्ध का प्रश्न |
 | 5 | [शब्द 5: अवर मूए किआ सोगु करीजै](#shabad-5) | संसार की नश्वरता: एक कुआं और पांच पनिहारिनें |
-| 6 | [शब्द 6: जिह कुलि पूतु न गिआन बीचारी](#shabad-6) | सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 6) |
+| 6 | [शब्द 6: जिह कुलि पूतु न गिआन बीचारी](#shabad-6) | आत्मज्ञान और नाम से विहीन जीवन की निंदा |
 | 7 | [शब्द 7: जो जन लेहि खसम का नाउ](#shabad-7) | सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 7) |
 | 8 | [शब्द 8: ओइ जु दीसहि अम्बरि तारे](#shabad-8) | बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 8) |
 | 9 | [शब्द 9: बेद की पुत्री सिम्रिति भाई](#shabad-9) | बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 9) |
@@ -516,7 +516,7 @@ Neither the earthen well nor the weary water-bearers remain!
 
 <a name="shabad-6"></a>
 ## शब्द 6: जिह कुलि पूतु न गिआन बीचारी
-**English Title:** Grace of the True Master and the Transformative Word (Shabad 6)
+**English Title:** The Rebuke of a Life Devoid of Spiritual Wisdom and the Divine Name
 
 ### 📜 मूल रचना (Original Text - Devanagari)
 ```text
@@ -533,44 +533,46 @@ Neither the earthen well nor the weary water-bearers remain!
 ### 🔍 पदच्छेद एवं त्रिभाषी शब्दार्थ (Word-by-Word Trilingual Gloss)
 #### 🇮🇳 हिंदी शब्दार्थ (Hindi Word-by-Word Meaning)
 ```text
-जिह (जिस) कुलि (समस्त) पूतु (पुत्र/बेटा) न (नहीं) गिआन (आत्मज्ञान/विवेक) बीचारी (बीचारी (सधुक्कड़ी भाव)) ॥
-बिधवा (बिधवा का आध्यात्मिक भाव) कस (कस (सधुक्कड़ी भाव)) न (नहीं) भई (हो गई) महतारी (महतारी का आध्यात्मिक भाव) ॥ ॥
-जिह (जिस) नर (पुरुष/मनुष्य) राम (सर्वव्यापी परमात्मा) भगति (प्रेम-भक्ति) नहि (नहीं (को/में)) साधी (साधी (सधुक्कड़ी भाव)) ॥
-जनमत (जनमत का आध्यात्मिक भाव) कस (कस (सधुक्कड़ी भाव)) न (नहीं) मुओ (मुओ का आध्यात्मिक भाव) अपराधी (अपराधी (सधुक्कड़ी भाव)) ॥ ॥ रहाउ (विश्राम, मुख्य भाव पर ध्यान) ॥
-मुचु (मुचु का आध्यात्मिक भाव) मुचु (मुचु का आध्यात्मिक भाव) गरभ (गरभ का आध्यात्मिक भाव) गए (बीतते) कीन (क्या (लोग/समूह)) बचिआ (बचिआ का आध्यात्मिक भाव) ॥
-बुडभुज (बुडभुज का आध्यात्मिक भाव) रूप (स्वरूप) जीवे (प्राणी/जीवात्मा) जग (संसार) मझिआ (मझिआ का आध्यात्मिक भाव) ॥ ॥
-कहु (बताओ) कबीर (संत कबीर जी) जैसे (जिस प्रकार) सुंदर (मनोहर/सुंदर) सरूप (स्वरूप/दिव्य रूप) ॥
-नाम (परम पावन नाम) बिना (बिना/रहित) जैसे (जिस प्रकार) कुबज (कुबज का आध्यात्मिक भाव) कुरूप (कुरूप का आध्यात्मिक भाव) ॥ ॥ ॥ ॥
+जिह (जिस) कुलि (कुल में) पूतु (पुत्र ने) न (नहीं) गिआन (आत्मज्ञान का) बीचारी (विचार किया) ॥
+बिधवा (विधवा) कस (क्यों) न (नहीं) भई (हुई) महतारी (माता) ॥ ॥
+जिह (जिस) नर (मनुष्य) राम (प्रभु राम की) भगति (भक्ति) नहि (नहीं) साधी (उपासना की) ॥
+जनमत (जन्म लेते ही) कस (क्यों) न (नहीं) मुओ (मर गया) अपराधी (पापी) ॥ ॥ रहाउ (विश्राम, मुख्य भाव पर ध्यान) ॥
+मुचु (अनेक) मुचु (अनेक) गरभ (गर्भ) गए (नष्ट हो गए) कीन (क्यों) बचिआ (यह बच गया) ॥
+बुडभुज (विकृत/कुष्ठ शरीर) रूप (रूप में) जीवे (जीवन बिताता है) जग (संसार) मझिआ (में) ॥ ॥
+कहु (कहते हैं) कबीर (संत कबीर जी) जैसे (चाहे) सुंदर (मनोहर) सरूप (रूप वाला हो) ॥
+नाम (प्रभु-नाम) बिना (रहित) जैसे (उसी प्रकार) कुबज (कुब्ज/विकृत) कुरूप (भद्दा रूप) ॥ ॥ ॥ ॥
 ```
 
 #### 🌍 English Word-by-Word Gloss (Transliteration & Meaning)
 ```text
-jih (which) kuli (all/entire) pootu (son) n (not) giaan (spiritual wisdom) beechaaree (beechaaree (spiritual sense)) .
-bidhava (bidhava) kas (kas (spiritual sense)) n (not) bhaee (became) mahataaree (mahataaree) . .
-jih (which) nar (man/mortal) raam (The All-Pervading Lord (Ram)) bhagati (loving devotion) nahi (not/nor (unto/in)) saadhee (saadhee (spiritual sense)) .
-janamat (janamat) kas (kas (spiritual sense)) n (not) muo (muo) aparaadhee (aparaadhee (spiritual sense)) . . rahaau (pause for reflection, foundational theme) .
-muchu (muchu) muchu (muchu) garabh (garabh) gae (went) keen (what (folk/plural)) bachia (bachia) .
-budabhuj (budabhuj) roop (form) jeeve (living soul/creature) jag (world's) majhia (majhia) . .
-kahu (tell) kabeer (Sant Kabir) jaise (just as) sundar (beautiful/wondrous) saroop (true spiritual form) .
-naam (Divine Name) bina (without) jaise (just as) kubaj (kubaj) kuroop (kuroop) . . . .
+jih (in whatever) kuli (family) pootu (son) n (has not) giaan (spiritual wisdom) beechaaree (contemplated) .
+bidhava (widow) kas (why) n (not) bhaee (became) mahataaree (the mother) . .
+jih (that) nar (man) raam (of the Lord) bhagati (devotional worship) nahi (has not) saadhee (practiced) .
+janamat (at birth) kas (why) n (not) muo (did he die) aparaadhee (that sinner) . . rahaau (pause for reflection, foundational theme) .
+muchu (many) muchu (many) garabh (wombs) gae (have miscarried) keen (why) bachia (was this one spared) .
+budabhuj (deformed body) roop (in the likeness of) jeeve (he lives) jag (the world) majhia (within) . .
+kahu (says) kabeer (Kabir) jaise (even though) sundar (beautiful) saroop (in form) .
+naam (the Divine Name) bina (without) jaise (just like) kubaj (hunchbacked) kuroop (ugly) . . . .
 ```
 
 ### 🪶 छंदोबद्ध काव्यानुवाद (Metered Poetic Translations)
 #### 🇮🇳 आधुनिक हिंदी पद्यानुवाद (Hindi Poetic Verse)
-कबीर इस पावन शब्द में उद्घोष करते हैं: 'जिह कुलि पूतु न गिआन बीचारी'—
-रहाउ: जनमत कस न मुओ अपराधी १ रहाउ।
-सद्गुरु की कृपा के बिना कोई भवसागर पार नहीं कर सकता; गुरु का शब्द ही तारक है।
-जो अंतर्मन से सांसारिक प्रपंचों को त्यागकर परमात्मा में लीन होता है, वही परम पद को पाता है।
+जिस कुल में पुत्र ने आत्मज्ञान का विचार नहीं किया, उसकी माता विधवा क्यों न हुई?
+जिस मनुष्य ने प्रभु की भक्ति नहीं साधी, वह अपराधी जन्म लेते ही क्यों न मर गया? ॥रहाउ॥
+अनेक गर्भ नष्ट हो गए, फिर यह क्यों बच गया? यह संसार में विकृत शरीर के समान जीवन बिताता है।
+कबीर कहते हैं—चाहे वह सुंदर रूप वाला हो, नाम के बिना वह कुब्ज और कुरूप ही है।
 
 #### 🇬🇧 Lyrical English Verse Translation
-In this sacred hymn Bhagat Kabir proclaims the truth of divine wisdom;
-Refrain: Stilling the restless wanderings of the mind, seek the sanctuary of the True King;
-Without the Master's grace none crosses the sea of perils; His Word is salvation.
-Whoever surrenders the ego and merges into the Indwelling Beloved crosses the mortal tide.
+In whose family no son has pondered spiritual wisdom, why did his mother not become a widow?
+That man who has not cultivated devotion to the Lord—why did that sinner not die at birth? ||Pause||
+Many wombs have miscarried; why was this one spared? He lives in the world like a deformed body.
+Says Kabir: however beautiful a person's form may be, without the Name he is misshapen and ugly.
 
 ### 💡 दार्शनिक एवं आध्यात्मिक मीमांसा (Philosophical Commentary)
 ### श्री गुरु ग्रंथ साहिब: शब्द 6 का दार्शनिक विश्लेषण
-इस शब्द में कबीर 'सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 6)' के गंभीर विषय का निरूपण करते हैं। संसार की नश्वरता और बाह्य भ्रमों का भेदन करते हुए वे साधक को आंतरिक अनुभूति, नाम-स्मरण और सद्गुरु के शब्द का आश्रय लेने का उपदेश देते हैं।
+कबीर यहाँ आध्यात्मिक ज्ञान और प्रभु-भक्ति से विहीन जीवन की कठोर शब्दों में निंदा करते हैं। वे कहते हैं कि ऐसे पुत्र के जन्म से कुल की माता का विधवा न होना और ऐसे मनुष्य का जन्म लेते ही न मर जाना—यह संसार की भयावह विडंबना है। शब्द का तीखा व्यंग्य साधक को यह स्मरण कराता है कि केवल शरीर धारण कर लेना ही मानव-जन्म का उद्देश्य नहीं है।
+
+दूसरे छंद में कबीर कहते हैं कि अनेक गर्भ नष्ट हो जाते हैं, फिर भी ज्ञान-भक्ति से रहित यह प्राणी बचा हुआ है—ऐसा जीवन संसार में विकृत शरीर के समान है। अंत में वे बाह्य सुंदरता और आंतरिक कुरूपता का भेद खोलते हैं: प्रभु-नाम के बिना मनुष्य का सुंदर रूप भी कुब्जता और कुरूपता ही है। इस प्रकार यह शब्द आत्मज्ञान, नाम-स्मरण और सच्ची भक्ति की अनिवार्यता सिद्ध करता है।
 
 ---
 
