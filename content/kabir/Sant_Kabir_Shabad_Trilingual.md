@@ -13,7 +13,7 @@
 | 4 | [शब्द 4: गरभ वास महि कुलु नही जाती](#shabad-4) | जाति-वर्ण का खंडन: रक्त और दुग्ध का प्रश्न |
 | 5 | [शब्द 5: अवर मूए किआ सोगु करीजै](#shabad-5) | संसार की नश्वरता: एक कुआं और पांच पनिहारिनें |
 | 6 | [शब्द 6: जिह कुलि पूतु न गिआन बीचारी](#shabad-6) | आत्मज्ञान और नाम से विहीन जीवन की निंदा |
-| 7 | [शब्द 7: जो जन लेहि खसम का नाउ](#shabad-7) | सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 7) |
+| 7 | [शब्द 7: जो जन लेहि खसम का नाउ](#shabad-7) | नामधारी भक्तों की महिमा और सहज गुणगान |
 | 8 | [शब्द 8: ओइ जु दीसहि अम्बरि तारे](#shabad-8) | बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 8) |
 | 9 | [शब्द 9: बेद की पुत्री सिम्रिति भाई](#shabad-9) | बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 9) |
 | 10 | [शब्द 10: देइ मुहार लगामु पहिरावउ](#shabad-10) | बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 10) |
@@ -578,7 +578,7 @@ Says Kabir: however beautiful a person's form may be, without the Name he is mis
 
 <a name="shabad-7"></a>
 ## शब्द 7: जो जन लेहि खसम का नाउ
-**English Title:** Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 7)
+**English Title:** The Glory of Those Who Take the Lord's Name and Sing His Praises in Sahaja
 
 ### 📜 मूल रचना (Original Text - Devanagari)
 ```text
@@ -595,44 +595,46 @@ Says Kabir: however beautiful a person's form may be, without the Name he is mis
 ### 🔍 पदच्छेद एवं त्रिभाषी शब्दार्थ (Word-by-Word Trilingual Gloss)
 #### 🇮🇳 हिंदी शब्दार्थ (Hindi Word-by-Word Meaning)
 ```text
-जो (जिससे) जन (भक्त/सेवक) लेहि (लेते हैं) खसम (स्वामी, पति-परमेश्वर) का (का/संबंध-सूचक) नाउ (नाम) ॥
-तिन (उन्होंने/उनका) कै (के/का) सद (पुकार/आवाज) बलिहारै (बलिहारै का आध्यात्मिक भाव) जाउ (जिसका/जब) ॥ ॥
-सो (वह/वही) निरमलु (निरमलु का आध्यात्मिक भाव) निरमल (निरमल का आध्यात्मिक भाव) हरि (दुख-हर्ता परमात्मा) गुन (गुण/पुण्य) गावै (गाता है) ॥
-सो (वह/वही) भाई (हे भाई!/हे मित्र!) मेरै (मेर (सधुक्कड़ी भाव)) मनि (मन में) भावै (जैसा मन चाहे) ॥ ॥ रहाउ (विश्राम, मुख्य भाव पर ध्यान) ॥
-जिह (जिस) घट (हृदय/शरीर) रामु (राम नाम की संबंधी) रहिआ (रहिआ का आध्यात्मिक भाव) भरपूरि (सर्वत्र परिपूर्ण) ॥
-तिन (उन्होंने/उनका) की (की/संबंध-सूचक) पग (पैर) पंकज (पंकज का आध्यात्मिक भाव) हम (हम सब प्राणी) धूरि (धूलि/रज) ॥ ॥
-जाति (जन्मना जाति/वर्ण) जुलाहा (बुनकर, वस्त्र निर्माता) मति (बुद्धि/समझ) का (का/संबंध-सूचक) धीरु (धीरु का आध्यात्मिक भाव) ॥
-सहजि (सहज अवस्था में) सहजि (सहज अवस्था में) गुण (सद्गुण/महिमा) रमै (रमै (सधुक्कड़ी भाव)) कबीरु (संत कबीर जी) ॥ ॥ ॥ ॥
+जो (जिस) जन (मनुष्य) लेहि (ग्रहण करते हैं) खसम (मालिक प्रभु) का (के) नाउ (नाम) ॥
+तिन (उन) कै (पर) सद (सदा) बलिहारै (न्योछावर) जाउ (जाता हूँ) ॥ ॥
+सो (वह) निरमलु (पवित्र) निरमल (निर्मल) हरि (हरि के) गुन (गुणों को) गावै (गाता है) ॥
+सो (वह) भाई (हे सज्जन) मेरै (मेरे) मनि (मन को) भावै (प्रिय लगता है) ॥ ॥ रहाउ (विश्राम, मुख्य भाव पर ध्यान) ॥
+जिह (जिस) घट (हृदय में) रामु (प्रभु) रहिआ (व्याप्त है) भरपूरि (पूर्ण रूप से) ॥
+तिन (उन) की (के) पग (चरण) पंकज (कमल) हम (मैं) धूरि (धूल हैं) ॥ ॥
+जाति (जाति से) जुलाहा (जुलाहा/बुनकर) मति (बुद्धि से) का (संबंधित) धीरु (धैर्यवान) ॥
+सहजि (सहज भाव में) सहजि (निरंतर सहजता से) गुण (गुणों का) रमै (आनंद लेता है) कबीरु (कबीर) ॥ ॥ ॥ ॥
 ```
 
 #### 🌍 English Word-by-Word Gloss (Transliteration & Meaning)
 ```text
-jo (that) jan (devotee/humble servant) lehi (they take) khasam (Master, the Divine Spouse) ka (of) naau (name) .
-tin (they/them) kai (of) sad (call/summons) balihaarai (balihaarai) jaau (whose/when) . .
-so (that/the same) niramalu (niramalu) niramal (niramal) hari (The Lord who dispels grief (Hari)) gun (virtues/merits) gaavai (sings in praise) .
-so (that/the same) bhaaee (O brother!) merai (mer (spiritual sense)) mani (in the mind) bhaavai (as pleases the heart) . . rahaau (pause for reflection, foundational theme) .
-jih (which) ghat (body/inner temple) raamu (Lord Rama's related) rahia (rahia) bharapoori (pervading in fullness) .
-tin (they/them) kee (of) pag (foot) pankaj (pankaj) ham (we mortal beings) dhoori (dust) . .
-jaati (caste/social division) julaaha (weaver, artisan of consciousness) mati (intellect/mind) ka (of) dheeru (dheeru) .
-sahaji (in spontaneous poise) sahaji (in spontaneous poise) gun (virtues/divine attributes) ramai (ramai (spiritual sense)) kabeeru (Sant Kabir) . . . .
+jo (whoever) jan (person) lehi (takes) khasam (of the Lord Master) ka (the) naau (Name) .
+tin (to them) kai (to) sad (forever) balihaarai (a sacrifice) jaau (I go) . .
+so (that one) niramalu (becomes immaculate) niramal (pure) hari (of the Lord) gun (virtues) gaavai (sings) .
+so (that one) bhaai (O brother) merai (to my) mani (mind) bhaavai (is pleasing) . . rahaau (pause for reflection, foundational theme) .
+jih (in whose) ghat (heart) raamu (the Lord) rahia (abides) bharapoori (fully pervading) .
+tin (of those) kee (of) pag (feet) pankaj (lotus) ham (I am) dhoori (the dust) . .
+jaati (by caste) julaahaa (a weaver) mati (by mind) kaa (of) dheeru (steadfast) .
+sahaji (in natural equipoise) sahaji (spontaneously) gun (virtues) ramai (delights in) kabeeru (Kabir) . . . .
 ```
 
 ### 🪶 छंदोबद्ध काव्यानुवाद (Metered Poetic Translations)
 #### 🇮🇳 आधुनिक हिंदी पद्यानुवाद (Hindi Poetic Verse)
-कबीर इस पावन शब्द में उद्घोष करते हैं: 'जो जन लेहि खसम का नाउ'—
-रहाउ: सो भाई मेरै मनि भावै १ रहाउ।
-अंतर-घट में जब अनाहत नाद गूंजता है, तब जीव सहज समाधि में लीन हो जाता है।
-जो अंतर्मन से सांसारिक प्रपंचों को त्यागकर परमात्मा में लीन होता है, वही परम पद को पाता है।
+जो मनुष्य मालिक प्रभु का नाम लेते हैं, मैं सदा उन पर बलिहार जाता हूँ।
+जो निर्मल होकर हरि के गुण गाता है, वह मेरे मन को प्रिय लगता है। ॥रहाउ॥
+जिस हृदय में प्रभु पूर्ण रूप से समाया है, मैं उनके कमल-चरणों की धूल हूँ।
+कबीर जाति से जुलाहा है और मति से धैर्यवान; वह सहज भाव में प्रभु के गुणों का आनंद लेता है।
 
 #### 🇬🇧 Lyrical English Verse Translation
-In this sacred hymn Bhagat Kabir proclaims the truth of divine wisdom;
-Refrain: Stilling the restless wanderings of the mind, seek the sanctuary of the True King;
-When the unstruck melody resounds within, the spirit merges in blissful Sahaja.
-Whoever surrenders the ego and merges into the Indwelling Beloved crosses the mortal tide.
+Whoever takes the Name of the Lord and Master, I am forever a sacrifice to that person.
+That one is immaculate and pure, who sings the Glorious Praises of the Lord; that one, O brother, is pleasing to my mind. ||Pause||
+The Lord is fully pervading the heart of that one; I am the dust of the lotus feet of that person.
+Kabir is a weaver by caste and steadfast in mind; he spontaneously delights in the Lord's virtues.
 
 ### 💡 दार्शनिक एवं आध्यात्मिक मीमांसा (Philosophical Commentary)
 ### श्री गुरु ग्रंथ साहिब: शब्द 7 का दार्शनिक विश्लेषण
-इस शब्द में कबीर 'सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 7)' के गंभीर विषय का निरूपण करते हैं। संसार की नश्वरता और बाह्य भ्रमों का भेदन करते हुए वे साधक को आंतरिक अनुभूति, नाम-स्मरण और सद्गुरु के शब्द का आश्रय लेने का उपदेश देते हैं।
+इस शब्द में कबीर नाम-स्मरण करने वाले भक्तों के प्रति अपनी पूर्ण समर्पित भावना प्रकट करते हैं। जो मनुष्य मालिक प्रभु का नाम लेते हैं, कबीर स्वयं को सदा उन पर बलिहार घोषित करते हैं। नाम केवल शब्द नहीं, बल्कि चित्त की निर्मलता है; जो हरि के गुण गाता है, उसका जीवन पवित्र हो जाता है और वह संत-समाज के मन को प्रिय लगता है।
+
+दूसरे छंद में कबीर कहते हैं कि जिस हृदय में प्रभु पूर्ण रूप से व्याप्त हैं, उनके चरणों की धूल होना ही सच्चा सौभाग्य है। अंतिम छंद में वे अपनी जुलाहा जाति का उल्लेख करके स्पष्ट करते हैं कि आध्यात्मिक धैर्य और सहज गुणगान जाति से बड़ा है। वे सहज अवस्था में प्रभु के गुणों में रमण करते हैं—यही नाम-भक्ति का सार है।
 
 ---
 
