@@ -18151,18 +18151,18 @@ window.KABIR_DATA = {
       "जो तुम छोड़ो हाथ तो, कौन उतारे पार ॥"
     ],
     "hindi_gloss": [
-      "अन्तर्यामी (घट-घट वासी, सर्वज्ञाता) एक (समान/एक जैसे) तुम (आप/तुम) , आत्मा (चेतना/जीवात्मा) के (के/संबंध-सूचक) आधार (आश्रय, सहारा) ।",
-      "जो (जिससे) तुम (आप/तुम) छोड़ो (छोड़ो का आध्यात्मिक भाव) हाथ (कर) तो (तो फिर) , कौन (कौन व्यक्ति/किसे) उतारे (उतारे का आध्यात्मिक भाव) पार (भवसागर से पार, मुक्ति) ॥"
+      "अन्तर्यामी (भीतर समाया हुआ, अंतर्यामी परमात्मा) एक (एकमात्र) तुम (तुम ही), आत्मा (जीवात्मा) के (का) आधार (सहारा) ।",
+      "जो (यदि) तुम (आप) छोड़ो (हाथ खींच लो) हाथ (सहारे का हाथ) तो (तो फिर), कौन (कौन-सा जन) उतारे (पार कराएगा) पार (भवसागर से पार) ॥"
     ],
     "english_gloss": [
-      "antaryaamee (Indwelling Divine, Knower of hearts) ek (equal and one) tum (You/Thou) , aatma (soul/inner divine self) ke (of) aadhaar (foundation, supreme support) .",
-      "jo (that) tum (You/Thou) chhodao (chhodao) haath (hand) to (then indeed) , kaun (who) utaare (utaare) paar (across the ocean of rebirth, ultimate liberation) ."
+      "antaryaamee (the Inner Controller) ek (alone) tum (You), aatma (of the soul) ke (of) aadhaar (the support) .",
+      "jo (if) tum (You) chhodo (withdraw) haath (Your hand) to (then), kaun (who) utaare (will ferry across) paar (to the far shore) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "हे अन्तर्यामी! आत्मा का एकमात्र आधार तुम ही हो;\nयदि तुम सहारे का हाथ छोड़ दो, तो फिर कौन भवसागर से पार उतारेगा?",
+    "english_translation": "O Inner Controller, You alone are the soul's support;\nif You withdraw Your hand, who then will ferry us across?",
+    "translation_hindi": "हे अन्तर्यामी! आत्मा का एकमात्र आधार तुम ही हो;\nयदि तुम सहारे का हाथ छोड़ दो, तो फिर कौन भवसागर से पार उतारेगा?",
+    "translation_english": "O Inner Controller, You alone are the soul's support;\nif You withdraw Your hand, who then will ferry us across?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **अन्तर्यामी आधार**: परमात्मा केवल बाहर नहीं, प्रत्येक जीव के भीतर व्याप्त है और वही आत्मा का सच्चा सहारा है।\n2. **पूर्ण समर्पण**: जब प्रभु अपना हाथ खींच लें तो कोई सांसारिक शक्ति पार नहीं लगा सकती; इसलिए साधक को निरंतर उसी की कृपा पर टिकना चाहिए।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18187,18 +18187,18 @@ window.KABIR_DATA = {
       "सुरत सम्भाल ए गाफिला, अपना आप पहचान ॥"
     ],
     "hindi_gloss": [
-      "आया (आ गया है) था (था का आध्यात्मिक भाव) किस (किस जन को/किसको) काम (कामना/वासना) को (को/की ओर) , तू (तू/परमात्मा) सोया (वही/सो गया) चादर (चादर का आध्यात्मिक भाव) तान (तान का आध्यात्मिक भाव) ।",
-      "सुरत (सुरत का आध्यात्मिक भाव) सम्भाल (सम्भाल का आध्यात्मिक भाव) ए (ये सब) गाफिला (बेखबर, असावधान) , अपना (अपना/स्वयं का) आप (स्वयं/परमात्मा) पहचान (ज्ञान, आत्म-बोध) ॥"
+      "आया (इस जगत में आया) था (भूतकाल-सूचक) किस (कौन-से) काम (उद्देश्य) को (के लिए), तू (हे जीव) सोया (सो गया) चादर (ओढ़ने का वस्त्र) तान (ओढ़कर) ।",
+      "सुरत (चेतना/ध्यान) सम्भाल (सँभाल) ए (हे) गाफिला (बेखबर/असावधान), अपना (अपने) आप (स्वरूप/आत्मा) पहचान (जानो/पहचानो) ॥"
     ],
     "english_gloss": [
-      "aaya (has gripped) tha (tha) kis (unto whom/whom) kaam (lust/desire) ko (unto/toward) , too (Thou) soya (that same/slept) chaadar (chaadar) taan (taan) .",
-      "surat (surat) sambhaal (sambhaal) e (these) gaaphila (heedless one, unaware sleeper) , apana (one's own) aap (Himself/oneself) pahachaan (realize, discover your divine self) ."
+      "aaya (came) tha (had) kis (for what) kaam (purpose) ko (toward), too (you) soya (slept) chaadar (sheet) taan (drawn over) .",
+      "surat (awareness) sambhaal (gather) e (O) gaaphila (heedless one), apana (your own) aap (Self) pahachaan (recognize) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "तू इस जगत में किस उद्देश्य से आया था, कि चादर ओढ़कर सोया पड़ा है?\nहे गाफिल! चेतना को सँभाल और अपने आप को पहचान।",
+    "english_translation": "For what purpose did you come into this world, only to sleep wrapped in a sheet?\nAwake, heedless one, gather your awareness and recognize your own Self.",
+    "translation_hindi": "तू इस जगत में किस उद्देश्य से आया था, कि चादर ओढ़कर सोया पड़ा है?\nहे गाफिल! चेतना को सँभाल और अपने आप को पहचान।",
+    "translation_english": "For what purpose did you come into this world, only to sleep wrapped in a sheet?\nAwake, heedless one, gather your awareness and recognize your own Self.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मानव जन्म का उद्देश्य**: कबीर मनुष्य को उसके आलस्य और अज्ञान की नींद से झकझोरते हैं; जन्म केवल भोगने के लिए नहीं, आत्म-बोध के लिए है।\n2. **सजगता का आह्वान**: 'सुरत सम्भाल' का अर्थ है बिखरी हुई चेतना को भीतर लौटाना और अपने दिव्य स्वरूप को पहचानना।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18223,18 +18223,18 @@ window.KABIR_DATA = {
       "एक सिंहासन चढ़ि चले, एक बँधे जात जंजीर ॥"
     ],
     "hindi_gloss": [
-      "आए (आए का आध्यात्मिक भाव) हैं (है) सो (वह/वही) जाएँगे (जाएँगे का आध्यात्मिक भाव) , राजा (आदर्श शासन/राज संबंधी) रंक (रंक का आध्यात्मिक भाव) फकीर (फकीर का आध्यात्मिक भाव) ।",
-      "एक (समान/एक जैसे) सिंहासन (राजगद्दी, प्रभु का तख्त) चढ़ि (चढ़ि का आध्यात्मिक भाव) चले (चले/प्रस्थान करे) , एक (समान/एक जैसे) बँधे (बँधे का आध्यात्मिक भाव) जात (जाती नहीं/दूर नहीं होती) जंजीर (बंधन, कर्म-पाश) ॥"
+      "आए (जन्म लिए) हैं (विद्यमान हैं) सो (वे सब) जाएँगे (अवश्य चले जाएँगे), राजा (नरेश) रंक (दरिद्र/भिखारी) फकीर (दरवेश) ।",
+      "एक (कोई एक) सिंहासन (राजसिंहासन) चढ़ि (चढ़कर) चले (विदा होता है), एक (कोई दूसरा) बँधे (बँधा हुआ) जात (जाता है) जंजीर (बेड़ियों में) ॥"
     ],
     "english_gloss": [
-      "aae (aae) hain (have) so (that/the same) jaaenge (jaaenge) , raaja (realm/kingdom related) rank (rank) phakeer (phakeer) .",
-      "ek (equal and one) sinhaasan (throne of honor, elevated station) chadhai (chadhai) chale (departs/walks) , ek (equal and one) bandhe (bandhe) jaat (departs/is erased) janjeer (chains of karmic bondage) ."
+      "aae (those born) hain (are here) so (they all) jaaenge (shall depart), raaja (king) rank (pauper) phakeer (mendicant) .",
+      "ek (one) sinhaasan (throne) chadhi (ascending) chale (departs), ek (another) bandhe (bound) jaat (goes) janjeer (in chains) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो आए हैं वे सब जाएँगे—राजा, दरिद्र और फकीर;\nकोई सिंहासन पर चढ़कर विदा होता है, कोई बेड़ियों में बँधा हुआ जाता है।",
+    "english_translation": "All who have come must depart—kings, paupers and mendicants;\none leaves enthroned, another is dragged away bound in chains.",
+    "translation_hindi": "जो आए हैं वे सब जाएँगे—राजा, दरिद्र और फकीर;\nकोई सिंहासन पर चढ़कर विदा होता है, कोई बेड़ियों में बँधा हुआ जाता है।",
+    "translation_english": "All who have come must depart—kings, paupers and mendicants;\none leaves enthroned, another is dragged away bound in chains.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मृत्यु की सार्वभौमिकता**: ऊँचा पद, धन या तपस्वी वेश किसी को मृत्यु से नहीं बचा सकता।\n2. **कर्म का फल**: सिंहासन और जंजीर जीवन के कर्मों तथा नियति के भिन्न परिणामों का प्रतीक हैं; सचेत मनुष्य को यह भेद समय रहते समझ लेना चाहिए।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18259,18 +18259,18 @@ window.KABIR_DATA = {
       "नीचा हो सो भर पिए, ऊँचा प्यासा जाय ॥"
     ],
     "hindi_gloss": [
-      "ऊँचे (सर्वोच्च) पानी (शीतल जल) न (नहीं) टिके (टिके का आध्यात्मिक भाव) , नीचे (नीचे (सधुक्कड़ी भाव)) ही (केवल/मात्र) ठहराय (ठहराय का आध्यात्मिक भाव) ।",
-      "नीचा (दलित/दीन-हीन) हो (हे!/हो) सो (वह/वही) भर (भर का आध्यात्मिक भाव) पिए (पिए का आध्यात्मिक भाव) , ऊँचा (ऊँच (सधुक्कड़ी भाव)) प्यासा (प्यास (सधुक्कड़ी भाव)) जाय (चली जाए) ॥"
+      "ऊँचे (ऊँची भूमि पर) पानी (जल) न (नहीं) टिके (रुकता), नीचे (नीची भूमि में) ही (केवल) ठहराय (ठहरता है) ।",
+      "नीचा (विनम्र) हो (होकर) सो (वही) भर (भरपूर) पिए (पीता है), ऊँचा (अभिमानी) प्यासा (तृष्णा से अतृप्त) जाय (रह जाता है) ॥"
     ],
     "english_gloss": [
-      "oonche (exalted/high) paanee (water) n (not) tike (tike) , neeche (neeche (spiritual sense)) hee (alone/only) thaharaay (thaharaay) .",
-      "neecha (lowly/humble) ho (O!/art) so (that/the same) bhar (bhar) pie (pie) , ooncha (oonch (spiritual sense)) pyaasa (pyaas (spiritual sense)) jaay (may depart) ."
+      "oonche (on high ground) paanee (water) n (does not) tike (rest), neeche (in the low) hee (alone) thaharaay (settles) .",
+      "neecha (humble) ho (becoming) so (such a one) bhar (to the full) pie (drinks), ooncha (the proud) pyaasa (thirsty) jaay (departs) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "ऊँची भूमि पर पानी नहीं ठहरता, वह नीचे ही टिकता है;\nजो विनम्र है वही तृप्त होकर पीता है, अभिमानी प्यासा ही रह जाता है।",
+    "english_translation": "Water does not stay on high ground; it settles only in the low.\nThe humble drink their fill; the proud leave thirsty.",
+    "translation_hindi": "ऊँची भूमि पर पानी नहीं ठहरता, वह नीचे ही टिकता है;\nजो विनम्र है वही तृप्त होकर पीता है, अभिमानी प्यासा ही रह जाता है।",
+    "translation_english": "Water does not stay on high ground; it settles only in the low.\nThe humble drink their fill; the proud leave thirsty.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **विनम्रता का महत्व**: जल की प्रकृति नीचे बहने की है; उसी प्रकार प्रभु-कृपा विनम्र और निरहंकारी हृदय में उतरती है।\n2. **अहंकार की प्यास**: अभिमान मनुष्य को ऊँचा दिखाता है, परंतु आध्यात्मिक तृप्ति से वंचित रखता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18295,18 +18295,18 @@ window.KABIR_DATA = {
       "औरन को शीतल करे, आपहुं शीतल होय ॥"
     ],
     "hindi_gloss": [
-      "ऐसी (इस विरह रूपी) वाणी (वाणी का आध्यात्मिक भाव) बोलीए (उच्चारण करना, प्रेम से बोलना) , मन (मन/चित्त) का (का/संबंध-सूचक) आपा (अहंकार, स्व-भाव) खोय (खोय का आध्यात्मिक भाव) ।",
-      "औरन (दूसरों को, जग को) को (को/की ओर) शीतल (शांत, तृप्त) करे (करता है) , आपहुं (आपहुं का आध्यात्मिक भाव) शीतल (शांत, तृप्त) होय (होता है, संभव होता है) ॥"
+      "ऐसी (मधुर और मर्यादित) वाणी (शब्द/वाणी) बोलीए (बोलो), मन (चित्त) का (संबंध-सूचक) आपा (अहंकार) खोय (खोकर) ।",
+      "औरन (दूसरों) को (की ओर) शीतल (शांत/सुखी) करे (करती है), आपहुं (स्वयं भी) शीतल (शांत/सुखी) होय (हो जाता है) ॥"
     ],
     "english_gloss": [
-      "aisee (such) vaanee (vaanee) boleee (speak with sweet humility) , man (mind/inner consciousness) ka (of) aapa (egotism, individual vanity) khoy (khoy) .",
-      "auran (unto others, all people) ko (unto/toward) sheetal (cool, soothing and peaceful) kare (makes) , aapahun (aapahun) sheetal (cool, soothing and peaceful) hoy (comes to pass, happens naturally) ."
+      "aisee (such) vaanee (speech) bolee (speak), man (of the mind) ka (of) aapa (ego) khoy (losing) .",
+      "auran (others) ko (unto) sheetal (cool and comforted) kare (it makes), aapahoon (oneself too) sheetal (cool and peaceful) hoy (becomes) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "ऐसी वाणी बोलो कि मन का अहंकार छूट जाए;\nवह दूसरों को शीतल करे और स्वयं भी शीतल हो जाए।",
+    "english_translation": "Speak such words that the ego of the mind dissolves;\nwords that soothe others and leave you yourself at peace.",
+    "translation_hindi": "ऐसी वाणी बोलो कि मन का अहंकार छूट जाए;\nवह दूसरों को शीतल करे और स्वयं भी शीतल हो जाए।",
+    "translation_english": "Speak such words that the ego of the mind dissolves;\nwords that soothe others and leave you yourself at peace.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **वाणी में अहंकार का त्याग**: कबीर वाणी को आत्म-दर्शन का साधन मानते हैं; जब 'मैं' और 'मेरा' घुल जाता है तो शब्द औषधि बनते हैं।\n2. **देह और मन दोनों की शीतलता**: सज्जन वाणी श्रोता को शांति देती है और बोलने वाले का मन भी उसी शीतलता से भर जाता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18331,18 +18331,18 @@ window.KABIR_DATA = {
       "माला फेरे हरि मिले, गले रहट के देख ॥"
     ],
     "hindi_gloss": [
-      "कबिरा (कबिरा का आध्यात्मिक भाव) माला (जपमाला/सुमिरनी) मनहि (मनहि का आध्यात्मिक भाव) की (की/संबंध-सूचक) , और (और/अन्य) संसारी (संसारी (सधुक्कड़ी भाव)) भेख (पाखंडी भेष) ।",
-      "माला (जपमाला/सुमिरनी) फेरे (फिर) हरि (दुख-हर्ता परमात्मा) मिले (मुझे प्राप्त हो) , गले (कंठ में/गले में) रहट (रहट (सधुक्कड़ी भाव)) के (के/संबंध-सूचक) देख (देखकर) ॥"
+      "कबिरा (कबीर कहते हैं) माला (जपमाला) मनहि (मन में) की (रखने योग्य), और (दूसरी ओर) संसारी (लौकिक) भेख (वेशभूषा/दिखावा) ।",
+      "माला (जपमाला) फेरे (फेरने से) हरि (भगवान) मिले (मिल जाएँ), गले (गले पर पड़ी) रहट (कुएँ के चरखे) के (की) देख (ओर देखो) ॥"
     ],
     "english_gloss": [
-      "kabira (kabira) maala (rosary of beads) manahi (manahi) kee (of) , aur (and/other) sansaaree (sansaaree (spiritual sense)) bhekh (guises/robes) .",
-      "maala (rosary of beads) phere (again) hari (The Lord who dispels grief (Hari)) mile (to obtain) , gale (at the throat/around neck) rahat (rahat (spiritual sense)) ke (of) dekh (beholding) ."
+      "kabeera (Kabir says) maala (rosary) manahi (within the mind) kee (is to be kept), aur (while the other) sansaaree (worldly) bhekh (show and garb) .",
+      "maala (rosary) phere (by turning) hari (the Lord) mile (is attained), gale (around the neck) rahat (of the waterwheel) ke (of) dekh (look) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कबीर कहते हैं—सच्ची जपमाला मन में ही रखो, बाहरी संसारी वेश तो दिखावा है;\nयदि माला फेरने से हरि मिलते, तो रहट के गले की ओर देखो।",
+    "english_translation": "Kabir says: keep the true rosary within the mind; the outward worldly garb is mere show.\nIf turning beads could win the Lord, then look at the rope round the waterwheel's neck.",
+    "translation_hindi": "कबीर कहते हैं—सच्ची जपमाला मन में ही रखो, बाहरी संसारी वेश तो दिखावा है;\nयदि माला फेरने से हरि मिलते, तो रहट के गले की ओर देखो।",
+    "translation_english": "Kabir says: keep the true rosary within the mind; the outward worldly garb is mere show.\nIf turning beads could win the Lord, then look at the rope round the waterwheel's neck.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मन की माला**: सच्चा स्मरण मन में निरंतर चलने वाली स्मृति है, केवल हाथ की माला नहीं।\n2. **रहट का दृष्टांत**: रहट का गला दिन-रात घूमता है, पर उसे प्रभु-प्राप्ति नहीं होती; इसी प्रकार यंत्रवत जप केवल दिखावा है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18367,18 +18367,18 @@ window.KABIR_DATA = {
       "कै सेवा कर साधु की, कै गोविंद गुन गा ॥"
     ],
     "hindi_gloss": [
-      "कबिरा (कबिरा का आध्यात्मिक भाव) यह (यह संसार/यह देह) तन (शरीर के) जात (जाती नहीं/दूर नहीं होती) है (है कि) , सके (सके/समर्थ हुए) तो (तो फिर) ठौर (स्थान-) लगा (लगा हुआ) ।",
-      "कै (के/का) सेवा (समर्पित भक्ति) कर (करके) साधु (सच्चा संत, पवित्र आत्मा) की (की/संबंध-सूचक) , कै (के/का) गोविंद (गोविंद का आध्यात्मिक भाव) गुन (गुण/पुण्य) गा (गा का आध्यात्मिक भाव) ॥"
+      "कबिरा (कबीर कहते हैं) यह (यह मानव) तन (शरीर) जात (नश्वर हो रहा) है (हो रहा है), सके (यदि कर सके) तो (तो फिर) ठौर (स्थिर स्थान) लगा (लगा ले) ।",
+      "कै (या तो) सेवा (शुश्रूषा) कर (करो) साधु (संतों) की (संबंध-सूचक), कै (अथवा) गोविंद (परमेश्वर) गुन (गुणों का) गा (गान करो) ॥"
     ],
     "english_gloss": [
-      "kabira (kabira) yah (this realm/this body) tan (body) jaat (departs/is erased) hai (is) , sake (could/were able) to (then indeed) thaur (in every place) laga (attached/kindled) .",
-      "kai (of) seva (devoted service) kar (doing) saadhu (true saint, virtuous seeker) kee (of) , kai (of) govind (govind) gun (virtues/merits) ga (ga) ."
+      "kabeera (Kabir says) yah (this human) tan (body) jaat (is perishing) hai (is passing away), sake (if you can) to (then) thaur (a lasting place) laga (establish it) .",
+      "kai (either) seva (service) kar (render) saadhu (to the saints) kee (of), kai (or) govind (the Lord) gun (virtues) ga (sing) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कबीर कहते हैं—यह मानव शरीर नश्वर है; यदि बना सको तो इसे स्थिर कर लो;\nया तो संतों की सेवा करो, या गोविंद के गुण गाओ।",
+    "english_translation": "Kabir says: this human body is passing away; if you can, anchor it in lasting purpose.\nEither render service to the saints, or sing the virtues of Govind.",
+    "translation_hindi": "कबीर कहते हैं—यह मानव शरीर नश्वर है; यदि बना सको तो इसे स्थिर कर लो;\nया तो संतों की सेवा करो, या गोविंद के गुण गाओ।",
+    "translation_english": "Kabir says: this human body is passing away; if you can, anchor it in lasting purpose.\nEither render service to the saints, or sing the virtues of Govind.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **नश्वर देह और सत्कर्म**: शरीर क्षणभंगुर है, इसलिए उसे संत-सेवा और प्रभु-गुणगान में लगाना ही सार्थक है।\n2. **दो साधन**: साधु-सेवा से अहंकार घटता है और गोविंद-गुणगान से स्मृति शुद्ध होती है; दोनों परलोक के लिए संबल बनते हैं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18403,18 +18403,18 @@ window.KABIR_DATA = {
       "ह्रदय नाम न जपेगा, यह जपनी क्या होय ॥"
     ],
     "hindi_gloss": [
-      "कबीरा (संत कबीर जी) जपनी (जपनी का आध्यात्मिक भाव) काठ (काठ का आध्यात्मिक भाव) की (की/संबंध-सूचक) , क्या (क्या/किस प्रकार) दिखलावे (दिखलावे का आध्यात्मिक भाव) लोय (लोय का आध्यात्मिक भाव) ।",
-      "ह्रदय (ह्रदय का आध्यात्मिक भाव) नाम (परम पावन नाम) न (नहीं) जपेगा (जपेगा का आध्यात्मिक भाव) , यह (यह संसार/यह देह) जपनी (जपनी का आध्यात्मिक भाव) क्या (क्या/किस प्रकार) होय (होता है, संभव होता है) ॥"
+      "कबीरा (कबीर कहते हैं) जपनी (जपमाला) काठ (लकड़ी) की (से बनी), क्या (कौन-सा प्रदर्शन) दिखलावे (दिखाती है) लोय (लोगों को) ।",
+      "ह्रदय (अंतःकरण) नाम (प्रभु-नाम) न (नहीं) जपेगा (जपता), यह (ऐसी) जपनी (जपमाला) क्या (किस काम की) होय (होगी) ॥"
     ],
     "english_gloss": [
-      "kabeera (Sant Kabir) japanee (japanee) kaath (kaath) kee (of) , kya (what) dikhalaave (dikhalaave) loy (loy) .",
-      "hraday (hraday) naam (Divine Name) n (not) japega (japega) , yah (this realm/this body) japanee (japanee) kya (what) hoy (comes to pass, happens naturally) ."
+      "kabeera (Kabir says) japanee (the rosary) kaath (of wood) kee (made), kya (what) dikhalaave (does it show) loy (to people) .",
+      "hradai (the heart) naam (the Divine Name) na (not) japegaa (is repeated), yah (this) japanee (wooden rosary) kya (of what use) hoy (will be) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कबीर कहते हैं—लकड़ी की जपमाला लोगों को क्या दिखाएगी?\nयदि हृदय में प्रभु-नाम नहीं जपा जाता, तो यह जपमाला किस काम की?",
+    "english_translation": "Kabir says: what will a wooden rosary show to people?\nIf the Divine Name is not repeated in the heart, of what use is this rosary?",
+    "translation_hindi": "कबीर कहते हैं—लकड़ी की जपमाला लोगों को क्या दिखाएगी?\nयदि हृदय में प्रभु-नाम नहीं जपा जाता, तो यह जपमाला किस काम की?",
+    "translation_english": "Kabir says: what will a wooden rosary show to people?\nIf the Divine Name is not repeated in the heart, of what use is this rosary?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **साधन बनाम साध्य**: काठ की माला केवल सहायक उपकरण है; साधना का मर्म हृदय में नाम-स्मरण है।\n2. **आडंबर का खंडन**: बाहरी दिखावे से मन नहीं सुधरता; कबीर आंतरिक जप को ही सच्ची भक्ति कहते हैं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18439,18 +18439,18 @@ window.KABIR_DATA = {
       "हरि रूठे गुरु ठौर है, गुरु रुठै नहीं ठौर ॥"
     ],
     "hindi_gloss": [
-      "कबीरा (संत कबीर जी) ते (से/द्वारा) नर (पुरुष/मनुष्य) अन्ध (अन्ध का आध्यात्मिक भाव) हैं (है) , गुरु (सद्गुरु/गुरुदेव) को (को/की ओर) कहते (कहते हैं) और (और/अन्य) ।",
-      "हरि (दुख-हर्ता परमात्मा) रूठे (रूठे का आध्यात्मिक भाव) गुरु (सद्गुरु/गुरुदेव) ठौर (स्थान-) है (है कि) , गुरु (सद्गुरु/गुरुदेव) रुठै (रुठै का आध्यात्मिक भाव) नहीं (कदापि नहीं/नकार) ठौर (स्थान-) ॥"
+      "कबीरा (कबीर कहते हैं) ते (वे) नर (मनुष्य) अन्ध (अंधे) हैं (होते हैं), गुरु (गुरु को) को (के रूप में) कहते (मानते हैं) और (हरि से भिन्न) ।",
+      "हरि (भगवान) रूठे (रूठ जाएँ) गुरु (सद्गुरु) ठौर (आश्रय) है (विद्यमान हैं), गुरु (सद्गुरु) रुठै (रूठ जाएँ) नहीं (शून्य/लुप्त) ठौर (कोई आश्रय) ॥"
     ],
     "english_gloss": [
-      "kabeera (Sant Kabir) te (from/by) nar (man/mortal) andh (andh) hain (have) , guru (True Spiritual Master) ko (unto/toward) kahate (they say) aur (and/other) .",
-      "hari (The Lord who dispels grief (Hari)) roothe (roothe) guru (True Spiritual Master) thaur (in every place) hai (is) , guru (True Spiritual Master) ruthai (ruthai) naheen (not/never) thaur (in every place) ."
+      "kabeera (Kabir says) te (those) nar (people) andh (blind) hain (are), guru (the Guru) ko (as) kahate (they regard) aur (other than Hari) .",
+      "hari (God) roothe (is displeased) guru (the Guru) thaur (is the refuge) hai (remains), guru (the Guru) ruthai (is displeased) nahin (there is no) thaur (refuge) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो गुरु को हरि से भिन्न मानते हैं, वे मनुष्य अंधे हैं;\nहरि रूठ जाएँ तो गुरु आश्रय हैं, पर गुरु रूठ जाएँ तो कोई आश्रय नहीं।",
+    "english_translation": "Blind are those who regard the Guru as other than Hari;\nif Hari is displeased, the Guru is our refuge; if the Guru is displeased, no refuge remains.",
+    "translation_hindi": "जो गुरु को हरि से भिन्न मानते हैं, वे मनुष्य अंधे हैं;\nहरि रूठ जाएँ तो गुरु आश्रय हैं, पर गुरु रूठ जाएँ तो कोई आश्रय नहीं।",
+    "translation_english": "Blind are those who regard the Guru as other than Hari;\nif Hari is displeased, the Guru is our refuge; if the Guru is displeased, no refuge remains.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **गुरु और हरि अभिन्न**: सद्गुरु परमात्मा का प्रत्यक्ष द्वार है; दोनों को अलग मानना आध्यात्मिक अंधेपन का लक्षण है।\n2. **गुरु-कृपा की अनिवार्यता**: भगवान की कृपा गुरु के माध्यम से मिलती है, परंतु गुरु की उपेक्षा होने पर कोई अन्य सहारा नहीं बचता।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18475,18 +18475,18 @@ window.KABIR_DATA = {
       "टूट एक के कारने, स्वान घरै घर जाय ॥"
     ],
     "hindi_gloss": [
-      "कबीरा (संत कबीर जी) धीरज (धीरज (सधुक्कड़ी भाव)) के (के/संबंध-सूचक) धरे (धरे का आध्यात्मिक भाव) , हाथी (कर) मन (मन/चित्त) भर (भर का आध्यात्मिक भाव) खाय (खाय का आध्यात्मिक भाव) ।",
-      "टूट (टूट का आध्यात्मिक भाव) एक (समान/एक जैसे) के (के/संबंध-सूचक) कारने (कार्य संबंधी) , स्वान (स्वान (सधुक्कड़ी भाव)) घरै (आशियाना) घर (आशियाना) जाय (चली जाए) ॥"
+      "कबीरा (कबीर कहते हैं) धीरज (धैर्य) के (के कारण) धरे (धारण करने से), हाथी (गज) मन (इच्छानुसार) भर (पूरा) खाय (भोजन करता है) ।",
+      "टूट (टुकड़े) एक (एक ही) के (उसी के) कारने (कारण), स्वान (कुत्ता) घरै (घर-घर) घर (प्रत्येक घर) जाय (भटकता है) ॥"
     ],
     "english_gloss": [
-      "kabeera (Sant Kabir) dheeraj (dheeraj (spiritual sense)) ke (of) dhare (dhare) , haathee (hand) man (mind/inner consciousness) bhar (bhar) khaay (khaay) .",
-      "toot (toot) ek (equal and one) ke (of) kaarane (work/deed related) , svaan (svaan (spiritual sense)) gharai (home/refuge) ghar (home/refuge) jaay (may depart) ."
+      "kabeera (Kabir says) dheeraj (patience) ke (through) dhare (practising), haathee (the elephant) man (to its satisfaction) bhar (fully) khaay (eats) .",
+      "toot (for a broken morsel) ek (one) ke (of) kaarane (because), svaan (a dog) gharai (from house to house) ghar (every home) jaay (wanders) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कबीर कहते हैं—धैर्य धारण करने से हाथी मन भरकर खाता है;\nपर एक टुकड़े के कारण कुत्ता घर-घर भटकता फिरता है।",
+    "english_translation": "Kabir says: through patience the elephant eats its fill;\nbut because of a single morsel the dog wanders from door to door.",
+    "translation_hindi": "कबीर कहते हैं—धैर्य धारण करने से हाथी मन भरकर खाता है;\nपर एक टुकड़े के कारण कुत्ता घर-घर भटकता फिरता है।",
+    "translation_english": "Kabir says: through patience the elephant eats its fill;\nbut because of a single morsel the dog wanders from door to door.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **धैर्य की गरिमा**: संयम से आवश्यक वस्तुएँ समय पर मिलती हैं और आत्मसम्मान बना रहता है।\n2. **अधीरता की दुर्दशा**: कुत्ते की तरह अधीर मन प्रत्येक द्वार पर भटकता है, परंतु तृप्ति कहीं नहीं पाता।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18511,18 +18511,18 @@ window.KABIR_DATA = {
       "जम जब घर ले जायेंगे, पड़ी रहेगी म्यान ॥"
     ],
     "hindi_gloss": [
-      "कबीरा (संत कबीर जी) सोया (वही/सो गया) क्या (क्या/किस प्रकार) करे (करता है) , उठि (उठकर/जागकर) न (नहीं) भजे (भजे का आध्यात्मिक भाव) भगवान (परमात्मा/भगवान) ।",
-      "जम (यमराज/मृत्यु) जब (जिस समय/जब) घर (आशियाना) ले (लेकर) जायेंगे (जायेंगे का आध्यात्मिक भाव) , पड़ी (पड़ी (सधुक्कड़ी भाव)) रहेगी (रहेगी का आध्यात्मिक भाव) म्यान (म्यान का आध्यात्मिक भाव) ॥"
+      "कबीरा (कबीर कहते हैं) सोया (सोया हुआ) क्या (क्या लाभ) करे (कर सकता है), उठि (जागकर) न (यदि नहीं) भजे (भजता) भगवान (ईश्वर को) ।",
+      "जम (यमराज) जब (जिस समय) घर (घर से) ले (लेकर) जायेंगे (चले जाएँगे), पड़ी (छूटी) रहेगी (रह जाएगी) म्यान (म्यान/शरीर) ॥"
     ],
     "english_gloss": [
-      "kabeera (Sant Kabir) soya (that same/slept) kya (what) kare (makes) , uthi (having arisen) n (not) bhaje (bhaje) bhagavaan (Supreme Lord/God) .",
-      "jam (Yamraj/Death) jab (at the time when) ghar (home/refuge) le (taking/having taken) jaayenge (jaayenge) , padaee (padaee (spiritual sense)) rahegee (rahegee) myaan (myaan) ."
+      "kabeera (Kabir says) soya (one asleep) kya (what good) kare (can do), uthi (rising) na (if not) bhaje (worships) bhagavaan (God) .",
+      "jam (Death) jab (when) ghar (from home) le (taking) jaayenge (will carry away), padee (lying) rahegee (will remain) myaan (the scabbard/body) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कबीर कहते हैं—सोया हुआ मनुष्य क्या करे? जो उठकर भगवान को नहीं भजता,\nजब यमराज घर से ले जाएँगे, तब उसकी म्यान (देह) पड़ी ही रह जाएगी।",
+    "english_translation": "Kabir says: what can a sleeper accomplish, if he does not rise to worship God?\nWhen Death carries him from his home, his scabbard—the body—will lie behind.",
+    "translation_hindi": "कबीर कहते हैं—सोया हुआ मनुष्य क्या करे? जो उठकर भगवान को नहीं भजता,\nजब यमराज घर से ले जाएँगे, तब उसकी म्यान (देह) पड़ी ही रह जाएगी।",
+    "translation_english": "Kabir says: what can a sleeper accomplish, if he does not rise to worship God?\nWhen Death carries him from his home, his scabbard—the body—will lie behind.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **आलस्य की चेतावनी**: सोना आत्मिक मृत्यु है; जागकर भजन करना ही मानव जन्म का सदुपयोग है।\n2. **देह और आत्मा का भेद**: यम आत्मा को ले जाता है और शरीर म्यान की तरह यहीं छूट जाता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18547,18 +18547,18 @@ window.KABIR_DATA = {
       "सो कहता वह जान दे, जो नहिं गहता होय ॥"
     ],
     "hindi_gloss": [
-      "कहता (कहते हुए) तो (तो फिर) बहुत (अनेक संबंधी) मिला (मिलो) , गहता (गहता का आध्यात्मिक भाव) मिला (मिलो) न (नहीं) कोय (कोई भी) ।",
-      "सो (वह/वही) कहता (कहते हुए) वह (वह का आध्यात्मिक भाव) जान (प्राण/जीवन) दे (के/पास) , जो (जिससे) नहिं (नहीं (को/में) संबंधी) गहता (गहता का आध्यात्मिक भाव) होय (होता है, संभव होता है) ॥"
+      "कहता (उपदेश देने वाला) तो (निश्चय ही) बहुत (बहुत से) मिला (मिले), गहता (ग्रहण करने वाला) मिला (प्राप्त हुआ) न (नहीं) कोय (कोई व्यक्ति) ।",
+      "सो (उस) कहता (कथनी को) वह (उसे) जान (जाने) दे (दो/त्याग दो), जो (जो जन) नहिं (नहीं) गहता (आचरण में उतारता) होय (होता) ॥"
     ],
     "english_gloss": [
-      "kahata (speaking/saying) to (then indeed) bahut (many related) mila (meet) , gahata (gahata) mila (meet) n (not) koy (anyone) .",
-      "so (that/the same) kahata (speaking/saying) vah (vah) jaan (life/soul) de (of/unto) , jo (that) nahin (not/nor (unto/in) related) gahata (gahata) hoy (comes to pass, happens naturally) ."
+      "kahata (speakers) to (indeed) bahut (many) mila (are found), gahata (one who grasps) mila (is found) na (not) koy (anyone) .",
+      "so (that) kahata (speaker) vah (let him) jaan (be gone) de (discard), jo (who) nahin (does not) gahata (practise what he says) hoy (is) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कहने वाले तो बहुत मिले, पर ग्रहण करने वाला कोई नहीं मिला;\nउस कथनी को छोड़ दो जो स्वयं अपनी बात को आचरण में नहीं उतारता।",
+    "english_translation": "Many are found who speak, but few are found who truly grasp;\nlet go of that speaker who does not live what he himself teaches.",
+    "translation_hindi": "कहने वाले तो बहुत मिले, पर ग्रहण करने वाला कोई नहीं मिला;\nउस कथनी को छोड़ दो जो स्वयं अपनी बात को आचरण में नहीं उतारता।",
+    "translation_english": "Many are found who speak, but few are found who truly grasp;\nlet go of that speaker who does not live what he himself teaches.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **कथनी और करनी**: उपदेश देना सरल है, उसे जीवन में उतारना कठिन; कबीर आचरण को ही ज्ञान की कसौटी मानते हैं।\n2. **सच्चा श्रोता**: जो स्वयं सत्य को ग्रहण नहीं करता, उसके वचनों का कोई मूल्य नहीं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18583,18 +18583,18 @@ window.KABIR_DATA = {
       "एक रहा दूजा गया, दरिया लहर समाय ॥"
     ],
     "hindi_gloss": [
-      "कहना (कहना का आध्यात्मिक भाव) सो (वह/वही) कह (कहकर) दिया (प्रदान किया) , अब (अब/इस समय) कुछ (कुछ भी/तनिक) कहा (क्या/कहाँ) न (नहीं) जाय (चली जाए) ।",
-      "एक (समान/एक जैसे) रहा (रहा का आध्यात्मिक भाव) दूजा (दूसरे को) गया (चला गया) , दरिया (दरिया का आध्यात्मिक भाव) लहर (लहर का आध्यात्मिक भाव) समाय (समाय का आध्यात्मिक भाव) ॥"
+      "कहना (जो कहना था) सो (वह) कह (कहकर) दिया (दे दिया), अब (अब और) कुछ (कुछ और) कहा (कथन) न (नहीं) जाय (संभव है) ।",
+      "एक (एक तत्व) रहा (शेष रहा) दूजा (दूसरा/द्वैत) गया (मिट गया), दरिया (सागर) लहर (तरंग में) समाय (विलीन हुआ) ॥"
     ],
     "english_gloss": [
-      "kahana (kahana) so (that/the same) kah (saying) diya (gave/bestowed) , ab (now) kuchh (anything/something) kaha (what/where) n (not) jaay (may depart) .",
-      "ek (equal and one) raha (raha) dooja (second) gaya (has departed) , dariya (dariya) lahar (lahar) samaay (samaay) ."
+      "kahana (what had to be said) so (that) kah (having spoken) diya (has been given), ab (now) kuchh (anything more) kaha (to say) na (is not) jaay (possible) .",
+      "ek (the One) raha (remained) dooja (the second/duality) gaya (vanished), dariya (into the ocean) lahar (wave) samaay (merged) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो कहना था सो कह दिया, अब कुछ कहा नहीं जा सकता;\nएक तत्व शेष रहा, दूसरा मिटकर सागर की लहर में समा गया।",
+    "english_translation": "What had to be said has been said; now nothing more can be spoken.\nThe One remains; the second has vanished, merged into the ocean's wave.",
+    "translation_hindi": "जो कहना था सो कह दिया, अब कुछ कहा नहीं जा सकता;\nएक तत्व शेष रहा, दूसरा मिटकर सागर की लहर में समा गया।",
+    "translation_english": "What had to be said has been said; now nothing more can be spoken.\nThe One remains; the second has vanished, merged into the ocean's wave.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **शब्दों की सीमा**: सत्य का अनुभव शब्दों से परे है; उसे जितना कहा जा सकता था, कबीर कह चुके हैं।\n2. **अद्वैत अनुभव**: द्वैत मिटने पर केवल एक तत्व शेष रहता है, जैसे लहर सागर में विलीन हो जाती है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18619,18 +18619,18 @@ window.KABIR_DATA = {
       "भक्ति करे कोइ सूरमा, जाति वरन कुल खोय ॥"
     ],
     "hindi_gloss": [
-      "कामी (वासनाग्रस्त, विषयी) , क्रोधी (क्रोध/गुस्सा) , लालची (लालची का आध्यात्मिक भाव) , इनसे (इनसे का आध्यात्मिक भाव) भक्ति (भक्ति (सधुक्कड़ी भाव)) न (नहीं) होय (होता है, संभव होता है) ।",
-      "भक्ति (भक्ति (सधुक्कड़ी भाव)) करे (करता है) कोइ (को/की ओर (में/करके)) सूरमा (योद्धा, मन को जीतने वाला वीर) , जाति (जन्मना जाति/वर्ण) वरन (वरन का आध्यात्मिक भाव) कुल (समस्त) खोय (खोय का आध्यात्मिक भाव) ॥"
+      "कामी (कामनाओं में फँसा), क्रोधी (क्रोध करने वाला), लालची (लोभी), इनसे (इनके द्वारा) भक्ति (प्रभु-सेवा) न (नहीं) होय (हो सकती) ।",
+      "भक्ति (सच्ची उपासना) करे (कर सकता है) कोइ (कोई) सूरमा (वीर पुरुष), जाति (जातिभेद) वरन (वर्णभेद) कुल (कुलाभिमान) खोय (खोकर) ॥"
     ],
     "english_gloss": [
-      "kaamee (lustful person, sensualist) , krodhee (wrath/anger) , laalachee (laalachee) , inase (inase) bhakti (bhakti (spiritual sense)) n (not) hoy (comes to pass, happens naturally) .",
-      "bhakti (bhakti (spiritual sense)) kare (makes) koi (unto/to (in/having done)) soorama (spiritual warrior, conqueror of ego) , jaati (caste/social division) varan (varan) kul (all/entire) khoy (khoy) ."
+      "kaamee (one ruled by lust), krodhee (the wrathful), laalachee (the greedy), inase (by such people) bhakt (devotion) na (is not) hoy (possible) .",
+      "bhakti (true worship) kare (can perform) koi (only some) soorama (hero), jaati (caste pride) varan (class pride) kul (family pride) khoy (renouncing) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कामी, क्रोधी और लालची से भक्ति नहीं होती;\nभक्ति तो कोई वीर ही करता है, जो जाति, वर्ण और कुल का अभिमान खो देता है।",
+    "english_translation": "The lustful, the wrathful and the greedy cannot attain devotion;\nonly a hero can worship, one who renounces caste, class and family pride.",
+    "translation_hindi": "कामी, क्रोधी और लालची से भक्ति नहीं होती;\nभक्ति तो कोई वीर ही करता है, जो जाति, वर्ण और कुल का अभिमान खो देता है।",
+    "translation_english": "The lustful, the wrathful and the greedy cannot attain devotion;\nonly a hero can worship, one who renounces caste, class and family pride.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **विकारों से भक्ति की दूरी**: काम, क्रोध और लोभ मन को बाहर बाँधते हैं, जिससे भीतर की भक्ति जन्म नहीं ले पाती।\n2. **निर्भीक समर्पण**: सच्चा भक्त सामाजिक अहंकार तोड़कर परमात्मा के सामने निर्विशेष भाव से खड़ा होता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18655,18 +18655,18 @@ window.KABIR_DATA = {
       "काया वैद ईश बस, मर्म न काहू पाय ॥"
     ],
     "hindi_gloss": [
-      "काया (नश्वर देह/शरीर) काठी (काठी का आध्यात्मिक भाव) काल (काल/मृत्यु) घुन (घुन का आध्यात्मिक भाव) , जतन (प्रयत्न) - जतन (प्रयत्न) सो (वह/वही) खाय (खाय का आध्यात्मिक भाव) ।",
-      "काया (नश्वर देह/शरीर) वैद (वैद का आध्यात्मिक भाव) ईश (ईश का आध्यात्मिक भाव) बस (बस (सधुक्कड़ी भाव)) , मर्म (मर्म का आध्यात्मिक भाव) न (नहीं) काहू (किसी को/किसी से) पाय (पाय का आध्यात्मिक भाव) ॥"
+      "काया (शरीर) काठी (लकड़ी) काल (काल/मृत्यु) घुन (घुन कीट), जतन-जतन (कितने ही प्रयासों से) सो (उसी को) खाय (खा जाता है) ।",
+      "काया (शरीर) वैद (वैद्य/चिकित्सक) ईश (ईश्वर) बस (केवल/अधीन), मर्म (रहस्य/सार) न (नहीं) काहू (किसी ने) पाय (जाना) ॥"
     ],
     "english_gloss": [
-      "kaaya (mortal physical frame) kaathee (kaathee) kaal (death/time) ghun (ghun) , jatan (efforts) - jatan (efforts) so (that/the same) khaay (khaay) .",
-      "kaaya (mortal physical frame) vaid (vaid) eesh (eesh) bas (bas (spiritual sense)) , marm (marm) n (not) kaahoo (anyone/anyone's) paay (paay) ."
+      "kaaya (the body) kaathee (is like timber) kaal (Time) ghun (the termite), jatan-jatan (despite every care) so (it) khaay (consumes) .",
+      "kaaya (of the body) vaid (the physician) eesh (is God) bas (alone), marm (its secret essence) na (not) kaahoo (has anyone) paay (found) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "यह शरीर लकड़ी है और काल घुन के समान उसे खाता रहता है, चाहे कितने ही प्रयत्न किए जाएँ;\nइस काया का वैद्य केवल ईश्वर है, इसका मर्म किसी ने नहीं पाया।",
+    "english_translation": "The body is like timber and Time, the termite, consumes it despite all our care;\nthe only physician of this frame is God; no one has fathomed its secret.",
+    "translation_hindi": "यह शरीर लकड़ी है और काल घुन के समान उसे खाता रहता है, चाहे कितने ही प्रयत्न किए जाएँ;\nइस काया का वैद्य केवल ईश्वर है, इसका मर्म किसी ने नहीं पाया।",
+    "translation_english": "The body is like timber and Time, the termite, consumes it despite all our care;\nthe only physician of this frame is God; no one has fathomed its secret.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **काल का घुन**: बाहरी सुरक्षा और उपचार मृत्यु को नहीं रोक सकते; काल भीतर से शरीर को क्षीण करता रहता है।\n2. **ईश्वर ही रक्षक**: जीवन-मरण का रहस्य केवल परमात्मा के हाथ में है, अतः साधक को उसी की शरण लेनी चाहिए।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18691,18 +18691,18 @@ window.KABIR_DATA = {
       "पल में प्रलय होएगी, बहुरि करेगा कब ॥"
     ],
     "hindi_gloss": [
-      "काल (काल/मृत्यु) करे (करता है) सो (वह/वही) आज (आज (सधुक्कड़ी भाव)) कर (करके) , आज (आज (सधुक्कड़ी भाव)) करे (करता है) सो (वह/वही) अब (अब/इस समय) ।",
-      "पल (क्षण) में (में/भीतर) प्रलय (प्रलय का आध्यात्मिक भाव) होएगी (होएगी का आध्यात्मिक भाव) , बहुरि (पुनः/फिर) करेगा (करेगा का आध्यात्मिक भाव) कब (कब (सधुक्कड़ी भाव)) ॥"
+      "काल (कल) करे (करना चाहते हो) सो (उसे) आज (इसी दिन) कर (कर लो), आज (इस दिन) करे (करोगे) सो (उसे) अब (अभी) ।",
+      "पल (एक क्षण) में (के भीतर) प्रलय (विनाश/मृत्यु) होएगी (हो जाएगी), बहुरि (फिर) करेगा (करोगे) कब (किस समय) ॥"
     ],
     "english_gloss": [
-      "kaal (death/time) kare (makes) so (that/the same) aaj (aaj (spiritual sense)) kar (doing) , aaj (aaj (spiritual sense)) kare (makes) so (that/the same) ab (now) .",
-      "pal (moment) men (in/within) pralay (pralay) hoegee (hoegee) , bahuri (again/once more) karega (karega) kab (kab (spiritual sense)) ."
+      "kaal (tomorrow) kare (you plan to do) so (that) aaj (this very day) kar (do it), aaj (today) kare (you would do) so (that) ab (do it now) .",
+      "pal (in a moment) mein (within) pralay (dissolution/death) ho-egee (will occur), bahuri (then) karega (will you act) kab (when) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो कल करना है उसे आज करो, जो आज करना है उसे अभी करो;\nएक क्षण में प्रलय हो जाएगी, फिर तुम कब करोगे?",
+    "english_translation": "Do today what you intend to do tomorrow; do now what you would do today;\nin a single moment death may strike—then when will you act?",
+    "translation_hindi": "जो कल करना है उसे आज करो, जो आज करना है उसे अभी करो;\nएक क्षण में प्रलय हो जाएगी, फिर तुम कब करोगे?",
+    "translation_english": "Do today what you intend to do tomorrow; do now what you would do today;\nin a single moment death may strike—then when will you act?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **समय की क्षणभंगुरता**: जीवन एक श्वास पर टिका है; आज का कर्तव्य कल पर छोड़ना मूर्खता है।\n2. **सद्कर्म में तत्परता**: प्रभु-स्मरण और हितकारी कर्म तुरंत करने चाहिए, क्योंकि अवसर लौटकर नहीं आता।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18727,18 +18727,18 @@ window.KABIR_DATA = {
       "साधु वचन जल रूप है, बरसे अमृत धार ॥"
     ],
     "hindi_gloss": [
-      "कुटिल (कुटिल (सधुक्कड़ी भाव)) वचन (वचन (सधुक्कड़ी भाव)) सबसे (सबसे का आध्यात्मिक भाव) बुरा (बुरा का आध्यात्मिक भाव) , जारि (जारि (सधुक्कड़ी भाव)) करे (करता है) तन (शरीर के) छार (छार का आध्यात्मिक भाव) ।",
-      "साधु (सच्चा संत, पवित्र आत्मा) वचन (वचन (सधुक्कड़ी भाव)) जल (पानी) रूप (स्वरूप) है (है कि) , बरसे (बरसे (सधुक्कड़ी भाव)) अमृत (अमरत्व का अमृत) धार (धार (सधुक्कड़ी भाव)) ॥"
+      "कुटिल (कपटपूर्ण/कठोर) वचन (कथन) सबसे (सर्वाधिक) बुरा (अनिष्टकारी), जारि (जलाकर) करे (कर देता है) तन (शरीर) छार (भस्म/राख) ।",
+      "साधु (संतों का) वचन (कथन) जल (शीतल जल) रूप (के समान) है (होता है), बरसे (बरसाता है) अमृत (अमृत की) धार (धारा) ॥"
     ],
     "english_gloss": [
-      "kutil (kutil (spiritual sense)) vachan (vachan (spiritual sense)) sabase (sabase) bura (bura) , jaari (jaari (spiritual sense)) kare (makes) tan (body) chhaar (chhaar) .",
-      "saadhu (true saint, virtuous seeker) vachan (vachan (spiritual sense)) jal (water) roop (form) hai (is) , barase (barase (spiritual sense)) amrit (nectar of immortality) dhaar (dhaar (spiritual sense)) ."
+      "kutil (crooked/harsh) vachan (speech) sabase (of all) bura (is the worst), jaari (burning) kare (reduces) tan (the body) chhaar (to ashes) .",
+      "saadhu (the saints') vachan (speech) jal (like cooling water) roop (in nature) hai (is), barase (it rains down) amrit (nectar's) dhaar (stream) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "कुटिल वचन सबसे बुरा है, वह शरीर को जलाकर भस्म कर देता है;\nसंतों का वचन जल के समान है, जो अमृत की धारा बरसाता है।",
+    "english_translation": "Crooked speech is the worst of all; it burns the body to ashes.\nThe speech of saints is like water, raining down streams of nectar.",
+    "translation_hindi": "कुटिल वचन सबसे बुरा है, वह शरीर को जलाकर भस्म कर देता है;\nसंतों का वचन जल के समान है, जो अमृत की धारा बरसाता है।",
+    "translation_english": "Crooked speech is the worst of all; it burns the body to ashes.\nThe speech of saints is like water, raining down streams of nectar.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **वाणी की दो धाराएँ**: कटु वचन भीतर तक जलाते हैं और संबंधों को भस्म कर देते हैं।\n2. **अमृतमय वाणी**: संतों के शीतल वचन सुनने वाले के मन को सींचते हैं और आत्मा को जीवन देते हैं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18763,18 +18763,18 @@ window.KABIR_DATA = {
       "साँस-सांस सुमरिन करो और यत्न कुछ नांहि ॥"
     ],
     "hindi_gloss": [
-      "क्या (क्या/किस प्रकार) भरोसा (भरोसा (सधुक्कड़ी भाव)) देह (दो) का (का/संबंध-सूचक) , बिनस (बिनस का आध्यात्मिक भाव) जात (जाती नहीं/दूर नहीं होती) छिन (छिन का आध्यात्मिक भाव) मांहि (में/हृदय के भीतर) ।",
-      "साँस (साँस का आध्यात्मिक भाव) - सांस (सांस का आध्यात्मिक भाव) सुमरिन (सुमरिन का आध्यात्मिक भाव) करो (करो/कीजिए) और (और/अन्य) यत्न (यत्न का आध्यात्मिक भाव) कुछ (कुछ भी/तनिक) नांहि (नाम (को/में)) ॥"
+      "क्या (कैसा) भरोसा (विश्वास) देह (शरीर) का (संबंध-सूचक), बिनस (नष्ट हो) जात (जाता) छिन (क्षण) मांहि (मात्र में) ।",
+      "साँस-सांस (प्रत्येक श्वास पर) सुमरिन (नाम-स्मरण) करो (किया करो) और (अन्य) यत्न (प्रयास) कुछ (कुछ भी) नांहि (नहीं) ॥"
     ],
     "english_gloss": [
-      "kya (what) bharosa (bharosa (spiritual sense)) deh (give) ka (of) , binas (binas) jaat (departs/is erased) chhin (chhin) maanhi (within the heart) .",
-      "saans (saans) - saans (saans) sumarin (sumarin) karo (do ye) aur (and/other) yatn (yatn) kuchh (anything/something) naanhi (holy name (unto/in)) ."
+      "kya (what) bharosa (reliance) deh (on the body) ka (can be placed), binas (it perishes) jaat (going) chhin (in a moment) maanhi (mere) .",
+      "saans-saans (with every breath) sumarin (remember the Name) karo (keep doing) aur (and any other) yatn (effort) kuchh (at all) naanhi (is not needed) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "इस शरीर का क्या भरोसा, जो क्षण भर में नष्ट हो जाता है?\nप्रत्येक श्वास पर नाम-स्मरण करो, अन्य किसी यत्न की आवश्यकता नहीं।",
+    "english_translation": "What reliance can be placed on the body, which perishes in a moment?\nRemember the Name with every breath; no other effort is needed.",
+    "translation_hindi": "इस शरीर का क्या भरोसा, जो क्षण भर में नष्ट हो जाता है?\nप्रत्येक श्वास पर नाम-स्मरण करो, अन्य किसी यत्न की आवश्यकता नहीं।",
+    "translation_english": "What reliance can be placed on the body, which perishes in a moment?\nRemember the Name with every breath; no other effort is needed.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **देह की अनित्यता**: शरीर क्षणभंगुर है, अतः उस पर ही जीवन का आधार बाँधना भ्रम है।\n2. **श्वास-श्वास स्मरण**: प्रत्येक श्वास को प्रभु-स्मरण से जोड़ना ही सबसे सरल और पूर्ण साधना है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18799,18 +18799,18 @@ window.KABIR_DATA = {
       "हारि चले सो साधु है, लागि चले सो नींच ॥"
     ],
     "hindi_gloss": [
-      "गारी (गारी का आध्यात्मिक भाव) ही (केवल/मात्र) सों (से) ऊपजे (ऊपजे का आध्यात्मिक भाव) , कलह (आने वाला कल/शांति) कष्ट (कष्ट का आध्यात्मिक भाव) और (और/अन्य) मींच (मींच का आध्यात्मिक भाव) ।",
-      "हारि (पराजय/माला (में/करके)) चले (चले/प्रस्थान करे) सो (वह/वही) साधु (सच्चा संत, पवित्र आत्मा) है (है कि) , लागि (प्रेम-संबंध/लगन) चले (चले/प्रस्थान करे) सो (वह/वही) नींच (नींच का आध्यात्मिक भाव) ॥"
+      "गारी (गाली) ही (केवल) सों (से) ऊपजे (उत्पन्न होता है), कलह (झगड़ा) कष्ट (दुःख) और (तथा) मींच (तनाव/कड़वाहट) ।",
+      "हारि (हार मानकर) चले (हट जाए) सो (वही) साधु (संत) है (होता है), लागि (झगड़े में लगा) चले (चला आए) सो (वही) नींच (नीच) ॥"
     ],
     "english_gloss": [
-      "gaaree (gaaree) hee (alone/only) son (from/with) oopaje (oopaje) , kalah (tomorrow/rest) kasht (kasht) aur (and/other) meench (meench) .",
-      "haari (defeat/garland (in/having done)) chale (departs/walks) so (that/the same) saadhu (true saint, virtuous seeker) hai (is) , laagi (spark of love/attachment) chale (departs/walks) so (that/the same) neench (neench) ."
+      "gaaree (abuse) hee (alone) son (from) oopaje (arises), kalah (quarrel) kasht (suffering) aur (and) meench (bitter tension) .",
+      "haari (admitting defeat) chale (walks away) so (that person) saadhu (is a saint) hai (is), laagi (entangled) chale (keeps fighting) so (that person) neench (is base) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "गाली से ही झगड़ा, कष्ट और तनाव उत्पन्न होता है;\nजो हार मानकर हट जाए वही साधु है, और जो झगड़े में पड़ा रहे वही नीच है।",
+    "english_translation": "Abuse alone breeds quarrels, suffering and bitter tension;\nwhoever walks away from the fight is a saint; whoever stays entangled is base.",
+    "translation_hindi": "गाली से ही झगड़ा, कष्ट और तनाव उत्पन्न होता है;\nजो हार मानकर हट जाए वही साधु है, और जो झगड़े में पड़ा रहे वही नीच है।",
+    "translation_english": "Abuse alone breeds quarrels, suffering and bitter tension;\nwhoever walks away from the fight is a saint; whoever stays entangled is base.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **क्रोध की शृंखला**: अपशब्द झगड़े को जन्म देते हैं और उसे बढ़ाते हुए हानि तक ले जाते हैं।\n2. **सहिष्णुता की विजय**: साधु अहंकार को हराकर विवाद से हट जाता है; अड़ियल प्रतिकार ही नीचता का चिह्न है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18835,18 +18835,18 @@ window.KABIR_DATA = {
       "बलिहारी गुरु आपनो, गोविंद दियो बताय ॥"
     ],
     "hindi_gloss": [
-      "गुरु (सद्गुरु/गुरुदेव) गोविन्द (गोविन्द का आध्यात्मिक भाव) दोनों (दोनों का आध्यात्मिक भाव) खड़े (खड़े का आध्यात्मिक भाव) , काके (काके का आध्यात्मिक भाव) लागूं (लागूं का आध्यात्मिक भाव) पाँय (पाँय का आध्यात्मिक भाव) ।",
-      "बलिहारी (बलिहारी का आध्यात्मिक भाव) गुरु (सद्गुरु/गुरुदेव) आपनो (स्वयं/परमात्मा (लोग/समूह)) , गोविंद (गोविंद का आध्यात्मिक भाव) दियो (दो) बताय (बताय का आध्यात्मिक भाव) ॥"
+      "गुरु (सद्गुरु) गोविन्द (गोविंद) दोनों (दोनों जन) खड़े (खड़े हैं), काके (किसके) लागूं (चरण छूऊँ) पाँय (चरणों को) ।",
+      "बलिहारी (सर्वस्व न्योछावर) गुरु (गुरु पर) आपनो (अपने), गोविंद (गोविंद को) दियो (दिया) बताय (बताकर) ॥"
     ],
     "english_gloss": [
-      "guru (True Spiritual Master) govind (govind) donon (donon) khadae (khadae) , kaake (kaake) laagoon (laagoon) paany (paany) .",
-      "balihaaree (balihaaree) guru (True Spiritual Master) aapano (Himself/oneself (folk/plural)) , govind (govind) diyo (give) bataay (bataay) ."
+      "guru (the Guru) govind (the Lord) donon (both) khade (stand before me), kaake (whose) laagoon (should I touch) paanv (feet) .",
+      "balihaaree (I am wholly sacrificed) guru (to my Guru) aapano (my own), govind (the Lord) diyo (revealed) bataay (showing him to me) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "गुरु और गोविंद दोनों सामने खड़े हैं, मैं किसके चरण छूऊँ?\nमैं अपने गुरु पर सर्वस्व न्योछावर हूँ, जिसने गोविंद को बताकर दिखा दिया।",
+    "english_translation": "Guru and Govind both stand before me—whose feet should I touch first?\nI am wholly sacrificed to my Guru, who revealed Govind to me.",
+    "translation_hindi": "गुरु और गोविंद दोनों सामने खड़े हैं, मैं किसके चरण छूऊँ?\nमैं अपने गुरु पर सर्वस्व न्योछावर हूँ, जिसने गोविंद को बताकर दिखा दिया।",
+    "translation_english": "Guru and Govind both stand before me—whose feet should I touch first?\nI am wholly sacrificed to my Guru, who revealed Govind to me.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **गुरु की प्रधानता**: गुरु वह द्वार है जिससे परमात्मा की पहचान होती है; इसीलिए गुरु-चरणों को सर्वोच्च स्थान दिया गया है।\n2. **गुरु-कृपा का फल**: गुरु के बताने पर ही भीतर बसे गोविंद का बोध होता है; यही कृतज्ञता का परम भाव है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18871,18 +18871,18 @@ window.KABIR_DATA = {
       "अघट प्रेम पिंजरे बसे, प्रेम कहावे सोय ॥"
     ],
     "hindi_gloss": [
-      "छिन (छिन का आध्यात्मिक भाव) ही (केवल/मात्र) चढ़े (चढ़े का आध्यात्मिक भाव) छिन (छिन का आध्यात्मिक भाव) उतरे (उतरे का आध्यात्मिक भाव) , सो (वह/वही) तो (तो फिर) प्रेम (परम प्रेम/इश्क) न (नहीं) होय (होता है, संभव होता है) ।",
-      "अघट (अघट का आध्यात्मिक भाव) प्रेम (परम प्रेम/इश्क) पिंजरे (पिंजरे का आध्यात्मिक भाव) बसे (बस (सधुक्कड़ी भाव)) , प्रेम (परम प्रेम/इश्क) कहावे (कहावे का आध्यात्मिक भाव) सोय (वही/सो गया) ॥"
+      "छिन (एक क्षण में) ही (मात्र) चढ़े (चढ़ जाए) छिन (क्षण भर में) उतरे (उतर जाए), सो (वह) तो (निश्चय ही) प्रेम (सच्चा अनुराग) न (नहीं) होय (है) ।",
+      "अघट (जो कभी घटे नहीं/अटूट) प्रेम (अनुराग) पिंजरे (हृदय-पिंजरे में) बसे (निवास करे), प्रेम (वह भाव) कहावे (कहलाता है) सोय (वही) ॥"
     ],
     "english_gloss": [
-      "chhin (chhin) hee (alone/only) chadhae (chadhae) chhin (chhin) utare (utare) , so (that/the same) to (then indeed) prem (Divine Love) n (not) hoy (comes to pass, happens naturally) .",
-      "aghat (aghat) prem (Divine Love) pinjare (pinjare) base (bas (spiritual sense)) , prem (Divine Love) kahaave (kahaave) soy (that same/slept) ."
+      "chhin (in a moment) hee (merely) chadhe (rises) chhin (in a moment) utare (falls away), so (such feeling) to (surely) prem (true love) na (is not) hoy (love) .",
+      "aghat (undiminishing) prem (love) pinjare (in the cage of the heart) base (dwells), prem (that love) kahaave (is called) soy (that alone) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो प्रेम क्षण भर में चढ़ता-उतरता है, वह प्रेम नहीं;\nजो अटूट प्रेम हृदय-पिंजरे में बस जाए, वही प्रेम कहलाता है।",
+    "english_translation": "Love that rises one moment and falls the next is not love at all;\nundiminishing love that dwells in the heart's cage alone is worthy of the name.",
+    "translation_hindi": "जो प्रेम क्षण भर में चढ़ता-उतरता है, वह प्रेम नहीं;\nजो अटूट प्रेम हृदय-पिंजरे में बस जाए, वही प्रेम कहलाता है।",
+    "translation_english": "Love that rises one moment and falls the next is not love at all;\nundiminishing love that dwells in the heart's cage alone is worthy of the name.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **क्षणिक भाव बनाम प्रेम**: स्वार्थ के अनुसार बदलने वाला आकर्षण प्रेम नहीं, केवल मन का उतार-चढ़ाव है।\n2. **अटूट निवास**: सच्चा प्रेम हृदय में स्थिर होकर बसता है और किसी परिस्थिति में घटता नहीं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18907,18 +18907,18 @@ window.KABIR_DATA = {
       "हंस रूप कोई साधु है, सत का छाननहार ॥"
     ],
     "hindi_gloss": [
-      "छीर (छीर का आध्यात्मिक भाव) रूप (स्वरूप) सतनाम (सतनाम का आध्यात्मिक भाव) है (है कि) , नीर (जल, पानी) रूप (स्वरूप) व्यवहार (व्यवहार का आध्यात्मिक भाव) ।",
-      "हंस (हंस का आध्यात्मिक भाव) रूप (स्वरूप) कोई (कोई भी जन) साधु (सच्चा संत, पवित्र आत्मा) है (है कि) , सत (सत्य/सदाचार) का (का/संबंध-सूचक) छाननहार (छाननहार का आध्यात्मिक भाव) ॥"
+      "छीर (दूध) रूप (के समान) सतनाम (सत्यनाम/परमात्मा का नाम) है (होता है), नीर (जल) रूप (के समान) व्यवहार (संसारी व्यवहार) ।",
+      "हंस (राजहंस) रूप (समान) कोई (कोई विरला) साधु (संत) है (होता है), सत (सत्य) का (संबंध-सूचक) छाननहार (छानने/परखने वाला) ॥"
     ],
     "english_gloss": [
-      "chheer (chheer) roop (form) satanaam (satanaam) hai (is) , neer (water, flowing stream) roop (form) vyavahaar (vyavahaar) .",
-      "hans (hans) roop (form) koee (anyone) saadhu (true saint, virtuous seeker) hai (is) , sat (Truth/righteousness) ka (of) chhaananahaar (chhaananahaar) ."
+      "chheer (milk) roop (like) satanaam (the True Name) hai (is), neer (water) roop (like) vyavahaar (worldly conduct) .",
+      "hans (the swan) roop (like) koi (some rare) saadhu (saint) hai (is), sat (of truth) ka (of) chhaananahaar (the discerner who separates it) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "सत्यनाम दूध के समान है और संसारी व्यवहार जल के समान;\nराजहंस के समान कोई विरला संत ही सत्य को छानकर पहचानने वाला होता है।",
+    "english_translation": "The True Name is like milk, while worldly conduct is like water;\na rare saint, like the royal swan, knows how to separate truth from the rest.",
+    "translation_hindi": "सत्यनाम दूध के समान है और संसारी व्यवहार जल के समान;\nराजहंस के समान कोई विरला संत ही सत्य को छानकर पहचानने वाला होता है।",
+    "translation_english": "The True Name is like milk, while worldly conduct is like water;\na rare saint, like the royal swan, knows how to separate truth from the rest.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **नीर-क्षीर विवेक**: संसार में सत्य और असत्य मिले हुए हैं, जैसे जल में दूध; उन्हें अलग करने की बुद्धि चाहिए।\n2. **संत का कार्य**: सच्चा संत राजहंस की तरह केवल सार-तत्व ग्रहण करता है और व्यर्थ को छोड़ देता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18943,18 +18943,18 @@ window.KABIR_DATA = {
       "यह आपा जो डाल दे, दया करे सब कोय ॥"
     ],
     "hindi_gloss": [
-      "जग (संसार) में (में/भीतर) बैरी (बैरी का आध्यात्मिक भाव) कोई (कोई भी जन) नहीं (कदापि नहीं/नकार) , जो (जिससे) मन (मन/चित्त) शीतल (शांत, तृप्त) होय (होता है, संभव होता है) ।",
-      "यह (यह संसार/यह देह) आपा (अहंकार, स्व-भाव) जो (जिससे) डाल (डाल (सधुक्कड़ी भाव)) दे (के/पास) , दया (करुणा/दया) करे (करता है) सब (सब/समस्त) कोय (कोई भी) ॥"
+      "जग (संसार) में (भीतर) बैरी (शत्रु) कोई (कोई व्यक्ति) नहीं (नहीं है), जो (यदि) मन (चित्त) शीतल (शांत) होय (हो) ।",
+      "यह (इस) आपा (अहंकार) जो (यदि) डाल (त्याग) दे (दे दे), दया (करुणा) करे (करता है) सब (समस्त) कोय (प्राणी) ॥"
     ],
     "english_gloss": [
-      "jag (world's) men (in/within) bairee (bairee) koee (anyone) naheen (not/never) , jo (that) man (mind/inner consciousness) sheetal (cool, soothing and peaceful) hoy (comes to pass, happens naturally) .",
-      "yah (this realm/this body) aapa (egotism, individual vanity) jo (that) daal (daal (spiritual sense)) de (of/unto) , daya (mercy/compassion) kare (makes) sab (all) koy (anyone) ."
+      "jag (the world) mein (within) bairee (an enemy) koi (anyone) nahin (there is none), jo (if) man (the mind) sheetal (cool and calm) hoy (becomes) .",
+      "yah (this) aapa (ego) jo (if one) daal (casts away) de (renounces), dayaa (compassion) kare (shows) sab (toward every) koy (being) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "संसार में कोई शत्रु नहीं, यदि मन शीतल हो;\nजो अहंकार का त्याग कर दे, वह सब पर दया करता है।",
+    "english_translation": "No one is your enemy in this world if your mind remains cool and calm;\nwhoever casts away ego shows compassion toward every living being.",
+    "translation_hindi": "संसार में कोई शत्रु नहीं, यदि मन शीतल हो;\nजो अहंकार का त्याग कर दे, वह सब पर दया करता है।",
+    "translation_english": "No one is your enemy in this world if your mind remains cool and calm;\nwhoever casts away ego shows compassion toward every living being.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मन की शीतलता**: शत्रुता बाहर नहीं, उत्तेजित मन के भीतर जन्म लेती है; शांत चित्त में वैर स्वयं मिट जाता है।\n2. **अहंकार का त्याग**: 'आपा' हटने पर दूसरों में भी अपना प्रतिबिंब दिखता है और करुणा स्वाभाविक हो जाती है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -18979,18 +18979,18 @@ window.KABIR_DATA = {
       "प्रेम गली अति साँकरी, ता में दो न समाय ॥"
     ],
     "hindi_gloss": [
-      "जब (जिस समय/जब) मैं (मैं/यह दास) था (था का आध्यात्मिक भाव) तब (उस समय/तब) गुरु (सद्गुरु/गुरुदेव) नहीं (कदापि नहीं/नकार) , अब (अब/इस समय) गुरु (सद्गुरु/गुरुदेव) हैं (है) मैं (मैं/यह दास) नाय (नाय का आध्यात्मिक भाव) ।",
-      "प्रेम (परम प्रेम/इश्क) गली (प्रेम-गली/मार्ग) अति (अत्यंत/बहुत) साँकरी (साँकरी का आध्यात्मिक भाव) , ता (उस पर/उसका) में (में/भीतर) दो (दो का आध्यात्मिक भाव) न (नहीं) समाय (समाय का आध्यात्मिक भाव) ॥"
+      "जब (जिस समय) मैं (अहंकार) था (विद्यमान था) तब (उस समय) गुरु (सद्गुरु) नहीं (नहीं थे), अब (इस समय) गुरु (सद्गुरु) हैं (विद्यमान हैं) मैं (स्वयं) नाय (नहीं हूँ) ।",
+      "प्रेम (अनुराग) गली (पगडंडी) अति (बहुत) साँकरी (संकरी/तंग), ता (उसमें) में (भीतर) दो (दो जन) न (नहीं) समाय (समा सकते) ॥"
     ],
     "english_gloss": [
-      "jab (at the time when) main (I/this humble servant) tha (tha) tab (at that time/then) guru (True Spiritual Master) naheen (not/never) , ab (now) guru (True Spiritual Master) hain (have) main (I/this humble servant) naay (naay) .",
-      "prem (Divine Love) galee (lane of love/alley) ati (exceedingly/greatly) saankaree (saankaree) , ta (upon that/his) men (in/within) do (do) n (not) samaay (samaay) ."
+      "jab (when) main (the ego 'I') tha (existed) tab (then) guru (the Guru) nahin (was not), ab (now) guru (the Guru) hain (is present) main (I myself) naay (am not) .",
+      "prem (love's) galee (lane) ati (is very) saankaree (narrow), taa (within it) mein (inside) do (two) na (cannot) samaay (fit together) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जब अहंकार था तब गुरु नहीं थे; अब गुरु हैं और मैं नहीं हूँ;\nप्रेम की गली अत्यंत तंग है, उसमें दो नहीं समा सकते।",
+    "english_translation": "When 'I' existed, the Guru was not; now the Guru is, and I am no more.\nThe lane of love is exceedingly narrow—two cannot fit within it.",
+    "translation_hindi": "जब अहंकार था तब गुरु नहीं थे; अब गुरु हैं और मैं नहीं हूँ;\nप्रेम की गली अत्यंत तंग है, उसमें दो नहीं समा सकते।",
+    "translation_english": "When 'I' existed, the Guru was not; now the Guru is, and I am no more.\nThe lane of love is exceedingly narrow—two cannot fit within it.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **अहंकार और गुरु-कृपा**: जहाँ 'मैं' रहता है वहाँ गुरु का प्रकाश नहीं समाता; अहंकार मिटने पर ही गुरु का सान्निध्य मिलता है।\n2. **प्रेम की संकरी गली**: प्रेम में दो अहं नहीं रह सकते; या तो भक्त रहे या भगवान, दोनों साथ नहीं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19015,18 +19015,18 @@ window.KABIR_DATA = {
       "नाता तोड़े हरि भजे, भगत कहावे सोय ॥"
     ],
     "hindi_gloss": [
-      "जब (जिस समय/जब) लग (लगकर/संलग्न होकर) नाता (नाता का आध्यात्मिक भाव) जगत (संसार) का (का/संबंध-सूचक) , तब (उस समय/तब) लग (लगकर/संलग्न होकर) भक्ति (भक्ति (सधुक्कड़ी भाव)) न (नहीं) होय (होता है, संभव होता है) ।",
-      "नाता (नाता का आध्यात्मिक भाव) तोड़े (तोड़े का आध्यात्मिक भाव) हरि (दुख-हर्ता परमात्मा) भजे (भजे का आध्यात्मिक भाव) , भगत (भक्त/सेवक) कहावे (कहावे का आध्यात्मिक भाव) सोय (वही/सो गया) ॥"
+      "जब (जिस समय) लग (पर्यंत) नाता (संसार से आसक्ति) जगत (संसार) का (से), तब (उस समय) लग (पर्यंत) भक्ति (उपासना) न (नहीं) होय (हो सकती) ।",
+      "नाता (मोह-संबंध) तोड़े (तोड़कर) हरि (भगवान) भजे (भजन करे), भगत (भक्त) कहावे (कहलाता है) सोय (वही) ॥"
     ],
     "english_gloss": [
-      "jab (at the time when) lag (attaching/cleaving unto) naata (naata) jagat (of the world) ka (of) , tab (at that time/then) lag (attaching/cleaving unto) bhakti (bhakti (spiritual sense)) n (not) hoy (comes to pass, happens naturally) .",
-      "naata (naata) todae (todae) hari (The Lord who dispels grief (Hari)) bhaje (bhaje) , bhagat (devotee) kahaave (kahaave) soy (that same/slept) ."
+      "jab (as long as) lag (until) naata (attachment) jagat (to the world) ka (of), tab (so long) lag (until) bhakt (devotion) na (does not) hoy (arise) .",
+      "naata (the bond) tode (breaking) hari (the Lord) bhaje (one worships), bhagat (a devotee) kahaave (is called) soy (that one alone) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जब तक संसार से नाता है, तब तक भक्ति नहीं होती;\nजो नाता तोड़कर हरि को भजता है, वही भक्त कहलाता है।",
+    "english_translation": "As long as attachment to the world remains, devotion cannot arise;\nwhoever breaks that bond and worships Hari alone is called a devotee.",
+    "translation_hindi": "जब तक संसार से नाता है, तब तक भक्ति नहीं होती;\nजो नाता तोड़कर हरि को भजता है, वही भक्त कहलाता है।",
+    "translation_english": "As long as attachment to the world remains, devotion cannot arise;\nwhoever breaks that bond and worships Hari alone is called a devotee.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **आसक्ति और भक्ति का विरोध**: मन जब तक संसार की वस्तुओं में बँधा है, वह प्रभु की ओर मुड़ नहीं सकता।\n2. **वैराग्य का अर्थ**: नाता तोड़ने का अर्थ संसार को त्यागना नहीं, भीतर की मोह-ग्रंथि छोड़कर हरि-भक्ति अपनाना है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19051,18 +19051,18 @@ window.KABIR_DATA = {
       "कह कबीर वह क्यों मिले, निष्कामी तज देव ॥"
     ],
     "hindi_gloss": [
-      "जब (जिस समय/जब) लगि (लगकर/तक) भगति (प्रेम-भक्ति) सकाम (सकाम का आध्यात्मिक भाव) है (है कि) , तब (उस समय/तब) लग (लगकर/संलग्न होकर) निष्फल (निष्फल का आध्यात्मिक भाव) सेव (सेवा/समर्पण) ।",
-      "कह (कहकर) कबीर (संत कबीर जी) वह (वह का आध्यात्मिक भाव) क्यों (क्यों (सधुक्कड़ी भाव)) मिले (मुझे प्राप्त हो) , निष्कामी (निष्कामी का आध्यात्मिक भाव) तज (तज का आध्यात्मिक भाव) देव (प्रभु/परमेश्वर) ॥"
+      "जब (जिस समय) लगि (तक) भगति (उपासना) सकाम (कामना सहित) है (रहती है), तब (उस समय) लग (तक) निष्फल (व्यर्थ) सेव (साधना) ।",
+      "कह (कहते हैं) कबीर (संत कबीर) वह (वह निष्काम देव) क्यों (कैसे) मिले (प्राप्त होंगे), निष्कामी (निष्काम/कामनारहित) तज (कामना त्यागकर) देव (भगवान को) ॥"
     ],
     "english_gloss": [
-      "jab (at the time when) lagi (attached to/until) bhagati (loving devotion) sakaam (sakaam) hai (is) , tab (at that time/then) lag (attaching/cleaving unto) nishphal (nishphal) sev (humble service/devotion) .",
-      "kah (saying) kabeer (Sant Kabir) vah (vah) kyon (kyon (spiritual sense)) mile (to obtain) , nishkaamee (nishkaamee) taj (taj) dev (Divine Lord) ."
+      "jab (as long as) lagi (until) bhagati (devotion) sakaam (is driven by desire) hai (remains), tab (so long) lag (until) nishphal (fruitless) sev (is all service) .",
+      "kah (says) kabeer (Saint Kabir) vah (that desireless Lord) kyon (how) mile (can be found), nishkaamee (the desireless One) taj (renounce desire) dev (and turn to God) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जब तक भक्ति कामना के साथ है, तब तक सेवा निष्फल है;\nकबीर कहते हैं—वह निष्काम देव कैसे मिलें? अतः कामना त्यागकर भगवान को भजो।",
+    "english_translation": "As long as devotion is driven by desire, all service is fruitless;\nKabir asks: how can the Desireless Lord be found? Renounce desire and turn to God.",
+    "translation_hindi": "जब तक भक्ति कामना के साथ है, तब तक सेवा निष्फल है;\nकबीर कहते हैं—वह निष्काम देव कैसे मिलें? अतः कामना त्यागकर भगवान को भजो।",
+    "translation_english": "As long as devotion is driven by desire, all service is fruitless;\nKabir asks: how can the Desireless Lord be found? Renounce desire and turn to God.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सकाम भक्ति की सीमा**: फल की कामना से की गई सेवा व्यापार बन जाती है और आत्मा को मुक्त नहीं करती।\n2. **निष्काम समर्पण**: निष्काम परमात्मा केवल निःस्वार्थ प्रेम से ही मिलते हैं; इसलिए साधक को कामना का त्याग करना चाहिए।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19087,18 +19087,18 @@ window.KABIR_DATA = {
       "मानो चिंगारी आग की, परी पुरानी घास ॥"
     ],
     "hindi_gloss": [
-      "जब (जिस समय/जब) ही (केवल/मात्र) नाम (परम पावन नाम) हिरदे (हृदय में) धरा (धरा का आध्यात्मिक भाव) , भया (हुआ/हो गया) पाप (पाप/अधर्माचरण) का (का/संबंध-सूचक) नाश (नाश का आध्यात्मिक भाव) ।",
-      "मानो (मानो/जैसे कि) चिंगारी (चिंगारी का आध्यात्मिक भाव) आग (आग का आध्यात्मिक भाव) की (की/संबंध-सूचक) , परी (पड़ी हुई) पुरानी (अमर नगर/धाम (लोग/समूह)) घास (तृण/घास) ॥"
+      "जब (जिस क्षण) ही (मात्र) नाम (प्रभु-नाम) हिरदे (हृदय में) धरा (रखा गया), भया (हुआ) पाप (पापों) का (संबंध-सूचक) नाश (विनाश) ।",
+      "मानो (जैसे) चिंगारी (एक चिनगारी) आग (अग्नि) की (संबंध-सूचक), परी (गिरी) पुरानी (सूखी) घास (घास पर) ॥"
     ],
     "english_gloss": [
-      "jab (at the time when) hee (alone/only) naam (Divine Name) hirade (in the heart) dhara (dhara) , bhaya (became) paap (sin/transgression) ka (of) naash (naash) .",
-      "maano (as if/suppose) chingaaree (chingaaree) aag (aag) kee (of) , paree (fallen/lying) puraanee (eternal city/realm (folk/plural)) ghaas (grass/straw) ."
+      "jab (the moment) hee (itself) naam (the Divine Name) hirade (in the heart) dhara (is placed), bhaya (becomes) paap (of sin) ka (of) naash (the destruction) .",
+      "maano (just as) chingaaree (a spark) aag (of fire) kee (of), paree (falls) puraanee (on dry old) ghaas (grass) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जैसे ही नाम हृदय में धारण किया, पापों का नाश हो गया;\nजैसे आग की एक चिंगारी पुरानी घास पर पड़ते ही उसे जला देती है।",
+    "english_translation": "The moment the Name is enshrined in the heart, sin is destroyed;\nlike a single spark of fire falling upon old dry grass.",
+    "translation_hindi": "जैसे ही नाम हृदय में धारण किया, पापों का नाश हो गया;\nजैसे आग की एक चिंगारी पुरानी घास पर पड़ते ही उसे जला देती है।",
+    "translation_english": "The moment the Name is enshrined in the heart, sin is destroyed;\nlike a single spark of fire falling upon old dry grass.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **नाम की शक्ति**: प्रभु-नाम स्मरण पापों को जड़ से भस्म करने वाली आग है।\n2. **चिंगारी का दृष्टांत**: जैसे सूखी घास में छोटी-सी चिंगारी तुरंत फैल जाती है, वैसे ही सच्चे हृदय से लिया नाम कर्म-बंधन जलाता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19123,18 +19123,18 @@ window.KABIR_DATA = {
       "मानो चिनगी अग्नि की, परि पुरानी घास ॥"
     ],
     "hindi_gloss": [
-      "जब (जिस समय/जब) ही (केवल/मात्र) नाम (परम पावन नाम) ह्रदय (ह्रदय का आध्यात्मिक भाव) धरयो (धरयो का आध्यात्मिक भाव) , भयो (हुआ/बीत गया) पाप (पाप/अधर्माचरण) का (का/संबंध-सूचक) नाश (नाश का आध्यात्मिक भाव) ।",
-      "मानो (मानो/जैसे कि) चिनगी (चिनगी का आध्यात्मिक भाव) अग्नि (अग्नि का आध्यात्मिक भाव) की (की/संबंध-सूचक) , परि (किन्तु/परन्तु (में/करके)) पुरानी (अमर नगर/धाम (लोग/समूह)) घास (तृण/घास) ॥"
+      "जब (जिस क्षण) ही (मात्र) नाम (प्रभु-नाम) ह्रदय (हृदय में) धरयो (धारण किया गया), भयो (हुआ) पाप (पापों) का (संबंध-सूचक) नाश (विनाश) ।",
+      "मानो (जैसे) चिनगी (चिंगारी) अग्नि (आग) की (संबंध-सूचक), परि (गिरी) पुरानी (सूखी) घास (घास पर) ॥"
     ],
     "english_gloss": [
-      "jab (at the time when) hee (alone/only) naam (Divine Name) hraday (hraday) dharayo (dharayo) , bhayo (happened/elapsed) paap (sin/transgression) ka (of) naash (naash) .",
-      "maano (as if/suppose) chinagee (chinagee) agni (agni) kee (of) , pari (but/upon (in/having done)) puraanee (eternal city/realm (folk/plural)) ghaas (grass/straw) ."
+      "jab (the moment) hee (itself) naam (the Divine Name) hraday (in the heart) dharayo (is enshrined), bhayo (becomes) paap (of sin) ka (of) naash (the destruction) .",
+      "maano (just as) chinagee (a spark) agni (of fire) kee (of), pari (falls) puraanee (on dry old) ghaas (grass) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जैसे ही नाम हृदय में धारण किया गया, पापों का नाश हो गया;\nजैसे अग्नि की एक चिंगारी पुरानी घास पर गिरते ही उसे भस्म कर देती है।",
+    "english_translation": "As soon as the Name is enshrined in the heart, sin is annihilated;\nlike a single spark of fire falling on old dry grass and consuming it.",
+    "translation_hindi": "जैसे ही नाम हृदय में धारण किया गया, पापों का नाश हो गया;\nजैसे अग्नि की एक चिंगारी पुरानी घास पर गिरते ही उसे भस्म कर देती है।",
+    "translation_english": "As soon as the Name is enshrined in the heart, sin is annihilated;\nlike a single spark of fire falling on old dry grass and consuming it.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **हृदय में नाम-वास**: नाम को केवल जीभ से नहीं, हृदय में बसाना चाहिए; तभी वह अंतःकरण को शुद्ध करता है।\n2. **कर्म-नाश**: पुरानी घास की तरह संचित पाप चिंगारी-रूप नाम से तुरंत भस्म हो जाते हैं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19159,18 +19159,18 @@ window.KABIR_DATA = {
       "माता प्यारा बारका, भगति प्यारा नाम ॥"
     ],
     "hindi_gloss": [
-      "जल (पानी) ज्यों (जिस प्रकार) प्यारा (प्रियतम प्रभु है) माहरी (माहरी का आध्यात्मिक भाव) , लोभी (लोभ/लालच) प्यारा (प्रियतम प्रभु है) दाम (दाम का आध्यात्मिक भाव) ।",
-      "माता (जननी/माता) प्यारा (प्रियतम प्रभु है) बारका (बारका का आध्यात्मिक भाव) , भगति (प्रेम-भक्ति) प्यारा (प्रियतम प्रभु है) नाम (परम पावन नाम) ॥"
+      "जल (पानी) ज्यों (जैसे) प्यारा (अत्यंत प्रिय) माहरी (मछली/मीन को), लोभी (लोभी को) प्यारा (प्रिय) दाम (धन) ।",
+      "माता (माँ को) प्यारा (प्रिय) बारका (बालक/संतान), भगति (उपासना) प्यारा (प्रिय) नाम (प्रभु-नाम) ॥"
     ],
     "english_gloss": [
-      "jal (water) jyon (just as) pyaara (Beloved) maaharee (maaharee) , lobhee (greed/avarice) pyaara (Beloved) daam (daam) .",
-      "maata (mother) pyaara (Beloved) baaraka (baaraka) , bhagati (loving devotion) pyaara (Beloved) naam (Divine Name) ."
+      "jal (water) jyon (just as) pyaara (is dear) maaharee (to the fish), lobhee (to the greedy) pyaara (is dear) daam (wealth) .",
+      "maata (to the mother) pyaara (is dear) baaraka (her child), bhagati (devotion) pyaara (is dear) naam (the Divine Name) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जैसे मछली को जल प्रिय है और लोभी को धन,\nवैसे माता को बालक प्रिय है और भक्त को प्रभु-नाम।",
+    "english_translation": "As water is dear to the fish and wealth to the greedy,\nso a child is dear to its mother and the Divine Name to the devotee.",
+    "translation_hindi": "जैसे मछली को जल प्रिय है और लोभी को धन,\nवैसे माता को बालक प्रिय है और भक्त को प्रभु-नाम।",
+    "translation_english": "As water is dear to the fish and wealth to the greedy,\nso a child is dear to its mother and the Divine Name to the devotee.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **स्वभाविक प्रियता**: प्रत्येक प्राणी की जीवन-रेखा किसी एक वस्तु से जुड़ी है; मछली जल के बिना और लोभी धन के बिना व्याकुल होता है।\n2. **भक्त का प्राण**: भक्त के लिए प्रभु-नाम वैसा ही अनिवार्य है; वही उसका आधार और प्राण है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19195,18 +19195,18 @@ window.KABIR_DATA = {
       "कह कबीर यह क्यों मिटें, चारों दीर्घ रोग ॥"
     ],
     "hindi_gloss": [
-      "जहाँ (जिस स्थान पर) आपा (अहंकार, स्व-भाव) तहाँ (वहाँ) आपदा (आपदा का आध्यात्मिक भाव) , जहाँ (जिस स्थान पर) संशय (संशय का आध्यात्मिक भाव) तहाँ (वहाँ) रोग (भव-रोग/व्याधि) ।",
-      "कह (कहकर) कबीर (संत कबीर जी) यह (यह संसार/यह देह) क्यों (क्यों (सधुक्कड़ी भाव)) मिटें (मिटें का आध्यात्मिक भाव) , चारों (चारों का आध्यात्मिक भाव) दीर्घ (दीर्घ का आध्यात्मिक भाव) रोग (भव-रोग/व्याधि) ॥"
+      "जहाँ (जहाँ भी) आपा (अहंभाव) तहाँ (वहीं पर) आपदा (विपत्ति), जहाँ (जिस भीतर) संशय (संदेह) तहाँ (वहीं) रोग (बीमारी) ।",
+      "कह (कहते हैं) कबीर (भक्त कबीर) यह (ये) क्यों (किस प्रकार) मिटें (समाप्त हों), चारों (चारों प्रकार के) दीर्घ (चिरस्थायी) रोग (व्याधियाँ) ॥"
     ],
     "english_gloss": [
-      "jahaan (wherever) aapa (egotism, individual vanity) tahaan (there) aapada (aapada) , jahaan (wherever) sanshay (sanshay) tahaan (there) rog (spiritual ailment/disease) .",
-      "kah (saying) kabeer (Sant Kabir) yah (this realm/this body) kyon (kyon (spiritual sense)) miten (miten) , chaaron (chaaron) deergh (deergh) rog (spiritual ailment/disease) ."
+      "jahaan (wherever) aapa (egotism) tahaan (there) aapada (calamity), jahaan (where) sanshay (doubt dwells) tahaan (there) rog (disease) .",
+      "kah (says) kabeer (devotee Kabir) yah (these) kyon (how) miten (can be removed), chaaron (all four) deergh (chronic) rog (afflictions) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जहाँ अहंकार है वहाँ विपत्ति है, जहाँ संदेह है वहाँ रोग है;\nकबीर कहते हैं—ये चारों चिरस्थायी रोग कैसे मिटें?",
+    "english_translation": "Where egotism dwells, calamity follows; where doubt dwells, disease follows.\nKabir asks: how can these four chronic afflictions ever be removed?",
+    "translation_hindi": "जहाँ अहंकार है वहाँ विपत्ति है, जहाँ संदेह है वहाँ रोग है;\nकबीर कहते हैं—ये चारों चिरस्थायी रोग कैसे मिटें?",
+    "translation_english": "Where egotism dwells, calamity follows; where doubt dwells, disease follows.\nKabir asks: how can these four chronic afflictions ever be removed?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **अहंकार और संदेह**: अहं 'मैं' को बड़ा करके दुःख लाता है; संदेह भीतर की शांति को खा जाता है।\n2. **चारों दीर्घ रोग**: कबीर संसार के चार चिरस्थायी दुःखों/विकारों की ओर संकेत करते हैं; उनका मूल एक ही है—आत्म-भूल।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19231,18 +19231,18 @@ window.KABIR_DATA = {
       "जहाँ क्रोध तहाँ पाप है, जहाँ क्षमा तहाँ आप ॥"
     ],
     "hindi_gloss": [
-      "जहाँ (जिस स्थान पर) दया (करुणा/दया) तहाँ (वहाँ) धर्म (सच्चा धर्म/सत्य) है (है कि) , जहाँ (जिस स्थान पर) लोभ (लोभ/लालच) तहाँ (वहाँ) पाप (पाप/अधर्माचरण) ।",
-      "जहाँ (जिस स्थान पर) क्रोध (क्रोध/गुस्सा) तहाँ (वहाँ) पाप (पाप/अधर्माचरण) है (है कि) , जहाँ (जिस स्थान पर) क्षमा (क्षमा का आध्यात्मिक भाव) तहाँ (वहाँ) आप (स्वयं/परमात्मा) ॥"
+      "जहाँ (जिस भाव में) दया (करुणा) तहाँ (वहीं) धर्म (पुण्य/धर्म) है (निवास करता है), जहाँ (जहाँ भी) लोभ (लालच) तहाँ (वहीं) पाप (अधर्म) ।",
+      "जहाँ (जिसके भीतर) क्रोध (कठोर रोष) तहाँ (वहीं) पाप (अधर्म) है (उपस्थित होता है), जहाँ (जहाँ भी) क्षमा (सहिष्णुता) तहाँ (वहीं) आप (परमात्मा स्वयं) ॥"
     ],
     "english_gloss": [
-      "jahaan (wherever) daya (mercy/compassion) tahaan (there) dharm (righteousness/moral duty) hai (is) , jahaan (wherever) lobh (greed/avarice) tahaan (there) paap (sin/transgression) .",
-      "jahaan (wherever) krodh (wrath/anger) tahaan (there) paap (sin/transgression) hai (is) , jahaan (wherever) kshama (kshama) tahaan (there) aap (Himself/oneself) ."
+      "jahaan (where) dayaa (compassion) tahaan (there) dharm (righteousness) hai (abides), jahaan (where) lobh (greed) tahaan (there) paap (sin) .",
+      "jahaan (wherever) krodh (anger) tahaan (there) paap (is sin) hai (present), jahaan (where) kshamaa (forgiveness) tahaan (there) aap (the Divine itself is) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जहाँ दया है वहाँ धर्म है, जहाँ लोभ है वहाँ पाप;\nजहाँ क्रोध है वहाँ पाप है, जहाँ क्षमा है वहाँ परमात्मा स्वयं हैं।",
+    "english_translation": "Where compassion is, righteousness is; where greed is, sin is.\nWhere anger is, sin is; where forgiveness is, God Himself resides.",
+    "translation_hindi": "जहाँ दया है वहाँ धर्म है, जहाँ लोभ है वहाँ पाप;\nजहाँ क्रोध है वहाँ पाप है, जहाँ क्षमा है वहाँ परमात्मा स्वयं हैं।",
+    "translation_english": "Where compassion is, righteousness is; where greed is, sin is.\nWhere anger is, sin is; where forgiveness is, God Himself resides.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **हृदय के दो मार्ग**: करुणा और क्षमा धर्म के द्वार हैं, तो लोभ और क्रोध पतन के।\n2. **ईश्वर का निवास**: जिस हृदय में क्षमा बसती है, वही मंदिर बन जाता है; कठोरता ईश्वर को दूर कर देती है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19267,18 +19267,18 @@ window.KABIR_DATA = {
       "परदा दिया भरम का, ताते सूझे नाहिं ॥"
     ],
     "hindi_gloss": [
-      "जा (जिसका/जब) कारण (कारण का आध्यात्मिक भाव) जग (संसार) ढूंढिया (ढूंढिया का आध्यात्मिक भाव) , सो (वह/वही) तो (तो फिर) घट (हृदय/शरीर) ही (केवल/मात्र) माहिं (में/भीतर) ।",
-      "परदा (परदा का आध्यात्मिक भाव) दिया (प्रदान किया) भरम (भ्रम) का (का/संबंध-सूचक) , ताते (ताते का आध्यात्मिक भाव) सूझे (समझ/दृष्टि) नाहिं (नहीं) ॥"
+      "जा (जिस) कारण (हेतु) जग (संसार) ढूंढिया (ढूँढा गया), सो (वह) तो (निश्चय ही) घट (अपने हृदय-घट) ही (केवल) माहिं (में है) ।",
+      "परदा (पर्दा/आवरण) दिया (डाला गया) भरम (भ्रम) का (संबंध-सूचक), ताते (इसी कारण) सूझे (प्रकट होता) नाहिं (नहीं) ॥"
     ],
     "english_gloss": [
-      "ja (whose/when) kaaran (kaaran) jag (world's) dhoondhiya (dhoondhiya) , so (that/the same) to (then indeed) ghat (body/inner temple) hee (alone/only) maahin (within/inside) .",
-      "parada (parada) diya (gave/bestowed) bharam (illusion/doubt) ka (of) , taate (taate) soojhe (spiritual insight) naahin (not) ."
+      "jaa (for whose) kaaran (sake) jag (the world) dhoondhiyaa (was searched), so (that One) to (surely) ghat (in this very body-heart) hee (alone) maahin (is found) .",
+      "pardaa (a veil) diyaa (has been cast) bharam (of delusion) kaa (of), taate (therefore) soojhe (is seen) naahin (not) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जिस कारण सारा संसार ढूँढा गया, वह अपने हृदय-घट में ही है;\nभ्रम का पर्दा पड़ा है, इसीलिए वह दिखाई नहीं देता।",
+    "english_translation": "For whose sake the whole world was searched, that One is within your own body-heart;\na veil of delusion hides Him, and so He is not seen.",
+    "translation_hindi": "जिस कारण सारा संसार ढूँढा गया, वह अपने हृदय-घट में ही है;\nभ्रम का पर्दा पड़ा है, इसीलिए वह दिखाई नहीं देता।",
+    "translation_english": "For whose sake the whole world was searched, that One is within your own body-heart;\na veil of delusion hides Him, and so He is not seen.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **बाहर की खोज व्यर्थ**: परमात्मा को तीर्थों और बाहरी जगहों में ढूँढना भ्रम है; वह साधक के भीतर ही विराजमान है।\n2. **भ्रम का पर्दा**: अज्ञान और मोह का आवरण हटते ही भीतर बसे ईश्वर का दर्शन होता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19303,18 +19303,18 @@ window.KABIR_DATA = {
       "सूरत डोर लागी रहे, तार टूट नाहिं जाय ॥"
     ],
     "hindi_gloss": [
-      "जागन (जागन का आध्यात्मिक भाव) में (में/भीतर) सोवन (सोवन का आध्यात्मिक भाव) करे (करता है) , साधन (साधन का आध्यात्मिक भाव) में (में/भीतर) लौ (तक/लौ) लाय (लाय का आध्यात्मिक भाव) ।",
-      "सूरत (सूरत का आध्यात्मिक भाव) डोर (डोर का आध्यात्मिक भाव) लागी (प्रेम की लगन/विरहाग्नि) रहे (रहे हैं पर) , तार (तार का आध्यात्मिक भाव) टूट (टूट का आध्यात्मिक भाव) नाहिं (नहीं) जाय (चली जाए) ॥"
+      "जागन (जागते हुए) में (भी) सोवन (सोए-से विरक्त) करे (रहे), साधन (साधना) में (के प्रति) लौ (जागरूकता की अग्नि) लाय (लगाए) ।",
+      "सूरत (चेतना/ध्यान) डोर (सूत्र से) लागी (जुड़ी) रहे (बनी रहे), तार (धागा) टूट (भंग) नाहिं (नहीं) जाय (हो) ॥"
     ],
     "english_gloss": [
-      "jaagan (jaagan) men (in/within) sovan (sovan) kare (makes) , saadhan (saadhan) men (in/within) lau (until/flame) laay (laay) .",
-      "soorat (soorat) dor (dor) laagee (flame of longing) rahe (remain) , taar (taar) toot (toot) naahin (not) jaay (may depart) ."
+      "jaagan (while awake) mein (even) sovan (remain as if asleep and detached) kare (keep yourself), saadhan (in spiritual practice) mein (toward) lau (apply the flame of awareness) laay (kindle it) .",
+      "soorat (consciousness) dor (by the thread) laagee (attached) rahe (let it remain), taar (the strand) toot (broken) naahin (never) jaay (become) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जागते हुए भी सोए-से विरक्त रहो और साधना में जागरूकता की अग्नि लगाओ;\nचेतना की डोर जुड़ी रहे, ताकि सूत्र कभी न टूटे।",
+    "english_translation": "Stay inwardly detached like one asleep even while awake, and kindle the flame of awareness in your practice;\nlet consciousness remain joined to its thread so the strand is never broken.",
+    "translation_hindi": "जागते हुए भी सोए-से विरक्त रहो और साधना में जागरूकता की अग्नि लगाओ;\nचेतना की डोर जुड़ी रहे, ताकि सूत्र कभी न टूटे।",
+    "translation_english": "Stay inwardly detached like one asleep even while awake, and kindle the flame of awareness in your practice;\nlet consciousness remain joined to its thread so the strand is never broken.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **जागरण में विरक्ति**: सच्चा साधक बाहर सक्रिय रहते हुए भी भीतर निर्लिप्त और शांत रहता है।\n2. **अखंड स्मृति-सूत्र**: ध्यान की डोर टूटने न पाए, इसके लिए निरंतर सजगता रूपी अग्नि प्रज्वलित रखनी चाहिए।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19339,18 +19339,18 @@ window.KABIR_DATA = {
       "मोल करो तलवार का, पड़ी रहन दो म्यान ॥"
     ],
     "hindi_gloss": [
-      "जाति (जन्मना जाति/वर्ण) न (नहीं) पूछो (पूछो का आध्यात्मिक भाव) साधु (सच्चा संत, पवित्र आत्मा) की (की/संबंध-सूचक) , पूछि (पूछि का आध्यात्मिक भाव) लीजिए (लीजिए का आध्यात्मिक भाव) ज्ञान (आत्म-ज्ञान/विवेक) ।",
-      "मोल (मूल्य/कीमत) करो (करो/कीजिए) तलवार (तलवार का आध्यात्मिक भाव) का (का/संबंध-सूचक) , पड़ी (पड़ी का आध्यात्मिक भाव) रहन (रहन का आध्यात्मिक भाव) दो (दो का आध्यात्मिक भाव) म्यान (म्यान का आध्यात्मिक भाव) ॥"
+      "जाति (जातिभेद) न (नहीं) पूछो (पूछना चाहिए) साधु (संत) की (संबंध-सूचक), पूछि (जानकर) लीजिए (ग्रहण करना चाहिए) ज्ञान (ज्ञान/अनुभव) ।",
+      "मोल (मूल्य) करो (आँको) तलवार (खड्ग) का (संबंध-सूचक), पड़ी (पड़ी) रहन (रहने) दो (रहने दो) म्यान (म्यान को) ॥"
     ],
     "english_gloss": [
-      "jaati (caste/social division) n (not) poochho (poochho) saadhu (true saint, virtuous seeker) kee (of) , poochhi (poochhi) leejie (leejie) jnyaan (divine knowledge/gnosis) .",
-      "mol (price/worth) karo (do ye) talavaar (talavaar) ka (of) , padee (padee) rahan (rahan) do (do) myaan (myaan) ."
+      "jaati (caste) na (do not) poochho (ask) saadhu (of a saint) kee (of), poochhi (ask rather) leejiye (receive) gyaan (his wisdom) .",
+      "mol (the worth) karo (assess) talwaar (of the sword) kaa (of), padee (let lie) rahan (to remain) do (allow) myaan (the scabbard) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "संत की जाति मत पूछो, उसका ज्ञान जानकर ग्रहण करो;\nतलवार का मूल्य आँको और म्यान को पड़ी रहने दो।",
+    "english_translation": "Do not ask a saint's caste; ask for his wisdom and receive it.\nAssess the worth of the sword, and let the scabbard lie aside.",
+    "translation_hindi": "संत की जाति मत पूछो, उसका ज्ञान जानकर ग्रहण करो;\nतलवार का मूल्य आँको और म्यान को पड़ी रहने दो।",
+    "translation_english": "Do not ask a saint's caste; ask for his wisdom and receive it.\nAssess the worth of the sword, and let the scabbard lie aside.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **जाति से ऊपर ज्ञान**: संत का महत्व उसकी सामाजिक पहचान में नहीं, उसके आत्मज्ञान में है।\n2. **तलवार और म्यान**: जैसे तलवार की धार देखी जाती है, म्यान की सजावट नहीं; वैसे साधक की बाहरी पहचान नहीं, भीतर की पवित्रता देखी जाती है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19375,18 +19375,18 @@ window.KABIR_DATA = {
       "तोको फूल के फूल है, वाको है त्रिशूल ॥"
     ],
     "hindi_gloss": [
-      "जो (जिससे) तोको (तोको का आध्यात्मिक भाव) कांटा (कांटा का आध्यात्मिक भाव) बुवे (बुवे का आध्यात्मिक भाव) , ताहि (उसको/उसे) बोय (बोय का आध्यात्मिक भाव) तू (तू/परमात्मा) फूल (फूलों का) ।",
-      "तोको (तोको का आध्यात्मिक भाव) फूल (फूलों का) के (के/संबंध-सूचक) फूल (फूलों का) है (है कि) , वाको (वाको का आध्यात्मिक भाव) है (है कि) त्रिशूल (त्रिशूल का आध्यात्मिक भाव) ॥"
+      "जो (जो व्यक्ति) तोको (तुझे) कांटा (काँटे) बुवे (बोता है), ताहि (उसी के लिए) बोय (बोओ) तू (तुम) फूल (पुष्प) ।",
+      "तोको (तुम्हें) फूल (फूलों) के (से बढ़कर) फूल (पुष्प ही) है (प्राप्त होंगे), वाको (उसके भाग्य में) है (होगा) त्रिशूल (त्रिशूल-दंड) ॥"
     ],
     "english_gloss": [
-      "jo (that) toko (toko) kaanta (kaanta) buve (buve) , taahi (unto him/that) boy (boy) too (Thou) phool (blossoms') .",
-      "toko (toko) phool (blossoms') ke (of) phool (blossoms') hai (is) , vaako (vaako) hai (is) trishool (trishool) ."
+      "jo (whoever) toko (sows thorns for you) kaanta (thorns) buve (sows), taahi (for that very person) boy (sow) too (you) phool (flowers) .",
+      "toko (you) phool (flowers) ke (of) phool (flowers in abundance) hai (will receive), vaako (for him) hai (there will be) trishool (a trident of suffering) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो तुझे काँटे बोए, उसी के लिए तू फूल बो;\nतुझे फूलों के फूल मिलेंगे, और उसे त्रिशूल।",
+    "english_translation": "Whoever sows thorns for you—sow flowers for him in return;\nflowers upon flowers will come to you, and to him a trident of pain.",
+    "translation_hindi": "जो तुझे काँटे बोए, उसी के लिए तू फूल बो;\nतुझे फूलों के फूल मिलेंगे, और उसे त्रिशूल।",
+    "translation_english": "Whoever sows thorns for you—sow flowers for him in return;\nflowers upon flowers will come to you, and to him a trident of pain.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **बुराई का उत्तर भलाई से**: दंड से बैर बढ़ता है; क्षमा और प्रेम से बुराई की जड़ सूखती है।\n2. **कर्म का प्रतिफल**: बोया हुआ बीज लौटकर मिलता है—दूसरों के लिए काँटे बोने वाला स्वयं पीड़ा काटता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19411,18 +19411,18 @@ window.KABIR_DATA = {
       "तेरा सांई तुझमें है, जाग सके तो जाग ॥"
     ],
     "hindi_gloss": [
-      "ज्यों (जिस प्रकार) तिल (तिल का आध्यात्मिक भाव) मांही (भीतर ही) तेल (तेल का आध्यात्मिक भाव) है (है कि) , ज्यों (जिस प्रकार) चकमक (चकमक का आध्यात्मिक भाव) में (में/भीतर) आग (आग का आध्यात्मिक भाव) ।",
-      "तेरा (तेरा/प्रभु का) सांई (सांई (सधुक्कड़ी भाव)) तुझमें (तुझमें का आध्यात्मिक भाव) है (है कि) , जाग (जागकर) सके (सके/समर्थ हुए) तो (तो फिर) जाग (जागकर) ॥"
+      "ज्यों (जैसे) तिल (तिलबीज) मांही (के भीतर) तेल (स्निग्ध तेल) है (विद्यमान है), ज्यों (जैसे) चकमक (चकमक पत्थर) में (भीतर) आग (चिंगारी) ।",
+      "तेरा (तुम्हारा) सांई (स्वामी/परमात्मा) तुझमें (तुम्हारे भीतर) है (विद्यमान है), जाग (जागो) सके (सको) तो (तभी) जाग (जागो) ॥"
     ],
     "english_gloss": [
-      "jyon (just as) til (til) maanhee (within alone) tel (tel) hai (is) , jyon (just as) chakamak (chakamak) men (in/within) aag (aag) .",
-      "tera (thine/Lord's) saanee (saanee (spiritual sense)) tujhamen (tujhamen) hai (is) , jaag (awakened) sake (could/were able) to (then indeed) jaag (awakened) ."
+      "jyon (just as) til (in the sesame seed) maanhi (within) tel (oil) hai (exists), jyon (just as) chakamak (in the flint) mein (within) aag (fire) .",
+      "tera (your) saain (Lord) tujhmein (within you) hai (is present), jaag (awaken) sake (if you can) to (then) jaag (awaken) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जैसे तिल के भीतर तेल है और चकमक पत्थर में आग;\nवैसे तुम्हारा स्वामी तुम्हारे भीतर है—यदि जाग सको तो जागो।",
+    "english_translation": "As oil lies within the sesame seed and fire within the flint,\nso your Lord dwells within you—awaken, if you can awaken.",
+    "translation_hindi": "जैसे तिल के भीतर तेल है और चकमक पत्थर में आग;\nवैसे तुम्हारा स्वामी तुम्हारे भीतर है—यदि जाग सको तो जागो।",
+    "translation_english": "As oil lies within the sesame seed and fire within the flint,\nso your Lord dwells within you—awaken, if you can awaken.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **भीतर छिपा परमात्मा**: तिल में तेल और पत्थर में अग्नि की तरह ईश्वर हर प्राणी के भीतर सुप्त अवस्था में विद्यमान है।\n2. **साधना से जागरण**: जैसे दबाने से तेल निकलता है और प्रहार से चिंगारी, वैसे साधना और सत्संग से चेतना जागती है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19447,18 +19447,18 @@ window.KABIR_DATA = {
       "कबहु के धर्म अगम दयी, कबहुं गगन समाय ॥"
     ],
     "hindi_gloss": [
-      "तन (शरीर के) बोहत (बोहत का आध्यात्मिक भाव) मन (मन/चित्त) काग (काग का आध्यात्मिक भाव) है (है कि) , लक्ष (लक्ष का आध्यात्मिक भाव) योजन (योजन का आध्यात्मिक भाव) उड़ (उड़ का आध्यात्मिक भाव) जाय (चली जाए) ।",
-      "कबहु (कभी भी) के (के/संबंध-सूचक) धर्म (सच्चा धर्म/सत्य) अगम (अगम्य/पहुंच से परे) दयी (दयी का आध्यात्मिक भाव) , कबहुं (अनेक संबंधी) गगन (ब्रह्मरंध्र, आंतरिक आकाश) समाय (समाय का आध्यात्मिक भाव) ॥"
+      "तन (शरीर) बोहत (भार/बोझ) मन (चित्त) काग (कौवा) है (बना है), लक्ष (लाखों) योजन (योजन भर दूर) उड़ (उड़कर) जाय (जाता है) ।",
+      "कबहु (कभी) के (किसी) धर्म (धर्म/साधना के) अगम (अगम्य) दयी (क्षेत्र में), कबहुं (कभी) गगन (आकाश) समाय (समा जाता है) ॥"
     ],
     "english_gloss": [
-      "tan (body) bohat (bohat) man (mind/inner consciousness) kaag (kaag) hai (is) , laksh (laksh) yojan (yojan) uda (uda) jaay (may depart) .",
-      "kabahu (ever/sometimes) ke (of) dharm (righteousness/moral duty) agam (unfathomable/inaccessible) dayee (dayee) , kabahun (many related) gagan (crown chakra, the inner celestial sky) samaay (samaay) ."
+      "tan (the body) bohat (is a burden) man (the mind) kaag (is a crow) hai (which), laksh (lakhs of) yojan (yojanas) ud (flying) jaay (goes) .",
+      "kabahu (sometimes) ke (into some) dharm (dharma's) agam (inaccessible) dayee (realm), kabahoon (sometimes) gagan (in the sky) samaay (it merges) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "शरीर भार है और मन कौवा है, जो लाखों योजन उड़ जाता है;\nकभी धर्म के अगम्य क्षेत्र में पहुँचता है, कभी गगन में समा जाता है।",
+    "english_translation": "The body is a burden and the mind a crow that flies off across lakhs of yojanas;\nsometimes it reaches dharma's inaccessible realm, sometimes it merges into the sky.",
+    "translation_hindi": "शरीर भार है और मन कौवा है, जो लाखों योजन उड़ जाता है;\nकभी धर्म के अगम्य क्षेत्र में पहुँचता है, कभी गगन में समा जाता है।",
+    "translation_english": "The body is a burden and the mind a crow that flies off across lakhs of yojanas;\nsometimes it reaches dharma's inaccessible realm, sometimes it merges into the sky.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मन की गति**: शरीर स्थिर और भार-रूप है, पर मन कौवे की तरह दूर-दूर तक उड़ने वाला चंचल पक्षी है।\n2. **ऊर्ध्वगामी यात्रा**: साधना में मन कभी अगम्य आध्यात्मिक लोकों तक जाता है और कभी विराट शून्य में विलीन हो जाता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19483,18 +19483,18 @@ window.KABIR_DATA = {
       "तब लग जीव जग कर्मवश, ज्यों लग ज्ञान न पूर ॥"
     ],
     "hindi_gloss": [
-      "तब (उस समय/तब) लग (लगकर/संलग्न होकर) तारा (तारा का आध्यात्मिक भाव) जगमगे (जगमगे का आध्यात्मिक भाव) , जब (जिस समय/जब) लग (लगकर/संलग्न होकर) उगे (उगे का आध्यात्मिक भाव) न (नहीं) सूर (सूअर/विषय-विकार) ।",
-      "तब (उस समय/तब) लग (लगकर/संलग्न होकर) जीव (प्राणी/जीवात्मा) जग (संसार) कर्मवश (कर्मवश का आध्यात्मिक भाव) , ज्यों (जिस प्रकार) लग (लगकर/संलग्न होकर) ज्ञान (आत्म-ज्ञान/विवेक) न (नहीं) पूर (पूर (सधुक्कड़ी भाव)) ॥"
+      "तब (उस समय) लग (तक) तारा (तारे) जगमगे (जगमगाते हैं), जब (जिस समय) लग (तक) उगे (उदित) न (नहीं) सूर (सूर्य) ।",
+      "तब (तब तक) लग (पर्यंत) जीव (प्राणी) जग (संसार) कर्मवश (कर्मों के अधीन), ज्यों (जब) लग (तक) ज्ञान (आत्मज्ञान) न (नहीं) पूर (पूर्ण) ॥"
     ],
     "english_gloss": [
-      "tab (at that time/then) lag (attaching/cleaving unto) taara (taara) jagamage (jagamage) , jab (at the time when) lag (attaching/cleaving unto) uge (uge) n (not) soor (wild boars/base vices) .",
-      "tab (at that time/then) lag (attaching/cleaving unto) jeev (living soul/creature) jag (world's) karmavash (karmavash) , jyon (just as) lag (attaching/cleaving unto) jnyaan (divine knowledge/gnosis) n (not) poor (poor (spiritual sense)) ."
+      "tab (until then) lag (so long) taara (the stars) jagamage (twinkle), jab (until) lag (the time) uge (rises) na (not) soor (the sun) .",
+      "tab (until then) lag (so long) jeev (the soul) jag (in the world) karmavash (remains under karma), jyon (until) lag (the time) gyaan (knowledge) na (is not) poor (complete) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जब तक सूर्य उदित नहीं होता, तब तक तारे जगमगाते हैं;\nवैसे ही जब तक आत्मज्ञान पूर्ण नहीं होता, तब तक जीव संसार में कर्मों के अधीन रहता है।",
+    "english_translation": "The stars keep twinkling until the sun rises;\nso the soul remains bound by karma in the world until spiritual knowledge is complete.",
+    "translation_hindi": "जब तक सूर्य उदित नहीं होता, तब तक तारे जगमगाते हैं;\nवैसे ही जब तक आत्मज्ञान पूर्ण नहीं होता, तब तक जीव संसार में कर्मों के अधीन रहता है।",
+    "translation_english": "The stars keep twinkling until the sun rises;\nso the soul remains bound by karma in the world until spiritual knowledge is complete.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **अज्ञान का तिमिर**: ज्ञान-सूर्य के उदय से पूर्व जीव कर्म-बंधनों में चमकता-भटकता रहता है।\n2. **ज्ञान का उदय**: पूर्ण आत्मज्ञान होते ही कर्मों का अंधकार स्वयं मिट जाता है, जैसे सूर्य निकलते ही तारे लुप्त हो जाते हैं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19519,18 +19519,18 @@ window.KABIR_DATA = {
       "कबहुँ उड़ आँखिन परे, पीर घनेरी होय ॥"
     ],
     "hindi_gloss": [
-      "तिनका (तिनका का आध्यात्मिक भाव) कबहुँ (कबहुँ का आध्यात्मिक भाव) न (नहीं) निंदिये (निंदिये का आध्यात्मिक भाव) , जो (जिससे) पाँयन (पाँयन का आध्यात्मिक भाव) तर (वृक्ष/पेड़) होय (होता है, संभव होता है) ।",
-      "कबहुँ (कबहुँ का आध्यात्मिक भाव) उड़ (उड़ का आध्यात्मिक भाव) आँखिन (आँखिन का आध्यात्मिक भाव) परे (दूर) , पीर (सद्गुरु) घनेरी (घनेरी (सधुक्कड़ी भाव)) होय (होता है, संभव होता है) ॥"
+      "तिनका (तिनके) कबहुँ (कभी) न (नहीं) निंदिये (निंदा करनी चाहिए), जो (चाहे वह) पाँयन (पैरों) तर (नीचे) होय (पड़ा हो) ।",
+      "कबहुँ (कभी) उड़ (उड़कर) आँखिन (आँखों) परे (गिर सकता है), पीर (पीड़ा) घनेरी (अत्यधिक) होय (हो सकती है) ॥"
     ],
     "english_gloss": [
-      "tinaka (tinaka) kabahun (kabahun) n (not) nindiye (nindiye) , jo (that) paanyan (paanyan) tar (tree) hoy (comes to pass, happens naturally) .",
-      "kabahun (kabahun) uda (uda) aankhin (aankhin) pare (aside) , peer (spiritual master) ghaneree (ghaneree (spiritual sense)) hoy (comes to pass, happens naturally) ."
+      "tinka (even a straw) kabahun (ever) na (do not) nindiye (revile), jo (which) paanyan (under the feet) tar (beneath) hoy (may lie) .",
+      "kabahun (someday) ud (flying up) aankhin (into the eyes) pare (it may fall), peer (pain) ghaneree (intense) hoy (may become) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "तिनके की भी कभी निंदा मत करो, चाहे वह पैरों के नीचे पड़ा हो;\nकभी वह उड़कर आँखों में पड़ सकता है और घोर पीड़ा दे सकता है।",
+    "english_translation": "Never despise even a straw lying beneath your feet;\nsomeday it may fly up into your eyes and cause intense pain.",
+    "translation_hindi": "तिनके की भी कभी निंदा मत करो, चाहे वह पैरों के नीचे पड़ा हो;\nकभी वह उड़कर आँखों में पड़ सकता है और घोर पीड़ा दे सकता है।",
+    "translation_english": "Never despise even a straw lying beneath your feet;\nsomeday it may fly up into your eyes and cause intense pain.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **तुच्छ का भी महत्व**: जिसे हम नगण्य समझते हैं, वही प्रतिकूल समय में बड़ी पीड़ा का कारण बन सकता है।\n2. **अहंकारहीन दृष्टि**: किसी भी प्राणी या वस्तु को तुच्छ न मानना विनम्रता और समत्व की पहचान है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19555,18 +19555,18 @@ window.KABIR_DATA = {
       "सत्गुरु मिले अनेक फल, कहे कबीर विचार ॥"
     ],
     "hindi_gloss": [
-      "तीरथ (तीर्थ) गये (गये (सधुक्कड़ी भाव)) ते (से/द्वारा) एक (समान/एक जैसे) फल (परिणाम, आत्मिक सिद्धि) , सन्त (सन्त का आध्यात्मिक भाव) मिले (मुझे प्राप्त हो) फल (परिणाम, आत्मिक सिद्धि) चार (चारों) ।",
-      "सत्गुरु (सत्गुरु का आध्यात्मिक भाव) मिले (मुझे प्राप्त हो) अनेक (बहुत सारे/अनेक) फल (परिणाम, आत्मिक सिद्धि) , कहे (कहकर) कबीर (संत कबीर जी) विचार (चिंतन/विचार) ॥"
+      "तीरथ (तीर्थ-यात्रा) गये (करने) ते (उससे) एक (एक ही) फल (पुण्य-फल), सन्त (संत) मिले (मिलने पर) फल (लाभ) चार (चार प्रकार के) ।",
+      "सत्गुरु (सद्गुरु) मिले (मिलने पर) अनेक (अनगिनत) फल (लाभ), कहे (कहते हैं) कबीर (संत कबीर) विचार (विचारपूर्वक) ॥"
     ],
     "english_gloss": [
-      "teerath (pilgrimage shrine) gaye (gaye (spiritual sense)) te (from/by) ek (equal and one) phal (fruit, divine realization) , sant (sant) mile (to obtain) phal (fruit, divine realization) chaar (four) .",
-      "satguru (satguru) mile (to obtain) anek (many/various) phal (fruit, divine realization) , kahe (saying) kabeer (Sant Kabir) vichaar (contemplation/thought) ."
+      "teerath (pilgrimage to holy places) gaye (going) te (yields) ek (only one) phal (fruit of merit), sant (but meeting saints) mile (on meeting them) phal (fruits) chaar (four) .",
+      "satguru (meeting the true Guru) mile (on meeting him) anek (countless) phal (benefits), kahe (says) kabeer (Kabir) vichaar (after due reflection) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "तीर्थों में जाने से एक ही फल मिलता है, संतों के मिलने से चार फल;\nसद्गुरु मिलने से अनेक फल मिलते हैं—ऐसा कबीर विचारपूर्वक कहते हैं।",
+    "english_translation": "Pilgrimage yields one fruit, but meeting saints yields four;\nmeeting the true Guru yields countless fruits, says Kabir after due reflection.",
+    "translation_hindi": "तीर्थों में जाने से एक ही फल मिलता है, संतों के मिलने से चार फल;\nसद्गुरु मिलने से अनेक फल मिलते हैं—ऐसा कबीर विचारपूर्वक कहते हैं।",
+    "translation_english": "Pilgrimage yields one fruit, but meeting saints yields four;\nmeeting the true Guru yields countless fruits, says Kabir after due reflection.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **तीर्थ से सत्संग तक**: बाहरी यात्रा सीमित पुण्य देती है, जबकि संत-सान्निध्य और सद्गुरु की प्राप्ति आत्मिक जीवन को रूपांतरित करती है।\n2. **गुरु-महिमा**: सद्गुरु ही भीतर बसे परमात्मा का बोध कराता है; इसीलिए उसके फल अनंत और अनन्य हैं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19591,18 +19591,18 @@ window.KABIR_DATA = {
       "कस्तूरी का हिरन ज्यों, फिर-फिर ढ़ूँढ़त घास ॥"
     ],
     "hindi_gloss": [
-      "तेरा (तेरा/प्रभु का) साँई (साँई का आध्यात्मिक भाव) तुझमें (तुझमें का आध्यात्मिक भाव) है (है कि) , ज्यों (जिस प्रकार) पहुपन (पहुपन का आध्यात्मिक भाव) में (में/भीतर) बास (सुगंध) ।",
-      "कस्तूरी (मृगनाभि की सुगंध, आंतरिक दिव्यता) का (का/संबंध-सूचक) हिरन (मृग/हिरन) ज्यों (जिस प्रकार) , फिर (फिर का आध्यात्मिक भाव) - फिर (फिर का आध्यात्मिक भाव) ढ़ूँढ़त (ढ़ूँढ़त का आध्यात्मिक भाव) घास (तृण/घास) ॥"
+      "तेरा (तुम्हारा) साँई (स्वामी) तुझमें (तुम्हारे भीतर) है (विद्यमान है), ज्यों (जैसे) पहुपन (पुष्प) में (छिपी होती है) बास (सुगंध) ।",
+      "कस्तूरी (कस्तूरी की सुगंध) का (संबंध-सूचक) हिरन (मृग) ज्यों (जैसे), फिर-फिर (बार-बार) ढ़ूँढ़त (खोजता है) घास (घास में) ॥"
     ],
     "english_gloss": [
-      "tera (thine/Lord's) saanee (saanee) tujhamen (tujhamen) hai (is) , jyon (just as) pahupan (pahupan) men (in/within) baas (fragrance) .",
-      "kastooree (musk, innate inner fragrance of God) ka (of) hiran (deer) jyon (just as) , phir (phir) - phir (phir) dhaoondhat (dhaoondhat) ghaas (grass/straw) ."
+      "tera (your) saain (Lord) tujhmein (within you) hai (dwells), jyon (just as) pahupan (a flower's) mein (within) baas (fragrance lies hidden) .",
+      "kastoori (musk's fragrance) ka (of) hiran (the deer) jyon (just as), phir-phir (again and again) dhoondhat (searches for it) ghaas (in the grass) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "तुम्हारा स्वामी तुम्हारे भीतर है, जैसे पुष्प में सुगंध;\nजैसे कस्तूरी-मृग बार-बार घास में कस्तूरी ढूँढ़ता फिरता है।",
+    "english_translation": "Your Lord dwells within you, like fragrance within a flower;\nlike the musk deer that wanders again and again searching the grass for the musk it carries within.",
+    "translation_hindi": "तुम्हारा स्वामी तुम्हारे भीतर है, जैसे पुष्प में सुगंध;\nजैसे कस्तूरी-मृग बार-बार घास में कस्तूरी ढूँढ़ता फिरता है।",
+    "translation_english": "Your Lord dwells within you, like fragrance within a flower;\nlike the musk deer that wanders again and again searching the grass for the musk it carries within.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **अंतःस्थ ईश्वर**: जैसे सुगंध पुष्प से अभिन्न है, वैसे परमात्मा जीव के स्वरूप से अभिन्न और भीतर ही है।\n2. **कस्तूरी-मृग का रूपक**: जीव बाहर सुख ढूँढ़ता भटकता है, पर वह चाहा हुआ धन उसके भीतर ही सुप्त है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19627,18 +19627,18 @@ window.KABIR_DATA = {
       "सांई के सब जीव हैं, कीरी कुंजर दोय ॥"
     ],
     "hindi_gloss": [
-      "दया (करुणा/दया) कौन (कौन व्यक्ति/किसे) पर (किन्तु/परन्तु) कीजिये (कीजिये का आध्यात्मिक भाव) , का (का/संबंध-सूचक) पर (किन्तु/परन्तु) निर्दय (निर्दय का आध्यात्मिक भाव) होय (होता है, संभव होता है) ।",
-      "सांई (सांई (सधुक्कड़ी भाव)) के (के/संबंध-सूचक) सब (सब/समस्त) जीव (प्राणी/जीवात्मा) हैं (है) , कीरी (कीरी का आध्यात्मिक भाव) कुंजर (कुंजर (सधुक्कड़ी भाव)) दोय (दोय का आध्यात्मिक भाव) ॥"
+      "दया (करुणा) कौन (किसके) पर (प्रति) कीजिये (करनी चाहिए), का (किसके) पर (प्रति) निर्दय (कठोर) होय (बने रहना चाहिए) ।",
+      "सांई (स्वामी) के (संबंध-सूचक) सब (सभी) जीव (सृष्ट-जीव) हैं (होते हैं), कीरी (चींटी) कुंजर (हाथी) दोय (दोनों) ॥"
     ],
     "english_gloss": [
-      "daya (mercy/compassion) kaun (who) par (but/upon) keejiye (keejiye) , ka (of) par (but/upon) nirday (nirday) hoy (comes to pass, happens naturally) .",
-      "saanee (saanee (spiritual sense)) ke (of) sab (all) jeev (living soul/creature) hain (have) , keeree (keeree) kunjar (kunjar (spiritual sense)) doy (doy) ."
+      "dayaa (compassion) kaun (toward whom) par (toward) keejiye (should be shown), kaa (toward whom) par (toward) niradai (merciless) hoy (should one become) .",
+      "saain (the Lord's) ke (of) sab (all) jeev (creatures) hain (are), keeree (the ant) kunjar (and the elephant) doy (both alike) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "किस पर दया करें और किस पर निर्दयी बनें?\nस्वामी के सभी प्राणी हैं—चींटी और हाथी दोनों।",
+    "english_translation": "Toward whom should we show compassion, and toward whom be merciless?\nAll creatures belong to the Lord—both the ant and the elephant.",
+    "translation_hindi": "किस पर दया करें और किस पर निर्दयी बनें?\nस्वामी के सभी प्राणी हैं—चींटी और हाथी दोनों।",
+    "translation_english": "Toward whom should we show compassion, and toward whom be merciless?\nAll creatures belong to the Lord—both the ant and the elephant.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **समस्त सृष्टि में एक स्वामी**: छोटे-बड़े सभी प्राणी उसी परमात्मा की संतान हैं, अतः किसी के प्रति भेदभाव का अधिकार नहीं।\n2. **अहिंसा का आधार**: जब सब उसी के हैं, तब करुणा सब पर समान रूप से होनी चाहिए, चाहे वह चींटी हो या हाथी।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19663,18 +19663,18 @@ window.KABIR_DATA = {
       "रहे को अचरज है, गए अचम्भा कौन ॥"
     ],
     "hindi_gloss": [
-      "दस (दस इंद्रियां/संख्या दस) द्वारे (द्वारे का आध्यात्मिक भाव) का (का/संबंध-सूचक) पिंजरा (शरीर-पिंजरा) , ता (उस पर/उसका) में (में/भीतर) पंछी (जीव-पंछी/हंसा) कौन (कौन व्यक्ति/किसे) ।",
-      "रहे (रहे हैं पर) को (को/की ओर) अचरज (अचरज का आध्यात्मिक भाव) है (है कि) , गए (बीतते) अचम्भा (अचम्भा का आध्यात्मिक भाव) कौन (कौन व्यक्ति/किसे) ॥"
+      "दस (दसों) द्वारे (द्वारों) का (वाला) पिंजरा (शरीर-पिंजर), ता (उसी) में (भीतर) पंछी (जीव-पक्षी) कौन (कौन है) ।",
+      "रहे (रहने) को (पर) अचरज (आश्चर्य) है (होता है), गए (जाने) अचम्भा (विस्मय) कौन (कैसा है) ॥"
     ],
     "english_gloss": [
-      "das (ten) dvaare (dvaare) ka (of) pinjara (cage of flesh) , ta (upon that/his) men (in/within) panchhee (soul-bird/swan) kaun (who) .",
-      "rahe (remain) ko (unto/toward) acharaj (acharaj) hai (is) , gae (went) achambha (achambha) kaun (who) ."
+      "das (ten) dvaare (gates) ka (of) pinjara (this cage of the body), taa (within that very) mein (inside) panchhee (bird) kaun (who is) .",
+      "rahe (its staying) ko (at) acharaj (wonder) hai (there is), gaye (and at its departing) achambhaa (wonder) kaun (what greater surprise) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "दस द्वारों वाला यह पिंजरा है, इसमें पक्षी कौन है?\nउसका रहना आश्चर्य है, और उसका चले जाना और भी विस्मय की बात है।",
+    "english_translation": "This cage has ten gates—who is the bird that dwells within?\nThat it stays is a wonder, and that it departs is an even greater wonder.",
+    "translation_hindi": "दस द्वारों वाला यह पिंजरा है, इसमें पक्षी कौन है?\nउसका रहना आश्चर्य है, और उसका चले जाना और भी विस्मय की बात है।",
+    "translation_english": "This cage has ten gates—who is the bird that dwells within?\nThat it stays is a wonder, and that it departs is an even greater wonder.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **नवद्वार-देह**: नौ इंद्रिय-द्वारों और दसवें मन-द्वार वाले शरीर-पिंजर में आत्मा पक्षी के समान निवास करती है।\n2. **जीवन-मरण का विस्मय**: आत्मा का देह में आना और फिर लौट जाना दोनों रहस्यमय हैं; बुद्धि इस रहस्य को भेद नहीं सकती।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19699,18 +19699,18 @@ window.KABIR_DATA = {
       "अपनी आँखों देख लो, यों कह गए कबीर ॥"
     ],
     "hindi_gloss": [
-      "दान (दान/खैरात) दिए (दिए का आध्यात्मिक भाव) धन (संपदा) ना (नहीं) घटे (हृदय/शरीर) , नदी (सरिता) न (नहीं) घटे (हृदय/शरीर) नीर (जल, पानी) ।",
-      "अपनी (अपनी (सधुक्कड़ी भाव)) आँखों (आँखों का आध्यात्मिक भाव) देख (देखकर) लो (लो का आध्यात्मिक भाव) , यों (यों का आध्यात्मिक भाव) कह (कहकर) गए (बीतते) कबीर (संत कबीर जी) ॥"
+      "दान (सहायता/दान) दिए (देने से) धन (संपत्ति) ना (नहीं) घटे (घटता है), नदी (सरिता) न (नहीं) घटे (सूखती) नीर (जल) ।",
+      "अपनी (स्वयं की) आँखों (नेत्रों से) देख (देखकर) लो (सत्यापित करो), यों (ऐसा) कह (कहकर) गए (कथन छोड़ गए हैं) कबीर (संत कबीर) ॥"
     ],
     "english_gloss": [
-      "daan (charity/alms) die (die) dhan (wealth) na (not) ghate (body/inner temple) , nadee (river) n (not) ghate (body/inner temple) neer (water, flowing stream) .",
-      "apanee (apanee (spiritual sense)) aankhon (aankhon) dekh (beholding) lo (lo) , yon (yon) kah (saying) gae (went) kabeer (Sant Kabir) ."
+      "daan (charity) diye (by giving) dhan (wealth) naa (does not) ghate (diminish), nadee (a river) na (never) ghate (diminishes) neer (in its water) .",
+      "apanee (with your own) aankhon (eyes) dekh (seeing) lo (verify it), yon (thus) kah (saying) gaye (went forth) kabeer (Kabir) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "दान देने से धन नहीं घटता, नदी के जल से नदी नहीं घटती;\nइसे अपनी आँखों से देख लो—ऐसा कबीर कह गए हैं।",
+    "english_translation": "Wealth does not diminish by giving, nor does a river diminish by its flowing water;\nsee it with your own eyes—so Kabir has declared.",
+    "translation_hindi": "दान देने से धन नहीं घटता, नदी के जल से नदी नहीं घटती;\nइसे अपनी आँखों से देख लो—ऐसा कबीर कह गए हैं।",
+    "translation_english": "Wealth does not diminish by giving, nor does a river diminish by its flowing water;\nsee it with your own eyes—so Kabir has declared.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **दान और धन**: संचय से धन बढ़ने का भ्रम है; बाँटने से वह शुद्ध होता है और स्वामी की कृपा बढ़ती है।\n2. **नदी का उदाहरण**: जैसे बहते जल से नदी कभी खाली नहीं होती, वैसे उदार दान से जीवन की समृद्धि घटती नहीं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19735,18 +19735,18 @@ window.KABIR_DATA = {
       "कह कबीर आसमान फटा, क्योंकर सीवे दर्जी ॥"
     ],
     "hindi_gloss": [
-      "दिल (हृदय) का (का/संबंध-सूचक) महरम (भेद जानने वाला, आत्मीय) ना (नहीं) मिला (मिलो) , जो (जिससे) मिला (मिलो) सो (वह/वही) गर्जी (गर्जी का आध्यात्मिक भाव) ।",
-      "कह (कहकर) कबीर (संत कबीर जी) आसमान (आसमान का आध्यात्मिक भाव) फटा (फटा का आध्यात्मिक भाव) , क्योंकर (क्योंकर का आध्यात्मिक भाव) सीवे (सीवे का आध्यात्मिक भाव) दर्जी (दर्जी का आध्यात्मिक भाव) ॥"
+      "दिल (हृदय) का (संबंध-सूचक) महरम (राजदार/भीतरी साथी) ना (नहीं) मिला (प्राप्त हुआ), जो (जो भी) मिला (सामने आया) सो (वह) गर्जी (गर्वीला निकला) ।",
+      "कह (कहते हैं) कबीर (संत कबीर) आसमान (गगन) फटा (विदीर्ण हुआ), क्योंकर (किस प्रकार) सीवे (जोड़ सकता है) दर्जी (दर्जी-रूप सीने वाला) ॥"
     ],
     "english_gloss": [
-      "dil (heart) ka (of) maharam (confidant, intimate soul) na (not) mila (meet) , jo (that) mila (meet) so (that/the same) garjee (garjee) .",
-      "kah (saying) kabeer (Sant Kabir) aasamaan (aasamaan) phata (phata) , kyonkar (kyonkar) seeve (seeve) darjee (darjee) ."
+      "dil (of the heart) kaa (of) maharam (confidant) naa (not) milaa (was found), jo (whoever) milaa (came forward) so (that one) garjee (proved arrogant and boastful) .",
+      "kah (say) kabeer (Kabir) aasamaan (the sky) phattaa (has split open), kyonkar (how) seeve (can stitch it) darjee (the tailor) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "हृदय का राजदार न मिला; जो मिला वह गर्वीला निकला;\nकबीर कहते हैं—आकाश फट गया है, दर्जी उसे कैसे सिलेगा?",
+    "english_translation": "No true confidant of the heart was found; whoever came forward proved boastful and arrogant.\nKabir says: the sky has split open—how shall the tailor stitch it?",
+    "translation_hindi": "हृदय का राजदार न मिला; जो मिला वह गर्वीला निकला;\nकबीर कहते हैं—आकाश फट गया है, दर्जी उसे कैसे सिलेगा?",
+    "translation_english": "No true confidant of the heart was found; whoever came forward proved boastful and arrogant.\nKabir says: the sky has split open—how shall the tailor stitch it?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **हृदय का महरम**: सच्चा साथी वही जो भीतर की पीड़ा बिना कहे समझे; अहंकारी व्यक्ति कभी हृदय का राजदार नहीं बन सकता।\n2. **फटे आकाश का रूपक**: आंतरिक विरह और आध्यात्मिक शून्य इतना विराट है कि उसे सांसारिक उपायों से नहीं भरा जा सकता।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19771,18 +19771,18 @@ window.KABIR_DATA = {
       "जो सुख में सुमरिन करे, दुख काहे को होय ॥"
     ],
     "hindi_gloss": [
-      "दुख (कष्ट/संताप) में (में/भीतर) सुमरिन (सुमरिन का आध्यात्मिक भाव) सब (सब/समस्त) करे (करता है) , सुख (सच्चा सुख) में (में/भीतर) करे (करता है) न (नहीं) कोय (कोई भी) ।",
-      "जो (जिससे) सुख (सच्चा सुख) में (में/भीतर) सुमरिन (सुमरिन का आध्यात्मिक भाव) करे (करता है) , दुख (कष्ट/संताप) काहे (किसलिए/क्यों) को (को/की ओर) होय (होता है, संभव होता है) ॥"
+      "दुख (विपत्ति) में (के समय) सुमरिन (प्रभु-स्मरण) सब (सभी) करे (करते हैं), सुख (समृद्धि) में (के समय) करे (करता है) न (नहीं) कोय (कोई जन) ।",
+      "जो (जो व्यक्ति) सुख (सुख-अवस्था) में (में भी) सुमरिन (स्मरण) करे (करता है), दुख (कष्ट) काहे (किस कारण) को (लिए) होय (होगा) ॥"
     ],
     "english_gloss": [
-      "dukh (pain/suffering) men (in/within) sumarin (sumarin) sab (all) kare (makes) , sukh (true bliss) men (in/within) kare (makes) n (not) koy (anyone) .",
-      "jo (that) sukh (true bliss) men (in/within) sumarin (sumarin) kare (makes) , dukh (pain/suffering) kaahe (wherefore/why) ko (unto/toward) hoy (comes to pass, happens naturally) ."
+      "dukh (in adversity) mein (in times of) sumarin (remembering the Lord) sab (everyone) kare (does), sukh (in prosperity) mein (in times of) kare (does so) na (not) koy (anyone) .",
+      "jo (whoever) sukh (in happiness) mein (even) sumarin (remembers the Lord) kare (does), dukh (suffering) kaahe (why) ko (at all) hoy (would he have) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "दुःख में सब प्रभु-स्मरण करते हैं, सुख में कोई नहीं करता;\nजो सुख में भी स्मरण करे, उसे दुःख किस कारण होगा?",
+    "english_translation": "In adversity everyone remembers the Lord, but in prosperity no one does;\nwhoever remembers Him even in happiness—why should suffering ever touch him?",
+    "translation_hindi": "दुःख में सब प्रभु-स्मरण करते हैं, सुख में कोई नहीं करता;\nजो सुख में भी स्मरण करे, उसे दुःख किस कारण होगा?",
+    "translation_english": "In adversity everyone remembers the Lord, but in prosperity no one does;\nwhoever remembers Him even in happiness—why should suffering ever touch him?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **स्वार्थी स्मरण**: संकट में प्रभु की याद आना स्वाभाविक है, पर सुख में भूल जाना कृतघ्नता है।\n2. **सहज स्मृति**: जो समृद्धि में भी प्रभु को नहीं भूलता, उसके लिए दुःख की जड़ कट जाती है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19807,18 +19807,18 @@ window.KABIR_DATA = {
       "बिना जीभ की हाय से, लोह भस्म हो जाय ॥"
     ],
     "hindi_gloss": [
-      "दुर्बल (कमजोर, निर्बल प्राणी) को (को/की ओर) न (नहीं) सताइए (सताइए का आध्यात्मिक भाव) , जाकी (जिसकी) मोटी (मोटी का आध्यात्मिक भाव) हाय (आह, अंतस की पुकार) ।",
-      "बिना (बिना/रहित) जीभ (जीभ का आध्यात्मिक भाव) की (की/संबंध-सूचक) हाय (आह, अंतस की पुकार) से (से/द्वारा) , लोह (लोहा, कठोर पाषाण) भस्म (राख, विलीन) हो (हे!/हो) जाय (चली जाए) ॥"
+      "दुर्बल (असहाय) को (प्रति) न (नहीं) सताइए (पीड़ा देनी चाहिए), जाकी (जिस निर्बल की) मोटी (भारी) हाय (करुण पुकार) ।",
+      "बिना (बिना वाणी) जीभ (जीभ के) की (संबंध-सूचक) हाय (वेदना) से (द्वारा), लोह (लौह) भस्म (राख) हो (परिणत) जाय (हो जाता है) ॥"
     ],
     "english_gloss": [
-      "durbal (weak, vulnerable soul) ko (unto/toward) n (not) sataaie (sataaie) , jaakee (whose fem.) motee (motee) haay (lament, silent curse of the oppressed) .",
-      "bina (without) jeebh (jeebh) kee (of) haay (lament, silent curse of the oppressed) se (from/by) , loh (iron, hardest metal) bhasm (ashes, burnt to cinder) ho (O!/art) jaay (may depart) ."
+      "durbal (the weak) ko (one should) na (never) sataaiye (torment), jaakee (whose) motee (weighty) haay (piteous cry) .",
+      "bina (without) jeebh (a tongue) kee (of) haay (that sigh) se (from), loh (iron) bhasm (to ashes) ho (turning) jaay (is reduced) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "निर्बल को मत सताओ, जिसकी आह बड़ी भारी होती है;\nबिना जीभ की उस आह से लोहा भी भस्म हो जाता है।",
+    "english_translation": "Do not torment the weak, whose piteous cry carries great weight;\nthat tongueless sigh can reduce even iron to ashes.",
+    "translation_hindi": "निर्बल को मत सताओ, जिसकी आह बड़ी भारी होती है;\nबिना जीभ की उस आह से लोहा भी भस्म हो जाता है।",
+    "translation_english": "Do not torment the weak, whose piteous cry carries great weight;\nthat tongueless sigh can reduce even iron to ashes.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **निर्बल की आह**: जिसके पास शक्ति नहीं, उसकी मूक पुकार ईश्वर तक पहुँचती है और शक्तिशाली को भी नहीं छोड़ती।\n2. **नैतिक उत्तरदायित्व**: शक्ति का दुरुपयोग सबसे बड़ा अपराध है; दीन-दुर्बल पर दया ही धर्म है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19843,18 +19843,18 @@ window.KABIR_DATA = {
       "तरुवर ज्यों पत्ता झड़े, बहुरि न लागे डार ॥"
     ],
     "hindi_gloss": [
-      "दुर्लभ (दुर्लभ का आध्यात्मिक भाव) मानुष (मनुष्य/मानव देह) जन्म (मानव जीवन/जन्म) है (है कि) , होय (होता है, संभव होता है) न (नहीं) बारम्बार (बारम्बार का आध्यात्मिक भाव) ।",
-      "तरुवर (तरुवर का आध्यात्मिक भाव) ज्यों (जिस प्रकार) पत्ता (पत्ता का आध्यात्मिक भाव) झड़े (झड़े का आध्यात्मिक भाव) , बहुरि (पुनः/फिर) न (नहीं) लागे (लगती है) डार (छोड़ देना, त्यागना) ॥"
+      "दुर्लभ (अत्यंत कठिनाई से मिलने वाला) मानुष (मानव) जन्म (शरीर) है (प्राप्त है), होय (मिलता) न (नहीं) बारम्बार (पुनः-पुनः) ।",
+      "तरुवर (वृक्ष) ज्यों (जैसे) पत्ता (पर्ण) झड़े (गिरता है), बहुरि (दोबारा) न (नहीं) लागे (जुड़ता) डार (शाखा से) ॥"
     ],
     "english_gloss": [
-      "durlabh (durlabh) maanush (human being) janm (birth/human life) hai (is) , hoy (comes to pass, happens naturally) n (not) baarambaar (baarambaar) .",
-      "taruvar (taruvar) jyon (just as) patta (patta) jhadae (jhadae) , bahuri (again/once more) n (not) laage (it touches) daar (discard, cast away) ."
+      "durlabh (rarely attained) maanush (human) janm (birth) hai (is), hoy (comes) na (not) baarambaar (again and again) .",
+      "taruvara (a tree) jyon (just as) pattaa (a leaf) jhade (falls off), bahuri (again) na (never) laage (attaches) daar (to the branch) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "मनुष्य जन्म दुर्लभ है, वह बार-बार नहीं मिलता;\nजैसे वृक्ष से पत्ता झड़ जाने पर फिर डाली में नहीं लगता।",
+    "english_translation": "Human birth is rare; it does not come again and again,\nlike a leaf that falls from a tree and never reattaches to its branch.",
+    "translation_hindi": "मनुष्य जन्म दुर्लभ है, वह बार-बार नहीं मिलता;\nजैसे वृक्ष से पत्ता झड़ जाने पर फिर डाली में नहीं लगता।",
+    "translation_english": "Human birth is rare; it does not come again and again,\nlike a leaf that falls from a tree and never reattaches to its branch.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मानव जन्म की दुर्लभता**: अनगिनत योनियों के बाद मिला यह मानव शरीर साधना के लिए अनुपम अवसर है।\n2. **पतझड़ का दृष्टांत**: जैसे झड़ा पत्ता लौटकर डाली पर नहीं लगता, वैसे खोया हुआ मानव जन्म सहजता से फिर नहीं मिलता।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19879,18 +19879,18 @@ window.KABIR_DATA = {
       "माली सींचे सौ घड़ा, ॠतु आए फल होय ॥"
     ],
     "hindi_gloss": [
-      "धीरे (धैर्यपूर्वक, सहज रूप से) - धीरे (धैर्यपूर्वक, सहज रूप से) रे (रा (रज़ा व समर्पण)) मना (हे मन, अंतःकरण) , धीरे (धैर्यपूर्वक, सहज रूप से) सब (सब/समस्त) कुछ (कुछ भी/तनिक) होय (होता है, संभव होता है) ।",
-      "माली (बगीचे की देखभाल करने वाला, साधक) सींचे (जल देना, साधना से सींचना) सौ (से) घड़ा (कलश, जलपात्र) , ॠतु (उचित समय, वसंत आदि काल) आए (आए का आध्यात्मिक भाव) फल (परिणाम, आत्मिक सिद्धि) होय (होता है, संभव होता है) ॥"
+      "धीरे-धीरे (सहज गति से) रे (ऐ) मना (चित्त), धीरे (शनैः) सब (प्रत्येक) कुछ (कार्य) होय (संपन्न होता है) ।",
+      "माली (उद्यान-पालक) सींचे (सिंचाई करे) सौ (सैकड़ों) घड़ा (घड़े), ॠतु (मौसम) आए (उपयुक्त समय आने पर) फल (फलन) होय (प्रकट होता है) ॥"
     ],
     "english_gloss": [
-      "dheere (patiently, gently in due season) - dheere (patiently, gently in due season) re (Re (Divine Will)) mana (O inner mind, O seeker within) , dheere (patiently, gently in due season) sab (all) kuchh (anything/something) hoy (comes to pass, happens naturally) .",
-      "maalee (gardener, tender of the soul) seenche (waters, nourishes with effort) sau (from/with) ghada (pitcher of water, vessel) , tu (appointed season, right time) aae (aae) phal (fruit, divine realization) hoy (comes to pass, happens naturally) ."
+      "dheere-dheere (slowly and steadily) re (O) manaa (mind), dheere (gently) sab (every) kuchh (task) hoy (is accomplished) .",
+      "maalee (the gardener) seenche (may water) sau (a hundred) ghadaa (pitchers), ritu (but when the season) aaye (arrives) phal (the fruit) hoy (appears) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "धीरे-धीरे, हे मन, धीरे-धीरे सब कुछ होता है;\nमाली सौ घड़े सींचे, तो भी फल ऋतु आने पर ही होता है।",
+    "english_translation": "Slowly, O mind, slowly everything comes to pass;\nthe gardener may pour a hundred pitchers of water, yet fruit comes only when the season arrives.",
+    "translation_hindi": "धीरे-धीरे, हे मन, धीरे-धीरे सब कुछ होता है;\nमाली सौ घड़े सींचे, तो भी फल ऋतु आने पर ही होता है।",
+    "translation_english": "Slowly, O mind, slowly everything comes to pass;\nthe gardener may pour a hundred pitchers of water, yet fruit comes only when the season arrives.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सहज धैर्य**: आध्यात्मिक विकास और सांसारिक सफलता दोनों का अपना क्रम है; जल्दबाजी साधना को हानि पहुँचाती है।\n2. **परिश्रम और समय**: माली का कार्य सींचना है, फल देना ऋतु और प्रकृति के हाथ है; इसी प्रकार साधक प्रयत्न करे और फल ईश्वर पर छोड़ दे।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19915,18 +19915,18 @@ window.KABIR_DATA = {
       "कबीरा शीतल सन्त जन, नाम सनेही सोय ॥"
     ],
     "hindi_gloss": [
-      "नहीं (कदापि नहीं/नकार) शीतल (शांत, तृप्त) है (है कि) चन्द्रमा (चन्द्रमा का आध्यात्मिक भाव) , हिंम (हिंम का आध्यात्मिक भाव) नहीं (कदापि नहीं/नकार) शीतल (शांत, तृप्त) होय (होता है, संभव होता है) ।",
-      "कबीरा (संत कबीर जी) शीतल (शांत, तृप्त) सन्त (सन्त का आध्यात्मिक भाव) जन (भक्त/सेवक) , नाम (परम पावन नाम) सनेही (सनेही (सधुक्कड़ी भाव)) सोय (वही/सो गया) ॥"
+      "नहीं (कभी नहीं) शीतल (सुशीतल) है (होता) चन्द्रमा (चंद्रमा), हिंम (हिम) नहीं (नहीं तो) शीतल (ठंडी) होय (होती) ।",
+      "कबीरा (संत कबीर कहते हैं) शीतल (शांत) सन्त (साधु) जन (व्यक्ति), नाम (प्रभु-नाम के) सनेही (अनुरागी) सोय (वही) ॥"
     ],
     "english_gloss": [
-      "naheen (not/never) sheetal (cool, soothing and peaceful) hai (is) chandrama (chandrama) , hinm (hinm) naheen (not/never) sheetal (cool, soothing and peaceful) hoy (comes to pass, happens naturally) .",
-      "kabeera (Sant Kabir) sheetal (cool, soothing and peaceful) sant (sant) jan (devotee/humble servant) , naam (Divine Name) sanehee (sanehee (spiritual sense)) soy (that same/slept) ."
+      "nahin (never) sheetal (truly cool) hai (is) chandramaa (the moon), him (nor is snow) nahin (not) sheetal (cooling) hoy (either) .",
+      "kabeeraa (Kabir declares) sheetal (cool and serene) sant (the saintly) jan (people), naam (the Name's) sanehee (lovers) soy (they alone are) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "चंद्रमा शीतल नहीं है, हिम भी शीतल नहीं होती;\nकबीर कहते हैं—संतजन ही शीतल हैं, जो प्रभु-नाम के प्रेमी हैं।",
+    "english_translation": "The moon is not truly cooling, nor is snow truly cool;\nKabir declares that the saintly alone are cooling—those who love the Divine Name.",
+    "translation_hindi": "चंद्रमा शीतल नहीं है, हिम भी शीतल नहीं होती;\nकबीर कहते हैं—संतजन ही शीतल हैं, जो प्रभु-नाम के प्रेमी हैं।",
+    "translation_english": "The moon is not truly cooling, nor is snow truly cool;\nKabir declares that the saintly alone are cooling—those who love the Divine Name.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **बाहरी शीतलता बनाम आंतरिक शांति**: चंद्रमा और हिम केवल शरीर को ठंडक देते हैं, मन की तपन नहीं बुझाते।\n2. **नाम-प्रेमी संत**: जिनका हृदय नाम में रमा है, उनकी वाणी और संगति शांति की सच्ची वर्षा करती है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19951,18 +19951,18 @@ window.KABIR_DATA = {
       "और रसायन छांड़ि के, नाम रसायन लाग ॥"
     ],
     "hindi_gloss": [
-      "नींद (नींद का आध्यात्मिक भाव) निशानी (निशानी का आध्यात्मिक भाव) मौत (मौत का आध्यात्मिक भाव) की (की/संबंध-सूचक) , उठ (उठ का आध्यात्मिक भाव) कबीरा (संत कबीर जी) जाग (जागकर) ।",
-      "और (और/अन्य) रसायन (रसायन का आध्यात्मिक भाव) छांड़ि (छांड़ि (सधुक्कड़ी भाव)) के (के/संबंध-सूचक) , नाम (परम पावन नाम) रसायन (रसायन का आध्यात्मिक भाव) लाग (प्रेम-संबंध/लगन) ॥"
+      "नींद (अचेतनता) निशानी (चिह्न) मौत (मृत्यु) की (संबंध-सूचक), उठ (जागकर) कबीरा (भक्त कबीर) जाग (सावधान हो) ।",
+      "और (समस्त) रसायन (औषधियों) छांड़ि (त्यागकर) के (संबंध-सूचक), नाम (प्रभु-नाम रूपी) रसायन (महौषधि) लाग (लगन लगा) ॥"
     ],
     "english_gloss": [
-      "neend (neend) nishaanee (nishaanee) maut (maut) kee (of) , uth (uth) kabeera (Sant Kabir) jaag (awakened) .",
-      "aur (and/other) rasaayan (rasaayan) chhaandai (chhaandai (spiritual sense)) ke (of) , naam (Divine Name) rasaayan (rasaayan) laag (spark of love/attachment) ."
+      "neend (unconscious sleep) nishaanee (is a sign) maut (of death) kee (of), uth (arise) kabeeraa (Kabir) jaag (and awaken) .",
+      "aur (all other) rasaaan (chemical remedies) chhaandi (leaving aside) ke (which), naam (the Name's) rasaayan (elixir) laag (devote yourself to) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "नींद मौत का लक्षण है, हे कबीर उठ और जाग;\nअन्य रसायन छोड़कर नाम-रसायन में लग जा।",
+    "english_translation": "Sleep is a sign of death—arise, Kabir, and awaken;\nleave aside all other elixirs and devote yourself to the elixir of the Name.",
+    "translation_hindi": "नींद मौत का लक्षण है, हे कबीर उठ और जाग;\nअन्य रसायन छोड़कर नाम-रसायन में लग जा।",
+    "translation_english": "Sleep is a sign of death—arise, Kabir, and awaken;\nleave aside all other elixirs and devote yourself to the elixir of the Name.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **आलस्य और मृत्यु**: अज्ञान की नींद आत्मा को मूर्छित करती है; साधक को प्रति क्षण सजग रहना चाहिए।\n2. **नाम ही महौषधि**: संसारी रसायन शरीर को सीमित समय तक टिकाते हैं, पर नाम-रसायन अमरत्व और मुक्ति देता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -19987,18 +19987,18 @@ window.KABIR_DATA = {
       "पतिवृता के रूप पर, वारो कोटि सरूप ॥"
     ],
     "hindi_gloss": [
-      "पतिवृता (पतिवृता का आध्यात्मिक भाव) मैली (मैली का आध्यात्मिक भाव) भली (भल (सधुक्कड़ी भाव)) , काली (काल/मृत्यु) कुचल (कुचल का आध्यात्मिक भाव) कुरूप (कुरूप का आध्यात्मिक भाव) ।",
-      "पतिवृता (पतिवृता का आध्यात्मिक भाव) के (के/संबंध-सूचक) रूप (स्वरूप) पर (किन्तु/परन्तु) , वारो (न्योछावर) कोटि (करोड़ों/कोटि) सरूप (स्वरूप/दिव्य रूप) ॥"
+      "पतिवृता (पतिव्रता स्त्री) मैली (मलिन) भली (श्रेष्ठ), काली (कृष्णवर्ण) कुचल (दुर्बल/असुंदर) कुरूप (बुरी शक्ल वाली) ।",
+      "पतिवृता (पतिव्रता) के (संबंध-सूचक) रूप (पतिव्रता-धर्म/सौंदर्य) पर (प्रति), वारो (बलि जाएँ) कोटि (असंख्य) सरूप (रूपवती स्त्रियाँ) ॥"
     ],
     "english_gloss": [
-      "pativrita (pativrita) mailee (mailee) bhalee (bhal (spiritual sense)) , kaalee (death/time) kuchal (kuchal) kuroop (kuroop) .",
-      "pativrita (pativrita) ke (of) roop (form) par (but/upon) , vaaro (sacrifice) koti (crores/millions) saroop (true spiritual form) ."
+      "pativrata (a devoted wife) mailee (though soiled) bhalee (is still worthy), kaalee (dark-complexioned) kuchal (frail) kuroop (or ill-favoured) .",
+      "pativrata (her chastity's) ke (of) roop (virtue and beauty) par (upon), vaaro (sacrificed are) koti (millions of) saroop (beautiful women) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "पतिव्रता स्त्री मैली हो, काली हो या कुरूप हो, फिर भी भली है;\nउसके पतिव्रता-धर्म पर करोड़ों रूपवती स्त्रियाँ न्योछावर हैं।",
+    "english_translation": "A devoted wife, though soiled, dark or ill-favoured, is still precious;\nmillions of beauties are sacrificed to her virtue.",
+    "translation_hindi": "पतिव्रता स्त्री मैली हो, काली हो या कुरूप हो, फिर भी भली है;\nउसके पतिव्रता-धर्म पर करोड़ों रूपवती स्त्रियाँ न्योछावर हैं।",
+    "translation_english": "A devoted wife, though soiled, dark or ill-favoured, is still precious;\nmillions of beauties are sacrificed to her virtue.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सौंदर्य से ऊपर चरित्र**: बाहरी रूप क्षणभंगुर है; पतिव्रता का नैतिक बल और आत्मीय निष्ठा उससे कहीं महान है।\n2. **आध्यात्मिक अर्थ**: आत्मा की पवित्रता और ईश्वर के प्रति एकनिष्ठा भी सब सांसारिक आकर्षणों से श्रेष्ठ है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20023,18 +20023,18 @@ window.KABIR_DATA = {
       "राजा-परजा जेहि रुचें, शीश देई ले जाय ॥"
     ],
     "hindi_gloss": [
-      "प्रेम (परम प्रेम/इश्क) न (नहीं) बाड़ी (बाड़ी का आध्यात्मिक भाव) ऊपजै (उत्पन्न होता है) , प्रेम (परम प्रेम/इश्क) न (नहीं) हाट (बाजार, संसार) बिकाय (बिकाय का आध्यात्मिक भाव) ।",
-      "राजा (आदर्श शासन/राज संबंधी) - परजा (परजा का आध्यात्मिक भाव) जेहि (यदि (को/में)) रुचें (रुचें का आध्यात्मिक भाव) , शीश (शीश का आध्यात्मिक भाव) देई (देई का आध्यात्मिक भाव) ले (लेकर) जाय (चली जाए) ॥"
+      "प्रेम (अनुराग) न (नहीं) बाड़ी (उद्यान में) ऊपजै (उत्पन्न होता), प्रेम (वह भाव) न (नहीं) हाट (बाजार में) बिकाय (बिकता है) ।",
+      "राजा-परजा (राजा और प्रजा दोनों) जेहि (जिसको) रुचें (प्रिय लगे), शीश (मस्तक) देई (अर्पित करके) ले (ग्रहण) जाय (करते हैं) ॥"
     ],
     "english_gloss": [
-      "prem (Divine Love) n (not) baadaee (baadaee) oopajai (arises/is born) , prem (Divine Love) n (not) haat (marketplace, transient world) bikaay (bikaay) .",
-      "raaja (realm/kingdom related) - paraja (paraja) jehi (if (unto/in)) ruchen (ruchen) , sheesh (sheesh) deee (deee) le (taking/having taken) jaay (may depart) ."
+      "prem (love) na (never) baadee (in a garden) oopajai (grows), prem (that feeling) na (nor) haat (in the marketplace) bikaay (is sold) .",
+      "raajaa-parajaa (kings and subjects alike) jehi (whomever it pleases) ruchen (whom it appeals to), sheesh (their head) deee (offering) le (take it) jaay (and carry it away) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "प्रेम बाड़ी में नहीं उगता, न ही बाजार में बिकता है;\nराजा-प्रजा में जिसे यह प्रिय लगे, वह सिर देकर इसे ले जाता है।",
+    "english_translation": "Love does not grow in a garden, nor is it sold in the market;\nwhomever it pleases, whether king or commoner, gives up his head and carries it away.",
+    "translation_hindi": "प्रेम बाड़ी में नहीं उगता, न ही बाजार में बिकता है;\nराजा-प्रजा में जिसे यह प्रिय लगे, वह सिर देकर इसे ले जाता है।",
+    "translation_english": "Love does not grow in a garden, nor is it sold in the market;\nwhomever it pleases, whether king or commoner, gives up his head and carries it away.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **प्रेम अप्राप्य वस्तु**: प्रेम न खेती से उगता है न धन से खरीदा जाता; वह केवल आत्म-समर्पण से मिलता है।\n2. **सर्वस्व त्याग**: प्रेम पाने के लिए सिर देने की तैयारी चाहिए—अर्थात् अहंकार और ममता का पूर्ण त्याग।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20059,18 +20059,18 @@ window.KABIR_DATA = {
       "लोभी शीश न दे सके, नाम प्रेम का लेय ॥"
     ],
     "hindi_gloss": [
-      "प्रेम (परम प्रेम/इश्क) प्याला (पात्र) जो (जिससे) पिये (पिय (सधुक्कड़ी भाव)) , शीश (शीश का आध्यात्मिक भाव) दक्षिणा (दक्षिणा का आध्यात्मिक भाव) देय (देय का आध्यात्मिक भाव) ।",
-      "लोभी (लोभ/लालच) शीश (शीश का आध्यात्मिक भाव) न (नहीं) दे (के/पास) सके (सके/समर्थ हुए) , नाम (परम पावन नाम) प्रेम (परम प्रेम/इश्क) का (का/संबंध-सूचक) लेय (लेय का आध्यात्मिक भाव) ॥"
+      "प्रेम (अनुराग का) प्याला (कटोरा) जो (जो जन) पिये (पान करता है), शीश (मस्तक) दक्षिणा (भेंट में) देय (अर्पित करता है) ।",
+      "लोभी (लोभी व्यक्ति) शीश (मस्तक) न (नहीं) दे (अर्पित) सके (कर पाता), नाम (प्रभु-नाम) प्रेम (अनुराग) का (संबंध-सूचक) लेय (केवल लेता है) ॥"
     ],
     "english_gloss": [
-      "prem (Divine Love) pyaala (cup) jo (that) piye (piy (spiritual sense)) , sheesh (sheesh) dakshina (dakshina) dey (dey) .",
-      "lobhee (greed/avarice) sheesh (sheesh) n (not) de (of/unto) sake (could/were able) , naam (Divine Name) prem (Divine Love) ka (of) ley (ley) ."
+      "prem (of love) pyaalaa (the cup) jo (whoever) piye (drinks), sheesh (his head) dakshinaa (as an offering) dey (gives) .",
+      "lobhee (the greedy one) sheesh (his head) na (cannot) de (offer) sake (manage to), naam (only the name) prem (of love) kaa (of) ley (takes) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो प्रेम का प्याला पीता है, वह सिर दक्षिणा में देता है;\nलोभी सिर नहीं दे सकता, वह केवल प्रेम का नाम लेता है।",
+    "english_translation": "Whoever drinks the cup of love offers his head as the price;\nthe greedy cannot surrender his head—he merely takes the name of love.",
+    "translation_hindi": "जो प्रेम का प्याला पीता है, वह सिर दक्षिणा में देता है;\nलोभी सिर नहीं दे सकता, वह केवल प्रेम का नाम लेता है।",
+    "translation_english": "Whoever drinks the cup of love offers his head as the price;\nthe greedy cannot surrender his head—he merely takes the name of love.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **प्रेम की कीमत**: प्रेम का प्याला मुफ्त नहीं; उसकी दक्षिणा स्वयं का सिर यानी अहं-त्याग है।\n2. **लोभी की विफलता**: जो सिर देने को तैयार नहीं, वह प्रेम को केवल शब्दों में गाता है, अनुभव में नहीं पाता।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20095,18 +20095,18 @@ window.KABIR_DATA = {
       "एक पहर हरि नाम बिन, मुक्ति कैसे होय ॥"
     ],
     "hindi_gloss": [
-      "पाँच (पाँच (सधुक्कड़ी भाव)) पहर (पहर का आध्यात्मिक भाव) धन्धे (धन्धे का आध्यात्मिक भाव) गया (चला गया) , तीन (तीन (सधुक्कड़ी भाव)) पहर (पहर का आध्यात्मिक भाव) गया (चला गया) सोय (वही/सो गया) ।",
-      "एक (समान/एक जैसे) पहर (पहर का आध्यात्मिक भाव) हरि (दुख-हर्ता परमात्मा) नाम (परम पावन नाम) बिन (बिना/रहित) , मुक्ति (मोक्ष/परम मुक्ति) कैसे (किस प्रकार) होय (होता है, संभव होता है) ॥"
+      "पाँच (पाँचों) पहर (प्रहर) धन्धे (काम-काज में) गया (व्यतीत हुए), तीन (तीनों) पहर (समय) गया (बीते) सोय (अचेत निद्रा में) ।",
+      "एक (एक भी) पहर (प्रहर) हरि (हरि के) नाम (प्रभु-नाम) बिन (बिना), मुक्ति (कैवल्य) कैसे (किस प्रकार) होय (संभव है) ॥"
     ],
     "english_gloss": [
-      "paanch (paanch (spiritual sense)) pahar (pahar) dhandhe (dhandhe) gaya (has departed) , teen (teen (spiritual sense)) pahar (pahar) gaya (has departed) soy (that same/slept) .",
-      "ek (equal and one) pahar (pahar) hari (The Lord who dispels grief (Hari)) naam (Divine Name) bin (without/devoid of) , mukti (liberation/salvation) kaise (how) hoy (comes to pass, happens naturally) ."
+      "paanch (five) pahar (watches of the day) dhandhe (in worldly business) gaya (have passed), teen (three) pahar (watches) gaya (go) soy (in unconscious sleep) .",
+      "ek (if even one) pahar (watch) hari (of Hari) naam (the Name) bin (without), mukti (liberation) kaise (how) hoy (can be attained) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "पाँच पहर दुनिया के धंधे में बीत गए, तीन पहर नींद में;\nयदि एक भी प्रहर हरि-नाम बिना बीते, तो मुक्ति कैसे हो?",
+    "english_translation": "Five watches pass in worldly business, three in sleep;\nif even one watch passes without Hari's Name, how can liberation be won?",
+    "translation_hindi": "पाँच पहर दुनिया के धंधे में बीत गए, तीन पहर नींद में;\nयदि एक भी प्रहर हरि-नाम बिना बीते, तो मुक्ति कैसे हो?",
+    "translation_english": "Five watches pass in worldly business, three in sleep;\nif even one watch passes without Hari's Name, how can liberation be won?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **समय का हिसाब**: दिन-रात के अधिकांश प्रहर धंधे और निद्रा में चले जाते हैं; साधना के लिए समय निकालना ही साधक की समझदारी है।\n2. **नाम-स्मरण अनिवार्य**: जीवन का एक भी क्षण बिना प्रभु-स्मरण बिताना ही बंधन का कारण है; नाम ही मुक्ति का द्वार है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20131,18 +20131,18 @@ window.KABIR_DATA = {
       "कहे कबीर सेवक नहीं, चाहै चौगुना दाम ॥"
     ],
     "hindi_gloss": [
-      "फल (परिणाम, आत्मिक सिद्धि) कारण (कारण का आध्यात्मिक भाव) सेवा (समर्पित भक्ति) करे (करता है) , करे (करता है) न (नहीं) मन (मन/चित्त) से (से/द्वारा) काम (कामना/वासना) ।",
-      "कहे (कहकर) कबीर (संत कबीर जी) सेवक (अनन्य सेवक/दास) नहीं (कदापि नहीं/नकार) , चाहै (चाहै (सधुक्कड़ी भाव)) चौगुना (चौगुना का आध्यात्मिक भाव) दाम (दाम का आध्यात्मिक भाव) ॥"
+      "फल (लाभ) कारण (के हेतु) सेवा (उपासना) करे (करता है), करे (क्रियान्वित करता है) न (नहीं) मन (चित्त) से (द्वारा) काम (कर्तव्य) ।",
+      "कहे (कहते हैं) कबीर (संत कबीर) सेवक (सच्चा सेवक) नहीं (नहीं है), चाहै (माँगता है) चौगुना (चार गुना) दाम (प्रतिफल) ॥"
     ],
     "english_gloss": [
-      "phal (fruit, divine realization) kaaran (kaaran) seva (devoted service) kare (makes) , kare (makes) n (not) man (mind/inner consciousness) se (from/by) kaam (lust/desire) .",
-      "kahe (saying) kabeer (Sant Kabir) sevak (devoted servant) naheen (not/never) , chaahai (chaahai (spiritual sense)) chauguna (chauguna) daam (daam) ."
+      "phal (for reward) kaaran (for the sake of) seva (worship) kare (he performs), kare (he acts) na (not) man (with his heart) se (through) kaam (his duty) .",
+      "kahe (says) kabeer (Kabir) sevak (a servant) nahin (he is not), chaahai (he demands) chaugunaa (fourfold) daam (payment) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "जो फल के लिए सेवा करता है, वह मन से कर्तव्य नहीं करता;\nकबीर कहते हैं वह सेवक नहीं, वह तो चौगुना दाम चाहता है।",
+    "english_translation": "Whoever serves for reward does not act from the heart;\nKabir says he is no servant—he is demanding fourfold payment.",
+    "translation_hindi": "जो फल के लिए सेवा करता है, वह मन से कर्तव्य नहीं करता;\nकबीर कहते हैं वह सेवक नहीं, वह तो चौगुना दाम चाहता है।",
+    "translation_english": "Whoever serves for reward does not act from the heart;\nKabir says he is no servant—he is demanding fourfold payment.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सार्थक सेवा**: फल की अपेक्षा से की गई सेवा सौदा बन जाती है, सेवा नहीं रहती।\n2. **निष्काम भक्ति**: सच्चा सेवक बिना प्रतिफल चाहे मन से कर्तव्य निभाता है; स्वार्थी तो लाभ बढ़ाने की ही चिंता करता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20167,18 +20167,18 @@ window.KABIR_DATA = {
       "जाके संग दस-बीस हैं, ताको नाम महन्त ॥"
     ],
     "hindi_gloss": [
-      "फूटी (फूटी का आध्यात्मिक भाव) आँख (आँख का आध्यात्मिक भाव) विवेक (विवेक का आध्यात्मिक भाव) की (की/संबंध-सूचक) , लखे (लखे का आध्यात्मिक भाव) ना (नहीं) सन्त (सन्त का आध्यात्मिक भाव) असन्त (असन्त का आध्यात्मिक भाव) ।",
-      "जाके (जिसके) संग (संग/साथ) दस (दस इंद्रियां/संख्या दस) - बीस (बीस (सधुक्कड़ी भाव)) हैं (है) , ताको (ताको का आध्यात्मिक भाव) नाम (परम पावन नाम) महन्त (महन्त का आध्यात्मिक भाव) ॥"
+      "फूटी (फूटी/बंद) आँख (दृष्टि) विवेक (भेदबुद्धि) की (संबंध-सूचक), लखे (देखता) ना (नहीं) सन्त (साधु को) असन्त (दुष्ट से) ।",
+      "जाके (जिस व्यक्ति के) संग (साथ में) दस-बीस (दस-बीस चेले) हैं (मौजूद हैं), ताको (उसी को) नाम (उपाधि) महन्त (महंत कहा जाता है) ॥"
     ],
     "english_gloss": [
-      "phootee (phootee) aankh (aankh) vivek (vivek) kee (of) , lakhe (lakhe) na (not) sant (sant) asant (asant) .",
-      "jaake (whose) sang (with/in company) das (ten) - bees (bees (spiritual sense)) hain (have) , taako (taako) naam (Divine Name) mahant (mahant) ."
+      "phootee (broken) aankh (eye) vivek (of discernment) kee (of), lakhe (sees) naa (not) sant (a saint) asant (from a sinner) .",
+      "jaake (whoever has) sang (in his company) das-bees (ten or twenty followers) hain (are present), taako (he alone) naam (gets the title) mahant (of mahant) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "विवेक की आँख फूटी है, वह संत और असंत में भेद नहीं कर पाती;\nजिसके साथ दस-बीस लोग हों, उसी को महंत का नाम मिल जाता है।",
+    "english_translation": "The eye of discernment is blind—it cannot tell a saint from a sinner;\nwhoever has ten or twenty followers is straightway called a mahant.",
+    "translation_hindi": "विवेक की आँख फूटी है, वह संत और असंत में भेद नहीं कर पाती;\nजिसके साथ दस-बीस लोग हों, उसी को महंत का नाम मिल जाता है।",
+    "translation_english": "The eye of discernment is blind—it cannot tell a saint from a sinner;\nwhoever has ten or twenty followers is straightway called a mahant.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **विवेकहीनता**: जिसमें साधु और असाधु को पहचानने की बुद्धि नहीं, वह भीड़ और पद के आधार पर धोखा खाता है।\n2. **पद बनाम पात्रता**: केवल चेलों की संख्या से कोई महंत नहीं बनता; आंतरिक त्याग और ज्ञान ही सच्ची गरिमा है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20203,18 +20203,18 @@ window.KABIR_DATA = {
       "मानुष से देवता किया करत न लागी बार ॥"
     ],
     "hindi_gloss": [
-      "बलिहारी (बलिहारी का आध्यात्मिक भाव) गुरु (सद्गुरु/गुरुदेव) आपनो (स्वयं/परमात्मा (लोग/समूह)) , घड़ी (घड़ी का आध्यात्मिक भाव) - घड़ी (घड़ी का आध्यात्मिक भाव) सौ (से) सौ (से) बार (द्वार) ।",
-      "मानुष (मनुष्य/मानव देह) से (से/द्वारा) देवता (देवता का आध्यात्मिक भाव) किया (किया/संपन्न किया) करत (करते) न (नहीं) लागी (प्रेम की लगन/विरहाग्नि) बार (द्वार) ॥"
+      "बलिहारी (सर्वस्व समर्पित) गुरु (सद्गुरु) आपनो (अपने), घड़ी-घड़ी (क्षण-क्षण) सौ (सैकड़ों) सौ (सैकड़ों गुना) बार (बारंबार) ।",
+      "मानुष (मनुष्य) से (को) देवता (दिव्य स्वरूप) किया (बना दिया) करत (करने में) न (नहीं) लागी (लगी) बार (देर) ॥"
     ],
     "english_gloss": [
-      "balihaaree (balihaaree) guru (True Spiritual Master) aapano (Himself/oneself (folk/plural)) , ghadaee (ghadaee) - ghadaee (ghadaee) sau (from/with) sau (from/with) baar (door) .",
-      "maanush (human being) se (from/by) devata (devata) kiya (performed/done) karat (doing) n (not) laagee (flame of longing) baar (door) ."
+      "balihaaree (I offer my all) guru (to my Guru) aapano (my own), ghadee-ghadee (every moment) sau (a hundredfold) sau (hundreds of) baar (times) .",
+      "maanush (a human being) se (into) devataa (a god) kiya (he transformed) karat (in doing so) na (not) laagee (took) baar (even a moment) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "मैं अपने गुरु पर प्रत्येक क्षण सौ-सौ बार बलिहारी हूँ;\nउन्होंने मनुष्य को देवता बना दिया, इसमें जरा भी देर नहीं लगी।",
+    "english_translation": "I offer myself to my Guru a hundred hundred times at every moment;\nhe transformed a mortal into a god, and it took him not a moment.",
+    "translation_hindi": "मैं अपने गुरु पर प्रत्येक क्षण सौ-सौ बार बलिहारी हूँ;\nउन्होंने मनुष्य को देवता बना दिया, इसमें जरा भी देर नहीं लगी।",
+    "translation_english": "I offer myself to my Guru a hundred hundred times at every moment;\nhe transformed a mortal into a god, and it took him not a moment.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **गुरु-कृपा की गति**: सद्गुरु की कृपा एक क्षण में जीव की चेतना को देवत्व तक ऊँचा उठा सकती है।\n2. **कृतज्ञता**: गुरु के इस अनुपम ऋण के लिए भक्त प्रत्येक श्वास पर बलिहारी होना चाहता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20239,18 +20239,18 @@ window.KABIR_DATA = {
       "नाना नाच दिखाय कर, राखे अपने साथ ॥"
     ],
     "hindi_gloss": [
-      "बाजीगर (जादूगर/बाजीगर प्रभु) का (का/संबंध-सूचक) बांदरा (बांदरा का आध्यात्मिक भाव) , ऐसा (ऐसा/इस प्रकार का) जीव (प्राणी/जीवात्मा) मन (मन/चित्त) के (के/संबंध-सूचक) साथ (संग) ।",
-      "नाना (अनेक प्रकार के) नाच (नाच का आध्यात्मिक भाव) दिखाय (दिखाय का आध्यात्मिक भाव) कर (करके) , राखे (राखे का आध्यात्मिक भाव) अपने (अपने/स्वयं के) साथ (संग) ॥"
+      "बाजीगर (मदारी) का (संबंध-सूचक) बांदरा (बंदर), ऐसा (इसी प्रकार का) जीव (प्राणी) मन (चित्त) के (संबंध-सूचक) साथ (सहचर्य में) ।",
+      "नाना (अनेक प्रकार के) नाच (करतब) दिखाय (दिखाते हुए) कर (करता हुआ), राखे (रखता है) अपने (स्वयं के) साथ (वश में) ॥"
     ],
     "english_gloss": [
-      "baajeegar (master magician/juggler) ka (of) baandara (baandara) , aisa (such/like this) jeev (living soul/creature) man (mind/inner consciousness) ke (of) saath (company) .",
-      "naana (various/manifold) naach (naach) dikhaay (dikhaay) kar (doing) , raakhe (raakhe) apane (one's own) saath (company) ."
+      "baajeegar (a juggler's) kaa (of) baandaraa (monkey), aisaa (just so is) jeev (the soul) man (with the mind) ke (of) saath (in company) .",
+      "naanaa (many kinds of) naach (dances) dikhaay (making it perform) kar (and thus), raakhe (keeps it) apane (his own) saath (with himself) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "यह जीव बाजीगर के बंदर के समान मन के साथ जुड़ा है;\nमन उसे अनेक प्रकार के नृत्य दिखाकर अपने साथ बनाए रखता है।",
+    "english_translation": "The soul is like a juggler's monkey, bound to the mind;\nthe mind makes it perform countless dances and keeps it under its sway.",
+    "translation_hindi": "यह जीव बाजीगर के बंदर के समान मन के साथ जुड़ा है;\nमन उसे अनेक प्रकार के नृत्य दिखाकर अपने साथ बनाए रखता है।",
+    "translation_english": "The soul is like a juggler's monkey, bound to the mind;\nthe mind makes it perform countless dances and keeps it under its sway.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मन के करतब**: मन बाजीगर है और जीव उसका बंदर; इच्छा-वासनाओं के संकेत पर जीव नाना प्रकार के नाच करता है।\n2. **मनोविजय की अनिवार्यता**: जब तक मन वश में नहीं, जीव बंधन से मुक्त नहीं; सद्गुरु की सहायता से ही इस मदारी पर नियंत्रण संभव है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20275,18 +20275,18 @@ window.KABIR_DATA = {
       "अन्दर की करनी से सब, निकले मुँह कई बात ॥"
     ],
     "hindi_gloss": [
-      "बानी (वाणी/संत-वचन) से (से/द्वारा) पह्चानिये (पह्चानिये का आध्यात्मिक भाव) , साम (साम का आध्यात्मिक भाव) चोर (चोर का आध्यात्मिक भाव) की (की/संबंध-सूचक) घात (घात का आध्यात्मिक भाव) ।",
-      "अन्दर (अन्दर का आध्यात्मिक भाव) की (की/संबंध-सूचक) करनी (कर्म/सदाचार) से (से/द्वारा) सब (सब/समस्त) , निकले (निकले का आध्यात्मिक भाव) मुँह (मुँह का आध्यात्मिक भाव) कई (कई का आध्यात्मिक भाव) बात (कथन) ॥"
+      "बानी (वाणी) से (द्वारा) पह्चानिये (पहचानना चाहिए), साम (जैसे) चोर (ठग) की (संबंध-सूचक) घात (चाल/घात) ।",
+      "अन्दर (भीतर) की (संबंध-सूचक) करनी (करनी/आचरण) से (द्वारा) सब (सारी), निकले (बाहर प्रकट होती हैं) मुँह (मुख से) कई (कई प्रकार की) बात (कथन) ॥"
     ],
     "english_gloss": [
-      "baanee (divine speech/utterance) se (from/by) pahchaaniye (pahchaaniye) , saam (saam) chor (chor) kee (of) ghaat (ghaat) .",
-      "andar (andar) kee (of) karanee (righteous deeds/actions) se (from/by) sab (all) , nikale (nikale) munh (munh) kaee (kaee) baat (word/matter) ."
+      "baanee (speech) se (by) pahchaanaiye (one should recognize), saam (just as) chor (a thief's) kee (of) ghaat (deceitful move) .",
+      "andar (within) kee (of) karanee (one's deeds) se (by) sab (all), nikale (emerge) munh (from the mouth) kaee (in many) baat (words) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "वाणी से पहचानो, जैसे चोर की चाल पकड़ी जाती है;\nभीतर की करनी सब मुख से अनेक बातों में प्रकट होती है।",
+    "english_translation": "Recognize a person by his speech, just as a thief is betrayed by his stealthy move;\nall that is done within emerges through the mouth in many words.",
+    "translation_hindi": "वाणी से पहचानो, जैसे चोर की चाल पकड़ी जाती है;\nभीतर की करनी सब मुख से अनेक बातों में प्रकट होती है।",
+    "translation_english": "Recognize a person by his speech, just as a thief is betrayed by his stealthy move;\nall that is done within emerges through the mouth in many words.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **वाणी आचरण का दर्पण**: मनुष्य जैसा भीतर से है, उसकी बोली उसे प्रकट कर देती है; चालाकी और कपट जल्दी पकड़े जाते हैं।\n2. **अंतःकरण की स्वच्छता**: जो भीतर साधता है, वही मुख से निकलता है; इसलिए वाणी को संयमित और सत्य बनाना आवश्यक है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20311,18 +20311,18 @@ window.KABIR_DATA = {
       "कहा काज संसार से, तुझे धनी से काम ॥"
     ],
     "hindi_gloss": [
-      "बाहर (बाहर का आध्यात्मिक भाव) क्या (क्या/किस प्रकार) दिखलाईए (दिखलाईए का आध्यात्मिक भाव) , अन्तर (अन्तर का आध्यात्मिक भाव) जपिए (जपिए का आध्यात्मिक भाव) राम (सर्वव्यापी परमात्मा) ।",
-      "कहा (क्या/कहाँ) काज (कार्य/प्रयोजन) संसार (संसार/जगत) से (से/द्वारा) , तुझे (तुझे का आध्यात्मिक भाव) धनी (संपदा) से (से/द्वारा) काम (कामना/वासना) ॥"
+      "बाहर (बाहरी ठाट) क्या (क्यों) दिखलाईए (प्रदर्शित करना), अन्तर (अंतःकरण में) जपिए (स्मरण करना चाहिए) राम (प्रभु का नाम) ।",
+      "कहा (क्या) काज (प्रयोजन) संसार (जगत) से (के साथ), तुझे (तुम्हें) धनी (स्वामी) से (से ही) काम (प्रयोजन) ॥"
     ],
     "english_gloss": [
-      "baahar (baahar) kya (what) dikhalaaeee (dikhalaaeee) , antar (antar) japie (japie) raam (The All-Pervading Lord (Ram)) .",
-      "kaha (what/where) kaaj (work/purpose) sansaar (mortal world) se (from/by) , tujhe (tujhe) dhanee (wealth) se (from/by) kaam (lust/desire) ."
+      "baahar (outward show) kya (why) dikhalaaiye (display), antar (within the heart) japiye (you should repeat) raam (the Name of Ram) .",
+      "kahaa (what) kaaj (business) sansaar (with the world) se (have you), tujhe (for you) dhanee (the Lord) se (alone) kaam (have dealings) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "बाहर क्या दिखाओ? भीतर ही राम-नाम जपो;\nसंसार से तुम्हारा क्या काम? तुम्हें तो स्वामी से ही काम है।",
+    "english_translation": "Why make an outward show? Repeat Ram's Name within your heart;\nwhat business have you with the world? Your dealings are with the Lord alone.",
+    "translation_hindi": "बाहर क्या दिखाओ? भीतर ही राम-नाम जपो;\nसंसार से तुम्हारा क्या काम? तुम्हें तो स्वामी से ही काम है।",
+    "translation_english": "Why make an outward show? Repeat Ram's Name within your heart;\nwhat business have you with the world? Your dealings are with the Lord alone.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **दिखावे की साधना**: बाहरी आडंबर और दिखावटी जप से मन नहीं बदलता; सच्ची उपासना भीतर होती है।\n2. **धनी से नाता**: संसार अस्थिर है, परमात्मा स्थिर आधार है; साधक का वास्तविक संबंध उसी स्वामी से है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20347,18 +20347,18 @@ window.KABIR_DATA = {
       "एक कबीरा ना मुआ, जेहि के राम अधार ॥"
     ],
     "hindi_gloss": [
-      "बैद (बैद (सधुक्कड़ी भाव)) मुआ (मुआ का आध्यात्मिक भाव) रोगी (भव-रोग/व्याधि) मुआ (मुआ का आध्यात्मिक भाव) , मुआ (मुआ का आध्यात्मिक भाव) सकल (सम्पूर्ण/सब) संसार (संसार/जगत) ।",
-      "एक (समान/एक जैसे) कबीरा (संत कबीर जी) ना (नहीं) मुआ (मुआ का आध्यात्मिक भाव) , जेहि (यदि (को/में)) के (के/संबंध-सूचक) राम (सर्वव्यापी परमात्मा) अधार (आधार/आश्रय) ॥"
+      "बैद (चिकित्सक) मुआ (चल बसा) रोगी (रुग्ण) मुआ (मृत्यु को प्राप्त हुआ), मुआ (नष्ट हुआ) सकल (समस्त) संसार (जगत) ।",
+      "एक (एकमात्र) कबीरा (भक्त कबीर) ना (नहीं) मुआ (मृत्यु को प्राप्त हुआ), जेहि (जिसके) के (संबंध-सूचक) राम (प्रभु) अधार (सहारा) ॥"
     ],
     "english_gloss": [
-      "baid (baid (spiritual sense)) mua (mua) rogee (spiritual ailment/disease) mua (mua) , mua (mua) sakal (all/entire) sansaar (mortal world) .",
-      "ek (equal and one) kabeera (Sant Kabir) na (not) mua (mua) , jehi (if (unto/in)) ke (of) raam (The All-Pervading Lord (Ram)) adhaar (foundation/support) ."
+      "baid (the physician) muaa (has died) rogee (the patient) muaa (has died), muaa (has perished) sakal (the entire) sansaar (world) .",
+      "ek (one alone) kabeeraa (Kabir) naa (did not) muaa (die), jehi (whose) ke (of) raam (Lord Ram) adhaar (is the support) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "वैद्य मर गया, रोगी मर गया, सारा संसार मर गया;\nएक कबीर नहीं मरा, जिसके राम आधार हैं।",
+    "english_translation": "The physician is dead, the patient is dead, the whole world is dead;\nKabir alone has not died, for Lord Ram is his support.",
+    "translation_hindi": "वैद्य मर गया, रोगी मर गया, सारा संसार मर गया;\nएक कबीर नहीं मरा, जिसके राम आधार हैं।",
+    "translation_english": "The physician is dead, the patient is dead, the whole world is dead;\nKabir alone has not died, for Lord Ram is his support.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मृत्यु से कोई न बचा**: चिकित्सक भी मरता है और रोगी भी; सांसारिक सहारे अंततः टूट जाते हैं।\n2. **राम-आधारित जीवन**: जिसका आधार परमात्मा है, वह मृत्यु के भय से मुक्त होकर आत्म-जीवन में स्थिर रहता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20383,18 +20383,18 @@ window.KABIR_DATA = {
       "कह कबीर कुछ भेद नाहिं, कहां रंक कहां राय ॥"
     ],
     "hindi_gloss": [
-      "भक्ति (भक्ति (सधुक्कड़ी भाव)) गेंद (गेंद का आध्यात्मिक भाव) चौगान (चौगान का आध्यात्मिक भाव) की (की/संबंध-सूचक) , भावे (प्रेम-भाव) कोई (कोई भी जन) ले (लेकर) जाय (चली जाए) ।",
-      "कह (कहकर) कबीर (संत कबीर जी) कुछ (कुछ भी/तनिक) भेद (रहस्य) नाहिं (नहीं) , कहां (कहकर) रंक (रंक का आध्यात्मिक भाव) कहां (कहकर) राय (राय का आध्यात्मिक भाव) ॥"
+      "भक्ति (उपासना) गेंद (गोला) चौगान (खेल-मैदान) की (संबंध-सूचक), भावे (जिसे प्रिय लगे) कोई (कोई जन) ले (उठा) जाय (ले जा सकता है) ।",
+      "कह (कहते हैं) कबीर (संत कबीर) कुछ (कोई) भेद (अंतर) नाहिं (नहीं), कहां (किस स्थान पर) रंक (दरिद्र) कहां (और कहाँ) राय (राजा) ॥"
     ],
     "english_gloss": [
-      "bhakti (bhakti (spiritual sense)) gend (gend) chaugaan (chaugaan) kee (of) , bhaave (emotion) koee (anyone) le (taking/having taken) jaay (may depart) .",
-      "kah (saying) kabeer (Sant Kabir) kuchh (anything/something) bhed (secret) naahin (not) , kahaan (saying) rank (rank) kahaan (saying) raay (raay) ."
+      "bhakti (devotion) gend (is a ball) chaugaan (on the playing field) kee (of), bhaave (whoever it pleases) koi (anyone) le (may pick it up) jaay (and carry it off) .",
+      "kah (says) kabeer (Kabir) kuchh (no) bhed (distinction) naahin (is there), kahaan (where) rank (the pauper) kahaan (and where) raay (the king) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "भक्ति चौगान की गेंद है, जिसे भावे कोई ले जाए;\nकबीर कहते हैं—इसमें कोई भेद नहीं, कहाँ दरिद्र और कहाँ राजा।",
+    "english_translation": "Devotion is a ball on the field of play; whoever it pleases may pick it up and carry it away.\nKabir says: there is no distinction here—what of the pauper, what of the king?",
+    "translation_hindi": "भक्ति चौगान की गेंद है, जिसे भावे कोई ले जाए;\nकबीर कहते हैं—इसमें कोई भेद नहीं, कहाँ दरिद्र और कहाँ राजा।",
+    "translation_english": "Devotion is a ball on the field of play; whoever it pleases may pick it up and carry it away.\nKabir says: there is no distinction here—what of the pauper, what of the king?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **भक्ति सबके लिए खुली**: जैसे मैदान की गेंद किसी भी खिलाड़ी के हाथ लग सकती है, वैसे भक्ति का द्वार धनी-निर्धन सबके लिए समान है।\n2. **पात्रता का आधार**: भक्ति जाति, पद या धन से नहीं, प्रेम और भाव से मिलती है; जो जितना भावुक, उतना ही निकट।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20419,18 +20419,18 @@ window.KABIR_DATA = {
       "इक दिन ऐसा आएगा, मैं रौंदूंगी तोहि ॥"
     ],
     "hindi_gloss": [
-      "माटी (मृत्तिका, नश्वर देह) कहे (कहकर) कुम्हार (माटी गढ़ने वाला, परम विधाता) से (से/द्वारा) , तू (तू/परमात्मा) क्या (क्या/किस प्रकार) रौंदे (पैरों से कुचलना, विवश करना) मोहि (मुझको/मुझे) ।",
-      "इक (एक ही) दिन (दिवस) ऐसा (ऐसा/इस प्रकार का) आएगा (आएगा का आध्यात्मिक भाव) , मैं (मैं/यह दास) रौंदूंगी (रौंदूंगी का आध्यात्मिक भाव) तोहि (तुझको/तुम्हें) ॥"
+      "माटी (मिट्टी) कहे (कहती है) कुम्हार (कुंभकार) से (को), तू (तुम) क्या (क्यों) रौंदे (कुचलते हो) मोहि (मुझको) ।",
+      "इक (एक) दिन (समय) ऐसा (वह दिन) आएगा (उपस्थित होगा), मैं (स्वयं) रौंदूंगी (कुचल डालूँगी) तोहि (तुम्हें) ॥"
     ],
     "english_gloss": [
-      "maatee (clay, mortal human vessel) kahe (saying) kumhaar (potter, Divine Creator) se (from/by) , too (Thou) kya (what) raunde (trample upon, mold with force) mohi (unto me) .",
-      "ik (in one) din (day) aisa (such/like this) aaega (aaega) , main (I/this humble servant) raundoongee (raundoongee) tohi (unto thee) ."
+      "maatee (the clay) kahe (says) kumhaar (to the potter) se (to), too (you) kya (why) raundate (tread upon) mohi (me) .",
+      "ik (one) din (day) aisaa (such) aaegaa (will come), main (I myself) raundoongee (shall trample) tohi (you) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "मिट्टी कुम्हार से कहती है—तू मुझे क्यों रौंदता है?\nएक दिन ऐसा आएगा, जब मैं तुझे रौंद डालूँगी।",
+    "english_translation": "The clay says to the potter: why do you tread upon me?\nA day will come when I shall tread upon you in return.",
+    "translation_hindi": "मिट्टी कुम्हार से कहती है—तू मुझे क्यों रौंदता है?\nएक दिन ऐसा आएगा, जब मैं तुझे रौंद डालूँगी।",
+    "translation_english": "The clay says to the potter: why do you tread upon me?\nA day will come when I shall tread upon you in return.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **चक्रव्यूह का बोध**: मिट्टी और कुम्हार का संवाद जीवन-मृत्यु के चक्र और अहंकार की क्षणिकता का सूक्ष्म चित्रण है।\n2. **विनम्रता की शिक्षा**: जो आज किसी को कुचल रहा है, कल वही किसी और के हाथों मिट्टी बन सकता है; अतः सत्ता का दुरुपयोग न करें।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20455,18 +20455,18 @@ window.KABIR_DATA = {
       "भगतां के पीछे लगे, सम्मुख भागे सोय ॥"
     ],
     "hindi_gloss": [
-      "माया (सांसारिक माया/भ्रम) छाया (छाया (सधुक्कड़ी भाव)) एक (समान/एक जैसे) सी (स (सधुक्कड़ी भाव)) , बिरला (बिरला का आध्यात्मिक भाव) जाने (प्राण/जीवन) कोय (कोई भी) ।",
-      "भगतां (भक्त/सेवक) के (के/संबंध-सूचक) पीछे (पीछे का आध्यात्मिक भाव) लगे (लगकर/संलग्न होकर) , सम्मुख (सम्मुख का आध्यात्मिक भाव) भागे (किस्मत) सोय (वही/सो गया) ॥"
+      "माया (भ्रम-शक्ति) छाया (प्रतिबिंब) एक (समान) सी (जैसी), बिरला (दुर्लभ कोई) जाने (पहचाने) कोय (व्यक्ति) ।",
+      "भगतां (भक्तों) के (संबंध-सूचक) पीछे (पीछे-पीछे) लगे (लिपटी रहती है), सम्मुख (आमने-सामने होने पर) भागे (भाग जाती है) सोय (वही माया) ॥"
     ],
     "english_gloss": [
-      "maaya (cosmic illusion/Maya) chhaaya (chhaaya (spiritual sense)) ek (equal and one) see (s (spiritual sense)) , birala (birala) jaane (life/soul) koy (anyone) .",
-      "bhagataan (devotee) ke (of) peechhe (peechhe) lage (attaching/cleaving unto) , sammukh (sammukh) bhaage (fortune/destiny) soy (that same/slept) ."
+      "maayaa (Maya) chhaayaa (is like a shadow) ek (the same) see (in kind), biralaa (rare is the one) jaane (who knows it) koy (person) .",
+      "bhagataan (the devotees') ke (of) peechhe (behind them) lage (it follows), sammukh (confronted face to face) bhaage (it flees) soy (that very Maya) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "माया छाया के समान है, इसे विरला ही जानता है;\nवह भक्तों के पीछे लगी रहती है, और सामने पड़ते ही भाग जाती है।",
+    "english_translation": "Maya is like a shadow, and few there are who know it;\nit follows the devotees behind, but flees when confronted face to face.",
+    "translation_hindi": "माया छाया के समान है, इसे विरला ही जानता है;\nवह भक्तों के पीछे लगी रहती है, और सामने पड़ते ही भाग जाती है।",
+    "translation_english": "Maya is like a shadow, and few there are who know it;\nit follows the devotees behind, but flees when confronted face to face.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **छाया-रूप माया**: जैसे छाया पीछे लगी रहती है पर पकड़ में नहीं आती, वैसे माया इंद्रियों और मन को भ्रमित करती है।\n2. **सामना करने पर पलायन**: जो साधक विवेक से माया का सामना करता है, वह उसके सामने टिक नहीं पाती; भय और मोह स्वयं भाग जाते हैं।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20491,18 +20491,18 @@ window.KABIR_DATA = {
       "आशा तृष्णा न मरी, कह गए दास कबीर ॥"
     ],
     "hindi_gloss": [
-      "माया (सांसारिक माया/भ्रम) मरी (मरी का आध्यात्मिक भाव) न (नहीं) मन (मन/चित्त) मरा (मरा का आध्यात्मिक भाव) , मर (मर का आध्यात्मिक भाव) - मर (मर का आध्यात्मिक भाव) गए (बीतते) शरीर (शरीर का आध्यात्मिक भाव) ।",
-      "आशा (आशा का आध्यात्मिक भाव) तृष्णा (तृष्णा का आध्यात्मिक भाव) न (नहीं) मरी (मरी का आध्यात्मिक भाव) , कह (कहकर) गए (बीतते) दास (अनन्य सेवक/भक्त) कबीर (संत कबीर जी) ॥"
+      "माया (मोह-शक्ति) मरी (नष्ट हुई) न (नहीं) मन (चित्त) मरा (नियंत्रित हुआ), मर-मर (बार-बार मरकर) गए (नष्ट हुए) शरीर (देह) ।",
+      "आशा (आकांक्षा) तृष्णा (पिपासा) न (नहीं) मरी (समाप्त हुई), कह (कहकर) गए (कथन छोड़ गए हैं) दास (सेवक) कबीर (संत कबीर) ॥"
     ],
     "english_gloss": [
-      "maaya (cosmic illusion/Maya) maree (maree) n (not) man (mind/inner consciousness) mara (mara) , mar (mar) - mar (mar) gae (went) shareer (shareer) .",
-      "aasha (aasha) trishna (trishna) n (not) maree (maree) , kah (saying) gae (went) daas (devoted servant) kabeer (Sant Kabir) ."
+      "maayaa (Maya) maree (has not died) na (nor) man (has the mind) maraa (been subdued), mar-mar (dying again and again) gae (perished) shareer (the bodies) .",
+      "aashaa (hope) trishnaa (and craving) na (have not) maree (died), kah (saying) gae (went forth) daas (the servant) kabeer (Kabir) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "माया नहीं मरी, न मन मरा—शरीर मर-मरकर नष्ट हो गया;\nआशा और तृष्णा नहीं मिटी, ऐसा दास कबीर कह गए हैं।",
+    "english_translation": "Maya has not died, nor has the mind been subdued—the body has perished again and again;\nhope and craving have not died, so says the servant Kabir.",
+    "translation_hindi": "माया नहीं मरी, न मन मरा—शरीर मर-मरकर नष्ट हो गया;\nआशा और तृष्णा नहीं मिटी, ऐसा दास कबीर कह गए हैं।",
+    "translation_english": "Maya has not died, nor has the mind been subdued—the body has perished again and again;\nhope and craving have not died, so says the servant Kabir.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **अपूर्ण मृत्यु**: केवल शरीर का मरना पर्याप्त नहीं; जब तक माया, मन और तृष्णा जीवित हैं, जन्म-मरण का चक्र जारी रहता है।\n2. **आंतरिक मरण**: सच्चा साधक वासनाओं और आसक्ति को मारता है, तभी मन शांत और मुक्त होता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20527,18 +20527,18 @@ window.KABIR_DATA = {
       "जो कबिरा बैठा रहे, तो सिर करड़े दोष ॥"
     ],
     "hindi_gloss": [
-      "मार्ग (मार्ग का आध्यात्मिक भाव) चलते (चलते हुए/प्रस्थान करते हुए) जो (जिससे) गिरा (गिरा का आध्यात्मिक भाव) , ताकों (ताकों का आध्यात्मिक भाव) नाहि (नहीं) दोष (दोष का आध्यात्मिक भाव) ।",
-      "जो (जिससे) कबिरा (कबिरा का आध्यात्मिक भाव) बैठा (बैठा का आध्यात्मिक भाव) रहे (रहे हैं पर) , तो (तो फिर) सिर (शीश) करड़े (करड़े का आध्यात्मिक भाव) दोष (दोष का आध्यात्मिक भाव) ॥"
+      "मार्ग (पथ पर) चलते (चलते हुए) जो (जो जन) गिरा (गिर जाए), ताकों (उन्हें) नाहि (नहीं) दोष (अपराध) ।",
+      "जो (जो व्यक्ति) कबिरा (साधक कबीर) बैठा (निष्क्रिय) रहे (रह जाए), तो (तब) सिर (मस्तक पर) करड़े (भारी) दोष (कलंक) ॥"
     ],
     "english_gloss": [
-      "maarg (maarg) chalate (while departing/moving) jo (that) gira (gira) , taakon (taakon) naahi (not) dosh (dosh) .",
-      "jo (that) kabira (kabira) baitha (baitha) rahe (remain) , to (then indeed) sir (head) karadae (karadae) dosh (dosh) ."
+      "maarg (on the path) chalate (while walking) jo (whoever) giraa (falls), taakon (upon them) naahi (there is no) dosh (blame) .",
+      "jo (but one who) kabiraa (Kabir) baithaa (sits idle) rahe (remains sitting), to (then) sir (on his head) karade (a heavy) dosh (fault falls) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "मार्ग पर चलते हुए जो गिर पड़े, उन पर कोई दोष नहीं;\nजो कबीर बैठा ही रहे, तो उसके सिर पर कठोर दोष लगेगा।",
+    "english_translation": "Whoever stumbles while walking the path is not to blame;\nbut if one sits idle, a heavy fault rests upon his head.",
+    "translation_hindi": "मार्ग पर चलते हुए जो गिर पड़े, उन पर कोई दोष नहीं;\nजो कबीर बैठा ही रहे, तो उसके सिर पर कठोर दोष लगेगा।",
+    "translation_english": "Whoever stumbles while walking the path is not to blame;\nbut if one sits idle, a heavy fault rests upon his head.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **प्रयत्न में त्रुटि क्षम्य**: साधना-मार्ग पर चलते समय भूल या पतन हो जाए तो वह दोष नहीं, क्योंकि प्रयास सच्चा है।\n2. **निष्क्रियता का दोष**: जो जानते हुए भी मार्ग पर नहीं चलता, उसकी उपेक्षा ही सबसे बड़ा अपराध है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20563,18 +20563,18 @@ window.KABIR_DATA = {
       "कर का मन का डार दे, मन का मनका फेर ॥"
     ],
     "hindi_gloss": [
-      "माला (जपमाला/सुमिरनी) फेरत (फेरत का आध्यात्मिक भाव) जुग (युग/काल) भया (हुआ/हो गया) , फिरा (फिरा का आध्यात्मिक भाव) न (नहीं) मन (मन/चित्त) का (का/संबंध-सूचक) फेर (फिर) ।",
-      "कर (करके) का (का/संबंध-सूचक) मन (मन/चित्त) का (का/संबंध-सूचक) डार (छोड़ देना, त्यागना) दे (के/पास) , मन (मन/चित्त) का (का/संबंध-सूचक) मनका (माला का दाना, हृदय) फेर (फिर) ॥"
+      "माला (जपमाला) फेरत (घुमाते हुए) जुग (युग) भया (व्यतीत हुआ), फिरा (बदला) न (नहीं) मन (चित्त) का (संबंध-सूचक) फेर (मोड़) ।",
+      "कर (हाथ) का (संबंध-सूचक) मन (चित्त) का (संबंध-सूचक) डार (फेंक) दे (डाल), मन (चित्त) का (संबंध-सूचक) मनका (जप-मनका) फेर (भाव बदल) ॥"
     ],
     "english_gloss": [
-      "maala (rosary of beads) pherat (pherat) jug (age/epoch) bhaya (became) , phira (phira) n (not) man (mind/inner consciousness) ka (of) pher (again) .",
-      "kar (doing) ka (of) man (mind/inner consciousness) ka (of) daar (discard, cast away) de (of/unto) , man (mind/inner consciousness) ka (of) manaka (rosary bead, inner heart) pher (again) ."
+      "maalaa (rosary) pherat (turning) jug (an age) bhaya (has passed), phiraa (turned) na (not) man (the mind's) kaa (of) pher (turning) .",
+      "kar (of the hand) kaa (the bead) man (of the mind) kaa (the mind's) daar (cast away) de (throw), man (the mind's) kaa (own) manakaa (bead) pher (turn instead) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "माला फेरते-फेरते युग बीत गया, पर मन का फेर नहीं बदला;\nहाथ का मनका फेंक दे और मन का मनका फेर।",
+    "english_translation": "Ages passed while turning the rosary, yet the mind's turning never changed;\ncast away the bead of the hand, and turn the bead of the mind.",
+    "translation_hindi": "माला फेरते-फेरते युग बीत गया, पर मन का फेर नहीं बदला;\nहाथ का मनका फेंक दे और मन का मनका फेर।",
+    "translation_english": "Ages passed while turning the rosary, yet the mind's turning never changed;\ncast away the bead of the hand, and turn the bead of the mind.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **यंत्रवत् जप**: केवल हाथ से माला घुमाने से मन की वृत्ति नहीं बदलती; ऐसा जप युगों तक भी फल नहीं देता।\n2. **मन का मनका**: सच्चा जप मन को भीतर की ओर मोड़ना है—हर विचार को प्रभु-स्मरण में बदल देना।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20599,18 +20599,18 @@ window.KABIR_DATA = {
       "माँगन से मरना भला, यह सतगुरु की सीख ॥"
     ],
     "hindi_gloss": [
-      "माँगन (माँगन का आध्यात्मिक भाव) मरण (मृत्यु) समान (समान का आध्यात्मिक भाव) है (है कि) , मति (बुद्धि/समझ) माँगो (माँगो का आध्यात्मिक भाव) कोई (कोई भी जन) भीख (भीख का आध्यात्मिक भाव) ।",
-      "माँगन (माँगन का आध्यात्मिक भाव) से (से/द्वारा) मरना (मरण का प्रपंच) भला (अच्छा ही) , यह (यह संसार/यह देह) सतगुरु (सच्चे गुरु, पथप्रदर्शक) की (की/संबंध-सूचक) सीख (शिक्षा/उपदेश) ॥"
+      "माँगन (भिक्षा माँगना) मरण (मृत्यु) समान (तुल्य) है (होता है), मति (कदापि नहीं) माँगो (याचना करो) कोई (किसी से) भीख (भिक्षा) ।",
+      "माँगन (याचना) से (बजाय) मरना (प्राण त्यागना) भला (अधिक अच्छा है), यह (यही) सतगुरु (गुरुदेव) की (संबंध-सूचक) सीख (उपदेश) ॥"
     ],
     "english_gloss": [
-      "maangan (maangan) maran (death) samaan (samaan) hai (is) , mati (intellect/mind) maango (maango) koee (anyone) bheekh (bheekh) .",
-      "maangan (maangan) se (from/by) marana (death) bhala (well/fortunate) , yah (this realm/this body) sataguru (True Spiritual Master) kee (of) seekh (counsel/instruction) ."
+      "maangan (begging) maran (is death) samaan (equal to) hai (indeed), mati (never) maango (beg) koi (from anyone) bheekh (for alms) .",
+      "maangan (begging) se (rather than) marana (to die) bhalaa (is better), yah (this) sataguru (the true Guru's) kee (of) seekh (teaching) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "माँगना मरण के समान है, किसी से भीख मत माँगो;\nमाँगने से मर जाना भला है—यही सद्गुरु की सीख है।",
+    "english_translation": "Begging is equal to death—never beg alms from anyone;\nto die rather than beg is better: this is the true Guru's teaching.",
+    "translation_hindi": "माँगना मरण के समान है, किसी से भीख मत माँगो;\nमाँगने से मर जाना भला है—यही सद्गुरु की सीख है।",
+    "translation_english": "Begging is equal to death—never beg alms from anyone;\nto die rather than beg is better: this is the true Guru's teaching.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **याचना और आत्मसम्मान**: पराश्रित होकर माँगना जीवन को मृत्यु-तुल्य बना देता है; स्वाभिमानी श्रम ही सच्चा धर्म है।\n2. **गुरु की सीख**: सद्गुरु स्वावलंबन और आत्मनिर्भरता का उपदेश देता है, ताकि जीव किसी के सामने हाथ न फैलाए।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20635,18 +20635,18 @@ window.KABIR_DATA = {
       "तुम दाता दु:ख भंजना, मेरी करो सम्हार ॥"
     ],
     "hindi_gloss": [
-      "मैं (मैं/यह दास) अपराधी (अपराधी (सधुक्कड़ी भाव)) जन्म (मानव जीवन/जन्म) का (का/संबंध-सूचक) , नख (नख (सधुक्कड़ी भाव)) - सिख (सिख का आध्यात्मिक भाव) भरा (भरा का आध्यात्मिक भाव) विकार (विकार का आध्यात्मिक भाव) ।",
-      "तुम (आप/तुम) दाता (सर्व-प्रदाता प्रभु) दु (दु का आध्यात्मिक भाव) : ख (ख का आध्यात्मिक भाव) भंजना (भंजना का आध्यात्मिक भाव) , मेरी (मेरी जीवन-) करो (करो/कीजिए) सम्हार (सम्हार का आध्यात्मिक भाव) ॥"
+      "मैं (स्वयं) अपराधी (दोषी) जन्म (इस भव) का (से), नख-सिख (सिर से पाँव तक) भरा (व्याप्त) विकार (दोषों से) ।",
+      "तुम (आप) दाता (दयालु दाता) दु:ख (कष्ट) भंजना (हरने वाले), मेरी (इस जीव की) करो (कीजिए) सम्हार (रक्षा) ॥"
     ],
     "english_gloss": [
-      "main (I/this humble servant) aparaadhee (aparaadhee (spiritual sense)) janm (birth/human life) ka (of) , nakh (nakh (spiritual sense)) - sikh (sikh) bhara (bhara) vikaar (vikaar) .",
-      "tum (You/Thou) daata (Supreme Giver/Benefactor) du (du) : kh (kh) bhanjana (bhanjana) , meree (my life's) karo (do ye) samhaar (samhaar) ."
+      "main (I) aparaadhee (am a sinner) janm (by birth) kaa (from), nakh-sikh (head to toe) bharaa (filled) vikaar (with imperfections) .",
+      "tum (you) daataa (are the giver) dukh (of suffering) bhanjanaa (the destroyer), meree (my) karo (please take) samhaar (care) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "मैं जन्म से ही अपराधी हूँ, नख से शिख तक विकारों से भरा हूँ;\nतुम दुःख के भंजन करने वाले दाता हो, मेरी रक्षा करो।",
+    "english_translation": "I am a sinner by birth, filled from head to toe with flaws;\nYou are the compassionate giver who destroys suffering—please protect me.",
+    "translation_hindi": "मैं जन्म से ही अपराधी हूँ, नख से शिख तक विकारों से भरा हूँ;\nतुम दुःख के भंजन करने वाले दाता हो, मेरी रक्षा करो।",
+    "translation_english": "I am a sinner by birth, filled from head to toe with flaws;\nYou are the compassionate giver who destroys suffering—please protect me.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **जन्मजात दोषबोध**: साधक अपनी सीमाओं को स्वीकारते हुए ईश्वर की असीम कृपा की शरण लेता है।\n2. **परमात्मा की रक्षा**: दुःखों को हरने वाला केवल वही दाता है; नम्र प्रार्थना और समर्पण से वह जीवन को सँभाल लेता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20671,18 +20671,18 @@ window.KABIR_DATA = {
       "हीरा जन्म अमोल है, कौड़ी बदले जाय ॥"
     ],
     "hindi_gloss": [
-      "रात (रात का आध्यात्मिक भाव) गंवाई (गंवाई का आध्यात्मिक भाव) सोय (वही/सो गया) के (के/संबंध-सूचक) , दिवस (दिन/दिवस) गंवाया (गंवाया (सधुक्कड़ी भाव)) खाय (खाय का आध्यात्मिक भाव) ।",
-      "हीरा (अमूल्य हीरा) जन्म (मानव जीवन/जन्म) अमोल (अमोल का आध्यात्मिक भाव) है (है कि) , कौड़ी (कौड़ी (सधुक्कड़ी भाव)) बदले (बदले का आध्यात्मिक भाव) जाय (चली जाए) ॥"
+      "रात (रात्रि) गंवाई (व्यर्थ बिताई) सोय (निद्रा में) के (करके), दिवस (दिन) गंवाया (नष्ट किया) खाय (भोजन में) ।",
+      "हीरा (बहुमूल्य हीरा) जन्म (मानव-जन्म) अमोल (अनमोल) है (होता है), कौड़ी (तुच्छ कौड़ी) बदले (के मूल्य में) जाय (गँवाया जाता है) ॥"
     ],
     "english_gloss": [
-      "raat (raat) ganvaaee (ganvaaee) soy (that same/slept) ke (of) , divas (day) ganvaaya (ganvaaya (spiritual sense)) khaay (khaay) .",
-      "heera (diamond) janm (birth/human life) amol (amol) hai (is) , kaudaee (kaudaee (spiritual sense)) badale (badale) jaay (may depart) ."
+      "raat (the night) ganvaaee (is wasted) soy (in sleep) ke (doing), divas (the day) ganvaayaa (is squandered) khaay (in eating) .",
+      "heeraa (a diamond-like) janm (human birth) amol (is priceless) hai (indeed), kaudee (for a mere cowrie) badale (in exchange) jaay (is lost) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "रात सोने में गँवा दी, दिन खाने में गँवा दिया;\nहीरे जैसा अनमोल जन्म कौड़ी के बदले चला जाता है।",
+    "english_translation": "The night is wasted in sleep, the day squandered in eating;\na diamond-like priceless human birth is bartered away for a mere cowrie.",
+    "translation_hindi": "रात सोने में गँवा दी, दिन खाने में गँवा दिया;\nहीरे जैसा अनमोल जन्म कौड़ी के बदले चला जाता है।",
+    "translation_english": "The night is wasted in sleep, the day squandered in eating;\na diamond-like priceless human birth is bartered away for a mere cowrie.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **समय की बर्बादी**: जीवन के अमूल्य क्षण निद्रा और भोग में बीत जाते हैं, जिससे आत्म-विकास का अवसर हाथ से निकल जाता है।\n2. **जन्म का मूल्य**: मानव जन्म हीरे के समान दुर्लभ है; उसे तुच्छ सांसारिक सुखों के बदले गँवाना सबसे बड़ी हानि है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20707,18 +20707,18 @@ window.KABIR_DATA = {
       "मीठा कहा अंगार में, जाहि चकोर चबाय ॥"
     ],
     "hindi_gloss": [
-      "लागी (प्रेम की लगन/विरहाग्नि) लगन (लगन का आध्यात्मिक भाव) छूटे (मुक्त हो गए) नाहिं (नहीं) , जीभ (जीभ का आध्यात्मिक भाव) चोंच (चोंच का आध्यात्मिक भाव) जरि (जरि का आध्यात्मिक भाव) जाय (चली जाए) ।",
-      "मीठा (मीठा का आध्यात्मिक भाव) कहा (क्या/कहाँ) अंगार (धधकता कोयला, विरह की ज्वाला) में (में/भीतर) , जाहि (जिसका/जब (को/में)) चकोर (चंद्रमा का प्रेमी पक्षी, अनन्य प्रेमी) चबाय (चबाय का आध्यात्मिक भाव) ॥"
+      "लागी (जो लग गई) लगन (अनुरक्ति) छूटे (छूटती) नाहिं (नहीं), जीभ (जिह्वा) चोंच (चोंच भी) जरि (भस्म होकर) जाय (चली जाए) ।",
+      "मीठा (मिठास) कहा (कौन-सी) अंगार (जलते कोयले) में (भीतर), जाहि (जिसको) चकोर (चकोर पक्षी) चबाय (चबाता है) ॥"
     ],
     "english_gloss": [
-      "laagee (flame of longing) lagan (lagan) chhoote (became liberated) naahin (not) , jeebh (jeebh) chonch (chonch) jari (jari) jaay (may depart) .",
-      "meetha (meetha) kaha (what/where) angaar (burning ember, fire of love) men (in/within) , jaahi (whose/when (unto/in)) chakor (Chakor bird, devoted lover of the moon) chabaay (chabaay) ."
+      "laagee (once awakened) lagan (attachment) chhoote (leaves) naahin (never), jeebh (even if the tongue) chonch (and beak) jari (are burnt) jaay (away) .",
+      "meethaa (what sweetness) kahaa (is there) angaar (in the burning coal) mein (within), jaahi (that) chakor (the chakor bird) chabaay (chews on) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "लगन लग जाए तो छूटती नहीं, चाहे जीभ-चोंच जल जाए;\nअंगारे में कौन-सी मिठास है जिसे चकोर चबाता है?",
+    "english_translation": "Once true attachment is kindled it never leaves, even if tongue and beak are burnt;\nwhat sweetness lies in the burning ember that the chakor bird keeps chewing?",
+    "translation_hindi": "लगन लग जाए तो छूटती नहीं, चाहे जीभ-चोंच जल जाए;\nअंगारे में कौन-सी मिठास है जिसे चकोर चबाता है?",
+    "translation_english": "Once true attachment is kindled it never leaves, even if tongue and beak are burnt;\nwhat sweetness lies in the burning ember that the chakor bird keeps chewing?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सच्ची लगन**: आत्मा का प्रभु-प्रेम इतना प्रबल होता है कि कठिन तप और कष्ट भी उसे तोड़ नहीं पाते।\n2. **चकोर और अंगार**: चकोर अंगारे को मीठा मानकर चबाता है, वैसे ही साधक प्रभु-प्रेम की अनुभूति में बाहरी कष्टों को सुख समझता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20743,18 +20743,18 @@ window.KABIR_DATA = {
       "पाछे फिरे पछताओगे, प्राण जाहिं जब छूट ॥"
     ],
     "hindi_gloss": [
-      "लूट (लूट का आध्यात्मिक भाव) सके (सके/समर्थ हुए) तो (तो फिर) लूट (लूट का आध्यात्मिक भाव) ले (लेकर) , राम (सर्वव्यापी परमात्मा) नाम (परम पावन नाम) की (की/संबंध-सूचक) लूट (लूट का आध्यात्मिक भाव) ।",
-      "पाछे (पीछे) फिरे (फिरे का आध्यात्मिक भाव) पछताओगे (पछताओगे का आध्यात्मिक भाव) , प्राण (प्राण का आध्यात्मिक भाव) जाहिं (जाहिं का आध्यात्मिक भाव) जब (जिस समय/जब) छूट (छूट का आध्यात्मिक भाव) ॥"
+      "लूट (लूट लगाओ) सके (सको) तो (तब) लूट (लूटपाट) ले (करो), राम (प्रभु) नाम (स्मरण) की (संबंध-सूचक) लूट (संपदा) ।",
+      "पाछे (बाद में) फिरे (मुड़कर) पछताओगे (विलाप करोगे), प्राण (जीवन-वायु) जाहिं (चले जाएँगे) जब (जिस समय) छूट (मुक्त होकर) ॥"
     ],
     "english_gloss": [
-      "loot (loot) sake (could/were able) to (then indeed) loot (loot) le (taking/having taken) , raam (The All-Pervading Lord (Ram)) naam (Divine Name) kee (of) loot (loot) .",
-      "paachhe (behind/afterwards) phire (phire) pachhataaoge (pachhataaoge) , praan (praan) jaahin (jaahin) jab (at the time when) chhoot (chhoot) ."
+      "loot (plunder) sake (if you can) to (then) loot (the plunder) le (take), raam (the Lord's) naam (Name) kee (of) loot (treasure) .",
+      "paachhe (afterwards) phire (turning back) pachhtaaoge (you will repent), praan (when the breath of life) jaahin (departs) jab (at that time) chhoot (breaking free) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "यदि लूट सको तो राम-नाम की लूट लूट लो;\nबाद में मुड़कर पछताओगे, जब प्राण शरीर से छूट जाएँगे।",
+    "english_translation": "If you can plunder, then plunder the treasure of Ram's Name;\nafterwards you will turn back and lament, when the breath of life breaks free from the body.",
+    "translation_hindi": "यदि लूट सको तो राम-नाम की लूट लूट लो;\nबाद में मुड़कर पछताओगे, जब प्राण शरीर से छूट जाएँगे।",
+    "translation_english": "If you can plunder, then plunder the treasure of Ram's Name;\nafterwards you will turn back and lament, when the breath of life breaks free from the body.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **नाम की लूट**: संसार में लूटने योग्य सबसे बड़ी संपदा प्रभु-नाम है, जो जन्म-मरण से बचाती है।\n2. **अवसर की सीमा**: जीवन रहते ही नाम-धन कमाना है; मृत्यु के बाद पछतावा व्यर्थ है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20779,18 +20779,18 @@ window.KABIR_DATA = {
       "तीन लोक की सम्पदा, रही शील में आन ॥"
     ],
     "hindi_gloss": [
-      "शीलवन्त (शीलवन्त का आध्यात्मिक भाव) सबसे (सबसे का आध्यात्मिक भाव) बड़ा (बड़ (सधुक्कड़ी भाव)) , सब (सब/समस्त) रतनन (रतनन का आध्यात्मिक भाव) की (की/संबंध-सूचक) खान (खान का आध्यात्मिक भाव) ।",
-      "तीन (तीन (सधुक्कड़ी भाव)) लोक (संसारी लोग) की (की/संबंध-सूचक) सम्पदा (सम्पदा का आध्यात्मिक भाव) , रही (हो रही हूँ) शील (शील का आध्यात्मिक भाव) में (में/भीतर) आन (आकर) ॥"
+      "शीलवन्त (सदाचारी) सबसे (सर्वाधिक) बड़ा (महान), सब (समस्त) रतनन (रत्नों) की (संबंध-सूचक) खान (भंडार) ।",
+      "तीन (तीनों) लोक (भुवनों) की (संबंध-सूचक) सम्पदा (ऐश्वर्य), रही (निवास करती है) शील (शुभ आचरण) में (भीतर) आन (प्रतिष्ठा) ॥"
     ],
     "english_gloss": [
-      "sheelavant (sheelavant) sabase (sabase) bada (bada (spiritual sense)) , sab (all) ratanan (ratanan) kee (of) khaan (khaan) .",
-      "teen (teen (spiritual sense)) lok (worldly people) kee (of) sampada (sampada) , rahee (remain) sheel (sheel) men (in/within) aan (coming) ."
+      "sheelavant (the person of good character) sabase (of all) badaa (is the greatest), sab (all) ratanan (of jewels) kee (of) khaan (the mine) .",
+      "teen (the three) lok (worlds') kee (of) sampadaa (wealth), rahee (abides) sheel (in virtue) mein (within) aan (with honour) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "शीलवान सबसे बड़ा है, वह सब रत्नों की खान है;\nतीनों लोकों की संपदा शील में ही प्रतिष्ठा पाती है।",
+    "english_translation": "The person of good character is the greatest of all, a mine of every jewel;\nthe wealth of all three worlds rests in virtue with honour.",
+    "translation_hindi": "शीलवान सबसे बड़ा है, वह सब रत्नों की खान है;\nतीनों लोकों की संपदा शील में ही प्रतिष्ठा पाती है।",
+    "translation_english": "The person of good character is the greatest of all, a mine of every jewel;\nthe wealth of all three worlds rests in virtue with honour.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **शील सर्वोपरि**: धन, पद और रूप से बढ़कर सदाचार है; वही मनुष्य का सच्चा आभूषण है।\n2. **शील में समृद्धि**: जिसका चरित्र शुद्ध है, उसके पास तीनों लोकों की संपदा का सार है—यही स्थायी प्रतिष्ठा है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20815,18 +20815,18 @@ window.KABIR_DATA = {
       "जैसे दूज का चन्द्रमा, शीश नवे सब कोय ॥"
     ],
     "hindi_gloss": [
-      "सब (सब/समस्त) ते (से/द्वारा) लघुताई (लघुताई का आध्यात्मिक भाव) भली (भल (सधुक्कड़ी भाव)) , लघुता (लघुता का आध्यात्मिक भाव) ते (से/द्वारा) सब (सब/समस्त) होय (होता है, संभव होता है) ।",
-      "जैसे (जिस प्रकार) दूज (दूज का आध्यात्मिक भाव) का (का/संबंध-सूचक) चन्द्रमा (चन्द्रमा का आध्यात्मिक भाव) , शीश (शीश का आध्यात्मिक भाव) नवे (नया) सब (सब/समस्त) कोय (कोई भी) ॥"
+      "सब (सभी) ते (की तुलना में) लघुताई (विनम्रता) भली (उत्तम है), लघुता (दीनता) ते (के द्वारा) सब (प्रत्येक कार्य) होय (सिद्ध होता है) ।",
+      "जैसे (उसी प्रकार) दूज (शुक्लपक्ष की द्वितीया) का (संबंध-सूचक) चन्द्रमा (चंद्र), शीश (मस्तक) नवे (झुकाता है) सब (समस्त) कोय (जन) ॥"
     ],
     "english_gloss": [
-      "sab (all) te (from/by) laghutaaee (laghutaaee) bhalee (bhal (spiritual sense)) , laghuta (laghuta) te (from/by) sab (all) hoy (comes to pass, happens naturally) .",
-      "jaise (just as) dooj (dooj) ka (of) chandrama (chandrama) , sheesh (sheesh) nave (new) sab (all) koy (anyone) ."
+      "sab (all) te (than) laghutaaee (humility) bhalee (is the best), laghutaa (by humility) te (through) sab (everything) hoy (is accomplished) .",
+      "jaise (just as) dooj (on the second lunar day) kaa (of) chandramaa (the moon), sheesh (its head) nave (bows) sab (before all) koy (people) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "सबसे अच्छी विनम्रता है; विनम्रता से ही सब कुछ होता है;\nजैसे दूज का चंद्रमा सबके सामने सिर झुकाता है।",
+    "english_translation": "Humility is the best of all; through humility everything is accomplished,\njust as the crescent moon of the second day bows its head before everyone.",
+    "translation_hindi": "सबसे अच्छी विनम्रता है; विनम्रता से ही सब कुछ होता है;\nजैसे दूज का चंद्रमा सबके सामने सिर झुकाता है।",
+    "translation_english": "Humility is the best of all; through humility everything is accomplished,\njust as the crescent moon of the second day bows its head before everyone.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **विनम्रता की शक्ति**: जो जितना झुकता है, वह उतना ही ऊँचा उठता है; अहंकार पतन का और नम्रता उन्नति का मार्ग है।\n2. **दूज का चंद्रमा**: नवजात चंद्रमा का झुका हुआ अर्धचंद्र नम्रता का सुंदर प्रतीक है, जो सबका आदर पाता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20851,18 +20851,18 @@ window.KABIR_DATA = {
       "मैं भी भूखा न रहूँ, साधु ना भूखा जाय ॥"
     ],
     "hindi_gloss": [
-      "साईं (साईं का आध्यात्मिक भाव) इतना (इतना का आध्यात्मिक भाव) दीजिये (दीजिये का आध्यात्मिक भाव) , जा (जिसका/जब) में (में/भीतर) कुटुम (परिवार, कुटुंब) समाय (समाय का आध्यात्मिक भाव) ।",
-      "मैं (मैं/यह दास) भी (इसके अतिरिक्त/भी) भूखा (भूखा का आध्यात्मिक भाव) न (नहीं) रहूँ (रहूँ (सधुक्कड़ी भाव)) , साधु (सच्चा संत, पवित्र आत्मा) ना (नहीं) भूखा (भूखा का आध्यात्मिक भाव) जाय (चली जाए) ॥"
+      "साईं (हे प्रभु) इतना (उतना ही) दीजिये (प्रदान कीजिए), जा (जिस घर में) में (भीतर) कुटुम (परिवार) समाय (सुख से रह सके) ।",
+      "मैं (स्वयं) भी (भी तो) भूखा (क्षुधित) न (कदापि) रहूँ (रह सकूँ), साधु (अतिथि/संत) ना (नहीं) भूखा (निराहार) जाय (लौटें) ॥"
     ],
     "english_gloss": [
-      "saaeen (saaeen) itana (itana) deejiye (deejiye) , ja (whose/when) men (in/within) kutum (family, household) samaay (samaay) .",
-      "main (I/this humble servant) bhee (also/even) bhookha (bhookha) n (not) rahoon (rahoon (spiritual sense)) , saadhu (true saint, virtuous seeker) na (not) bhookha (bhookha) jaay (may depart) ."
+      "saain (O Lord) itanaa (just enough) deejiye (grant me), jaa (whereby) mein (within it) kutumb (my family) samaay (may live comfortably) .",
+      "main (I) bhee (too) bhookhaa (hungry) na (shall not) rahoon (remain), saadhu (and no guest or saint) naa (never) bhookhaa (hungry) jaay (shall depart) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "हे स्वामी, इतना दें कि मेरा परिवार निर्वाह कर सके;\nमैं भी भूखा न रहूँ और कोई साधु भी भूखा न जाए।",
+    "english_translation": "O Lord, grant me just enough to keep my family provided for;\nmay I never go hungry, nor any guest or saint depart hungry from my door.",
+    "translation_hindi": "हे स्वामी, इतना दें कि मेरा परिवार निर्वाह कर सके;\nमैं भी भूखा न रहूँ और कोई साधु भी भूखा न जाए।",
+    "translation_english": "O Lord, grant me just enough to keep my family provided for;\nmay I never go hungry, nor any guest or saint depart hungry from my door.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **संतोष की प्रार्थना**: कबीर अमीरी नहीं, केवल निर्वाह भर की प्रार्थना करते हैं; अधिक माँगना लोभ है।\n2. **अतिथि-सेवा**: घर की लक्ष्मी का सदुपयोग अतिथि और संत की सेवा में है; ऐसा घर ही धन्य है जहाँ कोई भूखा न लौटे।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20887,18 +20887,18 @@ window.KABIR_DATA = {
       "सार-सार को गहि रहे, थोथ देइ उड़ाय ॥"
     ],
     "hindi_gloss": [
-      "साधु (सच्चा संत, पवित्र आत्मा) ऐसा (ऐसा/इस प्रकार का) चाहिए (चाहिए (सधुक्कड़ी भाव)) , जैसा (जिस प्रकार का) सूप (सूपड़ा, सार छांटने वाला) सुभाय (स्वभाव, निर्मल आचरण) ।",
-      "सार (तत्व, अमृत) - सार (तत्व, अमृत) को (को/की ओर) गहि (ग्रहण करना, धारण करना) रहे (रहे हैं पर) , थोथ (सारहीन भूसा, व्यर्थ आडंबर) देइ (के/पास (में/करके)) उड़ाय (उड़ा देना, दूर करना) ॥"
+      "साधु (सज्जन) ऐसा (इस प्रकार का) चाहिए (आवश्यक है), जैसा (जिस प्रकृति का) सूप (अनाज छानने का सूप) सुभाय (स्वभाव से होता है) ।",
+      "सार-सार (सर्वोत्तम सार) को (प्रति) गहि (ग्रहण किए) रहे (रहता है), थोथ (थोथे को) देइ (दे) उड़ाय (उड़ा देता है) ॥"
     ],
     "english_gloss": [
-      "saadhu (true saint, virtuous seeker) aisa (such/like this) chaahie (chaahie (spiritual sense)) , jaisa (just as/like) soop (winnowing fan, discriminator of truth) subhaay (nature, intrinsic virtue) .",
-      "saar (essence, supreme truth) - saar (essence, supreme truth) ko (unto/toward) gahi (grasp, retain with reverence) rahe (remain) , thoth (empty chaff, superficial husks) dei (of/unto (in/having done)) udaaay (blow away, discard as worthless) ."
+      "saadhu (a saint) aisaa (of such a kind) chaahiye (is needed), jaisaa (as) soop (a winnowing basket) subhaay (by nature is) .",
+      "saar-saar (the choicest essence) ko (to) gahi (grasping) rahe (retains), thoth (the hollow chaff) dei (giving it up) udaay (blows it away) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "साधु ऐसा होना चाहिए, जैसा सूप स्वभाव से होता है;\nवह सार-सार को पकड़े रहता है और थोथे को उड़ा देता है।",
+    "english_translation": "A saint should be like a winnowing basket by nature:\nhe holds fast to the choicest essence and blows away the hollow chaff.",
+    "translation_hindi": "साधु ऐसा होना चाहिए, जैसा सूप स्वभाव से होता है;\nवह सार-सार को पकड़े रहता है और थोथे को उड़ा देता है।",
+    "translation_english": "A saint should be like a winnowing basket by nature:\nhe holds fast to the choicest essence and blows away the hollow chaff.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सूप का दृष्टांत**: सूप अनाज को हवा में उड़ाकर भूसा अलग करता है और सार बचा लेता है; संत भी ऐसे ही विवेकी होते हैं।\n2. **सार-ग्रहण**: संत बाहरी आडंबर और मिथ्या धारणाओं को त्यागकर केवल आत्म-तत्व को ग्रहण करता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20923,18 +20923,18 @@ window.KABIR_DATA = {
       "कह कबीर ता दास की, कौन सुने फरियाद ॥"
     ],
     "hindi_gloss": [
-      "सुख (सच्चा सुख) में (में/भीतर) सुमरिन (सुमरिन का आध्यात्मिक भाव) ना (नहीं) किया (किया/संपन्न किया) , दु (दु का आध्यात्मिक भाव) : ख (ख का आध्यात्मिक भाव) में (में/भीतर) किया (किया/संपन्न किया) याद (याद का आध्यात्मिक भाव) ।",
-      "कह (कहकर) कबीर (संत कबीर जी) ता (उस पर/उसका) दास (अनन्य सेवक/भक्त) की (की/संबंध-सूचक) , कौन (कौन व्यक्ति/किसे) सुने (सुने का आध्यात्मिक भाव) फरियाद (फरियाद का आध्यात्मिक भाव) ॥"
+      "सुख (समृद्धि) में (के समय) सुमरिन (प्रभु-स्मरण) ना (नहीं) किया (अंजाम दिया), दु:ख (विपत्ति) में (के समय) किया (स्मरण किया) याद (स्मृति) ।",
+      "कह (कहते हैं) कबीर (संत कबीर) ता (उस) दास (सेवक) की (संबंध-सूचक), कौन (कौन जन) सुने (सुनेगा) फरियाद (विलाप) ॥"
     ],
     "english_gloss": [
-      "sukh (true bliss) men (in/within) sumarin (sumarin) na (not) kiya (performed/done) , du (du) : kh (kh) men (in/within) kiya (performed/done) yaad (yaad) .",
-      "kah (saying) kabeer (Sant Kabir) ta (upon that/his) daas (devoted servant) kee (of) , kaun (who) sune (sune) phariyaad (phariyaad) ."
+      "sukh (in prosperity) mein (during) sumarin (remembrance of God) naa (not) kiya (was practiced), dukh (in adversity) mein (during) kiya (he remembered) yaad (Him in memory) .",
+      "kah (say) kabeer (Kabir) taa (of that) daas (servant) kee (of), kaun (who) sune (will listen to) fariyaad (his lament) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "सुख में प्रभु-स्मरण नहीं किया, दुःख में उसे याद किया;\nकबीर कहते हैं—उस दास की फरियाद कौन सुनेगा?",
+    "english_translation": "He did not remember God in prosperity, but called on Him in adversity;\nKabir asks: who will listen to the lament of such a servant?",
+    "translation_hindi": "सुख में प्रभु-स्मरण नहीं किया, दुःख में उसे याद किया;\nकबीर कहते हैं—उस दास की फरियाद कौन सुनेगा?",
+    "translation_english": "He did not remember God in prosperity, but called on Him in adversity;\nKabir asks: who will listen to the lament of such a servant?",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सुख-दुःख में समता**: जो सुख में प्रभु को भुला देता है और दुःख में ही याद करता है, उसकी भक्ति स्वार्थी और अपूर्ण है।\n2. **सच्ची शरणागति**: प्रभु-स्मरण सुख-दुःख दोनों अवस्थाओं में समान रूप से करना चाहिए, तभी वह सुना जाता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20959,18 +20959,18 @@ window.KABIR_DATA = {
       "शब्द बिना साधु नहीं, द्रव्य बिना नहीं शाह ॥"
     ],
     "hindi_gloss": [
-      "सुख (सच्चा सुख) सागर (भवसागर/समुद्र) का (का/संबंध-सूचक) शील (शील का आध्यात्मिक भाव) है (है कि) , कोई (कोई भी जन) न (नहीं) पावे (पावे का आध्यात्मिक भाव) थाह (थाह का आध्यात्मिक भाव) ।",
-      "शब्द (शब्द का आध्यात्मिक भाव) बिना (बिना/रहित) साधु (सच्चा संत, पवित्र आत्मा) नहीं (कदापि नहीं/नकार) , द्रव्य (द्रव्य का आध्यात्मिक भाव) बिना (बिना/रहित) नहीं (कदापि नहीं/नकार) शाह (शाह का आध्यात्मिक भाव) ॥"
+      "सुख (आनंद) सागर (समुद्र) का (संबंध-सूचक) शील (सदाचार) है (होता है), कोई (कोई जन) न (नहीं) पावे (जान पाता) थाह (गहराई) ।",
+      "शब्द (प्रभु-शब्द) बिना (के बिना) साधु (संत) नहीं (नहीं होता), द्रव्य (धन) बिना (के बगैर) नहीं (संभव नहीं) शाह (राजा) ॥"
     ],
     "english_gloss": [
-      "sukh (true bliss) saagar (ocean/sea) ka (of) sheel (sheel) hai (is) , koee (anyone) n (not) paave (paave) thaah (thaah) .",
-      "shabd (shabd) bina (without) saadhu (true saint, virtuous seeker) naheen (not/never) , dravy (dravy) bina (without) naheen (not/never) shaah (shaah) ."
+      "sukh (of bliss) saagar (an ocean) kaa (of) sheel (good character) hai (is), koi (no one) na (not) paave (can fathom) thaah (its depth) .",
+      "shabd (without the Word) binaa (without) saadhu (no saint) nahin (exists), dravya (without wealth) binaa (without) nahin (there is no) shaah (king) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "शील सुख का सागर है, कोई उसकी थाह नहीं पाता;\nशब्द के बिना संत नहीं और धन के बिना राजा नहीं।",
+    "english_translation": "Character is an ocean of bliss whose depths no one can fathom;\nwithout the Word there is no saint, and without wealth no king.",
+    "translation_hindi": "शील सुख का सागर है, कोई उसकी थाह नहीं पाता;\nशब्द के बिना संत नहीं और धन के बिना राजा नहीं।",
+    "translation_english": "Character is an ocean of bliss whose depths no one can fathom;\nwithout the Word there is no saint, and without wealth no king.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **शील का सागर**: सदाचार केवल नैतिक नियम नहीं, आनंद का अथाह सागर है; उसकी गहराई बुद्धि से नहीं नापी जा सकती।\n2. **शब्द और संत**: प्रभु-शब्द/नाम ही संतत्व का आधार है, जैसे धन राजा की प्रतिष्ठा का आधार है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -20995,18 +20995,18 @@ window.KABIR_DATA = {
       "बाहर का पट बन्द कर, अन्दर का पट खोल ॥"
     ],
     "hindi_gloss": [
-      "सुमरित (सुमरित का आध्यात्मिक भाव) सुरत (सुरत का आध्यात्मिक भाव) जगाय (जगाय का आध्यात्मिक भाव) कर (करके) , मुख (चेहरा) से (से/द्वारा) कछु (कुछ भी) न (नहीं) बोल (वाणी/वचन) ।",
-      "बाहर (बाहर का आध्यात्मिक भाव) का (का/संबंध-सूचक) पट (कपाट, पर्दा) बन्द (बन्द का आध्यात्मिक भाव) कर (करके) , अन्दर (अन्दर का आध्यात्मिक भाव) का (का/संबंध-सूचक) पट (कपाट, पर्दा) खोल (खोल का आध्यात्मिक भाव) ॥"
+      "सुमरित (भगवन्नाम-स्मरण से) सुरत (चेतना) जगाय (जागृत) कर (करके), मुख (वाणी) से (द्वारा) कछु (कुछ भी) न (नहीं) बोल (बोलना) ।",
+      "बाहर (बाहरी) का (संबंध-सूचक) पट (कपाट) बन्द (बंद) कर (करके), अन्दर (भीतरी) का (संबंध-सूचक) पट (द्वार) खोल (विस्तृत करो) ॥"
     ],
     "english_gloss": [
-      "sumarit (sumarit) surat (surat) jagaay (jagaay) kar (doing) , mukh (face) se (from/by) kachhu (anything/something) n (not) bol (word/speech) .",
-      "baahar (baahar) ka (of) pat (veil, inner door) band (band) kar (doing) , andar (andar) ka (of) pat (veil, inner door) khol (khol) ."
+      "sumarit (through remembrance) surat (awaken consciousness) jagaay (awakening it) kar (and do), mukh (from your mouth) se (through) kachhu (anything) na (not) bol (speak) .",
+      "baahar (the outer) kaa (of) pat (gate) band (closed) kar (keeping it shut), andar (the inner) kaa (of) pat (door) khol (open wide) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "स्मरण से चेतना जगाकर मुख से कुछ मत बोलो;\nबाहरी द्वार बंद करो और भीतरी द्वार खोलो।",
+    "english_translation": "Awaken your consciousness through remembrance and speak not a word with your mouth;\nshut the outer gate and open wide the inner door.",
+    "translation_hindi": "स्मरण से चेतना जगाकर मुख से कुछ मत बोलो;\nबाहरी द्वार बंद करो और भीतरी द्वार खोलो।",
+    "translation_english": "Awaken your consciousness through remembrance and speak not a word with your mouth;\nshut the outer gate and open wide the inner door.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **मौन और स्मरण**: बाहरी बोल बंद करके भीतर नाम-स्मरण में चेतना जगाना ही सच्ची साधना है।\n2. **द्वार बंद, द्वार खोल**: इंद्रियों के बाहरी द्वार बंद करने पर ही हृदय का भीतरी द्वार परमात्मा के लिए खुलता है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -21031,18 +21031,18 @@ window.KABIR_DATA = {
       "कहै कबीर बिसरे नहीं, प्रान तजे तेहि संग ॥"
     ],
     "hindi_gloss": [
-      "सुमरिन (सुमरिन का आध्यात्मिक भाव) में (में/भीतर) मन (मन/चित्त) लाइए (लाइए का आध्यात्मिक भाव) , जैसे (जिस प्रकार) नाद (ध्वनि, संगीत) कुरंग (हिरन, चंचल मन) ।",
-      "कहै (पुकारे) कबीर (संत कबीर जी) बिसरे (बिसरे का आध्यात्मिक भाव) नहीं (कदापि नहीं/नकार) , प्रान (प्राण/जीवन) तजे (त्याग दिए) तेहि (तेहि का आध्यात्मिक भाव) संग (संग/साथ) ॥"
+      "सुमरिन (नाम-स्मरण) में (भीतर) मन (चित्त) लाइए (जोड़ो), जैसे (उसी भाँति) नाद (ध्वनि) कुरंग (मृग मुग्ध होता है) ।",
+      "कहै (कथन है) कबीर (भक्त कबीर) बिसरे (मत भूलो) नहीं (कभी नहीं), प्रान (जीवन-श्वास) तजे (न्योछावर करो) तेहि (उसी प्रभु) संग (सान्निध्य में) ॥"
     ],
     "english_gloss": [
-      "sumarin (sumarin) men (in/within) man (mind/inner consciousness) laaie (laaie) , jaise (just as) naad (musical sound, primordial resonance) kurang (deer, agile mind) .",
-      "kahai (chants) kabeer (Sant Kabir) bisare (bisare) naheen (not/never) , praan (life-breath/soul) taje (renounced) tehi (tehi) sang (with/in company) ."
+      "sumarin (in the Name's remembrance) mein (within) man (fix the mind) laaiye (attach it), jaise (just as) naad (at the sound) kurang (the deer is spellbound) .",
+      "kahai (declares) kabeer (Kabir) bisare (forget Him) nahin (never), praan (even if life) taje (you give up) tehi (with that Lord) sang (remain in company) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "स्मरण में मन ऐसे लगाओ, जैसे मृग वीणा-नाद में मुग्ध हो जाता है;\nकबीर कहते हैं—उसे मत भूलो, प्राण त्याग दो पर उसी के संग रहो।",
+    "english_translation": "Fix your mind in remembrance as the deer is spellbound by the sound of music;\nKabir says: never forget Him—give up your life if you must, but remain with Him.",
+    "translation_hindi": "स्मरण में मन ऐसे लगाओ, जैसे मृग वीणा-नाद में मुग्ध हो जाता है;\nकबीर कहते हैं—उसे मत भूलो, प्राण त्याग दो पर उसी के संग रहो।",
+    "translation_english": "Fix your mind in remembrance as the deer is spellbound by the sound of music;\nKabir says: never forget Him—give up your life if you must, but remain with Him.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **नाद में लीन मृग**: जैसे मृग वीणा की मधुर ध्वनि सुनकर सब कुछ भूल जाता है, वैसे मन को नाम-ध्वनि में तल्लीन करना चाहिए।\n2. **प्राणों से प्रिय प्रभु**: प्रभु-स्मरण जीवन से भी बढ़कर है; उसके संग को किसी भी कीमत पर नहीं छोड़ना चाहिए।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -21067,18 +21067,18 @@ window.KABIR_DATA = {
       "यह तीनों सोते भले, साकित सिंह और साँप ॥"
     ],
     "hindi_gloss": [
-      "सोया (वही/सो गया) साधु (सच्चा संत, पवित्र आत्मा) जगाइए (जगाइए का आध्यात्मिक भाव) , करे (करता है) नाम (परम पावन नाम) का (का/संबंध-सूचक) जाप (जाप (सधुक्कड़ी भाव)) ।",
-      "यह (यह संसार/यह देह) तीनों (तीन (सधुक्कड़ी भाव)) सोते (सोते का आध्यात्मिक भाव) भले (भल (सधुक्कड़ी भाव)) , साकित (साकित का आध्यात्मिक भाव) सिंह (सिंह का आध्यात्मिक भाव) और (और/अन्य) साँप (साँप का आध्यात्मिक भाव) ॥"
+      "सोया (अचेत) साधु (सज्जन) जगाइए (जागृत करो), करे (करने दो) नाम (प्रभु-नाम) का (संबंध-सूचक) जाप (स्मरण) ।",
+      "यह (ये) तीनों (ये तीनों) सोते (सोते हुए) भले (भले हैं), साकित (नास्तिक/कुटिल) सिंह (शेर) और (तथा) साँप (सर्प) ॥"
     ],
     "english_gloss": [
-      "soya (that same/slept) saadhu (true saint, virtuous seeker) jagaaie (jagaaie) , kare (makes) naam (Divine Name) ka (of) jaap (jaap (spiritual sense)) .",
-      "yah (this realm/this body) teenon (teen (spiritual sense)) sote (sote) bhale (bhal (spiritual sense)) , saakit (saakit) sinh (sinh) aur (and/other) saanp (saanp) ."
+      "soyaa (a sleeping) saadhu (saint) jagaaie (awaken), kare (so that he performs) naam (the Lord's Name's) kaa (of) jaap (repetition) .",
+      "yah (these) teenon (three) sote (are better asleep) bhale (better off), saakit (the cynic/atheist) sinh (the lion) aur (and) saanp (the snake) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "सोए हुए साधु को जगाओ ताकि वह नाम का जप करे;\nये तीनों सोते हुए भले हैं—नास्तिक, सिंह और साँप।",
+    "english_translation": "Wake a sleeping saint so that he may repeat the Divine Name;\nthese three are better left asleep—the cynic, the lion and the snake.",
+    "translation_hindi": "सोए हुए साधु को जगाओ ताकि वह नाम का जप करे;\nये तीनों सोते हुए भले हैं—नास्तिक, सिंह और साँप।",
+    "translation_english": "Wake a sleeping saint so that he may repeat the Divine Name;\nthese three are better left asleep—the cynic, the lion and the snake.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **साधु का जागरण**: संत का जागना लोक-कल्याण का कारण बनता है, क्योंकि उससे नाम-जप और ज्ञान की वर्षा होती है।\n2. **हानिकारक तीनों**: नास्तिक की जागृति विद्वेष फैलाती है, सिंह और सर्प जागकर हिंसा करते हैं; अतः उनका सोए रहना ही भला है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -21103,18 +21103,18 @@ window.KABIR_DATA = {
       "कहे कबीर ता दास को, कबहूँ न आवे चूक ॥"
     ],
     "hindi_gloss": [
-      "संत (संत/महात्मा) ही (केवल/मात्र) ते (से/द्वारा) सत (सत्य/सदाचार) बांटई (बांटई का आध्यात्मिक भाव) , रोटी (रोटी का आध्यात्मिक भाव) में (में/भीतर) ते (से/द्वारा) टूक (टूक का आध्यात्मिक भाव) ।",
-      "कहे (कहकर) कबीर (संत कबीर जी) ता (उस पर/उसका) दास (अनन्य सेवक/भक्त) को (को/की ओर) , कबहूँ (कभी भी) न (नहीं) आवे (आव (सधुक्कड़ी भाव)) चूक (चूक का आध्यात्मिक भाव) ॥"
+      "संत (संतजन) ही (केवल) ते (उन्हीं के द्वारा) सत (सत्य) बांटई (बाँटा जाता है), रोटी (भोजन) में (में से) ते (से) टूक (टुकड़ा) ।",
+      "कहे (कहते हैं) कबीर (संत कबीर) ता (उसी) दास (भक्त) को (प्रति), कबहूँ (कभी भी) न (नहीं) आवे (पहुँचती) चूक (भूल) ॥"
     ],
     "english_gloss": [
-      "sant (holy saint) hee (alone/only) te (from/by) sat (Truth/righteousness) baantaee (baantaee) , rotee (rotee) men (in/within) te (from/by) took (took) .",
-      "kahe (saying) kabeer (Sant Kabir) ta (upon that/his) daas (devoted servant) ko (unto/toward) , kabahoon (at any time) n (not) aave (aav (spiritual sense)) chook (chook) ."
+      "sant (the saints) hee (alone) te (through them) sat (truth) baantai (is distributed), rotee (even from their bread) mein (in) te (from) took (a morsel is shared) .",
+      "kahe (says) kabeer (Kabir) taa (to that) daas (servant) ko (to), kabahoon (never) na (does) aave (come) chook (any failing) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "संत ही सत्य बाँटते हैं, अपनी रोटी में से भी टुकड़ा देते हैं;\nकबीर कहते हैं—उस सेवक से कभी चूक नहीं होती।",
+    "english_translation": "The saints alone distribute truth, sharing even a morsel from their own bread;\nKabir says: that servant never commits a fault.",
+    "translation_hindi": "संत ही सत्य बाँटते हैं, अपनी रोटी में से भी टुकड़ा देते हैं;\nकबीर कहते हैं—उस सेवक से कभी चूक नहीं होती।",
+    "translation_english": "The saints alone distribute truth, sharing even a morsel from their own bread;\nKabir says: that servant never commits a fault.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **सत्य-वितरण**: संत ज्ञान और अन्न दोनों बाँटते हैं; उनकी सेवा में स्वार्थ नहीं, केवल लोक-कल्याण होता है।\n2. **निर्दोष सेवा**: जो ऐसे संत का सच्चा सेवक बन जाता है, उसके जीवन में चूक संभव नहीं रहती।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
@@ -21139,18 +21139,18 @@ window.KABIR_DATA = {
       "बांधो चुप की पोटरी, लागहु अपनी बाट ॥"
     ],
     "hindi_gloss": [
-      "हीरा (अमूल्य हीरा) वहाँ (वहाँ का आध्यात्मिक भाव) न (नहीं) खोलिये (खोलिये का आध्यात्मिक भाव) , जहाँ (जिस स्थान पर) कुंजड़ों (कुंजड़ों का आध्यात्मिक भाव) की (की/संबंध-सूचक) हाट (बाजार, संसार) ।",
-      "बांधो (बांधो का आध्यात्मिक भाव) चुप (चुप का आध्यात्मिक भाव) की (की/संबंध-सूचक) पोटरी (पोटरी का आध्यात्मिक भाव) , लागहु (लागहु का आध्यात्मिक भाव) अपनी (अपनी (सधुक्कड़ी भाव)) बाट (बाट का आध्यात्मिक भाव) ॥"
+      "हीरा (बहुमूल्य रत्न) वहाँ (उस स्थान पर) न (कभी नहीं) खोलिये (प्रदर्शित करना चाहिए), जहाँ (जिस जगह) कुंजड़ों (जड़-बुद्धि लोगों) की (का) हाट (बाजार) ।",
+      "बांधो (गाँठ बाँधो) चुप (मौन) की (संबंध-सूचक) पोटरी (गठरी), लागहु (चलो) अपनी (अपने) बाट (रास्ते पर) ॥"
     ],
     "english_gloss": [
-      "heera (diamond) vahaan (vahaan) n (not) kholiye (kholiye) , jahaan (wherever) kunjadaon (kunjadaon) kee (of) haat (marketplace, transient world) .",
-      "baandho (baandho) chup (chup) kee (of) potaree (potaree) , laagahu (laagahu) apanee (apanee (spiritual sense)) baat (baat) ."
+      "heeraa (a diamond) vahaan (there) na (never) kholiye (should be displayed), jahaan (where) kunjadon (the crude and ignorant) kee (hold) haat (a marketplace) .",
+      "baandho (tie up) chup (of silence) kee (of) potaree (a bundle), laagahu (and set out) apanee (on your own) baat (path) ."
     ],
-    "hindi_translation": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "english_translation": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "translation_hindi": "कबीर कहते हैं: प्रभु-नाम का स्मरण ही संसार-सागर से पार उतरने का सच्चा मार्ग है।",
-    "translation_english": "Says Kabir: Contemplation on the Divine Name alone is the true path to cross the ocean of existence.",
-    "commentary": "In this composition, Kabir expounds on sincere devotion and surrender to the Divine.",
+    "hindi_translation": "हीरा उस जगह मत खोलो, जहाँ अयोग्य लोगों का बाजार हो;\nमौन की गठरी बाँधो और अपने मार्ग पर चलो।",
+    "english_translation": "Do not display a diamond where the ignorant hold their market;\ntie up the bundle of silence and set out on your own path.",
+    "translation_hindi": "हीरा उस जगह मत खोलो, जहाँ अयोग्य लोगों का बाजार हो;\nमौन की गठरी बाँधो और अपने मार्ग पर चलो।",
+    "translation_english": "Do not display a diamond where the ignorant hold their market;\ntie up the bundle of silence and set out on your own path.",
+    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (Philosophical Commentary)\n1. **अमूल्य ज्ञान**: आत्मज्ञान हीरा है; उसे कुंजड़ों यानी जड़-बुद्धि लोगों के बाजार में प्रदर्शित करना व्यर्थ है।\n2. **मौन की गठरी**: जहाँ ज्ञान का आदर न हो, वहाँ चुप रहकर अपने मार्ग पर चलना ही विवेक है।",
     "tags": [
       "Sant Kabir",
       "Nirguna Bhakti",
