@@ -607,6 +607,105 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  function splitTranslationLines(text) {
+    if (!text) return [];
+    return String(text)
+      .replace(/\r/g, '')
+      .split(/\n+/)
+      .map(s => s.trim())
+      .filter(Boolean);
+  }
+
+  function stripNestedParens(text) {
+    let out = String(text || '');
+    let prev;
+    do {
+      prev = out;
+      out = out.replace(/\([^()]*\)/g, ' ');
+    } while (out !== prev);
+    return out.replace(/\s+/g, ' ').trim();
+  }
+
+  function chooseLineMeaning(meaning, fallbackWord, lang) {
+    let m = stripNestedParens(meaning);
+    if (!m) return fallbackWord;
+
+    const termMatch = m.match(/^(?:(?:a\s+)?(?:poetic|spiritual)\s+)?term\s*:\s*(.*)$/i);
+    if (termMatch) {
+      m = termMatch[1].trim();
+      if (!m) return fallbackWord;
+    }
+
+    if (/^(?:(?:poetic|spiritual)\s+)?term$/i.test(m) || /^spiritual\s+(?:sense|term)$/i.test(m)) {
+      return fallbackWord;
+    }
+    if (lang === 'en' && /[\u0900-\u097F]/.test(m)) return fallbackWord;
+    if (lang === 'hi' && /^[A-Za-z\s.'-]+$/.test(m)) return fallbackWord;
+
+    const first = m.split(/[,\/]/).map(s => s.trim()).find(Boolean);
+    return first || m || fallbackWord;
+  }
+
+  function literalLineTranslation(glossText, lang) {
+    if (!glossText) return '';
+    let out = String(glossText).replace(/\r/g, '');
+    const parenRe = /([^\s()]+)\s*\(((?:[^()]|\([^()]*\))*)\)/g;
+
+    out = out.replace(parenRe, (_, word, meaning) => chooseLineMeaning(meaning, word, lang));
+    out = out.replace(/[ \t]+/g, ' ').replace(/\s+([,.;:!?।॥])/g, '$1').trim();
+
+    if (lang === 'en') {
+      out = out.replace(/[\u0900-\u097F]+/g, '').replace(/\s{2,}/g, ' ').trim();
+      if (out) out = out.charAt(0).toUpperCase() + out.slice(1);
+    }
+    return out;
+  }
+
+  function pairTranslationLines(translationLines) {
+    const paired = [];
+    for (let i = 0; i + 1 < translationLines.length; i += 2) {
+      paired.push(`${translationLines[i]} ${translationLines[i + 1]}`.replace(/\s+/g, ' ').trim());
+    }
+    return paired;
+  }
+
+  function buildLineTranslations(data, lines, hiGlosses, enGlosses, hiTrans, enTrans) {
+    let hiTransLines = splitTranslationLines(hiTrans);
+    let enTransLines = splitTranslationLines(enTrans);
+    const canPairLines = Array.isArray(data.lines) && data.lines.length === lines.length;
+    let hiLines = hiTransLines.length === lines.length
+      ? hiTransLines.slice()
+      : (canPairLines && hiTransLines.length === lines.length * 2 ? pairTranslationLines(hiTransLines) : null);
+    let enLines = enTransLines.length === lines.length
+      ? enTransLines.slice()
+      : (canPairLines && enTransLines.length === lines.length * 2 ? pairTranslationLines(enTransLines) : null);
+
+    if ((!hiLines || !enLines) && Array.isArray(data.stanzas) && data.stanzas.length > 0) {
+      const hiAll = [];
+      const enAll = [];
+      let hiOk = true;
+      let enOk = true;
+
+      data.stanzas.forEach(s => {
+        const stanzaLines = s.lines || [];
+        const count = stanzaLines.length;
+        const ph = Array.isArray(s.poetic_hindi) ? s.poetic_hindi : (s.poetic_hindi ? String(s.poetic_hindi).split(/\n+/) : []);
+        const pe = Array.isArray(s.poetic_english) ? s.poetic_english : (s.poetic_english ? String(s.poetic_english).split(/\n+/) : []);
+
+        if (ph.length === count && count > 0) hiAll.push(...ph); else hiOk = false;
+        if (pe.length === count && count > 0) enAll.push(...pe); else enOk = false;
+      });
+
+      if (hiOk && hiAll.length === lines.length) hiLines = hiAll;
+      if (enOk && enAll.length === lines.length) enLines = enAll;
+    }
+
+    return lines.map((_, idx) => ({
+      hi: (hiLines && hiLines[idx]) || literalLineTranslation(hiGlosses[idx] || '', 'hi'),
+      en: (enLines && enLines[idx]) || literalLineTranslation(enGlosses[idx] || '', 'en')
+    }));
+  }
+
   function renderPoemReader(data) {
     el.poemGenreBadge.textContent = data.genre_label || data.genre;
     el.poemIndexBadge.textContent = `# ${data.id}`;
@@ -642,6 +741,19 @@
       lines = data.original_verses;
     }
 
+    // Translations
+    let hiTrans = data.hindi_translation || data.translation_hindi || data.verse_hi || '';
+    if (!hiTrans && Array.isArray(data.stanzas)) {
+      hiTrans = data.stanzas.map(s => Array.isArray(s.poetic_hindi) ? s.poetic_hindi.join('\n') : (s.poetic_hindi || '')).filter(Boolean).join('\n\n');
+    }
+
+    let enTrans = data.english_translation || data.translation_english || data.verse_en || '';
+    if (!enTrans && Array.isArray(data.stanzas)) {
+      enTrans = data.stanzas.map(s => Array.isArray(s.poetic_english) ? s.poetic_english.join('\n') : (s.poetic_english || '')).filter(Boolean).join('\n\n');
+    }
+
+    const lineTranslations = buildLineTranslations(data, lines, hiGlosses, enGlosses, hiTrans, enTrans);
+
     // 1. Complete original text (clean, uninterrupted reading)
     if (el.poemOriginalContainer) {
       el.poemOriginalContainer.innerHTML = lines.map(line => {
@@ -652,10 +764,12 @@
       }).join('');
     }
 
-    // 2. Original verses with word-by-word Hindi & English gloss
+    // 2. Original verses with word-by-word Hindi & English gloss and line translations
     el.poemVersesContainer.innerHTML = lines.map((line, idx) => {
       const hi = hiGlosses[idx] || '';
       const en = enGlosses[idx] || '';
+      const hiLineTrans = (lineTranslations[idx] && lineTranslations[idx].hi) || '';
+      const enLineTrans = (lineTranslations[idx] && lineTranslations[idx].en) || '';
 
       return `
         <div class="verse-group-card">
@@ -672,21 +786,27 @@
               <div class="gloss-text">${escapeHTML(en)}</div>
             </div>
           ` : ''}
+          ${(hiLineTrans || enLineTrans) ? `
+            <div class="line-translation-block">
+              ${hiLineTrans ? `
+                <div class="line-translation-row hindi-line-translation">
+                  <span class="line-translation-label">🇮🇳 हिन्दी पंक्ति अनुवाद</span>
+                  <div class="line-translation-text" lang="hi">${escapeHTML(hiLineTrans)}</div>
+                </div>
+              ` : ''}
+              ${enLineTrans ? `
+                <div class="line-translation-row english-line-translation">
+                  <span class="line-translation-label">🇬🇧 English Line Translation</span>
+                  <div class="line-translation-text" lang="en">${escapeHTML(enLineTrans)}</div>
+                </div>
+              ` : ''}
+            </div>
+          ` : ''}
         </div>
       `;
     }).join('');
 
-    // Translations
-    let hiTrans = data.hindi_translation || data.translation_hindi || data.verse_hi || '';
-    if (!hiTrans && Array.isArray(data.stanzas)) {
-      hiTrans = data.stanzas.map(s => Array.isArray(s.poetic_hindi) ? s.poetic_hindi.join('\n') : (s.poetic_hindi || '')).filter(Boolean).join('\n\n');
-    }
     el.poemTransHindi.innerHTML = (hiTrans || 'काव्यानुवाद उपलब्ध नहीं है।').replace(/\n/g, '<br>');
-
-    let enTrans = data.english_translation || data.translation_english || data.verse_en || '';
-    if (!enTrans && Array.isArray(data.stanzas)) {
-      enTrans = data.stanzas.map(s => Array.isArray(s.poetic_english) ? s.poetic_english.join('\n') : (s.poetic_english || '')).filter(Boolean).join('\n\n');
-    }
     el.poemTransEnglish.innerHTML = (enTrans || 'English verse translation unavailable.').replace(/\n/g, '<br>');
 
 

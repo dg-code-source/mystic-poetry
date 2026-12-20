@@ -2343,6 +2343,56 @@ body.drawer-open {
   color: #cbd5e1;
 }
 
+.line-translation-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px dashed var(--border-gold);
+  border-radius: var(--radius-sm);
+  background: rgba(245, 158, 11, 0.06);
+}
+
+.line-translation-row {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.line-translation-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold-primary);
+}
+
+.english-line-translation .line-translation-label {
+  color: var(--accent-blue);
+}
+
+.line-translation-text {
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: calc(0.95rem * var(--reader-font-scale));
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+.english-line-translation .line-translation-text {
+  color: #cbd5e1;
+}
+
+[data-theme="light"] .line-translation-block {
+  background: rgba(180, 83, 9, 0.05);
+}
+
+[data-theme="light"] .english-line-translation .line-translation-text {
+  color: #334155;
+}
+
 /* Light Theme Overrides & Legibility Enhancements */
 [data-theme="light"] .english-gloss .gloss-text {
   color: #334155; /* Deep legible slate with 9.8:1 contrast on white */
@@ -3201,6 +3251,10 @@ body[data-poet="sant-kabir"] .translation-verse.english-verse {
     padding: 0.7rem 0.85rem;
   }
 
+  .line-translation-block {
+    padding: 0.7rem 0.85rem;
+  }
+
   .hub-view-container {
     padding: 1.75rem 1rem 2.75rem;
     gap: 2.25rem;
@@ -3377,6 +3431,16 @@ body[data-poet="sant-kabir"] .translation-verse.english-verse {
   }
   .gloss-block {
     padding: 0.65rem 0.75rem;
+  }
+  .line-translation-block {
+    padding: 0.65rem 0.75rem;
+  }
+  .line-translation-row {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+  .line-translation-label {
+    font-size: 0.68rem;
   }
   .translation-verse.hindi-verse {
     font-size: calc(1.08rem * var(--reader-font-scale));
