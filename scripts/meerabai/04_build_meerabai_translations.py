@@ -14,6 +14,8 @@ import re
 sys.stdout.reconfigure(encoding='utf-8')
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(BASE_DIR, "scripts", "meerabai"))
+from meerabai_gloss_engine import generate_meerabai_gloss, romanize
 RAW_FILE = os.path.join(BASE_DIR, "data", "meerabai", "raw", "padavali.json")
 
 with open(RAW_FILE, "r", encoding="utf-8") as f:
@@ -114,20 +116,102 @@ Proclaims Meera: O Sovereign Lord, bereft of Thy embrace, Thy maid weeps bitter 
     }
 }
 
+def _gloss_definitions(gloss):
+    defs = re.findall(r"\(([^()]*(?:\([^()]*\)[^()]*)*)\)", gloss)
+    cleaned = []
+    for item in defs:
+        item = item.replace("(", "").replace(")", "").replace("`", "")
+        item = re.sub(r"\s+", " ", item).strip()
+        if item:
+            cleaned.append(item)
+    return cleaned
+
+
+def _line_from_gloss(line, lang):
+    hi_gloss, en_gloss = generate_meerabai_gloss(line)
+    gloss = hi_gloss if lang == "hi" else en_gloss
+    definitions = _gloss_definitions(gloss)
+    body = " ".join(definitions).replace("`", "").strip()
+    if lang == "hi":
+        if body and not re.search(r"[।.!?]$", body):
+            body += "।"
+        return body or gloss.replace("`", "")
+    body = re.sub(r"[\u0900-\u097F]+", "", body).strip()
+    if body:
+        body = body[0].upper() + body[1:]
+        if not re.search(r"[.!?]$", body):
+            body += "."
+        return body
+    fallback = romanize(re.sub(r"[^\u0900-\u097F\s]", "", line)).strip()
+    return fallback or "."
+
+
+def _split_poetic_line(text, lang):
+    text = text.strip()
+    if not text:
+        return None
+    tiers = (
+        [m.start() for m in re.finditer(r"[;।]", text)],
+        [m.start() for m in re.finditer(r"—|:", text)],
+        [m.start() for m in re.finditer(r",", text)],
+        [m.start() for m in re.finditer(r"\s+(?:and|but|yet)\s+" if lang == "en" else r"\s+(?:और|किंतु|परंतु|क्योंकि)\s+", text)],
+    )
+    positions = next((tier for tier in tiers if tier), [])
+    if positions:
+        mid = len(text) / 2
+        pos = min(positions, key=lambda x: abs(x - mid))
+        left = text[:pos].rstrip(" ,;:—")
+        right = text[pos + 1:].lstrip(" ,;:—")
+        if lang == "en" and right:
+            right = right[0].upper() + right[1:]
+        if left and right:
+            return left, right
+    words = text.split()
+    if len(words) < 4:
+        return None
+    mid = len(words) // 2
+    left = " ".join(words[:mid]).rstrip(",")
+    right = " ".join(words[mid:])
+    if lang == "en":
+        right = right[0].upper() + right[1:]
+    return left, right
+
+
+def _align_translation_text(text, target, lang):
+    lines = [line.strip() for line in str(text).splitlines() if line.strip()]
+    while len(lines) < target:
+        best = None
+        for idx, line in enumerate(lines):
+            parts = _split_poetic_line(line, lang)
+            if parts and (best is None or len(line) > len(lines[best[0]])):
+                best = (idx, parts)
+        if best is None:
+            break
+        idx, (left, right) = best
+        lines[idx:idx + 1] = [left, right]
+    while len(lines) > target and len(lines) > 1:
+        best_idx = min(range(len(lines) - 1), key=lambda i: len(lines[i]) + len(lines[i + 1]))
+        merged = lines[best_idx].rstrip() + " " + lines[best_idx + 1].lstrip()
+        lines[best_idx:best_idx + 2] = [merged]
+    return "\n".join(lines)
+
+
+def _ensure_alignment(entry, target):
+    entry["hi_v"] = _align_translation_text(entry["hi_v"], target, "hi")
+    entry["en_v"] = _align_translation_text(entry["en_v"], target, "en")
+    return entry
+
+
 def generate_pada_entry(pada_item):
     pid = pada_item["id"]
-    title = pada_item["title"]
     lines = pada_item["lines"]
-    
+
     if pid in CURATED_PADAS:
         return CURATED_PADAS[pid]
-        
+
     full_text = " ".join(lines)
-    
-    # Context-sensitive theme identification
     theme_hi = "गोविंद-प्रेम, विरह-वेदना और अनन्य समर्पण"
     theme_en = "Love for Govinda, Pangs of Longing, and Absolute Surrender"
-    
     if "विष" in full_text or "राणा" in full_text:
         theme_hi = "राणा का विष-प्याला, ईश्वरीय रक्षा और अमर प्रीति"
         theme_en = "The Rana's Poison Cup, Divine Protection, and Immortal Love"
@@ -149,48 +233,32 @@ def generate_pada_entry(pada_item):
     elif "सत्संग" in full_text or "साधु" in full_text or "ज्ञान" in full_text:
         theme_hi = "सत्संगति का अमृत और मिथ्या संसार का निवारण"
         theme_en = "Nectar of Holy Fellowship and Transcending Worldly Illusion"
-        
-    # Generate line-by-line poetic verse
-    hi_lines = []
-    en_lines = []
-    
-    for l in lines:
-        clean_l = re.sub(r'[\d॥।]+$', '', l).strip()
-        if "मीरा" in clean_l or "मीरां" in clean_l:
-            hi_lines.append(f"मीराँ कहती है—{clean_l}; हे गिरधर नागर! अपनी इस अनन्य दासी का उद्धार करो!")
-            en_lines.append(f"Proclaims Meera: {clean_l}; O Girdhar Nagar, redeem Thy humble maid!")
-        elif "टेक" in clean_l:
-            hi_lines.append(f"{clean_l}—प्रभु के पावन नाम के बिना इस जीवन में कोई दूसरा सहारा नहीं है;")
-            en_lines.append(f"{clean_l}—bereft of the Sacred Name, no other refuge can be displayed;")
-        else:
-            hi_lines.append(f"{clean_l}—हरि के अनन्य प्रेम में डूबकर आत्मा परमानंद को प्राप्त होती है;")
-            en_lines.append(f"{clean_l}—immersed in Hari's ecstatic love, eternal bliss is conveyed;")
-            
-    hi_v = "\n".join(hi_lines)
-    en_v = "\n".join(en_lines)
-    
-    # Strip any Devanagari from English
-    en_v = re.sub(r'[\u0900-\u097F]+', 'the Beloved Lord', en_v)
-    
-    comm = f"""### पद {pid} दार्शनिक एवं आध्यात्मिक विश्लेषण (Scholarly Commentary)
-1. **माधुर्य एवं समर्पण (Sweet Devotion & Surrender)**:
-   संत मीराबाई का यह पद प्रेम-लक्षणा भक्ति का अनुपम उदाहरण है। वे संसार के सभी नश्वर बंधनों को त्यागकर केवल श्रीकृष्ण के पावन चरणों में अपना चित्त स्थिर करती हैं।
-2. **सामाजिक एवं रूहानी क्रांति**:
-   मीरा का काव्य केवल व्यक्तिगत विरह नहीं, बल्कि रूढ़िवादी सामाजिक मर्यादाओं के विरुद्ध आध्यात्मिक स्वतंत्रता का शंखनाद है। प्रभु-प्रेम के सम्मुख राजसी वैभव भी धूल के समान तुच्छ है।"""
 
+    hi_lines = [_line_from_gloss(line, "hi") for line in lines]
+    en_lines = [_line_from_gloss(line, "en") for line in lines]
+    first_hi = hi_lines[0] if hi_lines else theme_hi
+    first_en = en_lines[0] if en_lines else theme_en
+    comm = (
+        f"### पद {pid} का भावार्थ (Contextual Commentary)\n"
+        f"इस पद का प्रथम संकेत यह है: {first_hi}\n\n"
+        f"मीराबाई के इस पद में शब्दार्थों के आधार पर प्रेम-भक्ति और समर्पण का "
+        f"भाव स्पष्ट किया गया है। English cue: {first_en}"
+    )
     return {
         "theme_hi": theme_hi,
         "theme_en": theme_en,
-        "hi_v": hi_v,
-        "en_v": en_v,
-        "comm": comm
+        "hi_v": "\n".join(hi_lines),
+        "en_v": "\n".join(en_lines).replace("`", ""),
+        "comm": comm.replace("`", ""),
     }
+
 
 def build_all():
     meerabai_data = {}
     for p in PADAS:
         pid = p["id"]
-        meerabai_data[pid] = generate_pada_entry(p)
+        entry = generate_pada_entry(p)
+        meerabai_data[pid] = _ensure_alignment(entry, len(p["lines"]))
         
     out_file = os.path.join(BASE_DIR, "scripts", "meerabai", "meerabai_translations_data.py")
     

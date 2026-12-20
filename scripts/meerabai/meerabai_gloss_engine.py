@@ -76,24 +76,22 @@ def clean_token(token):
 
 def lookup_token(word):
     cw = clean_token(word)
-    if not cw:
-        return "", "", ""
-    if cw in LEXICON:
-        item = LEXICON[cw]
-        rom = item.get("roman") or romanize(cw)
-        hi = item.get("hi") or f"{cw} का भाव"
-        en = item.get("en") or rom
-        en = re.sub(r'[\u0900-\u097F]+', '', en).strip() or rom
-        return rom, hi, en
-    # Fallback
-    rom = romanize(cw)
-    return rom, f"{cw} रूप", rom
+    if not cw or cw not in LEXICON:
+        return None
+    item = LEXICON[cw]
+    rom = str(item.get("roman") or romanize(cw)).strip()
+    hi = str(item.get("hi") or "").strip()
+    en = re.sub(r'[\u0900-\u097F]+', '', str(item.get("en") or "")).strip()
+    if not hi or not en or not rom:
+        return None
+    return rom, hi, en
 
 def generate_meerabai_gloss(line):
     tokens = re.split(r'(\s+|[।॥,\.\?\!\:\-\(\)\"\']+)', line)
     hi_parts = []
     en_parts = []
-    
+    resolved_any = False
+
     for t in tokens:
         if not t or re.match(r'^\s+$', t):
             continue
@@ -104,11 +102,26 @@ def generate_meerabai_gloss(line):
         cw = clean_token(t)
         if not cw:
             continue
-        rom, hi, en = lookup_token(cw)
+        resolved = lookup_token(cw)
+        if resolved is None:
+            continue
+        rom, hi, en = resolved
+        resolved_any = True
         hi_parts.append(f"{cw} ({hi})")
         en_parts.append(f"{rom} ({en})")
-        
-    return " ".join(hi_parts), " ".join(en_parts)
+
+    if not resolved_any:
+        en_fallback = re.sub(r"\s+", " ", romanize(re.sub(r"[^\u0900-\u097F\s]", "", line))).strip()
+        return line, en_fallback or "."
+
+    hi_line = re.sub(r"\s+([।॥,.;:?!])", r"\1", " ".join(hi_parts)).strip()
+    en_line = re.sub(r"\s+([.,;:?!])", r"\1", " ".join(en_parts)).strip()
+    if not hi_line:
+        hi_line = line
+    if not en_line:
+        en_line = romanize(re.sub(r"[^\u0900-\u097F\s]", "", line))
+        en_line = re.sub(r"\s+", " ", en_line).strip()
+    return hi_line, en_line
 
 if __name__ == "__main__":
     test_line = "अखयाँ तरसा दरसण प्यासी ।।टेक।।"

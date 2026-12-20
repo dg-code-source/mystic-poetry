@@ -128,107 +128,144 @@ CORE_MEERABAI_TERMS = {
     "मुकति": {"roman": "mukati", "hi": "मुक्ति/मोक्ष", "en": "eternal liberation"}
 }
 
+MIRABAI_OVERRIDES = {
+    "नहीं": ("अभाव/निषेध", "not / is not"),
+    "फिर": ("पुनः/दोबारा", "again / moreover"),
+    "राणा": ("मेवाड़ नरेश", "the Rana of Mewar"),
+    "जोगन": ("जोगिनी/तपस्विनी", "female ascetic"),
+    "करना": ("सम्पन्न करना/क्रिया", "to do or perform"),
+    "बड़ी": ("विशाल/महती", "great and vast"),
+    "बड़ी": ("विशाल/महती", "great and vast"),
+    "बजाई": ("ध्वनि की गई", "was sounded"),
+    "ही": ("बल देने वाला निपात", "emphatic particle"),
+}
+
+BAD_MARKERS = re.compile(
+    r"सधुक्कड़ी|का\s+भाव|अर्थ-बोध|संदर्भ-अर्थ|रूप\s*$|"
+    r"(?:spiritual|poetic)\s+(?:sense|term)|term\s*:|the\s+meaning\s+of|meaning\s*:",
+    re.I,
+)
+DEV_RE = re.compile(r"[\u0900-\u097F]")
+LATIN_RE = re.compile(r"[A-Za-z]")
+
+
+def _english_hint(hi_def, rom):
+    rules = (
+        (("प्रेम", "प्यार", "प्रीति"), "ecstatic divine love"),
+        (("कृष्ण", "प्रभु", "भगवान", "हरि", "राम"), "the Supreme Lord"),
+        (("दर्शन", "देख", "दरसन"), "sacred vision and beholding"),
+        (("दुःख", "कष्ट", "पीड़ा", "दुख"), "sorrow and inner pain"),
+        (("नेत्र", "आंख", "नयन", "नैन"), "the longing eyes"),
+        (("चरण", "पग"), "the lotus feet"),
+        (("दासी", "सेविका", "दास"), "the devoted servant-maid"),
+        (("मोक्ष", "मुक्ति", "स्वर्ग"), "supreme liberation"),
+        (("सखी", "सहेली", "सजणी"), "companion and confidante"),
+        (("वस्त्र", "कपड़े", "पट"), "garments and attire"),
+        (("जल", "पानी", "सरोवर"), "life-giving water"),
+        (("मन", "चित्त", "हृदय"), "the inner heart"),
+        (("नाम", "शब्द"), "the Sacred Name"),
+        (("राजा", "राणा", "स्वामी"), "the royal sovereign"),
+        (("जन्म", "जीवन"), "birth and mortal life"),
+        (("मृत्यु", "मरण", "काल"), "death and passing time"),
+        (("विरह", "वियोग"), "the anguish of separation"),
+        (("साधु", "संत", "सत्संग"), "holy fellowship"),
+        (("भक्ति", "पूजा", "आराधना"), "devotional worship"),
+        (("सत्य", "सच"), "truth"),
+        (("हर्ष", "आनंद", "सुख"), "joy and bliss"),
+        (("विष", "ज़हर", "जहर"), "deadly poison"),
+        (("प्याला", "पात्र"), "the chalice"),
+        (("रूप", "शोभा"), "radiant beauty"),
+        (("कमल",), "lotus grace"),
+        (("वृंदावन", "गोकुल"), "the sacred groves of Braj"),
+        (("यमुना",), "the Yamuna river"),
+        (("मीरा", "मीराँ"), "Mirabai"),
+        (("राधा",), "Radha"),
+    )
+    for needles, meaning in rules:
+        if any(n in hi_def for n in needles):
+            return meaning
+    return None
+
+
 def build_meerabai_lexicon():
     with open(RAW_FILE, "r", encoding="utf-8") as f:
         padavali = json.load(f)
-        
-    master_lex = dict(CORE_MEERABAI_TERMS)
-    
-    # 1. Ingest from padavali raw scholar definitions
-    for p in padavali:
-        g = p.get("gloss_dict", {})
-        for term, hi_def in g.items():
-            # Clean term
-            clean_t = re.sub(r'[\s\(\)]+', '', term)
-            if not clean_t or len(clean_t) > 20:
-                continue
-            if clean_t in master_lex:
-                continue
-            rom = romanize(clean_t)
-            
-            # Simple english generation from hindi
-            en_meaning = f"meaning: {rom}"
-            if "प्रेम" in hi_def or "प्यार" in hi_def:
-                en_meaning = "ecstatic divine love"
-            elif "कृष्ण" in hi_def or "प्रभु" in hi_def or "भगवान" in hi_def:
-                en_meaning = "Lord Krishna"
-            elif "दर्शन" in hi_def or "देख" in hi_def:
-                en_meaning = "divine vision / sight"
-            elif "दुःख" in hi_def or "कष्ट" in hi_def or "पीड़ा" in hi_def:
-                en_meaning = "sorrow and longing"
-            elif "नेत्र" in hi_def or "आंख" in hi_def:
-                en_meaning = "the weeping eyes"
-            elif "चरण" in hi_def:
-                en_meaning = "lotus feet"
-            elif "दासी" in hi_def or "सेविका" in hi_def:
-                en_meaning = "devoted servant-maid"
-            elif "मोक्ष" in hi_def or "स्वर्ग" in hi_def or "मुक्ति" in hi_def:
-                en_meaning = "supreme spiritual liberation"
-            elif "सखी" in hi_def or "सहेली" in hi_def:
-                en_meaning = "companion / friend"
-            elif "वस्त्र" in hi_def or "कपड़े" in hi_def:
-                en_meaning = "robes / attire"
-            else:
-                en_meaning = f"poetic term ({rom})"
-                
-            master_lex[clean_t] = {
-                "roman": rom,
-                "hi": hi_def,
-                "en": en_meaning
-            }
-            
-    # 2. Ingest from Ravidas lexicon if available
-    if os.path.exists(RAVIDAS_LEX_FILE):
-        with open(RAVIDAS_LEX_FILE, "r", encoding="utf-8") as f:
-            r_lex = json.load(f)
-        for k, v in r_lex.items():
-            if k not in master_lex and len(k) < 15:
-                # Ensure en has no devanagari
-                en_clean = re.sub(r'[\u0900-\u097F]+', '', v.get("en", "")).strip()
-                if not en_clean:
-                    en_clean = v.get("roman", romanize(k))
-                master_lex[k] = {
-                    "roman": v.get("roman", romanize(k)),
-                    "hi": v.get("hi", f"{k} का भाव"),
-                    "en": en_clean
-                }
-                
-    # 3. Add all words from padavali as fallback
-    dev_regex = re.compile(r'[\u0900-\u097F]')
-    all_m_words = set()
-    for p in padavali:
-        for l in p["lines"]:
-            for w in re.findall(r'[\u0900-\u097F]+', l):
-                if len(w) > 1:
-                    all_m_words.add(w)
-                    
-    for w in all_m_words:
-        if w not in master_lex:
-            rom = romanize(w)
-            master_lex[w] = {
-                "roman": rom,
-                "hi": f"{w} का भाव",
-                "en": f"term: {rom}"
-            }
-            
-    # Clean up and validate
-    for k, v in list(master_lex.items()):
-        # If key is pure punctuation/digits, remove
-        if not re.search(r'[\u0904-\u0939\u0958-\u0961]', k):
-            del master_lex[k]
+
+    master_lex = {
+        k: dict(v) for k, v in CORE_MEERABAI_TERMS.items()
+        if not BAD_MARKERS.search(v.get("hi", "") + " " + v.get("en", ""))
+    }
+
+    cross_sources = (
+        os.path.join(BASE_DIR, "data", "sheikh_farid", "farid_lexicon.json"),
+        os.path.join(BASE_DIR, "data", "bulleh_shah", "master_complete_bilingual_lexicon.json"),
+        os.path.join(BASE_DIR, "data", "bulleh_shah", "expanded_lexicon.json"),
+        os.path.join(BASE_DIR, "data", "bulleh_shah", "punjabi_sufi_lexicon.json"),
+        os.path.join(BASE_DIR, "data", "kabir", "kabir_lexicon.json"),
+        os.path.join(BASE_DIR, "data", "sant_ravidas", "shabad_dohe_lexicon.json"),
+        RAVIDAS_LEX_FILE,
+    )
+    for source in cross_sources:
+        if not os.path.exists(source):
             continue
-        v["en"] = re.sub(r'[\u0900-\u097F]+', '', v["en"]).strip()
-        if not v["en"]:
-            v["en"] = v["roman"]
-            v["en"] = re.sub(r'[\u0900-\u097F]+', '', v["en"]).strip() or "term"
-        if v["hi"].strip() == k.strip():
-            v["hi"] = f"{k} रूप"
-            
+        with open(source, "r", encoding="utf-8") as f:
+            src = json.load(f)
+        for term, value in src.items():
+            term = str(term).strip()
+            if term in master_lex or not re.fullmatch(r"[\u0900-\u097F]+", term):
+                continue
+            if not isinstance(value, dict):
+                continue
+            hi_def = str(value.get("hi") or "").strip()
+            en_def = str(value.get("en") or "").strip()
+            if not hi_def or not en_def:
+                continue
+            if BAD_MARKERS.search(hi_def + " " + en_def):
+                continue
+            if hi_def == term or DEV_RE.search(en_def) or not LATIN_RE.search(en_def):
+                continue
+            master_lex[term] = {
+                "roman": str(value.get("roman") or romanize(term)).strip(),
+                "hi": hi_def,
+                "en": en_def,
+            }
+
+    for p in padavali:
+        for term, hi_def in p.get("gloss_dict", {}).items():
+            term_clean = str(term).strip()
+            if not re.fullmatch(r"[\u0900-\u097F]+", term_clean) or term_clean in master_lex:
+                continue
+            hi_def = str(hi_def).strip()
+            if not hi_def or BAD_MARKERS.search(hi_def):
+                continue
+            rom = romanize(term_clean)
+            en_def = _english_hint(hi_def, rom)
+            if not en_def:
+                continue
+            master_lex[term_clean] = {"roman": rom, "hi": hi_def, "en": en_def}
+
+    sanitized = {}
+    for key, value in master_lex.items():
+        if not re.fullmatch(r"[\u0900-\u097F]+", key):
+            continue
+        hi_def = str(value.get("hi") or "").strip()
+        en_def = str(value.get("en") or "").strip()
+        rom = str(value.get("roman") or romanize(key)).strip()
+        if not hi_def or not en_def or not rom:
+            continue
+        if BAD_MARKERS.search(hi_def + " " + en_def):
+            continue
+        if hi_def == key or DEV_RE.search(en_def) or not LATIN_RE.search(en_def):
+            continue
+        sanitized[key] = {"roman": rom, "hi": hi_def, "en": en_def}
+
+    for key, (hi_def, en_def) in MIRABAI_OVERRIDES.items():
+        sanitized[key] = {"roman": romanize(key), "hi": hi_def, "en": en_def}
+
     os.makedirs(os.path.dirname(OUT_LEX_FILE), exist_ok=True)
     with open(OUT_LEX_FILE, "w", encoding="utf-8") as f:
-        json.dump(master_lex, f, ensure_ascii=False, indent=2)
-        
-    print(f"Successfully generated {len(master_lex)} entries in {OUT_LEX_FILE}!")
+        json.dump(sanitized, f, ensure_ascii=False, indent=2)
+    print(f"Successfully generated {len(sanitized)} entries in {OUT_LEX_FILE}!")
 
 if __name__ == "__main__":
     build_meerabai_lexicon()

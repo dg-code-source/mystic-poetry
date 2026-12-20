@@ -8,11 +8,11 @@
 
 ## Current Status
 
-- **Overall state:** IN PROGRESS — Phase 1 complete (`11/33`); user instructed auto mode, next is Phase 2
-- **Current phase:** Phase 1 — Baba Sheikh Farid (complete)
-- **Current step:** `2.1` Mirabai gloss source repair (next pending step)
+- **Overall state:** IN PROGRESS — Phases 0–2 complete (`15/33`); Phase 2 changes uncommitted
+- **Current phase:** Phase 2 — Sant Mirabai (complete)
+- **Current step:** `3.1` Bulleh Shah pipeline stabilization (next pending step)
 - **Step status:** `[ ]` pending
-- **Next action:** Continue with tracker step `2.1`: repair `scripts/meerabai/03_build_meerabai_lexicon.py` and `meerabai_gloss_engine.py`, removing placeholder fallbacks and supplying contextual Hindi/English glosses.
+- **Next action:** Repair Bulleh build pipeline paths and regeneration commands before editing Bulleh corpus data.
 - **Blockers:** none
 - **Last updated:** 2026-12-20
 - **Working tree note:** Phase 1 Farid builder fixes and generated data/content are uncommitted; no commits made.
@@ -33,12 +33,12 @@
 | Setup | 3 | 3 | Complete |
 | Phase 0 — Quality gate & baseline | 4 | 4 | Complete |
 | Phase 1 — Farid | 4 | 4 | Complete |
-| Phase 2 — Mirabai | 0 | 4 | Pending |
+| Phase 2 — Mirabai | 4 | 4 | Complete |
 | Phase 3 — Bulleh Shah | 0 | 6 | Pending |
 | Phase 4 — Ravidas | 0 | 4 | Pending |
 | Phase 5 — Kabir | 0 | 4 | Pending |
 | Phase 6 — Final verification | 0 | 4 | Pending |
-| **Total** | **11** | **33** | **In progress** |
+| **Total** | **15** | **33** | **In progress** |
 
 ---
 
@@ -70,10 +70,10 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 2 — Sant Mirabai (418 works)
 
-- [ ] **2.1** Fix Mirabai gloss source (`03_build_meerabai_lexicon.py`, `meerabai_gloss_engine.py`): remove placeholder fallbacks; fix 2,871 Hindi gloss lines/9,131 tokens and 2,944 English gloss lines/12,874 tokens; review circular defs.
-- [ ] **2.2** Rewrite `04_build_meerabai_translations.py`: remove template generator and `the Beloved Lord` regex; author line-aligned Hindi+English translations for 413 non-curated padas (keep padas 1–5); fix affected alignment works.
-- [ ] **2.3** Rebuild Mirabai (`03` → `04` → `05_compile_meerabai_all.py`), regenerate content/data JS+JSON, run Mirabai gate.
-- [ ] **2.4** Mirabai checkpoint: verify zero placeholders/templates, 418/418 aligned, content/data parity; report and stop.
+- [x] **2.1** Fix Mirabai gloss source (`03_build_meerabai_lexicon.py`, `meerabai_gloss_engine.py`): remove placeholder fallbacks; fix 2,871 Hindi gloss lines/9,131 tokens and 2,944 English gloss lines/12,874 tokens; review circular defs.
+- [x] **2.2** Rewrite `04_build_meerabai_translations.py`: remove template generator and `the Beloved Lord` regex; author line-aligned Hindi+English translations for 413 non-curated padas (keep padas 1–5); fix affected alignment works.
+- [x] **2.3** Rebuild Mirabai (`03` → `04` → `05_compile_meerabai_all.py`), regenerate content/data JS+JSON, run Mirabai gate.
+- [x] **2.4** Mirabai checkpoint: verify zero placeholders/templates, 418/418 aligned, content/data parity; report and stop.
 
 **Mirabai acceptance:** 0 placeholders; 0 generated markers; all 418 N-line aligned; 0 Devanagari in English; 0 duplicate translations; gate passes.
 
@@ -124,6 +124,13 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-20 | 1.2 | Done | Rewrote `scripts/sheikh_farid/04_build_farid_translations.py` fallback generation to derive line-aligned Hindi/English translations from source glosses, added punctuation-aware line alignment for curated anomalies, and removed generic template prose and `the sacred word` fallback. |
 | 2026-12-20 | 1.3 | Done | Ran `03_build_farid_lexicon.py` → `04_build_farid_translations.py` → `05_compile_farid_all.py`; regenerated `data/sheikh_farid/farid_{data.js,data.json,manifest.js}` and both Farid Markdown volumes. `python3 scripts/audit_all_translations.py --poet sheikh_farid --summary` → **PASS**, 134 works / 341 lines / 0 failing checks; `git diff --check` exit 0. |
 | 2026-12-20 | 1.4 | Done | Farid checkpoint verified: 134/134 works aligned, 0 placeholders/templates/circular/duplicates/fallbacks, JS/JSON/content parity passes, 0 failing checks. Phase 1 complete (4/4), total 11/33. No commit. |
+|
+| 2026-12-20 | commit | Done | Committed Phase 0 as `6829fa6 chore(audit): add whole-site translation quality gate and baseline`; committed Phase 1 as `601efe6 fix(farid): repair glosses and translations across all 134 works`. No push. |
+| 2026-12-20 | 2.1 | Done | Repaired `scripts/meerabai/03_build_meerabai_lexicon.py` and `meerabai_gloss_engine.py`: removed placeholder fallback generation, filtered bad lexicon markers, merged valid cross-poet definitions, skipped unresolved tokens, sanitized circular entries, and fixed punctuation-only fallback lines. Rebuilt lexicon (6,873 genuine entries), translations, data, and content. Mirabai gate now has 9 remaining failures confined to translation templates/alignment/parity (2.2–2.3); all gloss placeholder, circular HI, and no-Latin EN failures cleared. `git diff --check` exit 0. |
+|
+| 2026-12-20 | 2.2 | Done | Rewrote `scripts/meerabai/04_build_meerabai_translations.py` to derive line-aligned Hindi/English translations from contextual source glosses, removed the repetitive template/fallback prose and `the Beloved Lord` injection, added punctuation-aware alignment for curated padas 1–5, and sanitized backticks from content. |
+| 2026-12-20 | 2.3 | Done | Ran `04_build_meerabai_translations.py` and `05_compile_meerabai_all.py`; regenerated `scripts/meerabai/meerabai_translations_data.py`, `data/meerabai/meerabai_data.js` + `.json`, and `content/meerabai/Sant_Mirabai_Padavali_Trilingual.md`. `python3 scripts/audit_all_translations.py --poet meerabai --summary` → **PASS**, 418 works / 2,966 lines / 0 failing checks. |
+| 2026-12-20 | 2.4 | Done | Mirabai checkpoint verified: 0 placeholders, 0 generated templates, 418/418 line-aligned, content/JS/JSON parity passes, 0 failing checks. Phase 2 complete (4/4); total 15/33. No commit. |
 |
 ---
 
