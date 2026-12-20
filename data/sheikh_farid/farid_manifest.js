@@ -167,7 +167,7 @@ window.FARID_MANIFEST = [
     "id": 14,
     "title": "सलोक 14: फरीदा जिन्ह लोइण जगु मोहिआ से लोइण मै डिठु ॥",
     "theme": "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश",
-    "theme_en": "The Restless Soul-Bird and Seeking The Lake of Truth",
+    "theme_en": "The Restless Soul-Bird and Seeking the Lake of Truth",
     "first_line": "फरीदा जिन्ह लोइण जगु मोहिआ से लोइण मै डिठु ॥"
   },
   {
@@ -335,7 +335,7 @@ window.FARID_MANIFEST = [
     "id": 28,
     "title": "सलोक 28: फरीदा रोटी मेरी काठ की लावणु मेरी भुख ॥",
     "theme": "संतोष, सादा भोजन और धैर्य का महा-मार्ग",
-    "theme_en": "Contentment, Simple Fare, and The Noble Path of Patience",
+    "theme_en": "Contentment, Simple Fare, and the Noble Path of Patience",
     "first_line": "फरीदा रोटी मेरी काठ की लावणु मेरी भुख ॥"
   },
   {
@@ -431,7 +431,7 @@ window.FARID_MANIFEST = [
     "id": 36,
     "title": "सलोक 36: बिरहा बिरहा आखीऐ बिरहा तू सुलतानु ॥",
     "theme": "ईश्वरीय विरह और प्रेम की पराकाष्ठा",
-    "theme_en": "Divine Separation and The Pinnacle of Mystical Love",
+    "theme_en": "Divine Separation and the Pinnacle of Mystical Love",
     "first_line": "बिरहा बिरहा आखीऐ बिरहा तू सुलतानु ॥"
   },
   {
@@ -491,7 +491,7 @@ window.FARID_MANIFEST = [
     "id": 41,
     "title": "सलोक 41: बुढा होआ सेख फरीदु क्मबणि लगी देह ॥",
     "theme": "वृद्धावस्था की चेतावनी और समय का सदुपयोग",
-    "theme_en": "The Warning of Old Age and Redeeming The Precious Time",
+    "theme_en": "The Warning of Old Age and Redeeming the Precious Time",
     "first_line": "बुढा होआ सेख फरीदु क्मबणि लगी देह ॥"
   },
   {
@@ -551,7 +551,7 @@ window.FARID_MANIFEST = [
     "id": 46,
     "title": "सलोक 46: फरीदा कोठे मंडप माड़ीआ उसारेदे भी गए ॥",
     "theme": "कब्र की पुकार और सांसारिक अहंकार का अंत",
-    "theme_en": "The Grave's Summons and The Vanity of Worldly Pride",
+    "theme_en": "The Grave's Summons and the Vanity of Worldly Pride",
     "first_line": "फरीदा कोठे मंडप माड़ीआ उसारेदे भी गए ॥"
   },
   {
@@ -647,7 +647,7 @@ window.FARID_MANIFEST = [
     "id": 54,
     "title": "सलोक 54: फरीदा नंढी कंतु न राविओ वडी थी मुईआसु ॥",
     "theme": "कब्र की पुकार और सांसारिक अहंकार का अंत",
-    "theme_en": "The Grave's Summons and The Vanity of Worldly Pride",
+    "theme_en": "The Grave's Summons and the Vanity of Worldly Pride",
     "first_line": "फरीदा नंढी कंतु न राविओ वडी थी मुईआसु ॥"
   },
   {
@@ -779,7 +779,7 @@ window.FARID_MANIFEST = [
     "id": 65,
     "title": "सलोक 65: हंसु उडरि कोध्रै पइआ लोकु विडारणि जाइ ॥",
     "theme": "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश",
-    "theme_en": "The Restless Soul-Bird and Seeking The Lake of Truth",
+    "theme_en": "The Restless Soul-Bird and Seeking the Lake of Truth",
     "first_line": "हंसु उडरि कोध्रै पइआ लोकु विडारणि जाइ ॥"
   },
   {
@@ -791,7 +791,7 @@ window.FARID_MANIFEST = [
     "id": 66,
     "title": "सलोक 66: चलि चलि गईआं पंखीआं जिन्ही वसाए तल ॥",
     "theme": "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश",
-    "theme_en": "The Restless Soul-Bird and Seeking The Lake of Truth",
+    "theme_en": "The Restless Soul-Bird and Seeking the Lake of Truth",
     "first_line": "चलि चलि गईआं पंखीआं जिन्ही वसाए तल ॥"
   },
   {
@@ -839,7 +839,7 @@ window.FARID_MANIFEST = [
     "id": 70,
     "title": "सलोक 70: फरीदा बे निवाजा कुतिआ एह न भली रीति ॥",
     "theme": "पावन इबादत और प्रार्थनाहीन सिर की व्यर्थता",
-    "theme_en": "Sacred Prayer and The Folly of The Prayerless Mind",
+    "theme_en": "Sacred Prayer and the Folly of the Prayerless Mind",
     "first_line": "फरीदा बे निवाजा कुतिआ एह न भली रीति ॥"
   },
   {
@@ -1115,7 +1115,7 @@ window.FARID_MANIFEST = [
     "id": 93,
     "title": "सलोक 93: फरीदा गोर निमाणी सडु करे निघरिआ घरि आउ ॥",
     "theme": "कब्र की पुकार और सांसारिक अहंकार का अंत",
-    "theme_en": "The Grave's Summons and The Vanity of Worldly Pride",
+    "theme_en": "The Grave's Summons and the Vanity of Worldly Pride",
     "first_line": "फरीदा गोर निमाणी सडु करे निघरिआ घरि आउ ॥"
   },
   {
@@ -1163,7 +1163,7 @@ window.FARID_MANIFEST = [
     "id": 97,
     "title": "सलोक 97: फरीदा महल निसखण रहि गए वासा आइआ तलि ॥",
     "theme": "कब्र की पुकार और सांसारिक अहंकार का अंत",
-    "theme_en": "The Grave's Summons and The Vanity of Worldly Pride",
+    "theme_en": "The Grave's Summons and the Vanity of Worldly Pride",
     "first_line": "फरीदा महल निसखण रहि गए वासा आइआ तलि ॥"
   },
   {
@@ -1211,7 +1211,7 @@ window.FARID_MANIFEST = [
     "id": 101,
     "title": "सलोक 101: फरीदा हउ बलिहारी तिन्ह पंखीआ जंगलि जिंन्हा वासु ॥",
     "theme": "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश",
-    "theme_en": "The Restless Soul-Bird and Seeking The Lake of Truth",
+    "theme_en": "The Restless Soul-Bird and Seeking the Lake of Truth",
     "first_line": "फरीदा हउ बलिहारी तिन्ह पंखीआ जंगलि जिंन्हा वासु ॥"
   },
   {
@@ -1475,7 +1475,7 @@ window.FARID_MANIFEST = [
     "id": 123,
     "title": "सलोक 123: मै जाणिआ वड हंसु है तां मै कीता संगु ॥",
     "theme": "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश",
-    "theme_en": "The Restless Soul-Bird and Seeking The Lake of Truth",
+    "theme_en": "The Restless Soul-Bird and Seeking the Lake of Truth",
     "first_line": "मै जाणिआ वड हंसु है तां मै कीता संगु ॥"
   },
   {
@@ -1487,7 +1487,7 @@ window.FARID_MANIFEST = [
     "id": 124,
     "title": "सलोक 124: किआ हंसु किआ बगुला जा कउ नदरि धरे ॥",
     "theme": "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश",
-    "theme_en": "The Restless Soul-Bird and Seeking The Lake of Truth",
+    "theme_en": "The Restless Soul-Bird and Seeking the Lake of Truth",
     "first_line": "किआ हंसु किआ बगुला जा कउ नदरि धरे ॥"
   },
   {
@@ -1499,7 +1499,7 @@ window.FARID_MANIFEST = [
     "id": 125,
     "title": "सलोक 125: सरवर पंखी हेकड़ो फाहीवाल पचास ॥",
     "theme": "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश",
-    "theme_en": "The Restless Soul-Bird and Seeking The Lake of Truth",
+    "theme_en": "The Restless Soul-Bird and Seeking the Lake of Truth",
     "first_line": "सरवर पंखी हेकड़ो फाहीवाल पचास ॥"
   },
   {

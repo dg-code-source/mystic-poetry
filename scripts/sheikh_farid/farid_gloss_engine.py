@@ -74,21 +74,15 @@ def clean_token(token):
 
 def lookup_token(word):
     cw = clean_token(word)
-    if not cw:
-        return "", "", ""
-    if cw in LEXICON:
-        item = LEXICON[cw]
-        rom = item.get("roman") or romanize(cw)
-        hi = item.get("hi") or f"{cw} का भाव"
-        en = item.get("en") or rom
-        # Clean Devanagari from EN if any slipped in
-        en = re.sub(r'[\u0900-\u097F]+', '', en).strip()
-        if not en:
-            en = rom
-        return rom, hi, en
-    # Fallback
-    rom = romanize(cw)
-    return rom, f"{cw} रूप", rom
+    if not cw or cw not in LEXICON:
+        return None
+    item = LEXICON[cw]
+    rom = str(item.get("roman") or romanize(cw)).strip()
+    hi = str(item.get("hi") or "").strip()
+    en = re.sub(r'[\u0900-\u097F]+', '', str(item.get("en") or "")).strip()
+    if not hi or not en or not rom:
+        return None
+    return rom, hi, en
 
 def generate_farid_gloss(line):
     tokens = re.split(r'(\s+|[।॥,\.\?\!\:\-\(\)\"\']+)', line)
@@ -105,11 +99,21 @@ def generate_farid_gloss(line):
         cw = clean_token(t)
         if not cw:
             continue
-        rom, hi, en = lookup_token(cw)
+        resolved = lookup_token(cw)
+        if resolved is None:
+            continue
+        rom, hi, en = resolved
         hi_parts.append(f"{cw} ({hi})")
         en_parts.append(f"{rom} ({en})")
-        
-    return " ".join(hi_parts), " ".join(en_parts)
+
+    hi_line = re.sub(r"\s+([।॥,.;:?!])", r"\1", " ".join(hi_parts)).strip()
+    en_line = re.sub(r"\s+([.,;:?!])", r"\1", " ".join(en_parts)).strip()
+    if not hi_line:
+        hi_line = "भाव: " + line
+    if not en_line:
+        en_line = romanize(re.sub(r"[^\u0900-\u097F\s]", "", line)).strip()
+        en_line = re.sub(r"\s+", " ", en_line)
+    return hi_line, en_line
 
 if __name__ == "__main__":
     test_line = "जितु दिहाड़ै धन वरी साहे लए लिखाइ ॥"

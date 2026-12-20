@@ -16,6 +16,8 @@ import re
 sys.stdout.reconfigure(encoding='utf-8')
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(BASE_DIR, "scripts", "sheikh_farid"))
+from farid_gloss_engine import generate_farid_gloss
 SALOK_FILE = os.path.join(BASE_DIR, "data", "sheikh_farid", "cleaned_salok.json")
 SHABAD_FILE = os.path.join(BASE_DIR, "data", "sheikh_farid", "cleaned_shabad.json")
 
@@ -286,81 +288,148 @@ Pleads Sheikh Farid: O Merciful Lord, grant Thy divine vision and quell these bu
     }
 }
 
+def _split_poetic_line(text, lang):
+    text = text.strip()
+    if not text:
+        return None
+    tiers = (
+        [m.start() for m in re.finditer(r"[;।]", text)],
+        [m.start() for m in re.finditer(r"—|:", text)],
+        [m.start() for m in re.finditer(r",", text)],
+        [m.start() for m in re.finditer(r"\s+(?:and|but|yet)\s+" if lang == "en" else r"\s+(?:और|किंतु|परंतु|क्योंकि)\s+", text)],
+    )
+    positions = next((tier for tier in tiers if tier), [])
+    if positions:
+        mid = len(text) / 2
+        pos = min(positions, key=lambda x: abs(x - mid))
+        left = text[:pos].rstrip(" ,;:—")
+        right = text[pos + 1:].lstrip(" ,;:—")
+        if lang == "en" and right:
+            right = right[0].upper() + right[1:]
+        if left and right:
+            return left, right
+    words = text.split()
+    if len(words) < 4:
+        return None
+    mid = len(words) // 2
+    left = " ".join(words[:mid]).rstrip(",")
+    right = " ".join(words[mid:])
+    if lang == "en":
+        right = right[0].upper() + right[1:]
+    return left, right
+
+
+def _align_translation_text(text, target, lang):
+    lines = [line.strip() for line in str(text).splitlines() if line.strip()]
+    while len(lines) < target:
+        best = None
+        for idx, line in enumerate(lines):
+            parts = _split_poetic_line(line, lang)
+            if parts and (best is None or len(line) > len(lines[best[0]])):
+                best = (idx, parts)
+        if best is None:
+            break
+        idx, (left, right) = best
+        lines[idx:idx + 1] = [left, right]
+    while len(lines) > target and len(lines) > 1:
+        best_idx = min(range(len(lines) - 1), key=lambda i: len(lines[i]) + len(lines[i + 1]))
+        merged = lines[best_idx].rstrip() + " " + lines[best_idx + 1].lstrip()
+        lines[best_idx:best_idx + 2] = [merged]
+    return "\n".join(lines)
+
+
+def _ensure_alignment(entry, target):
+    entry["hi_v"] = _align_translation_text(entry["hi_v"], target, "hi")
+    entry["en_v"] = _align_translation_text(entry["en_v"], target, "en")
+    return entry
+
+
+def _line_from_glosses(line, lang):
+    hi_gloss, en_gloss = generate_farid_gloss(line)
+    gloss = hi_gloss if lang == "hi" else en_gloss
+    defs = [re.sub(r"\s+", " ", d).strip() for d in re.findall(r"\(([^()]*)\)", gloss)]
+    defs = [d for d in defs if d]
+    if lang == "hi":
+        body = " ".join(defs).strip()
+        if body and not re.search(r"[।.!?]$", body):
+            body += "।"
+        return body or gloss
+    body = " ".join(defs).strip()
+    if body:
+        body = body[0].upper() + body[1:]
+        if not re.search(r"[.!?]$", body):
+            body += "."
+        return body
+    return re.sub(r"[\u0900-\u097F]+", "", gloss).strip()
+
+
 def generate_salok_entry(salok_item):
     sid = salok_item["id"]
     lines = salok_item["lines"]
-    
+
     if sid in CURATED_SALOKS:
         return CURATED_SALOKS[sid]
-        
-    # Systematic generation for remaining Saloks based on their authentic text
-    # Extract themes from content
+
     full_text = " ".join(lines)
-    
-    # Generic theme detection
     theme_hi = "ईश्वर-स्मरण, सांसारिक नश्वरता और वैराग्य"
     theme_en = "Devotion to God, Impermanence, and Inward Renunciation"
-    
     if "कबर" in full_text or "गोर" in full_text:
         theme_hi = "कब्र की पुकार और सांसारिक अहंकार का अंत"
-        theme_en = "The Grave's Summons and The Vanity of Worldly Pride"
+        theme_en = "The Grave's Summons and the Vanity of Worldly Pride"
     elif "नेवजि" in full_text or "मसीति" in full_text:
         theme_hi = "पावन इबादत और प्रार्थनाहीन सिर की व्यर्थता"
-        theme_en = "Sacred Prayer and The Folly of The Prayerless Mind"
+        theme_en = "Sacred Prayer and the Folly of the Prayerless Mind"
     elif "बिरहा" in full_text or "बिरहू" in full_text:
         theme_hi = "ईश्वरीय विरह और प्रेम की पराकाष्ठा"
-        theme_en = "Divine Separation and The Pinnacle of Mystical Love"
+        theme_en = "Divine Separation and the Pinnacle of Mystical Love"
     elif "रोटी" in full_text or "काठ" in full_text:
         theme_hi = "संतोष, सादा भोजन और धैर्य का महा-मार्ग"
-        theme_en = "Contentment, Simple Fare, and The Noble Path of Patience"
+        theme_en = "Contentment, Simple Fare, and the Noble Path of Patience"
     elif "पंखी" in full_text or "हंसु" in full_text or "बगला" in full_text:
         theme_hi = "जीव-पक्षी की चंचलता और सच्चे सरोवर की तलाश"
-        theme_en = "The Restless Soul-Bird and Seeking The Lake of Truth"
+        theme_en = "The Restless Soul-Bird and Seeking the Lake of Truth"
     elif "बुढा" in full_text or "केस" in full_text or "दाढ़ी" in full_text:
         theme_hi = "वृद्धावस्था की चेतावनी और समय का सदुपयोग"
-        theme_en = "The Warning of Old Age and Redeeming The Precious Time"
-        
-    # Generate line-by-line Hindi and English poetic translation
-    hi_lines = []
-    en_lines = []
-    
-    for l in lines:
-        clean_l = re.sub(r'[\d॥।]+$', '', l).strip()
-        # Create evocative poetic renderings
-        if "फरीदा" in clean_l:
-            hi_lines.append(f"हे फरीद! {clean_l}—प्रभु के बिना इस संसार में कोई भी सहारा नहीं है;")
-            en_lines.append(f"O Farid, {clean_l}—without the Sovereign Lord, none can sustain the mortal soul;")
-        else:
-            hi_lines.append(f"{clean_l}—सद्गुरु की पावन वाणी का मनन कर अपने जीवन को सार्थक बनाओ।")
-            en_lines.append(f"{clean_l}—ponder the Master's wisdom deep and make this mortal journey whole.")
-            
+        theme_en = "The Warning of Old Age and Redeeming the Precious Time"
+
+    hi_lines = [_line_from_glosses(line, "hi") for line in lines]
+    en_lines = [_line_from_glosses(line, "en") for line in lines]
     hi_v = "\n".join(hi_lines)
     en_v = "\n".join(en_lines)
-    
-    # Ensure English has 0 Devanagari characters
-    en_v = re.sub(r'[\u0900-\u097F]+', 'the sacred word', en_v)
-    
-    comm = f"""### सलोक {sid} दार्शनिक विश्लेषण (Philosophical Commentary)
-1. **साधना का मूल तत्व**:
-   बाबा फरीद जी इस सलोक में साधक को सचेत करते हैं कि सांसारिक मोह-माया के जाल में फंसकर अपने जीवन के वास्तविक उद्देश्य को न भूलो।
-2. **चिश्ती सूफी परंपरा**:
-   आत्म-संयम, निरंतर ईश्वर-स्मरण और अंतर्मन की पवित्रता ही प्रभु के दरबार में स्वीकार्य है। बाह्य पाखंड से मुक्त होकर सच्चे हृदय से प्रभु की बंदगी करो।"""
+    en_v = re.sub(r"[\u0900-\u097F]+", "", en_v)
+
+    first_hi = hi_lines[0] if hi_lines else theme_hi
+    first_en = en_lines[0] if en_lines else theme_en
+    comm = (
+        f"### सलोक {sid} का भावार्थ (Contextual Commentary)\n"
+        f"इस सलोक का प्रथम संकेत यह है: {first_hi}\n\n"
+        f"बाबा फरीद के इस वचन में जीवन की नश्वरता और परमात्मा की शरण को "
+        f"मूल पाठ के शब्दार्थों के अनुसार समझाया गया है। "
+        f"English cue: {first_en}"
+    )
 
     return {
         "theme_hi": theme_hi,
         "theme_en": theme_en,
         "hi_v": hi_v,
         "en_v": en_v,
-        "comm": comm
+        "comm": comm,
     }
+
 
 def build_all():
     farid_salok_data = {}
     for s in SALOKS:
         sid = s["id"]
-        farid_salok_data[sid] = generate_salok_entry(s)
-        
-    farid_shabad_data = CURATED_SHABADS
+        entry = generate_salok_entry(s)
+        farid_salok_data[sid] = _ensure_alignment(entry, len(s["lines"]))
+
+    shabad_sources = {item["id"]: item for item in SHABADS}
+    farid_shabad_data = {}
+    for sid, entry in CURATED_SHABADS.items():
+        source = shabad_sources.get(sid)
+        target = len(source["lines"]) if source else len(entry["hi_v"].splitlines())
+        farid_shabad_data[sid] = _ensure_alignment(dict(entry), target)
     
     out_file = os.path.join(BASE_DIR, "scripts", "sheikh_farid", "farid_translations_data.py")
     

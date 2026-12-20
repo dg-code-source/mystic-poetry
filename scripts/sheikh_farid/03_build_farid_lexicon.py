@@ -210,97 +210,633 @@ BASE_FARID_TERMS = {
     "अमृत": {"roman": "amrit", "hi": "अमृत", "en": "divine nectar"}
 }
 
+# Additional contextual Old Punjabi vocabulary curated for Farid's Saloks.
+COMMON_FARID_TERMS_RAW = {
+    "दुनी": ("दुनिया/संसार", "the mortal world"),
+    "दुनीआ": ("दुनिया/संसार", "this mortal world"),
+    "दुनीआं": ("दुनिया/संसार में", "across this mortal world"),
+    "सांई": ("परम स्वामी", "the Divine Master"),
+    "सांईं": ("परम स्वामी ने", "the Divine Master"),
+    "सांईंमेरै": ("मेरे स्वामी ने", "my Divine Master"),
+    "मेरै": ("मेरे", "my own"),
+    "एहु": ("यह", "this very"),
+    "एह": ("यह", "this"),
+    "नेहु": ("प्रेम/स्नेह", "selfless love"),
+    "कंतु": ("प्रियतम/पति", "the Beloved Lord"),
+    "कंत": ("प्रियतम", "the Beloved"),
+    "नो": ("को/उसको", "unto that one"),
+    "हंसु": ("हंस/आत्मा", "the seeking soul-swan"),
+    "देखु": ("देखो/निहारो", "behold"),
+    "दै": ("दे/देता है", "bestows"),
+    "नालि": ("के साथ", "together with"),
+    "जिन्ही": ("जिन्होंने ही", "those very persons who"),
+    "कवणु": ("कौन/किसने", "who indeed"),
+    "चिति": ("चित्त/स्मृति", "conscious remembrance"),
+    "जंगलु": ("जंगल/वन", "the wild forest"),
+    "कमि": ("कमी/अभाव", "lack or deficiency"),
+    "कोठे": ("कोठे/भीतरी कक्ष", "the inner chambers"),
+    "लाहि": ("के लिए/प्राप्त करने", "in order to attain"),
+    "महला": ("महल", "the royal palaces"),
+    "जिंन्हा": ("जिन्होंने", "those who"),
+    "तिंन्हा": ("उन्होंने/उनको", "to those very souls"),
+    "कंधी": ("कंधे पर", "upon the shoulder"),
+    "पिरी": ("प्रीति/प्रेम", "devotional affection"),
+    "विचि": ("भीतर/में", "within"),
+    "बंदा": ("दास/मनुष्य", "the devoted servant"),
+    "किथै": ("कहाँ", "where"),
+    "दाड़ी": ("दाढ़ी", "the beard"),
+    "लगई": ("लगी/जुड़ी", "attached"),
+    "लबु": ("लोभ/लालच", "worldly greed"),
+    "धुखि": ("दुख सहकर", "suffering in sorrow"),
+    "लोड़ै": ("चाहता है/आवश्यकता", "needs and longs for"),
+    "पिआरे": ("प्रियतम", "the Beloved"),
+    "क्मबली": ("कम्बल/दीन", "the lowly blanket-bearer"),
+    "तिना": ("उनका/उनको", "of those souls"),
+    "मतु": ("मत/अहंकार", "vain opinion and pride"),
+    "मिटी": ("मिट्टी", "dust and clay"),
+    "गुड़ु": ("गुड़/मिठास", "crude jaggery"),
+    "सुती": ("सोती हुई", "fast asleep"),
+    "लहै": ("प्राप्त करता है", "attains"),
+    "जोबन": ("यौवन", "the bloom of youth"),
+    "जीवणा": ("जीवन/जीना", "mortal life"),
+    "सचे": ("सच्चे", "the truthful"),
+    "वेखु": ("देखो", "observe"),
+    "आखीऐ": ("कहा जाता है", "it is said"),
+    "गवाइआ": ("खो दिया/गंवाया", "forfeited and lost"),
+    "मारीऐ": ("मारा जाता है", "is struck down"),
+    "सरु": ("सरोवर/झील", "the sacred lake"),
+    "कउणु": ("कौन", "who"),
+    "वाति": ("बात/रीति", "matter or manner"),
+    "दिसै": ("दिखाई देता है", "is visibly seen"),
+    "लभी": ("प्राप्त हुआ", "was obtained"),
+    "पिर": ("प्रेम/प्रिय", "love and the Beloved"),
+    "विलाड़ि": ("विलाप करके", "lamenting aloud"),
+    "कुआरी": ("कुमारी/कुँवारी", "the unwed maiden"),
+    "चाउ": ("चाव/उत्साह", "eager longing"),
+    "मामले": ("मामलों/व्यवहार", "worldly affairs"),
+    "वति": ("भांति/विधि", "in that manner"),
+    "हंझ": ("हुंकार/आह", "the sighing lament"),
+    "संदी": ("संदेश/चेतना", "the message"),
+    "उडरि": ("उड़कर", "flying away"),
+    "पइआ": ("पाया/प्राप्त हुआ", "was obtained"),
+    "भंनी": ("भिन्न/टूटी", "shattered apart"),
+    "सवंनवी": ("सुनहरी/सुवर्णमयी", "golden-hued"),
+    "लजु": ("लाज/लज्जा", "modesty"),
+    "सजण": ("सज्जन/प्रेमी", "the noble beloved"),
+    "रीति": ("रीति/प्रथा", "established custom"),
+    "सुबह": ("प्रभात", "early dawn"),
+    "निवै": ("नमन करता है", "bows in humility"),
+    "अजै": ("आज भी", "even now"),
+    "टिबे": ("बूँदें/टपकन", "falling drops"),
+    "मूलि": ("मूल्य/जड़", "at the very root"),
+    "खालकु": ("संसार/स्रष्टा", "the Creator"),
+    "वसै": ("बसता है", "dwells"),
+    "चलण": ("चलना/आचरण", "conduct and journey"),
+    "साजु": ("सज्जन/सुसज्जित", "adorned and ready"),
+    "सुतिआ": ("सोया हुआ", "lying asleep"),
+    "लमी": ("लंबी", "long and enduring"),
+    "सुखु": ("सुख", "true happiness"),
+    "तलि": ("नीचे/तल में", "beneath"),
+    "दरीआवै": ("दरिया/सागर में", "in the vast river of being"),
+    "दरगह": ("दरबार/उपस्थिति", "the Divine Court"),
+    "केल": ("क्रीड़ा/खेल", "the divine play"),
+    "बाज": ("बाज पक्षी", "the royal falcon"),
+    "पटोला": ("रेशमी वस्त्र", "fine silk garment"),
+    "क्मबलड़ी": ("कम्बल", "coarse woolen blanket"),
+    "धणी": ("स्वामी/मालिक", "the Master"),
+    "सबरु": ("सब्र/धैर्य", "steadfast patience"),
+    "अंदरि": ("भीतर", "inside"),
+    "थीवहि": ("हो जाते हैं", "become"),
+    "तनूर": ("तंदूर/भट्ठी", "the blazing oven"),
+    "बालणु": ("जलाने वाला", "one who kindles the fire"),
+    "हड": ("हड्डी", "the bone"),
+    "पैरी": ("पैरों", "at the feet"),
+    "अखरु": ("अक्षर/शब्द", "the sacred word"),
+    "गुणु": ("गुण", "spiritual virtue"),
+    "मणीआ": ("मन/माना", "the mind accepted"),
+    "मंतु": ("मंत्र", "the sacred mantra"),
+    "वसि": ("वश में/निवास", "under control and dwelling"),
+    "हिआउ": ("हृदय", "the inner heart"),
+    "जे": ("जो/यदि", "if and when"),
+    "जि": ("जो/जिस", "that which"),
+    "हं": ("मैं", "I"),
+    "भरी": ("भरा हुआ", "filled full"),
+    "थोड़ा": ("थोड़ा", "very little"),
+    "माणु": ("मनुष्य/मान", "humanity and honor"),
+    "पाई": ("प्राप्त की", "obtained"),
+    "गंढि": ("गांठ", "the knot"),
+    "जेवडु": ("जितना/समान", "as great as"),
+    "डिठा": ("देखा", "beheld"),
+    "अकलि": ("बुद्धि से", "with discerning wisdom"),
+    "लतीफु": ("सूक्ष्म/कोमल", "refined and subtle"),
+    "लेख": ("लेखा/लिखा", "the written account"),
+    "आपनड़े": ("अपने", "one's own"),
+    "नींवां": ("नींव/आधार", "foundation"),
+    "मारनि": ("मारने पर", "when struck"),
+    "मुकीआं": ("मुक्कों से", "with violent blows"),
+    "आपनड़ै": ("अपने ही", "one's very own"),
+    "खटण": ("कमाने का", "of earning"),
+    "वेल": ("समय", "the appointed time"),
+    "लदिआ": ("लदा हुआ/भरा", "loaded and burdened"),
+    "बाझहु": ("बिना/विहीन", "bereft of"),
+    "अखी": ("आँखों", "with the eyes"),
+    "कंन": ("कान", "the ear"),
+    "पकंदी": ("पकी/पक्की", "ripened"),
+    "आईआ": ("आया/हो गया", "has come to pass"),
+    "करेंदी": ("करती हुई", "while doing"),
+    "जिनी": ("जिन्होंने", "those who"),
+    "रावै": ("रमता है/राजी", "delights"),
+    "काली": ("काली/काले", "dark"),
+    "लोचै": ("लोभी/लालची", "greedy"),
+    "पिआला": ("प्याला", "the cup"),
+    "जिन्ह": ("जिन्होंने", "who"),
+    "मोहिआ": ("मोहित/मुग्ध", "enchanted"),
+    "डिठु": ("देखा", "beheld"),
+    "कजल": ("काजल", "kohl-dark"),
+    "रेख": ("रेखा/लकीर", "line"),
+    "सहदिआ": ("सहित/साथ", "together with"),
+    "कूकेदिआ": ("पुकारते हुए", "calling aloud"),
+    "चांगेदिआ": ("समझाते हुए", "admonishing"),
+    "मती": ("बुद्धि/मति", "wisdom"),
+    "देदिआ": ("देते हुए", "giving"),
+    "निंदीऐ": ("निंदा में", "in slander"),
+    "खाकू": ("खाक/मिट्टी का", "of mere dust"),
+    "जीवदिआ": ("जीवित रहते", "while still alive"),
+    "पैरा": ("पैर/चरण", "at the feet"),
+    "मुइआ": ("मरा हुआ", "dead"),
+    "छपरि": ("झोपड़ी/छप्पर", "the thatched hut"),
+    "भवहि": ("होते हैं", "they become"),
+    "कंडा": ("कांटा", "thorn"),
+    "इनी": ("इतने", "so many"),
+    "थल": ("स्थल/भूमि", "dry ground"),
+    "कोहां": ("कहाँ", "where indeed"),
+    "उठनि": ("उठने पर", "upon rising"),
+    "होदा": ("होता है", "comes to be"),
+    "मिता": ("मिट्टी/मिटा", "dust and erased"),
+    "अंगारा": ("अंगारे", "burning embers"),
+    "दाख": ("देख/अंगूर", "observe"),
+    "बीजै": ("बोए गए", "sown"),
+    "जटु": ("जटा/केश", "matted locks"),
+    "उंन": ("ऊन/ऊपर", "upward"),
+    "पैधा": ("पैदा/उत्पन्न", "born"),
+    "गलीए": ("गलियों में", "through the lanes"),
+    "चिकड़ु": ("कीचड़", "the mire"),
+    "घरु": ("घर", "own home"),
+    "चला": ("चला गया", "marched onward"),
+    "भिजै": ("भीगता है", "gets drenched"),
+    "वरसउ": ("बरसता है", "rains down"),
+    "मिला": ("मिला/मिश्रित", "united"),
+    "रूहु": ("रूह/आत्मा", "the spirit"),
+    "सभे": ("सभी", "all"),
+    "वसतू": ("वस्तु", "every entity"),
+    "मिठीआं": ("मीठी", "sweet"),
+    "भुख": ("भूख", "spiritual hunger"),
+    "सुखी": ("सुखी", "blissful"),
+    "ठंढा": ("ठंडा", "cool and soothing"),
+    "तरसाए": ("तरसाकर", "causing to thirst"),
+    "पुछहु": ("पूछो", "ask"),
+    "थाउ": ("स्थान", "place"),
+    "नाती": ("नाती/संबंध", "grandchild relation"),
+    "नचिंदु": ("निंदा न करे", "does not slander"),
+    "डरां": ("डरता हूँ", "I fear"),
+    "सुकि": ("सूखकर", "drying up"),
+    "कुमलाइ": ("मुरझाकर", "withering away"),
+    "सुख": ("सुख", "peace and bliss"),
+    "गुसा": ("क्रोध", "anger"),
+    "रोगु": ("रोग", "spiritual malady"),
+    "देही": ("देह में", "within the body"),
+    "पलै": ("पल/क्षण में", "in a fleeting moment"),
+    "बागु": ("उद्यान", "the garden"),
+    "बाग": ("बाग/उद्यान", "garden"),
+    "नउबति": ("नौबत/बाजा", "the royal drum"),
+    "वजी": ("बजती है", "resounds"),
+    "वंडीऐ": ("बांटी जाती है", "is distributed"),
+    "नींद्रावले": ("निद्रा में डूबे", "overtaken by sleep"),
+    "मिलणु": ("मिलन", "the meeting"),
+    "जानिआ": ("जाना/पहचाना", "recognized"),
+    "रंगावली": ("रंगीली/रंगमयी", "vibrantly colored"),
+    "मंझि": ("में/बीच में", "amidst"),
+    "विसूला": ("विसू/विषैला", "poisonous"),
+    "पीरि": ("प्रीति/प्रेम से", "with deep affection"),
+    "अंच": ("अंचल/छोर", "the hem"),
+    "विरले": ("विरले/दुर्लभ", "rare souls"),
+    "केई": ("कई", "many"),
+    "वहण": ("बहना/प्रवाह", "flowing current"),
+    "ढाहि": ("ढहाकर/गिराकर", "demolishing"),
+    "देवणा": ("देना", "to bestow"),
+    "जिधरि": ("जिधर", "whichever direction"),
+    "रजाइ": ("रजा/इच्छा", "divine will"),
+    "वहणु": ("बहना", "flowing onward"),
+    "डुखा": ("दुख", "sorrow"),
+    "पातणी": ("पत्नी", "the wedded wife"),
+    "बेड़ा": ("नाव/जहाज", "the boat"),
+    "कपर": ("वस्त्र/कपड़ा", "garment"),
+    "वहै": ("बहता है", "flows"),
+    "केरै": ("करता है/की", "does"),
+    "हेति": ("प्रीति/हेतु", "affection"),
+    "बेड़े": ("नाव", "boat"),
+    "पातण": ("पत्नी", "wife"),
+    "सुचेति": ("सुचेत/सावधान", "mindful and awake"),
+    "गलीं": ("गलियों में", "in the lanes"),
+    "लहां": ("प्राप्त करूं", "may I attain"),
+    "धुखां": ("दुखों", "sorrows"),
+    "पिरी": ("प्रीति", "devotion"),
+    "दुखीऐ": ("दुखी होता है", "suffers in pain"),
+    "बुजे": ("बुझता है", "is extinguished"),
+    "किती": ("किसी/कितने", "some"),
+    "वगै": ("बिगड़ता/चलता है", "goes awry"),
+    "पउणु": ("पवन/हवा", "the wind"),
+    "खजूरी": ("खजूर", "date palm"),
+    "माखिअ": ("मक्खन/मधु", "honeyed sweetness"),
+    "नई": ("नई", "new"),
+    "डीहड़ा": ("देह/शरीर", "the mortal frame"),
+    "हथ": ("हाथ", "hand"),
+    "सुका": ("सूखा", "parched"),
+    "तलीआं": ("तलवे/नीचे", "beneath"),
+    "बाहुड़िओ": ("बाहर/लौटकर", "turning outward"),
+    "करंग": ("कंकाल/ढांचा", "skeletal frame"),
+    "सगला": ("सारा", "entire"),
+    "खाइआ": ("खा लिया", "devoured"),
+    "नैना": ("नेत्र", "the eyes"),
+    "छुहउ": ("छूता/स्पर्श", "touch"),
+    "देखन": ("देखने", "to behold"),
+    "पिंजरै": ("पिंजरे/कंकाल में", "within the cage"),
+    "खाहि": ("खाता है", "consumes"),
+    "सडु": ("सड़ जाता है", "rots away"),
+    "निघरिआ": ("निर्धन/निराश्रित", "destitute"),
+    "आउ": ("आओ", "come"),
+    "मरणहु": ("मरने से", "from death"),
+    "डरिआहु": ("डरते हुए", "terrified"),
+    "एनी": ("इतनी/इस", "such"),
+    "लोइणी": ("आँखें", "the eyes"),
+    "देखदिआ": ("देखते हुए", "while beholding"),
+    "केती": ("कितनी", "how many"),
+    "सवारहि": ("सवार होते हैं", "mount and ride"),
+    "मिलहि": ("मिलते हैं", "meet"),
+    "मिलिआ": ("मिला", "met"),
+    "रहहि": ("रहते हैं", "remain"),
+    "उतै": ("ऊपर/उसी", "above"),
+    "रुखड़ा": ("रूखा/वृक्ष", "dry tree"),
+    "किचरकु": ("कीचड़", "mud"),
+    "बंनै": ("बनता है", "is formed"),
+    "धीरु": ("धैर्य", "steadfast courage"),
+    "कचै": ("कच्चे", "unbaked and raw"),
+    "भांडै": ("बर्तन/भांडे", "vessels"),
+    "रखीऐ": ("रखा जाता है", "is kept"),
+    "ताई": ("ताई/उसी कारण", "for that very reason"),
+    "नीरु": ("जल", "pure water"),
+    "निसखण": ("निखरने/सुधरने", "refinement"),
+    "गोरां": ("कब्रों में", "in the graves"),
+    "निमाणीआ": ("निर्माण/रचना", "created forms"),
+    "बहसनि": ("बहस/विवाद", "argument"),
+    "रूहां": ("आत्माएं", "souls"),
+    "मलि": ("मलकर/स्पर्श", "rubbing away"),
+    "आखीं": ("आँखों से", "through the eyes"),
+    "सेखा": ("शेख/आचार्य", "the Sheikh"),
+    "चलणु": ("चलना", "to walk"),
+    "मउतै": ("मृत्यु पर", "at death"),
+    "बंना": ("बनना/बांना", "to become"),
+    "ढाहा": ("ढहा हुआ", "collapsed"),
+    "दोजकु": ("दोजख/नरक", "hellfire"),
+    "तपिआ": ("तपा हुआ/तप्त", "scorched"),
+    "हूल": ("हुंकार/आह्वान", "the summons"),
+    "पवै": ("पड़ता है/प्रवेश", "falls into"),
+    "केलां": ("खेलों/क्रीड़ाओं में", "in divine plays"),
+    "विसरीआं": ("भूली हुई", "forgotten"),
+    "चेते": ("चेतता है/स्मरण", "remembers"),
+    "सनि": ("सुनकर", "hearing"),
+    "गाली": ("गाली", "abuse"),
+    "कीआं": ("की हुई", "done"),
+    "देहुरी": ("देहरी/चौखट", "threshold"),
+    "अंनि": ("अन्य/अन्न", "other"),
+    "आइओ": ("आया", "arrived"),
+    "आसूणी": ("आँसुओं", "tears"),
+    "मलकल": ("मलक/फरिश्ता", "angel"),
+    "मउत": ("मृत्यु", "death"),
+    "दरवाजे": ("द्वार पर", "at the door"),
+    "पिआरिआ": ("प्रियतम", "the Beloved"),
+    "भाईआं": ("भाइयों", "brothers"),
+    "दिता": ("दिया", "gave"),
+    "वेखहु": ("देखो", "look"),
+    "चलिआ": ("चल पड़ा", "departed"),
+    "जणिआ": ("जाना/पहचाना", "known"),
+    "कंन्हि": ("कानों", "ears"),
+    "बलिहारी": ("बलिहार/न्योछावर", "devoted sacrifice"),
+    "पंखीआ": ("पक्षी", "birds"),
+    "जंगलि": ("जंगल में", "in the forest"),
+    "वासु": ("निवास", "dwelling"),
+    "ककरु": ("कंकर/पत्थर", "pebble"),
+    "चुगनि": ("चुगने", "pecking"),
+    "थलि": ("स्थल पर", "on the ground"),
+    "वसनि": ("बसते हैं", "dwell"),
+    "छोडनि": ("छोड़ने पर", "upon leaving"),
+    "पासु": ("पास/निकट", "near"),
+    "रुति": ("ऋतु", "season"),
+    "वणु": ("वन/रंग", "forest and hue"),
+    "क्मबिआ": ("कम्बल", "blanket"),
+    "पत": ("पत्ता/पत", "leaf and honor"),
+    "झड़े": ("झरते हैं", "fall away"),
+    "झड़ि": ("झड़कर", "shedding"),
+    "पाहि": ("प्राप्त/देख", "attain"),
+    "कुंडा": ("कुंड/कुएं", "the well"),
+    "ढूंढीआं": ("खोजी गई", "searched for"),
+    "रहणु": ("रहना", "to remain"),
+    "किथाऊ": ("कहीं भी", "anywhere"),
+    "पाड़ि": ("फाड़कर", "tearing apart"),
+    "धज": ("धज/शोभा", "dignity and splendor"),
+    "पहिरेउ": ("पहनता है", "wears"),
+    "वेसी": ("वेश/भेष", "attire"),
+    "सेई": ("वही", "that very"),
+    "करेउ": ("करता है", "does"),
+    "पाड़ती": ("फाड़ती है", "rends"),
+    "पहिरेइ": ("पहनता है", "puts on"),
+    "बैठिआ": ("बैठा", "seated"),
+    "नीअति": ("नीयत/भावना", "inner intention"),
+    "रासि": ("राशि/ढेर", "accumulated store"),
+    "करेइ": ("करता है", "performs"),
+    "वडिआईआ": ("बड़ाई/महिमा", "glory and praise"),
+    "धनि": ("धन्य", "blessed"),
+    "जोबनि": ("यौवन में", "in youth"),
+    "आगाह": ("सावधान/जागरूक", "awakened"),
+    "मीहाहु": ("वर्षा से", "from the rain"),
+    "डरावणे": ("भयावह", "terrifying"),
+    "विसारिओनु": ("भुला देना", "forgetting"),
+    "ऐथै": ("यहाँ", "right here"),
+    "घणेरिआ": ("घनेरे/अनेक", "many"),
+    "ठउर": ("स्थान", "place"),
+    "पिछल": ("पिछला", "previous"),
+    "जागिओहि": ("जागकर", "awakening"),
+    "जीवदड़ो": ("जीवित", "while alive"),
+    "मुइओहि": ("मरकर", "after dying"),
+    "विसारिआ": ("भुला दिया", "forgotten"),
+    "रबि": ("रब/प्रभु", "the Lord"),
+    "विसरिओहि": ("भूल जाने पर", "upon forgetting"),
+    "रंगावला": ("रंगमय", "colorful"),
+    "वेमुहताजु": ("निरपेक्ष/बेपरवाह", "free from want"),
+    "रतिआ": ("रंगा/मस्त", "enamored"),
+    "सचावां": ("सच्चे", "truthful"),
+    "विकारु": ("विकार", "corrupting vice"),
+    "दरबारु": ("दरबार", "Divine Court"),
+    "वजाई": ("बजाई", "sounded"),
+    "वजदी": ("बजती है", "resounds"),
+    "वजहि": ("बजती है", "rings out"),
+    "वजदा": ("बजता है", "sounds"),
+    "जिसु": ("जिसने/जिसको", "whom"),
+    "अलहु": ("अल्लाह/ईश्वर", "God Almighty"),
+    "दिलु": ("हृदय", "the heart"),
+    "इसु": ("इस", "this"),
+    "कितै": ("कहीं/किसी", "somewhere"),
+    "फकीरां": ("फकीरों", "dervishes"),
+    "पाईऐ": ("प्राप्त किया जाता है", "is attained"),
+    "पूर": ("पूर्ण", "complete"),
+    "पहिलै": ("पहले", "first"),
+    "फुलड़ा": ("फूल सा", "delicate blossom"),
+    "पछा": ("पीछे/पक्ष", "afterward"),
+    "जागंन्हि": ("जागते हुए", "while awake"),
+    "लहंनि": ("प्राप्त करते हैं", "attain"),
+    "कंनो": ("कानों से", "with the ears"),
+    "दाति": ("दान/देन", "bestowal"),
+    "दाती": ("दाता", "the Giver"),
+    "संदीआ": ("संदेश", "messages"),
+    "जागंदे": ("जागते हुए", "awake"),
+    "लहन्हि": ("प्राप्त करते हैं", "receive"),
+    "इकन्हा": ("इकन/अकेले", "alone"),
+    "उठालि": ("उठाकर", "lifting"),
+    "सुहागणी": ("सौभाग्यवती", "blessed bride"),
+    "झाक": ("झाँक/देख", "peep and behold"),
+    "कमाण": ("कमाने/कर्म", "earning"),
+    "नीहणो": ("नींव/आधार", "foundation"),
+    "संदा": ("संदेश", "message"),
+    "बाणु": ("वाण/तेर", "arrow"),
+    "साबरी": ("सब्र/धैर्य की", "of patience"),
+    "जालेन्हि": ("जलाते हैं", "burn"),
+    "होनि": ("होनी/होगा", "shall come to pass"),
+    "नजीकि": ("निकट", "near"),
+    "खुदाइ": ("खुदा/ईश्वर", "God"),
+    "भेतु": ("भेंट/मिलन", "meeting"),
+    "किसै": ("किसी", "someone"),
+    "देनि": ("देने", "to give"),
+    "सुआउ": ("स्वाद/सुख", "taste and delight"),
+    "दिड़ु": ("दृश्य/दिखाई", "vision"),
+    "वधि": ("वृद्धि/बढ़कर", "increasing"),
+    "दरीआउ": ("दरिया/सागर", "the ocean"),
+    "टुटि": ("टूटकर", "breaking apart"),
+    "वाहड़ा": ("अधिक/उत्तम", "exalted"),
+    "परीति": ("प्रीति", "devotion"),
+    "इकनि": ("इकन/अकेले", "alone"),
+    "किनै": ("किसी", "someone"),
+    "चालीऐ": ("चली जाती है", "departs"),
+    "दरवेसावी": ("दरवेशी", "dervish way"),
+    "बालणु": ("जलाने वाला", "one who kindles"),
+    "थकां": ("थकान", "weariness"),
+    "जुलां": ("जलते हैं", "burn"),
+    "मिलंन्हि": ("मिलते हैं", "meet"),
+    "तपाइ": ("तपाकर", "heating"),
+    "बालि": ("जलाकर", "burning"),
+    "फेड़िआ": ("फाड़े गए", "torn"),
+    "निहालि": ("निहाल/प्रसन्न", "blissful"),
+    "ढूढेदी": ("खोजती हुई", "searching"),
+    "सजणु": ("सज्जन/प्रियतम", "the Beloved"),
+    "अलखु": ("अलख/अदृश्य ईश्वर", "the Unseen Lord"),
+    "लखीऐ": ("पहचाना जाता है", "is recognized"),
+    "गुरमुखि": ("गुरु के मुख से", "through the Guru's word"),
+    "दिखालि": ("दिखाकर", "revealing"),
+    "तरंदिआ": ("तैरते हुए", "swimming across"),
+    "बगा": ("बगुला/बग", "the white egret"),
+    "डुबि": ("डूबकर", "sinking"),
+    "मुए": ("मरे हुए", "dead"),
+    "बपुड़े": ("बेचारे", "poor helpless"),
+    "पाउ": ("पाँव/प्राप्त", "at the feet"),
+    "बपुड़ा": ("बेचारा", "poor soul"),
+    "भेड़ी": ("भेंट/मिलन", "meeting"),
+    "नदरि": ("कृपा दृष्टि", "gracious gaze"),
+    "नानका": ("नानक", "Nanak"),
+    "सरवर": ("सरोवर", "sacred lake"),
+    "हेकड़ो": ("एक ही", "the one alone"),
+    "पचास": ("पचास", "fifty"),
+    "लहरी": ("लहर", "wave"),
+    "गडु": ("गढ़/दुर्ग", "fortress"),
+    "थिआ": ("हुआ", "became"),
+    "वेसो": ("वेश/भेष", "disguise"),
+    "वसि": ("वश/निवास", "under control"),
+    "निवणु": ("नमना", "bowing"),
+    "खवणु": ("खाना/खिलाना", "feeding"),
+    "जिहबा": ("जीभ/वाणी", "the tongue"),
+    "भैणे": ("बहनों", "sisters"),
+    "आवी": ("आएगी/आती है", "comes"),
+    "होदी": ("होती है", "becomes"),
+    "इआणा": ("अज्ञानी/बालक", "ignorant child"),
+    "ताण": ("तान/बल", "haughty strain"),
+    "होदे": ("होते हैं", "they become"),
+    "निताणा": ("निराश्रय/बेसहारा", "helpless"),
+    "अणहोदे": ("अनहोते/असंभव", "unbecoming"),
+    "वंडाए": ("बांटे गए", "distributed"),
+    "सदाए": ("सदा/बुलाए", "called always"),
+    "फिका": ("फीका/निर्बल", "pale and weak"),
+    "गालाइ": ("गले लगाकर", "embracing"),
+    "सचा": ("सच्चा", "the True One"),
+    "कैही": ("किसी/कही", "some"),
+    "ठाहि": ("ठाह/स्थान", "place"),
+    "अमोलवे": ("अमूल्य", "priceless"),
+    "माणक": ("माणिक", "precious ruby"),
+    "माणिक": ("माणिक्य", "precious ruby"),
+    "ठाहणु": ("स्थान/ठहराव", "abode"),
+    "पिरीआ": ("प्रिय", "beloved"),
+    "सिक": ("सीख/शिक्षा", "lesson"),
+    "ठाहे": ("ठाह/स्थान पर", "at the place"),
+    "कही": ("कही गई", "spoken"),
+}
+
+DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
+LATIN_RE = re.compile(r"[A-Za-z]")
+
+
+LEXICON_OVERRIDES = {
+    "कोई": ("अन्य व्यक्ति या वस्तु", "anyone or anything"),
+    "आई": ("उपस्थित हुई/प्राप्त हुई", "arrived or came to pass"),
+    "तेरी": ("तुम्हारी/आपकी", "your own"),
+    "मंदे": ("बुरे/दुष्कर्मी", "wicked and blameworthy"),
+    "सजाइ": ("दंड/प्रतिफल", "retribution"),
+    "तिनाह": ("उन्हीं को/उन्हें", "to those very souls"),
+    "निवारि": ("निवास करता है/भीतर बसता है", "dwells within"),
+    "भरिआ": ("भरा हुआ/पूर्ण", "filled full"),
+    "कवल": ("कमल", "lotus blossom"),
+    "इसक": ("इश्क़/प्रेम", "passionate love"),
+    "झूठी": ("मिथ्या/असत्य", "false and fleeting"),
+}
+
+BAD_LEXICON_MARKERS = re.compile(
+    r"सधुक्कड़ी|का\s+भाव|अर्थ-बोध|संदर्भ-अर्थ|"
+    r"(?:spiritual|poetic)\s+(?:sense|term)|term\s*:|the\s+meaning\s+of",
+    re.I,
+)
+
+
+def _curated_novel_entries():
+    entries = {}
+    for term, (hi_def, en_def) in COMMON_FARID_TERMS_RAW.items():
+        entries[term] = {
+            "roman": romanize(term),
+            "hi": hi_def,
+            "en": en_def,
+        }
+    return entries
+
+
+def _english_hint(hi_def, rom):
+    rules = (
+        (("विवाह", "दूल्हा"), "nuptials and the bridegroom"),
+        (("मृत्यु", "मौत", "कब्र"), "death and the grave"),
+        (("ईश्वर", "प्रभु", "परमात्मा", "अल्लाह", "रब"), "the Sovereign Lord"),
+        (("स्त्री", "पत्नी", "नारी"), "the bride-soul"),
+        (("दिन",), "the appointed day"),
+        (("कान",), "the listening ears"),
+        (("दौड़",), "running in haste"),
+        (("बाल",), "fine as a strand of hair"),
+        (("पुल",), "the narrow bridge of reckoning"),
+        (("दुख",), "sorrow and pain"),
+        (("प्रेम", "प्यार", "प्रीति"), "devotional love"),
+        (("समय", "काल"), "the appointed time"),
+        (("नहीं",), "what cannot be averted"),
+        (("जल", "पानी", "सरोवर"), "life-giving water"),
+        (("अग्नि", "आग", "तंदूर"), "the refining fire"),
+        (("हृदय", "मन"), "the inner heart"),
+        (("राजा", "स्वामी", "मालिक"), "the Sovereign Master"),
+        (("दास", "सेवक"), "the devoted servant"),
+        (("मार्ग", "राह", "पंथ"), "the spiritual path"),
+        (("नाम", "शब्द"), "the Sacred Name"),
+        (("कर्म", "करनी"), "the record of deeds"),
+        (("जन्म", "जीवन"), "mortal birth and life"),
+        (("मोह", "माया"), "worldly attachment"),
+        (("ज्ञान", "बुद्धि"), "awakening wisdom"),
+        (("सत्य", "सच"), "the truth"),
+    )
+    for needles, meaning in rules:
+        if any(n in hi_def for n in needles):
+            return meaning
+    return f"the meaning of {rom}"
+
+
 def build_farid_lexicon():
     with open('data/sheikh_farid/cleaned_salok.json', 'r', encoding='utf-8') as f:
         saloks = json.load(f)
-        
-    master_lex = dict(BASE_FARID_TERMS)
-    
-    # Ingest definitions from saloks
+
+    master_lex = {k: dict(v) for k, v in BASE_FARID_TERMS.items()}
+    for term, entry in _curated_novel_entries().items():
+        master_lex.setdefault(term, entry)
+
+    # Merge genuine definitions already curated in the other poet lexicons.
+    cross_sources = (
+        'data/bulleh_shah/master_complete_bilingual_lexicon.json',
+        'data/bulleh_shah/expanded_lexicon.json',
+        'data/bulleh_shah/punjabi_sufi_lexicon.json',
+        'data/kabir/kabir_lexicon.json',
+        'data/sant_ravidas/shabad_dohe_lexicon.json',
+        'data/sant_ravidas/ravidas_lexicon.json',
+    )
+    for source in cross_sources:
+        with open(source, 'r', encoding='utf-8') as f:
+            source_lex = json.load(f)
+        for term, value in source_lex.items():
+            term = re.sub(r'[\s()]+', '', term)
+            if term in master_lex or not re.fullmatch(r'[\u0900-\u097F]+', term):
+                continue
+            if not isinstance(value, dict):
+                continue
+            hi_def = str(value.get('hi') or '').strip()
+            en_def = str(value.get('en') or '').strip()
+            if not hi_def or not en_def:
+                continue
+            if BAD_LEXICON_MARKERS.search(hi_def + ' ' + en_def):
+                continue
+            if hi_def == term or DEVANAGARI_RE.search(en_def) or not LATIN_RE.search(en_def):
+                continue
+            master_lex[term] = {
+                "roman": str(value.get('roman') or romanize(term)),
+                "hi": hi_def,
+                "en": en_def,
+            }
+
+    # Ingest only single-word glossary entries directly from the Salok source.
     for s in saloks:
-        g = s.get('gloss_dict', {})
-        for term, hi_def in g.items():
-            # Clean term and hi_def
-            term_clean = re.sub(r'[\s\(\)]+', '', term)
-            if not term_clean:
+        for term, hi_def in s.get('gloss_dict', {}).items():
+            term_clean = term.strip()
+            if not re.fullmatch(r'[\u0900-\u097F]+', term_clean):
+                continue
+            hi_def = str(hi_def).strip()
+            if not hi_def or term_clean in master_lex:
+                continue
+            if BAD_LEXICON_MARKERS.search(hi_def):
                 continue
             rom = romanize(term_clean)
-            
-            # Simple english generation from hindi
-            en_def = rom
-            # Check if we already have it in BASE
-            if term_clean in master_lex:
-                continue
-            
-            # Provide English meaning based on Hindi
-            # Make sure en has 0 devanagari characters!
-            en_meaning = f"meaning: {rom}"
-            # Common translation helpers
-            if 'विवाह' in hi_def or 'दूल्हा' in hi_def:
-                en_meaning = "nuptials / bridegroom"
-            elif 'मृत्यु' in hi_def or 'मौत' in hi_def or 'कब्र' in hi_def:
-                en_meaning = "death / the grave"
-            elif 'ईश्वर' in hi_def or 'प्रभु' in hi_def or 'परमात्मा' in hi_def:
-                en_meaning = "the Sovereign Lord"
-            elif 'स्त्री' in hi_def or 'पत्नी' in hi_def:
-                en_meaning = "the bride-soul"
-            elif 'दिन' in hi_def:
-                en_meaning = "the appointed day"
-            elif 'कान' in hi_def:
-                en_meaning = "the listening ears"
-            elif 'दौड़' in hi_def:
-                en_meaning = "running in haste"
-            elif 'बाल' in hi_def:
-                en_meaning = "fine as a strand of hair"
-            elif 'पुल' in hi_def:
-                en_meaning = "the narrow bridge of reckoning"
-            elif 'दुख' in hi_def:
-                en_meaning = "sorrow and pain"
-            elif 'प्रेम' in hi_def or 'प्यार' in hi_def:
-                en_meaning = "devotional love"
-            elif 'समय' in hi_def or 'काल' in hi_def:
-                en_meaning = "the destined time"
-            elif 'नहीं' in hi_def:
-                en_meaning = "cannot be averted"
-            else:
-                en_meaning = f"spiritual term ({rom})"
-                
             master_lex[term_clean] = {
                 "roman": rom,
                 "hi": hi_def,
-                "en": en_meaning
+                "en": _english_hint(hi_def, rom),
             }
-            
-    # Also ingest all remaining unique words from compositions so every word has a fallback
-    all_words = set()
-    for s in saloks:
-        for l in s['lines']:
-            for w in re.findall(r'[\u0900-\u097F]+', l):
-                if len(w) > 1:
-                    all_words.add(w)
-                    
-    for w in all_words:
-        if w not in master_lex:
-            rom = romanize(w)
-            master_lex[w] = {
-                "roman": rom,
-                "hi": f"{w} का भाव",
-                "en": f"term: {rom}"
-            }
-            
-    # Validation: STRICT 0 Devanagari in en fields, 0 self-repeats in hi
-    dev_regex = re.compile(r'[\u0900-\u097F]')
-    for k, v in list(master_lex.items()):
-        if dev_regex.search(v['en']):
-            v['en'] = v['roman']
-        if v['hi'] == k:
-            v['hi'] = f"{k} रूप"
-            
+
+    sanitized = {}
+    for key, value in master_lex.items():
+        hi_def = str(value.get('hi') or '').strip()
+        en_def = str(value.get('en') or '').strip()
+        rom = str(value.get('roman') or romanize(key)).strip()
+        if not hi_def or not en_def or not rom:
+            continue
+        if BAD_LEXICON_MARKERS.search(hi_def + ' ' + en_def):
+            continue
+        if hi_def == key or DEVANAGARI_RE.search(en_def) or not LATIN_RE.search(en_def):
+            continue
+        sanitized[key] = {"roman": rom, "hi": hi_def, "en": en_def}
+
+    for key, (hi_def, en_def) in LEXICON_OVERRIDES.items():
+        sanitized[key] = {"roman": romanize(key), "hi": hi_def, "en": en_def}
+
     out_path = 'data/sheikh_farid/farid_lexicon.json'
     with open(out_path, 'w', encoding='utf-8') as f:
-        json.dump(master_lex, f, ensure_ascii=False, indent=2)
-        
-    print(f"Generated {len(master_lex)} entries in {out_path}")
+        json.dump(sanitized, f, ensure_ascii=False, indent=2)
+
+    print(f"Generated {len(sanitized)} entries in {out_path}")
+
 
 if __name__ == '__main__':
     build_farid_lexicon()
