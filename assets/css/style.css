@@ -3,8 +3,6 @@
    Curated Sufi Manuscript & Modern Luxury Aesthetic
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Rozha+One&display=swap');
-
 :root {
   /* Mystical Dark Theme (Default) */
   --bg-base: #070a12;
@@ -166,7 +164,28 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1rem);
+  -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--gold-primary);
+  color: #070a12;
+}
+
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--gold-primary);
+  outline-offset: 2px;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+img,
+svg {
+  max-width: 100%;
 }
 
 body {
@@ -184,6 +203,10 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+body.drawer-open {
+  overflow: hidden;
+}
+
 /* Header Masthead */
 .masthead {
   position: sticky;
@@ -197,7 +220,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 1.5rem;
+  gap: 0.75rem;
+  padding: 0 max(1.5rem, env(safe-area-inset-right)) 0 max(1.5rem, env(safe-area-inset-left));
   transition: var(--transition-smooth);
 }
 
@@ -211,6 +235,14 @@ body {
   gap: 0.875rem;
   text-decoration: none;
   cursor: pointer;
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+.brand-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .brand-emblem {
@@ -237,6 +269,9 @@ body {
   line-height: 1.2;
   color: var(--text-main);
   letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .brand-text p {
@@ -246,6 +281,9 @@ body {
   color: var(--gold-primary);
   text-transform: uppercase;
   font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Header Search */
@@ -309,6 +347,7 @@ body {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  flex-shrink: 0;
 }
 
 .icon-btn {
@@ -390,11 +429,13 @@ body {
   display: flex;
   flex-direction: column;
   height: calc(100vh - var(--header-height));
+  height: calc(100dvh - var(--header-height));
   position: sticky;
   top: var(--header-height);
   flex-shrink: 0;
-  transition: transform 0.3s ease, width 0.3s ease;
+  transition: transform 0.3s ease, width 0.3s ease, visibility 0.3s ease;
   z-index: 40;
+  overscroll-behavior: contain;
 }
 
 .sidebar.hidden {
@@ -431,6 +472,34 @@ body {
   font-weight: 700;
   font-size: 1.05rem;
   color: var(--text-main);
+}
+
+.sidebar-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.sidebar-close-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.sidebar-close-btn:hover {
+  color: var(--gold-primary);
+  border-color: var(--gold-primary);
 }
 
 .sidebar-hub-btn {
@@ -492,6 +561,10 @@ body {
 }
 
 .tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
   background: transparent;
   border: none;
   color: var(--text-muted);
@@ -531,6 +604,8 @@ body {
   padding: 0.5rem;
   list-style: none;
   scroll-behavior: smooth;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .kafi-list::-webkit-scrollbar {
@@ -547,6 +622,7 @@ body {
   flex-direction: column;
   align-items: stretch;
   gap: 0.35rem;
+  min-height: 56px;
   padding: 0.85rem 1rem;
   margin-bottom: 0.45rem;
   border-radius: var(--radius-md);
@@ -707,7 +783,7 @@ body {
 
 .feature-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 1.25rem;
   margin: 2rem 0;
   text-align: left;
@@ -903,6 +979,51 @@ body {
   gap: 0.4rem;
 }
 
+.poem-meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.genre-badge,
+.raga-badge,
+.index-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+.index-badge {
+  font-family: var(--font-display-en);
+  color: var(--text-faint);
+}
+
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border-subtle);
+  width: 100%;
+  font-family: var(--font-serif-dev);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  letter-spacing: 0.01em;
+}
+
 .poem-title-dev {
   font-family: var(--font-serif-dev);
   font-size: clamp(1.8rem, 3.2vw, 2.5rem);
@@ -910,6 +1031,7 @@ body {
   color: var(--text-main);
   line-height: 1.25;
   margin-bottom: 0.4rem;
+  overflow-wrap: break-word;
 }
 
 .poem-title-en {
@@ -972,25 +1094,34 @@ body {
   display: flex;
   align-items: center;
   gap: 0.35rem;
+  max-width: 100%;
   background: var(--bg-surface);
   padding: 0.35rem;
   border-radius: var(--radius-full);
   border: 1px solid var(--border-subtle);
   overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.view-mode-tabs::-webkit-scrollbar {
+  display: none;
 }
 
 .font-size-controls {
   display: flex;
   align-items: center;
   gap: 0.45rem;
+  flex-shrink: 0;
 }
 
 .ctrl-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
   border-radius: var(--radius-sm);
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -1009,8 +1140,6 @@ body {
   transform: translateY(-1px);
 }
 
-.view-tabs-bar {
-
 .view-tabs-group {
   display: flex;
   gap: 0.3rem;
@@ -1018,16 +1147,22 @@ body {
 }
 
 .view-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
   background: transparent;
   border: none;
   color: var(--text-muted);
   padding: 0.5rem 0.95rem;
   border-radius: var(--radius-full);
+  font-family: var(--font-body);
   font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
   transition: var(--transition-smooth);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .view-tab:hover {
@@ -1106,6 +1241,31 @@ body {
   letter-spacing: 0.08em;
   color: var(--gold-primary);
   text-transform: uppercase;
+}
+
+/* Complete Original Text (Clean Reading View) */
+.original-text-body {
+  font-family: var(--font-serif-dev);
+  font-size: calc(1.42rem * var(--reader-font-scale));
+  font-weight: 500;
+  line-height: 2.15;
+  color: var(--text-main);
+  text-align: center;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0.5rem 0.25rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.original-text-line {
+  overflow-wrap: break-word;
+  transition: color 0.2s ease;
+}
+
+.original-text-line:hover {
+  color: var(--gold-glow);
 }
 
 /* Original Verses Formatting */
@@ -1199,7 +1359,7 @@ body {
 /* Poetic Translations (Two-column layout) */
 .translations-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 1.5rem;
 }
 
@@ -1420,80 +1580,6 @@ body {
   text-decoration: underline;
 }
 
-/* Responsive Media Queries */
-@media (max-width: 1024px) {
-  :root {
-    --sidebar-width: 320px;
-  }
-  .main-reader {
-    padding: 1.5rem;
-  }
-}
-
-@media (max-width: 850px) {
-  .sidebar {
-    position: fixed;
-    top: var(--header-height);
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    max-width: 380px;
-    transform: translateX(-100%);
-    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
-  }
-
-  .sidebar.mobile-open {
-    transform: translateX(0);
-  }
-
-  .sidebar-backdrop {
-    display: none;
-    position: fixed;
-    top: var(--header-height);
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: rgba(0, 0, 0, 0.6);
-    backdrop-filter: blur(4px);
-    z-index: 39;
-  }
-
-  .sidebar-backdrop.active {
-    display: block;
-  }
-
-  .header-search {
-    display: none;
-  }
-}
-
-@media (max-width: 600px) {
-  .masthead {
-    padding: 0 1rem;
-  }
-  .brand-text p {
-    display: none;
-  }
-  .main-reader {
-    padding: 1rem;
-  }
-  .welcome-card {
-    padding: 2rem 1.25rem;
-  }
-  .welcome-card h2 {
-    font-size: 1.7rem;
-  }
-  .poem-header-card, .reader-card {
-    padding: 1.5rem 1.15rem;
-  }
-  .poem-title-dev {
-    font-size: 1.55rem;
-  }
-  .reader-bottom-nav {
-    flex-direction: column;
-  }
-}
-
 /* ==========================================================================
    Grand Heritage Hub & Multi-Poet Architecture Styles
    ========================================================================== */
@@ -1623,7 +1709,7 @@ body {
 /* Poet Cards Grid */
 .hub-poets-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
   gap: 2rem;
 }
 
@@ -1998,7 +2084,7 @@ body {
 
 .future-poets-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 1.25rem;
 }
 
@@ -2122,7 +2208,7 @@ body {
 /* Poet Welcome Screen Genres Grid */
 .genres-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
   gap: 1.25rem;
   margin: 2.25rem 0 1.5rem;
   text-align: left;
@@ -2217,6 +2303,7 @@ body {
   margin-bottom: 0.9rem;
   padding-bottom: 0.75rem;
   border-bottom: 1px dashed var(--border-subtle);
+  overflow-wrap: break-word;
 }
 
 .gloss-block {
@@ -2249,6 +2336,7 @@ body {
 .gloss-text {
   color: var(--text-muted);
   font-family: var(--font-body);
+  overflow-wrap: break-word;
 }
 
 .english-gloss .gloss-text {
@@ -2744,6 +2832,7 @@ body[data-poet="sant-kabir"] #poet-switcher-btn:hover {
 .translation-verse {
   line-height: 2.1;
   letter-spacing: 0.015em;
+  overflow-wrap: break-word;
   transition: font-size 0.2s ease;
 }
 
@@ -2906,4 +2995,535 @@ body[data-poet="sant-kabir"] .translation-verse.english-verse {
 [data-theme="light"] body[data-poet="sant-kabir"] .poem-title-en {
   color: var(--kabir-text);
   font-weight: 700;
+}
+
+/* Mobile Backdrop Base */
+.sidebar-backdrop {
+  display: none;
+}
+
+/* Back to Top */
+.back-to-top-btn {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, calc(env(safe-area-inset-bottom) + 0.75rem));
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-gold);
+  background: var(--bg-surface-elevated);
+  color: var(--gold-primary);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 60;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease, background 0.2s ease;
+}
+
+.back-to-top-btn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top-btn:hover {
+  background: var(--gold-primary);
+  color: #070a12;
+}
+
+/* Responsive Media Queries */
+@media (min-width: 851px) {
+  #sidebar-toggle-btn {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --sidebar-width: 320px;
+  }
+  .main-reader {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    bottom: 0;
+    width: min(88vw, 380px);
+    max-width: 380px;
+    height: auto;
+    visibility: hidden;
+    transform: translateX(-100%);
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .sidebar.mobile-open {
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .sidebar-close-btn {
+    display: inline-flex;
+  }
+
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.62);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+    z-index: 39;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+  }
+
+  .sidebar-backdrop.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .header-search {
+    display: none;
+  }
+
+  .masthead {
+    gap: 0.5rem;
+    padding-left: max(0.85rem, env(safe-area-inset-left));
+    padding-right: max(0.85rem, env(safe-area-inset-right));
+  }
+
+  .brand-emblem {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .brand-text h1 {
+    font-size: 1.05rem;
+  }
+
+  .brand-text p {
+    font-size: 0.64rem;
+    letter-spacing: 0.08em;
+  }
+
+  .header-actions {
+    gap: 0.35rem;
+  }
+
+  .icon-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .text-btn {
+    min-height: 42px;
+    padding: 0.5rem 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .poem-actions-toolbar {
+    align-items: stretch;
+    gap: 0.85rem;
+    margin-top: 1.15rem;
+    padding-top: 1rem;
+  }
+
+  .view-mode-tabs {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .font-size-controls {
+    justify-content: flex-end;
+  }
+
+  .ctrl-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .view-tab {
+    min-height: 40px;
+  }
+
+  .poem-header-card {
+    padding: 1.5rem 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .reader-card {
+    padding: 1.5rem 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .translation-block {
+    padding: 1.25rem 1.1rem;
+  }
+
+  .translation-verse.hindi-verse,
+  .translation-verse.english-verse {
+    padding-left: 0.9rem;
+  }
+
+  .verse-group-card {
+    padding: 1.15rem 1rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .original-text-body {
+    font-size: calc(1.3rem * var(--reader-font-scale));
+    line-height: 2.05;
+    padding: 0.35rem 0 0.5rem;
+  }
+
+  .gloss-block {
+    padding: 0.7rem 0.85rem;
+  }
+
+  .hub-view-container {
+    padding: 1.75rem 1rem 2.75rem;
+    gap: 2.25rem;
+  }
+
+  .hub-hero-section {
+    padding: 2.1rem 1.15rem 1.85rem;
+  }
+
+  .hub-search-wrapper {
+    margin-top: -0.85rem;
+  }
+
+  .hub-search-bar {
+    gap: 0.65rem;
+    padding: 0.7rem 1rem;
+  }
+
+  .hub-poets-grid {
+    gap: 1.25rem;
+  }
+
+  .poet-card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .future-poets-section {
+    padding: 1.6rem 1.15rem;
+  }
+
+  .toast-notice {
+    left: 1rem;
+    right: 1rem;
+    bottom: 4.75rem;
+    justify-content: center;
+    text-align: center;
+    border-radius: var(--radius-md);
+    padding: 0.7rem 1rem;
+  }
+
+  .app-footer {
+    padding: 2rem 1.15rem calc(2rem + env(safe-area-inset-bottom));
+  }
+
+  .footer-links {
+    gap: 0.75rem 1.15rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .masthead .text-btn {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    justify-content: center;
+    border-radius: var(--radius-md);
+  }
+
+  .masthead .text-btn span:not(:first-child) {
+    display: none;
+  }
+
+  .main-reader {
+    padding: 1.1rem 0.95rem;
+  }
+
+  .welcome-card {
+    padding: 2rem 1.25rem;
+  }
+
+  .welcome-card h2 {
+    font-size: 1.65rem;
+  }
+
+  .poet-card-header {
+    gap: 0.9rem;
+  }
+
+  .poet-emblem-large {
+    width: 54px;
+    height: 54px;
+    font-size: 1.9rem;
+  }
+
+  .poet-title-meta h3 {
+    font-size: 1.45rem;
+  }
+
+  .hub-hero-title {
+    font-size: clamp(1.7rem, 7.5vw, 2.5rem);
+  }
+
+  .hub-hero-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hub-stats-ribbon {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    padding-top: 1.1rem;
+  }
+
+  .stat-number {
+    font-size: 1.55rem;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --header-height: 64px;
+  }
+  .masthead {
+    padding-left: max(0.75rem, env(safe-area-inset-left));
+    padding-right: max(0.75rem, env(safe-area-inset-right));
+  }
+  .brand-group {
+    gap: 0.6rem;
+  }
+  .brand-emblem {
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+  }
+  .brand-text p {
+    display: none;
+  }
+  .brand-text h1 {
+    font-size: 0.98rem;
+    max-width: 36vw;
+  }
+  body[data-poet] #poet-switcher-btn,
+  body[data-poet] #random-kafi-btn {
+    display: none !important;
+  }
+  .main-reader {
+    padding: 1rem 0.85rem;
+  }
+  .welcome-card {
+    padding: 1.75rem 1rem;
+  }
+  .welcome-card h2 {
+    font-size: 1.5rem;
+  }
+  .poem-header-card, .reader-card {
+    padding: 1.15rem 1rem;
+    border-radius: var(--radius-md);
+  }
+  .poem-title-dev {
+    font-size: clamp(1.35rem, 6.2vw, 1.65rem);
+  }
+  .poem-title-en {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+  .view-mode-tabs {
+    border-radius: var(--radius-md);
+  }
+  .section-badge {
+    font-size: 0.92rem;
+  }
+  .verse-group-card {
+    padding: 1rem 0.85rem;
+    border-radius: var(--radius-sm);
+  }
+  .verse-devanagari {
+    line-height: 1.8;
+  }
+  .original-text-body {
+    font-size: calc(1.14rem * var(--reader-font-scale));
+    line-height: 2;
+    padding: 0.25rem 0 0.4rem;
+  }
+  .gloss-block {
+    padding: 0.65rem 0.75rem;
+  }
+  .translation-verse.hindi-verse {
+    font-size: calc(1.08rem * var(--reader-font-scale));
+  }
+  .translation-verse.english-verse {
+    font-size: calc(0.98rem * var(--reader-font-scale));
+  }
+  .commentary-body {
+    font-size: calc(0.96rem * var(--reader-font-scale));
+    line-height: 1.85;
+  }
+  .reader-bottom-nav {
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+  }
+  .reader-bottom-nav .nav-prev-btn,
+  .reader-bottom-nav .nav-next-btn {
+    width: 100%;
+    min-height: 48px;
+  }
+  .hub-view-container {
+    padding: 1.35rem 0.85rem 2.25rem;
+    gap: 1.75rem;
+  }
+  .hub-hero-section {
+    padding: 1.75rem 0.95rem 1.5rem;
+    border-radius: var(--radius-md);
+  }
+  .hub-hero-badge {
+    font-size: 0.72rem;
+    padding: 0.35rem 0.85rem;
+  }
+  .hub-search-bar {
+    border-radius: var(--radius-md);
+    padding: 0.65rem 0.85rem;
+  }
+  .hub-search-input {
+    font-size: 0.92rem;
+    min-width: 0;
+  }
+  .hub-poets-grid {
+    gap: 1rem;
+  }
+  .poet-card {
+    padding: 1.25rem 1rem;
+    border-radius: var(--radius-md);
+  }
+  .poet-card-header {
+    margin-bottom: 1rem;
+  }
+  .poet-emblem-large {
+    width: 48px;
+    height: 48px;
+    font-size: 1.7rem;
+    border-radius: var(--radius-sm);
+  }
+  .poet-title-meta h3 {
+    font-size: 1.32rem;
+  }
+  .poet-en-name {
+    font-size: 0.82rem;
+  }
+  .poet-card-desc {
+    font-size: 0.9rem;
+    margin-bottom: 1.1rem;
+  }
+  .poet-quote-box {
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.25rem;
+  }
+  .poet-genres-summary {
+    margin-bottom: 1.35rem;
+  }
+  .enter-archive-btn {
+    min-height: 48px;
+  }
+  .future-poets-section {
+    padding: 1.35rem 1rem;
+    border-radius: var(--radius-md);
+  }
+  .future-poets-header h3 {
+    font-size: 1.4rem;
+  }
+  .future-poet-card {
+    padding: 1rem;
+  }
+  .global-search-results {
+    max-height: 60vh;
+    padding: 1rem;
+  }
+  .search-result-item {
+    padding: 0.85rem 0.75rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-group {
+    gap: 0.45rem;
+  }
+  .brand-emblem {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+  }
+  .brand-text h1 {
+    max-width: 24vw;
+    font-size: 0.86rem;
+  }
+  .header-actions {
+    gap: 0.2rem;
+  }
+  .icon-btn,
+  .masthead .text-btn {
+    width: 38px;
+    height: 38px;
+  }
+  .hub-stats-ribbon {
+    gap: 0.85rem;
+  }
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+  }
+}
+
+@media (hover: none) {
+  .kafi-item:hover,
+  .poet-card:hover,
+  .feature-pill:hover,
+  .genre-highlight-card:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

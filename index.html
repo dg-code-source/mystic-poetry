@@ -2,7 +2,9 @@
 <html lang="hi" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" id="theme-color-meta" content="#070a12">
+  <meta name="color-scheme" content="dark light">
   <title>रहस्यवादी काव्य महाकोश : सम्पूर्ण 1,673 अमर रचनाएं | Mystic Poetry Archive</title>
   
   <!-- SEO & Social Meta -->
@@ -52,7 +54,7 @@
     <!-- Actions Toolbar -->
     <div class="header-actions">
       <!-- Hub Home Button -->
-      <button class="text-btn" id="nav-hub-btn" title="महाकोश मुख्य पृष्ठ पर जाएं">
+      <button class="text-btn" id="nav-hub-btn" title="महाकोश मुख्य पृष्ठ पर जाएं" aria-label="महाकोश मुख्य पृष्ठ पर जाएं">
         <span>🏛️</span> <span>महाकोश</span>
       </button>
 
@@ -61,20 +63,20 @@
         <span id="poet-switcher-icon">🕊️</span> <span id="poet-switcher-label">संत रविदास</span>
       </button>
 
-      <button class="text-btn" id="random-kafi-btn" title="कोई भी रैंडम रचना खोजें">
+      <button class="text-btn" id="random-kafi-btn" title="कोई भी रैंडम रचना खोजें" aria-label="कोई भी रैंडम रचना खोजें">
         <span>✨</span> <span>रैंडम</span>
       </button>
-      <button class="icon-btn" id="bookmarks-view-btn" title="पसंदीदा रचनाएं">
+      <button class="icon-btn" id="bookmarks-view-btn" title="पसंदीदा रचनाएं" aria-label="पसंदीदा रचनाएं">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
         </svg>
       </button>
-      <button class="icon-btn" id="theme-toggle-btn" title="थीम बदलें (Dark / Light)">
+      <button class="icon-btn" id="theme-toggle-btn" title="थीम बदलें (Dark / Light)" aria-label="थीम बदलें">
         <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none">
           <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </button>
-      <button class="icon-btn" id="sidebar-toggle-btn" title="रचना सूची खोलें / बंद करें" style="display: none;">
+      <button class="icon-btn" id="sidebar-toggle-btn" title="रचना सूची खोलें / बंद करें" aria-label="रचना सूची खोलें या बंद करें" aria-controls="app-sidebar" aria-expanded="false" style="display: none;">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <line x1="3" y1="12" x2="21" y2="12"/>
           <line x1="3" y1="6" x2="21" y2="6"/>
@@ -126,7 +128,7 @@
           <circle cx="11" cy="11" r="8"/>
           <line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
-        <input type="text" id="hub-search-input" class="hub-search-input" placeholder="समस्त 1,673 रचनाओं में खोजें (कबीर साखी, बेगमपुरा, की जाणा मैं कौण, शबरी के बेर, फरीदा गिरेबान)..." autocomplete="off">
+        <input type="text" id="hub-search-input" class="hub-search-input" placeholder="समस्त 1,673 रचनाओं में खोजें (कबीर साखी, बेगमपुरा, की जाणा मैं कौण, शबरी के बेर, फरीदा गिरेबान)..." autocomplete="off" aria-label="समस्त 1,673 रचनाओं में खोजें">
       </div>
       <div id="hub-search-results" class="global-search-results" style="display: none;"></div>
     </div>
@@ -420,9 +422,14 @@
           <span id="sidebar-poet-emblem">ब</span>
           <span id="sidebar-poet-name">बाबा बुल्ले शाह</span>
         </div>
-        <button id="sidebar-back-to-hub" class="sidebar-hub-btn" title="महाकोश मुख्य पृष्ठ पर जाएं">
-          <span>🏛️</span> <span>महाकोश</span>
-        </button>
+        <div class="sidebar-banner-actions">
+          <button id="sidebar-back-to-hub" class="sidebar-hub-btn" title="महाकोश मुख्य पृष्ठ पर जाएं">
+            <span>🏛️</span> <span>महाकोश</span>
+          </button>
+          <button id="sidebar-close-btn" class="sidebar-close-btn" title="सूची बंद करें" aria-label="सूची बंद करें">
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
       </div>
 
       <!-- Filter Tabs Container (Dynamic) -->
@@ -432,7 +439,7 @@
 
       <!-- Search within Poet -->
       <div class="sidebar-search-box">
-        <input type="text" id="sidebar-search-input" class="sidebar-search-input" placeholder="इस कवि की रचनाओं में खोजें..." autocomplete="off">
+        <input type="text" id="sidebar-search-input" class="sidebar-search-input" placeholder="इस कवि की रचनाओं में खोजें..." autocomplete="off" aria-label="इस कवि की रचनाओं में खोजें">
       </div>
 
       <!-- Count Badge -->
@@ -490,9 +497,9 @@
             <!-- View Mode Switcher -->
             <div class="view-mode-tabs">
               <button class="view-tab active" data-mode="all">सम्पूर्ण पाठ</button>
-              <button class="view-tab" data-mode="verses">केवल मूल पद</button>
-              <button class="view-tab" data-mode="gloss">केवल शब्दार्थ</button>
-              <button class="view-tab" data-mode="trans">काव्यानुवाद</button>
+              <button class="view-tab" data-mode="verses">केवल मूल पाठ</button>
+              <button class="view-tab" data-mode="gloss">शब्दार्थ सहित</button>
+              <button class="view-tab" data-mode="trans">काव्यानुवाद एवं भावार्थ</button>
             </div>
 
             <!-- Utilities -->
@@ -505,9 +512,17 @@
           </div>
         </div>
 
-        <!-- Reader Card: Original Verses & Word-by-Word Trilingual Gloss -->
+        <!-- Reader Card: Complete Original Text -->
         <section class="reader-card" id="section-original-text">
-          <div class="section-badge">📜 मूल रचना एवं त्रिभाषी पदच्छेद</div>
+          <div class="section-badge">📜 मूल रचना (सम्पूर्ण पाठ)</div>
+          <div class="original-text-body" id="poem-original-text-container">
+            <!-- Dynamically populated with the complete original composition -->
+          </div>
+        </section>
+
+        <!-- Reader Card: Original Verses with Word-by-Word Trilingual Gloss -->
+        <section class="reader-card" id="section-gloss-text">
+          <div class="section-badge">🔍 मूल रचना एवं शब्दार्थ (त्रिभाषी पदच्छेद)</div>
           <div class="verses-container" id="poem-verses-container">
             <!-- Dynamically populated with verses, Hindi gloss & 100% pure English gloss -->
           </div>
@@ -559,8 +574,13 @@
 
   </div>
 
+  <!-- Back to Top -->
+  <button class="back-to-top-btn" id="back-to-top-btn" title="ऊपर जाएं" aria-label="ऊपर जाएं">
+    <span aria-hidden="true">↑</span>
+  </button>
+
   <!-- Toast Notification -->
-  <div class="toast-notice" id="toast-notification">
+  <div class="toast-notice" id="toast-notification" role="status" aria-live="polite">
     <span>✓</span>
     <span id="toast-message">रचना कॉपी हो गई!</span>
   </div>

@@ -141,6 +141,9 @@
     sidebarToggleBtn: document.getElementById('sidebar-toggle-btn'),
     sidebar: document.getElementById('app-sidebar'),
     sidebarBackdrop: document.getElementById('sidebar-backdrop'),
+    sidebarCloseBtn: document.getElementById('sidebar-close-btn'),
+    backToTopBtn: document.getElementById('back-to-top-btn'),
+    themeColorMeta: document.getElementById('theme-color-meta'),
     
     // Hub specific
     hubSearchInput: document.getElementById('hub-search-input'),
@@ -161,6 +164,7 @@
     poemIndexBadge: document.getElementById('poem-index-badge'),
     poemTitleDev: document.getElementById('poem-title-dev'),
     poemTitleEn: document.getElementById('poem-title-en'),
+    poemOriginalContainer: document.getElementById('poem-original-text-container'),
     poemVersesContainer: document.getElementById('poem-verses-container'),
     poemTransHindi: document.getElementById('poem-trans-hindi'),
     poemTransEnglish: document.getElementById('poem-trans-english'),
@@ -192,6 +196,10 @@
     state.theme = theme;
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem('mystic_theme', theme);
+
+    if (el.themeColorMeta) {
+      el.themeColorMeta.setAttribute('content', theme === 'dark' ? '#070a12' : '#faf7ef');
+    }
 
     if (el.themeIcon) {
       el.themeIcon.innerHTML = theme === 'dark'
@@ -379,6 +387,7 @@
     state.currentPoet = null;
     state.currentUid = null;
     document.body.removeAttribute('data-poet');
+    closeMobileSidebar();
     
     el.hubView.style.display = 'flex';
     el.poetWorkspace.style.display = 'none';
@@ -399,6 +408,7 @@
     if (!poet) return;
 
     document.body.setAttribute('data-poet', poetId);
+    closeMobileSidebar();
 
     el.hubView.style.display = 'none';
     el.poetWorkspace.style.display = 'flex';
@@ -434,6 +444,7 @@
 
   function showPoetWelcome() {
     state.currentUid = null;
+    closeMobileSidebar();
     el.poemView.style.display = 'none';
     el.welcomeView.style.display = 'block';
 
@@ -592,6 +603,7 @@
       window.location.hash = `#/${state.currentPoet}/${g}-${data.id}`;
     }
 
+    closeMobileSidebar();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -630,6 +642,17 @@
       lines = data.original_verses;
     }
 
+    // 1. Complete original text (clean, uninterrupted reading)
+    if (el.poemOriginalContainer) {
+      el.poemOriginalContainer.innerHTML = lines.map(line => {
+        const safeLine = escapeHTML(line || '');
+        return safeLine.trim()
+          ? `<div class="original-text-line">${safeLine}</div>`
+          : '';
+      }).join('');
+    }
+
+    // 2. Original verses with word-by-word Hindi & English gloss
     el.poemVersesContainer.innerHTML = lines.map((line, idx) => {
       const hi = hiGlosses[idx] || '';
       const en = enGlosses[idx] || '';
@@ -677,6 +700,31 @@
 
     // Update Next/Prev buttons
     updateNavigationControls(data.uid);
+    applyViewMode(state.viewMode || 'all');
+  }
+
+  function applyViewMode(mode) {
+    state.viewMode = mode;
+
+    const sections = {
+      original: document.getElementById('section-original-text'),
+      gloss: document.getElementById('section-gloss-text'),
+      trans: document.getElementById('section-translations'),
+      commentary: document.getElementById('section-commentary')
+    };
+
+    const visibility = {
+      all: { original: true, gloss: true, trans: true, commentary: true },
+      verses: { original: true, gloss: false, trans: false, commentary: false },
+      gloss: { original: false, gloss: true, trans: false, commentary: false },
+      trans: { original: false, gloss: false, trans: true, commentary: true }
+    }[mode] || { original: true, gloss: true, trans: true, commentary: true };
+
+    Object.keys(sections).forEach(key => {
+      if (sections[key]) {
+        sections[key].style.display = visibility[key] ? 'block' : 'none';
+      }
+    });
   }
 
   function updateNavigationControls(currentUid) {
@@ -781,9 +829,19 @@
     return out;
   }
 
+  function openMobileSidebar() {
+    if (window.innerWidth > 850) return;
+    el.sidebar.classList.add('mobile-open');
+    el.sidebarBackdrop.classList.add('active');
+    document.body.classList.add('drawer-open');
+    if (el.sidebarToggleBtn) el.sidebarToggleBtn.setAttribute('aria-expanded', 'true');
+  }
+
   function closeMobileSidebar() {
     el.sidebar.classList.remove('mobile-open');
     el.sidebarBackdrop.classList.remove('active');
+    document.body.classList.remove('drawer-open');
+    if (el.sidebarToggleBtn) el.sidebarToggleBtn.setAttribute('aria-expanded', 'false');
   }
 
   function toggleBookmark(uid) {
@@ -837,11 +895,22 @@
 
     // Sidebar Mobile Toggle
     el.sidebarToggleBtn.addEventListener('click', () => {
-      el.sidebar.classList.toggle('mobile-open');
-      el.sidebarBackdrop.classList.toggle('active');
+      if (el.sidebar.classList.contains('mobile-open')) {
+        closeMobileSidebar();
+      } else {
+        openMobileSidebar();
+      }
     });
 
+    if (el.sidebarCloseBtn) {
+      el.sidebarCloseBtn.addEventListener('click', closeMobileSidebar);
+    }
+
     el.sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 850) closeMobileSidebar();
+    });
 
     // Hub Search Input
     el.hubSearchInput.addEventListener('input', (e) => {
@@ -866,17 +935,40 @@
       renderSidebarList();
     });
 
-    // Keyboard shortcut / for search
+    // Keyboard shortcut / for search, Escape closes the mobile drawer
     window.addEventListener('keydown', (e) => {
-      if (e.key === '/' && document.activeElement !== el.searchInput && document.activeElement !== el.hubSearchInput) {
-        e.preventDefault();
+      if (e.key === 'Escape') {
+        if (el.sidebar.classList.contains('mobile-open')) {
+          closeMobileSidebar();
+        }
+        return;
+      }
+      if (e.key === '/' && document.activeElement !== el.searchInput && document.activeElement !== el.hubSearchInput && document.activeElement !== el.sidebarSearchInput) {
         if (!state.currentPoet) {
+          e.preventDefault();
           el.hubSearchInput.focus();
+        } else if (window.innerWidth <= 850) {
+          e.preventDefault();
+          openMobileSidebar();
+          setTimeout(() => el.sidebarSearchInput.focus({ preventScroll: true }), 120);
         } else {
+          e.preventDefault();
           el.searchInput.focus();
         }
       }
     });
+
+    // Back to top button
+    if (el.backToTopBtn) {
+      const updateBackToTop = () => {
+        el.backToTopBtn.classList.toggle('show', window.scrollY > 600);
+      };
+      window.addEventListener('scroll', updateBackToTop, { passive: true });
+      updateBackToTop();
+      el.backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
 
     // Random Work Button
     el.randomBtn.addEventListener('click', () => {
@@ -961,28 +1053,7 @@
       tab.addEventListener('click', () => {
         el.viewModeTabs.forEach(t => t.classList.remove('active'));
         tab.classList.add('active');
-        const mode = tab.dataset.mode;
-        
-        const secText = document.getElementById('section-original-text');
-        const secTrans = document.getElementById('section-translations');
-        const glossBlocks = document.querySelectorAll('.gloss-block');
-
-        if (mode === 'all') {
-          secText.style.display = 'block';
-          secTrans.style.display = 'block';
-          glossBlocks.forEach(b => b.style.display = 'block');
-        } else if (mode === 'verses') {
-          secText.style.display = 'block';
-          secTrans.style.display = 'none';
-          glossBlocks.forEach(b => b.style.display = 'none');
-        } else if (mode === 'gloss') {
-          secText.style.display = 'block';
-          secTrans.style.display = 'none';
-          glossBlocks.forEach(b => b.style.display = 'block');
-        } else if (mode === 'trans') {
-          secText.style.display = 'none';
-          secTrans.style.display = 'block';
-        }
+        applyViewMode(tab.dataset.mode);
       });
     });
   }
