@@ -236,9 +236,11 @@ for item in padas:
 print(f"Processed {len(padas)} Padaavali.")
 print(f"Total Sant Ravidas compositions: {len(all_items)} (Manifest: {len(manifest)})")
 
-# Save JSON
+data_dict = {item["uid"]: item for item in all_items}
+
+# Save JSON keyed by uid (matches the JS data store shape)
 with open(DATA_JSON, "w", encoding="utf-8") as f:
-    json.dump(all_items, f, ensure_ascii=False, indent=2)
+    json.dump(data_dict, f, ensure_ascii=False, indent=2)
 
 # Save JS Manifest
 with open(MANIFEST_JS, "w", encoding="utf-8") as f:
@@ -247,7 +249,6 @@ with open(MANIFEST_JS, "w", encoding="utf-8") as f:
     f.write(";\n")
 
 # Save JS Data as dictionary keyed by uid
-data_dict = {item["uid"]: item for item in all_items}
 with open(DATA_JS, "w", encoding="utf-8") as f:
     f.write("window.RAVIDAS_DATA = ")
     json.dump(data_dict, f, ensure_ascii=False)

@@ -8,14 +8,14 @@
 
 ## Current Status
 
-- **Overall state:** IN PROGRESS — Phases 0–5 complete, Phase 6.1 complete (`30/33`); commit `e3516c1` (5.4) pushed to `origin/main`; current 6.1 tracker update pending commit/push
+- **Overall state:** IN PROGRESS — Phases 0–5 complete, Phase 6.1–6.2 complete (`31/33`); commit `898f008` (6.1) pushed to `origin/main`; current 6.2 changes pending commit/push
 - **Current phase:** Phase 6 — Whole-site final verification and release
-- **Current step:** `6.1` Strict whole-site gate and archive verifier complete; next pending step `6.2` Verify archive invariants and detailed metrics
+- **Current step:** `6.2` Archive invariants, JS/JSON parity, and line-translation simulation complete; next pending step `6.3` Update docs/TRANSLATION_AUDIT_REPORT.md
 - **Step status:** `[x]` done
-- **Next action:** Begin `6.2`: verify 1,673/1,673 works in manifests/data, JS=JSON deep equality for all five poets, content parity, zero placeholders/English Devanagari/templates/empty canonical verse glosses, no duplicate translation groups, and review remaining alignment fallback counts.
+- **Next action:** Begin `6.3`: update `docs/TRANSLATION_AUDIT_REPORT.md` with final whole-site metrics, zero-defect results, documented allowlists/shape notes, and mark tracker complete if all checks pass.
 - **Blockers:** none
 - **Last updated:** 2026-12-21
-- **Working tree note:** 6.1 verification only; no code/data changes. Whole-site strict gate PASS (5/5 poets, 1,673 works, 19,523 lines, 0 failing checks); `verify_entire_archive.py` delegates and returns PASS; `git diff --check` exit 0.
+- **Working tree note:** 6.2 verification plus parity fix: changed `scripts/sant_ravidas/compile_ravidas_web_data.py` to write `ravidas_data.json` keyed by uid (matching JS), regenerated `data/sant_ravidas/ravidas_data.json`; all five poet JS/JSON files now exact-equal. No content changes. Whole-site strict gate PASS; metrics and simulated `buildLineTranslations` outputs clean.
 
 ### Pause / Resume Protocol
 
@@ -37,8 +37,8 @@
 | Phase 3 — Bulleh Shah | 6 | 6 | Complete |
 | Phase 4 — Ravidas | 4 | 4 | Complete |
 | Phase 5 — Kabir | 4 | 4 | Complete |
-| Phase 6 — Final verification | 1 | 4 | In progress |
-| **Total** | **30** | **33** | **In progress** |
+| Phase 6 — Final verification | 2 | 4 | In progress |
+| **Total** | **31** | **33** | **In progress** |
 
 ---
 
@@ -102,8 +102,8 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 6 — Whole-site final verification
 
-- [ ] **6.1** Run strict whole-site gate, `verify_entire_archive.py`, and `git diff --check`; resolve any remaining defects.
-- [ ] **6.2** Verify all five JS/JSON pairs deep-equal, manifest counts 1,673, content parity, and simulate `buildLineTranslations` across all works for empty/placeholder outputs.
+- [x] **6.1** Ran strict whole-site gate, `verify_entire_archive.py`, and `git diff --check`; PASS 1,673/1,673 works, 0 defects.
+- [x] **6.2** Verified all five JS/JSON pairs exact-equal (fixed Ravidas JSON uid-keyed shape and regenerated), manifest counts 1,673, content parity, zero placeholders/templates/English Devanagari/empty verse glosses/duplicates, 0 alignment fallback; simulated `buildLineTranslations` across all 1,673 works/19,523 lines (1,014 structural excluded): 0 empty non-structural, 0 placeholders, 0 English Devanagari.
 - [ ] **6.3** Update `docs/TRANSLATION_AUDIT_REPORT.md` with final metrics and documented allowlists; mark tracker complete if all checks pass.
 - [ ] **6.4** Final review checkpoint; commit/push only when explicitly requested by user.
 
@@ -113,6 +113,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 | Date | Step | Result | Files / Evidence |
 |---|---|---|---|
+| 2026-12-21 | 6.2 | Done | Verified all 5 poets: 1,673 manifest works / 1,673 canonical store works (plus intentional 160 Bulleh alias keys), JS/JSON exact-equal for all 5 after fixing `scripts/sant_ravidas/compile_ravidas_web_data.py` to emit uid-keyed JSON and regenerating `ravidas_data.json` (JS/manifest/content hashes unchanged). Detailed counts `/tmp/translation_verification_final.json`: 19,523 lines / 18,509 verse / 1,014 structural, 18 content files, 0 empty verse glosses, 0 placeholders/tokens, 0 circular defs, 0 English Devanagari/no-Latin, 0 generated markers in translations/content, 0 duplicate HI/EN groups, 0 alignment fallback, paired HI 51 / EN 237, explicit Kabir maps 84+84. Simulated `buildLineTranslations` across all 1,673 works (`/tmp/simulate_build_line_translations.json`): 0 empty non-structural outputs, 0 placeholders, 0 English Devanagari. Strict gate PASS; `git diff --check` exit 0. Phase 6 count 2/4; total 31/33. |
 | 2026-12-21 | 6.1 | Done | Ran `python3 scripts/audit_all_translations.py --strict --json /tmp/translation_audit_final.json --summary` → **PASS** (5/5 poets, 1,673 works, 19,523 lines, 0 failing checks; Bulleh 351/3,729, Ravidas 208/1,663, Farid 134/341, Mirabai 418/2,966, Kabir 562/10,824). Ran `python3 scripts/verify_entire_archive.py` → delegates and **PASS** 1,673 works. `git diff --check` exit 0. No code/data changes. Phase 6 count 1/4; total 30/33. |
 | 2026-12-21 | 5.4 | Done | Kabir checkpoint: `python3 scripts/audit_all_translations.py --poet kabir --strict --json /tmp/opencode/kabir_audit_5_4.json --summary` → **PASS** (562 works, 10,824 lines, 0 failing checks). Independent check (`/tmp/opencode/kabir_checkpoint_5_4.json`): manifest=562, JS=JSON deep equal, 6 content files with 562 unique anchors, 1,014 structural rows/9,810 verse lines, 0 placeholders, 0 circular lines, 0 fallback hi/en, 84+84 explicit arrays, 186 paired English, 72 hi/17 en reflowed full translations, 211 hi gloss works repaired, and all 562 original line arrays unchanged from `0f10fe5`. `git diff --check` exit 0. Phase 5 complete (4/4); total 29/33. Stopping at phase gate for review before Phase 6. |
 | 2026-12-21 | 5.3 | Done | Ran `03_build_kabir_lexicon.py` (4,473 clean entries, unchanged), `repair_kabir_glosses.py --write` (951 pairs across 211 works; 0 remaining placeholders/circular), `align_kabir_translations.py --write` (misaligned 156 hi/101 en → 0; 84+84 explicit line maps; 186 paired English Salok preserved). Rewrote `04_build_kabir_translations.py` as curated-data finalizer (repair, align, validate, preserve schema), adapted `05`/`06`/`07` to final dict schema, regenerated `data/kabir/kabir_data.json` (562 works, 10.7 MB), `kabir_data.js`, `kabir_manifest.js`, and all 6 `content/kabir/*.md` volumes (149 shabad, 245 salok, 84 doha, 8 ramaini, 59 sakhi, 17 pad). Explicit arrays: 84 hi + 84 en, 8,482 entries each, 0 empty non-structural rows. Repeat `04→05→06→07` produced identical SHA-256 for JSON/JS/manifest/all 6 content files. `python3 scripts/audit_all_translations.py --poet kabir --json /tmp/opencode/kabir_audit_5_3.json --summary` → **PASS** (562 works, 10,824 lines, 0 failing checks, 6 content files, 186 paired English works); `git diff --check` exit 0. Phase 5 count 3/4, total 28/33. |
