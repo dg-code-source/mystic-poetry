@@ -8,14 +8,14 @@
 
 ## Current Status
 
-- **Overall state:** IN PROGRESS — Phases 0–4 complete (`25/33`); Bulleh and Ravidas changes uncommitted; next Phase 5 Sant Kabir (steps 5.1–5.4), then Phase 6
-- **Current phase:** Phase 4 — Sant Ravidas (complete); next Phase 5 — Sant Kabir
-- **Current step:** `4.4` Ravidas checkpoint complete; next pending step `5.1` Fix Kabir lexicon/gloss engine
+- **Overall state:** IN PROGRESS — Phases 0–4 complete, Phase 5.1 complete (`26/33`); commits through `caacd9f` pushed to `origin/main`; current 5.1 changes pending commit/push
+- **Current phase:** Phase 5 — Sant Kabir
+- **Current step:** `5.1` Kabir lexicon/gloss engine repair complete; next pending step `5.2` Add Kabir translation line alignment/mapping
 - **Step status:** `[x]` done
-- **Next action:** Begin `5.1` (`03_build_kabir_lexicon.py`, `kabir_gloss_engine.py`): remove 119 Hindi placeholder gloss lines/124 tokens and fallback templates; confirm structural blank rows allowlist.
+- **Next action:** Begin `5.2` (explicit alignment/mapping for 156 Hindi / 101 English misaligned works; preserve 186 paired Salok works and clean full translations; generate clean per-line mappings for granthavali summaries).
 - **Blockers:** none
 - **Last updated:** 2026-12-21
-- **Working tree note:** Uncommitted changes cover Phase 3 (Bulleh) and Phase 4 (Ravidas). Ravidas: repaired lexicons/engines/alignment, added `gloss_repair_map.json` and `translation_alignment.py`, regenerated 3 Markdown volumes and `ravidas_data.{js,json}`/`ravidas_manifest.js`. Ravidas gate PASS (208 works, 1,663 lines, 0 failing checks; 51 paired). `git diff --check` exits 0 for scripts/data/docs; full diff check flags generated Markdown hard-break trailing spaces only (1,949 Ravidas lines plus existing 6,205 Bulleh lines).
+- **Working tree note:** 5.1 changes only: `data/kabir/kabir_lexicon.json` rebuilt (4,473 clean entries), `data/kabir/gloss_repair_map.json` added (curated 100-token repair map), `scripts/kabir/03_build_kabir_lexicon.py` hardened, `scripts/kabir/kabir_gloss_engine.py` hardened to reject placeholder fallbacks, and `scripts/kabir/repair_kabir_glosses.py` added (dry run: 951 pairs repaired, 0 remaining placeholders/circular lines). Previous commits `a7583d2` (Bulleh) and `caacd9f` (Ravidas) were pushed; tracker stale working-tree note corrected.
 
 ### Pause / Resume Protocol
 
@@ -36,9 +36,9 @@
 | Phase 2 — Mirabai | 4 | 4 | Complete |
 | Phase 3 — Bulleh Shah | 6 | 6 | Complete |
 | Phase 4 — Ravidas | 4 | 4 | Complete |
-| Phase 5 — Kabir | 0 | 4 | Pending |
+| Phase 5 — Kabir | 1 | 4 | In progress |
 | Phase 6 — Final verification | 0 | 4 | Pending |
-| **Total** | **25** | **33** | **In progress** |
+| **Total** | **26** | **33** | **In progress** |
 
 ---
 
@@ -95,7 +95,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 5 — Sant Kabir (562 works)
 
-- [ ] **5.1** Fix Kabir lexicon/gloss engine (`03_build_kabir_lexicon.py`, `kabir_gloss_engine.py`): remove 119 Hindi placeholder gloss lines/124 tokens and fallback templates; confirm structural blank rows whitelist.
+- [x] **5.1** Fix Kabir lexicon/gloss engine (`03_build_kabir_lexicon.py`, `kabir_gloss_engine.py`): rebuild from clean Ravidas base + 104 custom entries + 100-token curated `gloss_repair_map.json`; remove placeholder/circular fallback paths; confirm structural blank rows remain excluded by the gate.
 - [ ] **5.2** Add explicit line alignment/mapping for 156 Hindi/101 English misaligned works; preserve 186 paired Salok works and existing clean full translations.
 - [ ] **5.3** Rebuild Kabir (`03` → `04` → `06` → `07`, with `05` as required), regenerate all 6 content volumes, run Kabir gate.
 - [ ] **5.4** Kabir checkpoint: verify 0 placeholders, structural blanks excluded, alignment improved, content/data parity; report and stop.
@@ -113,6 +113,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 | Date | Step | Result | Files / Evidence |
 |---|---|---|---|
+| 2026-12-21 | 5.1 | Done | Rebuilt `data/kabir/kabir_lexicon.json` via `03_build_kabir_lexicon.py` → 4,473 entries with 0 placeholder/circular/empty/Devanagari-in-English definitions. Added `data/kabir/gloss_repair_map.json` (100 normalized headwords covering all 122 placeholder tokens and 829 circular pairs) and `scripts/kabir/repair_kabir_glosses.py`; dry run repaired 951 pairs across 211 works and left 0 placeholder tokens / 0 circular lines (`hi=0 en=0`). Hardened `kabir_gloss_engine.py` to normalize lexicon keys, remove placeholder fallbacks, and raise on unresolved tokens; `python3 scripts/kabir/kabir_gloss_engine.py` tests passed. `python3 -m py_compile` passed for all 3 scripts; `git diff --check -- scripts/kabir data/kabir docs` exit 0. Lexicon 0 placeholder/circular; structural blank whitelist already enforced by gate (`1,014` rows excluded). Phase 5 count 1/4, total 26/33. |
 | 2026-12-21 | 4.4 | Done | Ravidas checkpoint verified from fresh gate: `python3 scripts/sant_ravidas/verify_web_data.py` exit 0 → PASS 208 works / 1,663 lines / 0 failing checks; placeholders/circular/fallback counts 0; 51 paired Hindi/English works; JSON data list 208 entries, manifest 208 UIDs, 3 content volumes, JS/JSON/content parity PASS. `python3 -m py_compile` on modified scripts passed; `git diff --check -- scripts/sant_ravidas data/sant_ravidas docs` exit 0; full diff check only flags generated Markdown hard-break trailing spaces (1,949 Ravidas lines; existing 6,205 Bulleh lines). Phase 4 complete (4/4), total 25/33. Stopped for phase-gate review; no commit/push. |
 | 2026-12-21 | 4.3 | Done | Fixed `ravidas_gloss_engine.py` tokenizer for punctuation/artifacts (`धावै;`, `गाऊ~म`, `−`, digits) with unresolved-token errors; regenerated 117 Padaavali, 40 Shabad, 51 Dohe Markdown (1,459,266 / 525,528 / 226,553 bytes) and `ravidas_data.js` (1,804,279 bytes), `ravidas_data.json` (1,848,719 bytes), `ravidas_manifest.js` (208 works). Initial gate run found 1 `translation_placeholder_hindi_works` hit (`ravidas_padaavali_108` natural phrase `का भाव`); repaired source wording in `scripts/sant_ravidas/padaavali_data_batch4.py`, regenerated content/web artifacts, and reran `python3 scripts/audit_all_translations.py --poet sant_ravidas --json /tmp/opencode/ravidas_audit_4_3.json` → PASS (208 works, 1,663 lines, 0 failing checks, exit 0). Phase 4 count 3/4, total 24/33. |
 | 2026-12-21 | 4.2 | Done | Added deterministic `scripts/sant_ravidas/translation_alignment.py` to reflow authentic translation text into balanced non-empty lines (clause-aware, preserving all words and existing valid N/2N layouts); wired it into `compile_ravidas_web_data.py`, `complete_padaavali_trilingual.py`, and `complete_shabad_trilingual.py`. Dry-run verification: 0 misaligned works across 117 Padaavali + 40 Shabad + 51 Dohe; 226 translation text layouts normalized; all 51 Dohe kept 2N paired. Phase 4 count 2/4, total 23/33. |

@@ -2,11 +2,17 @@ import json
 import re
 import os
 import sys
+import unicodedata
 
 sys.stdout.reconfigure(encoding='utf-8')
 
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+RAVIDAS_LEXICON = os.path.join(ROOT, "data", "sant_ravidas", "ravidas_lexicon.json")
+REPAIR_MAP = os.path.join(ROOT, "data", "kabir", "gloss_repair_map.json")
+OUT_LEXICON = os.path.join(ROOT, "data", "kabir", "kabir_lexicon.json")
+
 # 1. Load Ravidas Lexicon as base
-with open('data/sant_ravidas/ravidas_lexicon.json', 'r', encoding='utf-8') as f:
+with open(RAVIDAS_LEXICON, 'r', encoding='utf-8') as f:
     ravidas_lex = json.load(f)
 
 print(f"Loaded {len(ravidas_lex)} entries from Ravidas lexicon")
@@ -135,38 +141,60 @@ for k, v in ravidas_lex.items():
     
     # Ensure Hindi definition doesn't just repeat the headword
     if hi_def == k or hi_def == f"{k}, {k}":
-        hi_def = f"अर्थ: {k} का भाव"
+        raise ValueError(f"Repeated Hindi definition for {k!r}; add a curated repair entry")
+    if not hi_def:
+        raise ValueError(f"Empty Hindi definition for {k!r}")
+    if not en_clean:
+        raise ValueError(f"Empty English definition for {k!r}")
         
     merged_lex[k] = {
-        'hi': hi_def if hi_def else "भावार्थ",
-        'en': en_clean if en_clean else "spiritual meaning"
+        'hi': hi_def,
+        'en': en_clean
     }
 
 # Overwrite/Add Kabir custom entries
 for k, v in kabir_custom_lex.items():
     merged_lex[k] = v
 
+# Overwrite/Add curated repair entries for previously flagged gloss tokens
+with open(REPAIR_MAP, 'r', encoding='utf-8') as f:
+    repair_map = json.load(f)
+for k, v in repair_map.items():
+    key = unicodedata.normalize('NFC', k)
+    if not v.get('hi') or not v.get('en'):
+        raise ValueError(f"Incomplete repair map entry for {k!r}")
+    merged_lex[key] = {
+        'hi': v['hi'],
+        'en': re.sub(r'[\u0900-\u097F]', '', v['en']).strip()
+    }
+
 print(f"Total merged Kabir lexicon entries: {len(merged_lex)}")
 
-# Verify 0 Devanagari in EN definitions
+# Validate the generated lexicon before writing it
 devanagari_pattern = re.compile(r'[\u0900-\u097F]')
-en_errors = 0
-hi_repeat_errors = 0
-
+placeholder_hi = re.compile(r'संदर्भ-अर्थ|अर्थ-बोध|सधुक्कड़ी|का\s+भाव|(?:poetic|spiritual)\s+term|term\s*:', re.IGNORECASE)
+placeholder_en = re.compile(r'term\s*:|(?:spiritual|poetic)\s+(?:sense|term)', re.IGNORECASE)
+errors = []
 for k, v in merged_lex.items():
     en_txt = v['en']
-    if devanagari_pattern.search(en_txt):
-        en_errors += 1
-        # fix it immediately
-        v['en'] = devanagari_pattern.sub('', en_txt).strip()
     hi_txt = v['hi']
+    if devanagari_pattern.search(en_txt):
+        errors.append(f"{k}: Devanagari in English definition")
+    if not en_txt.strip():
+        errors.append(f"{k}: empty English definition")
+    if not hi_txt.strip():
+        errors.append(f"{k}: empty Hindi definition")
+    if placeholder_hi.search(hi_txt) or placeholder_en.search(en_txt):
+        errors.append(f"{k}: placeholder definition")
     if hi_txt == k or hi_txt == f"({k})":
-        hi_repeat_errors += 1
-        v['hi'] = f"अर्थ: {k} का तत्व"
+        errors.append(f"{k}: repeated Hindi definition")
+if errors:
+    for error in errors[:20]:
+        print(f"ERROR: {error}")
+    raise SystemExit(f"Lexicon validation failed with {len(errors)} error(s)")
 
-print(f"Sanitized: Fixed {en_errors} EN Devanagari issues, fixed {hi_repeat_errors} HI repeat issues.")
-
-with open('data/kabir/kabir_lexicon.json', 'w', encoding='utf-8') as f:
+with open(OUT_LEXICON, 'w', encoding='utf-8') as f:
     json.dump(merged_lex, f, ensure_ascii=False, indent=2)
 
-print(f"Saved data/kabir/kabir_lexicon.json ({os.path.getsize('data/kabir/kabir_lexicon.json')} bytes)")
+print(f"Validated {len(merged_lex)} entries with 0 placeholders/circular repeats.")
+print(f"Saved data/kabir/kabir_lexicon.json ({os.path.getsize(OUT_LEXICON)} bytes)")

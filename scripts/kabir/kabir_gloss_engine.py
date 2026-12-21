@@ -11,6 +11,7 @@ import os
 import sys
 import json
 import re
+import unicodedata
 
 if sys.stdout.encoding != 'utf-8':
     try:
@@ -22,7 +23,10 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 LEXICON_PATH = os.path.join(BASE_DIR, "data", "kabir", "kabir_lexicon.json")
 
 with open(LEXICON_PATH, "r", encoding="utf-8") as f:
-    LEXICON = json.load(f)
+    LEXICON = {
+        unicodedata.normalize("NFC", key): value
+        for key, value in json.load(f).items()
+    }
 
 # Romanization mapping
 VOWELS = {'अ': 'a', 'आ': 'aa', 'इ': 'i', 'ई': 'ee', 'उ': 'u', 'ऊ': 'oo', 'ऋ': 'ri', 'ए': 'e', 'ऐ': 'ai', 'ओ': 'o', 'औ': 'au'}
@@ -72,25 +76,27 @@ def romanize(text):
 def clean_token(token):
     return re.sub(r'[\s।॥,\.\?\!\:\-\(\)\"\'०-९0-9]+', '', token).strip()
 
+def _entry_for(cw, key):
+    item = LEXICON[key]
+    rom = item.get("roman") or romanize(cw)
+    hi = (item.get("hi") or "").strip()
+    en = (item.get("en") or "").strip()
+    en = re.sub(r'[\u0900-\u097F]+', '', en).strip()
+    if not hi or not en:
+        raise ValueError(f"Incomplete lexicon entry for {key!r}")
+    if hi == cw or hi == f"({cw})":
+        raise ValueError(f"Repeated Hindi definition for {key!r}")
+    return rom, hi, en
+
+
 def lookup_token(word):
     cw = clean_token(word)
     if not cw:
         return "", "", ""
     if cw in LEXICON:
-        item = LEXICON[cw]
-        rom = item.get("roman") or romanize(cw)
-        hi = item.get("hi") or f"{cw} का भाव"
-        en = item.get("en") or rom
-        # Clean Devanagari from EN if any slipped in
-        en = re.sub(r'[\u0900-\u097F]+', '', en).strip()
-        if not en:
-            en = rom
-        # Ensure HI is not identical to headword
-        if hi == cw or hi == f"({cw})":
-            hi = f"{cw} का स्वरूप"
-        return rom, hi, en
-        
-    # Stemming fallbacks (remove common endings: ु, ि, ी, ा, े, ौ, ों, ीय)
+        return _entry_for(cw, cw)
+
+    # Stemming fallbacks (remove common endings: ु, ि, ी, ा, े, ै, ो, ौ, ं)
     stems = [
         re.sub(r'[ुिीाेैोौं]+$', '', cw),
         re.sub(r'[हुि]$', '', cw),
@@ -99,19 +105,11 @@ def lookup_token(word):
     ]
     for st in stems:
         if st and st in LEXICON:
-            item = LEXICON[st]
-            rom = romanize(cw)
-            hi = item.get("hi")
-            en = item.get("en") or rom
-            en = re.sub(r'[\u0900-\u097F]+', '', en).strip()
-            if not en:
-                en = rom
-            if hi and hi != cw:
+            rom, hi, en = _entry_for(cw, st)
+            if hi != cw:
                 return rom, hi, en
 
-    # Fallback
-    rom = romanize(cw)
-    return rom, f"{cw} का आध्यात्मिक भाव", rom
+    raise LookupError(f"No clean lexicon entry for token {cw!r}")
 
 def generate_kabir_gloss(line):
     tokens = re.split(r'(\s+|[।॥,\.\?\!\:\-\(\)\"\']+)', line)
@@ -129,9 +127,6 @@ def generate_kabir_gloss(line):
         if not cw:
             continue
         rom, hi, en = lookup_token(cw)
-        # Avoid self repeat
-        if hi == cw:
-            hi = f"{cw} का तात्पर्य"
         hi_parts.append(f"{cw} ({hi})")
         # Ensure en has 0 devanagari
         en_clean = re.sub(r'[\u0900-\u097F]', '', en).strip()
@@ -142,7 +137,7 @@ def generate_kabir_gloss(line):
     return " ".join(hi_parts), " ".join(en_parts)
 
 if __name__ == "__main__":
-    test1 = "अवलि अलह नूरु उपाइआ कुदरति के सभ बंदे ॥"
+    test1 = "जब नही चीनसि आतम राम ॥१॥ रहाउ ॥"
     hi1, en1 = generate_kabir_gloss(test1)
     print("Test 1:", test1)
     print("  HI:", hi1)
@@ -154,7 +149,7 @@ if __name__ == "__main__":
     print("  HI:", hi2)
     print("  EN:", en2)
     
-    test3 = "धीरे-धीरे रे मना, धीरे सब कुछ होय ॥"
+    test3 = "किआ जपु किआ तपु किआ ब्रत पूजा ॥"
     hi3, en3 = generate_kabir_gloss(test3)
     print("\nTest 3:", test3)
     print("  HI:", hi3)
