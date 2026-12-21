@@ -20,15 +20,15 @@ if sys.stdout.encoding != 'utf-8':
     except Exception:
         pass
 
-sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sufi_gloss_engine import generate_line_gloss
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "other_works")
-OUTPUT_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Gandhan_Trilingual.md")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "other_works")
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "Bulleh_Shah_Gandhan_Trilingual.md")
 
 # Load raw gandhan
-with open(os.path.join(BASE_DIR, "data", "raw_extracted", "gandhan.json"), "r", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_extracted", "gandhan.json"), "r", encoding="utf-8") as f:
     raw_gandhan = json.load(f)
 
 # Descriptions, themes, poetic translations and commentaries for all 40 knots
@@ -136,6 +136,18 @@ gandhan_metadata = {
             "Bulleh Shah! The Lord alone can ferry the soul dismayed!'"
         ],
         "commentary": "चालीस में से दस गाँठें खुल चुकी हैं—एक चौथाई आयु या साधना-अवधि समाप्त हो गई। साधक को संसार की निसारता का तीव्र अहसास होता है कि भौतिक संबंधी अंत समय में साथ छोड़ देते हैं।"
+    },
+    15: {
+        "theme": "पंद्रहवीं गाँठ: पुण्य-कर्म और नगर की खामोशी",
+        "poetic_hi": [
+            "पंद्रह पुण्य-कर्मों के दिन मैं नारे लगाती हूँ, आहें भरती हूँ,",
+            "नगर की खामोशियों से गुज़रते हुए मैं स्वयं खामोश हो जाती हूँ।"
+        ],
+        "poetic_en": [
+            "On the day of fifteen merits, I lift my cries and sigh,",
+            "Passing through the city's quiet, I too fall silent and still."
+        ],
+        "commentary": "पंद्रहवीं गाँठ में साधक पंद्रह पुण्य-कर्मों की बेला में नारे और आहें भरता है; संसार की खामोशियों के बीच से गुज़रते हुए वह स्वयं भी मौन हो जाता है।"
     },
     20: {
         "theme": "विंशति गाँठ: मध्य पड़ाव और पश्चाताप की अग्नि (तौबा)",

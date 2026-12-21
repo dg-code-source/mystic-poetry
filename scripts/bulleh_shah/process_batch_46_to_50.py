@@ -3,8 +3,8 @@ import json
 import re
 from datetime import datetime
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_DIR = os.path.join(BASE_DIR, "data")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 KAFIAN_DIR = os.path.join(DATA_DIR, "kafian")
 CHECKPOINT_JSON = os.path.join(DATA_DIR, "checkpoint.json")
 LEXICON_JSON = os.path.join(DATA_DIR, "punjabi_sufi_lexicon.json")

@@ -17,8 +17,8 @@
         "आंगन (मेरा यह घर-आँगन) बना (बन गया है अत्यंत) ड्राउणा (डरावना/भयभीत करने वाला), कित (किस) बिध (प्रकार/विधि से विरह की यह लंबी) रैन (रात) वेहावे (बीतेगी) ।"
       ],
       "english_gloss": [
-        "पत्तियां लिखूंगी मैं (I shall write love-letters) शाम नूं (unto Shyam / Beloved), पिया मैनूं नज़र ना आवे (my Beloved is visible nowhere to my sight) ।",
-        "आंगन बना ड्राउणा (my courtyard has turned frightening), कित बिध रैन वेहावे (how shall this night of sorrow pass) ।"
+        "pattiyaan likhoongee main (I shall write love-letters) shaam noon (unto Shyam / Beloved), piya mainoon najar na aave (my Beloved is visible nowhere to my sight).",
+        "aangan bana draauna (my courtyard has turned frightening), kit bidh rain vehaave (how shall this night of sorrow pass)."
       ],
       "poetic_hindi": [
         "पाती लिखूँगी मैं श्याम को, पिया कहीं नज़र न आवे,",
@@ -39,8 +39,8 @@
         "बिरहों (यह दारुण विरह) जारी (लगातार जारी है) हौं (और मैं विलाप में) जारी (व्याकुल हूँ), दिल (अपने हृदय को प्रेम की आंच में) फूक (फूँक-फूँक कर) जलाऊं (जला रही हूँ) ।"
       ],
       "english_gloss": [
-        "कागज़ करूं लिख दामने (I shall make paper of my apron for writing), नैन आंसू लाऊं (and bring the ink of my weeping eyes),",
-        "बिरहों जारी हौं जारी (separation rages on, my lament continues), दिल फूक जलाऊं (burning and consuming my aching heart) ।"
+        "kaagaj karoon likh daamane (I shall make paper of my apron for writing), nain aansoo laaoon (and bring the ink of my weeping eyes),",
+        "birahon jaaree haun jaaree (separation rages on, my lament continues), dil phook jalaaoon (burning and consuming my aching heart)."
       ],
       "poetic_hindi": [
         "दामन को कागज करूँ, नयनों के अश्रु बहाऊँ,",
@@ -58,22 +58,24 @@
         "नींद गई किते देस नूं, उह भी वैरन हमारे ।"
       ],
       "hindi_gloss": [
-        "पांधे (पंडितों) पंडत (और विद्वानों से) जगत (संसार भर) के (के), पुच्छ (पूछ-पूछ कर) रहियां (हार गई हूँ मैं) सारे (सबके द्वारे),",
-        "बेद (वेदों और) पोथी (पोथियों का इसमें) क्या (क्या) दोस (दोष हो सकता) है, उलटे (उलटे ही फूट गए हैं) भाग (प्रारब्ध/भाग्य) हमारे (हमारे),",
+        "पांधे (पंडितों) पंडत (और विद्वानों से) जगत (संसार भर) के (संबंधसूचक अव्यय), पुच्छ (पूछ-पूछ कर) रहियां (हार गई हूँ मैं) सारे (सबके द्वारे),",
+        "बेद (वेदों और) पोथी (पोथियों का इसमें) क्या (किस वस्तु/कैसा) दोस (दोष हो सकता) है, उलटे (उलटे ही फूट गए हैं) भाग (प्रारब्ध/भाग्य) हमारे (अपने/हमसे संबंधित),",
         "नींद (नेत्रों की नींद भी) गई (चली गई है) किते (किसी अज्ञात) देस (देश) नूं (को), उह (वह नींद) भी (भी बन गई है अब) वैरन (शत्रु) हमारे (हमारी) ।"
       ],
       "english_gloss": [
-        "पांधे पंडत जगत के (all the pandits and astrologers of the world), पुच्छ रहियां सारे (I have asked them all),",
-        "बेद पोथी क्या दोस है (what fault is in the Vedas and scriptures), उलटे भाग हमारे (perverse is my own destiny),",
-        "नींद गई किते देस नूं (sleep has departed unto some distant realm), उह भी वैरन हमारे (she too has become our bitter foe) ।"
+        "paandhe pandat jagat ke (all the pandits and astrologers of the world), puchchh rahiyaan saare (I have asked them all),",
+        "bed pothee kya dos hai (what fault is in the Vedas and scriptures), ulate bhaag hamaare (perverse is my own destiny),",
+        "neend gaee kite des noon (sleep has departed unto some distant realm), uh bhee vairan hamaare (she too has become our bitter foe)."
       ],
       "poetic_hindi": [
-        "पंडित-ज्योतिषी सब पूछे, वेद-किताबों का क्या दोष?",
-        "उलटे हैं मेरे ही कर्म, नींद भी बैरन बन गई आज !"
+        "पंडित-ज्योतिषी सब पूछे,",
+        "वेद-किताबों का क्या दोष? उलटे हैं मेरे ही कर्म,",
+        "नींद भी बैरन बन गई आज !"
       ],
       "poetic_english": [
-        "I questioned pandits far and wide; what fault have holy scriptures known?",
-        "Perverse is my own destined lot; sleep too has fled to lands unknown!"
+        "I questioned pandits far and wide;",
+        "what fault have holy scriptures known? Perverse is my own destined lot;",
+        "sleep too has fled to lands unknown!"
       ]
     },
     {
@@ -82,12 +84,12 @@
         "नैणों नीर ना चले, किसे क्या कीता टूना ।"
       ],
       "hindi_gloss": [
-        "रो (रो-) रो (रोकर किसी तरह अपना) जीयो (जी/प्राण) लाउंदियां (संभालती हूँ, परंतु) गम (मेरा शोक/दुख) करनी (होता जाता है) आं (है) दूना (दोगुना),",
+        "रो (रोकर) रो (रोकर किसी तरह अपना) जीयो (जी/प्राण) लाउंदियां (संभालती हूँ, परंतु) गम (मेरा शोक/दुख) करनी (होता जाता है) आं (है) दूना (दोगुना),",
         "नैणों (अब तो इन नेत्रों से) नीर (आंसू भी) ना (नहीं) चले (बह रहे, सूख चुके हैं), किसे (जाने किसी ने मुझ पर) क्या (कैसा वशीकरण का) कीता (कर दिया है) टूना (टोना-टोटका/जादू) ।"
       ],
       "english_gloss": [
-        "रो रो जीयो लाउंदियां (weeping and weeping I steady my heart), गम करनी आं दूना (yet grief multiplies twofold),",
-        "नैणों नीर ना चले (even tears no longer flow from dried-up eyes), किसे क्या कीता टूना (what strange spell has someone cast on me) ।"
+        "ro ro jeeyo laaundiyaan (weeping and weeping I steady my heart), gam karanee aan doona (yet grief multiplies twofold),",
+        "nainon neer na chale (even tears no longer flow from dried-up eyes), kise kya keeta toona (what strange spell has someone cast on me)."
       ],
       "poetic_hindi": [
         "रो-रो कर दिल बहलाऊँ, पर गम बढ़ता जाए दूना,",
@@ -108,8 +110,8 @@
         "बेदरदी (वह निर्मोही प्रियतम केवल) बाहीं (मेरी बांहों को तनिक) टोह (टटोल) के (करके), मुड़ (पुनः मुड़कर) पाछे (पीछे की ओर) भागे (भाग खड़ा हुआ) ।"
       ],
       "english_gloss": [
-        "पीड़ पराई जर रही (I endure the profound pain of love), दुक्ख रुंम-रुंम जागे (grief awakes in every pore of my being),",
-        "बेदरदी (the heedless Beloved) बाहीं टोह के (merely touching my arms), मुड़ पाछे भागे (turned and fled backward) ।"
+        "peed paraaee jar rahee (I endure the profound pain of love), dukkh runm-runm jaage (grief awakes in every pore of my being),",
+        "bedaradee (the heedless Beloved) baaheen toh ke (merely touching my arms), mud paachhe bhaage (turned and fled backward)."
       ],
       "poetic_hindi": [
         "प्रेम-पीर को सहती हूँ, दुख रोम-रोम में जागे,",
@@ -127,11 +129,11 @@
       ],
       "hindi_gloss": [
         "भाईआ (हे भाई) वे (अरे) जोतशिया (ज्योतिषी), इक (एक) बात (बात तो) सच्ची (सर्वथा सत्य) वी (भी) कहीयो (कह दे),",
-        "जो (यदि) मैं (मैं ही) हीनी (विहीन/अभागिन हूँ शुभ) करम (कर्मों और भाग्य) दी (की), तुसीं (तो तुम सच बताकर) चुप्प (मौन क्यों) के (होकर) हो (हो) रहीयो (बैठ रहे हो) ।"
+        "जो (यदि) मैं (स्वयं/वक्ता) हीनी (विहीन/अभागिन हूँ शुभ) करम (कर्मों और भाग्य) दी (की), तुसीं (तो तुम सच बताकर) चुप्प (मौन क्यों) के (होकर) हो (होना/अस्तित्व) रहीयो (बैठ रहे हो) ।"
       ],
       "english_gloss": [
-        "भाईआ वे जोतशिया (O brother astrologer), इक बात सच्ची वी कहीयो (speak one true word to me),",
-        "जो मैं हीनी करम दी (if I am bereft of good fortune and deeds), तुसीं चुप्प के हो रहीयो (why dost thou sit in cold silence) ।"
+        "bhaaeea ve jotashiya (O brother astrologer), ik baat sachchee vee kaheeyo (speak one true word to me),",
+        "jo main heenee karam dee (if I am bereft of good fortune and deeds), tuseen chupp ke ho raheeyo (why dost thou sit in cold silence)."
       ],
       "poetic_hindi": [
         "ऐ भाई ज्योतिषी, इक बात सच-सच कह दे तू आज,",
@@ -148,12 +150,12 @@
         "बांहों फड़ के लै चले, कोई संग ना साथी ।"
       ],
       "hindi_gloss": [
-        "इक (एक तो यह संसार) हनेरी (अंधियारी) कोठड़ी (कोठरी है), दूजा (और दूसरे यहाँ न कोई) दीवा (दीपक है) ना (और न ही) बाती (बाती है),",
-        "बांहों (मृत्यु के दूत बांहों से) फड़ (पकड़) के (करके) लै (ले) चले (चल पड़े हैं), कोई (साथ में कोई भी) संग (संगी) ना (नहीं है और न कोई) साथी (साथी) ।"
+        "इक (एक तो यह संसार) हनेरी (अंधियारी) कोठड़ी (कोठरी है), दूजा (और दूसरे यहाँ न कोई) दीवा (दीपक है) ना (और न ही) बाती (दीप-बाती),",
+        "बांहों (मृत्यु के दूत बांहों से) फड़ (पकड़) के (करके) लै (ले) चले (चल पड़े हैं), कोई (साथ में कोई भी) संग (संगी) ना (नहीं है और न कोई) साथी (सहचर/मित्र) ।"
       ],
       "english_gloss": [
-        "इक हनेरी कोठड़ी (one, this dark narrow cell of clay), दूजा दीवा ना बाती (second, neither lamp nor wick to guide),",
-        "बांहों फड़ के लै चले (they seize by the arm and lead away), कोई संग ना साथी (with no companion or friend beside) ।"
+        "ik haneree kothadee (one, this dark narrow cell of clay), dooja deeva na baatee (second, neither lamp nor wick to guide),",
+        "baanhon phad ke lai chale (they seize by the arm and lead away), koee sang na saathee (with no companion or friend beside)."
       ],
       "poetic_hindi": [
         "एक अंधेरी कोठरी, दूजा न दीया न बाती,",
@@ -174,8 +176,8 @@
         "दुलड़ी (दोहरी) तिलड़ी (तिहरी) चौलड़ी (और चौहरी जकड़न की) गल (गले में पड़ी हुई है) प्रेम (इलाही प्रेम की) ज़ंजीरी (ज़ंजीर) ।"
       ],
       "english_gloss": [
-        "भज्ज सक्कां ना भज्जां जां (I can neither flee nor is there any escape), सच्च इश्क फकीरी (true is the path of Love and fakirhood),",
-        "दुलड़ी तिलड़ी चौलड़ी (twofold, threefold, fourfold chains), गल प्रेम ज़ंजीरी (the collar-chain of Love around the neck) ।"
+        "bhajj sakkaan na bhajjaan jaan (I can neither flee nor is there any escape), sachch ishk phakeeree (true is the path of Love and fakirhood),",
+        "duladee tiladee chauladee (twofold, threefold, fourfold chains), gal prem janjeeree (the collar-chain of Love around the neck)."
       ],
       "poetic_hindi": [
         "भाग सकूँ न भागने की राह, सच्चा इश्क-फकीरी सार,",
@@ -192,12 +194,12 @@
         "गए अनायत कादरी, मैं फिर कठन कहानी ।"
       ],
       "hindi_gloss": [
-        "पापी (दोनों पापी नेत्र) दोनों (दोनों ही) गुंम (विलीन/अंधे) हूए (हो गए), सिर (सिर पर अब) लागी (आ बनी है) जानी (प्राणों पर भारी विपत्ति),",
+        "पापी (दोनों पापी नेत्र) दोनों (द्वैत के दो पक्ष) गुंम (विलीन/अंधे) हूए (हो गए), सिर (सिर पर अब) लागी (आ बनी है) जानी (प्राणों पर भारी विपत्ति),",
         "गए (चले गए दूर) अनायत (हज़रत शाह इनायत) कादरी (कादरी मुर्शिद), मैं (अब मेरी यह विरह की) फिर (फिर से बन गई है) कठन (अत्यंत कठिन) कहानी (व्यथा-कथा) ।"
       ],
       "english_gloss": [
-        "पापी दोनों गुंम हूए (both sinful eyes have vanished in tears), सिर लागी जानी (life itself is placed at stake),",
-        "गए अनायत कादरी (Inayat Qadri has departed afar), मैं फिर कठन कहानी (my tale has become arduous again) ।"
+        "paapee donon gunm hooe (both sinful eyes have vanished in tears), sir laagee jaanee (life itself is placed at stake),",
+        "gae anaayat kaadaree (Inayat Qadri has departed afar), main phir kathan kahaanee (my tale has become arduous again)."
       ],
       "poetic_hindi": [
         "दोनों पापी नैन खो गए, सिर पे आ बनी है जान,",
@@ -218,8 +220,8 @@
         "सुक्खिया (जो सांसारिक सुखिया जीव हैं वह) होवे (होकर निश्चिंत) पै (पड़े) सवें (सोते रहते हैं), कोई (परंतु कोई विरही) दुक्खिया (दुखियारा ही रात भर) जागे (जागता रहता है) ।"
       ],
       "english_gloss": [
-        "इक फिकरां दी गोदड़ी (a patched quilt of worldly cares), लग्गे प्रेम दे धागे (stitched with the threads of divine Love),",
-        "सुक्खिया होवे पै सवें (the carefree worldly men lie down in sleep), कोई दुक्खिया जागे (a wounded lover alone keeps wakeful vigil) ।"
+        "ik phikaraan dee godadee (a patched quilt of worldly cares), lagge prem de dhaage (stitched with the threads of divine Love),",
+        "sukkhiya hove pai saven (the carefree worldly men lie down in sleep), koee dukkhiya jaage (a wounded lover alone keeps wakeful vigil)."
       ],
       "poetic_hindi": [
         "चिंताओं की गुदड़ी पहनी, प्रेम के धागे उसमें पिरोए,",
@@ -237,11 +239,11 @@
       ],
       "hindi_gloss": [
         "दसत (हाथ में है मेरे) फुल्लां (प्रेम-पुष्पों) दी (की) टोकरी (डलिया), कोई (है क्या कोई ऐसा) ल्यो (जो इसे ले ले) बपारी (सच्चा व्यापारी),",
-        "दर (द्वार-) दर (द्वार पर मैं) होका (पुकार/फेरी) दे (दे) रहियां (रही हूँ कि), सब (यह सारी सृष्टि) चलणहारी (विनाशशील/चलनहार है) ।"
+        "दर (द्वार-) दर (द्वार पर मैं) होका (पुकार/फेरी) दे (देना/संबंध) रहियां (रही हूँ कि), सब (यह सारी सृष्टि) चलणहारी (विनाशशील/चलनहार है) ।"
       ],
       "english_gloss": [
-        "दसत फुल्लां दी टोकरी (in hand is a basket of fragrant blossoms), कोई ल्यो बपारी (is there any merchant who will buy),",
-        "दर दर होका दे रहियां (from door to door I cry the hawker's call), सब चलणहारी (all this creation is transient and bound to depart) ।"
+        "dasat phullaan dee tokaree (in hand is a basket of fragrant blossoms), koee lyo bapaaree (is there any merchant who will buy),",
+        "dar dar hoka de rahiyaan (from door to door I cry the hawker's call), sab chalanahaaree (all this creation is transient and bound to depart)."
       ],
       "poetic_hindi": [
         "हाथों में फूलों की टोकरी, कोई ले लो सच्चा व्यापारी,",
@@ -258,12 +260,12 @@
         "बुल्ल्हा शहु तों मंगनी हां, जो दे नज़ारा ।"
       ],
       "hindi_gloss": [
-        "प्रेम (उस पावन प्रेम) नगर (के नगर में) चल (चलकर) चल्लीए (चलें), जिथे (जहाँ विराजमान है) कंत (परम स्वामी/प्रियतम) हमारा (हमारा),",
-        "बुल्ल्हा (बुल्ले शाह कहते हैं) शहु (उस परमात्मा) तों (से मैं यही भीख) मंगनी (मांगती) हां (हूँ), जो (कि वह मुझको अपना साक्षात) दे (दे दे) नज़ारा (दीदार/दर्शन) ।"
+        "प्रेम (उस पावन प्रेम) नगर (के नगर में) चल (चलकर) चल्लीए (चलें), जिथे (जहाँ विराजमान है) कंत (परम स्वामी/प्रियतम) हमारा (स्वयं का),",
+        "बुल्ल्हा (बुल्ले शाह कहते हैं) शहु (उस परमात्मा) तों (से मैं यही भीख) मंगनी (मांगती) हां (हूँ), जो (कि वह मुझको अपना साक्षात) दे (देना/संबंध) नज़ारा (दीदार/दर्शन) ।"
       ],
       "english_gloss": [
-        "प्रेम नगर चल चल्लीए (let us arise and go unto the City of Love), जिथे कंत हमारा (where dwells our Sovereign Lord and Spouse),",
-        "बुल्ल्हा शहु तों मंगनी हां (Bulleh begs of the Sovereign Lord), जो दे नज़ारा (to grant the vision of His face) ।"
+        "prem nagar chal challeee (let us arise and go unto the City of Love), jithe kant hamaara (where dwells our Sovereign Lord and Spouse),",
+        "bullha shahu ton manganee haan (Bulleh begs of the Sovereign Lord), jo de najaara (to grant the vision of His face)."
       ],
       "poetic_hindi": [
         "प्रेम-नगर को चल री सखी, जहाँ बसता प्रियतम प्यारा,",
@@ -284,8 +286,8 @@
         "आंगन (आँगन) बना (बन गया है) ड्राउणा (भयभीत करने वाला), कित (किस) बिध (प्रकार) रैन (रात) वेहावे (बीतेगी) ।"
       ],
       "english_gloss": [
-        "पत्तियां लिखूंगी मैं शाम नूं (I shall write love-letters to Shyam), पिया मैनूं नज़र ना आवे (my Beloved is visible nowhere to my sight) ।",
-        "आंगन बना ड्राउणा (the courtyard has turned frightening), कित बिध रैन वेहावे (how shall this night of sorrow pass) ।"
+        "pattiyaan likhoongee main shaam noon (I shall write love-letters to Shyam), piya mainoon najar na aave (my Beloved is visible nowhere to my sight).",
+        "aangan bana draauna (the courtyard has turned frightening), kit bidh rain vehaave (how shall this night of sorrow pass)."
       ],
       "poetic_hindi": [
         "पाती लिखूँगी मैं श्याम को, पिया कहीं नज़र न आवे,",

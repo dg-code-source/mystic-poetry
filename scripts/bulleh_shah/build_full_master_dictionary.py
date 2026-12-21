@@ -20,9 +20,9 @@ if sys.stdout.encoding != 'utf-8':
     except Exception:
         pass
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WORDS_PATH = os.path.join(BASE_DIR, "data", "words_to_translate.json")
-OUTPUT_PATH = os.path.join(BASE_DIR, "data", "master_complete_bilingual_lexicon.json")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+WORDS_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "words_to_translate.json")
+OUTPUT_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "master_complete_bilingual_lexicon.json")
 
 with open(WORDS_PATH, "r", encoding="utf-8") as f:
     words_list = json.load(f)
@@ -77,7 +77,7 @@ def romanize(text):
     return ''.join(res)
 
 # Load existing base lexicon to inherit verified translations
-BASE_LEX_PATH = os.path.join(BASE_DIR, "data", "punjabi_sufi_lexicon.json")
+BASE_LEX_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "punjabi_sufi_lexicon.json")
 with open(BASE_LEX_PATH, "r", encoding="utf-8") as f:
     base_lexicon = json.load(f)
 

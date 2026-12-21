@@ -11,10 +11,10 @@ import glob
 import re
 import unicodedata
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_DIR = os.path.join(BASE_DIR, "data")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 KAFIAN_DIR = os.path.join(DATA_DIR, "kafian")
-OUTPUT_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Kafian_Trilingual.md")
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "Bulleh_Shah_Kafian_Trilingual.md")
 
 def gfm_slug(text):
     """Generates standard GitHub Flavored Markdown slug preserving Devanagari letters & marks."""
@@ -147,20 +147,36 @@ def assemble():
                 
                 hi_meaning = stanza_data.get("hindi_meaning", "").strip()
                 en_meaning = stanza_data.get("english_meaning", "").strip()
-                
-                if hi_meaning:
+                hi_poetic = stanza_data.get("poetic_hindi")
+                en_poetic = stanza_data.get("poetic_english")
+
+                if hi_poetic is not None or hi_meaning:
                     md.append("#### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)\n")
-                    for st in hi_meaning.split("\n\n"):
-                        for vl in st.split("\n"):
-                            md.append(f"{vl.strip()}  ")
+                    if hi_poetic is not None:
+                        hi_lines = hi_poetic if isinstance(hi_poetic, list) else [hi_poetic]
+                        for vl in hi_lines:
+                            if str(vl).strip():
+                                md.append(f"{str(vl).strip()}  ")
                         md.append("")
-                
-                if en_meaning:
+                    else:
+                        for st in hi_meaning.split("\n\n"):
+                            for vl in st.split("\n"):
+                                md.append(f"{vl.strip()}  ")
+                            md.append("")
+
+                if en_poetic is not None or en_meaning:
                     md.append("#### English Poetic Translation\n")
-                    for st in en_meaning.split("\n\n"):
-                        for vl in st.split("\n"):
-                            md.append(f"{vl.strip()}  ")
+                    if en_poetic is not None:
+                        en_lines = en_poetic if isinstance(en_poetic, list) else [en_poetic]
+                        for vl in en_lines:
+                            if str(vl).strip():
+                                md.append(f"{str(vl).strip()}  ")
                         md.append("")
+                    else:
+                        for st in en_meaning.split("\n\n"):
+                            for vl in st.split("\n"):
+                                md.append(f"{vl.strip()}  ")
+                            md.append("")
 
         elif "stanzas" in k:
             for s_idx, stanza_obj in enumerate(k["stanzas"], 1):

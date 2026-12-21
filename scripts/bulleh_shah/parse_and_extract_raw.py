@@ -8,9 +8,9 @@ import os
 import re
 import json
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAW_DIR = os.path.join(BASE_DIR, "data", "raw_other_works")
-EXTRACTED_DIR = os.path.join(BASE_DIR, "data", "raw_extracted")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+RAW_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_other_works")
+EXTRACTED_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_extracted")
 os.makedirs(EXTRACTED_DIR, exist_ok=True)
 
 def clean_text_chunk(content):

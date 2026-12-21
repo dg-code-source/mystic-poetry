@@ -2,9 +2,9 @@ import os
 import re
 import json
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SOURCE_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Kafian.md")
-DATA_DIR = os.path.join(BASE_DIR, "data")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SOURCE_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "raw", "Bulleh_Shah_Kafian.md")
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 KAFIAN_DIR = os.path.join(DATA_DIR, "kafian")
 RAW_OUTPUT_JSON = os.path.join(DATA_DIR, "raw_kafian.json")
 CHECKPOINT_JSON = os.path.join(DATA_DIR, "checkpoint.json")

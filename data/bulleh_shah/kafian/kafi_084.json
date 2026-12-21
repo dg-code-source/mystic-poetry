@@ -16,12 +16,12 @@
       "hindi_gloss": [
         "एस (इस) कुसुम्बे (कुसुम्बे/संसार के फूलों) दे (के) कंडे (कांटे) भलेरे (अत्यधिक तीखे हैं), अड़ (उलझ-) अड़ (उलझकर) चुन्नड़ी (मेरी चुनरी/शील-वस्त्र) पाड़ी (फाड़ डाली),",
         "एस (इस) कुसुम्बे (खेत) दा (का) हाकम (शासक/काल) करड़ा (कठोर है) ज़ालम (और अत्याचारी) ए (है) पटवारी (कर्मों का हिसाब रखने वाला पटवारी) ।",
-        "मैं (मैं इस) कुसुम्बड़ा (कुसुम्बे के फूलों को) चुन (चुन-) चुन (चुनकर) हारी (थक-हार गई हूँ) ।"
+        "मैं (मैं इस) कुसुम्बड़ा (कुसुम्बे के फूलों को) चुन (चयन कर) चुन (चुनकर) हारी (थक-हार गई हूँ) ।"
       ],
       "english_gloss": [
-        "एस (of this) कुसुम्बे (safflower) दे (of) कंडे (thorns) भलेरे (sharp and many), अड़ (snagging) अड़ (catching) चुन्नड़ी (my veil) पाड़ी (have torn),",
-        "एस (of this) कुसुम्बे (field) दा (of) हाकम (the ruler) करड़ा (strict/severe) ज़ालम (tyrannical) ए (is) पटवारी (the accountant of deeds) ।",
-        "मैं (I) कुसुम्बड़ा (safflower) चुन (plucking) चुन (plucking) हारी (am exhausted/weary) ।"
+        "es (of this) kusumbe (safflower) de (of) kande (thorns) bhalere (sharp and many), ad (snagging) ad (catching) chunnadee (my veil) paadee (have torn),",
+        "es (of this) kusumbe (field) da (of) haakam (the ruler) karada (strict/severe) jaalam (tyrannical) e (is) patavaaree (the accountant of deeds).",
+        "main (I) kusumbada (safflower) chun (plucking) chun (plucking) haaree (am exhausted/weary)."
       ],
       "poetic_hindi": [
         "इस कुसुम्बे के कांटे तीखे, उलझ-उलझ चुनरी फटी सारी,",
@@ -41,18 +41,19 @@
         "मैं कुसुम्बड़ा चुन चुन हारी ।"
       ],
       "hindi_gloss": [
-        "एस (इस) कुसुम्बे (खेत) दे (के) चार (चार) मुकद्दम (चौधरी/मुखिया—काम, क्रोध, लोभ, मोह) मुआमला (कर/लगान) मंगदे (मांगते हैं) भारी (अत्यधिक भारी),",
-        "होरनां (औरों/ज्ञानी जीवों ने) चुगिआ (चुगा केवल) फूहआ-फूहआ (थोड़ा-थोड़ा फूल), मैं (और मैंने अज्ञान में) भर (भर) लई (ली अपनी पूरी) पटारी (टोकरी) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "एस (इस) कुसुम्बे (खेत) दे (के) चार (संख्या चार) मुकद्दम (चौधरी/मुखिया—काम, क्रोध, लोभ, मोह) मुआमला (कर/लगान) मंगदे (मांगते हैं) भारी (अत्यधिक भारी),",
+        "होरनां (औरों/ज्ञानी जीवों ने) चुगिआ (चुगा केवल) फूहआ-फूहआ (थोड़ा-थोड़ा फूल), मैं (और मैंने अज्ञान में) भर (भरकर/पूर्ण) लई (ली अपनी पूरी) पटारी (टोकरी) ।",
+        "मैं (मैं इस) कुसुम्बड़ा (कुसुम्बे के फूलों को) चुन (चयन कर) चुन (चुनकर) हारी (थक-हार गई हूँ) ।"
       ],
       "english_gloss": [
-        "एस (of this) कुसुम्बे (field) दे (of) चार (four) मुकद्दम (village headmen/lust, wrath, greed, attachment) मुआमला (tribute/tax) मंगदे (demand) भारी (heavy),",
-        "होरनां (others) चुगिआ (plucked) फूहआ-फूहआ (a tiny pinch), मैं (I) भर (filled) लई (took) पटारी (my entire basket) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "es (of this) kusumbe (field) de (of) chaar (four) mukaddam (village headmen/lust, wrath, greed, attachment) muaamala (tribute/tax) mangade (demand) bhaaree (heavy),",
+        "horanaan (others) chugia (plucked) phooha-phooha (a tiny pinch), main (I) bhar (filled) laee (took) pataaree (my entire basket).",
+        "main (I) kusumbada (safflower) chun (plucking) chun (plucking) haaree (am exhausted/weary)."
       ],
       "poetic_hindi": [
         "चार मुकद्दम इसके बैठे, भारी लगान वसूलते हैं,",
-        "औरों ने तो रत्ती भर चुना, मैंने टोकरी भर डाली है !"
+        "औरों ने तो रत्ती भर चुना, मैंने टोकरी",
+        "भर डाली है !"
       ],
       "poetic_english": [
         "Four greedy headmen rule the field, levying taxes heavy and sore;",
@@ -67,18 +68,19 @@
         "मैं कुसुम्बड़ा चुन चुन हारी ।"
       ],
       "hindi_gloss": [
-        "चुग्ग (चुन-) चुग्ग (चुनकर) के (के) मैं (मैंने) ढेरी (ढेर) कीता (लगा दिया), लत्थे (आ उतरे) आण (आकर) बपारी (व्यापारी/यमदूत),",
-        "औखी (दुर्गम) घाटी (घाटी है) मुशकल (कठिन) पैंडा (लंबा मार्ग है) सिर (और सिर) पर (पर) गट्ठड़ी (पापों/कर्मों की गठरी) भारी (भारी लदी है) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "चुग्ग (चुन-) चुग्ग (चुनकर) के (संबंधसूचक अव्यय) मैं (मैंने) ढेरी (ढेर) कीता (लगा दिया), लत्थे (आ उतरे) आण (आकर) बपारी (व्यापारी/यमदूत),",
+        "औखी (दुर्गम) घाटी (घाटी/बेला) मुशकल (कठिन) पैंडा (लंबा मार्ग है) सिर (और सिर) पर (ऊपर/किंतु) गट्ठड़ी (पापों/कर्मों की गठरी) भारी (भारी लदी है) ।",
+        "मैं (मैं इस) कुसुम्बड़ा (कुसुम्बे के फूलों को) चुन (चयन कर) चुन (चुनकर) हारी (थक-हार गई हूँ) ।"
       ],
       "english_gloss": [
-        "चुग्ग (plucking) चुग्ग (plucking) के (having) मैं (I) ढेरी (heaps) कीता (gathered), लत्थे (descended) आण (arrived) बपारी (traders of death),",
-        "औखी (perilous) घाटी (gorge/valley) मुशकल (arduous) पैंडा (journey) सिर (head) पर (upon) गट्ठड़ी (bundle of deeds) भारी (heavy) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "chugg (plucking) chugg (plucking) ke (having) main (I) dheree (heaps) keeta (gathered), latthe (descended) aan (arrived) bapaaree (traders of death),",
+        "aukhee (perilous) ghaatee (gorge/valley) mushakal (arduous) painda (journey) sir (head) par (upon) gatthadee (bundle of deeds) bhaaree (heavy).",
+        "main (I) kusumbada (safflower) chun (plucking) chun (plucking) haaree (am exhausted/weary)."
       ],
       "poetic_hindi": [
         "चुन-चुन कर मैंने ढेर लगाया, व्यापारी आ धमके द्वारे,",
-        "कठिन घाटी, दुर्गम है रस्ता, सिर पर भारी बोझ सँवारे !"
+        "कठिन घाटी, दुर्गम है रस्ता, सिर पर भारी",
+        "बोझ सँवारे !"
       ],
       "poetic_english": [
         "I heaped the blooms in boundless store, then grim merchants claimed the fee;",
@@ -95,16 +97,17 @@
       "hindi_gloss": [
         "अमलां (सत्कर्मों) वालियां (वाली साधिकाएं) सभ (सबकी सब) लंघ (पार) गईआं (हो गईं), रह (पीछे छूट) गई (गई मुझ जैसी) औगुणहारी (दोषों से भरी),",
         "सारी (पूरी) उमरा (उम्र) खेड (व्यर्थ खेल में) गवाई (खो दी), ओड़क (अंततः जीवन की) बाज़ी (बाजी) हारी (हार बैठी) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "मैं (मैं इस) कुसुम्बड़ा (कुसुम्बे के फूलों को) चुन (चयन कर) चुन (चुनकर) हारी (थक-हार गई हूँ) ।"
       ],
       "english_gloss": [
-        "अमलां (of good deeds) वालियां (possessors) सभ (all) लंघ (crossed) गईआं (over), रह (remained behind) गई (am I) औगुणहारी (the sinful/virtueless),",
-        "सारी (whole) उमरा (life) खेड (in play) गवाई (squandered), ओड़क (at last) बाज़ी (the match) हारी (lost) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "amalaan (of good deeds) vaaliyaan (possessors) sabh (all) langh (crossed) gaeeaan (over), rah (remained behind) gaee (am I) augunahaaree (the sinful/virtueless),",
+        "saaree (whole) umara (life) khed (in play) gavaaee (squandered), odak (at last) baajee (the match) haaree (lost).",
+        "main (I) kusumbada (safflower) chun (plucking) chun (plucking) haaree (am exhausted/weary)."
       ],
       "poetic_hindi": [
         "सत्कर्मों वाली पार उतर गईं, रह गई मैं अवगुणहारी,",
-        "सारी उम्र खेल में खोई, अंत समय बाज़ी हारी !"
+        "सारी उम्र खेल में खोई,",
+        "अंत समय बाज़ी हारी !"
       ],
       "poetic_english": [
         "Those rich in virtues crossed the deep, while I, unworthy, stayed behind;",
@@ -119,22 +122,24 @@
         "मैं कुसुम्बड़ा चुन चुन हारी ।"
       ],
       "hindi_gloss": [
-        "अलस्सत ('अलस्तु बि-रब्बिकुम') केहा (कहा था) जद (जब) अक्खियां (नेत्र) लाईआं (लगाए थे/प्रेम किया था), हुन (अब) क्यों (क्यों) यार (हे प्यारे) विसारी (मुझे भुला दिया),",
-        "इक्को (एक ही) घर (हृदय) विच (में) वसदियां (बसते हुए) रसदियां (आनंद लेते हुए), हुन (अब) क्यों (क्यों) रही (रह गई हूँ मैं) नयारी (तुझसे अलग/दूर) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "अलस्सत ('अलस्तु बि-रब्बिकुम') केहा (कहा था) जद (जब) अक्खियां (नेत्र) लाईआं (लगाए थे/प्रेम किया था), हुन (अब) क्यों (किस कारण) यार (हे प्यारे) विसारी (मुझे भुला दिया),",
+        "इक्को (एक ही) घर (हृदय) विच (में) वसदियां (बसते हुए) रसदियां (आनंद लेते हुए), हुन (अब) क्यों (किस कारण) रही (रह गई हूँ मैं) नयारी (तुझसे अलग/दूर) ।",
+        "मैं (मैं इस) कुसुम्बड़ा (कुसुम्बे के फूलों को) चुन (चयन कर) चुन (चुनकर) हारी (थक-हार गई हूँ) ।"
       ],
       "english_gloss": [
-        "अलस्सत ('Alast') केहा (spoke) जद (when) अक्खियां (eyes) लाईआं (attached in love), हुन (now) क्यों (why) यार (O Beloved) विसारी (hast forgotten me),",
-        "इक्को (in the self-same) घर (house) विच (in) वसदियां (dwelling) रसदियां (delighting), हुन (now) क्यों (why) रही (remained) नयारी (separate/estranged) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "alassat ('Alast') keha (spoke) jad (when) akkhiyaan (eyes) laaeeaan (attached in love), hun (now) kyon (why) yaar (O Beloved) visaaree (hast forgotten me),",
+        "ikko (in the self-same) ghar (house) vich (in) vasadiyaan (dwelling) rasadiyaan (delighting), hun (now) kyon (why) rahee (remained) nayaaree (separate/estranged).",
+        "main (I) kusumbada (safflower) chun (plucking) chun (plucking) haaree (am exhausted/weary)."
       ],
       "poetic_hindi": [
         "'अलस्त' के दिन नैन मिलाए, अब क्यों यार भुलाया रे ?",
-        "एक ही घर में साथ बसे जब, फिर क्यों यह विछोहा रे ?"
+        "एक ही घर में साथ बसे जब, फिर क्यों",
+        "यह विछोहा रे ?"
       ],
       "poetic_english": [
         "At the Primal Dawn our eyes first met, why hast Thou now forgotten me?",
-        "Dwelling together in one home, why live we in estrangement free?"
+        "Dwelling together in one home,",
+        "why live we in estrangement free?"
       ]
     },
     {
@@ -146,16 +151,17 @@
       "hindi_gloss": [
         "मैं (मैं तो) कमीनी (अधम/दीन) कुचज्जी (सलीका-हीन/अकुशल) कोहजी (कुरूप) बेगुन (गुणहीन) कौन (कौन सी) विचारी (बेचारी हूँ),",
         "बुल्ल्हा (बुल्ला) शौह (प्रभु-शाह) दे (के) लायक (योग्य) नाहीं (कदापि नहीं था), शाह (मुर्शिद शाह) इनायत (इनायत ने ही) तारी (भवसागर से पार उतारा) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "मैं (मैं इस) कुसुम्बड़ा (कुसुम्बे के फूलों को) चुन (चयन कर) चुन (चुनकर) हारी (थक-हार गई हूँ) ।"
       ],
       "english_gloss": [
-        "मैं (I am) कमीनी (lowly) कुचज्जी (clumsy/uncouth) कोहजी (ill-favored) बेगुन (virtueless) कौन (what helpless) विचारी (wretch),",
-        "बुल्ल्हा (Bulleh) शौह (Lord’s) दे (of) लायक (worthy) नाहीं (was not), शाह (Shah) इनायत (Inayat) तारी (ferried across) ।",
-        "मैं कुसुम्बड़ा चुन चुन हारी ।"
+        "main (I am) kameenee (lowly) kuchajjee (clumsy/uncouth) kohajee (ill-favored) begun (virtueless) kaun (what helpless) vichaaree (wretch),",
+        "bullha (Bulleh) shauh (Lord’s) de (of) laayak (worthy) naaheen (was not), shaah (Shah) inaayat (Inayat) taaree (ferried across).",
+        "main (I) kusumbada (safflower) chun (plucking) chun (plucking) haaree (am exhausted/weary)."
       ],
       "poetic_hindi": [
         "मैं दीन, हीन, कुरूप, अनारी, गुणहीन बेचारी हूँ,",
-        "बुल्ल्हा शौह के योग्य न थी, शाह इनायत ने नैया तारी !"
+        "बुल्ल्हा शौह के योग्य न थी, शाह इनायत",
+        "ने नैया तारी !"
       ],
       "poetic_english": [
         "Base, clumsy, crude, devoid of grace, what wretched soul could be as I?",

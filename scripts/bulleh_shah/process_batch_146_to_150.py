@@ -10,7 +10,7 @@ Kafi 150: उलटी गंग बहाइओ रे साधो, तब ह
 import json
 import os
 
-DATA_DIR = os.path.abspath("c:/my-code/Bulleh-Shah/data")
+DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data", "bulleh_shah")
 KAFIAN_DIR = os.path.join(DATA_DIR, "kafian")
 LEXICON_PATH = os.path.join(DATA_DIR, "punjabi_sufi_lexicon.json")
 CHECKPOINT_PATH = os.path.join(DATA_DIR, "checkpoint.json")

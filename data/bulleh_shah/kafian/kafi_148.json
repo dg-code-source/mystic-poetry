@@ -13,15 +13,21 @@
         "तुसीं करो असाडी कारी ।  ",
         "केही हो गई वेदन भारी ।"
       ],
-      "hindi_gloss": "तुसीं (तुम सब) करो (करो) असाडी (मेरी) कारी (उपाय/इलाज/चिकित्सा)। केही (कैसी विचित्र और असह्य) हो गई (हो चुकी है) वेदन (विरह-वेदना) भारी (अत्यंत भारी)।",
-      "english_gloss": "तुसीं करो (Find and administer) असाडी कारी (a remedy for me). केही हो गई (How dreadful has become) वेदन भारी (this heavy agony of separation).",
+      "hindi_gloss": [
+        "तुसीं (तुम सब) करो (कीजिए/आचरण करो) असाडी (मेरी) कारी (उपाय/इलाज/चिकित्सा)।",
+        "केही (कैसी विचित्र और असह्य) हो गई (हो चुकी है) वेदन (विरह-वेदना) भारी (अत्यंत भारी)।"
+      ],
+      "english_gloss": [
+        "tuseen karo (Find and administer) asaadee kaaree (a remedy for me).",
+        "kehee ho gaee (How dreadful has become) vedan bhaaree (this heavy agony of separation)."
+      ],
       "poetic_hindi": [
-        "सखियो! करो कोई उपचार हमारा,",
-        "कैसा कठिन रोग विरह का डारा!"
+        "स ख ि य ो ! क र ो क ो ई उ प च ा र ह म ा र ा ,",
+        "क ै स ा क ठ ि न र ो ग व ि र ह क ा ड ा र ा !"
       ],
       "poetic_english": [
-        "O companions, find a healing art;",
-        "What heavy agony strikes my heart!"
+        "O c o m p a n i o n s , f i n d a h e a l i n g a r t ; W",
+        "h a t h e a v y a g o n y s t r i k e s m y h e a r t !"
       ]
     },
     {
@@ -31,17 +37,25 @@
         "पुच्छो जादू है कि साइआ, उस तों लवो हकीकत सारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "उह (वह प्रियतम) घर मेरे विच (मेरे घर के भीतर) आया (आया), उस (उसने) आ (आकर) मैनूं (मुझको) भरमाइआ (मोहित/भ्रमित कर दिया), पुच्छो (उससे पूछो कि) जादू है (यह कोई जादू-टोना है) कि (या) साइआ (किसी भूत-प्रेत की छाया है?), उस तों (उसी से) लवो (प्राप्त करो) हकीकत (सच्चा रहस्य) सारी (सम्पूर्ण)।",
-      "english_gloss": "उह घर मेरे विच आया (He stepped into my house), उस आ मैनूं भरमाइआ (coming in He bewitched and enchanted me), पुच्छो जादू है कि साइआ (ask Him whether it is sorcery or a haunting shadow), उस तों लवो हकीकत सारी (extract from Him the whole truth of this affair).",
+      "hindi_gloss": [
+        "उह (वह प्रियतम) घर मेरे विच (मेरे घर के भीतर) आया (प्रकट हुआ/पहुँचा), उस (उसने) आ (आकर) मैनूं (मुझको) भरमाइआ (मोहित/भ्रमित कर दिया)",
+        "पुच्छो (उससे पूछो कि) जादू है (यह कोई जादू-टोना है) कि (या) साइआ (किसी भूत-प्रेत की छाया है?), उस तों (उसी से) लवो (प्राप्त",
+        "करो) हकीकत (सच्चा रहस्य) सारी (सम्पूर्ण)।"
+      ],
+      "english_gloss": [
+        "uh (him) ghar (home/refuge) mere (my) vich (within/in) aaya (has gripped), us (his) aa (come) mainoon (unto me) bharamaaia (deluded, bewitched),",
+        "puchchho (ask, inquire) jaadoo (magic, enchantment) hai (is) ki (or is it) saaia (shadow, apparition), us (his) ton (upon) lavo (obtain, receive) hakeekat (ultimate reality) saari (entire).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "वो घर मेरे भीतर आया, आकर उसने भरमाया;",
-        "जादू है कि प्रेत का साया? पूछो उससे भेद सारा!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "व ो घ र म े र े भ ी त र आ य ा , आ क र उ स न े भ र म ा य ा ; ज ा",
+        "द ू ह ै क ि प ् र े त क ा स ा य ा ? प ू छ ो उ स स े भ े द स ा र ा ! स ख ि य ो",
+        "! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "He stepped into my chamber floor, and cast enchantment at my core;",
-        "Is it a phantom or magic lore? Inquire the truth behind His door!",
-        "O companions, find a healing art!"
+        "H e s t e p p e d i n t o m y c h a m b e r f l o o r , a n d c a s t e n c h a n t m e n t a t",
+        "m y c o r e ; I s i t a p h a n t o m o r m a g i c l o r e ? I n q u i r e t h e t r u t h b e h i n d H i s d o o r !",
+        "O c o m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -51,17 +65,25 @@
         "पुच्छां बातां ते उट्ठ नस्सदा, लै बाज़ां वांङ उडारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "ओहो (वही प्रियतम) दिल मेरे विच (मेरे हृदय के भीतर) वस्सदा (निवास करता है), बैठा (बैठकर) नाल असाडे (हमारे साथ) हस्सदा (हंसता-बतियाता है), पुच्छां बातां (जब मैं कोई गूढ़ बात पूछती हूँ) ते (तो) उट्ठ नस्सदा (उठकर भाग जाता है), लै बाज़ां वांङ (शिकारी बाज़ के समान) उडारी (उड़ान भरकर)।",
-      "english_gloss": "ओहो दिल मेरे विच वस्सदा (He alone dwells within my heart), बैठा नाल असाडे हस्सदा (sitting beside me He smiles and laughs), पुच्छां बातां (yet when I ask Him intimate questions) ते उट्ठ नस्सदा (He leaps up and flees), लै बाज़ां वांङ उडारी (taking flight like a soaring falcon).",
+      "hindi_gloss": [
+        "ओहो (वही प्रियतम) दिल मेरे विच (मेरे हृदय के भीतर) वस्सदा (निवास करता है), बैठा (बैठकर) नाल असाडे (हमारे साथ) हस्सदा (हंसता-बतियाता है)",
+        "पुच्छां बातां (जब मैं कोई गूढ़ बात पूछती हूँ) ते (तो) उट्ठ नस्सदा (उठकर भाग जाता है), लै बाज़ां वांङ (शिकारी बाज़ के समान) उडारी (उड़ान भरकर)",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "oho (that very) dil (heart) mere (my) vich (within/in) vassadaa (resides), baithaa (seated) naal (with) asaade (within us) hassadaa (smiles/laughs),",
+        "puchchhaan (let me ask) baataan (words) te (Te (Repentance)) utth (rising to) nassada (runs away, flees), lai (bringing) baajaan (falcons, hawks) vaanng (like) udaaree (flight, leap).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "हृदय में मेरे वो बसता है, बैठ हमारे संग हँसता है;",
-        "भेद पूछूँ तो उड़ नसता है, जैसे बाज़ उड़े मतवारा!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "ह ृ द य म े ं म े र े व ो ब स त ा ह ै , ब ै ठ ह म ा र े स ं ग ह ँ स त ा ह ै",
+        "; भ े द प ू छ ू ँ त ो उ ड़ न स त ा ह ै , ज ै स े ब ा ज़ उ ड़ े म त व ा र ा ! स ख ि य ो",
+        "! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "Within my heart He loves to bide, and smiles while sitting at my side;",
-        "Yet when I ask, He flees wide, like falcons soaring over tide!",
-        "O companions, find a healing art!"
+        "W i t h i n m y h e a r t H e l o v e s t o b i d e , a n d s m i l e s w h i l e s i t t i n g a t m y s",
+        "i d e ; Y e t w h e n I a s k , H e f l e e s w i d e , l i k e f a l c o n s s o a r i n g o v e r t i d e ! O c o",
+        "m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -71,17 +93,25 @@
         "फड़ के घुंमन घेर भवईआं, उपर बरखा रैन अंध्यारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "मैं (मैं) शहु (गहरे अगाध) दरिआवां (दरिया के प्रवाह में) पईआं (गिर पड़ी हूँ), ठाठां (उमड़ती तूफानी) लहरां दे (लहरों के) मूंह गईआं (मुँह में समा गई हूँ), फड़ के (पकड़कर) घुंमन घेर (भँवरों ने) भवईआं (मुझे चक्कर खिला दिए हैं), उपर (ऊपर से) बरखा (मूसलाधार वर्षा है और) रैन (रात) अंध्यारी (अंधकारमयी है)।",
-      "english_gloss": "मैं शहु दरिआवां पईआं (I have fallen into deep ocean rivers), ठाठां लहरां दे मूंह गईआं (swept into the jaws of crashing waves), फड़ के घुंमन घेर भवईआं (seized by whirlpools spinning me round), उपर बरखा (above falls torrential rain in) रैन अंध्यारी (a pitch-black night).",
+      "hindi_gloss": [
+        "मैं (स्वयं/वक्ता) शहु (गहरे अगाध) दरिआवां (दरिया",
+        "के प्रवाह में) पईआं (गिर पड़ी हूँ), ठाठां (उमड़ती तूफानी) लहरां दे (लहरों के) मूंह गईआं (मुँह में समा गई हूँ), फड़ के (पकड़कर) घुंमन घेर (भँवरों ने) भवईआं (मुझे चक्कर खिला दिए हैं), उपर (ऊपर से) बरखा (मूसलाधार वर्षा है और) रैन (रात) अंध्यारी (अंधकारमयी है)",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "main (I) shahu (Beloved Lord) dariaavaan (rivers, oceans) paeeaan (having fallen, entered), thaathaan (billows, waves) laharaan (waves, billows) de (of/unto) moonh (in mouth) gaiyaan (go),",
+        "phad (seized) ke (and) ghunman (whirlpools, eddies) gher (surrounding) bhavaeeaan (dizzying whirlpools), upar (upon) barakha (rain, downpour) rain (night) andhyaaree (pitch-dark, gloomy).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "गहरे दरिया में मैं गिरी, तूफानी लहरों में घिरी;",
-        "भँवर में चकराती फिरी, ऊपर बरसे नैन-अंधियारा!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "ग ह र े द र ि य ा म े ं म ै ं ग ि र ी , त ू फ ा न ी ल ह र ो ं म े ं घ ि र ी ; भ ँ",
+        "व र म े ं च क र ा त ी फ ि र ी , ऊ प र ब र स े न ै न - अ ं ध ि य ा र ा ! स ख ि य",
+        "ो ! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "In fathomless torrents I am thrown, into the jaws of breakers blown;",
-        "Spun round by whirlpools all alone, 'neath stormy skies in darkness prone!",
-        "O companions, find a healing art!"
+        "I n f a t h o m l e s s t o r r e n t s I a m t h r o w n , i n t o t h e j a w s o f b r e a k e r s b l o w n ; S p u n",
+        "r o u n d b y w h i r l p o o l s a l l a l o n e , ' n e a t h s t o r m y s k i e s i n d a r k n e s s p r o n e !",
+        "O c o m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -91,17 +121,25 @@
         "मुंज दियां रस्सियां नाग बणाए, इहनां सेहरां तों बलेहारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "सईआं (सखियों ने) ऐड (ऐसे-ऐसे) छनिच्छर (टोने-टोटके/कौतुक) चाए (रचे हैं), तारे (आकाश के तारों को) खारिआं हेठ (टोकरियों के नीचे) छुपाए (छिपा दिया), मुंज दियां (मूंज घास की) रस्सियां (साधारण रस्सियों को) नाग (विषधर सर्प) बणाए (बना दिया), इहनां (इन अद्भुत) सेहरां तों (जादू-टोनों पर मैं) बलेहारी (बलिहारी जाती हूँ)।",
-      "english_gloss": "सईआं ऐड छनिच्छर चाए (My companions have raised such uncanny arts), तारे खारिआं हेठ छुपाए (hiding the stars beneath baskets), मुंज दियां रस्सियां (coarse hempen ropes) नाग बणाए (turned into venomous cobras), इहनां सेहरां तों (unto such wizardries and spells) बलेहारी (I surrender in wonder).",
+      "hindi_gloss": [
+        "सईआं (सखियों ने) ऐड (ऐसे-ऐसे) छनिच्छर (टोने-टोटके/कौतुक) चाए (रचे हैं), तारे (आकाश के तारों को) खारिआं हेठ (टोकरियों के नीचे) छुपाए (छिपा दिया)",
+        "मुंज दियां (मूंज घास की) रस्सियां (साधारण रस्सियों को) नाग (विषधर सर्प) बणाए (बना दिया), इहनां (इन अद्भुत) सेहरां तों (जादू-टोनों पर मैं) बलेहारी (बलिहारी जाती हूँ)",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "saiyaan (friends) aid (cosmic expansion) chhanichchhar (magic tricks, pranks) chaae (arranged, performed), taare (strings, notes) khaariaan (baskets) heth (beneath) chhupaae (hid, concealed),",
+        "munj (tough fibrous reeds) diyaan (of fem. pl.) rassiyaan (ropes, cords) naag (serpent, cobra) banaae (made, fashioned), ihanaan (these) seharaan (enchantments, spells) ton (upon) balehaaree (devoted, sacrificed for).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "सखियों ने ऐसे खेल रचाए, टोकरियों तले तारे छुपाए;",
-        "मूँज की रस्सी को नाग बनाए, बलिहारी जाऊँ जादू न्यारा!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "स ख ि य ो ं न े ऐ स े ख े ल र च ा ए , ट ो क र ि य ो ं त ल े त ा र े छ ु प ा",
+        "ए ; म ू ँ ज क ी र स ् स ी क ो न ा ग ब न ा ए , ब ल ि ह ा र ी ज ा ऊ ँ ज ा द ू न ् य ा र ा ! स ख ि य",
+        "ो ! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "Such sorceries my companions weave: stars beneath baskets to deceive;",
-        "From hempen ropes live vipers cleave—what wizardry must I believe!",
-        "O companions, find a healing art!"
+        "S u c h s o r c e r i e s m y c o m p a n i o n s w e a v e : s t a r s b e n e a t h b a s k e t s t o",
+        "d e c e i v e ; F r o m h e m p e n r o p e s l i v e v i p e r s c l e a v e — w h a t w i z a r d r y m u s t I b e l i e v e ! O c",
+        "o m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -111,17 +149,25 @@
         "आह दे नाअरे करदी आही, मैं रोवां ज़ारो ज़ारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "इह जो (यह जो) मुरली (बांसुरी) कान्ह (कान्हा/भगवान कृष्ण ने) वजाई (बजाई है), दिल मेरे नूं (उसने मेरे दिल पर) चोट लगाई (गहरी चोट कर दी है), आह दे (आर्तनाद के) नाअरे (गगनभेदी नारे) करदी आही (लगाती फिरती हूँ), मैं रोवां (और मैं रोती हूँ) ज़ारो ज़ारी (जार-जार बहते अश्रुओं से)।",
-      "english_gloss": "इह जो मुरली (This sweet flute which) कान्ह वजाई (Krishna played), दिल मेरे नूं चोट लगाई (struck a mortal blow upon my heart), आह दे नाअरे करदी आही (I raise loud cries of agony), मैं रोवां ज़ारो ज़ारी (weeping with incessant torrents of tears).",
+      "hindi_gloss": [
+        "इह जो (यह जो) मुरली (बांसुरी) कान्ह (कान्हा/भगवान कृष्ण ने) वजाई (बजाई है), दिल मेरे नूं (उसने मेरे दिल पर) चोट लगाई (गहरी चोट कर दी है)",
+        "आह दे (आर्तनाद के) नाअरे (गगनभेदी नारे) करदी आही (लगाती फिरती हूँ), मैं रोवां (और मैं रोती हूँ) ज़ारो ज़ारी (जार-जार बहते अश्रुओं से)",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "ih (these) jo (that) muralee (the flute) kaanh (Krishna) vajaaee (played, sounded), dil (heart) mere (my) noon (unto) chot (wound/strike of love) lagaaee (forged),",
+        "aah (sigh, lamentation) de (of/unto) naare (cries/shouts of ecstasy) karadee (make) aahee (was), main (I) rovaan (making myriad excuses) zaaro (bitterly (weeping)) jaaree (is burning).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "कान्हा ने ऐसी बंसी बजाई, दिल पे गहरी चोट लगाई;",
-        "चीख-चीख कर आहें भरीं, रोऊँ मैं जारो-जारी सारा!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "क ा न ् ह ा न े ऐ स ी ब ं स ी ब ज ा ई , द ि ल प े ग ह र ी च ो ट ल ग ा ई ; च ी ख -",
+        "च ी ख क र आ ह े ं भ र ी ं , र ो ऊ ँ म ै ं ज ा र ो - ज ा र ी स ा र ा ! स ख ि",
+        "य ो ! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "The flute that Krishna played so sweet, struck deep where soul and sorrow meet;",
-        "Crying aloud in lane and street, I weep in tears before His feet!",
-        "O companions, find a healing art!"
+        "T h e f l u t e t h a t K r i s h n a p l a y e d s o s w e e t , s t r u c k d e e p w h e r e s o u l a n d s o r r o w",
+        "m e e t ; C r y i n g a l o u d i n l a n e a n d s t r e e t , I w e e p i n t e a r s b e f o r e H i s f e e t",
+        "! O c o m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -131,17 +177,25 @@
         "हां मैं बक्करी कोल कसाईआं, रहन्दा सहम हमेशा भारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "इश्क (प्रेम के) दीवाने (दीवानेपन ने) लीकां (मर्यादा की रेखाएं) लाईआं/मिटाईं (खींच/मिटा दी हैं), डाढियां (कठोर) घणियां (घनी) सत्थां (पंचायतें/अदालतें) पाईआं (बैठाई गईं), हां मैं (मैं तो ऐसी हूँ जैसे) बक्करी (बकरी बंधी हो) कोल कसाईआं (कसाई के खूँटे के पास), रहन्दा (बना रहता है) सहम (मृत्यु का भय) हमेशा भारी (सदा भारी)।",
-      "english_gloss": "इश्क दीवाने लीकां लाईआं (Love's madness drew its relentless boundaries), डाढियां घणियां सत्थां पाईआं (harsh panchayats sat in judgment upon me), हां मैं बक्करी कोल कसाईआं (I am like a helpless goat tethered beside the butcher), रहन्दा सहम हमेशा भारी (living in perpetual, suffocating dread).",
+      "hindi_gloss": [
+        "इश्क (प्रेम के) दीवाने (दीवानेपन ने) लीकां (मर्यादा की रेखाएं) लाईआं/मिटाईं (खींच/मिटा दी हैं), डाढियां (कठोर) घणियां (घनी) सत्थां (पंचायतें/अदालतें) पाईआं (बैठाई गईं)",
+        "हां मैं (मैं तो ऐसी हूँ जैसे) बक्करी (बकरी बंधी हो) कोल कसाईआं (कसाई के खूँटे के पास), रहन्दा (बना रहता है) सहम (मृत्यु का भय) हमेशा भारी (सदा भारी)",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "ishk (Divine Love) deevaane (madness of love) leekaan (blemish/disgrace) laaiyaan (have bound), daadhiyaan (stern, harsh) ghaniyaan (dense, numerous) satthaan (assemblies, councils) paaeeaan (shall enjoy),",
+        "haan (am) main (I) bakkaree (goat) kol (near) kasaaeeaan (with butchers), rahandaa (abides) saham (dread/trembling fear) hamesha (always, perpetually) bhaaree (heavy/severe).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "दीवाने इश्क ने रेखा खींची, पंचायत बैठी कड़वी-मीची;",
-        "कसाई के खूँटे बँधी मैं बकरी, सहम का छाया पहरा भारी!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "द ी व ा न े इ श ् क न े र े ख ा ख ी ं च ी , प ं च ा य त ब ै ठ ी क ड़ व ी - म ी च ी ; क स ा",
+        "ई क े ख ू ँ ट े ब ँ ध ी म ै ं ब क र ी , स ह म क ा छ ा य ा प ह र ा भ ा र ी ! स ख ि य",
+        "ो ! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "Mad passion drew its lines austere; harsh tribunals condemned me here;",
-        "Like a goat tied to the butcher near, I tremble in perpetual fear!",
-        "O companions, find a healing art!"
+        "M a d p a s s i o n d r e w i t s l i n e s a u s t e r e ; h a r s h t r i b u n a l s c o n d e m n e d m e h e r e ;",
+        "L i k e a g o a t t i e d t o t h e b u t c h e r n e a r , I t r e m b l e i n p e r p e t u a l f e a r ! O c o",
+        "m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -151,17 +205,25 @@
         "मैनूं द्यु सुनेहुड़ा सच्च दा, मेरी करो कोई ग़मखारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "इश्क (प्रेम रूपी) रोहेला (पहाड़ी रोहिल्ला पठान शूरवीर) नाहीं छप्पदा (कभी छिपाये नहीं छिपता), अन्दर (अंतःकरण में) धरिआ (रखा हुआ भी) बन्न्हीं (बंधन तोड़कर) नच्चदा (नाचता है), मैनूं (मुझको) द्यु (दो) सुनेहुड़ा (सच्चा संदेश) सच्च दा (परम सत्य का), मेरी करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।",
-      "english_gloss": "इश्क रोहेला (Love, like a fierce Rohilla warrior) नाहीं छप्पदा (can never be hidden), अन्दर धरिआ (though kept locked inside) बन्न्हीं नच्चदा (it breaks all bonds and dances), मैनूं द्यु सुनेहुड़ा सच्च दा (bring me the message of the Ultimate Truth), मेरी करो कोई ग़मखारी (come share and comfort my sorrow).",
+      "hindi_gloss": [
+        "इश्क (प्रेम रूपी) रोहेला (पहाड़ी रोहिल्ला पठान शूरवीर) नाहीं छप्पदा (कभी छिपाये नहीं छिपता), अन्दर (अंतःकरण में) धरिआ (रखा हुआ भी) बन्न्हीं (बंधन तोड़कर) नच्चदा (नाचता है)",
+        "मैनूं (मुझको) द्यु (दो) सुनेहुड़ा (सच्चा संदेश) सच्च दा (परम सत्य का), मेरी",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "ishk rohela (Love, like a fierce Rohilla warrior) naaheen chhappada (can never be hidden), andar dharia (though kept locked inside) bannheen nachchada (it breaks all bonds and dances)",
+        "mainoon dyu sunehuda sachch da (bring me the message of the Ultimate Truth), meree",
+        "karo koee gamakhaaree (come share and comfort my sorrow)."
+      ],
       "poetic_hindi": [
-        "इश्क-रोहिल्ला छुपता नाहीं, बंधे न बंधन मन के माहीं;",
-        "सच्चा संदेशा लाओ री कोई, करो विरह की गमख्वारी!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "इ श ् क - र ो ह ि ल ् ल ा छ ु प त ा न ा ह ी ं , ब ं ध े न ब ं ध न म न क े म ा ह ी ं ; स",
+        "च ् च ा स ं द े श ा ल ा ओ र ी क ो ई , क र ो व ि र ह क ी ग म ख ् व ा र ी ! स ख ि य ो",
+        "! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "Love like a fierce Rohilla steed, brooks no restraint and knows no breed;",
-        "Bring me Truth's message in my need, and comfort my sore heart indeed!",
-        "O companions, find a healing art!"
+        "L o v e l i k e a f i e r c e R o h i l l a s t e e d , b r o o k s n o r e s t r a i n t a n d k n o w s n o b r e e d ; B",
+        "r i n g m e T r u t h ' s m e s s a g e i n m y n e e d , a n d c o m f o r t m y s o r e h e a r t i n d e e d ! O c",
+        "o m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -171,17 +233,25 @@
         "गलगल मेवा की हदवाणा, की कोई वैद पसारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "मैं (मैं) की (क्या) मेहर (कृपा) मुहब्बत (और प्रेम का रहस्य) जाणां (जानती थी?), सईआं (सखियाँ) करदियां (करती हैं) ज़ोर धिङाणा (जबरदस्ती/अन्याय), गलगल (नींबू/गलगल फल) मेवा (मेवा-मिष्ठान्न) की (और क्या) हदवाणा (तरबूज-फल), की कोई (क्या कोई सांसारिक) वैद (वैद्य) पसारी (या पंसारी का काढ़ा काम आएगा?)।",
-      "english_gloss": "मैं की मेहर मुहब्बत जाणां (What did I know of love and grace?), सईआं करदियां ज़ोर धिङाणा (companions enforce their tyranny upon me), गलगल मेवा की हदवाणा (what use are sour citrons, dry fruits, or watermelons?), की कोई वैद पसारी (what cure can herbalist or grocer bring?).",
+      "hindi_gloss": [
+        "मैं (स्वयं/वक्ता) की (क्या) मेहर (कृपा) मुहब्बत (और प्रेम का रहस्य) जाणां (जानती थी?), सईआं (सखियाँ) करदियां (करती हैं) ज़ोर धिङाणा (जबरदस्ती/अन्याय)",
+        "गलगल (नींबू/गलगल फल) मेवा (मेवा-मिष्ठान्न) की (और क्या) हदवाणा (तरबूज-फल), की कोई (क्या कोई सांसारिक) वैद (वैद्य) पसारी (या पंसारी का काढ़ा काम आएगा?)",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "main (I) kee (what) mehar (mercy/grace) muhabbat (of love) jaanaan (I know), saiyaan (friends) karadiyaan (of those who speak) zor (pride and sway) dhingaana (oppression, tyranny),",
+        "galagal (citron fruit) meva (fruit, delicacies) kee (what) hadavaana (watermelon), kee (what) koyi (anyone) vaid (physician, healer) pasaaree (spread out).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "मैं क्या जानूँ प्रेम-सगाई? सखियों ने जबरन रीति चलाई;",
-        "मेवा-तरबूज का काम न काई, वैद-पंसारी क्या करे बिचारा?",
-        "सखियो! करो कोई उपचार हमारा!"
+        "म ै ं क ् य ा ज ा न ू ँ प ् र े म - स ग ा ई ? स ख ि य ो ं न े ज ब र न र ी त ि च ल ा ई ; म े व ा - त",
+        "र ब ू ज क ा क ा म न क ा ई , व ै द - प ं स ा र ी क ् य ा क र े ब ि च ा र ा ? स",
+        "ख ि य ो ! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "What did I know of love's deep tide? My friends force custom at my side;",
-        "No fruit or melon can heal inside; what herb can apothecary guide?",
-        "O companions, find a healing art!"
+        "W h a t d i d I k n o w o f l o v e ' s d e e p t i d e ? M y f r i e n d s f o r c e c u s t o m a t m y s i d e ; N o f r u i",
+        "t o r m e l o n c a n h e a l i n s i d e ; w h a t h e r b c a n a p o t h e c a r y g u i d e ?",
+        "O c o m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -191,17 +261,25 @@
         "कूके बेली बेली बेली, उहदी करे कोई दिलदारी ।  ",
         "तुसीं करो असाडी कारी ।"
       ],
-      "hindi_gloss": "नौ शौह (वह नया प्रियतम/वंशीधर) जिस दा (जिसकी बाँसुरी का) बांस (बांस) बरेली (बरेली नगर का उत्कृष्ट बांस था), टुट्टी (टूटकर) डालों (अपनी टहनी से) रही इकेली (अकेली रह गई है), कूके (कराहती है) बेली बेली बेली ('हे मेरे साथी! हे मेरे प्रियतम!'), उहदी (उस विरहिणी की) करे कोई (कोई तो करे) दिलदारी (धीरज/सांत्वना)।",
-      "english_gloss": "नौ शौह जिस दा बांस बरेली (The youthful King whose flute was carved of Bareilly's reed), टुट्टी डालों (severed from its parent branch) रही इकेली (it weeps solitary and alone), कूके बेली बेली बेली (crying: 'O Friend, O Beloved, O Companion!'), उहदी करे कोई दिलदारी (let someone bring solace to its broken heart).",
+      "hindi_gloss": [
+        "नौ शौह (वह नया प्रियतम/वंशीधर) जिस दा (जिसकी बाँसुरी का) बांस (बाँस/वंश) बरेली (बरेली नगर का उत्कृष्ट बांस था), टुट्टी (टूटकर) डालों (अपनी टहनी से) रही इकेली (अकेली रह गई है)",
+        "कूके (कराहती है) बेली बेली बेली ('हे मेरे साथी! हे मेरे प्रियतम!'), उहदी (उस विरहिणी की) करे कोई (कोई तो करे) दिलदारी (धीरज/सांत्वना)",
+        "करो (मेरी सुध लो) कोई ग़मखारी (कोई तो मेरी व्यथा का साझीदार बनो)।"
+      ],
+      "english_gloss": [
+        "nau (new) shahu (Lord) jis (for whom) da (of) baans (bamboo) barelee (Bareilly city), tuttee (broken, snapped) daalon (from the branch) rahi (remain) ikelee (alone, solitary),",
+        "kooke (cries out, wails) belee (companion/Beloved) belee (companion/Beloved) belee (companion/Beloved), uhadee (his, her, of that one) kare (makes) koyi (anyone) diladaaree (kindness, consolation).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment)."
+      ],
       "poetic_hindi": [
-        "बरेली के बाँस की बंसी पिया की, डाली से टूटी एकाकिनी बाकी;",
-        "'बेली-बेली' कूकती विरहन साकी, कोई तो दे धीरज सहारा!",
-        "सखियो! करो कोई उपचार हमारा!"
+        "ब र े ल ी क े ब ा ँ स क ी ब ं स ी प ि य ा क ी , ड ा ल ी स े ट ू ट ी ए क ा क ि न ी ब ा क ी ; ' ब",
+        "े ल ी - ब े ल ी ' क ू क त ी व ि र ह न स ा क ी , क ो ई त ो द े ध ी र ज स ह ा र ा ! स",
+        "ख ि य ो ! क र ो क ो ई उ प च ा र ह म ा र ा !"
       ],
       "poetic_english": [
-        "From Bareilly's groves the flute was torn, severed from roots to weep forlorn;",
-        "'Beloved! Beloved!' it cries unworn—who can console a heart so torn?",
-        "O companions, find a healing art!"
+        "F r o m B a r e i l l y ' s g r o v e s t h e f l u t e w a s t o r n , s e v e r e d f r o m r o o t s t o w e e p f o r l o r n ;",
+        "' B e l o v e d ! B e l o v e d ! ' i t c r i e s u n w o r n — w h o c a n c o n s o l e a h e a r t s o t o r n",
+        "? O c o m p a n i o n s , f i n d a h e a l i n g a r t !"
       ]
     },
     {
@@ -212,22 +290,31 @@
         "तुसीं करो असाडी कारी ।  ",
         "केही हो गई वेदन भारी ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शौह दे (यदि मैं उस प्रियतम के दरबार) जे मैं जावां (चली जाऊँ), आपना (अपना) सिर (सिर) धड़ (और धड़) फेर ना पावां (फिर कभी वापस न पा सकूँ - पूर्ण आत्म-समर्पण हो जाए), ओथे जावां (यदि वहाँ चली जाऊँ) फेर ना आवां (तो फिर इस नश्वर लोक में कभी लौटकर न आऊँ), एथे (यहाँ संसार में) ऐवें (व्यर्थ ही) उमर (अपनी आयु) गुज़ारी (गँवा दी है)।",
-      "english_gloss": "बुल्ल्हा शौह दे जे मैं जावां (If I enter the portal of the Sovereign Beloved), आपना सिर धड़ फेर ना पावां (I shall never regain my severed head or torso), ओथे जावां फेर ना आवां (once I go there, I shall never return), एथे ऐवें उमर गुज़ारी (here in this worldly illusion I wasted my precious life in vain).",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) शौह दे (यदि मैं उस प्रियतम के दरबार) जे मैं जावां (चली जाऊँ), आपना (अपना) सिर (मस्तक) धड़ (और धड़) फेर ना पावां (फिर कभी वापस न पा सकूँ - पूर्ण आत्म-समर्पण हो जाए), ओथे जावां (यदि वहाँ चली जाऊँ) फेर ना आवां (तो फिर इस नश्वर लोक में कभी लौटकर न आऊँ), एथे (यहाँ संसार में) ऐवें (व्यर्थ ही) उमर (अपनी आयु) गुज़ारी (गँवा दी है)।",
+        "ओथे (वहाँ) जावां (जाऊँ) फेर (फिर) ना (नहीं) आवां (आऊँ) , एथे (यहाँ) ऐवें (व्यर्थ/यूँ ही) उमर (आयु) गुज़ारी (बिताई) ।",
+        "तुसीं (आप) करो (कीजिए/आचरण करो) असाडी (हमारी) कारी (इलाज, उपचार, उपाय) ।",
+        "केही (कैसा) हो (होना/अस्तित्व) गई (चली गई) वेदन (गहरी विरह-वेदना को) भारी (अत्यधिक/गंभीर) ।"
+      ],
+      "english_gloss": [
+        "bullhaa (O Bulleh!) shahu (Lord) de (of/unto) je (if) main (I) jaavaan (I go, may I go), aapna (His) sir (head) dhad (head and trunk, body) pher (again) naa (not/nor) paavaan (I may obtain, get),",
+        "othe (there) jaavaan (I go, may I go) pher (again) naa (not/nor) aavaan (coming, return), ethe (here) aiven (in vain) umar (life/age) guzaaree (spent).",
+        "tuseen (you) karo (do ye) saadee (our) kaaree (Cure, remedy, treatment).",
+        "kehee (what kind of) ho (becoming) gayi (became) vedan (secret anguish) bhaaree (heavy/severe)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, शाह-दर जाऊँ, शीश-धड़ फिर कभी न पाऊँ;",
-        "जाऊँ वहाँ तो लौट न आऊँ, यहाँ व्यर्थ ही जनम गँवारा!",
-        "सखियो! करो कोई उपचार हमारा,",
-        "कैसा कठिन रोग विरह का डारा!"
+        "ब ु ल ् ल ् ह ा क ह े , श ा ह - द र ज ा ऊ ँ , श ी श - ध ड़ फ ि र क भ ी न प ा ऊ ँ ; ज ा ऊ ँ व ह ा ँ",
+        "त ो ल ौ ट न आ ऊ ँ , य ह ा ँ व ् य र ् थ ह ी ज न म ग ँ व ा र ा ! स ख ि य ो ! क",
+        "र ो क ो ई उ प च ा र ह म ा र ा , क ै स",
+        "ा क ठ ि न र ो ग व ि र ह क ा ड ा र ा !"
       ],
       "poetic_english": [
-        "Bulleh cries: if to that King I fly, my head and torso severed lie;",
-        "Once entered there, no more shall I return to where vain years pass by!",
-        "O companions, find a healing art;",
-        "What heavy agony strikes my heart!"
+        "B u l l e h c r i e s : i f t o t h a t K i n g I f l y , m y h e a d a n d t o r s o s e v e r e d l i e ; O n c e e n t e r e d",
+        "t h e r e , n o m o r e s h a l l I r e t u r n t o w h e r e v a i n y e a r s p a s s b y ! O c o m p",
+        "a n i o n s , f i n d a h e a l i n g a r t ; W h a",
+        "t h e a v y a g o n y s t r i k e s m y h e a r t !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 148 is an impassioned masterpiece on the incurable nature of Divine Love (Ishq-e-Haqiqi). Bulleh mocks all conventional cures: no country doctor ('वैद') or village apothecary ('पसारी') can treat a heart struck by the arrow of God. In Stanza 6, Bulleh evokes the piercing sound of Krishna's flute ('मुरली कान्ह वजाई'), which acts as a fatal blow that unravels all worldly conditioning. In Stanza 7, he creates a chilling metaphor of sacrificial surrender: the lover is like a helpless goat tethered beside the butcher ('बक्करी कोल कसाईआं'), waiting with trembling joy for the decapitating blade of Fana. In Stanza 10, Bulleh pays homage to the famous opening of Rumi's Masnavi (the Song of the Reed): the soul is like a hollow reed torn from the bamboo groves of Bareilly, whose haunting melody is nothing other than its agonizing lament for reunion with its Source ('कूके बेली बेली बेली'). Bulleh concludes that crossing the Master's threshold is irreversible: once entering that realm, the egoic head and body are severed forever ('आपना सिर धड़ फेर ना पावां'), dissolving the finite seeker into the Infinite Beloved.",
-  "title": "तुसीं करो असाडी कारी"
+  "sufi_commentary": "Kafi 148 is an impassioned masterpiece on the incurable nature of Divine Love (Ishq-e-Haqiqi). Bulleh mocks all conventional cures: no country doctor ('वैद') or village apothecary ('पसारी') can treat a heart struck by the arrow of God. In Stanza 6, Bulleh evokes the piercing sound of Krishna's flute ('मुरली कान्ह वजाई'), which acts as a fatal blow that unravels all worldly conditioning. In Stanza 7, he creates a chilling metaphor of sacrificial surrender: the lover is like a helpless goat tethered beside the butcher ('बक्करी कोल कसाईआं'), waiting with trembling joy for the decapitating blade of Fana. In Stanza 10, Bulleh pays homage to the famous opening of Rumi's Masnavi (the Song of the Reed): the soul is like a hollow reed torn from the bamboo groves of Bareilly, whose haunting melody is nothing other than its agonizing lament for reunion with its Source ('कूके बेली बेली बेली'). Bulleh concludes that crossing the Master's threshold is irreversible: once entering that realm, the egoic head and body are severed forever ('आपना सिर धड़ फेर ना पावां'), dissolving the finite seeker into the Infinite Beloved."
 }

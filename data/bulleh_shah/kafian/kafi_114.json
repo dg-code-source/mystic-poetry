@@ -17,8 +17,8 @@
         "अवल्ल (प्रथम दिवस) दा (का,) रोज़ (उस अनादि दिन) अज़ल्ल (रोज़-ए-अज़ल) दा (का) ।"
       ],
       "english_gloss": [
-        "नी मैनूं लग्गड़ा (O sisters, there has struck me) इश्क अवल्ल दा (the Love of the Primordial Day) ।",
-        "अवल्ल दा (of the First Dawn) रोज़ अज़ल्ल दा (of the Day of Pre-Eternity/Azal) ।"
+        "nee mainoon laggada (O sisters, there has struck me) ishk avall da (the Love of the Primordial Day).",
+        "avall da (of the First Dawn) roj ajall da (of the Day of Pre-Eternity/Azal)."
       ],
       "poetic_hindi": [
         "सखी री, मुझको लगा है प्रेम आदि-काल का,",
@@ -35,12 +35,12 @@
         "नी मैनूं लग्गड़ा इश्क अवल्ल दा ।"
       ],
       "hindi_gloss": [
-        "विच (विरह की) कड़ाही (कड़ाही में यह प्रेम मुझे) तल (तल-) तल (तलकर भस्म करता) जावे (जाता है), तल्यां (जो पहले से ही जले-भुने हैं) नूं (उनको) चा (पुनः उठा-उठा कर) तलदा (तलता रहता है) ।",
+        "विच (विरह की) कड़ाही (कड़ाही में यह प्रेम मुझे) तल (नीचे/भस्म कर) तल (तलकर भस्म करता) जावे (जाता है), तल्यां (जो पहले से ही जले-भुने हैं) नूं (उनको) चा (पुनः उठा-उठा कर) तलदा (तलता रहता है) ।",
         "नी (अरी सखी) मैनूं (मुझको) लग्गड़ा (लगा है) इश्क (प्रेम) अवल्ल (अनादि काल) दा (का) ।"
       ],
       "english_gloss": [
-        "विच कड़ाही तल तल जावे (in the cauldron of separation it fries again and again), तल्यां नूं चा तलदा (it fries over and over those already fried) ।",
-        "नी मैनूं लग्गड़ा इश्क अवल्ल दा (the Love of the Primordial Day has struck me) ।"
+        "vich kadaahee tal tal jaave (in the cauldron of separation it fries again and again), talyaan noon cha talada (it fries over and over those already fried).",
+        "nee mainoon laggada ishk avall da (the Love of the Primordial Day has struck me)."
       ],
       "poetic_hindi": [
         "विरह-कड़ाही में तल-तल खाए, जले हुए को फिर-फिर तलता,",
@@ -61,8 +61,8 @@
         "नी (हे सखी) मैनूं (मुझको) लग्गड़ा (लगा है) इश्क (प्रेम) अवल्ल दा (अनादि काल का) ।"
       ],
       "english_gloss": [
-        "मोयां नूं इह वल वल मारे (it slays repeatedly those already dead to self), वल्यां नूं चा वलदा (it winds into snares those already entangled) ।",
-        "नी मैनूं लग्गड़ा इश्क अवल्ल दा (the Love of the Primordial Day has struck me) ।"
+        "moyaan noon ih val val maare (it slays repeatedly those already dead to self), valyaan noon cha valada (it winds into snares those already entangled).",
+        "nee mainoon laggada ishk avall da (the Love of the Primordial Day has struck me)."
       ],
       "poetic_hindi": [
         "मरे हुए को बार-बार मारे, उलझे हुए को और उलझाए,",
@@ -79,12 +79,12 @@
         "नी मैनूं लग्गड़ा इश्क अवल्ल दा ।"
       ],
       "hindi_gloss": [
-        "क्या (क्या कोई) जाना (जाने कि जैसे) कोई (कोई) चिनग (अग्नि की चिंगारी) कक्खी (घास-फूस में सुलग रही) ए (हो), नित्त (नित्य ही प्रेम का) सूल (शूल/कांटा) कलेजे (हृदय को) सल्लदा (छलनी करता रहता है) ।",
+        "क्या (क्या कोई) जाना (जाने कि जैसे) कोई (अनिश्चित व्यक्ति) चिनग (अग्नि की चिंगारी) कक्खी (घास-फूस में सुलग रही) ए (हो), नित्त (नित्य ही प्रेम का) सूल (शूल/कांटा) कलेजे (हृदय को) सल्लदा (छलनी करता रहता है) ।",
         "नी (हे सखी) मैनूं (मुझको) लग्गड़ा (लगा है) इश्क (प्रेम) अवल्ल दा (अनादि काल का) ।"
       ],
       "english_gloss": [
-        "क्या जाना कोई चिनग कक्खी ए (who knows, like a hidden spark in dry straw), नित्त सूल कलेजे सल्लदा (daily a sharp thorn pricks the heart) ।",
-        "नी मैनूं लग्गड़ा इश्क अवल्ल दा (the Love of the Primordial Day has struck me) ।"
+        "kya jaana koee chinag kakkhee e (who knows, like a hidden spark in dry straw), nitt sool kaleje sallada (daily a sharp thorn pricks the heart).",
+        "nee mainoon laggada ishk avall da (the Love of the Primordial Day has struck me)."
       ],
       "poetic_hindi": [
         "घास में जैसे चिंगारी सुलगे, नित्य कलेजे में शूल चुभाए,",
@@ -105,20 +105,24 @@
       "hindi_gloss": [
         "तीर (यह प्रेम-बाण) जिगर (हृदय के) विच (भीतर) लग्गा (लगा है) इश्कों (इश्क का), नहीं (किसी के भी) हलाइआ (हिलाने से यह) हल्लदा (तनिक भी नहीं डिगता),",
         "बुल्ल्हा (बुल्ले शाह कहते हैं) शहु (परम प्रियतम) दा (का) नेहुं (प्रेम) अनोखा (अत्यंत अनूठा है), नहीं (यह किसी अन्य में) रलाइआ (मिलाने से भी) रलदा (मिश्रित नहीं होता) ।",
-        "नी (हे सखी) मैनूं (मुझको) लग्गड़ा (लगा है) इश्क (प्रेम) अवल्ल (आदि दिवस) दा (का), अवल्ल दा (प्रथम दिन का,) रोज़ अज़ल्ल दा (रोज़-ए-अज़ल का) ।"
+        "नी (हे सखी) मैनूं (मुझको) लग्गड़ा (लगा है) इश्क (प्रेम) अवल्ल (आदि दिवस) दा (का), अवल्ल दा (प्रथम दिन का,) रोज़ अज़ल्ल दा (रोज़-ए-अज़ल का) ।",
+        "बुल्ल्हा (बुल्ले शाह कहते हैं) शहु (परम प्रियतम) दा (का) नेहुं (प्रेम) अनोखा (अत्यंत अनूठा है), नहीं (यह किसी अन्य में) रलाइआ (मिलाने से भी) रलदा (मिश्रित नहीं होता) ।"
       ],
       "english_gloss": [
-        "तीर जिगर विच लग्गा इश्कों (the arrow of Love struck deep into the liver), नहीं हलाइआ हल्लदा (cannot be moved by any shaking),",
-        "बुल्ल्हा शहु दा नेहुं अनोखा (Bulleh's love for the Sovereign is wondrous), नहीं रलाइआ रलदा (cannot be diluted or mixed with any other) ।",
-        "नी मैनूं लग्गड़ा इश्क अवल्ल दा (the Love of the Primordial Day has struck me) ।"
+        "teer jigar vich lagga ishkon (the arrow of Love struck deep into the liver), naheen halaaia hallada (cannot be moved by any shaking),",
+        "bullha shahu da nehun anokha (Bulleh's love for the Sovereign is wondrous), naheen ralaaia ralada (cannot be diluted or mixed with any other).",
+        "bullhaa (O Bulleh!) shahu (Beloved Lord) da (of) nehun (love) anokha (unique, wonderful), naheen (not) ralaaiaa (then) ralada (mixes, blends),",
+        "nee (O) mainoon (unto me) laggada (attached, struck by love) ishk (Divine Love) avall (primal, first) da (of)."
       ],
       "poetic_hindi": [
         "जिगर में तीर लगा इश्क का, हिलाए भी न हिले ये बाण,",
-        "बुल्ले शाह का नेह अनोखा, जो न्योछावर कर दे जान !",
-        "सखी री, मुझको लगा है प्रेम आदि-काल का !"
+        "बुल्ले शाह का नेह अनोखा,",
+        "जो न्योछावर कर दे जान ! सखी री, मुझको लगा",
+        "है प्रेम आदि-काल का !"
       ],
       "poetic_english": [
-        "Love’s arrow struck deep in my breast, unyielding to the world’s command;",
+        "Love’s arrow struck deep in my breast,",
+        "unyielding to the world’s command;",
         "Bulleh’s devotion is unique, the purest treasure of the land:",
         "The Love of the Primordial Day has claimed me for its bride!"
       ]

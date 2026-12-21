@@ -10,8 +10,8 @@ import json
 import glob
 import re
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_DIR = os.path.join(BASE_DIR, "data")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 KAFIAN_DIR = os.path.join(DATA_DIR, "kafian")
 
 def get_section(k_id):
@@ -47,8 +47,12 @@ def normalize_kafi(k):
                 if not original_verses and orig:
                     original_verses.append(orig)
             
-            hi_m = s.get("hindi_meaning", "")
-            en_m = s.get("english_meaning", "")
+            hi_m = s.get("poetic_hindi")
+            if hi_m is None:
+                hi_m = s.get("hindi_meaning", "")
+            en_m = s.get("poetic_english")
+            if en_m is None:
+                en_m = s.get("english_meaning", "")
             hi_lines = [x.strip() for x in hi_m.split("\n") if x.strip()] if isinstance(hi_m, str) else hi_m
             en_lines = [x.strip() for x in en_m.split("\n") if x.strip()] if isinstance(en_m, str) else en_m
             stanzas.append({

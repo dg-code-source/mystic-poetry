@@ -11,16 +11,16 @@ import os
 import json
 import re
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXTRACTED_DIR = os.path.join(BASE_DIR, "data", "raw_extracted")
-OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "other_works")
-OUTPUT_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Dohre_Trilingual.md")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+EXTRACTED_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_extracted")
+OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "other_works")
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "Bulleh_Shah_Dohre_Trilingual.md")
 
 with open(os.path.join(EXTRACTED_DIR, "dohre.json"), "r", encoding="utf-8") as f:
     dohre_raw = json.load(f)
 
 # Load Sufi Lexicon for accurate word glosses
-with open(os.path.join(BASE_DIR, "data", "punjabi_sufi_lexicon.json"), "r", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "data", "bulleh_shah", "punjabi_sufi_lexicon.json"), "r", encoding="utf-8") as f:
     lexicon = json.load(f)
 
 def clean_word(w):

@@ -13,12 +13,12 @@
         "इक भर आईआं इक भर चल्लियां, इक खलियां बांह पसार ।"
       ],
       "hindi_gloss": [
-        "पानी (जीवन का नीर) भर (भर-) भर (भर कर) गईआं (चली गई हैं) सभ्भे (सारी पनिहारिनें/आत्माएं), आपो (अपनी-) आपनी (अपनी निश्चित) वार (बारी से) ।",
+        "पानी (जीवन का नीर) भर (भरकर/पूर्ण) भर (भर कर) गईआं (चली गई हैं) सभ्भे (सारी पनिहारिनें/आत्माएं), आपो (अपनी-) आपनी (अपनी निश्चित) वार (बारी से) ।",
         "इक (कुछ पनिहारिनें जल) भर (भरकर) आईआं (आईं), इक (कुछ जल) भर (भरकर) चल्लियां (चल पड़ी हैं), इक (और कुछ अभी तृष्णा में) खलियां (खड़ी हैं अपनी) बांह (बाँहें) पसार (फैलाए हुए) ।"
       ],
       "english_gloss": [
-        "पानी भर भर गईआं सभ्भे (drawing water, all have departed), आपो आपनी वार (each in her own appointed turn) ।",
-        "इक भर आईआं (some drew and returned), इक भर चल्लियां (some drew and are departing), इक खलियां बांह पसार (some stand with outstretched arms in vain) ।"
+        "paanee bhar bhar gaeeaan sabhbhe (drawing water, all have departed), aapo aapanee vaar (each in her own appointed turn).",
+        "ik bhar aaeeaan (some drew and returned), ik bhar challiyaan (some drew and are departing), ik khaliyaan baanh pasaar (some stand with outstretched arms in vain)."
       ],
       "poetic_hindi": [
         "पानी भर-भर सब चली गईं, अपनी-अपनी बारी पे,",
@@ -40,22 +40,24 @@
         "हार (स्वर्ण-हार और) हमेलां (सिक्कों की हमेल) पाईआं (पहन रखी थी) गल (गले) विच्च (में), बाहीं (बाँहों में) छणके (खनक रहा था) चूड़ा (सुहाग का चूड़ा),",
         "कन्नीं (कानों में) बुक्क (झुमके और) बुक्क (कर्णफूल) मछरियाले (मछली के आकार के कुंडल), सभ (यह सारा बाह्य) अडम्बर (आडंबर और अहंकार) कूड़ा (झूठा था),",
         "अग्गे (आगे जब साहिब के दरबार में पहुँची तो) शहु (प्रियतम प्रभु) ने (ने उसकी ओर एक प्रेम-भरी) झात (झलक/दृष्टि) ना (नहीं) पाई (डाली), ऐवें (तो व्यर्थ ही) गया (चला गया उसका सारा) शिंगार (सांसारिक शृंगार) ।",
-        "पानी भर भर गईआं सभ्भे, आपो आपनी वार ।"
+        "पानी (जल) भर (भरकर/पूर्ण) भर (भर कर) गईआं (चली गईं) सभ्भे (सब), आपो (अपनी-) आपनी (अपनी) वार (बारी से) ।"
       ],
       "english_gloss": [
-        "हार हमेलां पाईआं गल विच्च (wearing necklaces and coin-chains around the neck), बाहीं छणके चूड़ा (ivory bangles tinkling on arms),",
-        "कन्नीं बुक्क बुक्क मछरियाले (fish-shaped golden earrings dangling from ears), सभ अडम्बर कूड़ा (all this pomp was false and hollow),",
-        "अग्गे शहु ने झात ना पाई (the Sovereign Master cast not a single loving glance ahead), ऐवें गया शिंगार (all her adornment went in vain) ।",
-        "पानी भर भर गईआं सभ्भे, आपो आपनी वार ।"
+        "haar hamelaan paaeeaan gal vichch (wearing necklaces and coin-chains around the neck), baaheen chhanake chooda (ivory bangles tinkling on arms),",
+        "kanneen bukk bukk machhariyaale (fish-shaped golden earrings dangling from ears), sabh adambar kooda (all this pomp was false and hollow),",
+        "agge shahu ne jhaat na paaee (the Sovereign Master cast not a single loving glance ahead), aiven gaya shingaar (all her adornment went in vain).",
+        "paanee bhar bhar gaeeaan sabhbhe (drawing water, all have departed), aapo aapanee vaar (each in her own appointed turn)."
       ],
       "poetic_hindi": [
-        "गले में हार, बाहों में चूड़ा, कानों में कुंडल चमके खूब,",
+        "गले में हार, बाहों में चूड़ा,",
+        "कानों में कुंडल चमके खूब,",
         "साहिब ने मुख फेर लिया जब, व्यर्थ गया शृंगार का रूप !",
         "पानी भर-भर सब चली गईं, अपनी-अपनी बारी पे !"
       ],
       "poetic_english": [
-        "With necklaces and tinkling bangles, decked in golden fish-earrings bright;",
-        "All pomp was vain when the Sovereign Lord turned His face from her proud sight!",
+        "With necklaces and tinkling bangles,",
+        "decked in golden fish-earrings bright; All pomp was",
+        "vain when the Sovereign Lord turned His face from her proud sight!",
         "Drawing their water, all have gone, each in her appointed turn!"
       ]
     },
@@ -67,16 +69,16 @@
         "पानी भर भर गईआं सभ्भे, आपो आपनी वार ।"
       ],
       "hindi_gloss": [
-        "हत्थीं (हाथों में) महन्दी (मेहंदी रचाई) पैरीं (पैरों में) महन्दी (महावर/मेहंदी लगाई), सिर (सिर) ते (पर केशों की सुंदर) धड़ी (पट्टी/वेणी) गुन्दाई (गुंथवाई),",
+        "हत्थीं (हाथों में) महन्दी (मेहंदी रचाई) पैरीं (पैरों में) महन्दी (महावर/मेहंदी लगाई), सिर (मस्तक) ते (पर केशों की सुंदर) धड़ी (पट्टी/वेणी) गुन्दाई (गुंथवाई),",
         "तेल (सुगंधित तेल) फुलेल (इत्र फुलेल लगाया,) पानां (पान) दा (का) बीड़ा (बीड़ा चबाया,) दन्दीं (दांतों पर) मिस्सी (मिस्सी की रेखा) लाई (सजाई),",
         "कोई (परंतु काल की) जू (ऐसी) सद (पुकार/मृत्यु का बुलावा) पईयो (आ पड़ा) ने (उस पर) डाढी (अत्यंत प्रचंड), विस्सरिआ (कि पल भर में भूल गया सारा) घर (घर और) बार (द्वार/संसार) ।",
-        "पानी भर भर गईआं सभ्भे, आपो आपनी वार ।"
+        "पानी (जल) भर (भरकर/पूर्ण) भर (भर कर) गईआं (चली गईं) सभ्भे (सब), आपो (अपनी-) आपनी (अपनी) वार (बारी से) ।"
       ],
       "english_gloss": [
-        "हत्थीं महन्दी पैरीं महन्दी (henna on hands, henna on feet), सिर ते धड़ी गुन्दाई (tresses braided in exquisite style),",
-        "तेल फुलेल पानां दा बीड़ा (scented oils and betel leaf in mouth), दन्दीं मिस्सी लाई (teeth adorned with cosmetic missi),",
-        "कोई जू सद पईयो ने डाढी (suddenly a mighty summons of death struck her), विस्सरिआ घर बार (forgotten in an instant were home and hearth) ।",
-        "पानी भर भर गईआं सभ्भे, आपो आपनी वार ।"
+        "hattheen mahandee paireen mahandee (henna on hands, henna on feet), sir te dhadee gundaaee (tresses braided in exquisite style),",
+        "tel phulel paanaan da beeda (scented oils and betel leaf in mouth), dandeen missee laaee (teeth adorned with cosmetic missi),",
+        "koee joo sad paeeyo ne daadhee (suddenly a mighty summons of death struck her), vissaria ghar baar (forgotten in an instant were home and hearth).",
+        "paanee bhar bhar gaeeaan sabhbhe (drawing water, all have departed), aapo aapanee vaar (each in her own appointed turn)."
       ],
       "poetic_hindi": [
         "हाथ-पाँव में मेहंदी रचाई, केशों की वेणी सजाई,",
@@ -85,7 +87,8 @@
         "पानी भर-भर सब चली गईं, अपनी-अपनी बारी पे !"
       ],
       "poetic_english": [
-        "With hennaed hands and braided hair, betel on lips and perfume sweet;",
+        "With hennaed hands and braided hair,",
+        "betel on lips and perfume sweet;",
         "Sudden and stern the Death-Call came, hurling her beauty to defeat!",
         "Drawing their water, all have gone, each in her appointed turn!"
       ]
@@ -101,13 +104,13 @@
         "बुल्ल्हा (बुल्ले शाह कहते हैं) शहु (परमेश्वर के) दे (के) पंध (मार्ग पर यदि तू) पवें (चले) जे (यदि), तां (तभी) तूं (तू जीवन की वास्तविक) राह (राह को) पछाणे (पहचान सकेगा),",
         "पउ-सतारां (चौपड़ में विजय के लिए पासे से 'पउ-सत्तरह' का दांव) पास्युं (पासे से) मंगदा (मांगता था साधक), दाय (परंतु भाग्य का दांव ऐसा) प्या (पड़ गया) त्रै-काणे (कि तीन-काने/विनाशकारी पासा फेंक दिया),",
         "गुंगी (अवाक) डोरी (बहरी और) कमली (पागल) होई (होकर रह गई जीवात्मा), जान (और अपनी अमूल्य जान) दी (की) बाज़ी (बाजी) हार (हार बैठी) ।",
-        "पानी (पानी) भर (भर-) भर (भर कर) गईआं (चली गईं) सभ्भे (सब), आपो (अपनी-) आपनी (अपनी) वार (बारी से) ।"
+        "पानी (जल) भर (भरकर/पूर्ण) भर (भर कर) गईआं (चली गईं) सभ्भे (सब), आपो (अपनी-) आपनी (अपनी) वार (बारी से) ।"
       ],
       "english_gloss": [
-        "बुल्ल्हा शहु दे पंध पवें जे (Bulleh: if thou treadest the path of the Sovereign Lord), तां तूं राह पछाणे (then alone wilt thou know the way),",
-        "पउ-सतारां पास्युं मंगदा (thou prayest the dice for the winning score of seventeen), दाय प्या त्रै-काणे (yet the toss fell as the ruined three-blind throw),",
-        "गुंगी डोरी कमली होई (struck mute, deaf, and crazed), जान दी बाज़ी हार (losing the precious wager of life) ।",
-        "पानी भर भर गईआं सभ्भे, आपो आपनी वार ।"
+        "bullha shahu de pandh paven je (Bulleh: if thou treadest the path of the Sovereign Lord), taan toon raah pachhaane (then alone wilt thou know the way),",
+        "pau-sataaraan paasyun mangada (thou prayest the dice for the winning score of seventeen), daay pya trai-kaane (yet the toss fell as the ruined three-blind throw),",
+        "gungee doree kamalee hoee (struck mute, deaf, and crazed), jaan dee baajee haar (losing the precious wager of life).",
+        "paanee bhar bhar gaeeaan sabhbhe (drawing water, all have departed), aapo aapanee vaar (each in her own appointed turn)."
       ],
       "poetic_hindi": [
         "बुल्ला कहे: प्रभु-पथ पे चल, तब सच्चा मार्ग पहचाने,",

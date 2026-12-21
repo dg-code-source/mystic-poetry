@@ -117,38 +117,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **अल्ल्हा जिस दिल पर होवे, मूंह ज़रदी अक्खीं लहू भर रोवे,**  
-**हिन्दी शब्दार्थ:** अल्ल्हा (अल्लाह/परमेश्वर) जिस (जिसके विरह में) दिल (हृदय) पर (किन्तु/परन्तु) होवे (होता रहे) , मूंह (मुंह में) ज़रदी (चेहरे का पीलापन/उदास रंग) अक्खीं (नेत्रों से/आंखों से) लहू (खून) भर (आंसुओं से भर) रोवे (रोता है) ,  
-**English Gloss:** allha (God) jis (for whom) dil (heart) par (but/upon) hove (occurs) , moonh (in mouth) zardee (sallow pallor/yellowish hue) akkheen (with eyes/by sight) lahoo (blood) bhar (welled up) rove (weeps) ,
+**हिन्दी शब्दार्थ:** अल्ल्हा (अल्लाह/परमेश्वर) जिस (संबंधवाचक) दिल (हृदय) पर (ऊपर/किंतु) होवे (होता रहे) , मूंह (मुंह में) ज़रदी (चेहरे का पीलापन/उदास रंग) अक्खीं (नेत्रों से/आंखों से) लहू (रक्त/खून) भर (भरकर/पूर्ण) रोवे (रोता है) ,  
+**English Gloss:** allha (God) jis (for whom) dil (heart) par (but/upon) hove (occurs), moonh (in mouth) zardee (sallow pallor/yellowish hue) akkheen (with eyes/by sight) lahoo (blood) bhar (welled up) rove (weeps),
 
 **जीवन आपने तों हत्थ धोवे, जिस नूं बिरहों अग्ग लगावे।**  
-**हिन्दी शब्दार्थ:** जीवन (जीना) आपने (अपने) तों (पर) हत्थ (हाथ) धोवे (धोता है/साफ़ करता है) , जिस (जिसके विरह में) नूं (को) बिरहों (वियोग/विरह) अग्ग (अग्नि) लगावे (लगाता है) ।  
-**English Gloss:** jeevan (life) aapane (one's own) ton (upon) hatth (hands) dhove (washes/cleanses) , jis (for whom) noon (unto) birahon (separation) agg (fire) lagaave (applies/kindles) .
+**हिन्दी शब्दार्थ:** जीवन (जीना) आपने (अपने) तों (पर) हत्थ (हाथ) धोवे (धोता है/साफ़ करता है) , जिस (संबंधवाचक) नूं (को) बिरहों (वियोग/विरह) अग्ग (अग्नि) लगावे (लगाता है) ।  
+**English Gloss:** jeevan (life) aapane (one's own) ton (upon) hatth (hands) dhove (washes/cleanses), jis (for whom) noon (unto) birahon (separation) agg (fire) lagaave (applies/kindles).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'अलफ़' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+जिस हृदय पर अल्लाह का निवास होता है, उसका मुख पीला पड़ जाता है और नैन रक्त के आँसू रोते हैं,  
+जिसमें विरह की आग लग जाती है, वह अपने जीवन से हाथ धो बैठता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'अलफ़', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*When Allah comes to dwell in the heart, the face turns pale and the eyes weep tears of blood;*  
+*He washes his hands of his own life when the fire of separation is kindled in him.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -172,38 +164,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **बालन मैं तेरा होई, इशक नज़ारे आण वगोई,**  
-**हिन्दी शब्दार्थ:** बालन (ईंधन/जलने की लकड़ी) मैं (मैंने) तेरा (तेरा/तुम्हारा) होई (तय हुआ) , इशक (दिव्य प्रेम (इश्क)) नज़ारे (दीदार/दर्शन) आण (लाकर) वगोई (बर्बाद कर दी) ,  
-**English Gloss:** baalan (firewood/fuel for flame) main (I) teraa (thy/thine) hoyi (transpired) , ishak (Divine Love) nazaare (of divine Vision) aan (coming) vagoyee (ruined) ,
+**हिन्दी शब्दार्थ:** बालन (ईंधन/जलने की लकड़ी) मैं (स्वयं/वक्ता) तेरा (तुम्हारा) होई (तय हुआ) , इशक (दिव्य प्रेम (इश्क)) नज़ारे (दीदार/दर्शन) आण (लाकर) वगोई (बर्बाद कर दी) ,  
+**English Gloss:** baalan (firewood/fuel for flame) main (I) teraa (thy/thine) hoyi (transpired), ishak (Divine Love) nazaare (of divine Vision) aan (coming) vagoyee (ruined),
 
 **रोंदे नैन ना लैंदे ढोई, लून फट्टां ते कीकर लावे।**  
 **हिन्दी शब्दार्थ:** रोंदे (रोने वाले) नैन (नेत्रों से) ना (नहीं) लैंदे (लेते हैं) ढोई (सहारा/घेर लिया है) , लून (नमक) फट्टां (घावों पर) ते (ता (तौबा व पश्चाताप)) कीकर (किस प्रकार/कैसे) लावे (लगा लें) ।  
-**English Gloss:** ronde (weeping) nain (eyes) naa (not/nor) lainde (they take) dhoi (shelter/company) , loon (salt) phattaan (upon open wounds) te (Te (Repentance)) keekar (how/in what manner) laave (may embrace) .
+**English Gloss:** ronde (weeping) nain (eyes) naa (not/nor) lainde (they take) dhoi (shelter/company), loon (salt) phattaan (upon open wounds) te (Te (Repentance)) keekar (how/in what manner) laave (may embrace).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'बे' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+मैं तेरे प्रेम की ईंधन बन गई; इश्क ने दीदार की आहुति देकर मुझे भस्म कर दिया,  
+रोते नैन कोई आड़ नहीं पाते; छिले घावों पर नमक कैसे सहा जाए?  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'बे', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*I have become fuel for your love; love has offered up your vision and consumed me;*  
+*My weeping eyes find no shelter; how can one endure salt rubbed into raw wounds?*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -227,38 +211,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **तेरे संग प्रीत लगाई, जीऊ जामे दी कीती साई,**  
-**हिन्दी शब्दार्थ:** तेरे (तेरे विरह के) संग (साथ) प्रीत (प्रेम) लगाई (लगाया है) , जीऊ (हृदय/प्राण) जामे (और शरीर) दी (की) कीती (बना दिया) साई (बयाना/संकल्प) ,  
-**English Gloss:** tere (in Your) sang (with) preet (love) lagaaee (forged) , jeeoo (soul/living breath) jaame (body) di (the) keetee (made) saaee (pledge/token) ,
+**हिन्दी शब्दार्थ:** तेरे (तुम्हारा/तुझमें) संग (साथ) प्रीत (प्रेम) लगाई (लगा दी) , जीऊ (हृदय/प्राण) जामे (और शरीर) दी (की) कीती (बना दिया) साई (बयाना/संकल्प) ,  
+**English Gloss:** tere (in Your) sang (with) preet (love) lagaaee (forged), jeeoo (soul/living breath) jaame (body) di (the) keetee (made) saaee (pledge/token),
 
 **मैं बकरी तुध कोल कसाई, कट कट मास हड्डां नूं खावे।**  
-**हिन्दी शब्दार्थ:** मैं (मैंने) बकरी (बकरी/दुर्बल जीव) तुध (तुझे/तेरा) कोल (पास/समीप) कसाई (कसाई/वध करने वाला) , कट (काटकर/नष्ट कर) कट (काटकर/नष्ट कर) मास (मांस) हड्डां (हड्डियों) नूं (को) खावे (चबाए जा रहा है) ।  
-**English Gloss:** main (I) bakree (she-goat/helpless soul) tudh (thee/thy) kol (near) kasaayee (butcher/slaughterer) , kat (severing/cutting) kat (severing/cutting) maas (flesh) haddaan (bones) noon (unto) khaave (eats) .
+**हिन्दी शब्दार्थ:** मैं (स्वयं/वक्ता) बकरी (दुर्बल जीव) तुध (तुझे/तेरा) कोल (पास/समीप) कसाई (वध करने वाला) , कट (काटकर/नष्ट कर) कट (काटकर/नष्ट कर) मास (मांस) हड्डां (हड्डियों) नूं (को) खावे (चबाए जा रहा है) ।  
+**English Gloss:** main (I) bakree (she-goat/helpless soul) tudh (thee/thy) kol (near) kasaayee (butcher/slaughterer), kat (severing/cutting) kat (severing/cutting) maas (flesh) haddaan (bones) noon (unto) khaave (eats).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ते' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+तेरे साथ प्रीत लगाकर मैंने अपने प्राण और शरीर को बंधक बना दिया,  
+मैं तेरे सामने कसाई के आगे बकरी हूँ; कट-कट कर मेरा मांस हड्डियों को खिलाया जाता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ते', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*I pledged my love to you and staked my soul and body as surety;*  
+*I am a goat before you, the butcher; cut to pieces, my flesh feeds the bones.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -283,37 +259,29 @@
 
 **साबत नेहुं लायआ मैनूं, दूजा कूक सुणावां कीहनूं,**  
 **हिन्दी शब्दार्थ:** साबत (अखंड/अडिग (साबित)) नेहुं (प्रेम) लायआ (लगा दिया है) मैनूं (मुझे विरह की) , दूजा (दूसरे को) कूक (पुकार) सुणावां (सुनाऊं) कीहनूं (किसको) ,  
-**English Gloss:** saabat (steadfast/whole) nehun (love) laaya (have I incurred) mainoon (unto me) , doojaa (second) kook (divine call) sunaavaan (let me recite) keehnoon (unto whom) ,
+**English Gloss:** saabat (steadfast/whole) nehun (love) laaya (have I incurred) mainoon (unto me), doojaa (second) kook (divine call) sunaavaan (let me recite) keehnoon (unto whom),
 
 **रात अद्धी उट्ठ ठिलदी नैं नूं, कूंजां वांग पई कुरलावे।**  
 **हिन्दी शब्दार्थ:** रात (निशा) अद्धी (आधी) उट्ठ (भागकर) ठिलदी (चल पड़ती/नाव ठेलती) नैं (नदी/सरिता) नूं (को) , कूंजां (कुंजार पक्षियों/विरहिणी आत्माओं) वांग (तरह) पई (आन पड़ी है) कुरलावे (विलाप करती है) ।  
-**English Gloss:** raat (night) addhee (half) utth (rising to) thildee (sets sail into deep water) nain (river/stream) noon (unto) , koonjaan (crane birds/longing souls) vaang (like) paee (has fallen) kurlaave (laments/cries out) .
+**English Gloss:** raat (night) addhee (half) utth (rising to) thildee (sets sail into deep water) nain (river/stream) noon (unto), koonjaan (crane birds/longing souls) vaang (like) paee (has fallen) kurlaave (laments/cries out).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'से' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+उसने मुझमें अडिग प्रेम बसा दिया है; अब मैं अपनी पीड़ा किसको सुनाऊँ?  
+आधी रात उठकर नदी उमड़ चलती है; मैं कूंज पक्षी सी विलाप करने लगी हूँ।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'से', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*He has planted unshakable love in me; to whom now shall I cry out my pain?*  
+*At midnight the river rises and rushes on; like the kunj bird I am left wailing.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -337,38 +305,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **जहानों होयी सां न्यारी, लगा नेहुं तां होए भिखारी,**  
-**हिन्दी शब्दार्थ:** जहानों (संसार से) होयी (होने वाला है) सां (थी) न्यारी (निराली है) , लगा (लगा हुआ) नेहुं (प्रेम) तां (तो) होए (होते हैं) भिखारी (याचक/भिखारी) ,  
-**English Gloss:** jahaanon (from this worldly sphere) hoyi (shall come) saan (was) nyaaree (unique/sublime) , lagaa (attached/kindled) nehun (love) taan (then) hoe (become) bhikhaaree (beggar/mendicant) ,
+**हिन्दी शब्दार्थ:** जहानों (संसार से) होयी (होने वाला है) सां (थी) न्यारी (निराली है) , लगा (संलग्न/जुड़ा) नेहुं (प्रेम) तां (तो) होए (होते हैं) भिखारी (याचक/भिखारी) ,  
+**English Gloss:** jahaanon (from this worldly sphere) hoyi (shall come) saan (was) nyaaree (unique/sublime), lagaa (attached/kindled) nehun (love) taan (then) hoe (become) bhikhaaree (beggar/mendicant),
 
 **नाल सर्हों दे बने पसारी, दूजा दे मेहने जग्ग तावे।**  
-**हिन्दी शब्दार्थ:** नाल (साथ) सर्हों (सरसों का दाना) दे (के/पास) बने (बने/हो जाए) पसारी (पसारी/फैलाई) , दूजा (दूसरे को) दे (के/पास) मेहने (उलाहने/ताने) जग्ग (संसार) तावे (तपाए/आंच दे) ।  
-**English Gloss:** naal (with) sarhon (mustard seed) de (of/unto) bane (becomes) pasaaree (spread out) , doojaa (second) de (of/unto) mehne (taunts/reproaches) jagg (world) taave (tempers with fire) .
+**हिन्दी शब्दार्थ:** नाल (साथ) सर्हों (सरसों का दाना) दे (देना/संबंध) बने (बने/हो जाए) पसारी (पसारी/फैलाई) , दूजा (दूसरे को) दे (देना/संबंध) मेहने (उलाहने/ताने) जग्ग (संसार) तावे (तपाए/आंच दे) ।  
+**English Gloss:** naal (with) sarhon (mustard seed) de (of/unto) bane (becomes) pasaaree (spread out), doojaa (second) de (of/unto) mehne (taunts/reproaches) jagg (world) taave (tempers with fire).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'जीम' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+प्रेम लगते ही मैं संसार से न्यारी हो गई; नेह लगा तो भिखारी बन गई,  
+राई भर प्रेम से मेरी चादर फैल गई; दूसरों के उलाहने संसार को तपा देते हैं।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'जीम', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Once love took root I turned away from the world; when affection bound me, I became a beggar;*  
+*A mustard seed of love spreads my quilt; the taunts of others scorch the world.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -393,37 +353,29 @@
 
 **हैरत विच शांत नाहीं, ज़ाहर बातन मारन ढाईं,**  
 **हिन्दी शब्दार्थ:** हैरत (विस्मय) विच (में/भीतर) शांत (शांत/शीतल) नाहीं (नहीं) , ज़ाहर (प्रकट/प्रत्यक्ष) बातन (आंतरिक गूढ़ रहस्यों को) मारन (शिकार करने/मारने) ढाईं (चीत्कार/विलाप) ,  
-**English Gloss:** hairat (wonderment) vich (within/in) shaant (tranquil/serene) naaheen (not) , zaahar (manifest) baatan (hidden truths) maaran (to strike/slay) dhaaen (wailing/loud weeping) ,
+**English Gloss:** hairat (wonderment) vich (within/in) shaant (tranquil/serene) naaheen (not), zaahar (manifest) baatan (hidden truths) maaran (to strike/slay) dhaaen (wailing/loud weeping),
 
 **झात घत्तन नूं लावन वाहीं, सीने सूल प्रेम दे धावे।**  
-**हिन्दी शब्दार्थ:** झात (कृपा-दृष्टि, प्रेममयी झलक, झांकना) घत्तन (मचाने) नूं (को) लावन (बिछाते हैं) वाहीं (दिशाओं में/हवाओं में) , सीने (हृदय में) सूल (शूल/कांटा) प्रेम (इश्क) दे (के/पास) धावे (दौड़ा जाता है) ।  
-**English Gloss:** jhaat (benevolent glance, loving gaze/look) ghattan (to raise) noon (unto) laavan (cast/spread) vaaheen (in winds/directions) , seene (in bosom) sool (thorn) prem (of divine love) de (of/unto) dhaave (runs) .
+**हिन्दी शब्दार्थ:** झात (कृपा-दृष्टि, प्रेममयी झलक, झांकना) घत्तन (मचाने) नूं (को) लावन (बिछाते हैं) वाहीं (दिशाओं में/हवाओं में) , सीने (हृदय में) सूल (शूल/कांटा) प्रेम (अनुराग/ईश्वर-प्रेम) दे (देना/संबंध) धावे (दौड़ा जाता है) ।  
+**English Gloss:** jhaat (benevolent glance, loving gaze/look) ghattan (to raise) noon (unto) laavan (cast/spread) vaaheen (in winds/directions), seene (in bosom) sool (thorn) prem (of divine love) de (of/unto) dhaave (runs).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'हे' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+विस्मय में मन शांत नहीं रहता; भीतर की छिपी बातें मारकर चीत्कार कराती हैं,  
+उसकी झलक ने चारों ओर हलचल मचा दी; प्रेम के काँटे हृदय में दौड़ने लगते हैं।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'हे', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*In this bewilderment the mind finds no peace; hidden truths strike and force out a cry,*  
+*A glimpse of the Beloved stirs every direction; thorns of love run through the heart.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -447,38 +399,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ख़ूबी हुन उह ना रहिया, जब की सांग कलेजे सहिया,**  
-**हिन्दी शब्दार्थ:** ख़ूबी (सौंदर्य/गुण) हुन (अब) उह (उसे) ना (नहीं) रहिया (रहा/ठहरा) , जब (जब/जिस काल) की (क्या) सांग (स्वांग/लीला-वेश) कलेजे (हृदय में) सहिया (सहा/झेला) ,  
-**English Gloss:** khoobee (excellence/beauty) hun (now) uh (him) naa (not/nor) rahiyaa (remained/abode) , jab (when) kee (what) saang (role/guise) kaleje (in heart) sahiyaa (endured/borne) ,
+**हिन्दी शब्दार्थ:** ख़ूबी (सौंदर्य/गुण) हुन (अब) उह (उसे) ना (नहीं) रहिया (रहा/ठहरा) , जब (जिस समय) की (संबंधसूचक/किया) सांग (स्वांग/लीला-वेश) कलेजे (हृदय में) सहिया (सहा/झेला) ,  
+**English Gloss:** khoobee (excellence/beauty) hun (now) uh (him) naa (not/nor) rahiyaa (remained/abode), jab (when) kee (what) saang (role/guise) kaleje (in heart) sahiyaa (endured/borne),
 
 **आईं नाल पुकारां कहियां, तुध बिन कौन जो आण बुझावे।**  
-**हिन्दी शब्दार्थ:** आईं (आईं/पहुंचीं) नाल (साथ) पुकारां (पुकारूँ) कहियां (कही गईं) , तुध (तुझे/तेरा) बिन (बिना) कौन (कौन व्यक्ति/किसे) जो (जिससे) आण (लाकर) बुझावे (बुझाए/शांत करे) ।  
-**English Gloss:** aaeen (arrived) naal (with) pukaaraan (let me cry out) kahiyaan (were spoken) , tudh (thee/thy) bin (without) kaun (who) jo (that) aan (coming) bujhaave (quenches) .
+**हिन्दी शब्दार्थ:** आईं (आईं/पहुंचीं) नाल (साथ) पुकारां (पुकारूँ) कहियां (कही गईं) , तुध (तुझे/तेरा) बिन (बिना) कौन (कौन व्यक्ति) जो (संबंधवाचक सर्वनाम) आण (लाकर) बुझावे (बुझाए/शांत करे) ।  
+**English Gloss:** aaeen (arrived) naal (with) pukaaraan (let me cry out) kahiyaan (were spoken), tudh (thee/thy) bin (without) kaun (who) jo (that) aan (coming) bujhaave (quenches).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ख़े' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+अब उसमें वह सौंदर्य नहीं रहा, जबकि मेरे कलेजे ने प्रेम का यह स्वाँग सहा था,  
+मेरी पुकारें उस तक पहुँच चुकी हैं; तुझ बिन कौन आकर इस आग को बुझाए?  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ख़े', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*His beauty could not remain, though my heart had borne the whole play of love;*  
+*The cries I raised have reached you; who but you can come and quench this fire?*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -502,38 +446,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **दूरों दुक्ख दूर ना होवे, फक्कर फ़राकों बहुता रोवे,**  
-**हिन्दी शब्दार्थ:** दूरों (दूर से) दुक्ख (पीड़ा) दूर (दूर/परे) ना (नहीं) होवे (होता रहे) , फक्कर (फकीर/विरक्त) फ़राकों (विरह-वियोग से) बहुता (अत्यधिक/बहुत) रोवे (रोता है) ,  
-**English Gloss:** dooron (from afar) dukkh (sorrow/grief) door (distant/far) naa (not/nor) hove (occurs) , fakkar (destitute mystic/fakir) faraakon (from separation's agony) bahutaa (abundant/much) rove (weeps) ,
+**हिन्दी शब्दार्थ:** दूरों (दूर से) दुक्ख (पीड़ा) दूर (दूरी पर) ना (नहीं) होवे (होता रहे) , फक्कर (फकीर/विरक्त) फ़राकों (विरह-वियोग से) बहुता (अत्यधिक/बहुत) रोवे (रोता है) ,  
+**English Gloss:** dooron (from afar) dukkh (sorrow/grief) door (distant/far) naa (not/nor) hove (occurs), fakkar (destitute mystic/fakir) faraakon (from separation's agony) bahutaa (abundant/much) rove (weeps),
 
 **तन भट्ठी दिल खिल्लां धनोवे, इशक अक्खां विच मिरचां लावे।**  
-**हिन्दी शब्दार्थ:** तन (शरीर के) भट्ठी (भट्ठी/तंदूर) दिल (हृदय) खिल्लां (खीलें/उपहास) धनोवे (धनी हो जाए) , इशक (दिव्य प्रेम (इश्क)) अक्खां (आंखों) विच (में/भीतर) मिरचां (मिर्च/तीखी वेदना) लावे (लगा लें) ।  
-**English Gloss:** tan (body) bhatthee (furnace/kiln of separation) dil (heart) khillaan (puffed grain/mockery) dhanove (may become wealthy) , ishak (Divine Love) akkhaan (eyes) vich (within/in) mirchaan (chili peppers/sharp sting) laave (may embrace) .
+**हिन्दी शब्दार्थ:** तन (शरीर) भट्ठी (तंदूर/अग्निकुंड) दिल (हृदय) खिल्लां (खीलें/उपहास) धनोवे (धनी हो जाए) , इशक (दिव्य प्रेम (इश्क)) अक्खां (आंखों) विच (में/भीतर) मिरचां (मिर्च/तीखी वेदना) लावे (लगा लें) ।  
+**English Gloss:** tan (body) bhatthee (furnace/kiln of separation) dil (heart) khillaan (puffed grain/mockery) dhanove (may become wealthy), ishak (Divine Love) akkhaan (eyes) vich (within/in) mirchaan (chili peppers/sharp sting) laave (may embrace).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'दाल' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+दूर से भी दुख दूर नहीं होता; फकीर विरह की फराक में बहुत रोता है,  
+शरीर भट्ठी बना है, हृदय भूसा बनकर जलता है; इश्क आँखों में मिर्च लगाता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'दाल', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Even from afar sorrow does not leave; the fakir weeps bitterly in the anguish of separation;*  
+*The body is a furnace and the heart burns like chaff; love rubs pepper into the eyes.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -557,38 +493,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ज़ौक दुनियां ते इतना करना, ख़ौफ़ हशर दे थीं ड्रना,**  
-**हिन्दी शब्दार्थ:** ज़ौक (प्रेम-रस/उमंग) दुनियां (संसार के) ते (ता (तौबा व पश्चाताप)) इतना (इतना परिमाण में) करना (करना है) , ख़ौफ़ (ईश-भय/आदर) हशर (प्रलय-दिवस (हश्र)) दे (के/पास) थीं (से) ड्रना (डरना/भयभीत होना) ,  
-**English Gloss:** zauk (spiritual ecstasy/taste) duniyaan (world's) te (Te (Repentance)) itnaa (this much) karanaa (to do with) , khauf (reverent fear of God) hashar (Day of Reckoning/Resurrection) de (of/unto) theen (from) dranaa (to fear) ,
+**हिन्दी शब्दार्थ:** ज़ौक (प्रेम-रस/उमंग) दुनियां (संसार के) ते (ता (तौबा व पश्चाताप)) इतना (इतना परिमाण में) करना (कर्तव्य/क्रिया) , ख़ौफ़ (ईश-भय/आदर) हशर (प्रलय-दिवस (हश्र)) दे (देना/संबंध) थीं (से) ड्रना (डरना/भयभीत होना) ,  
+**English Gloss:** zauk (spiritual ecstasy/taste) duniyaan (world's) te (Te (Repentance)) itnaa (this much) karanaa (to do with), khauf (reverent fear of God) hashar (Day of Reckoning/Resurrection) de (of/unto) theen (from) dranaa (to fear),
 
 **चलना नबी साहब दे सरना, ओड़क जा हिसाब करावे।**  
-**हिन्दी शब्दार्थ:** चलना (प्रस्थान करना) नबी (पैग़म्बर के) साहब (स्वामी) दे (के/पास) सरना (निभना/पूरा होना) , ओड़क (अंततः) जा (जाकर) हिसाब (कर्मों का लेखा) करावे (कर दे) ।  
-**English Gloss:** chalnaa (to depart/walk) nabee (of Prophet) saahab (Lord) de (of/unto) sarnaa (to suffice/be fulfilled) , odak (ultimately/in the end) ja (going) hisaab (reckoning/account) karaave (renders) .
+**हिन्दी शब्दार्थ:** चलना (प्रस्थान करना) नबी (पैग़म्बर के) साहब (स्वामी) दे (देना/संबंध) सरना (निभना/पूरा होना) , ओड़क (अंततः) जा (जाकर) हिसाब (कर्मों का लेखा) करावे (कर दे) ।  
+**English Gloss:** chalnaa (to depart/walk) nabee (of Prophet) saahab (Lord) de (of/unto) sarnaa (to suffice/be fulfilled), odak (ultimately/in the end) ja (going) hisaab (reckoning/account) karaave (renders).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ाल' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+दुनिया के रस का इतना ही सुख लेना; हश्र के दिन का भय मन में रखना,  
+नबी साहब के कहने पर चलना और अंत में जाकर अपना हिसाब चुकाना।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ज़ाल', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Take only this much pleasure from the world's delights: keep fear of the Day of Reckoning;*  
+*Walk at the Prophet's command, and at last go and render your account.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -612,38 +540,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **रोज़ हशर कोयी रहे ना ख़ाली, लै हिसाब दो जग्ग दा वाली,**  
-**हिन्दी शब्दार्थ:** रोज़ (दिवस) हशर (प्रलय-दिवस (हश्र)) कोयी (कोई) रहे (रहे हैं पर) ना (नहीं) ख़ाली (रिक्त/खाली) , लै (ले) हिसाब (कर्मों का लेखा) दो (दो अलग-अलग क्यों हैं) जग्ग (संसार) दा (द्वारा) वाली (जैसी) ,  
-**English Gloss:** roz (on Day of) hashar (Day of Reckoning/Resurrection) koyee (anyone) rahe (remain) naa (not/nor) khaalee (empty/void) , lai (bringing) hisaab (reckoning/account) do (are two) jagg (world) da (of) vaalee (like) ,
+**हिन्दी शब्दार्थ:** रोज़ (दिवस) हशर (प्रलय-दिवस (हश्र)) कोयी (कोई) रहे (स्थित रहे) ना (नहीं) ख़ाली (रिक्त/खाली) , लै (ले) हिसाब (कर्मों का लेखा) दो (दोनों/देना) जग्ग (संसार) दा (द्वारा) वाली (जैसी) ,  
+**English Gloss:** roz (on Day of) hashar (Day of Reckoning/Resurrection) koyee (anyone) rahe (remain) naa (not/nor) khaalee (empty/void), lai (bringing) hisaab (reckoning/account) do (are two) jagg (world) da (of) vaalee (like),
 
 **ज़ेर ज़बर सभ भुल्लन आली, तिस दिन हज़रत आप छुडावे।**  
-**हिन्दी शब्दार्थ:** ज़ेर (अधीन/नीचे) ज़बर (कठोर/प्रबल) सभ (सब/सम्पूर्ण) भुल्लन (भूल जाना) आली (उच्च/भव्य (आली)) , तिस (वही) दिन (दिवस) हज़रत (पूज्य/हज़रत) आप (अहंकार/अस्तित्व) छुडावे (छुड़ाता है) ।  
-**English Gloss:** zer (subdued/underneath) zabar (forceful/mighty) sabh (all) bhullan (to err/forget) aalee (sublime/exalted) , tis (he alone) din (day) hazrat (Venerable Master/Lord) aap (selfhood/ego) chhudaave (liberates/frees) .
+**हिन्दी शब्दार्थ:** ज़ेर (अधीन/नीचे) ज़बर (कठोर/प्रबल) सभ (सब/सम्पूर्ण) भुल्लन (भूल जाना) आली (उच्च/भव्य (आली)) , तिस (वही) दिन (दिवस) हज़रत (पूज्य/हज़रत) आप (स्वयं) छुडावे (छुड़ाता है) ।  
+**English Gloss:** zer (subdued/underneath) zabar (forceful/mighty) sabh (all) bhullan (to err/forget) aalee (sublime/exalted), tis (he alone) din (day) hazrat (Venerable Master/Lord) aap (selfhood/ego) chhudaave (liberates/frees).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'रे' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+हश्र के दिन कोई खाली नहीं रहेगा; दोनों जहान का हिसाब लिया जाएगा,  
+ऊँच-नीच सब भुला दिए जाएँगे; उस दिन हज़रत स्वयं छुटकारा देंगे।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'रे', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*On the Day of Judgment no one will remain empty; the account of both worlds will be taken,*  
+*All high and low will be forgotten; on that day the Holy One Himself will grant deliverance.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -668,37 +588,29 @@
 
 **ज़ुहद कमायी चंगी करीए, जेकर मरन तों अग्गे मरीए,**  
 **हिन्दी शब्दार्थ:** ज़ुहद (तपस्या और संयम) कमायी (सत्कर्म-कमाई) चंगी (उत्तम/भली) करीए (करें/करना चाहिए) , जेकर (यदि/अगर) मरन (मृत्यु/मरना) तों (पर) अग्गे (आगे) मरीए (मर सकते हैं) ,  
-**English Gloss:** zuhad (disciplined devotion) kamaayee (spiritual earnings) changee (good/wholesome fem.) kareee (one should do) , jekar (if/perchance) maran (death/dying) ton (upon) agge (in front of) mareee (can we die) ,
+**English Gloss:** zuhad (disciplined devotion) kamaayee (spiritual earnings) changee (good/wholesome fem.) kareee (one should do), jekar (if/perchance) maran (death/dying) ton (upon) agge (in front of) mareee (can we die),
 
 **फिर मोए भी उस तों ड्रीए, मत मोयां नूं पकड़ मंगावे।**  
-**हिन्दी शब्दार्थ:** फिर (फिर भी) मोए (संसारी मुर्दे) भी (भी/अपीतु) उस (उस प्रभु ने) तों (पर) ड्रीए (डरना चाहिए) , मत (और मति का रहस्य) मोयां (मरे हुए को ही) नूं (को) पकड़ (पकड़कर) मंगावे (मंगवाता है) ।  
-**English Gloss:** phir (then) moe (the worldly dead) bhee (also/even) us (his) ton (upon) dreee (one should revere/fear) , mat (wisdom) moyaan (those already dead) noon (unto) pakad (grasping) mangaave (summons/calls for) .
+**हिन्दी शब्दार्थ:** फिर (पुनः/इसके बाद) मोए (संसारी मुर्दे) भी (समुच्चय/भी) उस (उस सत्ता/प्रभु) तों (पर) ड्रीए (डरना चाहिए) , मत (निषेध/मति) मोयां (मरे हुए को ही) नूं (को) पकड़ (पकड़कर/थामकर) मंगावे (मंगवाता है) ।  
+**English Gloss:** phir (then) moe (the worldly dead) bhee (also/even) us (his) ton (upon) dreee (one should revere/fear), mat (wisdom) moyaan (those already dead) noon (unto) pakad (grasping) mangaave (summons/calls for).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़े' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+तप और संयम की अच्छी कमाई करो, ताकि मृत्यु से पहले ही मर सको,  
+फिर मरने पर भी उसी से डरो; मत मरे हुओं को पकड़कर बुलवाओ।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ज़े', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Earn well the wealth of discipline and devotion, so that you may die before death comes;*  
+*Even in death keep fear of Him; do not cling to the dead and be summoned.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -722,38 +634,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **साईं बिना जा ना कोई, जित वल वेखां ओही ओही,**  
-**हिन्दी शब्दार्थ:** साईं (स्वामी/ईश्वर) बिना (बिना/रहित) जा (जाकर) ना (नहीं) कोई (कोई भी) , जित (जिस) वल (ओर) वेखां (देखूँ) ओही (वही परमेश्वर) ओही (वही परमेश्वर) ,  
-**English Gloss:** saaeen (Lord) binaa (without) ja (going) naa (not/nor) koyi (anyone) , jit (whichever) vall (toward) vekhaan (let me see) ohee (He alone) ohee (He alone) ,
+**हिन्दी शब्दार्थ:** साईं (स्वामी/ईश्वर) बिना (बिना/रहित) जा (जाकर) ना (नहीं) कोई (अनिश्चित व्यक्ति) , जित (जिस) वल (ओर) वेखां (देखूँ) ओही (वही परमेश्वर) ओही (वही परमेश्वर) ,  
+**English Gloss:** saaeen (Lord) binaa (without) ja (going) naa (not/nor) koyi (anyone), jit (whichever) vall (toward) vekhaan (let me see) ohee (He alone) ohee (He alone),
 
 **होर किते वल मिले ना ढोई, मुरशद मेरा पार लंघावे।**  
-**हिन्दी शब्दार्थ:** होर (और अधिक) किते (कहीं) वल (ओर) मिले (मुझे प्राप्त हो) ना (नहीं) ढोई (सहारा/घेर लिया है) , मुरशद (सद्गुरु/मार्गदर्शक) मेरा (मेरा/अधीन) पार (भवसागर पार) लंघावे (पार कराता है) ।  
-**English Gloss:** hor (further) kite (somewhere) vall (toward) mile (to obtain) naa (not/nor) dhoi (shelter/company) , murashad (spiritual guide/Master) meraa (my/mine) paar (across shore) langhaave (ferries across the sea) .
+**हिन्दी शब्दार्थ:** होर (और अधिक) किते (कहीं) वल (ओर) मिले (मुझे प्राप्त हो) ना (नहीं) ढोई (सहारा/घेर लिया है) , मुरशद (सद्गुरु/मार्गदर्शक) मेरा (स्वयं का) पार (उस पार/पार होना) लंघावे (पार कराता है) ।  
+**English Gloss:** hor (further) kite (somewhere) vall (toward) mile (to obtain) naa (not/nor) dhoi (shelter/company), murashad (spiritual guide/Master) meraa (my/mine) paar (across shore) langhaave (ferries across the sea).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'सीन' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+साईं के बिना कोई जा नहीं सकता; मैं जिधर भी देखूँ, वही-वही दिखाई देता है,  
+कहीं और मुझे सहारा नहीं मिलता; मेरा मुरशद मुझे पार लंघाता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'सीन', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Without the Lord no one can pass; whichever way I look, He alone is there,*  
+*Elsewhere I find no shelter; my guide carries me across.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -777,38 +681,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **शाह इनायत मुरशद मेरा, जिस ने कीता मैं वल फेरा,**  
-**हिन्दी शब्दार्थ:** शाह (बादशाह/गुरु) इनायत (गुरु शाह इनायत की कृपा) मुरशद (सद्गुरु/मार्गदर्शक) मेरा (मेरा/अधीन) , जिस (जिसके विरह में) ने (ने (कारक)) कीता (किया है) मैं (मैंने) वल (ओर) फेरा (चक्कर/आवागमन का फेरा) ,  
-**English Gloss:** shaah (Master King) inaayat (grace of Shah Inayat) murashad (spiritual guide/Master) meraa (my/mine) , jis (for whom) ne (by (agent marker)) keetaa (made) main (I) vall (toward) pheraa (cycle/round of transmigration) ,
+**हिन्दी शब्दार्थ:** शाह (गुरु/स्वामी) इनायत (शाह इनायत/कृपा) मुरशद (सद्गुरु/मार्गदर्शक) मेरा (स्वयं का) , जिस (संबंधवाचक) ने (कर्ता-चिह्न) कीता (किया है) मैं (स्वयं/वक्ता) वल (ओर) फेरा (चक्कर/आवागमन) ,  
+**English Gloss:** shaah (Master King) inaayat (grace of Shah Inayat) murashad (spiritual guide/Master) meraa (my/mine), jis (for whom) ne (by (agent marker)) keetaa (made) main (I) vall (toward) pheraa (cycle/round of transmigration),
 
 **रुक्क ग्या सभ झगड़ा झेड़ा, हुन मैनूं भरमावे तावे।**  
 **हिन्दी शब्दार्थ:** रुक्क (रुकावट/बाधा) ग्या (छूट गया) सभ (सब/सम्पूर्ण) झगड़ा (विवाद) झेड़ा (विवाद/झगड़ा) , हुन (अब) मैनूं (मुझे विरह की) भरमावे (भटकाए) तावे (तपाए/आंच दे) ।  
-**English Gloss:** rukk (hindrance/obstacle) gya (vanished) sabh (all) jhagadaa (dispute) jhedaa (quarrel/strife) , hun (now) mainoon (unto me) bharmaave (causes delusion) taave (tempers with fire) .
+**English Gloss:** rukk (hindrance/obstacle) gya (vanished) sabh (all) jhagadaa (dispute) jhedaa (quarrel/strife), hun (now) mainoon (unto me) bharmaave (causes delusion) taave (tempers with fire).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'शीन' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+शाह इनायत, मेरे मुरशद ने मुझे अपनी ओर फेर लिया,  
+सारे झगड़े-झंझट शांत हो गए; अब वह मेरा भ्रम मिटाकर मुझे तपाता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'शीन', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Shah Inayat, my guide, turned my face toward him;*  
+*All strife and turmoil have ceased; now he dispels my doubt and burns me clean.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -835,45 +731,41 @@
 
 **सबर ना आवे मैनूं खल्ल्ही वसत बाज़ार,**  
 **हिन्दी शब्दार्थ:** सबर (धैर्य/संतोष (सब्र)) ना (नहीं) आवे (आता है) मैनूं (मुझे विरह की) खल्ल्ही (खड़ी हुई) वसत (वस्तु/रहस्य) बाज़ार (संसार का बाज़ार) ,  
-**English Gloss:** sabar (patience/endurance) naa (not/nor) aave (comes) mainoon (unto me) khallhee (standing erect) vasat (treasure/essence) baazaar (worldly bazaar/market) ,
+**English Gloss:** sabar (patience/endurance) naa (not/nor) aave (comes) mainoon (unto me) khallhee (standing erect) vasat (treasure/essence) baazaar (worldly bazaar/market),
 
 **कासद लै के विद्या होया जा वड़्या दरबार,**  
-**हिन्दी शब्दार्थ:** कासद (दूत/संदेशवाहक) लै (ले) के (करके) विद्या (शास्त्र-ज्ञान/विद्या) होया (हुआ) जा (जाकर) वड़्या (प्रवेश किया है/आया है) दरबार (न्यायालय) ,  
-**English Gloss:** kaasad (messenger) lai (bringing) ke (and) vidyaa (learning/scholarly knowledge) hoyaa (occurred) ja (going) vadyaa (has entered) darabaar (court) ,
+**हिन्दी शब्दार्थ:** कासद (दूत/संदेशवाहक) लै (ले) के (संबंधसूचक अव्यय) विद्या (शास्त्र-ज्ञान/विद्या) होया (हुआ) जा (जाकर) वड़्या (प्रवेश किया है/आया है) दरबार (न्यायालय) ,  
+**English Gloss:** kaasad (messenger) lai (bringing) ke (and) vidyaa (learning/scholarly knowledge) hoyaa (occurred) ja (going) vadyaa (has entered) darabaar (court),
 
 **अग्गों मिल्या आइ के उहनूं सोहना शेर सवार,**  
-**हिन्दी शब्दार्थ:** अग्गों (आगे) मिल्या (मिला) आइ (आई) के (करके) उहनूं (उसको) सोहना (सुंदर प्रियतम) शेर (हिंसक शेरों को) सवार (बोझ लिए) ,  
-**English Gloss:** agghon (next) milyaa (united with) aai (arrived/came) ke (and) uhanoon (unto him) sohnaa (beautiful Beloved) sher (lions) savaar (burden mounted) ,
+**हिन्दी शब्दार्थ:** अग्गों (आगे) मिल्या (मिला) आइ (आई) के (संबंधसूचक अव्यय) उहनूं (उसको) सोहना (सुंदर प्रियतम) शेर (हिंसक शेरों को) सवार (बोझ लिए) ,  
+**English Gloss:** agghon (next) milyaa (united with) aai (arrived/came) ke (and) uhanoon (unto him) sohnaa (beautiful Beloved) sher (lions) savaar (burden mounted),
 
 **रसते विच अंगुशतरी आही इह वी दिल बहलावे।**  
 **हिन्दी शब्दार्थ:** रसते (मार्ग के बीच में ही) विच (में/भीतर) अंगुशतरी (अंगूठी) आही (थी) इह (ये) वी (भी) दिल (हृदय) बहलावे (बहलाता है) ।  
-**English Gloss:** rasate (in midway) vich (within/in) angushataree (finger ring) aahee (was) ih (these) vee (even) dil (heart) bahlaave (distracts/amuses) .
+**English Gloss:** rasate (in midway) vich (within/in) angushataree (finger ring) aahee (was) ih (these) vee (even) dil (heart) bahlaave (distracts/amuses).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'सुआद' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+मुझे धैर्य नहीं आता, मैं संसार के बाजार में असहाय खड़ी हूँ,  
+दूत विद्या लेकर विद्वान बना और दरबार में जा पहुँचा,  
+आगे उसे सुंदर शेर-सवार मिला,  
+रास्ते में अंगूठी पड़ी थी, इसने भी उसका मन बहलाया।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'सुआद', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Patience will not come to me; I stand helpless in the world's marketplace,*  
+*The messenger took learning, became a scholar, and entered the royal court,*  
+*Ahead, the beautiful lion-rider came out to meet him,*  
+*A ring lay on the path, and even that diverted his heart.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -900,45 +792,41 @@
 
 **ज़रूरी याद अल्ल्हा दी करे सवाल रसूल,**  
 **हिन्दी शब्दार्थ:** ज़रूरी (कट्टर/अनिवार्य रूप से) याद (स्मरण) अल्ल्हा (अल्लाह/परमेश्वर) दी (की) करे (करता है) सवाल (प्रश्न/याचना) रसूल (पैगंबर/ईश-दूत) ,  
-**English Gloss:** zarooree (strictly/necessarily) yaad (remembrance) allha (God) di (the) kare (makes) savaal (question/supplication) rasool (Prophet/Messenger) ,
+**English Gloss:** zarooree (strictly/necessarily) yaad (remembrance) allha (God) di (the) kare (makes) savaal (question/supplication) rasool (Prophet/Messenger),
 
 **नव्वे हज़ार कलाम सुणायी पई दरगाह कबूल,**  
-**हिन्दी शब्दार्थ:** नव्वे (नब्बे) हज़ार (हज़ार) कलाम (वाणी) सुणायी (सुनाई) पई (आन पड़ी है) दरगाह (ईश्वरीय दरबार) कबूल (स्वीकार/प्रसन्न) ,  
-**English Gloss:** navve (ninety) hazaar (thousand) kalaam (word) sunaaee (narrated/recited) paee (has fallen) dargaah (Divine Sanctuary/Court) kabool (accepted/approved) ,
+**हिन्दी शब्दार्थ:** नव्वे (नब्बे) हज़ार (सहस्र/अनेक) कलाम (वाणी) सुणायी (सुनाई) पई (आन पड़ी है) दरगाह (ईश्वरीय दरबार) कबूल (स्वीकार/प्रसन्न) ,  
+**English Gloss:** navve (ninety) hazaar (thousand) kalaam (word) sunaaee (narrated/recited) paee (has fallen) dargaah (Divine Sanctuary/Court) kabool (accepted/approved),
 
 **इह मजाज़ी ज़ात हकीकी वासल वसल वसूल,**  
-**हिन्दी शब्दार्थ:** इह (ये) मजाज़ी (सांसारिक/लौकिक (मज़ाज़ी)) ज़ात (जाति/कुल) हकीकी (वास्तविक/परम सत्य (हक़ीक़ी)) वासल (मिलन/संयोग (वासल)) वसल (एकाकार/मिलन) वसूल (प्राप्त/वसूली) ,  
-**English Gloss:** ih (these) majaazee (metaphorical/worldly) zaat (caste/lineage) hakeekee (true/Divine Reality) vaasal (union with Beloved (wasl)) vasal (divine union) vasool (collected/attained) ,
+**हिन्दी शब्दार्थ:** इह (ये) मजाज़ी (सांसारिक/लौकिक) ज़ात (जाति/कुल) हकीकी (वास्तविक/परम सत्य (हक़ीक़ी)) वासल (मिलन/संयोग (वासल)) वसल (एकाकार/मिलन) वसूल (प्राप्त/वसूली) ,  
+**English Gloss:** ih (these) majaazee (metaphorical/worldly) zaat (caste/lineage) hakeekee (true/Divine Reality) vaasal (union with Beloved (wasl)) vasal (divine union) vasool (collected/attained),
 
 **फ़ारग़ हो के हज़रत ओथे आवे खाना खावे।**  
-**हिन्दी शब्दार्थ:** फ़ारग़ (मुक्त/निश्चिंत) हो (होकर) के (करके) हज़रत (पूज्य/हज़रत) ओथे (वहाँ) आवे (आता है) खाना (भोजन/खाना) खावे (चबाए जा रहा है) ।  
-**English Gloss:** faarag (free/unburdened) ho (becoming) ke (and) hazrat (Venerable Master/Lord) othe (there) aave (comes) khaanaa (food/to consume) khaave (eats) .
+**हिन्दी शब्दार्थ:** फ़ारग़ (मुक्त/निश्चिंत) हो (होना/अस्तित्व) के (संबंधसूचक अव्यय) हज़रत (पूज्य/हज़रत) ओथे (वहाँ) आवे (आता है) खाना (भोजन/खाना) खावे (चबाए जा रहा है) ।  
+**English Gloss:** faarag (free/unburdened) ho (becoming) ke (and) hazrat (Venerable Master/Lord) othe (there) aave (comes) khaanaa (food/to consume) khaave (eats).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ुआद' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+रसूल अल्लाह की याद अनिवार्य है, वह इसका प्रश्न करते हैं,  
+नब्बे हज़ार कलाम सुनाए गए और ईश्वरीय दरबार में स्वीकार हुए,  
+यह लौकिक जाति सत्य से मिलकर सत्य को प्राप्त करती है,  
+निश्चिंत होकर हज़रत वहाँ आते हैं और भोजन ग्रहण करते हैं।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ज़ुआद', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*The Messenger asks whether the remembrance of Allah is essential,*  
+*Ninety thousand utterances were conveyed and accepted at the Divine court,*  
+*This mortal existence meets the Real and attains true union,*  
+*Free from care, the Holy One comes there and partakes of the food.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -964,46 +852,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **तलब दीदार दी आही कीता करम सत्तार,**  
-**हिन्दी शब्दार्थ:** तलब (प्यास/तड़प) दीदार (साक्षात्कार) दी (की) आही (थी) कीता (किया है) करम (कर्मकांड) सत्तार (अल्लाह का नाम: अवगुणों और पापों को ढांकने वाला (अल-सत्तार)) ,  
-**English Gloss:** talab (yearning thirst/desire) deedaar (divine vision) di (the) aahee (was) keetaa (made) karam (rituals) sattaar (Al-Sattar, the Veiler of Faults and Sins) ,
+**हिन्दी शब्दार्थ:** तलब (प्यास/तड़प) दीदार (साक्षात्कार/दर्शन) दी (की) आही (थी) कीता (किया है) करम (कर्मकांड) सत्तार (अल्लाह का नाम: अवगुणों और पापों को ढांकने वाला (अल-सत्तार)) ,  
+**English Gloss:** talab (yearning thirst/desire) deedaar (divine vision) di (the) aahee (was) keetaa (made) karam (rituals) sattaar (Al-Sattar, the Veiler of Faults and Sins),
 
 **जलवा फेर इलाही दित्ता हज़रत नूं गफ़्फ़ार,**  
-**हिन्दी शब्दार्थ:** जलवा (दिव्य तेज/प्रकाश) फेर (फिर) इलाही (ईश्वरीय/दिव्य (इलाही)) दित्ता (दिया है) हज़रत (पूज्य/हज़रत) नूं (को) गफ़्फ़ार (क्षमाशील परमात्मा (गफ़्फ़ार)) ,  
-**English Gloss:** jalvaa (divine splendor/radiance) pher (again) ilaahee (Divine/Celestial) ditta (given) hazrat (Venerable Master/Lord) noon (unto) gaffaar (The All-Forgiving (Ghaffar)) ,
+**हिन्दी शब्दार्थ:** जलवा (दिव्य तेज/प्रकाश) फेर (फिर) इलाही (ईश्वरीय/दिव्य) दित्ता (दिया है) हज़रत (पूज्य/हज़रत) नूं (को) गफ़्फ़ार (क्षमाशील परमात्मा (गफ़्फ़ार)) ,  
+**English Gloss:** jalvaa (divine splendor/radiance) pher (again) ilaahee (Divine/Celestial) ditta (given) hazrat (Venerable Master/Lord) noon (unto) gaffaar (The All-Forgiving (Ghaffar)),
 
 **हत्थ नूरानी ग़ैबों आवे मुन्दरी दा चमकार,**  
 **हिन्दी शब्दार्थ:** हत्थ (हाथ) नूरानी (दिव्य प्रकाशमय) ग़ैबों (अदृश्य से) आवे (आता है) मुन्दरी (कान की मुद्रा/कुंडल) दा (द्वारा) चमकार (चमक/द्युति) ,  
-**English Gloss:** hatth (hands) nooraanee (radiant with divine light) ghaibon (from the unseen) aave (comes) mundree (yogic ear-ring) da (of) chamkaar (flash of light/radiance) ,
+**English Gloss:** hatth (hands) nooraanee (radiant with divine light) ghaibon (from the unseen) aave (comes) mundree (yogic ear-ring) da (of) chamkaar (flash of light/radiance),
 
 **बुल्ल्हा खलक मुहंमदी कीतो तां इह की कहावे।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) खलक (सृष्टि/संसार के लोग) मुहंमदी (हज़रत मुहम्मद की) कीतो (किया) तां (तो) इह (ये) की (क्या) कहावे (कहलाता है) ।  
-**English Gloss:** bullhaa (O Bulleh!) khalak (creation/mankind) muhanmadee (of Muhammad) keeto (did) taan (then) ih (these) kee (what) kahaave (calls himself) .
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) खलक (सृष्टि/संसार के लोग) मुहंमदी (हज़रत मुहम्मद की) कीतो (किया) तां (तो) इह (ये) की (संबंधसूचक/किया) कहावे (कहलाता है) ।  
+**English Gloss:** bullhaa (O Bulleh!) khalak (creation/mankind) muhanmadee (of Muhammad) keeto (did) taan (then) ih (these) kee (what) kahaave (calls himself).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'तोए' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+दीदार की तलब थी, सत्तार के करम ने उसे पूरा किया,  
+फिर हज़रत को ग़फ़्फ़ार की ईश्वरीय झलक प्रदान हुई,  
+नूरानी हाथ अदृश्य से आते हैं, कान की मुद्रा में चमक है,  
+बुल्ले शाह, जब सृष्टि मुहम्मदी बनी, तब इसे यही कहा गया।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'तोए', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*The longing for your vision was fulfilled by the grace of al-Sattar,*  
+*Then the Divine Splendor was given to the Holy One, the All-Forgiving,*  
+*A hand of light comes from the unseen with the radiance of an earring,*  
+*Bulleh, when creation became Muhammadan, this is what it was called.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1029,46 +913,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ज़ाहर मालूम ना कीता होया दीदार बलावे,**  
-**हिन्दी शब्दार्थ:** ज़ाहर (प्रकट/प्रत्यक्ष) मालूम (ज्ञात/विदित) ना (नहीं) कीता (किया है) होया (हुआ) दीदार (साक्षात्कार) बलावे (बुलाता है) ,  
-**English Gloss:** zaahar (manifest) maaloom (known/understood) naa (not/nor) keetaa (made) hoyaa (occurred) deedaar (divine vision) balaave (calls/summons) ,
+**हिन्दी शब्दार्थ:** ज़ाहर (प्रकट/प्रत्यक्ष) मालूम (ज्ञात/विदित) ना (नहीं) कीता (किया है) होया (हुआ) दीदार (साक्षात्कार/दर्शन) बलावे (बुलाता है) ,  
+**English Gloss:** zaahar (manifest) maaloom (known/understood) naa (not/nor) keetaa (made) hoyaa (occurred) deedaar (divine vision) balaave (calls/summons),
 
 **रल के सईआं खाना खाधा ज़रा अंत ना आवे,**  
-**हिन्दी शब्दार्थ:** रल (मिलकर) के (करके) सईआं (सहेलियाँ) खाना (भोजन/खाना) खाधा (खाया/भोग किया) ज़रा (क्षण भर भी) अंत (रहस्य) ना (नहीं) आवे (आता है) ,  
-**English Gloss:** ral (together) ke (and) saiyaan (friends) khaanaa (food/to consume) khaadhaa (ate/consumed) zara (a moment) ant (inner core) naa (not/nor) aave (comes) ,
+**हिन्दी शब्दार्थ:** रल (मिलकर) के (संबंधसूचक अव्यय) सईआं (सहेलियाँ) खाना (भोजन/खाना) खाधा (खाया/भोग किया) ज़रा (क्षण भर भी) अंत (रहस्य) ना (नहीं) आवे (आता है) ,  
+**English Gloss:** ral (together) ke (and) saiyaan (friends) khaanaa (food/to consume) khaadhaa (ate/consumed) zara (a moment) ant (inner core) naa (not/nor) aave (comes),
 
 **उह अंगूठी आप पछाती आपनी आप जतावे,**  
-**हिन्दी शब्दार्थ:** उह (उसे) अंगूठी (मुद्रिका/अंगूठी) आप (अहंकार/अस्तित्व) पछाती (पहचानी) आपनी (अपनी स्वयं की) आप (अहंकार/अस्तित्व) जतावे (जताता है) ,  
-**English Gloss:** uh (him) angoothee (finger ring) aap (selfhood/ego) pachhaatee (recognized) aapni (of my own self) aap (selfhood/ego) jataave (manifests/makes known) ,
+**हिन्दी शब्दार्थ:** उह (उसे) अंगूठी (मुद्रिका/अंगूठी) आप (स्वयं) पछाती (पहचानी) आपनी (अपनी स्वयं की) आप (स्वयं) जतावे (जताता है) ,  
+**English Gloss:** uh (him) angoothee (finger ring) aap (selfhood/ego) pachhaatee (recognized) aapni (of my own self) aap (selfhood/ego) jataave (manifests/makes known),
 
 **बुल्ल्हा हज़रत रुख़सत हो के आपने यार सुहावे।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) हज़रत (पूज्य/हज़रत) रुख़सत (विदाई/प्रस्थान) हो (होकर) के (करके) आपने (अपने) यार (सखा/प्रियतम) सुहावे (शोभा पाता है) ।  
-**English Gloss:** bullhaa (O Bulleh!) hazrat (Venerable Master/Lord) rukhsat (departure/leave) ho (becoming) ke (and) aapane (one's own) yaar (Friend/Beloved) suhaave (befits/adorns) .
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) हज़रत (पूज्य/हज़रत) रुख़सत (विदाई/प्रस्थान) हो (होना/अस्तित्व) के (संबंधसूचक अव्यय) आपने (अपने) यार (प्रियतम/सखा) सुहावे (शोभा पाता है) ।  
+**English Gloss:** bullhaa (O Bulleh!) hazrat (Venerable Master/Lord) rukhsat (departure/leave) ho (becoming) ke (and) aapane (one's own) yaar (Friend/Beloved) suhaave (befits/adorns).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ोए' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+उसने प्रकट रूप से नहीं बताया, फिर भी उसका दीदार बुलाता है,  
+सखियाँ मिलकर भोजन करती रहीं, पर भीतर का भेद ज़रा भी प्रकट न हुआ,  
+वह अंगूठी स्वयं पहचानता है और अपनी पहचान स्वयं जताता है,  
+बुल्ले शाह, विदा होकर हज़रत अपने यार को सुहाते हैं।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ज़ोए', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*He did not disclose it openly, yet His vision still summons us,*  
+*The friends gathered and ate together, but the inner secret did not come to light,*  
+*He Himself recognizes that ring and makes His own self known,*  
+*Bulleh, taking leave, the Master delights His own Beloved.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1094,46 +974,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **अनायत उलफ़त होयी सुनो सहाबों यारों,**  
-**हिन्दी शब्दार्थ:** अनायत (इनायत) उलफ़त (प्रेम/स्नेह) होयी (होने वाला है) सुनो (सुनो/ध्यान दो) सहाबों (सहाबियों से) यारों (मित्रों से) ,  
-**English Gloss:** anaayat (Inayat) ulfat (intense love/affection) hoyi (shall come) suno (listen ye) sahaabon (from holy companions) yaaron (from friends) ,
+**हिन्दी शब्दार्थ:** अनायत (इनायत) उलफ़त (प्रेम/स्नेह) होयी (होने वाला है) सुनो (ध्यान से सुनो) सहाबों (सहाबियों से) यारों (मित्रों से) ,  
+**English Gloss:** anaayat (Inayat) ulfat (intense love/affection) hoyi (shall come) suno (listen ye) sahaabon (from holy companions) yaaron (from friends),
 
 **जेहड़ा जप ना करसी हज़रत झूठा रहे सरकारों,**  
-**हिन्दी शब्दार्थ:** जेहड़ा (जो कोई) जप (स्मरण/जाप) ना (नहीं) करसी (करेगा) हज़रत (पूज्य/हज़रत) झूठा (मिथ्या/झूठा) रहे (रहे हैं पर) सरकारों (दरबार से) ,  
-**English Gloss:** jehadaa (whoever) jap (chanting/meditation) naa (not/nor) karsi (Allah shall decree) hazrat (Venerable Master/Lord) jhoothaa (false/untrue) rahe (remain) sarkaaron (from the Sovereign Court) ,
+**हिन्दी शब्दार्थ:** जेहड़ा (जो कोई) जप (स्मरण/जाप) ना (नहीं) करसी (करेगा) हज़रत (पूज्य/हज़रत) झूठा (असत्य/मिथ्या) रहे (स्थित रहे) सरकारों (दरबार से) ,  
+**English Gloss:** jehadaa (whoever) jap (chanting/meditation) naa (not/nor) karsi (Allah shall decree) hazrat (Venerable Master/Lord) jhoothaa (false/untrue) rahe (remain) sarkaaron (from the Sovereign Court),
 
 **फेर शफ़ाअत असां है करनी साहब दे दरबारों,**  
-**हिन्दी शब्दार्थ:** फेर (फिर) शफ़ाअत (मुक्ति की सिफारिश) असां (हमने/हमें) है (है कि) करनी (कर्म/सदाचार) साहब (स्वामी) दे (के/पास) दरबारों (दरबार से) ,  
-**English Gloss:** pher (again) shafaat (divine intercession) asaan (we/unto us) hai (is) karnee (righteous deeds/actions) saahab (Lord) de (of/unto) darbaaron (from the royal court) ,
+**हिन्दी शब्दार्थ:** फेर (फिर) शफ़ाअत (मुक्ति की सिफारिश) असां (हमने/हमें) है (वर्तमान स्थिति) करनी (कर्म/आचरण) साहब (स्वामी) दे (देना/संबंध) दरबारों (दरबार से) ,  
+**English Gloss:** pher (again) shafaat (divine intercession) asaan (we/unto us) hai (is) karnee (righteous deeds/actions) saahab (Lord) de (of/unto) darbaaron (from the royal court),
 
 **बुल्ल्हा किबर ना कर दुनियां ते इक्का नज़री आवे।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) किबर (अहंकार/घमंड) ना (नहीं) कर (करके) दुनियां (संसार के) ते (ता (तौबा व पश्चाताप)) इक्का (एकमात्र) नज़री (दृष्टि में) आवे (आता है) ।  
-**English Gloss:** bullhaa (O Bulleh!) kibar (arrogance/pride) naa (not/nor) kar (doing) duniyaan (world's) te (Te (Repentance)) ikkaa (only one) nazree (in sight) aave (comes) .
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) किबर (अहंकार/घमंड) ना (नहीं) कर (करके/क्रिया) दुनियां (संसार के) ते (ता (तौबा व पश्चाताप)) इक्का (एकमात्र) नज़री (दृष्टि में) आवे (आता है) ।  
+**English Gloss:** bullhaa (O Bulleh!) kibar (arrogance/pride) naa (not/nor) kar (doing) duniyaan (world's) te (Te (Repentance)) ikkaa (only one) nazree (in sight) aave (comes).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ऐन' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+हे सहाबियो, हे यारो, सुनो—इनायत और उलफ़त का समय आया है,  
+जो हज़रत का जाप नहीं करेगा, वह सरकार में झूठा ठहरेगा,  
+फिर हमें साहब के दरबार में सिफ़ारिश करनी होगी,  
+बुल्ले शाह, घमंड मत कर; सारा संसार एक ही दिखाई देता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ऐन', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Listen, companions and friends: the time of grace and love has come,*  
+*Whoever does not remember the Lord will stand false in His court,*  
+*Then we shall have to seek intercession in the Master's court,*  
+*Bulleh, do not be proud; the whole world appears as One alone.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1160,45 +1036,41 @@
 
 **ग़ुलाम ग़रीब तुसाडा ख़ैर मंगे दरबारों,**  
 **हिन्दी शब्दार्थ:** ग़ुलाम (दास) ग़रीब (दीन/फ़कीर) तुसाडा (आपका) ख़ैर (कुशल/कल्याणकारी) मंगे (मांगे/याचना करे) दरबारों (दरबार से) ,  
-**English Gloss:** ghulaam (servant) ghareeb (poor/humble) tusaada (Your) khair (well/blessed) mange (begs/implores) darbaaron (from the royal court) ,
+**English Gloss:** ghulaam (servant) ghareeb (poor/humble) tusaada (Your) khair (well/blessed) mange (begs/implores) darbaaron (from the royal court),
 
 **रोज़ हशर दे ख़ौफ़ सुणेंदा सद्द होसी सरकारों,**  
-**हिन्दी शब्दार्थ:** रोज़ (दिवस) हशर (प्रलय-दिवस (हश्र)) दे (के/पास) ख़ौफ़ (ईश-भय/आदर) सुणेंदा (सुनता है) सद्द (मृत्यु का बुलावा) होसी (होगा) सरकारों (दरबार से) ,  
-**English Gloss:** roz (on Day of) hashar (Day of Reckoning/Resurrection) de (of/unto) khauf (reverent fear of God) sunendaa (hears/listens) sadd (the final call) hosi (shall be) sarkaaron (from the Sovereign Court) ,
+**हिन्दी शब्दार्थ:** रोज़ (दिवस) हशर (प्रलय-दिवस (हश्र)) दे (देना/संबंध) ख़ौफ़ (ईश-भय/आदर) सुणेंदा (सुनता है) सद्द (मृत्यु का बुलावा) होसी (होगा) सरकारों (दरबार से) ,  
+**English Gloss:** roz (on Day of) hashar (Day of Reckoning/Resurrection) de (of/unto) khauf (reverent fear of God) sunendaa (hears/listens) sadd (the final call) hosi (shall be) sarkaaron (from the Sovereign Court),
 
 **कुल ख़लायक तलख़ी अन्दर सूरज दे चमकारों,**  
-**हिन्दी शब्दार्थ:** कुल (समस्त) ख़लायक (सृष्टि के जीव/लोग) तलख़ी (कड़वाहट/तल्खी) अन्दर (भीतर) सूरज (सूर्य) दे (के/पास) चमकारों (चमकारों से) ,  
-**English Gloss:** kul (all/entire) khalaayak (creation/populace) talkhee (bitterness/rancor) andar (within) sooraj (sun) de (of/unto) chamkaaron (with flashes of light) ,
+**हिन्दी शब्दार्थ:** कुल (समस्त) ख़लायक (सृष्टि के जीव/लोग) तलख़ी (कड़वाहट/तल्खी) अन्दर (भीतर) सूरज (सूर्य/दिनकर) दे (देना/संबंध) चमकारों (चमकारों से) ,  
+**English Gloss:** kul (all/entire) khalaayak (creation/populace) talkhee (bitterness/rancor) andar (within) sooraj (sun) de (of/unto) chamkaaron (with flashes of light),
 
 **बुल्ल्हा असां भी ओथे जाना जित्थे ग्या ना भावे।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) असां (हमने/हमें) भी (भी/अपीतु) ओथे (वहाँ) जाना (जाना/प्रस्थान करना) जित्थे (जहाँ कहीं भी) ग्या (छूट गया) ना (नहीं) भावे (तभी सुहावना लगता है) ।  
-**English Gloss:** bullhaa (O Bulleh!) asaan (we/unto us) bhee (also/even) othe (there) jaanaa (to depart) jitthe (wherever) gya (vanished) naa (not/nor) bhaave (pleases) .
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) असां (हमने/हमें) भी (समुच्चय/भी) ओथे (वहाँ) जाना (प्रस्थान/जाना) जित्थे (जहाँ कहीं भी) ग्या (छूट गया) ना (नहीं) भावे (तभी सुहावना लगता है) ।  
+**English Gloss:** bullhaa (O Bulleh!) asaan (we/unto us) bhee (also/even) othe (there) jaanaa (to depart) jitthe (wherever) gya (vanished) naa (not/nor) bhaave (pleases).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ग़ैन' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+आपका दीन दास आपके दरबार से कुशल माँगता है,  
+हश्र के दिन का भय सुनता है, सरकार से पुकार सुनाई देगी,  
+सारी सृष्टि भीतर से कड़वी है, चाहे सूरज कितनी चमक बिखेरे,  
+बुल्ले शाह, हमें भी वहाँ जाना है जहाँ हम जाना नहीं चाहते।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ग़ैन', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Your humble slave begs for mercy from Your court,*  
+*He hears of the terror of Judgment Day, and the Call will sound from the court,*  
+*All creation is bitter within, despite the radiance of the sun,*  
+*Bulleh, we too must go where we would not wish to go.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1224,46 +1096,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **फ़कीरां फ़िकर जो कीता विच दरगाह इलाही,**  
-**हिन्दी शब्दार्थ:** फ़कीरां (फकीरों/दरवेशों को) फ़िकर (चिंता/फिक्र) जो (जिससे) कीता (किया है) विच (में/भीतर) दरगाह (ईश्वरीय दरबार) इलाही (ईश्वरीय/दिव्य (इलाही)) ,  
-**English Gloss:** fakeeraan (unto ascetic fakirs) fikar (worry/worldly concern) jo (that) keetaa (made) vich (within/in) dargaah (Divine Sanctuary/Court) ilaahee (Divine/Celestial) ,
+**हिन्दी शब्दार्थ:** फ़कीरां (फकीरों/दरवेशों को) फ़िकर (चिंता/फिक्र) जो (संबंधवाचक सर्वनाम) कीता (किया है) विच (में/भीतर) दरगाह (ईश्वरीय दरबार) इलाही (ईश्वरीय/दिव्य) ,  
+**English Gloss:** fakeeraan (unto ascetic fakirs) fikar (worry/worldly concern) jo (that) keetaa (made) vich (within/in) dargaah (Divine Sanctuary/Court) ilaahee (Divine/Celestial),
 
 **शफ़िय मुहंमद जा खलोते जित्थे बेपरवाही,**  
 **हिन्दी शब्दार्थ:** शफ़िय (सिफारिशकर्ता/तारणहार) मुहंमद (मुहम्मद के) जा (जाकर) खलोते (खड़े हुए) जित्थे (जहाँ कहीं भी) बेपरवाही (परमात्मा की बेपरवाही/अनापेक्षिकता) ,  
-**English Gloss:** shafiy (intercessor) muhanmad (of Muhammad) ja (going) khalote (standing) jitthe (wherever) beparvaahee (Divine independence/carefreeness) ,
+**English Gloss:** shafiy (intercessor) muhanmad (of Muhammad) ja (going) khalote (standing) jitthe (wherever) beparvaahee (Divine independence/carefreeness),
 
 **नेड़े नेड़े आ  हबीबा इह मुहब्बत चाही,**  
-**हिन्दी शब्दार्थ:** नेड़े (समीप) नेड़े (समीप) आ (आओ) हबीबा (हे प्रियतम! (हबीब)) इह (ये) मुहब्बत (ईश्वरीय प्रेम का) चाही (चाही/इच्छित) ,  
-**English Gloss:** nede (near) nede (near) aa (come) habeebaa (O Beloved!) ih (these) muhabbat (of love) chaahee (desired/wished) ,
+**हिन्दी शब्दार्थ:** नेड़े (समीप) नेड़े (समीप) आ (आओ/आकर) हबीबा (हे प्रियतम! (हबीब)) इह (ये) मुहब्बत (ईश्वरीय प्रेम का) चाही (चाही/इच्छित) ,  
+**English Gloss:** nede (near) nede (near) aa (come) habeebaa (O Beloved!) ih (these) muhabbat (of love) chaahee (desired/wished),
 
 **खिरका पहन रसूल अल्ल्हा दा सिर ते ताज लगावे।**  
-**हिन्दी शब्दार्थ:** खिरका (सूफी गुदड़ी/लबादा) पहन (पहनकर) रसूल (पैगंबर/ईश-दूत) अल्ल्हा (अल्लाह/परमेश्वर) दा (द्वारा) सिर (शीश) ते (ता (तौबा व पश्चाताप)) ताज (मुकुट/ताज) लगावे (लगाता है) ।  
-**English Gloss:** khirkaa (dervish's patched cloak) pahan (donning) rasool (Prophet/Messenger) allha (God) da (of) sir (head) te (Te (Repentance)) taaj (crown/diadem) lagaave (applies/kindles) .
+**हिन्दी शब्दार्थ:** खिरका (सूफी गुदड़ी/लबादा) पहन (धारण कर) रसूल (पैगंबर/ईश-दूत) अल्ल्हा (अल्लाह/परमेश्वर) दा (द्वारा) सिर (मस्तक) ते (ता (तौबा व पश्चाताप)) ताज (मुकुट/ताज) लगावे (लगाता है) ।  
+**English Gloss:** khirkaa (dervish's patched cloak) pahan (donning) rasool (Prophet/Messenger) allha (God) da (of) sir (head) te (Te (Repentance)) taaj (crown/diadem) lagaave (applies/kindles).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'फ़े' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+जिन फकीरों ने ईश्वरीय दरबार में फिक्र अपनाई,  
+शफ़ी मुहम्मद वहाँ खड़े होते हैं जहाँ बेपरवाही का आलम है,  
+हे हबीबा, निकट आओ; यही मुहब्बत मैंने चाही थी,  
+रसूल अल्लाह का खिरका पहनकर सिर पर ताज लगाते हैं।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'फ़े', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*The fakirs who made God their concern in the Divine court,*  
+*With Muhammad as intercessor, stand where divine carefreeness reigns,*  
+*Come near, O Beloved; this is the love I desired,*  
+*Wearing the Messenger's patched cloak, he places the crown on his head.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1289,46 +1157,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **कलम ना मिटे रब्बानी जो असां पर आई,**  
-**हिन्दी शब्दार्थ:** कलम (लेख को) ना (नहीं) मिटे (मिट जाए) रब्बानी (ईश्वरीय/रब्बानी) जो (जिससे) असां (हमने/हमें) पर (किन्तु/परन्तु) आई (आई है) ,  
-**English Gloss:** kalam (the pen's decree) naa (not/nor) mite (gets erased) rabbaanee (divine/of the Lord) jo (that) asaan (we/unto us) par (but/upon) aaee (has come) ,
+**हिन्दी शब्दार्थ:** कलम (लेख को) ना (नहीं) मिटे (मिट जाए) रब्बानी (ईश्वरीय/रब्बानी) जो (संबंधवाचक सर्वनाम) असां (हमने/हमें) पर (ऊपर/किंतु) आई (आ पहुँची) ,  
+**English Gloss:** kalam (the pen's decree) naa (not/nor) mite (gets erased) rabbaanee (divine/of the Lord) jo (that) asaan (we/unto us) par (but/upon) aaee (has come),
 
 **जो कुझ भाग असाडे आहे उह तां मुड़दे नाहीं,**  
-**हिन्दी शब्दार्थ:** जो (जिससे) कुझ (कुछ) भाग (किस्मत) असाडे (हमारे अंतर्मन में) आहे (थे) उह (उसे) तां (तो) मुड़दे (मुड़ते हैं/लौटते हैं) नाहीं (नहीं) ,  
-**English Gloss:** jo (that) kujh (something) bhaag (fortune/destiny) asaade (within us) aahe (were) uh (him) taan (then) mud-de (they turn back) naaheen (not) ,
+**हिन्दी शब्दार्थ:** जो (संबंधवाचक सर्वनाम) कुझ (कुछ) भाग (किस्मत) असाडे (हमारे अंतर्मन में) आहे (थे) उह (उसे) तां (तो) मुड़दे (मुड़ते हैं/लौटते हैं) नाहीं (नहीं) ,  
+**English Gloss:** jo (that) kujh (something) bhaag (fortune/destiny) asaade (within us) aahe (were) uh (him) taan (then) mud-de (they turn back) naaheen (not),
 
 **बाझ नसीबों दाअवे केडे बन्न्हे कुल ख़ुदाई,**  
 **हिन्दी शब्दार्थ:** बाझ (बिना) नसीबों (भाग्य से) दाअवे (दावे/घमंड) केडे (कितने बड़े) बन्न्हे (बांधे) कुल (समस्त) ख़ुदाई (संसार) ,  
-**English Gloss:** baajh (without) naseebon (by destiny/providence) daave (pretensions/claims) kede (how vast) bannhe (bound/fastened) kul (all/entire) khudaaee (creation) ,
+**English Gloss:** baajh (without) naseebon (by destiny/providence) daave (pretensions/claims) kede (how vast) bannhe (bound/fastened) kul (all/entire) khudaaee (creation),
 
 **बुल्ल्हा लोह महफूज़ ते लिख्या ओथे कौन मिटावे।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) लोह (तवा/लोहे का पत्र) महफूज़ (सुरक्षित/संरक्षित) ते (ता (तौबा व पश्चाताप)) लिख्या (लिखा हुआ/प्रारब्ध) ओथे (वहाँ) कौन (कौन व्यक्ति/किसे) मिटावे (मिटाता है) ।  
-**English Gloss:** bullhaa (O Bulleh!) loh (hot iron griddle) mahfooz (guarded/secure) te (Te (Repentance)) likhyaa (written destiny) othe (there) kaun (who) mitaave (effaces/erases) .
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) लोह (तवा/लोहे का पत्र) महफूज़ (सुरक्षित/संरक्षित) ते (ता (तौबा व पश्चाताप)) लिख्या (लिखा हुआ/प्रारब्ध) ओथे (वहाँ) कौन (कौन व्यक्ति) मिटावे (मिटाता है) ।  
+**English Gloss:** bullhaa (O Bulleh!) loh (hot iron griddle) mahfooz (guarded/secure) te (Te (Repentance)) likhyaa (written destiny) othe (there) kaun (who) mitaave (effaces/erases).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'कुआफ़' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+जो ईश्वरीय लेख हम पर आ पड़ा है, वह मिटाया नहीं जा सकता,  
+हमारे भाग्य में जो कुछ है, वह लौटकर नहीं आता,  
+बिना नसीब के दावे क्या; सारी खुदाई किसने बाँधी है?  
+बुल्ले शाह, लोहे के महफूज़ पट पर जो लिखा है, उसे कौन मिटा सकता है?  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'कुआफ़', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*The divine decree that has befallen us cannot be erased,*  
+*Whatever our destiny holds does not turn back,*  
+*What claims can the luckless make? Who has bound all creation?*  
+*Bulleh, it is written on the Preserved Tablet; who can erase it?*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1354,46 +1218,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **कलाम नबी दी सच्ची सिर नबियां दे साईं,**  
-**हिन्दी शब्दार्थ:** कलाम (वाणी) नबी (पैग़म्बर के) दी (की) सच्ची (सच्ची बात) सिर (शीश) नबियां (पैगंबरों ने) दे (के/पास) साईं (स्वामी/ईश्वर) ,  
-**English Gloss:** kalaam (word) nabee (of Prophet) di (the) sachchee (in one dot the matter ends) sir (head) nabiyaan (prophets) de (of/unto) saaeen (Lord) ,
+**हिन्दी शब्दार्थ:** कलाम (वाणी) नबी (पैग़म्बर के) दी (की) सच्ची (सच्ची बात) सिर (मस्तक) नबियां (पैगंबरों ने) दे (देना/संबंध) साईं (स्वामी/ईश्वर) ,  
+**English Gloss:** kalaam (word) nabee (of Prophet) di (the) sachchee (in one dot the matter ends) sir (head) nabiyaan (prophets) de (of/unto) saaeen (Lord),
 
 **सूरत पाक नबी दी जेहा चन्द सूरज भी नाहीं,**  
-**हिन्दी शब्दार्थ:** सूरत (बाहरी आकार/रूप) पाक (पवित्र/निर्मल) नबी (पैग़म्बर के) दी (की) जेहा (जो) चन्द (चंद्रमा) सूरज (सूर्य) भी (भी/अपीतु) नाहीं (नहीं) ,  
-**English Gloss:** soorat (outer form/shape) paak (pure/holy) nabee (of Prophet) di (the) jehaa (who) chand (moon) sooraj (sun) bhee (also/even) naaheen (not) ,
+**हिन्दी शब्दार्थ:** सूरत (बाहरी आकार/रूप) पाक (पवित्र/निर्मल) नबी (पैग़म्बर के) दी (की) जेहा (जो) चन्द (चंद्रमा) सूरज (सूर्य/दिनकर) भी (समुच्चय/भी) नाहीं (नहीं) ,  
+**English Gloss:** soorat (outer form/shape) paak (pure/holy) nabee (of Prophet) di (the) jehaa (who) chand (moon) sooraj (sun) bhee (also/even) naaheen (not),
 
 **हीरे मोती लाल जवेहर पहुंचे ओथे नाहीं,**  
-**हिन्दी शब्दार्थ:** हीरे (हीरे/बहुमूल्य रत्न) मोती (सच्चे मोती) लाल (प्रियतम (रत्न)) जवेहर (रत्न/जवाहरात) पहुंचे (पहुंचे/आ पहुंचे) ओथे (वहाँ) नाहीं (नहीं) ,  
-**English Gloss:** heere (diamonds) motee (pearls of wisdom) laal (ruby/beloved) javehar (precious jewels) pahunche (arrived) othe (there) naaheen (not) ,
+**हिन्दी शब्दार्थ:** हीरे (हीरे/बहुमूल्य रत्न) मोती (सच्चे मोती) लाल (प्रिय/रक्त-रंजित) जवेहर (रत्न/जवाहरात) पहुंचे (पहुंचे/आ पहुंचे) ओथे (वहाँ) नाहीं (नहीं) ,  
+**English Gloss:** heere (diamonds) motee (pearls of wisdom) laal (ruby/beloved) javehar (precious jewels) pahunche (arrived) othe (there) naaheen (not),
 
 **मजलस ओस नबी दी बह के भुल्ला कौन कहावे।**  
-**हिन्दी शब्दार्थ:** मजलस (सभा/संगत (मजलिस)) ओस (उस प्रियतम) नबी (पैग़म्बर के) दी (की) बह (बैठ) के (करके) भुल्ला (भूल गया है) कौन (कौन व्यक्ति/किसे) कहावे (कहलाता है) ।  
-**English Gloss:** majlas (assembly/gathering) os (unto Him) nabee (of Prophet) di (the) bah (heart) ke (and) bhulla (has forgotten) kaun (who) kahaave (calls himself) .
+**हिन्दी शब्दार्थ:** मजलस (सभा/संगत (मजलिस)) ओस (उस प्रियतम) नबी (पैग़म्बर के) दी (की) बह (बैठ) के (संबंधसूचक अव्यय) भुल्ला (भूल गया है) कौन (कौन व्यक्ति) कहावे (कहलाता है) ।  
+**English Gloss:** majlas (assembly/gathering) os (unto Him) nabee (of Prophet) di (the) bah (heart) ke (and) bhulla (has forgotten) kaun (who) kahaave (calls himself).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'काफ़' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+नबी की वाणी सत्य है; हे साईं, वह नबियों के सिर का ताज है,  
+नबी की पवित्र सूरत ऐसी है कि चंद्रमा और सूरज भी उसके समान नहीं,  
+हीरे, मोती, लाल और जवाहرات वहाँ की शोभा को नहीं पहुँचते,  
+नबी की उस महफ़िल में बैठकर कौन भुला हुआ कहला सकता है?  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'काफ़', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*The Prophet's word is true; O Master, it is the crown of the prophets,*  
+*The Prophet's pure beauty is such that neither moon nor sun equals it,*  
+*Diamonds, pearls, rubies, and jewels cannot reach that worth,*  
+*Who, sitting in that assembly of the Prophet, can be called forgetful?*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1418,37 +1278,29 @@
 
 **ला इल्ल्हा दा ज़िकर बतायो, इलइला इसबात कराओ,**  
 **हिन्दी शब्दार्थ:** ला (लगाकर) इल्ल्हा (सिवाय ईश्वर के (इल्लल्लाह)) दा (द्वारा) ज़िकर (ईश-स्मरण (ज़िक्र)) बतायो (बताया) , इलइला (ला इलाहा इल्लल्लाह / कोई ईश्वर नहीं सिवाय अल्लाह के) इसबात (सत्य-स्वीकृति/प्रमाण) कराओ (करवाओ) ,  
-**English Gloss:** laa (applying/placing) illhaa (except God (illallah)) da (of) zikar (Divine Remembrance (dhikr)) bataayo (declared/disclosed) , ilailaa (There is no god but Allah) isbaat (affirmation of Truth (isbat)) karaao (cause to do) ,
+**English Gloss:** laa (applying/placing) illhaa (except God (illallah)) da (of) zikar (Divine Remembrance (dhikr)) bataayo (declared/disclosed), ilailaa (There is no god but Allah) isbaat (affirmation of Truth (isbat)) karaao (cause to do),
 
 **मुहंमद रसूल-अल्ल्हा मेल करायो, बुल्ल्हा इह तोहफा आदम नूं आवे।**  
-**हिन्दी शब्दार्थ:** मुहंमद (मुहम्मद के) रसूल (पैगंबर/ईश-दूत) - अल्ल्हा (अल्लाह/परमेश्वर) मेल (मिलन/संयोग) करायो (कैद कराया) , बुल्ल्हा (हे बुल्ले शाह!) इह (ये) तोहफा (उपहार/भेंट) आदम (आदम/मनुष्य) नूं (को) आवे (आता है) ।  
-**English Gloss:** muhanmad (of Muhammad) rasool (Prophet/Messenger) - allha (God) mel (union/conjunction) karaayo (imprisoned) , bullhaa (O Bulleh!) ih (these) tohfaa (gift/divine offering) aadam (Adam/humanity) noon (unto) aave (comes) .
+**हिन्दी शब्दार्थ:** मुहंमद (मुहम्मद के) रसूल (पैगंबर/ईश-दूत) - अल्ल्हा (अल्लाह/परमेश्वर) मेल (मिलन/संयोग) करायो (कैद कराया) , बुल्ल्हा (हे बुल्ले शाह!) इह (ये) तोहफा (उपहार/भेंट) आदम (प्रथम मानव) नूं (को) आवे (आता है) ।  
+**English Gloss:** muhanmad (of Muhammad) rasool (Prophet/Messenger) - allha (God) mel (union/conjunction) karaayo (imprisoned), bullhaa (O Bulleh!) ih (these) tohfaa (gift/divine offering) aadam (Adam/humanity) noon (unto) aave (comes).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'लाम' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+ला इलाहा का ज़िक्र बताया और इल्लल्लाह को सत्य सिद्ध कराया,  
+मुहम्मद को रसूल-अल्लाह से मिलाया; बुल्ले शाह, यही तोहफ़ा आदम तक पहुँचा।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'लाम', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*He taught the remembrance of 'La ilaha' and established 'illa Allah' as truth,*  
+*He united Muhammad with the Messenger of Allah; Bulleh, this gift reaches Adam.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1473,37 +1325,29 @@
 
 **मुहंमदी जिसम बणायो, दाख़ल विच बहशत कराओ,**  
 **हिन्दी शब्दार्थ:** मुहंमदी (हज़रत मुहम्मद की) जिसम (शरीर/देह) बणायो (बनाया) , दाख़ल (प्रवेश) विच (में/भीतर) बहशत (स्वर्ग/जन्नत (बहिश्त)) कराओ (करवाओ) ,  
-**English Gloss:** muhanmadee (of Muhammad) jisam (mortal body/flesh) banaayo (fashioned/created) , daakhal (entered/admitted) vich (within/in) bahashat (paradise/heaven) karaao (cause to do) ,
+**English Gloss:** muhanmadee (of Muhammad) jisam (mortal body/flesh) banaayo (fashioned/created), daakhal (entered/admitted) vich (within/in) bahashat (paradise/heaven) karaao (cause to do),
 
 **आपे मगर शैतान पुचायो, फेर ओथों निकल आदम आवे।**  
-**हिन्दी शब्दार्थ:** आपे (स्वयं ही) मगर (तभी) शैतान (इबलीस/शैतान) पुचायो (पहुंचाया) , फेर (फिर) ओथों (वहाँ से) निकल (निकलकर) आदम (आदम/मनुष्य) आवे (आता है) ।  
-**English Gloss:** aape (Thyself) magar (only then) shaitaan (Satan/evil tempter) puchaayo (conveyed/delivered) , pher (again) othon (from thence) nikal (departing/issuing forth) aadam (Adam/humanity) aave (comes) .
+**हिन्दी शब्दार्थ:** आपे (स्वयं ही) मगर (तभी) शैतान (इबलीस/शैतान) पुचायो (पहुंचाया) , फेर (फिर) ओथों (वहाँ से) निकल (निकलकर) आदम (प्रथम मानव) आवे (आता है) ।  
+**English Gloss:** aape (Thyself) magar (only then) shaitaan (Satan/evil tempter) puchaayo (conveyed/delivered), pher (again) othon (from thence) nikal (departing/issuing forth) aadam (Adam/humanity) aave (comes).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'मीम' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+मुहम्मदी शरीर रचा और उसे जन्नत में प्रवेश कराया,  
+पर शैतान भी वहीं तक पहुँचाया गया, फिर वहाँ से निकलकर आदम आया।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'मीम', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*He fashioned the Muhammadan body and granted it entry into Paradise,*  
+*But Satan too was brought there, and from there Adam came forth.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1527,38 +1371,30 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **निमाना हो मुजरम आया, कढ्ढ बहशतों ज़मीं रुलायआ,**  
-**हिन्दी शब्दार्थ:** निमाना (दीन/विनम्र) हो (होकर) मुजरम (अपराधी/मुजरिम) आया (आ गया है) , कढ्ढ (निकालते हैं) बहशतों (स्वर्ग से) ज़मीं (ज़मीन पर) रुलायआ (भटका दिया) ,  
-**English Gloss:** nimaanaa (humble/lowly) ho (becoming) mujram (guilty one/culprit) aaya (has gripped) , kaddh (pull out) bahashton (from paradise) zameen (ground) rulaayaa (made to wander in dust) ,
+**हिन्दी शब्दार्थ:** निमाना (दीन/विनम्र) हो (होना/अस्तित्व) मुजरम (अपराधी/मुजरिम) आया (प्रकट हुआ/पहुँचा) , कढ्ढ (निकालते हैं) बहशतों (स्वर्ग से) ज़मीं (ज़मीन पर) रुलायआ (भटका दिया) ,  
+**English Gloss:** nimaanaa (humble/lowly) ho (becoming) mujram (guilty one/culprit) aaya (has gripped), kaddh (pull out) bahashton (from paradise) zameen (ground) rulaayaa (made to wander in dust),
 
 **आदम हव्वा जुदा करायआ, बुल्ल्हा आप विछोड़ा पावे।**  
-**हिन्दी शब्दार्थ:** आदम (आदम/मनुष्य) हव्वा (माता हव्वा (ईव)) जुदा (अलग/पृथक) करायआ (करवाया) , बुल्ल्हा (हे बुल्ले शाह!) आप (अहंकार/अस्तित्व) विछोड़ा (वियोग/अलगाव) पावे (पाए) ।  
-**English Gloss:** aadam (Adam/humanity) havvaa (Eve/mother of mortals) judaa (separated/apart) karaayaa (caused to be done) , bullhaa (O Bulleh!) aap (selfhood/ego) vichhodaa (separation) paave (attains) .
+**हिन्दी शब्दार्थ:** आदम (प्रथम मानव) हव्वा (माता हव्वा (ईव)) जुदा (अलग/पृथक) करायआ (करवाया) , बुल्ल्हा (हे बुल्ले शाह!) आप (स्वयं) विछोड़ा (वियोग/अलगाव) पावे (पाए) ।  
+**English Gloss:** aadam (Adam/humanity) havvaa (Eve/mother of mortals) judaa (separated/apart) karaayaa (caused to be done), bullhaa (O Bulleh!) aap (selfhood/ego) vichhodaa (separation) paave (attains).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'नून' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+विनम्र अपराधी बनकर आया, जन्नत से निकाला गया और ज़मीन पर भटकाया गया,  
+आदम और हव्वा अलग किए गए; बुल्ले शाह, अपना विछोह स्वयं ही सहना पड़ता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'नून', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*He came as a humble sinner, was cast out of Paradise, and made to wander the earth,*  
+*Adam and Eve were separated; Bulleh, one must bear one's own separation.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1584,46 +1420,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **वाह वाह आप मुहंमद आपनी आदम शकल बणावे,**  
-**हिन्दी शब्दार्थ:** वाह (अहो!) वाह (अहो!) आप (अहंकार/अस्तित्व) मुहंमद (मुहम्मद के) आपनी (अपनी स्वयं की) आदम (आदम/मनुष्य) शकल (सूरत/वेष) बणावे (बनाता है) ,  
-**English Gloss:** vaah (wondrous!) vaah (wondrous!) aap (selfhood/ego) muhanmad (of Muhammad) aapni (of my own self) aadam (Adam/humanity) shakal (appearance) banaave (fashions/creates) ,
+**हिन्दी शब्दार्थ:** वाह (अहो!) वाह (अहो!) आप (स्वयं) मुहंमद (मुहम्मद के) आपनी (अपनी स्वयं की) आदम (प्रथम मानव) शकल (सूरत/वेष) बणावे (बनाता है) ,  
+**English Gloss:** vaah (wondrous!) vaah (wondrous!) aap (selfhood/ego) muhanmad (of Muhammad) aapni (of my own self) aadam (Adam/humanity) shakal (appearance) banaave (fashions/creates),
 
 **आपे रोज़ अज़ल दा मालिक आपे शफीह हो आवे,**  
-**हिन्दी शब्दार्थ:** आपे (स्वयं ही) रोज़ (दिवस) अज़ल (सृष्टि के प्रथम दिन/तकदीर) दा (द्वारा) मालिक (स्वामी) आपे (स्वयं ही) शफीह (सिफारिशी (शफ़ीअ)) हो (होकर) आवे (आता है) ,  
-**English Gloss:** aape (Thyself) roz (on Day of) azal (Eternity) da (of) maalik (Master) aape (Thyself) shafeeh (intercessor/advocate) ho (becoming) aave (comes) ,
+**हिन्दी शब्दार्थ:** आपे (स्वयं ही) रोज़ (दिवस) अज़ल (सृष्टि के प्रथम दिन/तकदीर) दा (द्वारा) मालिक (स्वामी) आपे (स्वयं ही) शफीह (सिफारिशी (शफ़ीअ)) हो (होना/अस्तित्व) आवे (आता है) ,  
+**English Gloss:** aape (Thyself) roz (on Day of) azal (Eternity) da (of) maalik (Master) aape (Thyself) shafeeh (intercessor/advocate) ho (becoming) aave (comes),
 
 **आपे रोज़ हशर दा काज़ी आपे हुकम सुणावे,**  
-**हिन्दी शब्दार्थ:** आपे (स्वयं ही) रोज़ (दिवस) हशर (प्रलय-दिवस (हश्र)) दा (द्वारा) काज़ी (न्यायाधीश/काज़ी) आपे (स्वयं ही) हुकम (हुक्म/आदेश) सुणावे (सुनाता है) ,  
-**English Gloss:** aape (Thyself) roz (on Day of) hashar (Day of Reckoning/Resurrection) da (of) kaazee (judge) aape (Thyself) hukam (command) sunaave (recites) ,
+**हिन्दी शब्दार्थ:** आपे (स्वयं ही) रोज़ (दिवस) हशर (प्रलय-दिवस (हश्र)) दा (द्वारा) काज़ी (न्यायाधीश) आपे (स्वयं ही) हुकम (हुक्म/आदेश) सुणावे (सुनाता है) ,  
+**English Gloss:** aape (Thyself) roz (on Day of) hashar (Day of Reckoning/Resurrection) da (of) kaazee (judge) aape (Thyself) hukam (command) sunaave (recites),
 
 **आपे चा शिफायत करदा आप दीदार करावे।**  
-**हिन्दी शब्दार्थ:** आपे (स्वयं ही) चा (उठाकर) शिफायत (सिफारिश/मध्यस्थता) करदा (करता है) आप (अहंकार/अस्तित्व) दीदार (साक्षात्कार) करावे (कर दे) ।  
-**English Gloss:** aape (Thyself) chaa (conjuring up) shifaayat (intercession) karadaa (creates) aap (selfhood/ego) deedaar (divine vision) karaave (renders) .
+**हिन्दी शब्दार्थ:** आपे (स्वयं ही) चा (उठाकर) शिफायत (सिफारिश/मध्यस्थता) करदा (करता है) आप (स्वयं) दीदार (साक्षात्कार/दर्शन) करावे (कर दे) ।  
+**English Gloss:** aape (Thyself) chaa (conjuring up) shifaayat (intercession) karadaa (creates) aap (selfhood/ego) deedaar (divine vision) karaave (renders).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'वा' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+वाह! वाह! वह स्वयं मुहम्मद के रूप में अपना ही आदम बनाता है,  
+वही अज़ल के दिन का मालिक है और वही शफ़ीह बनता है,  
+वही हश्र के दिन का काज़ी है और वही अपना हुक्म सुनाता है,  
+वही सिफ़ारिश करता है और वही अपना दीदार कराता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'वा', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Wonder! He Himself, in Muhammad's form, fashions His own Adam,*  
+*He Himself is Lord of the Day of Eternity and Himself becomes intercessor,*  
+*He Himself is judge on the Day of Judgment and Himself pronounces the decree,*  
+*He Himself grants intercession and grants His own vision.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1649,46 +1481,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **हौली बोलीं एथे भायी मत कोयी सुने सुणावे,**  
-**हिन्दी शब्दार्थ:** हौली (मंद/धीमी गति से) बोलीं (बोलियों में/वाणी से) एथे (यहाँ) भायी (भाई/मित्र) मत (और मति का रहस्य) कोयी (कोई) सुने (सुने/श्रवण करे) सुणावे (सुनाता है) ,  
-**English Gloss:** haulee (gently/softly) boleen (in spoken tongues) ethe (here) bhaayee (brother/kin) mat (wisdom) koyee (anyone) sune (hears/listens) sunaave (recites) ,
+**हिन्दी शब्दार्थ:** हौली (मंद/धीमी गति से) बोलीं (बोलियों में/वाणी से) एथे (यहाँ) भायी (भाई/मित्र) मत (निषेध/मति) कोयी (कोई) सुने (सुने/श्रवण करे) सुणावे (सुनाता है) ,  
+**English Gloss:** haulee (gently/softly) boleen (in spoken tongues) ethe (here) bhaayee (brother/kin) mat (wisdom) koyee (anyone) sune (hears/listens) sunaave (recites),
 
 **वड्डा अज़ाब कबर दा दिस्से जे कोयी चा छुडावे,**  
 **हिन्दी शब्दार्थ:** वड्डा (बड़ा/महान) अज़ाब (यातना) कबर (कब्र/मज़ार) दा (द्वारा) दिस्से (दिखाई दे) जे (यदि) कोयी (कोई) चा (उठाकर) छुडावे (छुड़ाता है) ,  
-**English Gloss:** vaddaa (great/elder) azaab (torment) kabar (grave/tomb) da (of) disse (is seen) je (if) koyee (anyone) chaa (conjuring up) chhudaave (liberates/frees) ,
+**English Gloss:** vaddaa (great/elder) azaab (torment) kabar (grave/tomb) da (of) disse (is seen) je (if) koyee (anyone) chaa (conjuring up) chhudaave (liberates/frees),
 
 **पुलसरात दी औखी घाटी उह वी ख़ौफ़ ड्रावे,**  
-**हिन्दी शब्दार्थ:** पुलसरात (पुल-सिरात (परलोक का संकरा पुल)) दी (की) औखी (कठिन) घाटी (घाटी है) उह (उसे) वी (भी) ख़ौफ़ (ईश-भय/आदर) ड्रावे (डराता है) ,  
-**English Gloss:** pulsaraat (Sirat Bridge (in afterlife)) di (the) aukhi (perilous) ghaatee (he alone knows) uh (him) vee (even) khauf (reverent fear of God) draave (frightens) ,
+**हिन्दी शब्दार्थ:** पुलसरात (पुल-सिरात (परलोक का संकरा पुल)) दी (की) औखी (कठिन) घाटी (घाटी/बेला) उह (उसे) वी (भी) ख़ौफ़ (ईश-भय/आदर) ड्रावे (डराता है) ,  
+**English Gloss:** pulsaraat (Sirat Bridge (in afterlife)) di (the) aukhi (perilous) ghaatee (he alone knows) uh (him) vee (even) khauf (reverent fear of God) draave (frightens),
 
 **रख उमैद फ़ज़ल दी बुल्ल्हआ अल्ल्हा आप बचावे।**  
-**हिन्दी शब्दार्थ:** रख (रखकर) उमैद (आशा/उम्मीद) फ़ज़ल (ईश्वरीय कृपा) दी (की) बुल्ल्हआ (हे बुल्ले शाह!) अल्ल्हा (अल्लाह/परमेश्वर) आप (अहंकार/अस्तित्व) बचावे (बचाता है/रक्षा करता है) ।  
-**English Gloss:** rakh (keeping/placing) umaid (hope/expectation) fazal (divine grace) di (the) bullhaaa (O Bulleh!) allha (God) aap (selfhood/ego) bachaave (rescues/protects) .
+**हिन्दी शब्दार्थ:** रख (रखकर) उमैद (आशा/उम्मीद) फ़ज़ल (ईश्वरीय कृपा) दी (की) बुल्ल्हआ (हे बुल्ले शाह!) अल्ल्हा (अल्लाह/परमेश्वर) आप (स्वयं) बचावे (बचाता है/रक्षा करता है) ।  
+**English Gloss:** rakh (keeping/placing) umaid (hope/expectation) fazal (divine grace) di (the) bullhaaa (O Bulleh!) allha (God) aap (selfhood/ego) bachaave (rescues/protects).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'हे' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+यहाँ धीमे बोलो, भाई; कोई सुनकर दूसरों को न सुनाए,  
+कब्र का बड़ा अज़ाब दिखाई देता है, यदि कोई उठाकर छुड़ा सके,  
+पुल-सिरात की कठिन घाटी भी भय से डराती है,  
+बुल्ले शाह, कृपा की आशा रखो; अल्लाह स्वयं बचाएगा।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'हे', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Speak softly here, brother; let no one hear and repeat it,*  
+*The grave's great torment is visible, if only someone could escape it,*  
+*The narrow pass of Sirat, too, frightens us with fear,*  
+*Keep hope in grace, Bulleh; Allah Himself will save.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1715,45 +1543,41 @@
 
 **लाहम ना कोयी दिस्से कित वल कूक सुणावां,**  
 **हिन्दी शब्दार्थ:** लाहम (मांस/देह (लहम)) ना (नहीं) कोयी (कोई) दिस्से (दिखाई दे) कित (किस) वल (ओर) कूक (पुकार) सुणावां (सुनाऊं) ,  
-**English Gloss:** laaham (flesh/mortal body) naa (not/nor) koyee (anyone) disse (is seen) kit (which) vall (toward) kook (divine call) sunaavaan (let me recite) ,
+**English Gloss:** laaham (flesh/mortal body) naa (not/nor) koyee (anyone) disse (is seen) kit (which) vall (toward) kook (divine call) sunaavaan (let me recite),
 
 **जित वल्ल वेखां नज़र ना आवे किस नूं हाल विखावां,**  
-**हिन्दी शब्दार्थ:** जित (जिस) वल्ल (ओर) वेखां (देखूँ) नज़र (कृपा-दृष्टि) ना (नहीं) आवे (आता है) किस (किसके) नूं (को) हाल (दशा) विखावां (दिखाऊं) ,  
-**English Gloss:** jit (whichever) vall (toward) vekhaan (let me see) nazar (glance of grace) naa (not/nor) aave (comes) kis (whom) noon (unto) haal (state) vikhaavaan (let me show) ,
+**हिन्दी शब्दार्थ:** जित (जिस) वल्ल (ओर) वेखां (देखूँ) नज़र (कृपा-दृष्टि) ना (नहीं) आवे (आता है) किस (किस व्यक्ति/किसे) नूं (को) हाल (दशा) विखावां (दिखाऊं) ,  
+**English Gloss:** jit (whichever) vall (toward) vekhaan (let me see) nazar (glance of grace) naa (not/nor) aave (comes) kis (whom) noon (unto) haal (state) vikhaavaan (let me show),
 
 **बाझ पिया नहीं कोयी हामी, होर नहीं कोयी थांवां,**  
-**हिन्दी शब्दार्थ:** बाझ (बिना) पिया (प्रियतम की) नहीं (नहीं है) कोयी (कोई) हामी (सहायक/रक्षक) , होर (और अधिक) नहीं (नहीं है) कोयी (कोई) थांवां (स्थानों में) ,  
-**English Gloss:** baajh (without) piya (Beloved) naheen (not) koyee (anyone) haamee (supporter/helper) , hor (further) naheen (not) koyee (anyone) thaanvaan (in dwelling places) ,
+**हिन्दी शब्दार्थ:** बाझ (बिना) पिया (प्रियतम) नहीं (निषेध/अभाव) कोयी (कोई) हामी (सहायक/रक्षक) , होर (और अधिक) नहीं (निषेध/अभाव) कोयी (कोई) थांवां (स्थानों में) ,  
+**English Gloss:** baajh (without) piya (Beloved) naheen (not) koyee (anyone) haamee (supporter/helper), hor (further) naheen (not) koyee (anyone) thaanvaan (in dwelling places),
 
 **बुल्ल्हा मल दरवाज़ा हज़रत वाला उह ई  तैं छुडावे।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) मल (मलकर/लेप कर) दरवाज़ा (द्वार/कपाट) हज़रत (पूज्य/हज़रत) वाला (भरा) उह (उसे) ई (तुमने) तैं (तूने) छुडावे (छुड़ाता है) ।  
-**English Gloss:** bullhaa (O Bulleh!) mal (anointing/rubbing) darvaazaa (portal/doorway) hazrat (Venerable Master/Lord) vaalaa (laden with) uh (him) ee (you) tain (thou) chhudaave (liberates/frees) .
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) मल (मलकर/लेप कर) दरवाज़ा (द्वार/कपाट) हज़रत (पूज्य/हज़रत) वाला (युक्त/संबंधित) उह (उसे) ई (तुमने) तैं (तूने) छुडावे (छुड़ाता है) ।  
+**English Gloss:** bullhaa (O Bulleh!) mal (anointing/rubbing) darvaazaa (portal/doorway) hazrat (Venerable Master/Lord) vaalaa (laden with) uh (him) ee (you) tain (thou) chhudaave (liberates/frees).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'लाम' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+कोई मांस-देह दिखाई नहीं देती; मैं किस ओर पुकार सुनाऊँ?  
+जिधर भी देखूँ, कहीं कुछ नज़र नहीं आता; किसे अपना हाल दिखाऊँ?  
+पिया के बिना कोई सहायक नहीं, और कहीं कोई ठिकाना भी नहीं,  
+बुल्ले शाह, हज़रत का दरवाज़ा लीपा हुआ है; वही उसे छुड़ाता है।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'लाम', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*No flesh is visible anywhere; to which direction shall I cry out?*  
+*Whichever way I look, nothing meets my sight; to whom shall I show my state?*  
+*Without the Beloved there is no helper, and nowhere else to turn,*  
+*Bulleh, the Master's door is sealed; He alone can open it.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1779,46 +1603,42 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **इकल्ला जावें एथों वेखन आवन ढेर,**  
-**हिन्दी शब्दार्थ:** इकल्ला (अकेला) जावें (मंडी में भागता है) एथों (यहाँ से) वेखन (देखने) आवन (आना/आगमन) ढेर (तूने पोथियों का ढेर लगा रखा है) ,  
-**English Gloss:** ikallaa (alone) jaaven (rushest to market) ethon (from here) vekhan (to see) aavan (arrival/coming) dher (pilest heaps) ,
+**हिन्दी शब्दार्थ:** इकल्ला (अकेला) जावें (मंडी में भागता है) एथों (यहाँ से) वेखन (देखने) आवन (आना/आगमन) ढेर (राशि/समूह) ,  
+**English Gloss:** ikallaa (alone) jaaven (rushest to market) ethon (from here) vekhan (to see) aavan (arrival/coming) dher (pilest heaps),
 
 **साहां तेर्यां दी गिणती एथे आई होयी नेड़,**  
-**हिन्दी शब्दार्थ:** साहां (श्वासों में/सांसों में) तेर्यां (तेरी/तेरे) दी (की) गिणती (गणना/गिनती) एथे (यहाँ) आई (आई है) होयी (होने वाला है) नेड़ (निकट/समीप) ,  
-**English Gloss:** saahaan (in breaths) teryaan (thy/thine) di (the) gintee (reckoning/count) ethe (here) aaee (has come) hoyi (shall come) ned (near/close at hand) ,
+**हिन्दी शब्दार्थ:** साहां (श्वासों में/सांसों में) तेर्यां (तेरी/तेरे) दी (की) गिणती (गणना/गिनती) एथे (यहाँ) आई (आ पहुँची) होयी (होने वाला है) नेड़ (निकट/समीप) ,  
+**English Gloss:** saahaan (in breaths) teryaan (thy/thine) di (the) gintee (reckoning/count) ethe (here) aaee (has come) hoyi (shall come) ned (near/close at hand),
 
 **चल शताबी चल वड़ बुल्ल्हआ मत लग्ग जावे डेर,**  
-**हिन्दी शब्दार्थ:** चल (चल पड़/प्रस्थान कर) शताबी (शीघ्र/तुरंत) चल (चल पड़/प्रस्थान कर) वड़ (प्रवेश करो) बुल्ल्हआ (हे बुल्ले शाह!) मत (और मति का रहस्य) लग्ग (लग) जावे (जाता) डेर (विलंब/देर) ,  
-**English Gloss:** chal (depart/walk forth) shataabee (swiftly/instantly) chal (depart/walk forth) vad (enter) bullhaaa (O Bulleh!) mat (wisdom) lagg (struck) jaave (can be) der (delay/tardiness) ,
+**हिन्दी शब्दार्थ:** चल (प्रस्थान कर/चल पड़) शताबी (शीघ्र/तुरंत) चल (प्रस्थान कर/चल पड़) वड़ (प्रवेश करो) बुल्ल्हआ (हे बुल्ले शाह!) मत (निषेध/मति) लग्ग (लग) जावे (जाता) डेर (विलंब/देर) ,  
+**English Gloss:** chal (depart/walk forth) shataabee (swiftly/instantly) chal (depart/walk forth) vad (enter) bullhaaa (O Bulleh!) mat (wisdom) lagg (struck) jaave (can be) der (delay/tardiness),
 
 **पकड़ीं वाग रसूल अल्ल्हा दी कुझ जित्थों हत्थ आवे।**  
 **हिन्दी शब्दार्थ:** पकड़ीं (पकड़ लीं) वाग (लगाम/डोर) रसूल (पैगंबर/ईश-दूत) अल्ल्हा (अल्लाह/परमेश्वर) दी (की) कुझ (कुछ) जित्थों (जहाँ से) हत्थ (हाथ) आवे (आता है) ।  
-**English Gloss:** pakdeen (grasped/seized) vaag (rein/bridle) rasool (Prophet/Messenger) allha (God) di (the) kujh (something) jitthon (from where) hatth (hands) aave (comes) .
+**English Gloss:** pakdeen (grasped/seized) vaag (rein/bridle) rasool (Prophet/Messenger) allha (God) di (the) kujh (something) jitthon (from where) hatth (hands) aave (comes).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'अलफ' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+वह अकेला यहाँ से जाता है, और भीड़ उसे देखने आती है,  
+तेरे साँसों की गिनती यहाँ निकट आ पहुँची है,  
+जल्दी कर, चल आगे बढ़, बुल्ले शाह; देर न लग जाए,  
+रसूल-अल्लाह की लगाम पकड़ ले, कहीं से भी सहारा आए।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'अलफ', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*He goes alone from here, while crowds come to see him,*  
+*The count of your breaths has drawn near its end here,*  
+*Hurry, move on, Bulleh; let no delay overtake you,*  
+*Take hold of the Messenger of Allah's reins, wherever help may come from.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1843,42 +1663,36 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **यारी हुन मैं लाई, अगली उमरा खेड वंजाई,**  
-**हिन्दी शब्दार्थ:** यारी (प्रीत) हुन (अब) मैं (मैंने) लाई (मारी है) , अगली (पिछली/पूर्व) उमरा (आयु/जीवन-काल (उम्र)) खेड (खेल) वंजाई (गंवा दी/नष्ट की) ,  
-**English Gloss:** yaari (friendship) hun (now) main (I) laayi (struck) , agalee (past/former) umraa (lifespan/years of life) khed (game) vanjaaee (lost/squandered) ,
+**हिन्दी शब्दार्थ:** यारी (प्रीत) हुन (अब) मैं (स्वयं/वक्ता) लाई (मारी है) , अगली (पिछली/पूर्व) उमरा (आयु/जीवन-काल (उम्र)) खेड (खेल) वंजाई (गंवा दी/नष्ट की) ,  
+**English Gloss:** yaari (friendship) hun (now) main (I) laayi (struck), agalee (past/former) umraa (lifespan/years of life) khed (game) vanjaaee (lost/squandered),
 
 **बुल्ल्हा शौह दी ज़ात ई  आही, कलमा पड़्हद्यां जिन्द लिजावे,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दी (की) ज़ात (जाति/कुल) ई (तुमने) आही (थी) , कलमा (कलमा पढ़कर) पड़्हद्यां (पढ़ते हुए) जिन्द (प्राण) लिजावे (ले जाए) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) di (the) zaat (caste/lineage) ee (you) aahee (was) , kalamaa (makes folk mock) padhdyaan (while reciting/studying) jind (life/soul) lijaave (carries away) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दी (की) ज़ात (जाति/कुल) ई (तुमने) आही (थी) , कलमा (पवित्र घोष-वाक्य) पड़्हद्यां (पढ़ते हुए) जिन्द (प्राण) लिजावे (ले जाए) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) di (the) zaat (caste/lineage) ee (you) aahee (was), kalamaa (makes folk mock) padhdyaan (while reciting/studying) jind (life/soul) lijaave (carries away),
 
 **लागी रे लागी बल बल जावे।**  
-**हिन्दी शब्दार्थ:** लागी (प्रेम की लगन/विरहाग्नि) रे (रा (रज़ा व समर्पण)) लागी (प्रेम की लगन/विरहाग्नि) बल (न्योछावर/बलिहारी) बल (न्योछावर/बलिहारी) जावे (जाता) ।  
-**English Gloss:** laagee (flame of longing) re (Re (Divine Will)) laagee (flame of longing) bal (sacrificed) bal (sacrificed) jaave (can be) .
+**हिन्दी शब्दार्थ:** लागी (प्रेम की लगन/विरहाग्नि) रे (संबोधन/हे) लागी (प्रेम की लगन/विरहाग्नि) बल (न्योछावर/बलिहारी) बल (न्योछावर/बलिहारी) जावे (जाता) ।  
+**English Gloss:** laagee (flame of longing) re (Re (Divine Will)) laagee (flame of longing) bal (sacrificed) bal (sacrificed) jaave (can be).
 
 **इस लागी को कौन बुझावे?**  
-**हिन्दी शब्दार्थ:** इस (इस संसार का) लागी (प्रेम की लगन/विरहाग्नि) को (को/की ओर) कौन (कौन व्यक्ति/किसे) बुझावे (बुझाए/शांत करे) ?  
-**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches) ?
+**हिन्दी शब्दार्थ:** इस (यह/इसका) लागी (प्रेम की लगन/विरहाग्नि) को (कर्म-चिह्न/ओर) कौन (कौन व्यक्ति) बुझावे (बुझाए/शांत करे) ?  
+**English Gloss:** is (this) laagee (flame of longing) ko (unto/to) kaun (who) bujhaave (quenches)?
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ये' से मन में विरह की ज्वाला जागी भारी,  
-नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।  
-संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!  
-  
-इस विरह-अग्नि को कौन बुझाए?  
-जब साजन खुद आकर मुख दिखलाए,  
-तभी मेरी आत्मा परम सुख पाए!  
+अब मैंने यारी लगाई है और अपनी पिछली सारी उम्र खो दी है,  
+बुल्ले शाह, यह शौह की ही ज़ात थी; कलमा पढ़ते ही प्राण ले लेती है,  
+लगन लगी, हाँ लगन लगी—मैं उस पर बल-बल न्योछावर जाती हूँ।  
+इस लगन की आग को कौन बुझाए?  
 
 #### English Poetic Translation
 
-*With the sacred letter 'ये', the fire of longing flames high;*  
-*Tears flow like blood from weeping eyes, paleness covers my sigh.*  
-*All worldly ties dissolve away; at the Beloved's feet I lie!*  
-**  
-**Who can quench this flame of longing?**  
-**Only when the Beloved unveils His face,**  
-**Shall my soul find peace and grace!**  
+*Now I have entered on love and squandered all my past life,*  
+*Bulleh, it was the Lord's own Essence; reciting the kalima, it takes life away,*  
+*The fire has caught—yes, caught—and I am sacrificed to it.*  
+*Who can quench this fire of longing?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1915,51 +1729,59 @@
 
 **बन्न्ह अक्खीं अते कन्न दोवें,**  
 **हिन्दी शब्दार्थ:** बन्न्ह (बांधकर) अक्खीं (नेत्रों से/आंखों से) अते (और) कन्न (कान/कर्ण) दोवें (दोनों) ,  
-**English Gloss:** bannh (binding/fastening) akkheen (with eyes/by sight) ate (and) kann (ears) doven (both) ,
+**English Gloss:** bannh (binding/fastening) akkheen (with eyes/by sight) ate (and) kann (ears) doven (both),
 
 **गोशे बैठ के बात विचारीए जी।**  
-**हिन्दी शब्दार्थ:** गोशे (एकांत कोने में) बैठ (बैठ जाओ) के (करके) बात (कथन) विचारीए (विचारना चाहिए) जी (हृदय/मन में) ।  
-**English Gloss:** goshe (in private corner) baith (sit down) ke (and) baat (word/matter) vichaareee (one should contemplate) jee (my heart) .
+**हिन्दी शब्दार्थ:** गोशे (एकांत कोने में) बैठ (बैठ जाओ) के (संबंधसूचक अव्यय) बात (कथन/विषय) विचारीए (विचारना चाहिए) जी (प्राण/हृदय) ।  
+**English Gloss:** goshe (in private corner) baith (sit down) ke (and) baat (word/matter) vichaareee (one should contemplate) jee (my heart).
 
 **छड्ड खाहशां जग जहान कूड़ा,**  
 **हिन्दी शब्दार्थ:** छड्ड (छोड़कर) खाहशां (इच्छाएं/ख्वाहिशें) जग (संसार) जहान (संसार) कूड़ा (झूठा/नश्वर मिथ्या) ,  
-**English Gloss:** chhadd (leaving) khaahshaan (worldly desires/lusts) jag (world's) jahaan (world) koodaa (false/ephemeral lie) ,
+**English Gloss:** chhadd (leaving) khaahshaan (worldly desires/lusts) jag (world's) jahaan (world) koodaa (false/ephemeral lie),
 
 **केहा आरफ़ां दा हिरदे धारीए जी।**  
-**हिन्दी शब्दार्थ:** केहा (कैसा) आरफ़ां (ज्ञानियों) दा (द्वारा) हिरदे (हृदय में) धारीए (धारण करें) जी (हृदय/मन में) ।  
-**English Gloss:** kehaa (what kind of) aarafaan (gnostics) da (of) hirde (in the heart) dhaareee (one should bear) jee (my heart) .
+**हिन्दी शब्दार्थ:** केहा (कैसा) आरफ़ां (ज्ञानियों) दा (द्वारा) हिरदे (हृदय में) धारीए (धारण करें) जी (प्राण/हृदय) ।  
+**English Gloss:** kehaa (what kind of) aarafaan (gnostics) da (of) hirde (in the heart) dhaareee (one should bear) jee (my heart).
 
 **पैरीं पहन ज़ंजीर बेखाहशी दे,**  
-**हिन्दी शब्दार्थ:** पैरीं (पैरों में) पहन (पहनकर) ज़ंजीर (लोहे की सांकल/बेड़ी) बेखाहशी (इच्छारहित अवस्था) दे (के/पास) ,  
-**English Gloss:** paireen (upon the feet) pahan (donning) zanjeer (iron chain/shackles) bekhaahshee (desirelessness/contentment) de (of/unto) ,
+**हिन्दी शब्दार्थ:** पैरीं (पैरों में) पहन (धारण कर) ज़ंजीर (लोहे की सांकल/बेड़ी) बेखाहशी (इच्छारहित अवस्था) दे (देना/संबंध) ,  
+**English Gloss:** paireen (upon the feet) pahan (donning) zanjeer (iron chain/shackles) bekhaahshee (desirelessness/contentment) de (of/unto),
 
 **एस नफ़स नूं कैद कर डारीए जी।**  
-**हिन्दी शब्दार्थ:** एस (इस) नफ़स (इंद्रिय-अहंकार (नफ़्स)) नूं (को) कैद (बंधन/कैद) कर (करके) डारीए (डालना चाहिए) जी (हृदय/मन में) ।  
-**English Gloss:** es (this) nafas (lower ego) noon (unto) kaid (imprisonment/bondage) kar (doing) daareee (one should cast) jee (my heart) .
+**हिन्दी शब्दार्थ:** एस (इस) नफ़स (इंद्रिय-अहंकार (नफ़्स)) नूं (को) कैद (बंधन/कैद) कर (करके/क्रिया) डारीए (डालना चाहिए) जी (प्राण/हृदय) ।  
+**English Gloss:** es (this) nafas (lower ego) noon (unto) kaid (imprisonment/bondage) kar (doing) daareee (one should cast) jee (my heart).
 
 **जान जान दोवें जान रूप तेरा,**  
-**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) जान (प्राण/जीवन) दोवें (दोनों) जान (प्राण/जीवन) रूप (स्वरूप) तेरा (तेरा/तुम्हारा) ,  
-**English Gloss:** jaan (life/soul) jaan (life/soul) doven (both) jaan (life/soul) roop (form) teraa (thy/thine) ,
+**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) जान (प्राण/जीवन) दोवें (दोनों) जान (प्राण/जीवन) रूप (स्वरूप) तेरा (तुम्हारा) ,  
+**English Gloss:** jaan (life/soul) jaan (life/soul) doven (both) jaan (life/soul) roop (form) teraa (thy/thine),
 
 **बुल्ल्हा शाह इह ख़ुशी गुज़ारीए जी।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) इह (ये) ख़ुशी (आनंद/प्रसन्नता) गुज़ारीए (बितानी चाहिए) जी (हृदय/मन में) ।  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) ih (these) khushee (delight/happiness) guzaareee (one should pass) jee (my heart) .
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) इह (ये) ख़ुशी (आनंद/प्रसन्नता) गुज़ारीए (बितानी चाहिए) जी (प्राण/हृदय) ।  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) ih (these) khushee (delight/happiness) guzaareee (one should pass) jee (my heart).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'बे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+दोनों आँखों और कानों को बाँध लो,  
+एकांत कोने में बैठकर इस बात पर विचार करो, हे हृदय।  
+इच्छाओं को छोड़ दो; संसार और जहान सब झूठा है,  
+और ज्ञानियों ने जो हृदय में धारण किया है, उसे धारण करो।  
+पैरों में निरिच्छता की बेड़ियाँ पहन लो,  
+और इस नफ़्स को कैद कर डालो।  
+जीवन-जीवन में तुम्हारे दोनों प्राण तुम्हारे ही स्वरूप हैं,  
+बुल्ले शाह, यह जीवन आनंद से बिताओ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'बे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Bind both your eyes and your ears,*  
+*sit in a quiet corner and reflect on this, O heart.*  
+*Renounce your desires; the world and all its people are false,*  
+*and hold in your heart what the knowers of God have held.*  
+*Put on your feet the shackles of desirelessness,*  
+*and imprison this ego-self.*  
+*Life after life, both your lives are your own form;*  
+*Bulleh Shah, spend this life in joy.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -1988,52 +1810,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **तंग छिदर नहीं विच तेरे,**  
-**हिन्दी शब्दार्थ:** तंग (संकीर्ण/कठिन) छिदर (दोष/छिद्र) नहीं (नहीं है) विच (में/भीतर) तेरे (तेरे विरह के) ,  
-**English Gloss:** tang (narrow/straitened) chhidar (flaw/defect) naheen (not) vich (within/in) tere (in Your) ,
+**हिन्दी शब्दार्थ:** तंग (संकीर्ण/कठिन) छिदर (दोष/छिद्र) नहीं (निषेध/अभाव) विच (में/भीतर) तेरे (तुम्हारा/तुझमें) ,  
+**English Gloss:** tang (narrow/straitened) chhidar (flaw/defect) naheen (not) vich (within/in) tere (in Your),
 
 **जित्थे कक्ख ना इक समांवदा ए।**  
 **हिन्दी शब्दार्थ:** जित्थे (जहाँ कहीं भी) कक्ख (तिनका/तृण) ना (नहीं) इक (एक ही) समांवदा (समाता है) ए (हुई है) ।  
-**English Gloss:** jitthe (wherever) kakkh (dry straw/blade of grass) naa (not/nor) ik (in one) samaanvadaa (permeates/abides) e (has) .
+**English Gloss:** jitthe (wherever) kakkh (dry straw/blade of grass) naa (not/nor) ik (in one) samaanvadaa (permeates/abides) e (has).
 
 **डूंढ वेख जहान दी ठौर कित्थे,**  
 **हिन्दी शब्दार्थ:** डूंढ (खोज/तलाश) वेख (देखो) जहान (संसार) दी (की) ठौर (स्थान-) कित्थे (कहाँ) ,  
-**English Gloss:** doondh (search/quest) vekh (behold) jahaan (world) di (the) thaur (in every place) kitthe (where) ,
+**English Gloss:** doondh (search/quest) vekh (behold) jahaan (world) di (the) thaur (in every place) kitthe (where),
 
 **अनहुन्दड़ा नज़रीं आवदा ए।**  
 **हिन्दी शब्दार्थ:** अनहुन्दड़ा (अस्तित्वहीन) नज़रीं (आंखों से/नज़रों से) आवदा (आता है) ए (हुई है) ।  
-**English Gloss:** anahundadaa (non-existent) nazreen (with one's own eyes) aavadaa (comes/arrives) e (has) .
+**English Gloss:** anahundadaa (non-existent) nazreen (with one's own eyes) aavadaa (comes/arrives) e (has).
 
 **जिवें ख़वाब दा ख़्याल होवे सुत्त्यां नूं,**  
 **हिन्दी शब्दार्थ:** जिवें (जैसे) ख़वाब (स्वप्न) दा (द्वारा) ख़्याल (विचार/स्मृति) होवे (होता रहे) सुत्त्यां (सोते हुए) नूं (को) ,  
-**English Gloss:** jiven (like/as) khvaab (dream/vision) da (of) khyaal (contemplation/memory) hove (occurs) suttyaan (while sleeping) noon (unto) ,
+**English Gloss:** jiven (like/as) khvaab (dream/vision) da (of) khyaal (contemplation/memory) hove (occurs) suttyaan (while sleeping) noon (unto),
 
 **तर्हां तर्हां दे रूप वखांवदा ए।**  
-**हिन्दी शब्दार्थ:** तर्हां (तरह/समान) तर्हां (तरह/समान) दे (के/पास) रूप (स्वरूप) वखांवदा (दिखाता है) ए (हुई है) ।  
-**English Gloss:** tarhaan (manner/like) tarhaan (manner/like) de (of/unto) roop (form) vakhaanvadaa (displays/manifests) e (has) .
+**हिन्दी शब्दार्थ:** तर्हां (तरह/समान) तर्हां (तरह/समान) दे (देना/संबंध) रूप (स्वरूप) वखांवदा (दिखाता है) ए (हुई है) ।  
+**English Gloss:** tarhaan (manner/like) tarhaan (manner/like) de (of/unto) roop (form) vakhaanvadaa (displays/manifests) e (has).
 
 **बुल्ल्हा शाह ना तुझ थीं कुझ बाहर,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) ना (नहीं) तुझ (तुझे) थीं (से) कुझ (कुछ) बाहर (बाहर/संसार में) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) naa (not/nor) tujh (thee) theen (from) kujh (something) baahar (outside) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) ना (नहीं) तुझ (तुझे) थीं (से) कुझ (कुछ) बाहर (बाहरी जगत) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) naa (not/nor) tujh (thee) theen (from) kujh (something) baahar (outside),
 
 **तेरा भरम तैनूं भरमांवदा ए।**  
-**हिन्दी शब्दार्थ:** तेरा (तेरा/तुम्हारा) भरम (भ्रम) तैनूं (तुझे) भरमांवदा (भटकाता है) ए (हुई है) ।  
-**English Gloss:** teraa (thy/thine) bharam (illusion/doubt) tainoon (unto thee) bharmaanvadaa (deludes/misleads) e (has) .
+**हिन्दी शब्दार्थ:** तेरा (तुम्हारा) भरम (भ्रम) तैनूं (तुझे) भरमांवदा (भटकाता है) ए (हुई है) ।  
+**English Gloss:** teraa (thy/thine) bharam (illusion/doubt) tainoon (unto thee) bharmaanvadaa (deludes/misleads) e (has).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ते' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+तुम्हारे भीतर कोई संकीर्णता या दोष नहीं है,  
+जहाँ एक तिनका भी समा नहीं सकता।  
+खोजकर देखो, संसार के लिए कहाँ ठिकाना है,  
+अनहुंदा प्रत्यक्ष दिखाई देता है।  
+जैसे सोते हुए व्यक्ति को स्वप्न का ख़्याल होता है,  
+वैसे ही वह अनेक रूपों में अपने स्वरूप दिखाता है।  
+बुल्ले शाह, तुझसे कुछ भी बाहर नहीं है;  
+तुम्हारा ही भरम तुझे भटकाता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ते', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*There is no narrowness or flaw within you,*  
+*where not even a single straw can fit.*  
+*Search and see where there is room for the world;*  
+*the Uncreated comes into view.*  
+*As a sleeper holds the thought of a dream,*  
+*so He shows His forms in myriad ways.*  
+*Bulleh Shah, nothing is outside you;*  
+*your own doubt deludes you.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2062,52 +1892,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **समझ हिसाब कर बैठ अन्दर,**  
-**हिन्दी शब्दार्थ:** समझ (अज्ञान में) हिसाब (कर्मों का लेखा) कर (करके) बैठ (बैठ जाओ) अन्दर (भीतर) ,  
-**English Gloss:** samajh (foolishly) hisaab (reckoning/account) kar (doing) baith (sit down) andar (within) ,
+**हिन्दी शब्दार्थ:** समझ (बोध/समझना) हिसाब (कर्मों का लेखा) कर (करके/क्रिया) बैठ (बैठ जाओ) अन्दर (भीतर) ,  
+**English Gloss:** samajh (foolishly) hisaab (reckoning/account) kar (doing) baith (sit down) andar (within),
 
 **तूहीं आसरा कुल जहान दा एं।**  
 **हिन्दी शब्दार्थ:** तूहीं (तू ही) आसरा (सहारा) कुल (समस्त) जहान (संसार) दा (द्वारा) एं (है) ।  
-**English Gloss:** tooheen (thou alone) aasaraa (refuge) kul (all/entire) jahaan (world) da (of) en (you) .
+**English Gloss:** tooheen (thou alone) aasaraa (refuge) kul (all/entire) jahaan (world) da (of) en (you).
 
 **तेरे डिट्ठ्यां दिसदा सभ कोई,**  
-**हिन्दी शब्दार्थ:** तेरे (तेरे विरह के) डिट्ठ्यां (देखने पर) दिसदा (दिखाई देता) सभ (सब/सम्पूर्ण) कोई (कोई भी) ,  
-**English Gloss:** tere (in Your) ditthyaan (upon beholding) disadaa (appears) sabh (all) koyi (anyone) ,
+**हिन्दी शब्दार्थ:** तेरे (तुम्हारा/तुझमें) डिट्ठ्यां (देखने पर) दिसदा (दिखाई देता) सभ (सब/सम्पूर्ण) कोई (अनिश्चित व्यक्ति) ,  
+**English Gloss:** tere (in Your) ditthyaan (upon beholding) disadaa (appears) sabh (all) koyi (anyone),
 
 **नहीं कोयी ना किसे पछाणदा ए।**  
-**हिन्दी शब्दार्थ:** नहीं (नहीं है) कोयी (कोई) ना (नहीं) किसे (किसी) पछाणदा (पहचानता है) ए (हुई है) ।  
-**English Gloss:** naheen (not) koyee (anyone) naa (not/nor) kise (anyone) pachhaanadaa (recognizes/discerns) e (has) .
+**हिन्दी शब्दार्थ:** नहीं (निषेध/अभाव) कोयी (कोई) ना (नहीं) किसे (किसी) पछाणदा (पहचानता है) ए (हुई है) ।  
+**English Gloss:** naheen (not) koyee (anyone) naa (not/nor) kise (anyone) pachhaanadaa (recognizes/discerns) e (has).
 
 **तेरा ख़्याल ई  हो हर तर्हां दिस्से,**  
-**हिन्दी शब्दार्थ:** तेरा (तेरा/तुम्हारा) ख़्याल (विचार/स्मृति) ई (तुमने) हो (होकर) हर (भगवान/हरि) तर्हां (तरह/समान) दिस्से (दिखाई दे) ,  
-**English Gloss:** teraa (thy/thine) khyaal (contemplation/memory) ee (you) ho (becoming) har (Lord Hari/God) tarhaan (manner/like) disse (is seen) ,
+**हिन्दी शब्दार्थ:** तेरा (तुम्हारा) ख़्याल (विचार/स्मृति) ई (तुमने) हो (होना/अस्तित्व) हर (भगवान/हरि) तर्हां (तरह/समान) दिस्से (दिखाई दे) ,  
+**English Gloss:** teraa (thy/thine) khyaal (contemplation/memory) ee (you) ho (becoming) har (Lord Hari/God) tarhaan (manner/like) disse (is seen),
 
 **जिवें बताल बताल कर जाणदा ए।**  
-**हिन्दी शब्दार्थ:** जिवें (जैसे) बताल (मार्गभ्रष्ट/दिशाहीन) बताल (मार्गभ्रष्ट/दिशाहीन) कर (करके) जाणदा (जानता है/पहचानता है) ए (हुई है) ।  
-**English Gloss:** jiven (like/as) bataal (astray/misdirected) bataal (astray/misdirected) kar (doing) jaandaa (knows/discerns) e (has) .
+**हिन्दी शब्दार्थ:** जिवें (जैसे) बताल (मार्गभ्रष्ट/दिशाहीन) बताल (मार्गभ्रष्ट/दिशाहीन) कर (करके/क्रिया) जाणदा (जानता है/पहचानता है) ए (हुई है) ।  
+**English Gloss:** jiven (like/as) bataal (astray/misdirected) bataal (astray/misdirected) kar (doing) jaandaa (knows/discerns) e (has).
 
 **बुल्ल्हा शाह फाहे कौन उडावरे नूं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) फाहे (फंदे/जाल) कौन (कौन व्यक्ति/किसे) उडावरे (उड़ाते हुए) नूं (को) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) faahe (snares/traps) kaun (who) udaavare (making fly/dispersing) noon (unto) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) फाहे (फंदे/जाल) कौन (कौन व्यक्ति) उडावरे (उड़ाते हुए) नूं (को) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) faahe (snares/traps) kaun (who) udaavare (making fly/dispersing) noon (unto),
 
 **फसे आप आपे फाही ताणदा एं।**  
-**हिन्दी शब्दार्थ:** फसे (फंस गए) आप (अहंकार/अस्तित्व) आपे (स्वयं ही) फाही (फंदा/फांसी) ताणदा (तानता है/फैलाता है) एं (है) ।  
-**English Gloss:** phase (trapped) aap (selfhood/ego) aape (Thyself) faahee (noose/fatal snare) taanadaa (stretches/weaves) en (you) .
+**हिन्दी शब्दार्थ:** फसे (फंस गए) आप (स्वयं) आपे (स्वयं ही) फाही (फंदा/फांसी) ताणदा (तानता है/फैलाता है) एं (है) ।  
+**English Gloss:** phase (trapped) aap (selfhood/ego) aape (Thyself) faahee (noose/fatal snare) taanadaa (stretches/weaves) en (you).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'से' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+भीतर बैठकर अपना हिसाब समझो,  
+तू ही सारे जहान का सहारा है।  
+तेरे देखने से सब कोई दिखाई देता है,  
+पर कोई किसी को पहचानता नहीं।  
+तेरा ही ख़्याल हर रूप में दिखाई देता है,  
+जैसे भटका हुआ मार्गी भटकते हुए ही जानता है।  
+बुल्ले शाह, इस फंदे से कौन बच सकता है?  
+फँसकर व्यक्ति स्वयं ही फंदा फैलाता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'से', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Sit within and take account of yourself;*  
+*you alone are the support of all the world.*  
+*When you see, everyone becomes visible,*  
+*yet no one recognizes anyone.*  
+*Your thought alone appears in every form,*  
+*as the lost wanderer learns the way by wandering.*  
+*Bulleh Shah, who can escape this snare?*  
+*Caught, one spreads the snare oneself.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2136,52 +1974,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ज्यूना भला कर मन्न्यां तैं,**  
-**हिन्दी शब्दार्थ:** ज्यूना (जीवन/जीना) भला (अच्छा ही) कर (करके) मन्न्यां (मानने पर) तैं (तूने) ,  
-**English Gloss:** jyoonaa (living/life) bhalaa (well/fortunate) kar (doing) mannyaan (upon obeying/accepting) tain (thou) ,
+**हिन्दी शब्दार्थ:** ज्यूना (जीवन/जीना) भला (कल्याण/अच्छा) कर (करके/क्रिया) मन्न्यां (मानने पर) तैं (तूने) ,  
+**English Gloss:** jyoonaa (living/life) bhalaa (well/fortunate) kar (doing) mannyaan (upon obeying/accepting) tain (thou),
 
 **डरे मरन थीं इह ग्यान भारा।**  
 **हिन्दी शब्दार्थ:** डरे (डरे/भयभीत हो) मरन (मृत्यु/मरना) थीं (से) इह (ये) ग्यान (आत्म-ज्ञान/ब्रह्मज्ञान) भारा (भारी) ।  
-**English Gloss:** dare (fears) maran (death/dying) theen (from) ih (these) gyaan (spiritual wisdom/gnosis) bhaaraa (is) .
+**English Gloss:** dare (fears) maran (death/dying) theen (from) ih (these) gyaan (spiritual wisdom/gnosis) bhaaraa (is).
 
 **इक तूं एं तूं जिन्द जहान दी हैं,**  
-**हिन्दी शब्दार्थ:** इक (एक ही) तूं (तू) एं (है) तूं (तू) जिन्द (प्राण) जहान (संसार) दी (की) हैं (है) ,  
-**English Gloss:** ik (in one) toon (thou) en (you) toon (thou) jind (life/soul) jahaan (world) di (the) hain (have) ,
+**हिन्दी शब्दार्थ:** इक (एक ही) तूं (तू) एं (है) तूं (तू) जिन्द (प्राण) जहान (संसार) दी (की) हैं (बहुवचन सत्ता/होते हैं) ,  
+**English Gloss:** ik (in one) toon (thou) en (you) toon (thou) jind (life/soul) jahaan (world) di (the) hain (have),
 
 **घटा कास जो मिले सभ माहें न्यारा।**  
-**हिन्दी शब्दार्थ:** घटा (मेघ-घटा/कम कर) कास (प्याला/कटोरा) जो (जिससे) मिले (मुझे प्राप्त हो) सभ (सब/सम्पूर्ण) माहें (महीने में) न्यारा (सबसे विलक्षण और अद्वितीय) ।  
-**English Gloss:** ghataa (raincloud/lessen) kaas (chalice/cup) jo (that) mile (to obtain) sabh (all) maahen (in the month) nyaaraa (is) .
+**हिन्दी शब्दार्थ:** घटा (मेघ-घटा/कम कर) कास (प्याला/कटोरा) जो (संबंधवाचक सर्वनाम) मिले (मुझे प्राप्त हो) सभ (सब/सम्पूर्ण) माहें (महीने में) न्यारा (विलक्षण/अद्वितीय) ।  
+**English Gloss:** ghataa (raincloud/lessen) kaas (chalice/cup) jo (that) mile (to obtain) sabh (all) maahen (in the month) nyaaraa (is).
 
 **तेरा ख़्याल ई  होए हर तर्हां दिस्से,**  
-**हिन्दी शब्दार्थ:** तेरा (तेरा/तुम्हारा) ख़्याल (विचार/स्मृति) ई (तुमने) होए (होते हैं) हर (भगवान/हरि) तर्हां (तरह/समान) दिस्से (दिखाई दे) ,  
-**English Gloss:** teraa (thy/thine) khyaal (contemplation/memory) ee (you) hoe (become) har (Lord Hari/God) tarhaan (manner/like) disse (is seen) ,
+**हिन्दी शब्दार्थ:** तेरा (तुम्हारा) ख़्याल (विचार/स्मृति) ई (तुमने) होए (होते हैं) हर (भगवान/हरि) तर्हां (तरह/समान) दिस्से (दिखाई दे) ,  
+**English Gloss:** teraa (thy/thine) khyaal (contemplation/memory) ee (you) hoe (become) har (Lord Hari/God) tarhaan (manner/like) disse (is seen),
 
 **आदि अंत बाझों लग्गे सदा प्यारा।**  
-**हिन्दी शब्दार्थ:** आदि (प्रारंभ) अंत (रहस्य) बाझों (के बिना) लग्गे (लगे) सदा (सर्वदा/सदा) प्यारा (प्रियतम प्रभु है) ।  
-**English Gloss:** aadi (beginning) ant (inner core) baajhon (without) lagge (began) sadaa (always/forever) pyaaraa (Beloved) .
+**हिन्दी शब्दार्थ:** आदि (प्रारंभ) अंत (रहस्य) बाझों (के बिना) लग्गे (लगे) सदा (सर्वदा) प्यारा (प्रियतम/प्राण) ।  
+**English Gloss:** aadi (beginning) ant (inner core) baajhon (without) lagge (began) sadaa (always/forever) pyaaraa (Beloved).
 
 **बुल्ल्हा शाह संभाल तूं आप ताईं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (अहंकार/अस्तित्व) ताईं (तक/समीप) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (स्वयं) ताईं (तक/समीप) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto),
 
 **तूं तां अमर हैं सदा नहीं मरन हारा।**  
-**हिन्दी शब्दार्थ:** तूं (तू) तां (तो) अमर (हुक्म/आज्ञा) हैं (है) सदा (सर्वदा/सदा) नहीं (नहीं है) मरन (मृत्यु/मरना) हारा (हारा हुआ) ।  
-**English Gloss:** toon (thou) taan (then) amar (divine decree) hain (have) sadaa (always/forever) naheen (not) maran (death/dying) haaraa (vanquished/defeated) .
+**हिन्दी शब्दार्थ:** तूं (तू) तां (तो) अमर (हुक्म/आज्ञा) हैं (बहुवचन सत्ता/होते हैं) सदा (सर्वदा) नहीं (निषेध/अभाव) मरन (मृत्यु/मरना) हारा (हारा हुआ) ।  
+**English Gloss:** toon (thou) taan (then) amar (divine decree) hain (have) sadaa (always/forever) naheen (not) maran (death/dying) haaraa (vanquished/defeated).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'जीम' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+जीवन भला बीते, इसके लिए यह मान लो:  
+यह ज्ञान बड़ा भारी है—मृत्यु से डरो।  
+तू ही संसार के जीवन का आधार है,  
+मेघ का वह प्याला जो हर माह विलक्षण मिलता है।  
+तेरा ही ख़्याल हर रूप में दिखाई देता है,  
+आदि से अंत तक प्रियतम सदा जुड़ा रहता है।  
+बुल्ले शाह, अपनी रक्षा करो,  
+तू अमर है, मृत्यु से कभी हारा नहीं जाता।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'जीम', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*To live well, accept this:*  
+*this knowledge is heavy—fear death.*  
+*You alone are the life of the world,*  
+*the cloud's cup found unique in every month.*  
+*Your thought appears in every form;*  
+*from beginning to end the Beloved stays ever near.*  
+*Bulleh Shah, guard yourself;*  
+*you are immortal and never defeated by death.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2211,51 +2057,59 @@
 
 **चानना कुल जहान दा तूं,**  
 **हिन्दी शब्दार्थ:** चानना (प्रकाश/उजाला) कुल (समस्त) जहान (संसार) दा (द्वारा) तूं (तू) ,  
-**English Gloss:** chaananaa (illumination/radiance) kul (all/entire) jahaan (world) da (of) toon (thou) ,
+**English Gloss:** chaananaa (illumination/radiance) kul (all/entire) jahaan (world) da (of) toon (thou),
 
 **तेरे आसरे होया ब्युहार सारा।**  
-**हिन्दी शब्दार्थ:** तेरे (तेरे विरह के) आसरे (सहारे/आश्रय में) होया (हुआ) ब्युहार (व्यवहार/लेनदेन) सारा (संपूर्ण) ।  
-**English Gloss:** tere (in Your) aasare (under refuge/support) hoyaa (occurred) byuhaar (worldly conduct/trade) saaraa (entire) .
+**हिन्दी शब्दार्थ:** तेरे (तुम्हारा/तुझमें) आसरे (सहारे/आश्रय में) होया (हुआ) ब्युहार (व्यवहार/लेनदेन) सारा (संपूर्ण/समस्त) ।  
+**English Gloss:** tere (in Your) aasare (under refuge/support) hoyaa (occurred) byuhaar (worldly conduct/trade) saaraa (entire).
 
 **तूईं सभ की आंखों में वेखना एं,**  
-**हिन्दी शब्दार्थ:** तूईं (तू ही) सभ (सब/सम्पूर्ण) की (क्या) आंखों (आंखों से) में (में/भीतर) वेखना (देखना) एं (है) ,  
-**English Gloss:** tooeen (thou alone) sabh (all) kee (what) aankhon (with eyes) men (in/within) vekhnaa (to behold/see) en (you) ,
+**हिन्दी शब्दार्थ:** तूईं (तू ही) सभ (सब/सम्पूर्ण) की (संबंधसूचक/किया) आंखों (आंखों से) में (भीतर) वेखना (देखना) एं (है) ,  
+**English Gloss:** tooeen (thou alone) sabh (all) kee (what) aankhon (with eyes) men (in/within) vekhnaa (to behold/see) en (you),
 
 **तुझे सुझ्झदा चानना और अंधारा।**  
-**हिन्दी शब्दार्थ:** तुझे (तुझको) सुझ्झदा (सूझता है/दिखता है) चानना (प्रकाश/उजाला) और (और/भिन्न) अंधारा (अंधेरा) ।  
-**English Gloss:** tujhe (unto thee) sujjhadaa (perceives/is visible) chaananaa (illumination/radiance) aur (other/different) andhaaraa (darkness) .
+**हिन्दी शब्दार्थ:** तुझे (तुझको) सुझ्झदा (सूझता है/दिखता है) चानना (प्रकाश/उजाला) और (तथा/अतिरिक्त) अंधारा (अंधेरा) ।  
+**English Gloss:** tujhe (unto thee) sujjhadaa (perceives/is visible) chaananaa (illumination/radiance) aur (other/different) andhaaraa (darkness).
 
 **नित्त जागना सोवना ख़वाब एथे,**  
 **हिन्दी शब्दार्थ:** नित्त (नित्य) जागना (जागना/सचेत होना) सोवना (सोना/अचेत रहना) ख़वाब (स्वप्न) एथे (यहाँ) ,  
-**English Gloss:** nitt (ceaselessly) jaagnaa (to awaken from stupor) sovnaa (sleeping in delusion) khvaab (dream/vision) ethe (here) ,
+**English Gloss:** nitt (ceaselessly) jaagnaa (to awaken from stupor) sovnaa (sleeping in delusion) khvaab (dream/vision) ethe (here),
 
 **इह ते होए अग्गे तेरे कई वारा।**  
-**हिन्दी शब्दार्थ:** इह (ये) ते (ता (तौबा व पश्चाताप)) होए (होते हैं) अग्गे (आगे) तेरे (तेरे विरह के) कई (कितने ही लोग) वारा (न्योछावर/अवसर) ।  
-**English Gloss:** ih (these) te (Te (Repentance)) hoe (become) agge (in front of) tere (in Your) kaee (many) vaaraa (offering/turn) .
+**हिन्दी शब्दार्थ:** इह (ये) ते (ता (तौबा व पश्चाताप)) होए (होते हैं) अग्गे (आगे) तेरे (तुम्हारा/तुझमें) कई (कितने ही लोग) वारा (न्योछावर/अवसर) ।  
+**English Gloss:** ih (these) te (Te (Repentance)) hoe (become) agge (in front of) tere (in Your) kaee (many) vaaraa (offering/turn).
 
 **बुल्ल्हा शाह प्रकास सरूप तेरा,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) प्रकास (प्रकाश/उजाला) सरूप (स्वरूप/दिव्य रूप) तेरा (तेरा/तुम्हारा) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) prakaas (illumination) saroop (true spiritual form) teraa (thy/thine) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) प्रकास (प्रकाश/उजाला) सरूप (स्वरूप/दिव्य रूप) तेरा (तुम्हारा) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) prakaas (illumination) saroop (true spiritual form) teraa (thy/thine),
 
 **घट वध ना हो तूं एक-सारा।**  
-**हिन्दी शब्दार्थ:** घट (हृदय/अंतःकरण) वध (अधिक/बढ़कर) ना (नहीं) हो (होकर) तूं (तू) एक (एक समान अद्वैत) - सारा (संपूर्ण) ।  
-**English Gloss:** ghat (heart/inner being) vadh (more/superior) naa (not/nor) ho (becoming) toon (thou) ek (one essence) - saaraa (entire) .
+**हिन्दी शब्दार्थ:** घट (हृदय/पात्र) वध (अधिक/बढ़कर) ना (नहीं) हो (होना/अस्तित्व) तूं (तू) एक (एक समान अद्वैत) - सारा (संपूर्ण/समस्त) ।  
+**English Gloss:** ghat (heart/inner being) vadh (more/superior) naa (not/nor) ho (becoming) toon (thou) ek (one essence) - saaraa (entire).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'चे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+तू सारे संसार का प्रकाश है,  
+सारा व्यवहार तेरे सहारे चलता है।  
+तू ही सबकी आँखों से देखता है,  
+तुझे प्रकाश और अंधकार दोनों सूझते हैं।  
+नित्य जागना, सोना और स्वप्न देखना यहाँ—  
+ये सब तेरे सामने कई बार होते रहते हैं।  
+बुल्ले शाह, तेरा स्वरूप ही प्रकाश है;  
+तू घटता-बढ़ता नहीं, तू एक-सार है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'चे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*You are the light of the whole world;*  
+*all dealings rest on you.*  
+*You alone see through everyone's eyes;*  
+*to you both light and darkness are known.*  
+*Nightly waking, sleeping, and dreaming here—*  
+*these happen before you many times.*  
+*Bulleh Shah, your light is your very form;*  
+*you neither decrease nor increase, you are One throughout.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2284,52 +2138,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **हरस हैरान कर सुट्या एं,**  
-**हिन्दी शब्दार्थ:** हरस (लालच/लोभ (हिर्स)) हैरान (विस्मित/हैरान) कर (करके) सुट्या (फेंक दिया) एं (है) ,  
-**English Gloss:** haras (greed/covetousness) hairaan (astonished/bewildered) kar (doing) sutyaa (cast away) en (you) ,
+**हिन्दी शब्दार्थ:** हरस (लालच/लोभ (हिर्स)) हैरान (विस्मित/हैरान) कर (करके/क्रिया) सुट्या (फेंक दिया) एं (है) ,  
+**English Gloss:** haras (greed/covetousness) hairaan (astonished/bewildered) kar (doing) sutyaa (cast away) en (you),
 
 **तैनूं आपना आप भुलायआ सू।**  
-**हिन्दी शब्दार्थ:** तैनूं (तुझे) आपना (अपना) आप (अहंकार/अस्तित्व) भुलायआ (भुला दिया) सू (वह) ।  
-**English Gloss:** tainoon (unto thee) aapna (His) aap (selfhood/ego) bhulaayaa (forgotten) soo (that) .
+**हिन्दी शब्दार्थ:** तैनूं (तुझे) आपना (अपना) आप (स्वयं) भुलायआ (भुला दिया) सू (वह) ।  
+**English Gloss:** tainoon (unto thee) aapna (His) aap (selfhood/ego) bhulaayaa (forgotten) soo (that).
 
 **बादशाहीउं सुट्ट कंगाल कीते,**  
 **हिन्दी शब्दार्थ:** बादशाहीउं (बादशाहत से) सुट्ट (फेंककर/त्यागकर) कंगाल (निर्धन/दीन) कीते (किए हुए) ,  
-**English Gloss:** baadshaaheeun (from sovereignty) sutt (casting away) kangaal (destitute/pauper) keete (done/performed) ,
+**English Gloss:** baadshaaheeun (from sovereignty) sutt (casting away) kangaal (destitute/pauper) keete (done/performed),
 
 **कर लक्ख तों कक्ख विखायआ सू।**  
-**हिन्दी शब्दार्थ:** कर (करके) लक्ख (लाखों) तों (पर) कक्ख (तिनका/तृण) विखायआ (दिखाया) सू (वह) ।  
-**English Gloss:** kar (doing) lakkh (hundreds of thousands) ton (upon) kakkh (dry straw/blade of grass) vikhaayaa (showed/revealed) soo (that) .
+**हिन्दी शब्दार्थ:** कर (करके/क्रिया) लक्ख (लाखों) तों (पर) कक्ख (तिनका/तृण) विखायआ (दिखाया) सू (वह) ।  
+**English Gloss:** kar (doing) lakkh (hundreds of thousands) ton (upon) kakkh (dry straw/blade of grass) vikhaayaa (showed/revealed) soo (that).
 
 **मद मच्चड़े शेर नूं तन्द कच्ची,**  
 **हिन्दी शब्दार्थ:** मद (मदिरा) मच्चड़े (प्रज्वलित/दहकते हुए) शेर (हिंसक शेरों को) नूं (को) तन्द (सूत का धागा) कच्ची (कच्ची/अपरिपक्व) ,  
-**English Gloss:** mad (wine) machchade (blazing wildly) sher (lions) noon (unto) tand (thread) kachchee (unbaked/fragile) ,
+**English Gloss:** mad (wine) machchade (blazing wildly) sher (lions) noon (unto) tand (thread) kachchee (unbaked/fragile),
 
 **पैरीं पा के बन्न्ह बहायआ सू।**  
-**हिन्दी शब्दार्थ:** पैरीं (पैरों में) पा (बड़ा भारी) के (करके) बन्न्ह (बांधकर) बहायआ (बहाया) सू (वह) ।  
-**English Gloss:** paireen (upon the feet) paa (broad mark) ke (and) bannh (binding/fastening) bahaayaa (flowed/shed) soo (that) .
+**हिन्दी शब्दार्थ:** पैरीं (पैरों में) पा (बड़ा भारी) के (संबंधसूचक अव्यय) बन्न्ह (बांधकर) बहायआ (बहाया) सू (वह) ।  
+**English Gloss:** paireen (upon the feet) paa (broad mark) ke (and) bannh (binding/fastening) bahaayaa (flowed/shed) soo (that).
 
 **बुल्ल्हा शाह तमाशड़े होर वेखो,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) तमाशड़े (तमाशे/लीलाएं) होर (और अधिक) वेखो (देखो) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) tamaashade (spectacles/cosmic plays) hor (further) vekho (behold) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) तमाशड़े (तमाशे/लीलाएं) होर (और अधिक) वेखो (देखो) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) tamaashade (spectacles/cosmic plays) hor (further) vekho (behold),
 
 **लै समुन्दर नूं कुज्जड़ी पायआ सू।**  
 **हिन्दी शब्दार्थ:** लै (ले) समुन्दर (सात समंदर) नूं (को) कुज्जड़ी (मिट्टी की कुल्हिया) पायआ (पाया) सू (वह) ।  
-**English Gloss:** lai (bringing) samundar (ocean) noon (unto) kujjadee (small earthen pot) paayaaa (attained) soo (that) .
+**English Gloss:** lai (bringing) samundar (ocean) noon (unto) kujjadee (small earthen pot) paayaaa (attained) soo (that).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'हे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+लोभ ने उसे हैरान करके फेंक दिया,  
+और उसने अपना आपा भुला दिया।  
+बादशाहत छोड़कर उसे कंगाल बना दिया,  
+और लाखों के बदले एक तिनका दिखाया।  
+मद में मतवाले शेर को कच्चे धागे से,  
+पैरों में बाँधकर बहा दिया।  
+बुल्ले शाह, और तमाशे देखो:  
+उसने सातों समंदर मिट्टी की कुल्हिया में डाल दिए।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'हे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Greed, bewildered, cast him aside,*  
+*and made him forget his own self.*  
+*Throwing away kingship, he made him a beggar,*  
+*and showed him a straw worth hundreds of thousands.*  
+*In the fury of wine, a raw thread*  
+*was tied to his feet—the fierce lion was swept away.*  
+*Bulleh Shah, see further spectacles:*  
+*he took the seven seas and put them in a clay cup.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2358,52 +2220,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ख़बर ना आपनी रखना एं,**  
-**हिन्दी शब्दार्थ:** ख़बर (सुध) ना (नहीं) आपनी (अपनी स्वयं की) रखना (रखना/संभालना) एं (है) ,  
-**English Gloss:** khabar (heed) naa (not/nor) aapni (of my own self) rakhnaa (to keep/guard) en (you) ,
+**हिन्दी शब्दार्थ:** ख़बर (सुध/समाचार) ना (नहीं) आपनी (अपनी स्वयं की) रखना (रखना/संभालना) एं (है) ,  
+**English Gloss:** khabar (heed) naa (not/nor) aapni (of my own self) rakhnaa (to keep/guard) en (you),
 
 **लग्ग ख़्याल दे नाल तूं ख़्याल होया।**  
-**हिन्दी शब्दार्थ:** लग्ग (लग) ख़्याल (विचार/स्मृति) दे (के/पास) नाल (साथ) तूं (तू) ख़्याल (विचार/स्मृति) होया (हुआ) ।  
-**English Gloss:** lagg (struck) khyaal (contemplation/memory) de (of/unto) naal (with) toon (thou) khyaal (contemplation/memory) hoyaa (occurred) .
+**हिन्दी शब्दार्थ:** लग्ग (लग) ख़्याल (विचार/स्मृति) दे (देना/संबंध) नाल (साथ) तूं (तू) ख़्याल (विचार/स्मृति) होया (हुआ) ।  
+**English Gloss:** lagg (struck) khyaal (contemplation/memory) de (of/unto) naal (with) toon (thou) khyaal (contemplation/memory) hoyaa (occurred).
 
 **ज़रा ख़्याल नूं स्ट्ट के बेख़्याल हो तूं,**  
-**हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) ख़्याल (विचार/स्मृति) नूं (को) स्ट्ट (फेंकना/त्यागना) के (करके) बेख़्याल (बेपरवाह/चिंतारहित) हो (होकर) तूं (तू) ,  
-**English Gloss:** zara (a moment) khyaal (contemplation/memory) noon (unto) stt (to cast away) ke (and) bekhyaal (carefree/unmindful) ho (becoming) toon (thou) ,
+**हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) ख़्याल (विचार/स्मृति) नूं (को) स्ट्ट (फेंकना/त्यागना) के (संबंधसूचक अव्यय) बेख़्याल (बेपरवाह/चिंतारहित) हो (होना/अस्तित्व) तूं (तू) ,  
+**English Gloss:** zara (a moment) khyaal (contemplation/memory) noon (unto) stt (to cast away) ke (and) bekhyaal (carefree/unmindful) ho (becoming) toon (thou),
 
 **जिवें होया ओही ग्या नहीं सोया।**  
-**हिन्दी शब्दार्थ:** जिवें (जैसे) होया (हुआ) ओही (वही परमेश्वर) ग्या (छूट गया) नहीं (नहीं है) सोया (अज्ञान की गहरी नींद सोया) ।  
-**English Gloss:** jiven (like/as) hoyaa (occurred) ohee (He alone) gya (vanished) naheen (not) soyaa (slept in ignorance) .
+**हिन्दी शब्दार्थ:** जिवें (जैसे) होया (हुआ) ओही (वही परमेश्वर) ग्या (छूट गया) नहीं (निषेध/अभाव) सोया (अज्ञान की गहरी नींद सोया) ।  
+**English Gloss:** jiven (like/as) hoyaa (occurred) ohee (He alone) gya (vanished) naheen (not) soyaa (slept in ignorance).
 
 **तदों वेख खां अन्दरों कौन जागे,**  
-**हिन्दी शब्दार्थ:** तदों (तब) वेख (देखो) खां (खाऊं) अन्दरों (भीतर से) कौन (कौन व्यक्ति/किसे) जागे (जाग जाए) ,  
-**English Gloss:** tadon (then) vekh (behold) khaan (let me eat) andaron (from within) kaun (who) jaage (awakens) ,
+**हिन्दी शब्दार्थ:** तदों (तब) वेख (देखो) खां (खाऊं) अन्दरों (भीतर से) कौन (कौन व्यक्ति) जागे (जाग जाए) ,  
+**English Gloss:** tadon (then) vekh (behold) khaan (let me eat) andaron (from within) kaun (who) jaage (awakens),
 
 **नहीं घास में छपे हाथी खलोया।**  
-**हिन्दी शब्दार्थ:** नहीं (नहीं है) घास (तृण/घास) में (में/भीतर) छपे (छिप जाए) हाथी (हाथी/गजराज) खलोया (खड़ा हुआ) ।  
-**English Gloss:** naheen (not) ghaas (grass/straw) men (in/within) chhape (gets concealed) haathee (elephant of pride) khaloyaa (stood) .
+**हिन्दी शब्दार्थ:** नहीं (निषेध/अभाव) घास (तृण/घास) में (भीतर) छपे (छिप जाए) हाथी (गजराज/मत्तेभ) खलोया (खड़ा हुआ) ।  
+**English Gloss:** naheen (not) ghaas (grass/straw) men (in/within) chhape (gets concealed) haathee (elephant of pride) khaloyaa (stood).
 
 **बुल्ल्हा शौह जो गले दे विच गहणा,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) जो (जिससे) गले (कंठ में/गले में) दे (के/पास) विच (में/भीतर) गहणा (आभूषण/गहना) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) jo (that) gale (at the throat/around neck) de (of/unto) vich (within/in) gahnaa (ornament/jewel) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) जो (संबंधवाचक सर्वनाम) गले (कंठ में/गले में) दे (देना/संबंध) विच (में/भीतर) गहणा (आभूषण/गहना) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) jo (that) gale (at the throat/around neck) de (of/unto) vich (within/in) gahnaa (ornament/jewel),
 
 **फिरें ढूंडदा तिवें तैं आप खोहआ।**  
-**हिन्दी शब्दार्थ:** फिरें (तू भटके/घूमे) ढूंडदा (खोजता है) तिवें (उसी प्रकार/वैसे) तैं (तूने) आप (अहंकार/अस्तित्व) खोहआ (खो दिया) ।  
-**English Gloss:** phiren (thou wanderest) dhoonddaa (searches for) tiven (in that same manner) tain (thou) aap (selfhood/ego) khohaa (lost) .
+**हिन्दी शब्दार्थ:** फिरें (तू भटके/घूमे) ढूंडदा (खोजता है) तिवें (उसी प्रकार/वैसे) तैं (तूने) आप (स्वयं) खोहआ (खो दिया) ।  
+**English Gloss:** phiren (thou wanderest) dhoonddaa (searches for) tiven (in that same manner) tain (thou) aap (selfhood/ego) khohaa (lost).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ख़े' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+अपनी कोई ख़बर मत रखो,  
+ख़्याल से जुड़कर तू ख़्याल ही हो गया है।  
+क्षण भर के लिए ख़्याल को फेंककर निर्विचार हो जा,  
+जैसे जो हुआ सो गया, वह सोया नहीं है।  
+तब भीतर से देख कि कौन जागा है,  
+कहीं घास में छिपा हाथी खड़ा न हो जाए।  
+बुल्ले शाह, वह प्रभु गले का आभूषण है,  
+ढूँढते-ढूँढते तूने स्वयं को खो दिया।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ख़े', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Do not keep concern for yourself;*  
+*attached to thought, you have become thought.*  
+*Cast off thought for a moment and become thought-free;*  
+*as whatever happened has passed, he is not asleep.*  
+*Then look within and see who is awake,*  
+*lest the elephant hidden in the grass stand revealed.*  
+*Bulleh, the Lord is the ornament at your throat;*  
+*wandering in search, you have lost yourself likewise.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2433,51 +2303,59 @@
 
 **दिलों दिलगीर ना होइउं मूले,**  
 **हिन्दी शब्दार्थ:** दिलों (हृदय से) दिलगीर (शोकग्रस्त/उदास) ना (नहीं) होइउं (हो गई है तेरी) मूले (कदापि नहीं/मूल से) ,  
-**English Gloss:** dilon (from the heart) dilgeer (sorrowful/grief-stricken) naa (not/nor) hoiun (thou hast become) moole (not in the least) ,
+**English Gloss:** dilon (from the heart) dilgeer (sorrowful/grief-stricken) naa (not/nor) hoiun (thou hast become) moole (not in the least),
 
 **दीगर चीज़ नापैद तहकीक कीजे।**  
 **हिन्दी शब्दार्थ:** दीगर (दूसरा/अन्य) चीज़ (वस्तु/तत्व) नापैद (अदृश्य/गायब) तहकीक (प्रत्यक्ष साक्षात्कार) कीजे (कीजिए) ।  
-**English Gloss:** deegar (another/different) cheez (substance/thing) naapaid (unseen/vanished) tahakeek (direct realization) keeje (please do) .
+**English Gloss:** deegar (another/different) cheez (substance/thing) naapaid (unseen/vanished) tahakeek (direct realization) keeje (please do).
 
 **अव्वल जा मुहब्बत करो आरफ़ां दी,**  
-**हिन्दी शब्दार्थ:** अव्वल (आदि में) जा (जाकर) मुहब्बत (ईश्वरीय प्रेम का) करो (करो/कीजिए) आरफ़ां (ज्ञानियों) दी (की) ,  
-**English Gloss:** avval (first/beginning) ja (going) muhabbat (of love) karo (do ye) aarafaan (gnostics) di (the) ,
+**हिन्दी शब्दार्थ:** अव्वल (आदि में) जा (जाकर) मुहब्बत (ईश्वरीय प्रेम का) करो (कीजिए/आचरण करो) आरफ़ां (ज्ञानियों) दी (की) ,  
+**English Gloss:** avval (first/beginning) ja (going) muhabbat (of love) karo (do ye) aarafaan (gnostics) di (the),
 
 **सुख़न तिनहां दे आबे-हयात पीजे।**  
-**हिन्दी शब्दार्थ:** सुख़न (और शब्दों को) तिनहां (उनको) दे (के/पास) आबे (जल/आब) - हयात (जीवन/आयु) पीजे (पीना चाहिए) ।  
-**English Gloss:** sukhan (speech) tinhaan (unto them) de (of/unto) aabe (water/luster) - hayaat (mortal life) peeje (let one drink) .
+**हिन्दी शब्दार्थ:** सुख़न (और शब्दों को) तिनहां (उनको) दे (देना/संबंध) आबे (जल/आब) - हयात (जीवन/आयु) पीजे (पीना चाहिए) ।  
+**English Gloss:** sukhan (speech) tinhaan (unto them) de (of/unto) aabe (water/luster) - hayaat (mortal life) peeje (let one drink).
 
 **चशम जिगर दे मिलन हो रहे तेरे,**  
-**हिन्दी शब्दार्थ:** चशम (नेत्र/आंखें) जिगर (हृदय) दे (के/पास) मिलन (संयोग) हो (होकर) रहे (रहे हैं पर) तेरे (तेरे विरह के) ,  
-**English Gloss:** chasham (eyes) jigar (heart) de (of/unto) milan (union) ho (becoming) rahe (remain) tere (in Your) ,
+**हिन्दी शब्दार्थ:** चशम (नेत्र/आंखें) जिगर (हृदय) दे (देना/संबंध) मिलन (संयोग) हो (होना/अस्तित्व) रहे (स्थित रहे) तेरे (तुम्हारा/तुझमें) ,  
+**English Gloss:** chasham (eyes) jigar (heart) de (of/unto) milan (union) ho (becoming) rahe (remain) tere (in Your),
 
 **नहीं सूझता तिन्हां कर साफ़ कीजे।**  
-**हिन्दी शब्दार्थ:** नहीं (नहीं है) सूझता (दिखाई पड़ता है) तिन्हां (उनको/उन्हें) कर (करके) साफ़ (स्वच्छ/निर्मल) कीजे (कीजिए) ।  
-**English Gloss:** naheen (not) soojhtaa (is visible/apparent) tinhaan (unto them) kar (doing) saaf (pure/clean) keeje (please do) .
+**हिन्दी शब्दार्थ:** नहीं (निषेध/अभाव) सूझता (दिखाई पड़ता है) तिन्हां (उनको/उन्हें) कर (करके/क्रिया) साफ़ (स्वच्छ/निर्मल) कीजे (कीजिए) ।  
+**English Gloss:** naheen (not) soojhtaa (is visible/apparent) tinhaan (unto them) kar (doing) saaf (pure/clean) keeje (please do).
 
 **बुल्ल्हा शाह संभाल तूं आप ताईं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (अहंकार/अस्तित्व) ताईं (तक/समीप) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (स्वयं) ताईं (तक/समीप) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto),
 
 **तूं एं आप अनन्द में सदा जीजे।**  
-**हिन्दी शब्दार्थ:** तूं (तू) एं (है) आप (अहंकार/अस्तित्व) अनन्द (परमानंद) में (में/भीतर) सदा (सर्वदा/सदा) जीजे (जीएं) ।  
-**English Gloss:** toon (thou) en (you) aap (selfhood/ego) anand (bliss) men (in/within) sadaa (always/forever) jeeje (let us live) .
+**हिन्दी शब्दार्थ:** तूं (तू) एं (है) आप (स्वयं) अनन्द (परमानंद) में (भीतर) सदा (सर्वदा) जीजे (जीएं) ।  
+**English Gloss:** toon (thou) en (you) aap (selfhood/ego) anand (bliss) men (in/within) sadaa (always/forever) jeeje (let us live).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'दाल' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हृदय से कभी उदास मत हो,  
+उस अन्य अदृश्य सत्य का प्रत्यक्ष साक्षात्कार करो।  
+पहले जाकर ज्ञानियों से प्रेम करो,  
+उनके वचनों को जीवन-जल की तरह पियो।  
+तेरी आँखों और हृदय को मिलन प्राप्त हो,  
+यदि न सूझे तो उन्हें स्वच्छ करो।  
+बुल्ले शाह, अपनी रक्षा करो,  
+और अपने ही आनंद में सदा जीओ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'दाल', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Never be disheartened at heart;*  
+*seek direct realization of the other unseen Reality.*  
+*First go and love the knowers of God,*  
+*and drink their words as the water of life.*  
+*May your eyes and heart find union,*  
+*and if they do not see, purify them.*  
+*Bulleh Shah, guard yourself within,*  
+*and live forever in your own bliss.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2507,51 +2385,59 @@
 
 **ज़रा ना शक्क तूं रख दिल ते,**  
 **हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) ना (नहीं) शक्क (संदेह/संशय) तूं (तू) रख (रखकर) दिल (हृदय) ते (ता (तौबा व पश्चाताप)) ,  
-**English Gloss:** zara (a moment) naa (not/nor) shakk (doubt/suspicion) toon (thou) rakh (keeping/placing) dil (heart) te (Te (Repentance)) ,
+**English Gloss:** zara (a moment) naa (not/nor) shakk (doubt/suspicion) toon (thou) rakh (keeping/placing) dil (heart) te (Te (Repentance)),
 
 **हो बेशक तूंहें ख़ुद खसम जाईं।**  
-**हिन्दी शब्दार्थ:** हो (होकर) बेशक (निःसंदेह) तूंहें (तू ही) ख़ुद (स्वयं) खसम (पति/परमात्मा-स्वामी) जाईं (भटको) ।  
-**English Gloss:** ho (becoming) beshak (without doubt/truly) toonhen (thou alone) khud (oneself/Himself) khasam (master/husband/Lord) jaaeen (wander) .
+**हिन्दी शब्दार्थ:** हो (होना/अस्तित्व) बेशक (निःसंदेह) तूंहें (तू ही) ख़ुद (स्वयं) खसम (पति/परमात्मा-स्वामी) जाईं (भटको) ।  
+**English Gloss:** ho (becoming) beshak (without doubt/truly) toonhen (thou alone) khud (oneself/Himself) khasam (master/husband/Lord) jaaeen (wander).
 
 **जिवें सिंघ भुल्लदे बल आपने नूं,**  
 **हिन्दी शब्दार्थ:** जिवें (जैसे) सिंघ (सिंह/शेर) भुल्लदे (भूलते हैं) बल (न्योछावर/बलिहारी) आपने (अपने) नूं (को) ,  
-**English Gloss:** jiven (like/as) singh (lion) bhullde (they forget) bal (sacrificed) aapane (one's own) noon (unto) ,
+**English Gloss:** jiven (like/as) singh (lion) bhullde (they forget) bal (sacrificed) aapane (one's own) noon (unto),
 
 **चरे घास मिल आ  जान न्याईं।**  
-**हिन्दी शब्दार्थ:** चरे (चरे/भक्षण करे) घास (तृण/घास) मिल (मिलो) आ (आओ) जान (प्राण/जीवन) न्याईं (समान/की भाँति) ।  
-**English Gloss:** chare (grazes/feeds upon) ghaas (grass/straw) mil (meet) aa (come) jaan (life/soul) nyaaeen (like/similar to) .
+**हिन्दी शब्दार्थ:** चरे (चरे/भक्षण करे) घास (तृण/घास) मिल (मिलन/संयुक्त हो) आ (आओ/आकर) जान (प्राण/जीवन) न्याईं (समान/की भाँति) ।  
+**English Gloss:** chare (grazes/feeds upon) ghaas (grass/straw) mil (meet) aa (come) jaan (life/soul) nyaaeen (like/similar to).
 
 **पिछों समझ बल गरज वाजा मारे,**  
-**हिन्दी शब्दार्थ:** पिछों (पीछे से/बाद में) समझ (अज्ञान में) बल (न्योछावर/बलिहारी) गरज (स्वार्थ/आवश्यकता) वाजा (बाजा/नाद) मारे (प्रियतम के विरह के) ,  
-**English Gloss:** pichhon (from behind/afterward) samajh (foolishly) bal (sacrificed) garaj (selfish motive/need) vaajaa (music/instrument) maare (afflicted by) ,
+**हिन्दी शब्दार्थ:** पिछों (पीछे से/बाद में) समझ (बोध/समझना) बल (न्योछावर/बलिहारी) गरज (स्वार्थ/आवश्यकता) वाजा (बाजा/नाद) मारे (विरह-पीड़ा से/वश में) ,  
+**English Gloss:** pichhon (from behind/afterward) samajh (foolishly) bal (sacrificed) garaj (selfish motive/need) vaajaa (music/instrument) maare (afflicted by),
 
 **भ्या सिंघ का सिंघ कुझ भेत नाहीं।**  
-**हिन्दी शब्दार्थ:** भ्या (लेकर) सिंघ (सिंह/शेर) का (से) सिंघ (सिंह/शेर) कुझ (कुछ) भेत (भेद) नाहीं (नहीं) ।  
-**English Gloss:** bhyaa (taking) singh (lion) kaa (from) singh (lion) kujh (something) bhet (secret) naaheen (not) .
+**हिन्दी शब्दार्थ:** भ्या (लेकर) सिंघ (सिंह/शेर) का (संबंधसूचक) सिंघ (सिंह/शेर) कुझ (कुछ) भेत (भेद) नाहीं (नहीं) ।  
+**English Gloss:** bhyaa (taking) singh (lion) kaa (from) singh (lion) kujh (something) bhet (secret) naaheen (not).
 
 **तैसी तूं भी तर्हां कुछ अबर(ख़बर) धारे,**  
-**हिन्दी शब्दार्थ:** तैसी (वैसी) तूं (तू) भी (भी/अपीतु) तर्हां (तरह/समान) कुछ (कुछ भी/तनिक) अबर (बादल/आकाश) ( ख़बर (सुध) ) धारे (धारण करता है) ,  
-**English Gloss:** taisee (such as that) toon (thou) bhee (also/even) tarhaan (manner/like) kuchh (anything/something) abar (cloud/sky) ( khabar (heed) ) dhaare (assumes/bears) ,
+**हिन्दी शब्दार्थ:** तैसी (वैसी) तूं (तू) भी (समुच्चय/भी) तर्हां (तरह/समान) कुछ (थोड़ा/कोई वस्तु) अबर (बादल/आकाश) ( ख़बर (सुध/समाचार) ) धारे (धारण करता है) ,  
+**English Gloss:** taisee (such as that) toon (thou) bhee (also/even) tarhaan (manner/like) kuchh (anything/something) abar (cloud/sky) ( khabar (heed) ) dhaare (assumes/bears),
 
 **बुल्ल्हे शाह संभाल तूं आप ताईं।**  
-**हिन्दी शब्दार्थ:** बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (अहंकार/अस्तित्व) ताईं (तक/समीप) ।  
-**English Gloss:** bullhe (Bulleh Shah) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto) .
+**हिन्दी शब्दार्थ:** बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (स्वयं) ताईं (तक/समीप) ।  
+**English Gloss:** bullhe (Bulleh Shah) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ाल' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हृदय में कण भर भी संदेह मत रखो;  
+निःसंदेह तू स्वयं ख़ुदा तक पहुँचेगा।  
+जैसे सिंह अपने बल को भूलकर,  
+घास चरता है और अपने प्राण गँवा बैठता है,  
+पीछे से समझकर बल से गरजता है,  
+पर सिंह सिंह ही रहता है, कोई भेद नहीं।  
+वैसे ही तू भी कुछ अबर धारण करता है;  
+बुल्ले शाह, अपनी रक्षा करो।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ज़ाल', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Keep not a trace of doubt in your heart;*  
+*undoubtedly, you yourself will reach the Lord.*  
+*As the lion, forgetting its own strength,*  
+*grazes on grass and loses its life,*  
+*afterward it understands and roars with force;*  
+*but lion is lion, there is no difference.*  
+*Likewise, you too hold some trace of the cloud;*  
+*Bulleh Shah, guard yourself within.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2580,52 +2466,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **रंग जहान दे वेखदा हैं,**  
-**हिन्दी शब्दार्थ:** रंग (परम आनंद के) जहान (संसार) दे (के/पास) वेखदा (देखता है) हैं (है) ,  
-**English Gloss:** rang (in ecstasy) jahaan (world) de (of/unto) vekhadaa (watches) hain (have) ,
+**हिन्दी शब्दार्थ:** रंग (रूप/आनंद-रंग) जहान (संसार) दे (देना/संबंध) वेखदा (देखता है) हैं (बहुवचन सत्ता/होते हैं) ,  
+**English Gloss:** rang (in ecstasy) jahaan (world) de (of/unto) vekhadaa (watches) hain (have),
 
 **सोहने बाझ विचार दे दिसदे नी।**  
-**हिन्दी शब्दार्थ:** सोहने (सुंदर/मनोहर) बाझ (बिना) विचार (चिंतन/विचार) दे (के/पास) दिसदे (दिखाई देते हैं) नी (हे) ।  
-**English Gloss:** sohne (lovely/beautiful) baajh (without) vichaar (contemplation/thought) de (of/unto) disde (appear/are seen) nee (O) .
+**हिन्दी शब्दार्थ:** सोहने (सुंदर/मनोहर) बाझ (बिना) विचार (चिंतन/विचार) दे (देना/संबंध) दिसदे (दिखाई देते हैं) नी (हे) ।  
+**English Gloss:** sohne (lovely/beautiful) baajh (without) vichaar (contemplation/thought) de (of/unto) disde (appear/are seen) nee (O).
 
 **जिवें होत हबाब बहु रंग दे जी,**  
-**हिन्दी शब्दार्थ:** जिवें (जैसे) होत (दुखों से) हबाब (बुलबुला/नश्वर बुलबुला) बहु (अनेक) रंग (परम आनंद के) दे (के/पास) जी (हृदय/मन में) ,  
-**English Gloss:** jiven (like/as) hot (griefs) habaab (water bubble/ephemeral) bahu (many) rang (in ecstasy) de (of/unto) jee (my heart) ,
+**हिन्दी शब्दार्थ:** जिवें (जैसे) होत (दुखों से) हबाब (बुलबुला/नश्वर बुलबुला) बहु (अनेक) रंग (रूप/आनंद-रंग) दे (देना/संबंध) जी (प्राण/हृदय) ,  
+**English Gloss:** jiven (like/as) hot (griefs) habaab (water bubble/ephemeral) bahu (many) rang (in ecstasy) de (of/unto) jee (my heart),
 
 **अन्दर आब दे ज़रा विच दिसदे नी।**  
-**हिन्दी शब्दार्थ:** अन्दर (भीतर) आब (जल) दे (के/पास) ज़रा (क्षण भर भी) विच (में/भीतर) दिसदे (दिखाई देते हैं) नी (हे) ।  
-**English Gloss:** andar (within) aab (water) de (of/unto) zara (a moment) vich (within/in) disde (appear/are seen) nee (O) .
+**हिन्दी शब्दार्थ:** अन्दर (भीतर) आब (जल) दे (देना/संबंध) ज़रा (क्षण भर भी) विच (में/भीतर) दिसदे (दिखाई देते हैं) नी (हे) ।  
+**English Gloss:** andar (within) aab (water) de (of/unto) zara (a moment) vich (within/in) disde (appear/are seen) nee (O).
 
 **आब ख़ाक आतश बाद बहे कट्ठे,**  
 **हिन्दी शब्दार्थ:** आब (जल) ख़ाक (धूल/माटी) आतश (अग्नि) बाद (उपरान्त/बाद) बहे (बैठे/प्रवाहित हो) कट्ठे (एकत्रित/इकट्ठे) ,  
-**English Gloss:** aab (water) khaak (dust/ashes) aatash (fire) baad (after/afterward) bahe (sits/flows) katthe (gathered together) ,
+**English Gloss:** aab (water) khaak (dust/ashes) aatash (fire) baad (after/afterward) bahe (sits/flows) katthe (gathered together),
 
 **वेख अज्ज कि कल विच खिसकदे नी।**  
 **हिन्दी शब्दार्थ:** वेख (देखो) अज्ज (आज या) कि (अथवा) कल (आने वाला कल/शांति) विच (में/भीतर) खिसकदे (खिसकते हुए/फिसलते) नी (हे) ।  
-**English Gloss:** vekh (behold) ajj (today or) ki (or is it) kal (tomorrow/rest) vich (within/in) khisakde (slipping away) nee (O) .
+**English Gloss:** vekh (behold) ajj (today or) ki (or is it) kal (tomorrow/rest) vich (within/in) khisakde (slipping away) nee (O).
 
 **बुल्ल्हा शाह संभाल के वेख खां तूं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) के (करके) वेख (देखो) खां (खाऊं) तूं (तू) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) ke (and) vekh (behold) khaan (let me eat) toon (thou) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) के (संबंधसूचक अव्यय) वेख (देखो) खां (खाऊं) तूं (तू) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) ke (and) vekh (behold) khaan (let me eat) toon (thou),
 
 **सुक्ख दुक्ख सभ्भो इस किस दे नी।**  
-**हिन्दी शब्दार्थ:** सुक्ख (सुख) दुक्ख (पीड़ा) सभ्भो (समस्त/सब) इस (इस संसार का) किस (किसके) दे (के/पास) नी (हे) ।  
-**English Gloss:** sukkh (joy of) dukkh (sorrow/grief) sabh-bho (all/entirely) is (this) kis (whom) de (of/unto) nee (O) .
+**हिन्दी शब्दार्थ:** सुक्ख (सुख) दुक्ख (पीड़ा) सभ्भो (समस्त/सब) इस (यह/इसका) किस (किस व्यक्ति/किसे) दे (देना/संबंध) नी (हे) ।  
+**English Gloss:** sukkh (joy of) dukkh (sorrow/grief) sabh-bho (all/entirely) is (this) kis (whom) de (of/unto) nee (O).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'रे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+वह संसार के रंग देखता है,  
+सुंदर वस्तुएँ बिना विचार के दिखाई देती हैं।  
+जैसे अनेक रंगों के बुलबुले उठते हैं,  
+और भीतर जल में क्षण भर को दिखाई देते हैं।  
+जल, धूल, अग्नि और वायु सब साथ बहते हैं,  
+देखो, आज या कल में वे खिसक जाते हैं।  
+बुल्ले शाह, संभालकर देखो,  
+ये सारे सुख-दुख किसके हैं?  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'रे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*He sees the colors of the world;*  
+*beautiful things appear without reflection.*  
+*As bubbles arise in many colors,*  
+*they appear for a moment within the water.*  
+*Water, dust, fire, and wind flow together;*  
+*watch them slip away today or tomorrow.*  
+*Bulleh Shah, watch carefully and see:*  
+*all joy and sorrow—whose are they?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2654,52 +2548,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **जावना आवना नहीं ओथे,**  
-**हिन्दी शब्दार्थ:** जावना (जाना) आवना (आना/प्रकट होना) नहीं (नहीं है) ओथे (वहाँ) ,  
-**English Gloss:** jaavnaa (going/departing) aavnaa (coming/arriving) naheen (not) othe (there) ,
+**हिन्दी शब्दार्थ:** जावना (जाना) आवना (आना/प्रकट होना) नहीं (निषेध/अभाव) ओथे (वहाँ) ,  
+**English Gloss:** jaavnaa (going/departing) aavnaa (coming/arriving) naheen (not) othe (there),
 
 **कोह वांग हमेश अडोल है जी।**  
-**हिन्दी शब्दार्थ:** कोह (कोस (दूरी का माप)) वांग (तरह) हमेश (सदा/हमेशा) अडोल (अडिग) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** koh (league/kos (distance)) vaang (like) hamesh (forever/eternally) adol (unshakable) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** कोह (कोस (दूरी का माप)) वांग (तरह) हमेश (सदा/हमेशा) अडोल (अडिग) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** koh (league/kos (distance)) vaang (like) hamesh (forever/eternally) adol (unshakable) hai (is) jee (my heart).
 
 **जिवें बदलां दे तले चन्न चलदा,**  
-**हिन्दी शब्दार्थ:** जिवें (जैसे) बदलां (बादलों में) दे (के/पास) तले (नीचे/तलहटी में) चन्न (प्रियतम-चांद) चलदा (चलता है) ,  
-**English Gloss:** jiven (like/as) badlaan (in rainclouds) de (of/unto) tale (underneath/below) chann (radiant moon/Beloved) chaldaa (moves/travels) ,
+**हिन्दी शब्दार्थ:** जिवें (जैसे) बदलां (बादलों में) दे (देना/संबंध) तले (नीचे/तलहटी में) चन्न (प्रियतम-चांद) चलदा (चलता है) ,  
+**English Gloss:** jiven (like/as) badlaan (in rainclouds) de (of/unto) tale (underneath/below) chann (radiant moon/Beloved) chaldaa (moves/travels),
 
 **लग्गा बालकां नूं बड्डा भोल है जी।**  
-**हिन्दी शब्दार्थ:** लग्गा (लगा) बालकां (बालकों को) नूं (को) बड्डा (बड़ा/महान) भोल (भोलापन/अज्ञान) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** laggaa (struck/ignited) baalkaan (unto little children) noon (unto) baddaa (great/elder) bhol (innocence/simplicity) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** लग्गा (लगा) बालकां (बालकों को) नूं (को) बड्डा (बड़ा/महान) भोल (भोलापन/अज्ञान) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** laggaa (struck/ignited) baalkaan (unto little children) noon (unto) baddaa (great/elder) bhol (innocence/simplicity) hai (is) jee (my heart).
 
 **चले मन इन्दरी प्रान देह आदिक,**  
-**हिन्दी शब्दार्थ:** चले (चले/प्रस्थान करे) मन (चित्त) इन्दरी (इंद्रियां/विषय-वासना) प्रान (प्राण/जीवन) देह (दो) आदिक (आदि/इत्यादि) ,  
-**English Gloss:** chale (departs/walks) man (mind/heart) indree (senses/carnal senses) praan (life-breath/soul) deh (give) aadik (and the like) ,
+**हिन्दी शब्दार्थ:** चले (चले/प्रस्थान करे) मन (चित्त/अंतःकरण) इन्दरी (इंद्रियां/विषय-वासना) प्रान (प्राण/जीवन) देह (दो) आदिक (आदि/इत्यादि) ,  
+**English Gloss:** chale (departs/walks) man (mind/heart) indree (senses/carnal senses) praan (life-breath/soul) deh (give) aadik (and the like),
 
 **वोह वेखणेहार अडोल है जी।**  
-**हिन्दी शब्दार्थ:** वोह (वह) वेखणेहार (साक्षी परमात्मा/द्रष्टा) अडोल (अडिग) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** voh (he/that) vekhnehaar (The Divine Witness/Beholder) adol (unshakable) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** वोह (वह) वेखणेहार (साक्षी परमात्मा/द्रष्टा) अडोल (अडिग) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** voh (he/that) vekhnehaar (The Divine Witness/Beholder) adol (unshakable) hai (is) jee (my heart).
 
 **बुल्ल्हा शाह संभाल खुशहाल है जी,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) खुशहाल (प्रसन्न/समृद्ध) है (है कि) जी (हृदय/मन में) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) khush-haal (prosperous/joyful) hai (is) jee (my heart) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) खुशहाल (प्रसन्न/समृद्ध) है (वर्तमान स्थिति) जी (प्राण/हृदय) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) khush-haal (prosperous/joyful) hai (is) jee (my heart),
 
 **ऐन आरफ़ां दा इहो बोल है जी।**  
-**हिन्दी शब्दार्थ:** ऐन (ऐन (तत्व व ज्ञान)) आरफ़ां (ज्ञानियों) दा (द्वारा) इहो (यही मानव जीवन) बोल (वाणी/वचन) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** ain (Ain (Essence & Gnosis)) aarafaan (gnostics) da (of) iho (this very) bol (word/speech) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** ऐन (तत्व और ज्ञान) आरफ़ां (ज्ञानियों) दा (द्वारा) इहो (यही मानव जीवन) बोल (वाणी/वचन) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** ain (Ain (Essence & Gnosis)) aarafaan (gnostics) da (of) iho (this very) bol (word/speech) hai (is) jee (my heart).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'जीम' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+वहाँ न आना है न जाना,  
+वह पर्वत की तरह सदा अडिग है।  
+जैसे बादलों के नीचे चाँद चलता है,  
+वैसे ही बालकों को बड़ा भोलापन लगा रहता है।  
+मन, इंद्रियाँ, प्राण और देह सब चले जाते हैं,  
+पर वह दृष्टा अडिग रहता है।  
+बुल्ले शाह, संभालकर खुश रहो,  
+ज्ञानियों का यही ऐन वचन है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'जीम', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*There is no coming or going there;*  
+*it stands forever unmoved like a mountain.*  
+*As the moon moves beneath the clouds,*  
+*great innocence clings to children.*  
+*Mind, senses, breath, and body all pass away,*  
+*but That Seer remains unmoved.*  
+*Bulleh Shah, guard it and be joyful;*  
+*this alone is the word of the true knowers.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2728,52 +2630,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **सितम करना है जान आपनी ते,**  
-**हिन्दी शब्दार्थ:** सितम (अत्याचार/कष्ट) करना (करना है) है (है कि) जान (प्राण/जीवन) आपनी (अपनी स्वयं की) ते (ता (तौबा व पश्चाताप)) ,  
-**English Gloss:** sitam (cruelty/oppression) karanaa (to do with) hai (is) jaan (life/soul) aapni (of my own self) te (Te (Repentance)) ,
+**हिन्दी शब्दार्थ:** सितम (अत्याचार/कष्ट) करना (कर्तव्य/क्रिया) है (वर्तमान स्थिति) जान (प्राण/जीवन) आपनी (अपनी स्वयं की) ते (ता (तौबा व पश्चाताप)) ,  
+**English Gloss:** sitam (cruelty/oppression) karanaa (to do with) hai (is) jaan (life/soul) aapni (of my own self) te (Te (Repentance)),
 
 **भुल्ल आप थीं होर कुझ होवना जी।**  
-**हिन्दी शब्दार्थ:** भुल्ल (भूल) आप (अहंकार/अस्तित्व) थीं (से) होर (और अधिक) कुझ (कुछ) होवना (होना) जी (हृदय/मन में) ।  
-**English Gloss:** bhull (error) aap (selfhood/ego) theen (from) hor (further) kujh (something) hovnaa (to take place) jee (my heart) .
+**हिन्दी शब्दार्थ:** भुल्ल (भूल) आप (स्वयं) थीं (से) होर (और अधिक) कुझ (कुछ) होवना (होना) जी (प्राण/हृदय) ।  
+**English Gloss:** bhull (error) aap (selfhood/ego) theen (from) hor (further) kujh (something) hovnaa (to take place) jee (my heart).
 
 **सोईयो लिख्या शेर चितरियां ने,**  
-**हिन्दी शब्दार्थ:** सोईयो (वही) लिख्या (लिखा हुआ/प्रारब्ध) शेर (हिंसक शेरों को) चितरियां (चित्रित कीं) ने (ने (कारक)) ,  
-**English Gloss:** sooyo (that very one) likhyaa (written destiny) sher (lions) chitariyaan (painted/embroidered) ne (by (agent marker)) ,
+**हिन्दी शब्दार्थ:** सोईयो (वही) लिख्या (लिखा हुआ/प्रारब्ध) शेर (हिंसक शेरों को) चितरियां (चित्रित कीं) ने (कर्ता-चिह्न) ,  
+**English Gloss:** sooyo (that very one) likhyaa (written destiny) sher (lions) chitariyaan (painted/embroidered) ne (by (agent marker)),
 
 **सच्च जान के बालकां रोवना जी।**  
-**हिन्दी शब्दार्थ:** सच्च (सत्य) जान (प्राण/जीवन) के (करके) बालकां (बालकों को) रोवना (रोना/विलाप) जी (हृदय/मन में) ।  
-**English Gloss:** sachch (truth) jaan (life/soul) ke (and) baalkaan (unto little children) rovnaa (weeping/crying) jee (my heart) .
+**हिन्दी शब्दार्थ:** सच्च (सत्य) जान (प्राण/जीवन) के (संबंधसूचक अव्यय) बालकां (बालकों को) रोवना (रोना/विलाप) जी (प्राण/हृदय) ।  
+**English Gloss:** sachch (truth) jaan (life/soul) ke (and) baalkaan (unto little children) rovnaa (weeping/crying) jee (my heart).
 
 **ज़रा मौल नाहीं वेख भुल्ल नाहीं,**  
 **हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) मौल (मूल्य/मोल) नाहीं (नहीं) वेख (देखो) भुल्ल (भूल) नाहीं (नहीं) ,  
-**English Gloss:** zara (a moment) maul (price/worth) naaheen (not) vekh (behold) bhull (error) naaheen (not) ,
+**English Gloss:** zara (a moment) maul (price/worth) naaheen (not) vekh (behold) bhull (error) naaheen (not),
 
 **लग्गा चिकड़ों जान क्युं धोवना जी,**  
-**हिन्दी शब्दार्थ:** लग्गा (लगा) चिकड़ों (कीचड़ से) जान (प्राण/जीवन) क्युं (क्यों) धोवना (धोना/पवित्र करना) जी (हृदय/मन में) ,  
-**English Gloss:** laggaa (struck/ignited) chikadon (from mire/mud) jaan (life/soul) kyun (why) dhovnaa (to wash/cleanse) jee (my heart) ,
+**हिन्दी शब्दार्थ:** लग्गा (लगा) चिकड़ों (कीचड़ से) जान (प्राण/जीवन) क्युं (क्यों) धोवना (धोना/पवित्र करना) जी (प्राण/हृदय) ,  
+**English Gloss:** laggaa (struck/ignited) chikadon (from mire/mud) jaan (life/soul) kyun (why) dhovnaa (to wash/cleanse) jee (my heart),
 
 **बुल्ल्हा शाह ज़ंजाल नहीं मूल कोई,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) ज़ंजाल (जंजाल/सांसारिक बंधन) नहीं (नहीं है) मूल (जड़) कोई (कोई भी) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) zanjaal (worldly entanglement/trap) naheen (not) mool (root/origin) koyi (anyone) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) ज़ंजाल (जंजाल/सांसारिक बंधन) नहीं (निषेध/अभाव) मूल (जड़) कोई (अनिश्चित व्यक्ति) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) zanjaal (worldly entanglement/trap) naheen (not) mool (root/origin) koyi (anyone),
 
 **जान बुझ्झ के भुल्ल खलोवना जी।**  
-**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) बुझ्झ (समझ लो/बूझो) के (करके) भुल्ल (भूल) खलोवना (खड़ा होना/ठहरना) जी (हृदय/मन में) ।  
-**English Gloss:** jaan (life/soul) bujhh (comprehend/discern) ke (and) bhull (error) khalovnaa (to stand/abide) jee (my heart) .
+**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) बुझ्झ (समझ लो/बूझो) के (संबंधसूचक अव्यय) भुल्ल (भूल) खलोवना (खड़ा होना/ठहरना) जी (प्राण/हृदय) ।  
+**English Gloss:** jaan (life/soul) bujhh (comprehend/discern) ke (and) bhull (error) khalovnaa (to stand/abide) jee (my heart).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'सीन' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+अपने प्राणों पर सितम सहो,  
+अपने आप को भुलाकर कुछ और होने दो।  
+वही लिखा था, शेरों को चित्रित किया गया,  
+और सत्य जानकर बालक रोते हैं।  
+क्षण भर भी मोल नहीं, देखो भूल मत करो;  
+कीचड़ लग जाए तो जीवन को क्यों न धोओ?  
+बुल्ले शाह, इस जंजाल की कोई जड़ नहीं;  
+जान-बूझकर भूलकर मत खड़े रहो।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'सीन', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Afflict your own self;*  
+*forget yourself and let something else happen.*  
+*The same was written; the lions were painted,*  
+*and knowing the truth, children weep.*  
+*Without a moment's heed, see that you do not err;*  
+*once stained with mud, why not wash your life clean?*  
+*Bulleh Shah, this snare has no root at all;*  
+*knowingly, do not stand forgetful.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2802,52 +2712,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **शुबा नहीं कोयी ज़रा इस में,**  
-**हिन्दी शब्दार्थ:** शुबा (संदेह/संशय) नहीं (नहीं है) कोयी (कोई) ज़रा (क्षण भर भी) इस (इस संसार का) में (में/भीतर) ,  
-**English Gloss:** shubaa (doubt/skepticism) naheen (not) koyee (anyone) zara (a moment) is (this) men (in/within) ,
+**हिन्दी शब्दार्थ:** शुबा (संदेह/संशय) नहीं (निषेध/अभाव) कोयी (कोई) ज़रा (क्षण भर भी) इस (यह/इसका) में (भीतर) ,  
+**English Gloss:** shubaa (doubt/skepticism) naheen (not) koyee (anyone) zara (a moment) is (this) men (in/within),
 
 **सदा आपना आप सरूप है जी।**  
-**हिन्दी शब्दार्थ:** सदा (सर्वदा/सदा) आपना (अपना) आप (अहंकार/अस्तित्व) सरूप (स्वरूप/दिव्य रूप) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** sadaa (always/forever) aapna (His) aap (selfhood/ego) saroop (true spiritual form) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** सदा (सर्वदा) आपना (अपना) आप (स्वयं) सरूप (स्वरूप/दिव्य रूप) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** sadaa (always/forever) aapna (His) aap (selfhood/ego) saroop (true spiritual form) hai (is) jee (my heart).
 
 **नहीं ग्यान अग्यान दी ठौर ओहां,**  
-**हिन्दी शब्दार्थ:** नहीं (नहीं है) ग्यान (आत्म-ज्ञान/ब्रह्मज्ञान) अग्यान (अज्ञान) दी (की) ठौर (स्थान-) ओहां (उन्हें/वहाँ) ,  
-**English Gloss:** naheen (not) gyaan (spiritual wisdom/gnosis) agyaan (ignorance) di (the) thaur (in every place) ohaan (them/there) ,
+**हिन्दी शब्दार्थ:** नहीं (निषेध/अभाव) ग्यान (आत्म-ज्ञान/ब्रह्मज्ञान) अग्यान (अज्ञान) दी (की) ठौर (स्थान-) ओहां (उन्हें/वहाँ) ,  
+**English Gloss:** naheen (not) gyaan (spiritual wisdom/gnosis) agyaan (ignorance) di (the) thaur (in every place) ohaan (them/there),
 
 **कहां सूरमें छाउं और धूप है जी।**  
-**हिन्दी शब्दार्थ:** कहां (कहाँ) सूरमें (सूरमे/वीर) छाउं (छाया/शीतल छांव) और (और/भिन्न) धूप (धूप/तपन) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** kahaan (where) soorme (warriors/heroes) chhaaun (shade/shelter) aur (other/different) dhoop (scorching sunlight) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** कहां (कहाँ) सूरमें (सूरमे/वीर) छाउं (छाया/शीतल छांव) और (तथा/अतिरिक्त) धूप (धूप/तपन) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** kahaan (where) soorme (warriors/heroes) chhaaun (shade/shelter) aur (other/different) dhoop (scorching sunlight) hai (is) jee (my heart).
 
 **पड़ा सेज है माहीं मैं सही सोया,**  
-**हिन्दी शब्दार्थ:** पड़ा (पड़ा हुआ) सेज (प्रेम-शय्या) है (है कि) माहीं (भीतर/में) मैं (मैंने) सही (सच्चा) सोया (अज्ञान की गहरी नींद सोया) ,  
-**English Gloss:** padaa (lying fallen) sej (bridal bed of union) hai (is) maaheen (within/inside) main (I) sahi (the true) soyaa (slept in ignorance) ,
+**हिन्दी शब्दार्थ:** पड़ा (पड़ा हुआ) सेज (प्रेम-शय्या) है (वर्तमान स्थिति) माहीं (भीतर/में) मैं (स्वयं/वक्ता) सही (सच्चा) सोया (अज्ञान की गहरी नींद सोया) ,  
+**English Gloss:** padaa (lying fallen) sej (bridal bed of union) hai (is) maaheen (within/inside) main (I) sahi (the true) soyaa (slept in ignorance),
 
 **कूड़ा सुख़न का रंग अर भूप है जी।**  
-**हिन्दी शब्दार्थ:** कूड़ा (झूठा/नश्वर मिथ्या) सुख़न (और शब्दों को) का (से) रंग (परम आनंद के) अर (और/तथा) भूप (राजा/नृप) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** koodaa (false/ephemeral lie) sukhan (speech) kaa (from) rang (in ecstasy) ar (and) bhoop (king/monarch) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** कूड़ा (झूठा/नश्वर मिथ्या) सुख़न (और शब्दों को) का (संबंधसूचक) रंग (रूप/आनंद-रंग) अर (और/तथा) भूप (राजा/नृप) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** koodaa (false/ephemeral lie) sukhan (speech) kaa (from) rang (in ecstasy) ar (and) bhoop (king/monarch) hai (is) jee (my heart).
 
 **बुल्ल्हा शाह संभाल जब मूल वेखां,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) जब (जब/जिस काल) मूल (जड़) वेखां (देखूँ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) jab (when) mool (root/origin) vekhaan (let me see) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) जब (जिस समय) मूल (जड़) वेखां (देखूँ) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) jab (when) mool (root/origin) vekhaan (let me see),
 
 **ठौर ठौर में अपने अनूप है जी।**  
-**हिन्दी शब्दार्थ:** ठौर (स्थान-) ठौर (स्थान-) में (में/भीतर) अपने (अपने/स्वयं के) अनूप (अनुपम) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** thaur (in every place) thaur (in every place) men (in/within) apne (one's own) anoop (peerless) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** ठौर (स्थान-) ठौर (स्थान-) में (भीतर) अपने (स्वयं के) अनूप (अनुपम) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** thaur (in every place) thaur (in every place) men (in/within) apne (one's own) anoop (peerless) hai (is) jee (my heart).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'शीन' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+इसमें कण भर भी संदेह नहीं,  
+वह सदा अपने ही स्वरूप में है।  
+वहाँ ज्ञान या अज्ञान का कोई स्थान नहीं,  
+वहाँ वीरों को छाँव या धूप कहाँ मिलेगी?  
+सेज भीतर बिछी है, मैं सचमुच सो गया,  
+झूठे वचनों का रंग और राजसी ठाठ सब दिखावा है।  
+बुल्ले शाह, जब मूल को देखो तो संभलो;  
+हर-हर स्थान में वह अपने अनूप रूप में है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'शीन', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*There is no doubt in this at all—*  
+*He is forever His own true form.*  
+*There is no place of knowledge or ignorance there,*  
+*where would heroes find shade or sunshine?*  
+*The bed is laid within; I have truly slept,*  
+*false speech and royal pomp are mere show.*  
+*Bulleh Shah, guard yourself when you see the root;*  
+*in every place He is incomparably present.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2876,52 +2794,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **सबर करना आया नबी उत्ते,**  
-**हिन्दी शब्दार्थ:** सबर (धैर्य/संतोष (सब्र)) करना (करना है) आया (आ गया है) नबी (पैग़म्बर के) उत्ते (ऊपर) ,  
-**English Gloss:** sabar (patience/endurance) karanaa (to do with) aaya (has gripped) nabee (of Prophet) utte (upon) ,
+**हिन्दी शब्दार्थ:** सबर (धैर्य/संतोष (सब्र)) करना (कर्तव्य/क्रिया) आया (प्रकट हुआ/पहुँचा) नबी (पैग़म्बर के) उत्ते (ऊपर) ,  
+**English Gloss:** sabar (patience/endurance) karanaa (to do with) aaya (has gripped) nabee (of Prophet) utte (upon),
 
 **वेख रंग ना चित डोलाईए जी।**  
-**हिन्दी शब्दार्थ:** वेख (देखो) रंग (परम आनंद के) ना (नहीं) चित (चित्त/ध्यान में) डोलाईए (डोलना/विचलित होना) जी (हृदय/मन में) ।  
-**English Gloss:** vekh (behold) rang (in ecstasy) naa (not/nor) chit (heart/mind) dolaaeee (one should vacillate) jee (my heart) .
+**हिन्दी शब्दार्थ:** वेख (देखो) रंग (रूप/आनंद-रंग) ना (नहीं) चित (चित्त/ध्यान में) डोलाईए (डोलना/विचलित होना) जी (प्राण/हृदय) ।  
+**English Gloss:** vekh (behold) rang (in ecstasy) naa (not/nor) chit (heart/mind) dolaaeee (one should vacillate) jee (my heart).
 
 **सदा तुख़म दी तरफ़ निगाह करनी,**  
-**हिन्दी शब्दार्थ:** सदा (सर्वदा/सदा) तुख़म (बीज/अंकुर) दी (की) तरफ़ (दिशा/ओर) निगाह (दृष्टि) करनी (कर्म/सदाचार) ,  
-**English Gloss:** sadaa (always/forever) tukham (seed/origin) di (the) taraf (side/direction) nigaah (gaze) karnee (righteous deeds/actions) ,
+**हिन्दी शब्दार्थ:** सदा (सर्वदा) तुख़म (बीज/अंकुर) दी (की) तरफ़ (दिशा/ओर) निगाह (दृष्टि) करनी (कर्म/आचरण) ,  
+**English Gloss:** sadaa (always/forever) tukham (seed/origin) di (the) taraf (side/direction) nigaah (gaze) karnee (righteous deeds/actions),
 
 **पात फूल के ओर ना जाईए जी।**  
-**हिन्दी शब्दार्थ:** पात (पत्ता/मर्यादा) फूल (फूलों का) के (करके) ओर (तरफ/दिशा) ना (नहीं) जाईए (जाएं) जी (हृदय/मन में) ।  
-**English Gloss:** paat (leaf/honor) phool (blossoms') ke (and) or (direction/toward) naa (not/nor) jaaeee (let us go) jee (my heart) .
+**हिन्दी शब्दार्थ:** पात (पत्ता/मर्यादा) फूल (पुष्प) के (संबंधसूचक अव्यय) ओर (तरफ/दिशा) ना (नहीं) जाईए (जाएं) जी (प्राण/हृदय) ।  
+**English Gloss:** paat (leaf/honor) phool (blossoms') ke (and) or (direction/toward) naa (not/nor) jaaeee (let us go) jee (my heart).
 
 **जोयी आए और जाए इक रहे नाहीं,**  
-**हिन्दी शब्दार्थ:** जोयी (खोजी/देखी) आए (आ गए) और (और/भिन्न) जाए (पुत्र/जन्मे हैं) इक (एक ही) रहे (रहे हैं पर) नाहीं (नहीं) ,  
-**English Gloss:** joyee (sought/looked for) aaye (came) aur (other/different) jaae (sons/born of) ik (in one) rahe (remain) naaheen (not) ,
+**हिन्दी शब्दार्थ:** जोयी (खोजी/देखी) आए (आ पहुँचे) और (तथा/अतिरिक्त) जाए (पुत्र/जन्मे हैं) इक (एक ही) रहे (स्थित रहे) नाहीं (नहीं) ,  
+**English Gloss:** joyee (sought/looked for) aaye (came) aur (other/different) jaae (sons/born of) ik (in one) rahe (remain) naaheen (not),
 
 **तां सो कौन दानश जीउं लाईए जी।**  
-**हिन्दी शब्दार्थ:** तां (तो) सो (वह) कौन (कौन व्यक्ति/किसे) दानश (बुद्धि/विवेक) जीउं (जैसे/ज्यों) लाईए (लगा दी जाए) जी (हृदय/मन में) ।  
-**English Gloss:** taan (then) so (that) kaun (who) daanash (wisdom/insight) jeeun (like/as) laaeee (let us set to) jee (my heart) .
+**हिन्दी शब्दार्थ:** तां (तो) सो (वह) कौन (कौन व्यक्ति) दानश (बुद्धि/विवेक) जीउं (जैसे/ज्यों) लाईए (लगा दी जाए) जी (प्राण/हृदय) ।  
+**English Gloss:** taan (then) so (that) kaun (who) daanash (wisdom/insight) jeeun (like/as) laaeee (let us set to) jee (my heart).
 
 **बुल्ल्हा शाह संभाल ख़ुद खंड नाहीं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) ख़ुद (स्वयं) खंड (शर्करा/टुकड़ा) नाहीं (नहीं) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) khud (oneself/Himself) khand (sugar/portion) naaheen (not) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) ख़ुद (स्वयं) खंड (शर्करा/टुकड़ा) नाहीं (नहीं) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) khud (oneself/Himself) khand (sugar/portion) naaheen (not),
 
 **जिस चहे फूल तिसे क्युं खाईए जी।**  
-**हिन्दी शब्दार्थ:** जिस (जिसके विरह में) चहे (चाहे/इच्छा करे) फूल (फूलों का) तिसे (उसको) क्युं (क्यों) खाईए (खाना चाहिए) जी (हृदय/मन में) ।  
-**English Gloss:** jis (for whom) chahe (desires/wishes) phool (blossoms') tise (unto that one) kyun (why) khaaeee (one should partake) jee (my heart) .
+**हिन्दी शब्दार्थ:** जिस (संबंधवाचक) चहे (चाहे/इच्छा करे) फूल (पुष्प) तिसे (उसको) क्युं (क्यों) खाईए (खाना चाहिए) जी (प्राण/हृदय) ।  
+**English Gloss:** jis (for whom) chahe (desires/wishes) phool (blossoms') tise (unto that one) kyun (why) khaaeee (one should partake) jee (my heart).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'सुआद' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+नबी पर धैर्य उतरा,  
+देखो, कोई रंग तुम्हारे चित को डुबोए नहीं।  
+सदा बीज की ओर दृष्टि रखो,  
+पत्ते और फूल की ओर मत जाओ।  
+जो खोजी आता-जाता है, वह एक नहीं रहता,  
+तो उस जीवन में किसे बुद्धिमान कहें?  
+बुल्ले शाह, संभलो—तुम टुकड़े नहीं हो;  
+जिस फूल की चाह न हो, उसे क्यों खाओ?  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'सुआद', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Patience came upon the Prophet,*  
+*see that no color unsettles your heart.*  
+*Always turn your gaze toward the seed,*  
+*and do not go toward leaf or flower.*  
+*The seeker who comes and goes does not remain one;*  
+*then who can be called wise in this life?*  
+*Bulleh Shah, guard yourself—you are no fragment;*  
+*why eat a flower without desire for it?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -2950,52 +2876,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ज़िकर और फ़िकर को छोड़ दीजे,**  
-**हिन्दी शब्दार्थ:** ज़िकर (ईश-स्मरण (ज़िक्र)) और (और/भिन्न) फ़िकर (चिंता/फिक्र) को (को/की ओर) छोड़ (छोड़कर) दीजे (दीजिए) ,  
-**English Gloss:** zikar (Divine Remembrance (dhikr)) aur (other/different) fikar (worry/worldly concern) ko (unto/to) chhod (leaving) deeje (please grant) ,
+**हिन्दी शब्दार्थ:** ज़िकर (ईश-स्मरण (ज़िक्र)) और (तथा/अतिरिक्त) फ़िकर (चिंता/फिक्र) को (कर्म-चिह्न/ओर) छोड़ (छोड़कर) दीजे (दीजिए) ,  
+**English Gloss:** zikar (Divine Remembrance (dhikr)) aur (other/different) fikar (worry/worldly concern) ko (unto/to) chhod (leaving) deeje (please grant),
 
 **कीजो नहीं कुझ यही पछानना एं।**  
-**हिन्दी शब्दार्थ:** कीजो (कीजिए) नहीं (नहीं है) कुझ (कुछ) यही (यही सत्य) पछानना (पहचानना) एं (है) ।  
-**English Gloss:** keejo (do ye) naheen (not) kujh (something) yahee (this very Truth) pachhaannaa (to recognize) en (you) .
+**हिन्दी शब्दार्थ:** कीजो (कीजिए) नहीं (निषेध/अभाव) कुझ (कुछ) यही (यही सत्य) पछानना (पहचानना) एं (है) ।  
+**English Gloss:** keejo (do ye) naheen (not) kujh (something) yahee (this very Truth) pachhaannaa (to recognize) en (you).
 
 **जा सौं उठ्या ताहीं के बीच डालों,**  
-**हिन्दी शब्दार्थ:** जा (जाकर) सौं (शपथ/कसम) उठ्या (उठ बैठा/जाग गया) ताहीं (तभी/इसी कारण) के (करके) बीच (मध्य में/भीतर) डालों (शाखा से/डाल से) ,  
-**English Gloss:** ja (going) saun (sacred oath) uthyaa (awoke/arose) taaheen (therefore/thence) ke (and) beech (amidst/within) daalon (from the branch) ,
+**हिन्दी शब्दार्थ:** जा (जाकर) सौं (शपथ/कसम) उठ्या (उठ बैठा/जाग गया) ताहीं (तभी/इसी कारण) के (संबंधसूचक अव्यय) बीच (मध्य में/भीतर) डालों (शाखा से/डाल से) ,  
+**English Gloss:** ja (going) saun (sacred oath) uthyaa (awoke/arose) taaheen (therefore/thence) ke (and) beech (amidst/within) daalon (from the branch),
 
 **होए अडोल वेखे आप चानना एं।**  
-**हिन्दी शब्दार्थ:** होए (होते हैं) अडोल (अडिग) वेखे (देखे) आप (अहंकार/अस्तित्व) चानना (प्रकाश/उजाला) एं (है) ।  
-**English Gloss:** hoe (become) adol (unshakable) vekhe (sees) aap (selfhood/ego) chaananaa (illumination/radiance) en (you) .
+**हिन्दी शब्दार्थ:** होए (होते हैं) अडोल (अडिग) वेखे (देखे) आप (स्वयं) चानना (प्रकाश/उजाला) एं (है) ।  
+**English Gloss:** hoe (become) adol (unshakable) vekhe (sees) aap (selfhood/ego) chaananaa (illumination/radiance) en (you).
 
 **सदा चीज़ ना पैद है वेखीए जी,**  
-**हिन्दी शब्दार्थ:** सदा (सर्वदा/सदा) चीज़ (वस्तु/तत्व) ना (नहीं) पैद (अंत, सीमा, विनाश) है (है कि) वेखीए (देखना चाहिए) जी (हृदय/मन में) ,  
-**English Gloss:** sadaa (always/forever) cheez (substance/thing) naa (not/nor) paid (perishing, end, extinction) hai (is) vekheee (one should behold) jee (my heart) ,
+**हिन्दी शब्दार्थ:** सदा (सर्वदा) चीज़ (वस्तु/तत्व) ना (नहीं) पैद (अंत, सीमा, विनाश) है (वर्तमान स्थिति) वेखीए (देखना चाहिए) जी (प्राण/हृदय) ,  
+**English Gloss:** sadaa (always/forever) cheez (substance/thing) naa (not/nor) paid (perishing, end, extinction) hai (is) vekheee (one should behold) jee (my heart),
 
 **मेरे मेरे कर जिया मैं जानना एं।**  
-**हिन्दी शब्दार्थ:** मेरे (पर मेरे) मेरे (पर मेरे) कर (करके) जिया (और जीवन) मैं (मैंने) जानना (जानना/पहचानना) एं (है) ।  
-**English Gloss:** mere (my) mere (my) kar (doing) jiyaa (life/soul) main (I) jaannaa (to know/comprehend) en (you) .
+**हिन्दी शब्दार्थ:** मेरे (मेरा/संबंधित) मेरे (मेरा/संबंधित) कर (करके/क्रिया) जिया (और जीवन) मैं (स्वयं/वक्ता) जानना (जानना/पहचानना) एं (है) ।  
+**English Gloss:** mere (my) mere (my) kar (doing) jiyaa (life/soul) main (I) jaannaa (to know/comprehend) en (you).
 
 **बुल्ल्हा शाह संभाल तूं आप ताईं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (अहंकार/अस्तित्व) ताईं (तक/समीप) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (स्वयं) ताईं (तक/समीप) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto),
 
 **तूं तां सदा अनन्द हैं चानना एं।**  
-**हिन्दी शब्दार्थ:** तूं (तू) तां (तो) सदा (सर्वदा/सदा) अनन्द (परमानंद) हैं (है) चानना (प्रकाश/उजाला) एं (है) ।  
-**English Gloss:** toon (thou) taan (then) sadaa (always/forever) anand (bliss) hain (have) chaananaa (illumination/radiance) en (you) .
+**हिन्दी शब्दार्थ:** तूं (तू) तां (तो) सदा (सर्वदा) अनन्द (परमानंद) हैं (बहुवचन सत्ता/होते हैं) चानना (प्रकाश/उजाला) एं (है) ।  
+**English Gloss:** toon (thou) taan (then) sadaa (always/forever) anand (bliss) hain (have) chaananaa (illumination/radiance) en (you).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ुआद' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+ज़िक्र और फिक्र को छोड़ दो,  
+और कुछ मत करो—बस इसी को पहचानो।  
+जब नींद से उठो, तब डालों के बीच  
+अडिग होकर अपना प्रकाश देखो।  
+सदा देखो कि किसी वस्तु का अंत नहीं होता,  
+मेरा-मेरा करते हुए जीवन को जानो।  
+बुल्ले शाह, अपनी रक्षा करो,  
+तू सदा आनंद का प्रकाश है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ज़ुआद', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Leave aside remembrance and worry;*  
+*do nothing else—recognize this.*  
+*When you rise from sleep, among the branches*  
+*the unmoved sees its own light.*  
+*See that no thing has a permanent end;*  
+*know life as the repeated cry of 'mine, mine'.*  
+*Bulleh Shah, guard yourself within,*  
+*you are forever the light of bliss.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3025,51 +2959,59 @@
 
 **तौर महबूब दा जिन्हां डिट्ठा,**  
 **हिन्दी शब्दार्थ:** तौर (रीति/ढंग) महबूब (प्रियतम) दा (द्वारा) जिन्हां (जिन्होंने) डिट्ठा (देखा) ,  
-**English Gloss:** taur (manner/way) mahaboob (Beloved) da (of) jinhaan (those who) ditthaa (saw/beheld) ,
+**English Gloss:** taur (manner/way) mahaboob (Beloved) da (of) jinhaan (those who) ditthaa (saw/beheld),
 
 **तिन्हां दूयी तरफों मुक्ख मोड़्या ई।**  
 **हिन्दी शब्दार्थ:** तिन्हां (उनको/उन्हें) दूयी (द्वैत-भाव) तरफों (ओर से) मुक्ख (मुखड़े को) मोड़्या (मोड़ दिया) ई (तुमने) ।  
-**English Gloss:** tinhaan (unto them) dooyee (duality/otherness) tarafon (from the direction of) mukkh (face) modyaa (turned aside) ee (you) .
+**English Gloss:** tinhaan (unto them) dooyee (duality/otherness) tarafon (from the direction of) mukkh (face) modyaa (turned aside) ee (you).
 
 **कोयी लटक प्यारे दी लुट्ट लीती,**  
-**हिन्दी शब्दार्थ:** कोयी (कोई) लटक (मोहक गति/चाल) प्यारे (प्रियतम के विरह बाणों ने) दी (की) लुट्ट (लूट लो) लीती (ली) ,  
-**English Gloss:** koyee (anyone) latak (graceful sway/charm) pyaare (by the Beloved's darts) di (the) lutt (plunder) leettee (taken) ,
+**हिन्दी शब्दार्थ:** कोयी (कोई) लटक (मोहक गति/चाल) प्यारे (प्रियतम) दी (की) लुट्ट (लूट लो) लीती (ली) ,  
+**English Gloss:** koyee (anyone) latak (graceful sway/charm) pyaare (by the Beloved's darts) di (the) lutt (plunder) leettee (taken),
 
 **हटे नहीं ऐसा जी जोड़्या ई।**  
-**हिन्दी शब्दार्थ:** हटे (हट जाए/मुड़ जाए) नहीं (नहीं है) ऐसा (ऐसा/इस प्रकार का) जी (हृदय/मन में) जोड़्या (जोड़ दिया) ई (तुमने) ।  
-**English Gloss:** hate (turns back) naheen (not) aisaa (such/like this) jee (my heart) joadyaa (united/joined) ee (you) .
+**हिन्दी शब्दार्थ:** हटे (हट जाए/मुड़ जाए) नहीं (निषेध/अभाव) ऐसा (इस प्रकार का) जी (प्राण/हृदय) जोड़्या (जोड़ दिया) ई (तुमने) ।  
+**English Gloss:** hate (turns back) naheen (not) aisaa (such/like this) jee (my heart) joadyaa (united/joined) ee (you).
 
 **अट्ठे पहर मसतान दीवान फिरदे,**  
-**हिन्दी शब्दार्थ:** अट्ठे (आठों पहर) पहर (पहर (तीन घंटे का काल)) मसतान (प्रेम-मत्त/मस्ताना) दीवान (दीवान/न्यायालय) फिरदे (भटकते हैं) ,  
-**English Gloss:** atthe (eight watches) pahar (pahar (watch of three hours)) mastaan (intoxicated lovers) deevaan (royal assembly/court) phirde (they wander) ,
+**हिन्दी शब्दार्थ:** अट्ठे (आठों पहर) पहर (तीन घंटे का समय) मसतान (प्रेम-मत्त/मस्ताना) दीवान (दीवान/न्यायालय) फिरदे (भटकते हैं) ,  
+**English Gloss:** atthe (eight watches) pahar (pahar (watch of three hours)) mastaan (intoxicated lovers) deevaan (royal assembly/court) phirde (they wander),
 
 **उन्हां पैर आलूद ना बोड़्या ई।**  
 **हिन्दी शब्दार्थ:** उन्हां (उनको) पैर (चरण/पैर) आलूद (सने हुए/लिप्त) ना (नहीं) बोड़्या (डुबो दिया) ई (तुमने) ।  
-**English Gloss:** unhaan (them) pair (feet/steps) aalood (polluted/stained) naa (not/nor) bodyaa (drowned/sank) ee (you) .
+**English Gloss:** unhaan (them) pair (feet/steps) aalood (polluted/stained) naa (not/nor) bodyaa (drowned/sank) ee (you).
 
 **बुल्ल्हा शाह उह आप महबूब होए,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) उह (उसे) आप (अहंकार/अस्तित्व) महबूब (प्रियतम) होए (होते हैं) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) uh (him) aap (selfhood/ego) mahaboob (Beloved) hoe (become) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) उह (उसे) आप (स्वयं) महबूब (प्रियतम) होए (होते हैं) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) uh (him) aap (selfhood/ego) mahaboob (Beloved) hoe (become),
 
 **शौंक यार दे कुफ़र सभ तोड़्या ई।**  
-**हिन्दी शब्दार्थ:** शौंक (प्रेम-शौक/उमंग) यार (सखा/प्रियतम) दे (के/पास) कुफ़र (कुफ़्र/अधर्म) सभ (सब/सम्पूर्ण) तोड़्या (तोड़ दिया) ई (तुमने) ।  
-**English Gloss:** shaunk (ardent passion/zeal) yaar (Friend/Beloved) de (of/unto) kufar (infidelity/heresy) sabh (all) todyaa (shattered/severed) ee (you) .
+**हिन्दी शब्दार्थ:** शौंक (प्रेम-शौक/उमंग) यार (प्रियतम/सखा) दे (देना/संबंध) कुफ़र (कुफ़्र/अधर्म) सभ (सब/सम्पूर्ण) तोड़्या (तोड़ दिया) ई (तुमने) ।  
+**English Gloss:** shaunk (ardent passion/zeal) yaar (Friend/Beloved) de (of/unto) kufar (infidelity/heresy) sabh (all) todyaa (shattered/severed) ee (you).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'तोए' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+जिन्होंने महबूब का रंग-ढंग देख लिया,  
+उन्होंने दोनों ओर से मुख मोड़ लिया।  
+जिसने प्रियतम की मोहक छवि का रस पा लिया,  
+वह हटता नहीं—उसका जी जुड़ गया।  
+वह आठों पहर मस्ताने दीवाने बनकर फिरता है,  
+पर उसके पैर कीचड़ से सने नहीं होते।  
+बुल्ले शाह, वही स्वयं महबूब बन जाता है,  
+और यार के शौक में सारा कुफ़्र तोड़ देता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'तोए', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Those who have seen the ways of the Beloved,*  
+*have turned their faces away from both sides.*  
+*Whoever has tasted the Beloved's charming grace,*  
+*does not withdraw—such a heart has been joined.*  
+*All eight watches they wander love-intoxicated,*  
+*yet their feet are not soiled by the mire.*  
+*Bulleh Shah, that one becomes the Beloved himself,*  
+*and breaks every infidelity in love of the Friend.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3098,52 +3040,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **जुदा नाहीं तेरा यार तैं थीं,**  
-**हिन्दी शब्दार्थ:** जुदा (अलग/पृथक) नाहीं (नहीं) तेरा (तेरा/तुम्हारा) यार (सखा/प्रियतम) तैं (तूने) थीं (से) ,  
-**English Gloss:** judaa (separated/apart) naaheen (not) teraa (thy/thine) yaar (Friend/Beloved) tain (thou) theen (from) ,
+**हिन्दी शब्दार्थ:** जुदा (अलग/पृथक) नाहीं (नहीं) तेरा (तुम्हारा) यार (प्रियतम/सखा) तैं (तूने) थीं (से) ,  
+**English Gloss:** judaa (separated/apart) naaheen (not) teraa (thy/thine) yaar (Friend/Beloved) tain (thou) theen (from),
 
 **फिरें ढूंडदा किस नूं दस्स मैनूं।**  
-**हिन्दी शब्दार्थ:** फिरें (तू भटके/घूमे) ढूंडदा (खोजता है) किस (किसके) नूं (को) दस्स (बताओ) मैनूं (मुझे विरह की) ।  
-**English Gloss:** phiren (thou wanderest) dhoonddaa (searches for) kis (whom) noon (unto) dass (tell) mainoon (unto me) .
+**हिन्दी शब्दार्थ:** फिरें (तू भटके/घूमे) ढूंडदा (खोजता है) किस (किस व्यक्ति/किसे) नूं (को) दस्स (बताओ) मैनूं (मुझे विरह की) ।  
+**English Gloss:** phiren (thou wanderest) dhoonddaa (searches for) kis (whom) noon (unto) dass (tell) mainoon (unto me).
 
 **पहलों ढूंडनेहार नूं ढूंड खां जी,**  
-**हिन्दी शब्दार्थ:** पहलों (पहले) ढूंडनेहार (सच्चा खोजी) नूं (को) ढूंड (तलाश/खोज) खां (खाऊं) जी (हृदय/मन में) ,  
-**English Gloss:** pahalon (first) dhoondnehaar (true spiritual seeker) noon (unto) dhoond (search/quest) khaan (let me eat) jee (my heart) ,
+**हिन्दी शब्दार्थ:** पहलों (पहले) ढूंडनेहार (सच्चा खोजी) नूं (को) ढूंड (तलाश/खोज) खां (खाऊं) जी (प्राण/हृदय) ,  
+**English Gloss:** pahalon (first) dhoondnehaar (true spiritual seeker) noon (unto) dhoond (search/quest) khaan (let me eat) jee (my heart),
 
 **पिच्छे पिच्छे परतच्छ गहरे रस तैनूं।**  
 **हिन्दी शब्दार्थ:** पिच्छे (पीछे) पिच्छे (पीछे) परतच्छ (प्रत्यक्ष) गहरे (अगाध/गहरे) रस (अमृत-रस) तैनूं (तुझे) ।  
-**English Gloss:** pichchhe (behind) pichchhe (behind) partachchh (visible/manifest) gahre (deep/abyssal) ras (nectar) tainoon (unto thee) .
+**English Gloss:** pichchhe (behind) pichchhe (behind) partachchh (visible/manifest) gahre (deep/abyssal) ras (nectar) tainoon (unto thee).
 
 **मत तूं ईं होवें आप यार सभ दा,**  
-**हिन्दी शब्दार्थ:** मत (और मति का रहस्य) तूं (तू) ईं (यही/यह) होवें (हो जाए) आप (अहंकार/अस्तित्व) यार (सखा/प्रियतम) सभ (सब/सम्पूर्ण) दा (द्वारा) ,  
-**English Gloss:** mat (wisdom) toon (thou) een (this very) hoven (becomest) aap (selfhood/ego) yaar (Friend/Beloved) sabh (all) da (of) ,
+**हिन्दी शब्दार्थ:** मत (निषेध/मति) तूं (तू) ईं (यही/यह) होवें (हो जाए) आप (स्वयं) यार (प्रियतम/सखा) सभ (सब/सम्पूर्ण) दा (द्वारा) ,  
+**English Gloss:** mat (wisdom) toon (thou) een (this very) hoven (becomest) aap (selfhood/ego) yaar (Friend/Beloved) sabh (all) da (of),
 
 **फिरें ढूंडदा जंगलां विच जीहनूं।**  
 **हिन्दी शब्दार्थ:** फिरें (तू भटके/घूमे) ढूंडदा (खोजता है) जंगलां (वनों में/जंगलों में) विच (में/भीतर) जीहनूं (जिसको) ।  
-**English Gloss:** phiren (thou wanderest) dhoonddaa (searches for) janglaan (in dense forests) vich (within/in) jeehnoon (unto whom) .
+**English Gloss:** phiren (thou wanderest) dhoonddaa (searches for) janglaan (in dense forests) vich (within/in) jeehnoon (unto whom).
 
 **बुल्ल्हा शाह तूं आप महबूब प्यारा,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) तूं (तू) आप (अहंकार/अस्तित्व) महबूब (प्रियतम) प्यारा (प्रियतम प्रभु है) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) toon (thou) aap (selfhood/ego) mahaboob (Beloved) pyaaraa (Beloved) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) तूं (तू) आप (स्वयं) महबूब (प्रियतम) प्यारा (प्रियतम/प्राण) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) toon (thou) aap (selfhood/ego) mahaboob (Beloved) pyaaraa (Beloved),
 
 **भुल्ल आप थीं ढूंडदा फिरें कीहनूं।**  
-**हिन्दी शब्दार्थ:** भुल्ल (भूल) आप (अहंकार/अस्तित्व) थीं (से) ढूंडदा (खोजता है) फिरें (तू भटके/घूमे) कीहनूं (किसको) ।  
-**English Gloss:** bhull (error) aap (selfhood/ego) theen (from) dhoonddaa (searches for) phiren (thou wanderest) keehnoon (unto whom) .
+**हिन्दी शब्दार्थ:** भुल्ल (भूल) आप (स्वयं) थीं (से) ढूंडदा (खोजता है) फिरें (तू भटके/घूमे) कीहनूं (किसको) ।  
+**English Gloss:** bhull (error) aap (selfhood/ego) theen (from) dhoonddaa (searches for) phiren (thou wanderest) keehnoon (unto whom).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ोए' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+तेरा यार तुझसे अलग नहीं है,  
+तो बता, तू किसे ढूँढता फिरता है?  
+पहले अपने भीतर के खोजी को खोज,  
+पीछे-पीछे प्रकट गहरा रस तुझे मिलेगा।  
+सबका यार बनने की जल्दी मत कर,  
+वरना जंगलों में उसी को ढूँढता फिरेगा।  
+बुल्ले शाह, तू स्वयं ही प्यारा महबूब है;  
+अपने आप को भूलकर तू किसे ढूँढ रहा है?  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ज़ोए', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Your Friend is not separate from you;*  
+*tell me, whom do you wander searching for?*  
+*First seek the Seeker within yourself;*  
+*afterward the manifest, deep essence will be yours.*  
+*Do not rush to become everyone's friend,*  
+*or you will wander the forests searching for that one.*  
+*Bulleh Shah, you yourself are the dear Beloved;*  
+*having forgotten yourself, whom do you roam seeking?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3172,52 +3122,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ऐन है आप बिनां नुकते,**  
-**हिन्दी शब्दार्थ:** ऐन (ऐन (तत्व व ज्ञान)) है (है कि) आप (अहंकार/अस्तित्व) बिनां (बिना) नुकते (बिंदु (नुक़्ता)) ,  
-**English Gloss:** ain (Ain (Essence & Gnosis)) hai (is) aap (selfhood/ego) binaan (without) nukte (diacritical dot/mystic point) ,
+**हिन्दी शब्दार्थ:** ऐन (तत्व और ज्ञान) है (वर्तमान स्थिति) आप (स्वयं) बिनां (बिना) नुकते (बिंदु (नुक़्ता)) ,  
+**English Gloss:** ain (Ain (Essence & Gnosis)) hai (is) aap (selfhood/ego) binaan (without) nukte (diacritical dot/mystic point),
 
 **सदा चैन महबूब वल वार मेरा।**  
-**हिन्दी शब्दार्थ:** सदा (सर्वदा/सदा) चैन (शांति/विश्राम) महबूब (प्रियतम) वल (ओर) वार (न्योछावर) मेरा (मेरा/अधीन) ।  
-**English Gloss:** sadaa (always/forever) chain (peace/tranquility) mahaboob (Beloved) vall (toward) vaar (sacrifice) meraa (my/mine) .
+**हिन्दी शब्दार्थ:** सदा (सर्वदा) चैन (शांति/विश्राम) महबूब (प्रियतम) वल (ओर) वार (न्योछावर) मेरा (स्वयं का) ।  
+**English Gloss:** sadaa (always/forever) chain (peace/tranquility) mahaboob (Beloved) vall (toward) vaar (sacrifice) meraa (my/mine).
 
 **इक वार महबूब नूं जिन्हां वेखा,**  
 **हिन्दी शब्दार्थ:** इक (एक ही) वार (न्योछावर) महबूब (प्रियतम) नूं (को) जिन्हां (जिन्होंने) वेखा (देखूं) ,  
-**English Gloss:** ik (in one) vaar (sacrifice) mahaboob (Beloved) noon (unto) jinhaan (those who) vekhaa (let me behold) ,
+**English Gloss:** ik (in one) vaar (sacrifice) mahaboob (Beloved) noon (unto) jinhaan (those who) vekhaa (let me behold),
 
 **उह वेखन यार है सभ केहड़ा।**  
-**हिन्दी शब्दार्थ:** उह (उसे) वेखन (देखने) यार (सखा/प्रियतम) है (है कि) सभ (सब/सम्पूर्ण) केहड़ा (कौन-सा) ।  
-**English Gloss:** uh (him) vekhan (to see) yaar (Friend/Beloved) hai (is) sabh (all) kehadaa (which one) .
+**हिन्दी शब्दार्थ:** उह (उसे) वेखन (देखने) यार (प्रियतम/सखा) है (वर्तमान स्थिति) सभ (सब/सम्पूर्ण) केहड़ा (कौन-सा) ।  
+**English Gloss:** uh (him) vekhan (to see) yaar (Friend/Beloved) hai (is) sabh (all) kehadaa (which one).
 
 **उस तों लक्ख बहशत कुरबान कीते,**  
-**हिन्दी शब्दार्थ:** उस (उस प्रभु ने) तों (पर) लक्ख (लाखों) बहशत (स्वर्ग/जन्नत (बहिश्त)) कुरबान (न्योछावर/बलिहारी हूँ) कीते (किए हुए) ,  
-**English Gloss:** us (his) ton (upon) lakkh (hundreds of thousands) bahashat (paradise/heaven) kurabaan (sacrifice) keete (done/performed) ,
+**हिन्दी शब्दार्थ:** उस (उस सत्ता/प्रभु) तों (पर) लक्ख (लाखों) बहशत (स्वर्ग/जन्नत (बहिश्त)) कुरबान (न्योछावर/बलिहारी हूँ) कीते (किए हुए) ,  
+**English Gloss:** us (his) ton (upon) lakkh (hundreds of thousands) bahashat (paradise/heaven) kurabaan (sacrifice) keete (done/performed),
 
 **पहुंचा होए बेग़म चुकाए जेहड़ा।**  
 **हिन्दी शब्दार्थ:** पहुंचा (पहुंच गया) होए (होते हैं) बेग़म (शोकरहित/सुखी) चुकाए (चुकता कर दिए) जेहड़ा (जो कोई) ।  
-**English Gloss:** pahunchaa (arrived) hoe (become) begam (free from sorrow) chukaae (settled/repaid) jehadaa (whoever) .
+**English Gloss:** pahunchaa (arrived) hoe (become) begam (free from sorrow) chukaae (settled/repaid) jehadaa (whoever).
 
 **बुल्ल्हा शौह हर हाल विच मसत फिरदे,**  
 **हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) हर (भगवान/हरि) हाल (दशा) विच (में/भीतर) मसत (मस्त करने वाला) फिरदे (भटकते हैं) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) har (Lord Hari/God) haal (state) vich (within/in) masat (intoxicating) phirde (they wander) ,
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) har (Lord Hari/God) haal (state) vich (within/in) masat (intoxicating) phirde (they wander),
 
 **हाथी मसतड़े तोड़ ज़ंजीर केहड़ा।**  
-**हिन्दी शब्दार्थ:** हाथी (हाथी/गजराज) मसतड़े (मस्त/मदमस्त) तोड़ (तोड़कर) ज़ंजीर (लोहे की सांकल/बेड़ी) केहड़ा (कौन-सा) ।  
-**English Gloss:** haathee (elephant of pride) mastade (rapturous ones) tod (breaking) zanjeer (iron chain/shackles) kehadaa (which one) .
+**हिन्दी शब्दार्थ:** हाथी (गजराज/मत्तेभ) मसतड़े (मस्त/मदमस्त) तोड़ (तोड़कर) ज़ंजीर (लोहे की सांकल/बेड़ी) केहड़ा (कौन-सा) ।  
+**English Gloss:** haathee (elephant of pride) mastade (rapturous ones) tod (breaking) zanjeer (iron chain/shackles) kehadaa (which one).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ऐन' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+ऐन स्वयं बिना बिंदु के है,  
+मेरा सदा का अर्पण महबूब की शांति को है।  
+जिन्होंने महबूब को एक बार भी देखा,  
+उनका वह देखना सारे जहान से कैसा है?  
+उस पर लाखों जन्नतें न्योछावर करता हूँ,  
+वहाँ पहुँचकर शोक मिट जाता है और हिसाब चुक जाता है।  
+बुल्ले शाह, शौह हर हाल में मस्त फिरता है,  
+मतवाला हाथी कैसी बेड़ी तोड़ता है?  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ऐन', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*The Essence itself is without a dot;*  
+*my offering is ever to the Beloved's peace.*  
+*Those who have seen the Beloved even once,*  
+*what is that seeing of the Friend compared to all else?*  
+*I would sacrifice a hundred thousand paradises to that;*  
+*one reaches it free of sorrow and finishes all reckoning.*  
+*Bulleh, the Lord moves in every state, intoxicated,*  
+*like a mad elephant breaking which chain?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3246,52 +3204,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ग़म ने मार हैरान कीता,**  
-**हिन्दी शब्दार्थ:** ग़म (शोक/दुख) ने (ने (कारक)) मार (मारकर) हैरान (विस्मित/हैरान) कीता (किया है) ,  
-**English Gloss:** gham (sorrow) ne (by (agent marker)) maar (striking/killing) hairaan (astonished/bewildered) keetaa (made) ,
+**हिन्दी शब्दार्थ:** ग़म (शोक/दुख) ने (कर्ता-चिह्न) मार (मारकर) हैरान (विस्मित/हैरान) कीता (किया है) ,  
+**English Gloss:** gham (sorrow) ne (by (agent marker)) maar (striking/killing) hairaan (astonished/bewildered) keetaa (made),
 
 **अट्ठे पहर मैं प्यारे नूं लोड़दी सां।**  
-**हिन्दी शब्दार्थ:** अट्ठे (आठों पहर) पहर (पहर (तीन घंटे का काल)) मैं (मैंने) प्यारे (प्रियतम के विरह बाणों ने) नूं (को) लोड़दी (चाहती है/खोजती है) सां (थी) ।  
-**English Gloss:** atthe (eight watches) pahar (pahar (watch of three hours)) main (I) pyaare (by the Beloved's darts) noon (unto) loddee (desires/yearns for) saan (was) .
+**हिन्दी शब्दार्थ:** अट्ठे (आठों पहर) पहर (तीन घंटे का समय) मैं (स्वयं/वक्ता) प्यारे (प्रियतम) नूं (को) लोड़दी (चाहती है/खोजती है) सां (थी) ।  
+**English Gloss:** atthe (eight watches) pahar (pahar (watch of three hours)) main (I) pyaare (by the Beloved's darts) noon (unto) loddee (desires/yearns for) saan (was).
 
 **मैनूं खावना पीवना भुल्ल ग्या,**  
 **हिन्दी शब्दार्थ:** मैनूं (मुझे विरह की) खावना (खाना/भोगना) पीवना (पान करना) भुल्ल (भूल) ग्या (छूट गया) ,  
-**English Gloss:** mainoon (unto me) khaavnaa (to eat/to suffer) peevnaa (drinking) bhull (error) gya (vanished) ,
+**English Gloss:** mainoon (unto me) khaavnaa (to eat/to suffer) peevnaa (drinking) bhull (error) gya (vanished),
 
 **रब्बा मेल जानी हत्थ जोड़दी सां।**  
 **हिन्दी शब्दार्थ:** रब्बा (हे परमात्मा!/हे रब्ब!) मेल (मिलन/संयोग) जानी (के प्यारे) हत्थ (हाथ) जोड़दी (जोड़ती है) सां (थी) ।  
-**English Gloss:** rabbaa (O Lord God!) mel (union/conjunction) jaanee (darling) hatth (hands) joaddee (joins/unites) saan (was) .
+**English Gloss:** rabbaa (O Lord God!) mel (union/conjunction) jaanee (darling) hatth (hands) joaddee (joins/unites) saan (was).
 
 **सईआं छड्ड गईआं मैं इकल्लड़ी नूं,**  
-**हिन्दी शब्दार्थ:** सईआं (सहेलियाँ) छड्ड (छोड़कर) गईआं (गई) मैं (मैंने) इकल्लड़ी (अकेली) नूं (को) ,  
-**English Gloss:** saiyaan (friends) chhadd (leaving) gaiyaan (go) main (I) ikalladee (solitary) noon (unto) ,
+**हिन्दी शब्दार्थ:** सईआं (सहेलियाँ) छड्ड (छोड़कर) गईआं (गई) मैं (स्वयं/वक्ता) इकल्लड़ी (अकेली) नूं (को) ,  
+**English Gloss:** saiyaan (friends) chhadd (leaving) gaiyaan (go) main (I) ikalladee (solitary) noon (unto),
 
 **अंग साक नालों नाता तोड़दी सां।**  
-**हिन्दी शब्दार्थ:** अंग (अंगों पर) साक (नाते-रिश्तेदार) नालों (से/अपेक्षा) नाता (संबंध/नाता) तोड़दी (तोड़ती है) सां (थी) ।  
-**English Gloss:** ang (on limbs) saak (kinsfolk/relations) naalon (than) naataa (bond/kinship) toddee (severs/breaks) saan (was) .
+**हिन्दी शब्दार्थ:** अंग (अंगों पर) साक (नाते-रिश्तेदार) नालों (से/अपेक्षा) नाता (संबंध/रिश्ता) तोड़दी (तोड़ती है) सां (थी) ।  
+**English Gloss:** ang (on limbs) saak (kinsfolk/relations) naalon (than) naataa (bond/kinship) toddee (severs/breaks) saan (was).
 
 **बुल्ल्हा शाह जद आप नूं सही कीता,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) जद (जब) आप (अहंकार/अस्तित्व) नूं (को) सही (सच्चा) कीता (किया है) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jad (when) aap (selfhood/ego) noon (unto) sahi (the true) keetaa (made) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) जद (जब) आप (स्वयं) नूं (को) सही (सच्चा) कीता (किया है) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jad (when) aap (selfhood/ego) noon (unto) sahi (the true) keetaa (made),
 
 **तां मैं सुत्तड़े अंग ना मोड़दी सां।**  
-**हिन्दी शब्दार्थ:** तां (तो) मैं (मैंने) सुत्तड़े (सोए हुए) अंग (अंगों पर) ना (नहीं) मोड़दी (मोड़ती है) सां (थी) ।  
-**English Gloss:** taan (then) main (I) suttade (sleeping) ang (on limbs) naa (not/nor) moddee (turns away) saan (was) .
+**हिन्दी शब्दार्थ:** तां (तो) मैं (स्वयं/वक्ता) सुत्तड़े (सोए हुए) अंग (अंगों पर) ना (नहीं) मोड़दी (मोड़ती है) सां (थी) ।  
+**English Gloss:** taan (then) main (I) suttade (sleeping) ang (on limbs) naa (not/nor) moddee (turns away) saan (was).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ग़ैन' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+ग़म ने मारकर मुझे हैरान कर दिया,  
+मैं आठों पहर प्यारे को बुलाती रही।  
+मैं खाना-पीना भूल गई,  
+हे रब्ब, मैं हाथ जोड़कर प्रियतम के मिलन की भीख माँगती हूँ।  
+सखियाँ छोड़कर गईं, मैं अकेली रह गई,  
+और मैंने अंग-अंग से नाते-रिश्ते तोड़ दिए।  
+बुल्ले शाह, जब मैंने स्वयं को सच्चा कर लिया,  
+तब सोती हुई भी मैंने अंग नहीं मोड़े।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ग़ैन', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Grief has struck me and left me bewildered;*  
+*all eight watches I have longed for the Beloved.*  
+*I have forgotten how to eat and drink;*  
+*O Lord, with folded hands I beg for union with the Beloved.*  
+*My companions have left me all alone,*  
+*and I have broken ties with every kin and relation.*  
+*Bulleh Shah, when I made the Self my true aim,*  
+*then even asleep I did not turn my limbs away.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3321,51 +3287,59 @@
 
 **फ़िकर कीता सईयो मेरीयो नी,**  
 **हिन्दी शब्दार्थ:** फ़िकर (चिंता/फिक्र) कीता (किया है) सईयो (हे सखियों) मेरीयो (मेरी) नी (हे) ,  
-**English Gloss:** fikar (worry/worldly concern) keetaa (made) saeeyo (O friends/sisters) meereeyo (my) nee (O) ,
+**English Gloss:** fikar (worry/worldly concern) keetaa (made) saeeyo (O friends/sisters) meereeyo (my) nee (O),
 
 **मैं तां आपने आप नूं सही कीता।**  
-**हिन्दी शब्दार्थ:** मैं (मैंने) तां (तो) आपने (अपने) आप (अहंकार/अस्तित्व) नूं (को) सही (सच्चा) कीता (किया है) ।  
-**English Gloss:** main (I) taan (then) aapane (one's own) aap (selfhood/ego) noon (unto) sahi (the true) keetaa (made) .
+**हिन्दी शब्दार्थ:** मैं (स्वयं/वक्ता) तां (तो) आपने (अपने) आप (स्वयं) नूं (को) सही (सच्चा) कीता (किया है) ।  
+**English Gloss:** main (I) taan (then) aapane (one's own) aap (selfhood/ego) noon (unto) sahi (the true) keetaa (made).
 
 **कउड़ी वेह से मूंह चुकायआ मैं,**  
-**हिन्दी शब्दार्थ:** कउड़ी (कौड़ी/अल्प मोल) वेह (यह/वही) से (सा (साबित-क़दम निष्ठा)) मूंह (मुंह में) चुकायआ (चुकता किया) मैं (मैंने) ,  
-**English Gloss:** kaudee (worthless shell) veh (this/that very) se (Se (Steadfastness)) moonh (in mouth) chukaayaa (repaid/cleared debt) main (I) ,
+**हिन्दी शब्दार्थ:** कउड़ी (कौड़ी/अल्प मोल) वेह (यह/वही) से (स्रोत/माध्यम) मूंह (मुंह में) चुकायआ (चुकता किया) मैं (स्वयं/वक्ता) ,  
+**English Gloss:** kaudee (worthless shell) veh (this/that very) se (Se (Steadfastness)) moonh (in mouth) chukaayaa (repaid/cleared debt) main (I),
 
 **ख़ाक छान के लाल नूं फूल कीता।**  
-**हिन्दी शब्दार्थ:** ख़ाक (धूल/माटी) छान (छानना/शोधन) के (करके) लाल (प्रियतम (रत्न)) नूं (को) फूल (फूलों का) कीता (किया है) ।  
-**English Gloss:** khaak (dust/ashes) chhaan (sifting/filtering) ke (and) laal (ruby/beloved) noon (unto) phool (blossoms') keetaa (made) .
+**हिन्दी शब्दार्थ:** ख़ाक (धूल/माटी) छान (छानना/शोधन) के (संबंधसूचक अव्यय) लाल (प्रिय/रक्त-रंजित) नूं (को) फूल (पुष्प) कीता (किया है) ।  
+**English Gloss:** khaak (dust/ashes) chhaan (sifting/filtering) ke (and) laal (ruby/beloved) noon (unto) phool (blossoms') keetaa (made).
 
 **देख धूएं दे धउलरे जग्ग सारा,**  
-**हिन्दी शब्दार्थ:** देख (देखकर) धूएं (धुएं में) दे (के/पास) धउलरे (धवल महल) जग्ग (संसार) सारा (संपूर्ण) ,  
-**English Gloss:** dekh (beholding) dhooen (in smoke) de (of/unto) dhaulare (white palaces/mansions) jagg (world) saaraa (entire) ,
+**हिन्दी शब्दार्थ:** देख (देखकर/अवलोकन) धूएं (धुएं में) दे (देना/संबंध) धउलरे (धवल महल) जग्ग (संसार) सारा (संपूर्ण/समस्त) ,  
+**English Gloss:** dekh (beholding) dhooen (in smoke) de (of/unto) dhaulare (white palaces/mansions) jagg (world) saaraa (entire),
 
 **सट्ट पायआ है जिया ते हार जीता।**  
-**हिन्दी शब्दार्थ:** सट्ट (फेंककर/डालकर) पायआ (पाया) है (है कि) जिया (और जीवन) ते (ता (तौबा व पश्चाताप)) हार (पराजय/माला) जीता (पा/जीत लिया है) ।  
-**English Gloss:** satt (hurling/casting away) paayaaa (attained) hai (is) jiyaa (life/soul) te (Te (Repentance)) haar (defeat/garland) jeetaa (won) .
+**हिन्दी शब्दार्थ:** सट्ट (फेंककर/डालकर) पायआ (पाया) है (वर्तमान स्थिति) जिया (और जीवन) ते (ता (तौबा व पश्चाताप)) हार (पराजय/माला) जीता (पा/जीत लिया है) ।  
+**English Gloss:** satt (hurling/casting away) paayaaa (attained) hai (is) jiyaa (life/soul) te (Te (Repentance)) haar (defeat/garland) jeetaa (won).
 
 **बुल्ल्हा शाह अनन्द अखंड सदा लिख(लक्ख),**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) अनन्द (परमानंद) अखंड (अविनाशी/अखंड) सदा (सर्वदा/सदा) लिख (लिखकर) ( लक्ख (लाखों) ),  
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) अनन्द (परमानंद) अखंड (अविनाशी/अखंड) सदा (सर्वदा) लिख (लिखकर) ( लक्ख (लाखों) ),  
 **English Gloss:** bullhaa (O Bulleh!) shaah (Master King) anand (bliss) akhand (unbroken/indivisible) sadaa (always/forever) likh (writing) ( lakkh (hundreds of thousands) ),
 
 **आप ने आब-ए-हयात पीता।**  
-**हिन्दी शब्दार्थ:** आप (अहंकार/अस्तित्व) ने (ने (कारक)) आब (जल) - ए (हुई है) - हयात (जीवन/आयु) पीता (पी लिया) ।  
-**English Gloss:** aap (selfhood/ego) ne (by (agent marker)) aab (water) - e (has) - hayaat (mortal life) peetaa (drank) .
+**हिन्दी शब्दार्थ:** आप (स्वयं) ने (कर्ता-चिह्न) आब (जल) - ए (हुई है) - हयात (जीवन/आयु) पीता (पी लिया) ।  
+**English Gloss:** aap (selfhood/ego) ne (by (agent marker)) aab (water) - e (has) - hayaat (mortal life) peetaa (drank).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'फ़े' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हे मेरी सखियो, फिक्र कर लो,  
+मैंने तो अपने आप को सच्चा कर लिया।  
+कौड़ी भर के उस मोल से मुख मोड़ा,  
+धूल छानकर लाल को फूल बना दिया।  
+देखो, सारा संसार धुएँ के धुंधले महल सा है,  
+उसे फेंककर मैंने जीवन ही जीत लिया।  
+बुल्ले शाह, अखंड आनंद सदा लिखो,  
+तुमने जीवन-जल पी लिया है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'फ़े', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*I have taken thought, O my companions;*  
+*I have made my own self true.*  
+*I have turned my face from that farthing's worth;*  
+*sifting the dust, I made the ruby a flower.*  
+*See the whole world as pale smoke;*  
+*throwing it aside, I have won life itself.*  
+*Bulleh Shah, write unbroken bliss forever;*  
+*you have drunk the water of eternal life.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3394,52 +3368,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **कौन जाने जानी जान दे नूं,**  
-**हिन्दी शब्दार्थ:** कौन (कौन व्यक्ति/किसे) जाने (जाने/पहचाने) जानी (के प्यारे) जान (प्राण/जीवन) दे (के/पास) नूं (को) ,  
-**English Gloss:** kaun (who) jaane (knows/understands) jaanee (darling) jaan (life/soul) de (of/unto) noon (unto) ,
+**हिन्दी शब्दार्थ:** कौन (कौन व्यक्ति) जाने (प्रस्थान करे/पहचाने) जानी (के प्यारे) जान (प्राण/जीवन) दे (देना/संबंध) नूं (को) ,  
+**English Gloss:** kaun (who) jaane (knows/understands) jaanee (darling) jaan (life/soul) de (of/unto) noon (unto),
 
 **आप जाणनहार इह कुल्ल दा ए।**  
-**हिन्दी शब्दार्थ:** आप (अहंकार/अस्तित्व) जाणनहार (सर्वज्ञ परमात्मा) इह (ये) कुल्ल (सर्व-शांति/सार्वभौमिक प्रेम) दा (द्वारा) ए (हुई है) ।  
-**English Gloss:** aap (selfhood/ego) jaananhaar (The All-Knowing Knower) ih (these) kull (all creation/universal reconciliation) da (of) e (has) .
+**हिन्दी शब्दार्थ:** आप (स्वयं) जाणनहार (सर्वज्ञ परमात्मा) इह (ये) कुल्ल (सर्व-शांति/सार्वभौमिक प्रेम) दा (द्वारा) ए (हुई है) ।  
+**English Gloss:** aap (selfhood/ego) jaananhaar (The All-Knowing Knower) ih (these) kull (all creation/universal reconciliation) da (of) e (has).
 
 **पर तुच्छ दे ऊपर मान जेते,**  
-**हिन्दी शब्दार्थ:** पर (किन्तु/परन्तु) तुच्छ (नगण्य/तुच्छ) दे (के/पास) ऊपर (ऊपर/परे) मान (अहंकार) जेते (जितने) ,  
-**English Gloss:** par (but/upon) tuchchh (trivial/worthless) de (of/unto) oopar (above/upon) maan (pride) jete (as many as) ,
+**हिन्दी शब्दार्थ:** पर (ऊपर/किंतु) तुच्छ (नगण्य/तुच्छ) दे (देना/संबंध) ऊपर (ऊपर/परे) मान (अहंकार) जेते (जितने) ,  
+**English Gloss:** par (but/upon) tuchchh (trivial/worthless) de (of/unto) oopar (above/upon) maan (pride) jete (as many as),
 
 **सिद्ध कीते इस दे नहीं भुल्लदा ए।**  
-**हिन्दी शब्दार्थ:** सिद्ध (सिद्ध योगी) कीते (किए हुए) इस (इस संसार का) दे (के/पास) नहीं (नहीं है) भुल्लदा (भूलता/भटकता है) ए (हुई है) ।  
-**English Gloss:** siddh (perfected yogi/master) keete (done/performed) is (this) de (of/unto) naheen (not) bhulladaa (errs/strays) e (has) .
+**हिन्दी शब्दार्थ:** सिद्ध (सिद्ध योगी) कीते (किए हुए) इस (यह/इसका) दे (देना/संबंध) नहीं (निषेध/अभाव) भुल्लदा (भूलता/भटकता है) ए (हुई है) ।  
+**English Gloss:** siddh (perfected yogi/master) keete (done/performed) is (this) de (of/unto) naheen (not) bhulladaa (errs/strays) e (has).
 
 **नेयति नेयति कर बेद पुकारदे नी,**  
-**हिन्दी शब्दार्थ:** नेयति (नियत/हृदय का भाव) नेयति (नियत/हृदय का भाव) कर (करके) बेद (वेदों) पुकारदे (पुकारते हैं) नी (हे) ,  
-**English Gloss:** neyati (inner intention) neyati (inner intention) kar (doing) bed (Vedas) pukaarde (they cry aloud) nee (O) ,
+**हिन्दी शब्दार्थ:** नेयति (नियत/हृदय का आशय) नेयति (नियत/हृदय का आशय) कर (करके/क्रिया) बेद (वेदों) पुकारदे (पुकारते हैं) नी (हे) ,  
+**English Gloss:** neyati (inner intention) neyati (inner intention) kar (doing) bed (Vedas) pukaarde (they cry aloud) nee (O),
 
 **नहीं दूसरा एस दे तुल्ल दा है।**  
-**हिन्दी शब्दार्थ:** नहीं (नहीं है) दूसरा (दूसरा/अन्य) एस (इस) दे (के/पास) तुल्ल (समान/तुल्य) दा (द्वारा) है (है कि) ।  
-**English Gloss:** naheen (not) doosraa (second/other) es (this) de (of/unto) tull (equal/alike) da (of) hai (is) .
+**हिन्दी शब्दार्थ:** नहीं (निषेध/अभाव) दूसरा (दूसरा/अन्य) एस (इस) दे (देना/संबंध) तुल्ल (समान/तुल्य) दा (द्वारा) है (वर्तमान स्थिति) ।  
+**English Gloss:** naheen (not) doosraa (second/other) es (this) de (of/unto) tull (equal/alike) da (of) hai (is).
 
 **बुल्ल्हा शाह संभाल जब आप देखा,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) संभाल (संभाल कर/रक्षा कर) जब (जब/जिस काल) आप (अहंकार/अस्तित्व) देखा (देखा/अवलोकन किया) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) jab (when) aap (selfhood/ego) dekhaa (beheld/saw) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) संभाल (संभाल कर/रक्षा कर) जब (जिस समय) आप (स्वयं) देखा (देखा/अवलोकन किया) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) sambhaal (cherishing/guarding) jab (when) aap (selfhood/ego) dekhaa (beheld/saw),
 
 **सदा सुहंग प्रकाश होए झुल्लदा ए।**  
-**हिन्दी शब्दार्थ:** सदा (सर्वदा/सदा) सुहंग (सोऽहं (वह परमात्मा मैं हूँ)) प्रकाश (दिव्य ज्योति/प्रकाश) होए (होते हैं) झुल्लदा (झूलता है/चलता है) ए (हुई है) ।  
-**English Gloss:** sadaa (always/forever) suhang (Soham ('I am He')) prakaash (divine light/splendor) hoe (become) jhulladaa (swings/blows wildly) e (has) .
+**हिन्दी शब्दार्थ:** सदा (सर्वदा) सुहंग (सोऽहं (वह परमात्मा मैं हूँ)) प्रकाश (दिव्य ज्योति/प्रकाश) होए (होते हैं) झुल्लदा (झूलता है/चलता है) ए (हुई है) ।  
+**English Gloss:** sadaa (always/forever) suhang (Soham ('I am He')) prakaash (divine light/splendor) hoe (become) jhulladaa (swings/blows wildly) e (has).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'काफ़' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+प्रियतम की आत्मा को कौन जान सकता है?  
+सबका जानने वाला स्वयं इससे परिचित है।  
+तुच्छ अपने पर जितना भी अभिमान करे,  
+सिद्ध होकर भी इस भूल से मुक्त नहीं होता।  
+वेद पुकार-पुकारकर कहते हैं, 'यह नहीं, यह नहीं',  
+क्योंकि इसके समान कोई दूसरा नहीं है।  
+बुल्ले शाह, जब अपने आप को देखो तो संभलो;  
+सदा 'सोहम' का प्रकाश झूलता रहता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'काफ़', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Who can know the Beloved of the soul?*  
+*The Knower of all is Himself aware of this.*  
+*However much one heaps pride over a worthless self,*  
+*even accomplished siddhas are not free of this forgetfulness.*  
+*The Vedas cry out, 'Not this, not this';*  
+*there is no other equal to this.*  
+*Bulleh Shah, be vigilant when you see yourself;*  
+*the light of 'So Ham' forever swings in radiance.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3468,52 +3450,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **गुज़र गुमान ते समझ बह के,**  
-**हिन्दी शब्दार्थ:** गुज़र (गुज़रना/निर्वाह) गुमान (अहंकार/घमंड) ते (ता (तौबा व पश्चाताप)) समझ (अज्ञान में) बह (बैठ) के (करके) ,  
-**English Gloss:** guzar (passage/subsistence) gumaan (arrogance/pride) te (Te (Repentance)) samajh (foolishly) bah (heart) ke (and) ,
+**हिन्दी शब्दार्थ:** गुज़र (गुज़रना/निर्वाह) गुमान (अहंकार/घमंड) ते (ता (तौबा व पश्चाताप)) समझ (बोध/समझना) बह (बैठ) के (संबंधसूचक अव्यय) ,  
+**English Gloss:** guzar (passage/subsistence) gumaan (arrogance/pride) te (Te (Repentance)) samajh (foolishly) bah (heart) ke (and),
 
 **हंकार दा आसरा कोयी नाहीं।**  
 **हिन्दी शब्दार्थ:** हंकार (अहंकार/गर्व) दा (द्वारा) आसरा (सहारा) कोयी (कोई) नाहीं (नहीं) ।  
-**English Gloss:** hankaar (egotism/pride) da (of) aasaraa (refuge) koyee (anyone) naaheen (not) .
+**English Gloss:** hankaar (egotism/pride) da (of) aasaraa (refuge) koyee (anyone) naaheen (not).
 
 **बुद्ध आप संघात चड़्ह वेखीए जी,**  
-**हिन्दी शब्दार्थ:** बुद्ध (बुधवार को) आप (अहंकार/अस्तित्व) संघात (विनाश/संहार) चड़्ह (चढ़कर) वेखीए (देखना चाहिए) जी (हृदय/मन में) ,  
-**English Gloss:** buddh (on Wednesday) aap (selfhood/ego) sanghaat (destruction/annihilation) chadh (climbing) vekheee (one should behold) jee (my heart) ,
+**हिन्दी शब्दार्थ:** बुद्ध (बुधवार को) आप (स्वयं) संघात (विनाश/संहार) चड़्ह (चढ़कर) वेखीए (देखना चाहिए) जी (प्राण/हृदय) ,  
+**English Gloss:** buddh (on Wednesday) aap (selfhood/ego) sanghaat (destruction/annihilation) chadh (climbing) vekheee (one should behold) jee (my heart),
 
 **पड़ा काठ पक्खां जिवें भूम माहीं।**  
 **हिन्दी शब्दार्थ:** पड़ा (पड़ा हुआ) काठ (काठ/लकड़ी) पक्खां (पंखा/दिशा) जिवें (जैसे) भूम (पृथ्वी/धरती) माहीं (भीतर/में) ।  
-**English Gloss:** padaa (lying fallen) kaath (timber/wood) pakkhaan (fan/aspects) jiven (like/as) bhoom (earth/land) maaheen (within/inside) .
+**English Gloss:** padaa (lying fallen) kaath (timber/wood) pakkhaan (fan/aspects) jiven (like/as) bhoom (earth/land) maaheen (within/inside).
 
 **आप आतमा ग्यान सरूप सुत्ता,**  
-**हिन्दी शब्दार्थ:** आप (अहंकार/अस्तित्व) आतमा (आत्मा) ग्यान (आत्म-ज्ञान/ब्रह्मज्ञान) सरूप (स्वरूप/दिव्य रूप) सुत्ता (सोया हुआ) ,  
-**English Gloss:** aap (selfhood/ego) aatamaa (soul/spirit) gyaan (spiritual wisdom/gnosis) saroop (true spiritual form) suttaa (asleep in ignorance) ,
+**हिन्दी शब्दार्थ:** आप (स्वयं) आतमा (आत्मा) ग्यान (आत्म-ज्ञान/ब्रह्मज्ञान) सरूप (स्वरूप/दिव्य रूप) सुत्ता (सोया हुआ) ,  
+**English Gloss:** aap (selfhood/ego) aatamaa (soul/spirit) gyaan (spiritual wisdom/gnosis) saroop (true spiritual form) suttaa (asleep in ignorance),
 
 **सदा नहीं फिरदा केहड़ा एक जाहीं।**  
-**हिन्दी शब्दार्थ:** सदा (सर्वदा/सदा) नहीं (नहीं है) फिरदा (भटकता फिरता है) केहड़ा (कौन-सा) एक (एक समान अद्वैत) जाहीं (जहाँ भी) ।  
-**English Gloss:** sadaa (always/forever) naheen (not) phiradaa (like) kehadaa (which one) ek (one essence) jaaheen (wherever) .
+**हिन्दी शब्दार्थ:** सदा (सर्वदा) नहीं (निषेध/अभाव) फिरदा (भटकता फिरता है) केहड़ा (कौन-सा) एक (एक समान अद्वैत) जाहीं (जहाँ भी) ।  
+**English Gloss:** sadaa (always/forever) naheen (not) phiradaa (like) kehadaa (which one) ek (one essence) jaaheen (wherever).
 
 **बुल्ल्हा शाह बबेक बिचार सेती,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) बबेक (विवेक/सद्बुद्धि) बिचार (विचार/मंथन) सेती (साथ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) babek (spiritual discernment) bichaar (contemplation/thought) seti (along) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) बबेक (विवेक/सद्बुद्धि) बिचार (विचार/मंथन) सेती (साथ) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) babek (spiritual discernment) bichaar (contemplation/thought) seti (along),
 
 **खुदी छोड खुद होए खसम साईं।**  
 **हिन्दी शब्दार्थ:** खुदी (अहंकार/अहम) छोड (छोड़कर) खुद (स्वयं/आप ही) होए (होते हैं) खसम (पति/परमात्मा-स्वामी) साईं (स्वामी/ईश्वर) ।  
-**English Gloss:** khudee (ego/selfhood) chhod (abandoning/relinquishing) khud (oneself/Himself) hoe (become) khasam (master/husband/Lord) saaeen (Lord) .
+**English Gloss:** khudee (ego/selfhood) chhod (abandoning/relinquishing) khud (oneself/Himself) hoe (become) khasam (master/husband/Lord) saaeen (Lord).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'गाफ़' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+अहंकार से गुज़रकर बैठ और समझ,  
+घमंड का कोई सहारा नहीं है।  
+बुद्धि से स्वयं विनाश के ऊपर चढ़कर देखो,  
+जैसे भूमि पर पड़ा काठ पंखों के नीचे रहता है।  
+आत्मा ज्ञान-स्वरूप है, फिर भी सोई हुई है;  
+वह सदा नहीं भटकती, कहीं एक होकर रहती है।  
+बुल्ले शाह, विवेक और विचार के साथ,  
+खुदी छोड़कर स्वयं खसम साईं बन जाओ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'गाफ़', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Pass beyond pride and sit down to understand;*  
+*ego has no support at all.*  
+*With discernment, climb above destruction and look within,*  
+*as fallen wood lies on the ground beneath the wings.*  
+*The Self, of the nature of knowledge, lies asleep;*  
+*it does not wander forever; somewhere it is one.*  
+*Bulleh Shah, with discernment and reflection,*  
+*renounce ego and become the Master yourself.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3543,51 +3533,59 @@
 
 **लग्ग आखे जाग खां सोया,**  
 **हिन्दी शब्दार्थ:** लग्ग (लग) आखे (कहता है) जाग (जागकर) खां (खाऊं) सोया (अज्ञान की गहरी नींद सोया) ,  
-**English Gloss:** lagg (struck) aakhe (says) jaag (awakened) khaan (let me eat) soyaa (slept in ignorance) ,
+**English Gloss:** lagg (struck) aakhe (says) jaag (awakened) khaan (let me eat) soyaa (slept in ignorance),
 
 **जान बुझ्झ के दुक्ख क्युं पावना एं।**  
-**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) बुझ्झ (समझ लो/बूझो) के (करके) दुक्ख (पीड़ा) क्युं (क्यों) पावना (पाना/डालना) एं (है) ।  
-**English Gloss:** jaan (life/soul) bujhh (comprehend/discern) ke (and) dukkh (sorrow/grief) kyun (why) paavnaa (attaining/putting) en (you) .
+**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) बुझ्झ (समझ लो/बूझो) के (संबंधसूचक अव्यय) दुक्ख (पीड़ा) क्युं (क्यों) पावना (पाना/डालना) एं (है) ।  
+**English Gloss:** jaan (life/soul) bujhh (comprehend/discern) ke (and) dukkh (sorrow/grief) kyun (why) paavnaa (attaining/putting) en (you).
 
 **ज़रा आप ना हटें बुराईआं तों,**  
-**हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) आप (अहंकार/अस्तित्व) ना (नहीं) हटें (तू हटे) बुराईआं (बुराइयों) तों (पर) ,  
-**English Gloss:** zara (a moment) aap (selfhood/ego) naa (not/nor) haten (thou turnest back) buraaeeaan (evils/wicked deeds) ton (upon) ,
+**हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) आप (स्वयं) ना (नहीं) हटें (तू हटे) बुराईआं (बुराइयों) तों (पर) ,  
+**English Gloss:** zara (a moment) aap (selfhood/ego) naa (not/nor) haten (thou turnest back) buraaeeaan (evils/wicked deeds) ton (upon),
 
 **कढ मसले लोक सुणावणां एं।**  
 **हिन्दी शब्दार्थ:** कढ (निकालकर) मसले (मनमाने उल्टे नियम) लोक (संसारी लोग) सुणावणां (सुनाना) एं (है) ।  
-**English Gloss:** kadh (extracting/drawing out) masale (crooked dogmas) lok (worldly people) sunaavanaan (to recite/narrate) en (you) .
+**English Gloss:** kadh (extracting/drawing out) masale (crooked dogmas) lok (worldly people) sunaavanaan (to recite/narrate) en (you).
 
 **काग विशट जीवन जान तुझे,**  
 **हिन्दी शब्दार्थ:** काग (कौआ/संदेशवाहक) विशट (विष्टा/मैल) जीवन (जीना) जान (प्राण/जीवन) तुझे (तुझको) ,  
-**English Gloss:** kaag (crow/messenger bird) vishat (filth/feces) jeevan (life) jaan (life/soul) tujhe (unto thee) ,
+**English Gloss:** kaag (crow/messenger bird) vishat (filth/feces) jeevan (life) jaan (life/soul) tujhe (unto thee),
 
 **संतां वक्खी मोड़ क्युं चित लुभावना एं।**  
-**हिन्दी शब्दार्थ:** संतां (संतों को) वक्खी (पसलियों में/बगल में) मोड़ (मोड़कर) क्युं (क्यों) चित (चित्त/ध्यान में) लुभावना (मोहित करना) एं (है) ।  
-**English Gloss:** santaan (unto saints) vakkhee (in the flank/ribs) mod (turning back) kyun (why) chit (heart/mind) lubhaavnaa (alluring/enticing) en (you) .
+**हिन्दी शब्दार्थ:** संतां (संतों को) वक्खी (पसलियों में/बगल में) मोड़ (मुड़ना/दिशा बदलना) क्युं (क्यों) चित (चित्त/ध्यान में) लुभावना (मोहित करना) एं (है) ।  
+**English Gloss:** santaan (unto saints) vakkhee (in the flank/ribs) mod (turning back) kyun (why) chit (heart/mind) lubhaavnaa (alluring/enticing) en (you).
 
 **बुल्ल्हा शौह उह जानणेहार दिल दा,**  
 **हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) उह (उसे) जानणेहार (जानने वाला/मर्मज्ञ) दिल (हृदय) दा (द्वारा) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) uh (him) jaananhaar (one who knows/seer) dil (heart) da (of) ,
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) uh (him) jaananhaar (one who knows/seer) dil (heart) da (of),
 
 **करें चोरियां साध सदावना एं।**  
 **हिन्दी शब्दार्थ:** करें (करता है) चोरियां (यह चोरी-छिपे वार करने की रीति) साध (संत) सदावना (कहलाना) एं (है) ।  
-**English Gloss:** karen (thou dost) choriyaan (thefts/stealthy ways) saadh (saint) sadaavnaa (to be called/named) en (you) .
+**English Gloss:** karen (thou dost) choriyaan (thefts/stealthy ways) saadh (saint) sadaavnaa (to be called/named) en (you).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'लाम' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+वह कहता है, 'जाग, हे सोए हुए',  
+तू जान-बूझकर दुख क्यों मोल लेता है?  
+बुराइयों से क्षण भर भी मत हट,  
+वरना लोगों के टेढ़े उलाहने सुनने पड़ेंगे।  
+कौए की तरह मैल खाकर जीना सीख,  
+संतों की बगल से मुख मोड़कर मन को क्यों भरमाता है?  
+बुल्ले शाह, वही दिल का जानने वाला है;  
+चोरी करके भी लोग स्वयं को साधु कहलाते हैं।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'लाम', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*He says, 'Wake up, you who sleep';*  
+*why do you knowingly invite sorrow?*  
+*Do not shrink from evil even for a moment,*  
+*or you will hear the world's crooked judgments.*  
+*Learn to live like the crow that feeds on filth;*  
+*why turn away from the saints and beguile the mind?*  
+*Bulleh, He knows the heart;*  
+*those who practice deceit call themselves saints.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3617,51 +3615,59 @@
 
 **मौजूद हर जा मौला,**  
 **हिन्दी शब्दार्थ:** मौजूद (विद्यमान/उपस्थित) हर (भगवान/हरि) जा (जाकर) मौला (परमेश्वर/प्रभु) ,  
-**English Gloss:** maujood (omnipresent/present) har (Lord Hari/God) ja (going) maulaa (the Lord Divine) ,
+**English Gloss:** maujood (omnipresent/present) har (Lord Hari/God) ja (going) maulaa (the Lord Divine),
 
 **तैसे वेख केहा भेख बणायआ सू।**  
 **हिन्दी शब्दार्थ:** तैसे (वैसे ही) वेख (देखो) केहा (कैसा) भेख (पाखंडी भेष) बणायआ (बनाया) सू (वह) ।  
-**English Gloss:** taise (in that very way) vekh (behold) kehaa (what kind of) bhekh (guises/robes) banaayaaa (fashioned) soo (that) .
+**English Gloss:** taise (in that very way) vekh (behold) kehaa (what kind of) bhekh (guises/robes) banaayaaa (fashioned) soo (that).
 
 **जिवें इक ही तुख़म बहु तर्हां दिस्से,**  
-**हिन्दी शब्दार्थ:** जिवें (जैसे) इक (एक ही) ही (ही (अवधारण)) तुख़म (बीज/अंकुर) बहु (अनेक) तर्हां (तरह/समान) दिस्से (दिखाई दे) ,  
-**English Gloss:** jiven (like/as) ik (in one) hee (alone/only) tukham (seed/origin) bahu (many) tarhaan (manner/like) disse (is seen) ,
+**हिन्दी शब्दार्थ:** जिवें (जैसे) इक (एक ही) ही (बल देने वाला निपात) तुख़म (बीज/अंकुर) बहु (अनेक) तर्हां (तरह/समान) दिस्से (दिखाई दे) ,  
+**English Gloss:** jiven (like/as) ik (in one) hee (alone/only) tukham (seed/origin) bahu (many) tarhaan (manner/like) disse (is seen),
 
 **तूं मैं आपना आप फुलाया सू।**  
-**हिन्दी शब्दार्थ:** तूं (तू) मैं (मैंने) आपना (अपना) आप (अहंकार/अस्तित्व) फुलाया (फुलाया/अहंकारी किया) सू (वह) ।  
-**English Gloss:** toon (thou) main (I) aapna (His) aap (selfhood/ego) phulaayaa (inflated with pride) soo (that) .
+**हिन्दी शब्दार्थ:** तूं (तू) मैं (स्वयं/वक्ता) आपना (अपना) आप (स्वयं) फुलाया (फुलाया/अहंकारी किया) सू (वह) ।  
+**English Gloss:** toon (thou) main (I) aapna (His) aap (selfhood/ego) phulaayaa (inflated with pride) soo (that).
 
 **साह आपने आपने ख्याल करदा,**  
 **हिन्दी शब्दार्थ:** साह (श्वास/सांस) आपने (अपने) आपने (अपने) ख्याल (विचार/ध्यान) करदा (करता है) ,  
-**English Gloss:** saah (living breath) aapane (one's own) aapane (one's own) khyaal (thought/contemplation) karadaa (creates) ,
+**English Gloss:** saah (living breath) aapane (one's own) aapane (one's own) khyaal (thought/contemplation) karadaa (creates),
 
 **नर नार होए चित मिलाया सू।**  
 **हिन्दी शब्दार्थ:** नर (पुरुष/मनुष्य) नार (स्त्री/विरहिणी) होए (होते हैं) चित (चित्त/ध्यान में) मिलाया (मिला दिया) सू (वह) ।  
-**English Gloss:** nar (man/mortal) naar (woman/yearning bride) hoe (become) chit (heart/mind) milaayaa (united/joined) soo (that) .
+**English Gloss:** nar (man/mortal) naar (woman/yearning bride) hoe (become) chit (heart/mind) milaayaa (united/joined) soo (that).
 
 **बुल्ल्हा शौह ना मूल थीं कुझ होया,**  
 **हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) ना (नहीं) मूल (जड़) थीं (से) कुझ (कुछ) होया (हुआ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) naa (not/nor) mool (root/origin) theen (from) kujh (something) hoyaa (occurred) ,
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) naa (not/nor) mool (root/origin) theen (from) kujh (something) hoyaa (occurred),
 
 **सो जाणदा जिसे जणायआ सू।**  
 **हिन्दी शब्दार्थ:** सो (वह) जाणदा (जानता है/पहचानता है) जिसे (जिसको) जणायआ (प्रकट किया/जताया) सू (वह) ।  
-**English Gloss:** so (that) jaandaa (knows/discerns) jise (whom) janaayaa (revealed/made known) soo (that) .
+**English Gloss:** so (that) jaandaa (knows/discerns) jise (whom) janaayaa (revealed/made known) soo (that).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'मीम' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+मौला हर जगह मौजूद है,  
+देखो, उसने कैसा भेस बनाया है।  
+जैसे एक ही बीज अनेक रूपों में दिखता है,  
+वैसे तूने और मैंने अपने-अपने आप को फुला दिया।  
+श्वास अपना-अपना ख़्याल रखती है,  
+नर-नारी बनकर चित्त मिला दिया।  
+बुल्ले शाह, कुछ भी किसी जड़ से नहीं हुआ,  
+वही जानता है जिसे उसने पहचान दी।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'मीम', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*The Lord is present everywhere;*  
+*see how He has put on this disguise.*  
+*As one seed appears in many forms,*  
+*you and I have blown up our own selves.*  
+*The breath keeps its own counsel;*  
+*man and woman become one in mind.*  
+*Bulleh, nothing came from a root;*  
+*He knows whom He has made known.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3690,52 +3696,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **नाम अरूप उठा दीजे,**  
-**हिन्दी शब्दार्थ:** नाम (प्रभु-नाम) अरूप (निराकार) उठा (उठ खड़ा हुआ) दीजे (दीजिए) ,  
-**English Gloss:** naam (Divine Name) aroop (formless) uthaa (arose) deeje (please grant) ,
+**हिन्दी शब्दार्थ:** नाम (नाम/स्मरण) अरूप (निराकार) उठा (उठ खड़ा हुआ) दीजे (दीजिए) ,  
+**English Gloss:** naam (Divine Name) aroop (formless) uthaa (arose) deeje (please grant),
 
 **पिच्छे असत अरबहानित पर्या सांच है जी।**  
-**हिन्दी शब्दार्थ:** पिच्छे (पीछे) असत (असत्य) अरबहानित (दिव्यता) पर्या (पंचायत/सभ्य जन) सांच (सत्य/सच्चा) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** pichchhe (behind) asat (untruth) arabahaanit (divinity) paryaa (elders' council/assembly) saanch (Truth/true) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** पिच्छे (पीछे) असत (असत्य) अरबहानित (दिव्यता) पर्या (पंचायत/सभ्य जन) सांच (सत्य/सच्चा) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** pichchhe (behind) asat (untruth) arabahaanit (divinity) paryaa (elders' council/assembly) saanch (Truth/true) hai (is) jee (my heart).
 
 **सोयी चित्त कि चितवनी विच आवे,**  
 **हिन्दी शब्दार्थ:** सोयी (वही) चित्त (हृदय/अंतःकरण) कि (अथवा) चितवनी (चिंतन करना) विच (में/भीतर) आवे (आता है) ,  
-**English Gloss:** soyee (she herself) chitt (heart/mind) ki (or is it) chitavnee (contemplating/reflecting) vich (within/in) aave (comes) ,
+**English Gloss:** soyee (she herself) chitt (heart/mind) ki (or is it) chitavnee (contemplating/reflecting) vich (within/in) aave (comes),
 
 **सोयी जान तहकीक कर कांच है जी।**  
-**हिन्दी शब्दार्थ:** सोयी (वही) जान (प्राण/जीवन) तहकीक (प्रत्यक्ष साक्षात्कार) कर (करके) कांच (कांच/नश्वर शीशा) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** soyee (she herself) jaan (life/soul) tahakeek (direct realization) kar (doing) kaanch (brittle glass) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** सोयी (वही) जान (प्राण/जीवन) तहकीक (प्रत्यक्ष साक्षात्कार) कर (करके/क्रिया) कांच (कांच/नश्वर शीशा) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** soyee (she herself) jaan (life/soul) tahakeek (direct realization) kar (doing) kaanch (brittle glass) hai (is) jee (my heart).
 
 **तैं बुद्ध की बरत तूं हैं साखी,**  
-**हिन्दी शब्दार्थ:** तैं (तूने) बुद्ध (बुधवार को) की (क्या) बरत (व्रत/उपवास) तूं (तू) हैं (है) साखी (साक्षी/प्रमाण) ,  
-**English Gloss:** tain (thou) buddh (on Wednesday) kee (what) barat (fasting/vow) toon (thou) hain (have) saakhee (witness/testimony) ,
+**हिन्दी शब्दार्थ:** तैं (तूने) बुद्ध (बुधवार को) की (संबंधसूचक/किया) बरत (व्रत/उपवास) तूं (तू) हैं (बहुवचन सत्ता/होते हैं) साखी (साक्षी/प्रमाण) ,  
+**English Gloss:** tain (thou) buddh (on Wednesday) kee (what) barat (fasting/vow) toon (thou) hain (have) saakhee (witness/testimony),
 
 **तूं जान निज रूप मैं राच है जी।**  
-**हिन्दी शब्दार्थ:** तूं (तू) जान (प्राण/जीवन) निज (अपना/आत्म) रूप (स्वरूप) मैं (मैंने) राच (लीन होकर/रचकर) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** toon (thou) jaan (life/soul) nij (one's very own) roop (form) main (I) raach (absorbed/immersed) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** तूं (तू) जान (प्राण/जीवन) निज (अपना/आत्म) रूप (स्वरूप) मैं (स्वयं/वक्ता) राच (लीन होकर/रचकर) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** toon (thou) jaan (life/soul) nij (one's very own) roop (form) main (I) raach (absorbed/immersed) hai (is) jee (my heart).
 
 **बुल्ल्हा शौह जे भूप अटल्ल बैठा,**  
 **हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) जे (यदि) भूप (राजा/नृप) अटल्ल (अटल) बैठा (बैठा हुआ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) je (if) bhoop (king/monarch) atall (immutable) baithaa (seated) ,
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) je (if) bhoop (king/monarch) atall (immutable) baithaa (seated),
 
 **तेरे अग्गे प्रक्रित का नाच है जी।**  
-**हिन्दी शब्दार्थ:** तेरे (तेरे विरह के) अग्गे (आगे) प्रक्रित (प्रकृति/स्वभाव) का (से) नाच (प्रेम का अलौकिक नृत्य) है (है कि) जी (हृदय/मन में) ।  
-**English Gloss:** tere (in Your) agge (in front of) prakrit (nature/disposition) kaa (from) naach (dance of ecstasy) hai (is) jee (my heart) .
+**हिन्दी शब्दार्थ:** तेरे (तुम्हारा/तुझमें) अग्गे (आगे) प्रक्रित (प्रकृति/स्वभाव) का (संबंधसूचक) नाच (प्रेम-नृत्य) है (वर्तमान स्थिति) जी (प्राण/हृदय) ।  
+**English Gloss:** tere (in Your) agge (in front of) prakrit (nature/disposition) kaa (from) naach (dance of ecstasy) hai (is) jee (my heart).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'नून' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+नाम को निराकार रूप में उठाओ,  
+पीछे असत्य गिर जाता है और सत्य टिक जाता है।  
+वही चित्त चिंतन में आता है,  
+वही जीवन तहकीक करके काँच सा निर्मल हो जाता है।  
+तू बुधवार का व्रत रखता है और साक्षी है,  
+तू अपने निज रूप को जानकर उसमें रम जाता है।  
+बुल्ले शाह, यदि राजा अटल बैठा रहे,  
+तो तेरे आगे प्रकृति का नाच होता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'नून', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Raise up the formless Name;*  
+*afterward falsehood lies down and truth prevails.*  
+*The same consciousness enters contemplation,*  
+*the same life, through realization, becomes crystal clear.*  
+*You keep the Wednesday fast and are witness;*  
+*knowing your own nature, you are absorbed in the Self.*  
+*Bulleh, if the King sits firm,*  
+*nature dances before you.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3765,51 +3779,59 @@
 
 **वकत इह हत्थ ना आवना एं,**  
 **हिन्दी शब्दार्थ:** वकत (समय है) इह (ये) हत्थ (हाथ) ना (नहीं) आवना (आना/प्रकट होना) एं (है) ,  
-**English Gloss:** vakat (time) ih (these) hatth (hands) naa (not/nor) aavnaa (coming/arriving) en (you) ,
+**English Gloss:** vakat (time) ih (these) hatth (hands) naa (not/nor) aavnaa (coming/arriving) en (you),
 
 **इक पलक दी लक्ख करोड़ देवें।**  
 **हिन्दी शब्दार्थ:** इक (एक ही) पलक (एक पल भी) दी (की) लक्ख (लाखों) करोड़ (करोड़ और) देवें (तू देता है) ।  
-**English Gloss:** ik (in one) palak (a moment) di (the) lakkh (hundreds of thousands) karod (thousands became) deven (thou givest) .
+**English Gloss:** ik (in one) palak (a moment) di (the) lakkh (hundreds of thousands) karod (thousands became) deven (thou givest).
 
 **जतन करें तां आप अचाह होवें,**  
-**हिन्दी शब्दार्थ:** जतन (प्रयत्न) करें (करता है) तां (तो) आप (अहंकार/अस्तित्व) अचाह (इच्छा-रहित) होवें (हो जाए) ,  
-**English Gloss:** jatan (efforts) karen (thou dost) taan (then) aap (selfhood/ego) achaah (desireless) hoven (becomest) ,
+**हिन्दी शब्दार्थ:** जतन (प्रयत्न) करें (करता है) तां (तो) आप (स्वयं) अचाह (इच्छा-रहित) होवें (हो जाए) ,  
+**English Gloss:** jatan (efforts) karen (thou dost) taan (then) aap (selfhood/ego) achaah (desireless) hoven (becomest),
 
 **तूं तां फेर अट्ठे वक्खे रस सेवें।**  
 **हिन्दी शब्दार्थ:** तूं (तू) तां (तो) फेर (फिर) अट्ठे (आठों पहर) वक्खे (अलग/पृथक) रस (अमृत-रस) सेवें (तू सेवा करे) ।  
-**English Gloss:** toon (thou) taan (then) pher (again) atthe (eight watches) vakkhe (separate/distinct) ras (nectar) seven (thou servest) .
+**English Gloss:** toon (thou) taan (then) pher (again) atthe (eight watches) vakkhe (separate/distinct) ras (nectar) seven (thou servest).
 
 **कूड़ बपार कर धूड़ सिर मेलें,**  
-**हिन्दी शब्दार्थ:** कूड़ (मिथ्या) बपार (व्यापार/सौदा) कर (करके) धूड़ (धूल/माटी) सिर (शीश) मेलें (तू मिला दे) ,  
-**English Gloss:** kood (false) bapaar (commerce/trade) kar (doing) dhood (dust/ashes) sir (head) melen (thou unitest) ,
+**हिन्दी शब्दार्थ:** कूड़ (मिथ्या) बपार (व्यापार/सौदा) कर (करके/क्रिया) धूड़ (धूल/माटी) सिर (मस्तक) मेलें (तू मिला दे) ,  
+**English Gloss:** kood (false) bapaar (commerce/trade) kar (doing) dhood (dust/ashes) sir (head) melen (thou unitest),
 
 **चिंता मन देवें जड़्ह काच लेवें,**  
-**हिन्दी शब्दार्थ:** चिंता (फिक्र/चिंता) मन (चित्त) देवें (तू देता है) जड़्ह (जड़/मूल) काच (कांच/कांच का बर्तन) लेवें (तू ले) ,  
-**English Gloss:** chintaa (anxiety/worry) man (mind/heart) deven (thou givest) jadh (root/foundation) kaach (glass vessel) leven (thou takest) ,
+**हिन्दी शब्दार्थ:** चिंता (फिक्र/चिंता) मन (चित्त/अंतःकरण) देवें (तू देता है) जड़्ह (जड़/मूल) काच (कांच/कांच का बर्तन) लेवें (तू ले) ,  
+**English Gloss:** chintaa (anxiety/worry) man (mind/heart) deven (thou givest) jadh (root/foundation) kaach (glass vessel) leven (thou takest),
 
 **बुल्ल्हा शौह संभाल तूं आप ताईं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (अहंकार/अस्तित्व) ताईं (तक/समीप) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) संभाल (संभाल कर/रक्षा कर) तूं (तू) आप (स्वयं) ताईं (तक/समीप) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) sambhaal (cherishing/guarding) toon (thou) aap (selfhood/ego) taaen (up to/unto),
 
 **तूं तां अनंत लग देह में कहां मेवें।**  
-**हिन्दी शब्दार्थ:** तूं (तू) तां (तो) अनंत (असीम/अनंत) लग (लगकर/संलग्न होकर) देह (दो) में (में/भीतर) कहां (कहाँ) मेवें (फल/मेवे) ।  
-**English Gloss:** toon (thou) taan (then) anant (infinite/boundless) lag (attaching/cleaving unto) deh (give) men (in/within) kahaan (where) meven (sweet dry fruits) .
+**हिन्दी शब्दार्थ:** तूं (तू) तां (तो) अनंत (असीम/अनंत) लग (संलग्न होकर) देह (दो) में (भीतर) कहां (कहाँ) मेवें (फल/मेवे) ।  
+**English Gloss:** toon (thou) taan (then) anant (infinite/boundless) lag (attaching/cleaving unto) deh (give) men (in/within) kahaan (where) meven (sweet dry fruits).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'वाओ' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+यह समय हाथ नहीं आएगा,  
+एक पलक के लिए लाखों-करोड़ों दे दो।  
+प्रयत्न करो तो स्वयं इच्छारहित हो जाओ,  
+फिर आठों पहर से अलग होकर रस चखो।  
+झूठा व्यापार करके सिर पर धूल मलो,  
+मन को चिंता दो और मिट्टी का काँच लो,  
+बुल्ले शाह, अपनी रक्षा करो;  
+अनंत तुझे देह में कहाँ समाएगा?  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'वाओ', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*This moment will not come to hand again;*  
+*for a single blink, give hundreds of thousands.*  
+*Make effort and become desireless;*  
+*then you will taste the essence apart from all eight watches.*  
+*Trade in falsehood and rub dust on your head,*  
+*give your mind to worry and take a glass of clay,*  
+*Bulleh, guard yourself;*  
+*how can the Infinite be contained in the body?*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3838,52 +3860,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **हर तर्हां होवे दिलदार प्यारा,**  
-**हिन्दी शब्दार्थ:** हर (भगवान/हरि) तर्हां (तरह/समान) होवे (होता रहे) दिलदार (मेरा प्रियतम) प्यारा (प्रियतम प्रभु है) ,  
-**English Gloss:** har (Lord Hari/God) tarhaan (manner/like) hove (occurs) dildaar (the Darling Friend) pyaaraa (Beloved) ,
+**हिन्दी शब्दार्थ:** हर (भगवान/हरि) तर्हां (तरह/समान) होवे (होता रहे) दिलदार (मेरा प्रियतम) प्यारा (प्रियतम/प्राण) ,  
+**English Gloss:** har (Lord Hari/God) tarhaan (manner/like) hove (occurs) dildaar (the Darling Friend) pyaaraa (Beloved),
 
 **रंग रंग दा रूप बणायआ ई।**  
-**हिन्दी शब्दार्थ:** रंग (परम आनंद के) रंग (परम आनंद के) दा (द्वारा) रूप (स्वरूप) बणायआ (बनाया) ई (तुमने) ।  
-**English Gloss:** rang (in ecstasy) rang (in ecstasy) da (of) roop (form) banaayaaa (fashioned) ee (you) .
+**हिन्दी शब्दार्थ:** रंग (रूप/आनंद-रंग) रंग (रूप/आनंद-रंग) दा (द्वारा) रूप (स्वरूप) बणायआ (बनाया) ई (तुमने) ।  
+**English Gloss:** rang (in ecstasy) rang (in ecstasy) da (of) roop (form) banaayaaa (fashioned) ee (you).
 
 **कहूं आप को भूल रंजूल होया,**  
-**हिन्दी शब्दार्थ:** कहूं (कहूँ कि) आप (अहंकार/अस्तित्व) को (को/की ओर) भूल (त्रुटि/भ्रम) रंजूल (शोकग्रस्त) होया (हुआ) ,  
-**English Gloss:** kahoon (shall say that) aap (selfhood/ego) ko (unto/to) bhool (error/forgetfulness) ranjool (afflicted with sorrow) hoyaa (occurred) ,
+**हिन्दी शब्दार्थ:** कहूं (कहूँ कि) आप (स्वयं) को (कर्म-चिह्न/ओर) भूल (त्रुटि/भ्रम) रंजूल (शोकग्रस्त) होया (हुआ) ,  
+**English Gloss:** kahoon (shall say that) aap (selfhood/ego) ko (unto/to) bhool (error/forgetfulness) ranjool (afflicted with sorrow) hoyaa (occurred),
 
 **उरवार भरमाए सतायआ ई।**  
 **हिन्दी शब्दार्थ:** उरवार (इस पार/संसार-तट) भरमाए (भ्रमित किए) सतायआ (सताया हुआ) ई (तुमने) ।  
-**English Gloss:** urvaar (this mortal shore) bharmaae (deluded) sataayaa (tormented/persecuted) ee (you) .
+**English Gloss:** urvaar (this mortal shore) bharmaae (deluded) sataayaa (tormented/persecuted) ee (you).
 
 **जदों आपने आप मैं परगट होया,**  
-**हिन्दी शब्दार्थ:** जदों (जब/जिस समय) आपने (अपने) आप (अहंकार/अस्तित्व) मैं (मैंने) परगट (प्रत्यक्ष) होया (हुआ) ,  
-**English Gloss:** jadon (when/at the hour) aapane (one's own) aap (selfhood/ego) main (I) paragat (manifest) hoyaa (occurred) ,
+**हिन्दी शब्दार्थ:** जदों (जब/जिस समय) आपने (अपने) आप (स्वयं) मैं (स्वयं/वक्ता) परगट (प्रत्यक्ष) होया (हुआ) ,  
+**English Gloss:** jadon (when/at the hour) aapane (one's own) aap (selfhood/ego) main (I) paragat (manifest) hoyaa (occurred),
 
 **नज़ाय नन्द के माहीं समाया ई।**  
-**हिन्दी शब्दार्थ:** नज़ाय (मृत्यु-शैया (नज़अ)) नन्द (आनंद) के (करके) माहीं (भीतर/में) समाया (समा गया) ई (तुमने) ।  
-**English Gloss:** nazaay (agony of death) nand (spiritual joy) ke (and) maaheen (within/inside) samaayaa (permeated/merged) ee (you) .
+**हिन्दी शब्दार्थ:** नज़ाय (मृत्यु-शैया (नज़अ)) नन्द (आनंद) के (संबंधसूचक अव्यय) माहीं (भीतर/में) समाया (समा गया) ई (तुमने) ।  
+**English Gloss:** nazaay (agony of death) nand (spiritual joy) ke (and) maaheen (within/inside) samaayaa (permeated/merged) ee (you).
 
 **बुल्ल्हा शाह जो आदि थां अंत सोई,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) जो (जिससे) आदि (प्रारंभ) थां (स्थान/ठौर) अंत (रहस्य) सोई (वही है) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jo (that) aadi (beginning) thaan (abode/dwelling) ant (inner core) soee (is he) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) जो (संबंधवाचक सर्वनाम) आदि (प्रारंभ) थां (स्थान/ठौर) अंत (रहस्य) सोई (वही है) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jo (that) aadi (beginning) thaan (abode/dwelling) ant (inner core) soee (is he),
 
 **जिवें नीर में नीर मिलायआ ई।**  
-**हिन्दी शब्दार्थ:** जिवें (जैसे) नीर (आंसू/जल) में (में/भीतर) नीर (आंसू/जल) मिलायआ (मिला दिया) ई (तुमने) ।  
-**English Gloss:** jiven (like/as) neer (tears/water) men (in/within) neer (tears/water) milaaya (united) ee (you) .
+**हिन्दी शब्दार्थ:** जिवें (जैसे) नीर (आंसू/जल) में (भीतर) नीर (आंसू/जल) मिलायआ (मिला दिया) ई (तुमने) ।  
+**English Gloss:** jiven (like/as) neer (tears/water) men (in/within) neer (tears/water) milaaya (united) ee (you).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'हे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हर तरह प्रियतम निकट है,  
+उसने हर रंग का रूप बनाया है।  
+कभी अपने आप को भूलकर तू उदास हो जाता है,  
+और संसार तुझे भ्रमित कर सताता है।  
+जब तू स्वयं भीतर प्रकट होता है,  
+तब निकटता के आनंद में समा जाता है।  
+बुल्ले शाह, जो आदि था वही अंत है,  
+जैसे जल में जल मिल जाता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'हे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*In every way the Beloved is near;*  
+*He has made forms of every hue.*  
+*Sometimes forgetting yourself you become sad,*  
+*and the world deludes and torments you.*  
+*When you yourself become manifest within,*  
+*you merge into the bliss of nearness.*  
+*Bulleh, the One who was the beginning is the end;*  
+*as water is merged into water.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3912,52 +3942,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **अज बण्या सभ्भो चज्ज मेरा,**  
-**हिन्दी शब्दार्थ:** अज (आज) बण्या (बना) सभ्भो (समस्त/सब) चज्ज (सलीक़ा/ढंग) मेरा (मेरा/अधीन) ,  
-**English Gloss:** aj (today) banyaa (became) sabh-bho (all/entirely) chajj (manner/skill) meraa (my/mine) ,
+**हिन्दी शब्दार्थ:** अज (आज) बण्या (बना) सभ्भो (समस्त/सब) चज्ज (सलीक़ा/ढंग) मेरा (स्वयं का) ,  
+**English Gloss:** aj (today) banyaa (became) sabh-bho (all/entirely) chajj (manner/skill) meraa (my/mine),
 
 **शादी ग़मी थीं पार खलोया नी।**  
-**हिन्दी शब्दार्थ:** शादी (हर्षोल्लास) ग़मी (उदासी) थीं (से) पार (भवसागर पार) खलोया (खड़ा हुआ) नी (हे) ।  
-**English Gloss:** shaadee (joy/celebration) ghamee (sadness) theen (from) paar (across shore) khaloyaa (stood) nee (O) .
+**हिन्दी शब्दार्थ:** शादी (हर्षोल्लास) ग़मी (उदासी) थीं (से) पार (उस पार/पार होना) खलोया (खड़ा हुआ) नी (हे) ।  
+**English Gloss:** shaadee (joy/celebration) ghamee (sadness) theen (from) paar (across shore) khaloyaa (stood) nee (O).
 
 **भया दूआ भरम मरम पायआ मैं,**  
-**हिन्दी शब्दार्थ:** भया (हुआ/हो गया) दूआ (प्रार्थना/दुआ) भरम (भ्रम) मरम (मर्म/गूढ़ भेद) पायआ (पाया) मैं (मैंने) ,  
-**English Gloss:** bhayaa (became) dooaa (prayer/supplication) bharam (illusion/doubt) maram (inner secret/mystery) paayaaa (attained) main (I) ,
+**हिन्दी शब्दार्थ:** भया (हुआ/हो गया) दूआ (प्रार्थना/दुआ) भरम (भ्रम) मरम (मर्म/गूढ़ भेद) पायआ (पाया) मैं (स्वयं/वक्ता) ,  
+**English Gloss:** bhayaa (became) dooaa (prayer/supplication) bharam (illusion/doubt) maram (inner secret/mystery) paayaaa (attained) main (I),
 
 **डर काल का जिय ते खोया नी।**  
-**हिन्दी शब्दार्थ:** डर (भय) काल (काल/मृत्यु) का (से) जिय (प्राण) ते (ता (तौबा व पश्चाताप)) खोया (गंवा दिया/खोया) नी (हे) ।  
-**English Gloss:** dar (fear) kaal (death/time) kaa (from) jiya (soul) te (Te (Repentance)) khoyaa (lost/forfeited) nee (O) .
+**हिन्दी शब्दार्थ:** डर (भय) काल (काल/मृत्यु) का (संबंधसूचक) जिय (प्राण) ते (ता (तौबा व पश्चाताप)) खोया (गंवा दिया/खोया) नी (हे) ।  
+**English Gloss:** dar (fear) kaal (death/time) kaa (from) jiya (soul) te (Te (Repentance)) khoyaa (lost/forfeited) nee (O).
 
 **साध संगत की दया भया निरमल,**  
-**हिन्दी शब्दार्थ:** साध (संत) संगत (साधु-संगति) की (क्या) दया (कृपा/दया) भया (हुआ/हो गया) निरमल (पवित्र/निर्मल) ,  
-**English Gloss:** saadh (saint) sangat (holy company/assembly) kee (what) dayaa (mercy/compassion) bhayaa (became) nirmal (pure/stainless) ,
+**हिन्दी शब्दार्थ:** साध (संत) संगत (साधु-संगति) की (संबंधसूचक/किया) दया (कृपा/दया) भया (हुआ/हो गया) निरमल (पवित्र/निर्मल) ,  
+**English Gloss:** saadh (saint) sangat (holy company/assembly) kee (what) dayaa (mercy/compassion) bhayaa (became) nirmal (pure/stainless),
 
 **घट घट विच तन सुक्ख सोया नी।**  
-**हिन्दी शब्दार्थ:** घट (हृदय/अंतःकरण) घट (हृदय/अंतःकरण) विच (में/भीतर) तन (शरीर के) सुक्ख (सुख) सोया (अज्ञान की गहरी नींद सोया) नी (हे) ।  
-**English Gloss:** ghat (heart/inner being) ghat (heart/inner being) vich (within/in) tan (body) sukkh (joy of) soyaa (slept in ignorance) nee (O) .
+**हिन्दी शब्दार्थ:** घट (हृदय/पात्र) घट (हृदय/पात्र) विच (में/भीतर) तन (शरीर) सुक्ख (सुख) सोया (अज्ञान की गहरी नींद सोया) नी (हे) ।  
+**English Gloss:** ghat (heart/inner being) ghat (heart/inner being) vich (within/in) tan (body) sukkh (joy of) soyaa (slept in ignorance) nee (O).
 
 **बुल्ल्हा शाह जद आप नूं सही कीता,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) जद (जब) आप (अहंकार/अस्तित्व) नूं (को) सही (सच्चा) कीता (किया है) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jad (when) aap (selfhood/ego) noon (unto) sahi (the true) keetaa (made) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) जद (जब) आप (स्वयं) नूं (को) सही (सच्चा) कीता (किया है) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jad (when) aap (selfhood/ego) noon (unto) sahi (the true) keetaa (made),
 
 **जोयी आदि दा अंत फिर होया नी।**  
-**हिन्दी शब्दार्थ:** जोयी (खोजी/देखी) आदि (प्रारंभ) दा (द्वारा) अंत (रहस्य) फिर (फिर भी) होया (हुआ) नी (हे) ।  
-**English Gloss:** joyee (sought/looked for) aadi (beginning) da (of) ant (inner core) phir (then) hoyaa (occurred) nee (O) .
+**हिन्दी शब्दार्थ:** जोयी (खोजी/देखी) आदि (प्रारंभ) दा (द्वारा) अंत (रहस्य) फिर (पुनः/इसके बाद) होया (हुआ) नी (हे) ।  
+**English Gloss:** joyee (sought/looked for) aadi (beginning) da (of) ant (inner core) phir (then) hoyaa (occurred) nee (O).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'अलफ़' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+आज मेरा सारा ढंग बदल गया,  
+मैं सुख-दुख से पार हो गई।  
+एक दुआ उठी और मैंने भीतर का भेद पा लिया,  
+काल का डर मेरे जीवन से खो गया।  
+साध-संगत की दया से मैं निर्मल हो गई,  
+हर-हर हृदय में मेरा तन सुख से सो गया।  
+बुल्ले शाह, जब मैंने अपने आप को सच्चा किया,  
+तब आदि का अंत फिर प्रकट हुआ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'अलफ़', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Today my whole manner has changed;*  
+*I have crossed beyond joy and sorrow.*  
+*A prayer arose and I found the hidden secret;*  
+*fear of death has left my life.*  
+*By the mercy of holy company I became pure;*  
+*in every heart the body rests in peace.*  
+*Bulleh Shah, when I made the Self true,*  
+*the end of the beginning was revealed again.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -3986,52 +4024,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **यार पाया सईयो मेरीयो मैं,**  
-**हिन्दी शब्दार्थ:** यार (सखा/प्रियतम) पाया (प्राप्त किया/पाया) सईयो (हे सखियों) मेरीयो (मेरी) मैं (मैंने) ,  
-**English Gloss:** yaar (Friend/Beloved) paayaa (attained/found) saeeyo (O friends/sisters) meereeyo (my) main (I) ,
+**हिन्दी शब्दार्थ:** यार (प्रियतम/सखा) पाया (प्राप्त किया/पाया) सईयो (हे सखियों) मेरीयो (मेरी) मैं (स्वयं/वक्ता) ,  
+**English Gloss:** yaar (Friend/Beloved) paayaa (attained/found) saeeyo (O friends/sisters) meereeyo (my) main (I),
 
 **आपना आप गवाए के नी।**  
-**हिन्दी शब्दार्थ:** आपना (अपना) आप (अहंकार/अस्तित्व) गवाए (गंवा दिए) के (करके) नी (हे) ।  
-**English Gloss:** aapna (His) aap (selfhood/ego) gavaae (wasted/squandered) ke (and) nee (O) .
+**हिन्दी शब्दार्थ:** आपना (अपना) आप (स्वयं) गवाए (गंवा दिए) के (संबंधसूचक अव्यय) नी (हे) ।  
+**English Gloss:** aapna (His) aap (selfhood/ego) gavaae (wasted/squandered) ke (and) nee (O).
 
 **रही सुद्ध ना बुद्ध जहान की री,**  
-**हिन्दी शब्दार्थ:** रही (हो रही हूँ) सुद्ध (सुध/स्मृति केवल) ना (नहीं) बुद्ध (बुधवार को) जहान (संसार) की (क्या) री (अरी/हे) ,  
-**English Gloss:** rahi (remain) suddh (memory/awareness) naa (not/nor) buddh (on Wednesday) jahaan (world) kee (what) ree (O!) ,
+**हिन्दी शब्दार्थ:** रही (स्थित/रह गई) सुद्ध (सुध/स्मृति केवल) ना (नहीं) बुद्ध (बुधवार को) जहान (संसार) की (संबंधसूचक/किया) री (अरी/हे) ,  
+**English Gloss:** rahi (remain) suddh (memory/awareness) naa (not/nor) buddh (on Wednesday) jahaan (world) kee (what) ree (O!),
 
 **थक्के बरत अनन्द मैं जाए के नी।**  
-**हिन्दी शब्दार्थ:** थक्के (थक गए) बरत (व्रत/उपवास) अनन्द (परमानंद) मैं (मैंने) जाए (पुत्र/जन्मे हैं) के (करके) नी (हे) ।  
-**English Gloss:** thakke (wearied/exhausted) barat (fasting/vow) anand (bliss) main (I) jaae (sons/born of) ke (and) nee (O) .
+**हिन्दी शब्दार्थ:** थक्के (थक गए) बरत (व्रत/उपवास) अनन्द (परमानंद) मैं (स्वयं/वक्ता) जाए (पुत्र/जन्मे हैं) के (संबंधसूचक अव्यय) नी (हे) ।  
+**English Gloss:** thakke (wearied/exhausted) barat (fasting/vow) anand (bliss) main (I) jaae (sons/born of) ke (and) nee (O).
 
 **उलटे जाम बिसराम ना काम कोई,**  
-**हिन्दी शब्दार्थ:** उलटे (उल्टी) जाम (प्याला) बिसराम (विश्राम/शांति) ना (नहीं) काम (काम-वासना/कर्म) कोई (कोई भी) ,  
-**English Gloss:** ulate (inverted) jaam (goblet of wine) bisraam (rest/repose) naa (not/nor) kaam (carnal desire/work) koyi (anyone) ,
+**हिन्दी शब्दार्थ:** उलटे (उल्टी) जाम (प्याला) बिसराम (विश्राम/शांति) ना (नहीं) काम (काम-वासना/कर्म) कोई (अनिश्चित व्यक्ति) ,  
+**English Gloss:** ulate (inverted) jaam (goblet of wine) bisraam (rest/repose) naa (not/nor) kaam (carnal desire/work) koyi (anyone),
 
 **धूनी ग्यान की भा जलाए के नी।**  
-**हिन्दी शब्दार्थ:** धूनी (धूनी/तपस्या की अग्नि) ग्यान (आत्म-ज्ञान/ब्रह्मज्ञान) की (क्या) भा (भाव/मूल्य) जलाए (जला दिए) के (करके) नी (हे) ।  
-**English Gloss:** dhoonee (ascetic's hearth-fire) gyaan (spiritual wisdom/gnosis) kee (what) bha (prices) jalaae (burned/ignited) ke (and) nee (O) .
+**हिन्दी शब्दार्थ:** धूनी (धूनी/तपस्या की अग्नि) ग्यान (आत्म-ज्ञान/ब्रह्मज्ञान) की (संबंधसूचक/किया) भा (भाव/मूल्य) जलाए (जला दिए) के (संबंधसूचक अव्यय) नी (हे) ।  
+**English Gloss:** dhoonee (ascetic's hearth-fire) gyaan (spiritual wisdom/gnosis) kee (what) bha (prices) jalaae (burned/ignited) ke (and) nee (O).
 
 **बुल्ल्हा शौह मुबारकां लक्ख द्यो,**  
 **हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) मुबारकां (बधाइयां/मंगलकामनाएं) लक्ख (लाखों) द्यो (दो/प्रदान करो) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) mubaarkaan (felicitations/blessings) lakkh (hundreds of thousands) dyo (give/bestow) ,
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) mubaarkaan (felicitations/blessings) lakkh (hundreds of thousands) dyo (give/bestow),
 
 **बहे जान जानी गल लाए के नी।**  
-**हिन्दी शब्दार्थ:** बहे (बैठे/प्रवाहित हो) जान (प्राण/जीवन) जानी (के प्यारे) गल (गले में) लाए (लगा दिए) के (करके) नी (हे) ।  
-**English Gloss:** bahe (sits/flows) jaan (life/soul) jaanee (darling) gal (around neck) laae (applied/kindled) ke (and) nee (O) .
+**हिन्दी शब्दार्थ:** बहे (बैठे/प्रवाहित हो) जान (प्राण/जीवन) जानी (के प्यारे) गल (गले में) लाए (लगा दिए) के (संबंधसूचक अव्यय) नी (हे) ।  
+**English Gloss:** bahe (sits/flows) jaan (life/soul) jaanee (darling) gal (around neck) laae (applied/kindled) ke (and) nee (O).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ये' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हे सखियो, मैंने यार को पा लिया,  
+मैंने अपने आप को खो दिया।  
+न संसार की बुद्धि रही, न सुध-बुध रही,  
+व्रतों से थककर मैं आनंद में चली गई।  
+प्याला उलट गया, न विश्राम है न कोई काम,  
+मैंने ज्ञान की धूनी की आग जला ली।  
+बुल्ले शाह, शौह ने लाखों बधाइयाँ दीं;  
+जानी प्रियतम ने मेरे प्राणों को गले लगा लिया।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ये', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*I have found the Friend, O my companions;*  
+*I have lost my own self.*  
+*Neither worldly wisdom nor worldly mind remains;*  
+*weary of rituals, I have gone into bliss.*  
+*The cup is overturned, there is no rest or work;*  
+*I have lit the fire of knowledge.*  
+*Bulleh, the Lord gives hundreds of thousands of blessings;*  
+*the Beloved has embraced my soul.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4068,51 +4114,59 @@
 
 **बाज़ ना आंवदियां अक्खियां नी,**  
 **हिन्दी शब्दार्थ:** बाज़ (शिकारी बाज़/निवृत्त) ना (नहीं) आंवदियां (आती हुईं) अक्खियां (आँखें और) नी (हे) ,  
-**English Gloss:** baaz (hunting falcon/desisting) naa (not/nor) aanvadiyaan (coming/arriving) akkhiyaan (eyes) nee (O) ,
+**English Gloss:** baaz (hunting falcon/desisting) naa (not/nor) aanvadiyaan (coming/arriving) akkhiyaan (eyes) nee (O),
 
 **किसे औझड़े बैठ समझावनी हां।**  
 **हिन्दी शब्दार्थ:** किसे (किसी) औझड़े (बीहड़ में/दुर्गम वन में) बैठ (बैठ जाओ) समझावनी (समझाना) हां (हूँ) ।  
-**English Gloss:** kise (anyone) aujhhade (in tangled wilderness) baith (sit down) samjhaavnee (explaining/instructing) haan (am) .
+**English Gloss:** kise (anyone) aujhhade (in tangled wilderness) baith (sit down) samjhaavnee (explaining/instructing) haan (am).
 
 **होईआं लाल अनार दे गुलां वांङू,**  
-**हिन्दी शब्दार्थ:** होईआं (हो गई हूँ) लाल (प्रियतम (रत्न)) अनार (अनार का फल/हृदय) दे (के/पास) गुलां (गुलाबों/पुष्पों) वांङू (समान/की भाँति) ,  
-**English Gloss:** hoiyaan (have become) laal (ruby/beloved) anaar (pomegranate/heart) de (of/unto) gulaan (roses/blossoms) vaanoo (like/as) ,
+**हिन्दी शब्दार्थ:** होईआं (हो गई हूँ) लाल (प्रिय/रक्त-रंजित) अनार (अनार का फल/हृदय) दे (देना/संबंध) गुलां (गुलाबों/पुष्पों) वांङू (समान/की भाँति) ,  
+**English Gloss:** hoiyaan (have become) laal (ruby/beloved) anaar (pomegranate/heart) de (of/unto) gulaan (roses/blossoms) vaanoo (like/as),
 
 **किसे दुक्खड़े नाल छपावनी हां।**  
 **हिन्दी शब्दार्थ:** किसे (किसी) दुक्खड़े (दुख-दर्द) नाल (साथ) छपावनी (छिपाना) हां (हूँ) ।  
-**English Gloss:** kise (anyone) dukkhade (sorrows/sufferings) naal (with) chhapaavnee (concealing/hiding) haan (am) .
+**English Gloss:** kise (anyone) dukkhade (sorrows/sufferings) naal (with) chhapaavnee (concealing/hiding) haan (am).
 
 **मुढ्ढ प्यार दियां जरम दियां तत्तियां नूं,**  
 **हिन्दी शब्दार्थ:** मुढ्ढ (मूल/गहराई में) प्यार (प्रेम) दियां (की (स्त्रीलिंग बहुवचन)) जरम (जन्म/जीवन) दियां (की (स्त्रीलिंग बहुवचन)) तत्तियां (तप्त/दग्ध) नूं (को) ,  
-**English Gloss:** muddhh (at deep root) pyaar (love) diyaan (of fem. pl.) jaram (birth/lifetime) diyaan (of fem. pl.) tattiyaan (scorched/burning hot) noon (unto) ,
+**English Gloss:** muddhh (at deep root) pyaar (love) diyaan (of fem. pl.) jaram (birth/lifetime) diyaan (of fem. pl.) tattiyaan (scorched/burning hot) noon (unto),
 
 **लख लख नसीहतां लावनी हां।**  
 **हिन्दी शब्दार्थ:** लख (लाखों) लख (लाखों) नसीहतां (सद्-उपदेश/नसीहतें) लावनी (लगाना) हां (हूँ) ।  
-**English Gloss:** lakh (hundreds of thousands) lakh (hundreds of thousands) naseehtaan (wise counsels/admonitions) laavnee (attaching/applying) haan (am) .
+**English Gloss:** lakh (hundreds of thousands) lakh (hundreds of thousands) naseehtaan (wise counsels/admonitions) laavnee (attaching/applying) haan (am).
 
 **बुल्ल्हा शाह दा शौंक छुपा के ते,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) दा (द्वारा) शौंक (प्रेम-शौक/उमंग) छुपा (छिपाकर) के (करके) ते (ता (तौबा व पश्चाताप)) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) da (of) shaunk (ardent passion/zeal) chhupaa (concealing/hiding) ke (and) te (Te (Repentance)) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) दा (द्वारा) शौंक (प्रेम-शौक/उमंग) छुपा (छिपाकर) के (संबंधसूचक अव्यय) ते (ता (तौबा व पश्चाताप)) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) da (of) shaunk (ardent passion/zeal) chhupaa (concealing/hiding) ke (and) te (Te (Repentance)),
 
 **ज़ाहर दुतियां दा ग़म खावनी हां।**  
 **हिन्दी शब्दार्थ:** ज़ाहर (प्रकट/प्रत्यक्ष) दुतियां (द्वैत में/दूसरों में) दा (द्वारा) ग़म (शोक/दुख) खावनी (खाना) हां (हूँ) ।  
-**English Gloss:** zaahar (manifest) dutiyaan (in duality/strangers) da (of) gham (sorrow) khaavnee (eating/consuming) haan (am) .
+**English Gloss:** zaahar (manifest) dutiyaan (in duality/strangers) da (of) gham (sorrow) khaavnee (eating/consuming) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'बे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हे सखी, निंद नहीं आती, आँखें जागती रहती हैं,  
+मैं किस बीहड़ में बैठकर किसे समझाऊँ?  
+मैं फूलों के बीच लाल अनार सी हो गई हूँ,  
+इस दुखड़े को किससे छिपाऊँ?  
+जो जीव जन्म से ही प्रेम की आग में तप चुके हैं,  
+उन्हें लाखों उपदेश सुनाती हूँ।  
+बुल्ले शाह का शौक छिपाकर भी,  
+द्वैत का ग़म मैं प्रकट रूप से सहती हूँ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'बे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Sleep does not come to my eyes, O friend;*  
+*in what wilderness shall I sit and explain?*  
+*I have turned red like a pomegranate among flowers;*  
+*from whom can I hide this painful sorrow?*  
+*To souls scorched by love from birth*  
+*I offer hundreds of thousands of counsels.*  
+*Even while hiding Bulleh Shah's love,*  
+*I openly endure the grief of duality.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4141,52 +4195,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ताय के इशक हैरान कीता,**  
-**हिन्दी शब्दार्थ:** ताय (तपाकर) के (करके) इशक (दिव्य प्रेम (इश्क)) हैरान (विस्मित/हैरान) कीता (किया है) ,  
-**English Gloss:** taay (heating/tempering) ke (and) ishak (Divine Love) hairaan (astonished/bewildered) keetaa (made) ,
+**हिन्दी शब्दार्थ:** ताय (तपाकर) के (संबंधसूचक अव्यय) इशक (दिव्य प्रेम (इश्क)) हैरान (विस्मित/हैरान) कीता (किया है) ,  
+**English Gloss:** taay (heating/tempering) ke (and) ishak (Divine Love) hairaan (astonished/bewildered) keetaa (made),
 
 **सीने विच अलम्बड़ा बाल्या ई,**  
 **हिन्दी शब्दार्थ:** सीने (हृदय में) विच (में/भीतर) अलम्बड़ा (अंगारा/ज्वाला) बाल्या (जला दिया) ई (तुमने) ,  
-**English Gloss:** seene (in bosom) vich (within/in) alambadaa (flame) baalyaa (ignited/kindled) ee (you) ,
+**English Gloss:** seene (in bosom) vich (within/in) alambadaa (flame) baalyaa (ignited/kindled) ee (you),
 
 **मुक्खों कूकद्यां आप नूं फूक लग्गी,**  
-**हिन्दी शब्दार्थ:** मुक्खों (मुख से) कूकद्यां (पुकारते हुए/चीत्कार करते) आप (अहंकार/अस्तित्व) नूं (को) फूक (फूंककर/जलाकर) लग्गी (लगी) ,  
-**English Gloss:** mukkhon (from the mouth) kookdyaan (crying aloud/screaming) aap (selfhood/ego) noon (unto) phook (burning) laggi (struck) ,
+**हिन्दी शब्दार्थ:** मुक्खों (मुख से) कूकद्यां (पुकारते हुए/चीत्कार करते) आप (स्वयं) नूं (को) फूक (फूंककर/जलाकर) लग्गी (लगी) ,  
+**English Gloss:** mukkhon (from the mouth) kookdyaan (crying aloud/screaming) aap (selfhood/ego) noon (unto) phook (burning) laggi (struck),
 
 **चुप्प कीत्यां मैं तन जाल्या ई।**  
-**हिन्दी शब्दार्थ:** चुप्प (शांत/मौन) कीत्यां (करने से) मैं (मैंने) तन (शरीर के) जाल्या (जला दिया) ई (तुमने) ।  
-**English Gloss:** chupp (silent in trance) keetyaan (by having done) main (I) tan (body) jaalyaa (burned to ashes) ee (you) .
+**हिन्दी शब्दार्थ:** चुप्प (शांत/मौन) कीत्यां (करने से) मैं (स्वयं/वक्ता) तन (शरीर) जाल्या (जला दिया) ई (तुमने) ।  
+**English Gloss:** chupp (silent in trance) keetyaan (by having done) main (I) tan (body) jaalyaa (burned to ashes) ee (you).
 
 **पापी बिरहों दे झक्खड़ झोल्यां ने,**  
-**हिन्दी शब्दार्थ:** पापी (पापी/दोषी) बिरहों (वियोग/विरह) दे (के/पास) झक्खड़ (आंधी/तूफान) झोल्यां (झोलियों में) ने (ने (कारक)) ,  
-**English Gloss:** paapee (sinner/transgressor) birahon (separation) de (of/unto) jhakkad (tempest/whirlwind) jholyaan (in lap/folds of robe) ne (by (agent marker)) ,
+**हिन्दी शब्दार्थ:** पापी (दोषी/अधर्मी) बिरहों (वियोग/विरह) दे (देना/संबंध) झक्खड़ (आंधी/तूफान) झोल्यां (झोलियों में) ने (कर्ता-चिह्न) ,  
+**English Gloss:** paapee (sinner/transgressor) birahon (separation) de (of/unto) jhakkad (tempest/whirlwind) jholyaan (in lap/folds of robe) ne (by (agent marker)),
 
 **लुक्क छुप्प मेरा जिय जाल्या ई।**  
-**हिन्दी शब्दार्थ:** लुक्क (छिपो) छुप्प (छिपकर) मेरा (मेरा/अधीन) जिय (प्राण) जाल्या (जला दिया) ई (तुमने) ।  
-**English Gloss:** lukk (hide) chhupp (hidden/in secret) meraa (my/mine) jiya (soul) jaalyaa (burned to ashes) ee (you) .
+**हिन्दी शब्दार्थ:** लुक्क (छिपो) छुप्प (छिपकर) मेरा (स्वयं का) जिय (प्राण) जाल्या (जला दिया) ई (तुमने) ।  
+**English Gloss:** lukk (hide) chhupp (hidden/in secret) meraa (my/mine) jiya (soul) jaalyaa (burned to ashes) ee (you).
 
 **बुल्ल्हा शहु दी प्रीत दी रीत केही,**  
 **हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शहु (स्वामी/प्रियतम (परमात्मा)) दी (की) प्रीत (प्रेम) दी (की) रीत (रीति) केही (कैसा) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Beloved Lord) di (the) preet (love) di (the) reet (custom) kehee (what kind of) ,
+**English Gloss:** bullhaa (O Bulleh!) shahu (Beloved Lord) di (the) preet (love) di (the) reet (custom) kehee (what kind of),
 
 **आहीं तत्तियां नाल संभाल्या ई।**  
 **हिन्दी शब्दार्थ:** आहीं (आहें) तत्तियां (तप्त/दग्ध) नाल (साथ) संभाल्या (संभाला) ई (तुमने) ।  
-**English Gloss:** aaheen (sighs) tattiyaan (scorched/burning hot) naal (with) sambhaalyaa (cherished/guarded) ee (you) .
+**English Gloss:** aaheen (sighs) tattiyaan (scorched/burning hot) naal (with) sambhaalyaa (cherished/guarded) ee (you).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ते' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+इश्क ने तपाकर मुझे हैरान कर दिया,  
+सीने में एक अंगारा जला दिया,  
+मुंह से चीत्कार करते-करते आग स्वयं पर लग गई,  
+चुप होते ही मेरा तन जल गया।  
+पापी विरह की आँधियों ने,  
+चुपके से मेरे प्राण जला दिए।  
+बुल्ले शाह, शाहू की प्रीत की रीत कैसी है?  
+उसने जलती आहों के साथ ही मुझे संभाला।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ते', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Love burned me and left me bewildered;*  
+*it kindled a flame within my breast.*  
+*Crying from my mouth, the fire caught me;*  
+*when I fell silent, it burned my body.*  
+*The storms of cruel separation*  
+*secretly set my soul ablaze.*  
+*Bulleh, what is the way of the Lord's love?*  
+*He preserved me through burning sighs.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4215,52 +4277,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **सबूत जो अक्खियां लग्ग रहियां,**  
-**हिन्दी शब्दार्थ:** सबूत (प्रमाण/साक्ष्य) जो (जिससे) अक्खियां (आँखें और) लग्ग (लग) रहियां (देख लिया) ,  
-**English Gloss:** saboot (proof/evidence) jo (that) akkhiyaan (eyes) lagg (struck) rahiyaan (have completed) ,
+**हिन्दी शब्दार्थ:** सबूत (प्रमाण/साक्ष्य) जो (संबंधवाचक सर्वनाम) अक्खियां (आँखें और) लग्ग (लग) रहियां (देख लिया) ,  
+**English Gloss:** saboot (proof/evidence) jo (that) akkhiyaan (eyes) lagg (struck) rahiyaan (have completed),
 
 **इक मत प्रेम दी जाननी हां।**  
-**हिन्दी शब्दार्थ:** इक (एक ही) मत (और मति का रहस्य) प्रेम (इश्क) दी (की) जाननी (जानना) हां (हूँ) ।  
-**English Gloss:** ik (in one) mat (wisdom) prem (of divine love) di (the) jaannree (knowing/recognizing) haan (am) .
+**हिन्दी शब्दार्थ:** इक (एक ही) मत (निषेध/मति) प्रेम (अनुराग/ईश्वर-प्रेम) दी (की) जाननी (जानना) हां (हूँ) ।  
+**English Gloss:** ik (in one) mat (wisdom) prem (of divine love) di (the) jaannree (knowing/recognizing) haan (am).
 
 **गुंगी डोरी हां ग़ैर दी बात कोलों,**  
-**हिन्दी शब्दार्थ:** गुंगी (मूक/गूँगी) डोरी (प्रेम की डोरी) हां (हूँ) ग़ैर (पराया/अन्य) दी (की) बात (कथन) कोलों (से/पास से) ,  
-**English Gloss:** gungee (mute/speechless) doree (thread of divine love) haan (am) ghair (stranger/other) di (the) baat (word/matter) kolon (from) ,
+**हिन्दी शब्दार्थ:** गुंगी (मूक/गूँगी) डोरी (प्रेम की डोरी) हां (हूँ) ग़ैर (पराया/अन्य) दी (की) बात (कथन/विषय) कोलों (से/पास से) ,  
+**English Gloss:** gungee (mute/speechless) doree (thread of divine love) haan (am) ghair (stranger/other) di (the) baat (word/matter) kolon (from),
 
 **सद यार दा सही स्याननी हां।**  
-**हिन्दी शब्दार्थ:** सद (पुकार/आवाज) यार (सखा/प्रियतम) दा (द्वारा) सही (सच्चा) स्याननी (पहचानना/समझना) हां (हूँ) ।  
-**English Gloss:** sad (call/summons) yaar (Friend/Beloved) da (of) sahi (the true) syaannee (recognizing/discerning) haan (am) .
+**हिन्दी शब्दार्थ:** सद (पुकार/आवाज) यार (प्रियतम/सखा) दा (द्वारा) सही (सच्चा) स्याननी (पहचानना/समझना) हां (हूँ) ।  
+**English Gloss:** sad (call/summons) yaar (Friend/Beloved) da (of) sahi (the true) syaannee (recognizing/discerning) haan (am).
 
 **आहीं ठंडियां नाल प्यार मेरा,**  
-**हिन्दी शब्दार्थ:** आहीं (आहें) ठंडियां (शीतल/ठंडी) नाल (साथ) प्यार (प्रेम) मेरा (मेरा/अधीन) ,  
-**English Gloss:** aaheen (sighs) thandiyaan (cool/calm) naal (with) pyaar (love) meraa (my/mine) ,
+**हिन्दी शब्दार्थ:** आहीं (आहें) ठंडियां (शीतल/ठंडी) नाल (साथ) प्यार (प्रेम) मेरा (स्वयं का) ,  
+**English Gloss:** aaheen (sighs) thandiyaan (cool/calm) naal (with) pyaar (love) meraa (my/mine),
 
 **सीने विच तेरा मान माननी हां।**  
-**हिन्दी शब्दार्थ:** सीने (हृदय में) विच (में/भीतर) तेरा (तेरा/तुम्हारा) मान (अहंकार) माननी (स्वीकार करना) हां (हूँ) ।  
-**English Gloss:** seene (in bosom) vich (within/in) teraa (thy/thine) maan (pride) maannee (accepting/believing) haan (am) .
+**हिन्दी शब्दार्थ:** सीने (हृदय में) विच (में/भीतर) तेरा (तुम्हारा) मान (अहंकार) माननी (स्वीकार करना) हां (हूँ) ।  
+**English Gloss:** seene (in bosom) vich (within/in) teraa (thy/thine) maan (pride) maannee (accepting/believing) haan (am).
 
 **बुल्ल्हा शौह तैनुं कोयी सिक्क नाहीं,**  
 **हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) तैनुं (तुझे) कोयी (कोई) सिक्क (लगन/तीव्र उत्कंठा) नाहीं (नहीं) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) tainun (unto thee) koyee (anyone) sikk (fervent yearning/craving) naaheen (not) ,
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) tainun (unto thee) koyee (anyone) sikk (fervent yearning/craving) naaheen (not),
 
 **तैनूं भावनी हां कि ना भावनी हां।**  
 **हिन्दी शब्दार्थ:** तैनूं (तुझे) भावनी (भाना/रुचिकर लगना) हां (हूँ) कि (अथवा) ना (नहीं) भावनी (भाना/रुचिकर लगना) हां (हूँ) ।  
-**English Gloss:** tainoon (unto thee) bhaavnee (pleasing/cherishing) haan (am) ki (or is it) naa (not/nor) bhaavnee (pleasing/cherishing) haan (am) .
+**English Gloss:** tainoon (unto thee) bhaavnee (pleasing/cherishing) haan (am) ki (or is it) naa (not/nor) bhaavnee (pleasing/cherishing) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'से' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+जो प्रमाण मेरी आँखों के सामने रह गया,  
+उसे मैंने प्रेम का एक ही मत जाना।  
+मैं पराए की बात सुनने के लिए गूँगी डोरी हूँ,  
+पर यार की सच्ची पुकार मैं पहचानती हूँ।  
+ठंडी आहों के साथ मेरा प्रेम  
+सीने में तेरा मान स्वीकार करता है।  
+बुल्ले शाह, प्रभु को तेरी कोई लालसा नहीं;  
+तू उसे भाए या न भाए, वह जैसा है वैसा ही है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'से', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*The evidence that remained before my eyes*  
+*I have come to know as the one doctrine of love.*  
+*I am a mute cord; from the talk of others*  
+*I recognize the true call of the Friend.*  
+*With cool sighs my love*  
+*accepts your honor within my breast.*  
+*Bulleh, the Lord has no craving for you;*  
+*whether you please Him or not, He is as He is.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4289,52 +4359,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **जान जानी मेरे कोल होवे,**  
-**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) जानी (के प्यारे) मेरे (पर मेरे) कोल (पास/समीप) होवे (होता रहे) ,  
-**English Gloss:** jaan (life/soul) jaanee (darling) mere (my) kol (near) hove (occurs) ,
+**हिन्दी शब्दार्थ:** जान (प्राण/जीवन) जानी (के प्यारे) मेरे (मेरा/संबंधित) कोल (पास/समीप) होवे (होता रहे) ,  
+**English Gloss:** jaan (life/soul) jaanee (darling) mere (my) kol (near) hove (occurs),
 
 **किवें वस्स ना जान विसारनी हां।**  
 **हिन्दी शब्दार्थ:** किवें (जैसे-तैसे) वस्स (वश/नियंत्रण) ना (नहीं) जान (प्राण/जीवन) विसारनी (भुलाना) हां (हूँ) ।  
-**English Gloss:** kiven (somehow) vass (control/sway) naa (not/nor) jaan (life/soul) visaarnee (to forget) haan (am) .
+**English Gloss:** kiven (somehow) vass (control/sway) naa (not/nor) jaan (life/soul) visaarnee (to forget) haan (am).
 
 **दिने रात असह मिलन तेरियां,**  
 **हिन्दी शब्दार्थ:** दिने (दिन) रात (निशा) असह (असह्य) मिलन (संयोग) तेरियां (तेरे विरह के) ,  
-**English Gloss:** dine (day) raat (night) asah (unbearable) milan (union) teriyaan (of Yours) ,
+**English Gloss:** dine (day) raat (night) asah (unbearable) milan (union) teriyaan (of Yours),
 
 **मैं तेरे देखने नाल गुज़ारनी हां।**  
-**हिन्दी शब्दार्थ:** मैं (मैंने) तेरे (तेरे विरह के) देखने (देखने हेतु/दर्शनार्थ) नाल (साथ) गुज़ारनी (बिताना) हां (हूँ) ।  
-**English Gloss:** main (I) tere (in Your) dekhne (to behold) naal (with) guzaarnee (to spend/pass time) haan (am) .
+**हिन्दी शब्दार्थ:** मैं (स्वयं/वक्ता) तेरे (तुम्हारा/तुझमें) देखने (देखने हेतु/दर्शनार्थ) नाल (साथ) गुज़ारनी (बिताना) हां (हूँ) ।  
+**English Gloss:** main (I) tere (in Your) dekhne (to behold) naal (with) guzaarnee (to spend/pass time) haan (am).
 
 **घोल घोल हस्स करदा प्रिये,**  
 **हिन्दी शब्दार्थ:** घोल (घोलकर) घोल (घोलकर) हस्स (हंस-हंसकर) करदा (करता है) प्रिये (प्रियतम) ,  
-**English Gloss:** ghol (dissolving) ghol (dissolving) hass (laughing) karadaa (creates) priye (Beloved) ,
+**English Gloss:** ghol (dissolving) ghol (dissolving) hass (laughing) karadaa (creates) priye (Beloved),
 
 **येह थीं मैं लिख लिख सारनी हां।**  
-**हिन्दी शब्दार्थ:** येह (यह) थीं (से) मैं (मैंने) लिख (लिखकर) लिख (लिखकर) सारनी (सुध लेना) हां (हूँ) ।  
-**English Gloss:** yeh (this) theen (from) main (I) likh (writing) likh (writing) saarnee (to remember/care for) haan (am) .
+**हिन्दी शब्दार्थ:** येह (यह) थीं (से) मैं (स्वयं/वक्ता) लिख (लिखकर) लिख (लिखकर) सारनी (सुध लेना) हां (हूँ) ।  
+**English Gloss:** yeh (this) theen (from) main (I) likh (writing) likh (writing) saarnee (to remember/care for) haan (am).
 
 **बुल्ल्हा शौह तैथों कुरबानियां मैं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) तैथों (तुमसे) कुरबानियां (बलिदान/न्योछावर) मैं (मैंने) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) taithon (of thee) kurbaaniyaan (sacrifices/offerings) main (I) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) तैथों (तुमसे) कुरबानियां (बलिदान/न्योछावर) मैं (स्वयं/वक्ता) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) taithon (of thee) kurbaaniyaan (sacrifices/offerings) main (I),
 
 **होर सभ कबीलड़ा वारनी हां।**  
 **हिन्दी शब्दार्थ:** होर (और अधिक) सभ (सब/सम्पूर्ण) कबीलड़ा (परिवार/कुटुंब) वारनी (न्योछावर करना) हां (हूँ) ।  
-**English Gloss:** hor (further) sabh (all) kabeeladaa (kinsfolk/household) vaarnee (sacrificing/offering) haan (am) .
+**English Gloss:** hor (further) sabh (all) kabeeladaa (kinsfolk/household) vaarnee (sacrificing/offering) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'जीम' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+मेरे प्राणों का प्रियतम मेरे पास रहता है,  
+तो उस जीवन को कैसे भुलाऊँ?  
+दिन-रात मैं तेरे मिलन की असह पीड़ा सहती हूँ,  
+मैं तेरे दीदार की चाह में जीवन बिताती हूँ।  
+घोल-घोलकर हँसता है प्रियतम,  
+और मैं यह सब लिख-लिखकर संभालती हूँ।  
+बुल्ले शाह, मैं प्रभु पर न्योछावर हूँ,  
+और अपने सारे कुटुंब-कबीले को भी वारती हूँ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'जीम', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*The Beloved of my soul is near me;*  
+*how can I ever forget that life?*  
+*Day and night I endure the unbearable pain of union with you;*  
+*I spend my life longing for your sight.*  
+*Mixing and laughing, O Beloved,*  
+*I record and remember all this.*  
+*Bulleh, I am sacrificed to the Lord;*  
+*I offer all my family and kin.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4363,52 +4441,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **हाल बेहाल दा कौन जाणे,**  
-**हिन्दी शब्दार्थ:** हाल (दशा) बेहाल (बेसुध/व्याकुल) दा (द्वारा) कौन (कौन व्यक्ति/किसे) जाणे (जानता है) ,  
-**English Gloss:** haal (state) behaal (distraught) da (of) kaun (who) jaane (knows) ,
+**हिन्दी शब्दार्थ:** हाल (दशा) बेहाल (बेसुध/व्याकुल) दा (द्वारा) कौन (कौन व्यक्ति) जाणे (जानता है) ,  
+**English Gloss:** haal (state) behaal (distraught) da (of) kaun (who) jaane (knows),
 
 **औखा इशक हंढावना यार दा ई।**  
-**हिन्दी शब्दार्थ:** औखा (दूभर है) इशक (दिव्य प्रेम (इश्क)) हंढावना (भोगना/बिताना) यार (सखा/प्रियतम) दा (द्वारा) ई (तुमने) ।  
-**English Gloss:** aukha (is hard) ishak (Divine Love) handhaavnaa (to endure/wear out) yaar (Friend/Beloved) da (of) ee (you) .
+**हिन्दी शब्दार्थ:** औखा (दूभर है) इशक (दिव्य प्रेम (इश्क)) हंढावना (भोगना/बिताना) यार (प्रियतम/सखा) दा (द्वारा) ई (तुमने) ।  
+**English Gloss:** aukha (is hard) ishak (Divine Love) handhaavnaa (to endure/wear out) yaar (Friend/Beloved) da (of) ee (you).
 
 **नित्त ज़ारियां नाल गुज़ारियां मैं,**  
-**हिन्दी शब्दार्थ:** नित्त (नित्य) ज़ारियां (आंसू/विलाप) नाल (साथ) गुज़ारियां (बिताईं) मैं (मैंने) ,  
-**English Gloss:** nitt (ceaselessly) zaariyaan (weeping/plaintive cries) naal (with) guzaariyaan (spent/passed) main (I) ,
+**हिन्दी शब्दार्थ:** नित्त (नित्य) ज़ारियां (आंसू/विलाप) नाल (साथ) गुज़ारियां (बिताईं) मैं (स्वयं/वक्ता) ,  
+**English Gloss:** nitt (ceaselessly) zaariyaan (weeping/plaintive cries) naal (with) guzaariyaan (spent/passed) main (I),
 
 **मूंह जोड़ गल्लां जग्ग सारदा ई।**  
 **हिन्दी शब्दार्थ:** मूंह (मुंह में) जोड़ (जोड़कर) गल्लां (प्रेम की बातें) जग्ग (संसार) सारदा (सुध लेता है) ई (तुमने) ।  
-**English Gloss:** moonh (in mouth) jod (folding) gallaan (tales) jagg (world) saardaa (takes care/remembers) ee (you) .
+**English Gloss:** moonh (in mouth) jod (folding) gallaan (tales) jagg (world) saardaa (takes care/remembers) ee (you).
 
 **हाय हाय मुट्ठी किवें नेहुं छुपे,**  
 **हिन्दी शब्दार्थ:** हाय (हाहाकार/हाय) हाय (हाहाकार/हाय) मुट्ठी (ठगी गई) किवें (जैसे-तैसे) नेहुं (प्रेम) छुपे (छिपाए) ,  
-**English Gloss:** haay (alas!/cry of woe) haay (alas!/cry of woe) mutthee (plundered) kiven (somehow) nehun (love) chhupe (remain hidden) ,
+**English Gloss:** haay (alas!/cry of woe) haay (alas!/cry of woe) mutthee (plundered) kiven (somehow) nehun (love) chhupe (remain hidden),
 
 **मूंह पीलड़ा रंग वसारदा ई।**  
-**हिन्दी शब्दार्थ:** मूंह (मुंह में) पीलड़ा (पीला/फीका) रंग (परम आनंद के) वसारदा (भुलाता है) ई (तुमने) ।  
-**English Gloss:** moonh (in mouth) peeladaa (pale/wan) rang (in ecstasy) vasaardaa (forgets/neglects) ee (you) .
+**हिन्दी शब्दार्थ:** मूंह (मुंह में) पीलड़ा (पीला/फीका) रंग (रूप/आनंद-रंग) वसारदा (भुलाता है) ई (तुमने) ।  
+**English Gloss:** moonh (in mouth) peeladaa (pale/wan) rang (in ecstasy) vasaardaa (forgets/neglects) ee (you).
 
 **बुल्ल्हा शौह दे कामना ज़ोर पायआ,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दे (के/पास) कामना (कामना/वासना) ज़ोर (गर्व/दबदबा है) पायआ (पाया) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) de (of/unto) kaamnaa (carnal desire/longing) zor (pride and sway) paayaaa (attained) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दे (देना/संबंध) कामना (कामना/वासना) ज़ोर (गर्व/दबदबा है) पायआ (पाया) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) de (of/unto) kaamnaa (carnal desire/longing) zor (pride and sway) paayaaa (attained),
 
 **मजज़ूब वांगर कर मारदा ई।**  
-**हिन्दी शब्दार्थ:** मजज़ूब (ईश्वरीय प्रेम में मस्त (मज्ज़ूब)) वांगर (समान/की तरह) कर (करके) मारदा (मारता है) ई (तुमने) ।  
-**English Gloss:** majzoob (divinely enraptured mystic) vaangar (like/similar to) kar (doing) maarda (He strikes again) ee (you) .
+**हिन्दी शब्दार्थ:** मजज़ूब (ईश्वरीय प्रेम में मस्त (मज्ज़ूब)) वांगर (समान/की तरह) कर (करके/क्रिया) मारदा (मारता है) ई (तुमने) ।  
+**English Gloss:** majzoob (divinely enraptured mystic) vaangar (like/similar to) kar (doing) maarda (He strikes again) ee (you).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'हे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+बेहाल की हालत कौन जानता है?  
+यार का इश्क सहना बड़ा कठिन है।  
+हर रात मैं रोते-रोते बिताती हूँ,  
+और सारा संसार मुख फेरकर बातें बनाता है।  
+हाय-हाय! मुट्ठी में प्रेम कैसे छिपे?  
+चेहरा पीला पड़कर रंग खो बैठता है।  
+बुल्ले शाह, प्रभु की कामना बलवती हो गई,  
+वह मजज़ूब की तरह कर मारता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'हे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Who knows the state of the distraught?*  
+*Hard is the love of the Friend to bear.*  
+*Every night I pass through weeping,*  
+*and the whole world turns its face and gossips.*  
+*Alas, alas! How can love remain hidden in the fist?*  
+*The face turns pale and loses its color.*  
+*Bulleh, the Lord's longing has grown strong;*  
+*like a mad lover it strikes and consumes.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4438,51 +4524,59 @@
 
 **ख़ुआब ख़्याल जहान होया,**  
 **हिन्दी शब्दार्थ:** ख़ुआब (स्वप्न) ख़्याल (विचार/स्मृति) जहान (संसार) होया (हुआ) ,  
-**English Gloss:** khuaab (dream) khyaal (contemplation/memory) jahaan (world) hoyaa (occurred) ,
+**English Gloss:** khuaab (dream) khyaal (contemplation/memory) jahaan (world) hoyaa (occurred),
 
 **एस बिरहों दीवानी दे वत्तनी हां।**  
-**हिन्दी शब्दार्थ:** एस (इस) बिरहों (वियोग/विरह) दीवानी (मस्त/पागल) दे (के/पास) वत्तनी (बटना/लपेटना) हां (हूँ) ।  
-**English Gloss:** es (this) birahon (separation) deevaanee (enamored/mad) de (of/unto) vattnee (twisting) haan (am) .
+**हिन्दी शब्दार्थ:** एस (इस) बिरहों (वियोग/विरह) दीवानी (मस्त/पागल) दे (देना/संबंध) वत्तनी (बटना/लपेटना) हां (हूँ) ।  
+**English Gloss:** es (this) birahon (separation) deevaanee (enamored/mad) de (of/unto) vattnee (twisting) haan (am).
 
 **मत नहीं उठावन दी मंतरां दी,**  
-**हिन्दी शब्दार्थ:** मत (और मति का रहस्य) नहीं (नहीं है) उठावन (उठाना/वहन करना) दी (की) मंतरां (मंत्रों से) दी (की) ,  
-**English Gloss:** mat (wisdom) naheen (not) uthaavan (to lift/to bear) di (the) mantraan (with mystic spells) di (the) ,
+**हिन्दी शब्दार्थ:** मत (निषेध/मति) नहीं (निषेध/अभाव) उठावन (उठाना/वहन करना) दी (की) मंतरां (मंत्रों से) दी (की) ,  
+**English Gloss:** mat (wisdom) naheen (not) uthaavan (to lift/to bear) di (the) mantraan (with mystic spells) di (the),
 
 **नागां काल्यां नूं हत्थ घत्तनी हां।**  
 **हिन्दी शब्दार्थ:** नागां (सर्पों) काल्यां (काले केश/काले रंग) नूं (को) हत्थ (हाथ) घत्तनी (डालना) हां (हूँ) ।  
-**English Gloss:** naagaan (serpents/cobras) kaalyaan (black locks/dark) noon (unto) hatth (hands) ghattnee (placing/casting into) haan (am) .
+**English Gloss:** naagaan (serpents/cobras) kaalyaan (black locks/dark) noon (unto) hatth (hands) ghattnee (placing/casting into) haan (am).
 
 **तानी गंढनी हां अनुलहक्क वाली,**  
 **हिन्दी शब्दार्थ:** तानी (करघे का बाना/ताना) गंढनी (गांठ बांधना) हां (हूँ) अनुलहक्क (अनलहक (मैं ब्रह्म हूँ)) वाली (जैसी) ,  
-**English Gloss:** taanee (woven web of the loom) gandhnee (tying the knot) haan (am) anulahakk (I am the Truth) vaalee (like) ,
+**English Gloss:** taanee (woven web of the loom) gandhnee (tying the knot) haan (am) anulahakk (I am the Truth) vaalee (like),
 
 **महबूब दा कत्तना कत्तनी हां।**  
 **हिन्दी शब्दार्थ:** महबूब (प्रियतम) दा (द्वारा) कत्तना (कातना/सूत कातना) कत्तनी (कातना) हां (हूँ) ।  
-**English Gloss:** mahaboob (Beloved) da (of) kattnaa (to spin yarn) kattnee (spinning yarn) haan (am) .
+**English Gloss:** mahaboob (Beloved) da (of) kattnaa (to spin yarn) kattnee (spinning yarn) haan (am).
 
 **बुल्ल्हा शौह दे अम्ब निसंग लाहे,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दे (के/पास) अम्ब (आम) निसंग (निःसंकोच/बेधड़क) लाहे (उतारे/लाभ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) de (of/unto) amb (mango) nisang (without fear/unhesitatingly) laahe (removes/profits) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दे (देना/संबंध) अम्ब (आम) निसंग (निःसंकोच/बेधड़क) लाहे (उतारे/लाभ) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) de (of/unto) amb (mango) nisang (without fear/unhesitatingly) laahe (removes/profits),
 
 **पक्के बेर बबूलां दे पट्टनी हां।**  
-**हिन्दी शब्दार्थ:** पक्के (दृढ़/परिपक्व) बेर (बेर का फल/समय) बबूलां (बबूल के कांटे) दे (के/पास) पट्टनी (उखाड़ना) हां (हूँ) ।  
-**English Gloss:** pakke (ripe/firm) ber (wild plum/times) baboolaan (acacia thorns) de (of/unto) pattnee (to uproot) haan (am) .
+**हिन्दी शब्दार्थ:** पक्के (दृढ़/परिपक्व) बेर (बेर का फल/समय) बबूलां (बबूल के कांटे) दे (देना/संबंध) पट्टनी (उखाड़ना) हां (हूँ) ।  
+**English Gloss:** pakke (ripe/firm) ber (wild plum/times) baboolaan (acacia thorns) de (of/unto) pattnee (to uproot) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ख़े' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+संसार का स्वप्न और ख़्याल आ पहुँचा,  
+मैं इस विरह की दीवानी में लिपटी हूँ।  
+मैं मंत्रों के उपदेश से नहीं उठती,  
+काले नागों को हाथ से झाड़ देती हूँ।  
+मैं 'अनलहक' की तानी बुनती हूँ,  
+और महबूब का सूत कातती हूँ।  
+बुल्ले शाह, प्रभु अपना आम का पेड़ निःसंकोच उतारता है,  
+और मैं बबूल के पके बेर तोड़ती हूँ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ख़े', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*The dream and thought of the world have come;*  
+*I am wrapped in this maddening separation.*  
+*I do not rise at the spells of incantations;*  
+*I cast black serpents from my hand.*  
+*I weave the warp and knot of 'Anal Haqq',*  
+*and I spin the Beloved's yarn.*  
+*Bulleh, the Lord unburdens His mango tree;*  
+*I pluck the ripe berries from the acacia.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4511,52 +4605,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **दे दिलासड़ा दोसती दा,**  
-**हिन्दी शब्दार्थ:** दे (के/पास) दिलासड़ा (सांत्वना/ढाढ़स) दोसती (मित्रता/प्रेम) दा (द्वारा) ,  
-**English Gloss:** de (of/unto) dilaasadaa (gentle comfort/solace) dostee (friendship/amity) da (of) ,
+**हिन्दी शब्दार्थ:** दे (देना/संबंध) दिलासड़ा (सांत्वना/ढाढ़स) दोसती (मित्रता/प्रेम) दा (द्वारा) ,  
+**English Gloss:** de (of/unto) dilaasadaa (gentle comfort/solace) dostee (friendship/amity) da (of),
 
 **तेरी दोसती नाल विकावनी हां।**  
-**हिन्दी शब्दार्थ:** तेरी (सदा तेरी ही) दोसती (मित्रता/प्रेम) नाल (साथ) विकावनी (बिकना) हां (हूँ) ।  
-**English Gloss:** teri (yours alone) dostee (friendship/amity) naal (with) vikaavnee (being sold) haan (am) .
+**हिन्दी शब्दार्थ:** तेरी (तुम्हारी) दोसती (मित्रता/प्रेम) नाल (साथ) विकावनी (बिकना) हां (हूँ) ।  
+**English Gloss:** teri (yours alone) dostee (friendship/amity) naal (with) vikaavnee (being sold) haan (am).
 
 **झब आ  अलक्ख क्युं लक्ख्या ई,**  
-**हिन्दी शब्दार्थ:** झब (शीघ्र/तुरंत) आ (आओ) अलक्ख (अलख) क्युं (क्यों) लक्ख्या (पहचाना/जाना) ई (तुमने) ,  
-**English Gloss:** jhab (swiftly/instantly) aa (come) alakkh (unseen Lord) kyun (why) lakkhiya (beheld and realized) ee (you) ,
+**हिन्दी शब्दार्थ:** झब (शीघ्र/तुरंत) आ (आओ/आकर) अलक्ख (अलख) क्युं (क्यों) लक्ख्या (पहचाना/जाना) ई (तुमने) ,  
+**English Gloss:** jhab (swiftly/instantly) aa (come) alakkh (unseen Lord) kyun (why) lakkhiya (beheld and realized) ee (you),
 
 **अंगरा बम्बने थीं शरमावनी हां।**  
 **हिन्दी शब्दार्थ:** अंगरा (अंगारा) बम्बने (द्वार पर/दहलीज) थीं (से) शरमावनी (लज्जित होना) हां (हूँ) ।  
-**English Gloss:** angaraa (burning ember) bambane (at the door-frame) theen (from) sharmaavnee (feeling shame) haan (am) .
+**English Gloss:** angaraa (burning ember) bambane (at the door-frame) theen (from) sharmaavnee (feeling shame) haan (am).
 
 **बाबा पट्टियां छोटियां मोटियां नूं,**  
 **हिन्दी शब्दार्थ:** बाबा (पिता) पट्टियां (उखाड़ीं/पट्टी बांधी) छोटियां (छोटी) मोटियां (मोटी/स्थूल) नूं (को) ,  
-**English Gloss:** baabaa (father) pattiyaan (uprooted/bandaged) chhotiyaan (small/younger) motiyaan (thick/plump) noon (unto) ,
+**English Gloss:** baabaa (father) pattiyaan (uprooted/bandaged) chhotiyaan (small/younger) motiyaan (thick/plump) noon (unto),
 
 **हत्थ दे के ज़ोर हटावनी हां।**  
-**हिन्दी शब्दार्थ:** हत्थ (हाथ) दे (के/पास) के (करके) ज़ोर (गर्व/दबदबा है) हटावनी (हटाना/दूर करना) हां (हूँ) ।  
-**English Gloss:** hatth (hands) de (of/unto) ke (and) zor (pride and sway) hataavnee (turning aside) haan (am) .
+**हिन्दी शब्दार्थ:** हत्थ (हाथ) दे (देना/संबंध) के (संबंधसूचक अव्यय) ज़ोर (गर्व/दबदबा है) हटावनी (हटाना/दूर करना) हां (हूँ) ।  
+**English Gloss:** hatth (hands) de (of/unto) ke (and) zor (pride and sway) hataavnee (turning aside) haan (am).
 
 **बुल्ल्हा शौह तेरे गल लावने नूं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) तेरे (तेरे विरह के) गल (गले में) लावने (लगाने) नूं (को) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) tere (in Your) gal (around neck) laavne (to apply) noon (unto) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) तेरे (तुम्हारा/तुझमें) गल (गले में) लावने (लगाने) नूं (को) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) tere (in Your) gal (around neck) laavne (to apply) noon (unto),
 
 **लक्ख लक्ख मैं शगन मनावनी हां।**  
-**हिन्दी शब्दार्थ:** लक्ख (लाखों) लक्ख (लाखों) मैं (मैंने) शगन (शुभ लक्षण/शगुन) मनावनी (मनाना/प्रसन्न करना) हां (हूँ) ।  
-**English Gloss:** lakkh (hundreds of thousands) lakkh (hundreds of thousands) main (I) shagan (auspicious omen) manaavnee (propitiating/pleasing) haan (am) .
+**हिन्दी शब्दार्थ:** लक्ख (लाखों) लक्ख (लाखों) मैं (स्वयं/वक्ता) शगन (शुभ लक्षण/शगुन) मनावनी (मनाना/प्रसन्न करना) हां (हूँ) ।  
+**English Gloss:** lakkh (hundreds of thousands) lakkh (hundreds of thousands) main (I) shagan (auspicious omen) manaavnee (propitiating/pleasing) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'दाल' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+मित्रता का एक ढाढ़स दे,  
+तेरी दोस्ती के लिए मैं बिक जाती हूँ।  
+अचानक आकर तूने अलख को क्यों पहचाना?  
+दहलीज पर मैं अंगारे की तरह शरमाती हूँ।  
+बाबा, छोटे-बड़े सारे बंधनों को  
+मैं अपने हाथ के बल से हटा देती हूँ।  
+बुल्ले शाह, प्रभु के गले लगने के लिए  
+मैं लाखों शगुन मनाती हूँ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'दाल', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Give consolation of friendship;*  
+*I would sell myself for your friendship.*  
+*Why did you come suddenly and see the Unseen?*  
+*At your threshold I feel ashamed like a coal.*  
+*Father, the small and great bonds*  
+*I remove with the strength of my hand.*  
+*Bulleh, to embrace the Lord's neck,*  
+*I celebrate hundreds of thousands of auspicious omens.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4586,51 +4688,59 @@
 
 **ज़ौक दित्तो ज़ात आपनी दा,**  
 **हिन्दी शब्दार्थ:** ज़ौक (प्रेम-रस/उमंग) दित्तो (दिया) ज़ात (जाति/कुल) आपनी (अपनी स्वयं की) दा (द्वारा) ,  
-**English Gloss:** zauk (spiritual ecstasy/taste) ditto (granted/bestowed) zaat (caste/lineage) aapni (of my own self) da (of) ,
+**English Gloss:** zauk (spiritual ecstasy/taste) ditto (granted/bestowed) zaat (caste/lineage) aapni (of my own self) da (of),
 
 **रही कंम निकंमड़े साड़नी हां।**  
-**हिन्दी शब्दार्थ:** रही (हो रही हूँ) कंम (सांसारिक काम) निकंमड़े (निकम्मे/व्यर्थ) साड़नी (जलाना/दग्ध करना) हां (हूँ) ।  
-**English Gloss:** rahi (remain) kanm (worldly chores) nikammade (useless/worthless) saadnee (burning/scorching) haan (am) .
+**हिन्दी शब्दार्थ:** रही (स्थित/रह गई) कंम (सांसारिक काम) निकंमड़े (निकम्मे/व्यर्थ) साड़नी (जलाना/दग्ध करना) हां (हूँ) ।  
+**English Gloss:** rahi (remain) kanm (worldly chores) nikammade (useless/worthless) saadnee (burning/scorching) haan (am).
 
 **लक्ख चैन घोले तेरे दुक्खड़े तों,**  
-**हिन्दी शब्दार्थ:** लक्ख (लाखों) चैन (शांति/विश्राम) घोले (न्योछावर किए/घोल दिए) तेरे (तेरे विरह के) दुक्खड़े (दुख-दर्द) तों (पर) ,  
-**English Gloss:** lakkh (hundreds of thousands) chain (peace/tranquility) ghole (dissolved/sacrificed) tere (in Your) dukkhade (sorrows/sufferings) ton (upon) ,
+**हिन्दी शब्दार्थ:** लक्ख (लाखों) चैन (शांति/विश्राम) घोले (न्योछावर किए/घोल दिए) तेरे (तुम्हारा/तुझमें) दुक्खड़े (दुख-दर्द) तों (पर) ,  
+**English Gloss:** lakkh (hundreds of thousands) chain (peace/tranquility) ghole (dissolved/sacrificed) tere (in Your) dukkhade (sorrows/sufferings) ton (upon),
 
 **सेजे सुत्त्यां सूल लताड़नी हां।**  
 **हिन्दी शब्दार्थ:** सेजे (प्रेम-शय्या पर) सुत्त्यां (सोते हुए) सूल (शूल/कांटा) लताड़नी (कुचलना/रौंदना) हां (हूँ) ।  
-**English Gloss:** seje (upon the bridal couch) suttyaan (while sleeping) sool (thorn) lataadnee (trampling underfoot) haan (am) .
+**English Gloss:** seje (upon the bridal couch) suttyaan (while sleeping) sool (thorn) lataadnee (trampling underfoot) haan (am).
 
 **लज्ज चुक्क्यां मत सुरत गई आ,**  
-**हिन्दी शब्दार्थ:** लज्ज (लाज/मर्यादा) चुक्क्यां (समाप्त होने पर) मत (और मति का रहस्य) सुरत (चेतना/होश) गई (गई अपनी) आ (आओ) ,  
-**English Gloss:** lajj (honor/trust) chukkyaan (upon concluding) mat (wisdom) surat (consciousness/mind) gayi (became) aa (come) ,
+**हिन्दी शब्दार्थ:** लज्ज (लाज/मर्यादा) चुक्क्यां (समाप्त होने पर) मत (निषेध/मति) सुरत (चेतना/होश) गई (चली गई) आ (आओ/आकर) ,  
+**English Gloss:** lajj (honor/trust) chukkyaan (upon concluding) mat (wisdom) surat (consciousness/mind) gayi (became) aa (come),
 
 **लग्गा भिबूत चोला गल पाड़नी हां।**  
-**हिन्दी शब्दार्थ:** लग्गा (लगा) भिबूत (भभूत/राख) चोला (देह-चोला) गल (गले में) पाड़नी (फाड़ना) हां (हूँ) ।  
-**English Gloss:** laggaa (struck/ignited) bhiboot (sacred ash) cholaa (garment of body) gal (around neck) paadnee (tearing to shreds) haan (am) .
+**हिन्दी शब्दार्थ:** लग्गा (लगा) भिबूत (भभूत/राख) चोला (देह/वस्त्र) गल (गले में) पाड़नी (फाड़ना) हां (हूँ) ।  
+**English Gloss:** laggaa (struck/ignited) bhiboot (sacred ash) cholaa (garment of body) gal (around neck) paadnee (tearing to shreds) haan (am).
 
 **बुल्ल्हा शौह तेरे गल लावने नूं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) तेरे (तेरे विरह के) गल (गले में) लावने (लगाने) नूं (को) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) tere (in Your) gal (around neck) laavne (to apply) noon (unto) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) तेरे (तुम्हारा/तुझमें) गल (गले में) लावने (लगाने) नूं (को) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) tere (in Your) gal (around neck) laavne (to apply) noon (unto),
 
 **लक्ख लक्ख शरीणियां धारनी हां।**  
 **हिन्दी शब्दार्थ:** लक्ख (लाखों) लक्ख (लाखों) शरीणियां (मिठाइयां (शीरीनी)) धारनी (धारण करना) हां (हूँ) ।  
-**English Gloss:** lakkh (hundreds of thousands) lakkh (hundreds of thousands) shareeneeyaan (sweet offerings) dhaarnee (to uphold/assume) haan (am) .
+**English Gloss:** lakkh (hundreds of thousands) lakkh (hundreds of thousands) shareeneeyaan (sweet offerings) dhaarnee (to uphold/assume) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ाल' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+उसने अपनी ज़ात का स्वाद दिया,  
+और निकम्मे सांसारिक काम जलने के लिए बच गए।  
+तेरे दुखड़ों पर लाखों सुख न्योछावर करूँ,  
+सोते हुए भी सेज पर शूल कुचलती हूँ।  
+लाज चुक गई, सुध-बुध चली गई,  
+भभूत लगी और मैं गले का चोला फाड़ती हूँ।  
+बुल्ले शाह, प्रभु के गले लगने के लिए  
+मैं लाखों मिठाइयाँ धारण करती हूँ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ज़ाल', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*He gave the taste of His own Essence;*  
+*worthless worldly work remained to be burned.*  
+*I would trade a hundred thousand comforts for your sorrows,*  
+*and crush thorns while sleeping on the bed.*  
+*Shame is gone, awareness has fled;*  
+*ash has touched me and I tear the robe at my throat.*  
+*Bulleh, to embrace the Lord's neck,*  
+*I would hold hundreds of thousands of sweets.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4660,51 +4770,59 @@
 
 **रावला हुन रुला नाहीं,**  
 **हिन्दी शब्दार्थ:** रावला (जोगी/रावल फकीर) हुन (अब) रुला (रुलाकर/भटकाकर) नाहीं (नहीं) ,  
-**English Gloss:** raavlaa (wandering yogi/mendicant) hun (now) rulaa (making weep/wandering) naaheen (not) ,
+**English Gloss:** raavlaa (wandering yogi/mendicant) hun (now) rulaa (making weep/wandering) naaheen (not),
 
 **बुरे नैन बैरागड़े हो रहे।**  
-**हिन्दी शब्दार्थ:** बुरे (बुरे/पापी) नैन (नेत्रों से) बैरागड़े (वैरागी/उदासीन) हो (होकर) रहे (रहे हैं पर) ।  
-**English Gloss:** bure (evil ones/wicked) nain (eyes) bairaagade (detached ascetic souls) ho (becoming) rahe (remain) .
+**हिन्दी शब्दार्थ:** बुरे (बुरे/पापी) नैन (नेत्रों से) बैरागड़े (वैरागी/उदासीन) हो (होना/अस्तित्व) रहे (स्थित रहे) ।  
+**English Gloss:** bure (evil ones/wicked) nain (eyes) bairaagade (detached ascetic souls) ho (becoming) rahe (remain).
 
 **मुल्लां लक्ख तावीज़ पिला थक्के,**  
-**हिन्दी शब्दार्थ:** मुल्लां (मुल्ला-काज़ी) लक्ख (लाखों) तावीज़ (गले का तावीज़) पिला (पिला दो) थक्के (थक गए) ,  
-**English Gloss:** mullaan (priests/clerics) lakkh (hundreds of thousands) taaveez (amulet/talisman) pilaa (quench/give to drink) thakke (wearied/exhausted) ,
+**हिन्दी शब्दार्थ:** मुल्लां (मुल्ला-काज़ी) लक्ख (लाखों) तावीज़ (गले का तावीज़) पिला (पिला दो/प्रदान करो) थक्के (थक गए) ,  
+**English Gloss:** mullaan (priests/clerics) lakkh (hundreds of thousands) taaveez (amulet/talisman) pilaa (quench/give to drink) thakke (wearied/exhausted),
 
 **चंगी कौन आखे मापे रो रहे।**  
-**हिन्दी शब्दार्थ:** चंगी (उत्तम/भली) कौन (कौन व्यक्ति/किसे) आखे (कहता है) मापे (माता-पिता) रो (रोकर) रहे (रहे हैं पर) ।  
-**English Gloss:** changee (good/wholesome fem.) kaun (who) aakhe (says) maape (parents) ro (weeping) rahe (remain) .
+**हिन्दी शब्दार्थ:** चंगी (उत्तम/भली) कौन (कौन व्यक्ति) आखे (कहता है) मापे (माता-पिता) रो (रोकर) रहे (स्थित रहे) ।  
+**English Gloss:** changee (good/wholesome fem.) kaun (who) aakhe (says) maape (parents) ro (weeping) rahe (remain).
 
 **टूणेहारियां कामनां वालियां ने,**  
-**हिन्दी शब्दार्थ:** टूणेहारियां (टोना करने वालियां) कामनां (कामनाओं में) वालियां (वाली स्त्रियाँ अपने घर में मग्न हैं) ने (ने (कारक)) ,  
-**English Gloss:** toonehaariyaan (sorceresses/charmers) kaamnaan (in worldly desires) vaaliyaan (those with beloved revel in pride) ne (by (agent marker)) ,
+**हिन्दी शब्दार्थ:** टूणेहारियां (टोना करने वालियां) कामनां (कामनाओं में) वालियां (वाली स्त्रियाँ अपने घर में मग्न हैं) ने (कर्ता-चिह्न) ,  
+**English Gloss:** toonehaariyaan (sorceresses/charmers) kaamnaan (in worldly desires) vaaliyaan (those with beloved revel in pride) ne (by (agent marker)),
 
 **हत्थ वस्स जहान नथो रहे।**  
-**हिन्दी शब्दार्थ:** हत्थ (हाथ) वस्स (वश/नियंत्रण) जहान (संसार) नथो (नथ/नाक का आभूषण) रहे (रहे हैं पर) ।  
-**English Gloss:** hatth (hands) vass (control/sway) jahaan (world) natho (nose-ring) rahe (remain) .
+**हिन्दी शब्दार्थ:** हत्थ (हाथ) वस्स (वश/नियंत्रण) जहान (संसार) नथो (नथ/नाक का आभूषण) रहे (स्थित रहे) ।  
+**English Gloss:** hatth (hands) vass (control/sway) jahaan (world) natho (nose-ring) rahe (remain).
 
 **बुल्ल्हा शौह दे नाल हयात होणा,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दे (के/पास) नाल (साथ) हयात (जीवन/आयु) होणा (होना) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) de (of/unto) naal (with) hayaat (mortal life) honaa (to become/occur) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) दे (देना/संबंध) नाल (साथ) हयात (जीवन/आयु) होणा (होना) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) de (of/unto) naal (with) hayaat (mortal life) honaa (to become/occur),
 
 **जेहड़ा जांवद्यां दे हत्थ खो रहे।**  
-**हिन्दी शब्दार्थ:** जेहड़ा (जो कोई) जांवद्यां (जाते हुए) दे (के/पास) हत्थ (हाथ) खो (छीनकर) रहे (रहे हैं पर) ।  
-**English Gloss:** jehadaa (whoever) jaanvadiyaan (while departing) de (of/unto) hatth (hands) kho (snatching away) rahe (remain) .
+**हिन्दी शब्दार्थ:** जेहड़ा (जो कोई) जांवद्यां (जाते हुए) दे (देना/संबंध) हत्थ (हाथ) खो (छीनकर) रहे (स्थित रहे) ।  
+**English Gloss:** jehadaa (whoever) jaanvadiyaan (while departing) de (of/unto) hatth (hands) kho (snatching away) rahe (remain).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'रे' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+अब भक्त को भटकाया नहीं जाता,  
+बुरे नैन वैरागी हो गए हैं।  
+मुल्लाओं ने लाखों तावीज़ पिलाकर थक गए,  
+कौन कहे कि वे चंगे हैं? मापने वाले रोते रहते हैं।  
+टोना करने वालियाँ और कामना वालियाँ  
+संसार की नथ हाथ के वश में रखे हुए हैं।  
+बुल्ले शाह, प्रभु के साथ जीवन जीना  
+वही है जो जाते हुए हाथ से हाथ छिन जाए।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'रे', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Now the devotee is no longer made to wander;*  
+*the wicked eyes have turned detached.*  
+*The mullahs have tired of giving a hundred thousand amulets;*  
+*who can say they are good? The measured ones keep weeping.*  
+*The spell-casters and the women of desire*  
+*keep the world's nose-ring in their hand.*  
+*Bulleh, to live with the Lord*  
+*is to have one's hand robbed as one departs.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4733,52 +4851,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **ज़ोर ना हाबता होर कोई,**  
-**हिन्दी शब्दार्थ:** ज़ोर (गर्व/दबदबा है) ना (नहीं) हाबता (अधम/पतित (हाबित)) होर (और अधिक) कोई (कोई भी) ,  
-**English Gloss:** zor (pride and sway) naa (not/nor) haabtaa (fallen/depraved) hor (further) koyi (anyone) ,
+**हिन्दी शब्दार्थ:** ज़ोर (गर्व/दबदबा है) ना (नहीं) हाबता (अधम/पतित (हाबित)) होर (और अधिक) कोई (अनिश्चित व्यक्ति) ,  
+**English Gloss:** zor (pride and sway) naa (not/nor) haabtaa (fallen/depraved) hor (further) koyi (anyone),
 
 **ज़ारो ज़ार मैं आंसू परोवनी हां।**  
-**हिन्दी शब्दार्थ:** ज़ारो (फूट-फूट कर) ज़ार (दीन/रोने वाला) मैं (मैंने) आंसू (अश्रु/आंसू) परोवनी (पिरोना) हां (हूँ) ।  
-**English Gloss:** zaaro (bitterly (weeping)) zaar (weeping/plaintive) main (I) aansoo (tears of longing) parovnee (threading beads) haan (am) .
+**हिन्दी शब्दार्थ:** ज़ारो (फूट-फूट कर) ज़ार (दीन/रोने वाला) मैं (स्वयं/वक्ता) आंसू (अश्रु/आंसू) परोवनी (पिरोना) हां (हूँ) ।  
+**English Gloss:** zaaro (bitterly (weeping)) zaar (weeping/plaintive) main (I) aansoo (tears of longing) parovnee (threading beads) haan (am).
 
 **मैथों चुक्क्यां ग़ैर हाज़री ए,**  
 **हिन्दी शब्दार्थ:** मैथों (मुझसे) चुक्क्यां (समाप्त होने पर) ग़ैर (पराया/अन्य) हाज़री (उपस्थिति/हाज़िरी) ए (हुई है) ,  
-**English Gloss:** maithon (from me) chukkyaan (upon concluding) ghair (stranger/other) haazree (attendance/presence) e (has) ,
+**English Gloss:** maithon (from me) chukkyaan (upon concluding) ghair (stranger/other) haazree (attendance/presence) e (has),
 
 **मूली कौन से बाग़ दी होवनी हां।**  
-**हिन्दी शब्दार्थ:** मूली (बिल्कुल/मूल रूप से) कौन (कौन व्यक्ति/किसे) से (सा (साबित-क़दम निष्ठा)) बाग़ (उपवन) दी (की) होवनी (होने वाली बात/नियति) हां (हूँ) ।  
-**English Gloss:** moolee (at all/fundamentally) kaun (who) se (Se (Steadfastness)) baagh (garden) di (the) hovnee (destiny/that which must occur) haan (am) .
+**हिन्दी शब्दार्थ:** मूली (बिल्कुल/मूल रूप से) कौन (कौन व्यक्ति) से (स्रोत/माध्यम) बाग़ (उपवन/बगीचा) दी (की) होवनी (होने वाली बात/नियति) हां (हूँ) ।  
+**English Gloss:** moolee (at all/fundamentally) kaun (who) se (Se (Steadfastness)) baagh (garden) di (the) hovnee (destiny/that which must occur) haan (am).
 
 **भोरा हस्स के आण बुलांवदा ए,**  
-**हिन्दी शब्दार्थ:** भोरा (तनिक/टुकड़ा) हस्स (हंस-हंसकर) के (करके) आण (लाकर) बुलांवदा (बुलाता है) ए (हुई है) ,  
-**English Gloss:** bhoraa (morsel/crumb) hass (laughing) ke (and) aan (coming) bulaanvadaa (calls/summons) e (has) ,
+**हिन्दी शब्दार्थ:** भोरा (तनिक/टुकड़ा) हस्स (हंस-हंसकर) के (संबंधसूचक अव्यय) आण (लाकर) बुलांवदा (बुलाता है) ए (हुई है) ,  
+**English Gloss:** bhoraa (morsel/crumb) hass (laughing) ke (and) aan (coming) bulaanvadaa (calls/summons) e (has),
 
 **मैं तां रात सारी सुक्ख सोवनी हां।**  
-**हिन्दी शब्दार्थ:** मैं (मैंने) तां (तो) रात (निशा) सारी (संपूर्ण है) सुक्ख (सुख) सोवनी (सोना) हां (हूँ) ।  
-**English Gloss:** main (I) taan (then) raat (night) saari (entire) sukkh (joy of) sovnee (sleeping) haan (am) .
+**हिन्दी शब्दार्थ:** मैं (स्वयं/वक्ता) तां (तो) रात (निशा) सारी (संपूर्ण है) सुक्ख (सुख) सोवनी (सोना) हां (हूँ) ।  
+**English Gloss:** main (I) taan (then) raat (night) saari (entire) sukkh (joy of) sovnee (sleeping) haan (am).
 
 **बुल्ल्हा शौह उते मर जाउना एं,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) उते (उसी) मर (मर नहीं) जाउना (जाना/प्रस्थान) एं (है) ,  
-**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) ute (in that very) mar (dies) jaaunaa (going/departing) en (you) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शौह (प्रभु) उते (उसी) मर (मृत्यु/नाश) जाउना (जाना/प्रस्थान) एं (है) ,  
+**English Gloss:** bullhaa (O Bulleh!) shahu (Lord) ute (in that very) mar (dies) jaaunaa (going/departing) en (you),
 
 **तेरे दुक्खां दे धोवने धोवनी हां।**  
-**हिन्दी शब्दार्थ:** तेरे (तेरे विरह के) दुक्खां (विरह के दुखों ने) दे (के/पास) धोवने (धोने के लिए) धोवनी (धोना) हां (हूँ) ।  
-**English Gloss:** tere (in Your) dukkhaan (by griefs) de (of/unto) dhovne (to wash) dhovnee (washing) haan (am) .
+**हिन्दी शब्दार्थ:** तेरे (तुम्हारा/तुझमें) दुक्खां (विरह के दुखों ने) दे (देना/संबंध) धोवने (धोने के लिए) धोवनी (धोना) हां (हूँ) ।  
+**English Gloss:** tere (in Your) dukkhaan (by griefs) de (of/unto) dhovne (to wash) dhovnee (washing) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़े' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+किसी और में न बल है न सामर्थ्य,  
+रो-रोकर मैं आँसू पिरोती हूँ।  
+जब पराए की हाज़िरी मुझसे चुक जाती है,  
+तब कौन किस बाग का हो सकता है?  
+थोड़ा-सा हँसकर वह मुझे बुलाता है,  
+और मैं सारी रात सुख से सोती हूँ।  
+बुल्ले शाह, प्रभु पर मर जाना  
+तेरे दुखों के दाग धोने के लिए है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ज़े', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*There is no strength or power in any other;*  
+*weeping bitterly, I string tears.*  
+*When the other's presence leaves me,*  
+*who can ever be from the garden?*  
+*Smiling a little, He calls me to come,*  
+*and I sleep the whole night in peace.*  
+*Bulleh, to die for the Lord*  
+*is to wash away the stains of your sorrows.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4807,52 +4933,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **सभ्भे ही नाम है यार तेरी साहबे दी,**  
-**हिन्दी शब्दार्थ:** सभ्भे (सभी) ही (ही (अवधारण)) नाम (प्रभु-नाम) है (है कि) यार (सखा/प्रियतम) तेरी (सदा तेरी ही) साहबे (स्वामी के दरबार में) दी (की) ,  
-**English Gloss:** sabhbhe (all) hee (alone/only) naam (Divine Name) hai (is) yaar (Friend/Beloved) teri (yours alone) saahbe (before the Sovereign Lord) di (the) ,
+**हिन्दी शब्दार्थ:** सभ्भे (सभी) ही (बल देने वाला निपात) नाम (नाम/स्मरण) है (वर्तमान स्थिति) यार (प्रियतम/सखा) तेरी (तुम्हारी) साहबे (स्वामी के दरबार में) दी (की) ,  
+**English Gloss:** sabhbhe (all) hee (alone/only) naam (Divine Name) hai (is) yaar (Friend/Beloved) teri (yours alone) saahbe (before the Sovereign Lord) di (the),
 
 **बैठी गीत वांङू गुन गावनी हां।**  
-**हिन्दी शब्दार्थ:** बैठी (बैठ चुकी) गीत (गीत/प्रेम-गान) वांङू (समान/की भाँति) गुन (गुण/पुण्य) गावनी (गाना) हां (हूँ) ।  
-**English Gloss:** baithi (seated) geet (spiritual song/hymn) vaanoo (like/as) gun (virtues/merits) gaavnee (singing hymns) haan (am) .
+**हिन्दी शब्दार्थ:** बैठी (आसीन/बैठ गई) गीत (गीत/प्रेम-गान) वांङू (समान/की भाँति) गुन (गुण/पुण्य) गावनी (गाना) हां (हूँ) ।  
+**English Gloss:** baithi (seated) geet (spiritual song/hymn) vaanoo (like/as) gun (virtues/merits) gaavnee (singing hymns) haan (am).
 
 **सजन सभ सहेलियां दिल दियां नूं,**  
 **हिन्दी शब्दार्थ:** सजन (प्रियतम) सभ (सब/सम्पूर्ण) सहेलियां (सखियां) दिल (हृदय) दियां (की (स्त्रीलिंग बहुवचन)) नूं (को) ,  
-**English Gloss:** sajan (of the Beloved) sabh (all) saheliyaan (maiden companions) dil (heart) diyaan (of fem. pl.) noon (unto) ,
+**English Gloss:** sajan (of the Beloved) sabh (all) saheliyaan (maiden companions) dil (heart) diyaan (of fem. pl.) noon (unto),
 
 **मैं होर ख़्याल सुणावनी हां।**  
-**हिन्दी शब्दार्थ:** मैं (मैंने) होर (और अधिक) ख़्याल (विचार/स्मृति) सुणावनी (सुनाना) हां (हूँ) ।  
-**English Gloss:** main (I) hor (further) khyaal (contemplation/memory) sunaavnee (narrating) haan (am) .
+**हिन्दी शब्दार्थ:** मैं (स्वयं/वक्ता) होर (और अधिक) ख़्याल (विचार/स्मृति) सुणावनी (सुनाना) हां (हूँ) ।  
+**English Gloss:** main (I) hor (further) khyaal (contemplation/memory) sunaavnee (narrating) haan (am).
 
 **जेही लगन सी इथे लग्ग गई,**  
-**हिन्दी शब्दार्थ:** जेही (जैसी) लगन (प्रेम की लगन) सी (थे) इथे (यहाँ/संसार में) लग्ग (लग) गई (गई अपनी) ,  
-**English Gloss:** jehi (such) lagan (fervent devotion/longing) see (were) ithe (here/in this mortal realm) lagg (struck) gayi (became) ,
+**हिन्दी शब्दार्थ:** जेही (जैसी) लगन (प्रेम की लगन) सी (थे) इथे (यहाँ/संसार में) लग्ग (लग) गई (चली गई) ,  
+**English Gloss:** jehi (such) lagan (fervent devotion/longing) see (were) ithe (here/in this mortal realm) lagg (struck) gayi (became),
 
 **कक्खां विच ना भाह छुपावनी हां।**  
 **हिन्दी शब्दार्थ:** कक्खां (तिनकों में/तृणों में) विच (में/भीतर) ना (नहीं) भाह (आग) छुपावनी (छिपाना) हां (हूँ) ।  
-**English Gloss:** kakkhaan (among dry straws) vich (within/in) naa (not/nor) bhaah (fire) chhupaavnee (concealing) haan (am) .
+**English Gloss:** kakkhaan (among dry straws) vich (within/in) naa (not/nor) bhaah (fire) chhupaavnee (concealing) haan (am).
 
 **बुल्ल्हा शाह अग्गे तेरे पंधीं पवां,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) अग्गे (आगे) तेरे (तेरे विरह के) पंधीं (राहगीरों ने) पवां (पड़ूँ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) agge (in front of) tere (in Your) pandheen (wayfarers/travelers) pavaan (let me fall) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) अग्गे (आगे) तेरे (तुम्हारा/तुझमें) पंधीं (राहगीरों ने) पवां (पड़ूँ) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) agge (in front of) tere (in Your) pandheen (wayfarers/travelers) pavaan (let me fall),
 
 **नाहीं दवार अजे बह सुक्ख न्हावनी हां।**  
 **हिन्दी शब्दार्थ:** नाहीं (नहीं) दवार (द्वार/दशम द्वार) अजे (अभी तक) बह (बैठ) सुक्ख (सुख) न्हावनी (स्नान करना) हां (हूँ) ।  
-**English Gloss:** naaheen (not) davaar (portal/Tenth Gate) aje (still) bah (heart) sukkh (joy of) nhaavnee (bathing/ablution) haan (am) .
+**English Gloss:** naaheen (not) davaar (portal/Tenth Gate) aje (still) bah (heart) sukkh (joy of) nhaavnee (bathing/ablution) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'सीन' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हे यार, हर नाम तेरे साहब का ही नाम है,  
+मैं बैठकर गीत की तरह उसके गुण गाती हूँ।  
+सजन के दिल की सारी सहेलियों को  
+मैं एक और ख़्याल सुनाती हूँ।  
+जो लगन यहाँ थी वह लग गई,  
+और मैं तिनकों में आग छिपा नहीं सकती।  
+बुल्ले शाह, राहगीर तेरे आगे गिरते हैं;  
+द्वार पर पहुँचे बिना ही मैं सुख से नहा रही हूँ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'सीन', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Every name is the name of your Lord, O Friend;*  
+*I sit and sing His virtues like a song.*  
+*To the Beloved, all companions of the heart—*  
+*I shall tell yet another thought.*  
+*The attachment that was here has taken hold;*  
+*I cannot hide the fire in the straw.*  
+*Bulleh Shah, before you the travellers fall;*  
+*not yet at the door, I sit and bathe in bliss.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4881,52 +5015,60 @@
 ### पद-वार अर्थ एवं शब्दार्थ (Word-by-Word Gloss)
 
 **शुकर करो शबो-रोज़ रहणा,**  
-**हिन्दी शब्दार्थ:** शुकर (कृतज्ञता/आभार (शुक्र)) करो (करो/कीजिए) शबो (रात और (शब-ओ-रोज़)) - रोज़ (दिवस) रहणा (रहना/टिकना) ,  
-**English Gloss:** shukar (gratitude/thanksgiving) karo (do ye) shabo (night and (day)) - roz (on Day of) rahnaa (to dwell/abide) ,
+**हिन्दी शब्दार्थ:** शुकर (कृतज्ञता/आभार (शुक्र)) करो (कीजिए/आचरण करो) शबो (रात और (शब-ओ-रोज़)) - रोज़ (दिवस) रहणा (रहना/टिकना) ,  
+**English Gloss:** shukar (gratitude/thanksgiving) karo (do ye) shabo (night and (day)) - roz (on Day of) rahnaa (to dwell/abide),
 
 **जिनहां शौंक तेरा नित्त तांवदा ए।**  
-**हिन्दी शब्दार्थ:** जिनहां (जिन्होंने/जिनको) शौंक (प्रेम-शौक/उमंग) तेरा (तेरा/तुम्हारा) नित्त (नित्य) तांवदा (तपता है) ए (हुई है) ।  
-**English Gloss:** jinhaan (those who) shaunk (ardent passion/zeal) teraa (thy/thine) nitt (ceaselessly) taanvadaa (glows with heat) e (has) .
+**हिन्दी शब्दार्थ:** जिनहां (जिन्होंने/जिनको) शौंक (प्रेम-शौक/उमंग) तेरा (तुम्हारा) नित्त (नित्य) तांवदा (तपता है) ए (हुई है) ।  
+**English Gloss:** jinhaan (those who) shaunk (ardent passion/zeal) teraa (thy/thine) nitt (ceaselessly) taanvadaa (glows with heat) e (has).
 
 **भंगी वांङ उदास हैरान होई,**  
 **हिन्दी शब्दार्थ:** भंगी (भांग पीने वाला/मस्त) वांङ (की तरह) उदास (विषादग्रस्त/विरक्त) हैरान (विस्मित/हैरान) होई (तय हुआ) ,  
-**English Gloss:** bhangee (intoxicated hemp-drinker) vaanng (like) udaas (sorrowful/detached) hairaan (astonished/bewildered) hoyi (transpired) ,
+**English Gloss:** bhangee (intoxicated hemp-drinker) vaanng (like) udaas (sorrowful/detached) hairaan (astonished/bewildered) hoyi (transpired),
 
 **गाज़ी लक्ख पिच्छे दुक्ख लांवदा ए।**  
 **हिन्दी शब्दार्थ:** गाज़ी (योद्धा/गाजी) लक्ख (लाखों) पिच्छे (पीछे) दुक्ख (पीड़ा) लांवदा (लगाता है) ए (हुई है) ।  
-**English Gloss:** gaazee (spiritual warrior (ghazi)) lakkh (hundreds of thousands) pichchhe (behind) dukkh (sorrow/grief) laanvadaa (applies/attaches) e (has) .
+**English Gloss:** gaazee (spiritual warrior (ghazi)) lakkh (hundreds of thousands) pichchhe (behind) dukkh (sorrow/grief) laanvadaa (applies/attaches) e (has).
 
 **तेरी ज़ात बिनां है सच्ची बात केहड़ी,**  
-**हिन्दी शब्दार्थ:** तेरी (सदा तेरी ही) ज़ात (जाति/कुल) बिनां (बिना) है (है कि) सच्ची (सच्ची बात) बात (कथन) केहड़ी (कौन-सी) ,  
-**English Gloss:** teri (yours alone) zaat (caste/lineage) binaan (without) hai (is) sachchee (in one dot the matter ends) baat (word/matter) kehadee (which) ,
+**हिन्दी शब्दार्थ:** तेरी (तुम्हारी) ज़ात (जाति/कुल) बिनां (बिना) है (वर्तमान स्थिति) सच्ची (सच्ची बात) बात (कथन/विषय) केहड़ी (कौन-सी) ,  
+**English Gloss:** teri (yours alone) zaat (caste/lineage) binaan (without) hai (is) sachchee (in one dot the matter ends) baat (word/matter) kehadee (which),
 
 **हत्थ लंमड़े वहन लुड़्हांवदा ए।**  
 **हिन्दी शब्दार्थ:** हत्थ (हाथ) लंमड़े (लंबे/दूर के) वहन (प्रवाह/धारा) लुड़्हांवदा (बहा ले जाता है) ए (हुई है) ।  
-**English Gloss:** hatth (hands) lammade (distant/lengthy) vahan (current/flowing stream) ludhaanvadaa (sweeps away in currents) e (has) .
+**English Gloss:** hatth (hands) lammade (distant/lengthy) vahan (current/flowing stream) ludhaanvadaa (sweeps away in currents) e (has).
 
 **बुल्ल्हा शाह जो तेरे दा अंख्याई,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) जो (जिससे) तेरे (तेरे विरह के) दा (द्वारा) अंख्याई (कठिनाई) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jo (that) tere (in Your) da (of) ankhyaaee (difficulty) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) जो (संबंधवाचक सर्वनाम) तेरे (तुम्हारा/तुझमें) दा (द्वारा) अंख्याई (कठिनाई) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) jo (that) tere (in Your) da (of) ankhyaaee (difficulty),
 
 **उह हुन प्यारे दा मोड़ जलांवदा ए।**  
-**हिन्दी शब्दार्थ:** उह (उसे) हुन (अब) प्यारे (प्रियतम के विरह बाणों ने) दा (द्वारा) मोड़ (मोड़कर) जलांवदा (जलाता है) ए (हुई है) ।  
-**English Gloss:** uh (him) hun (now) pyaare (by the Beloved's darts) da (of) mod (turning back) jalaanvadaa (burns/consumes) e (has) .
+**हिन्दी शब्दार्थ:** उह (उसे) हुन (अब) प्यारे (प्रियतम) दा (द्वारा) मोड़ (मुड़ना/दिशा बदलना) जलांवदा (जलाता है) ए (हुई है) ।  
+**English Gloss:** uh (him) hun (now) pyaare (by the Beloved's darts) da (of) mod (turning back) jalaanvadaa (burns/consumes) e (has).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'शीन' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+कृतज्ञता करो और रात-दिन रहो;  
+जिन्हें तेरा शौक नित्य तपाता रहता है,  
+वे भाँग पीने वाले की तरह उदास और हैरान हो जाते हैं,  
+लाखों योद्धाओं के पीछे दुख लगा देता है।  
+तेरी ज़ात बिना कोई सच्ची बात कौन-सी है?  
+लंबा हाथ बहाव को बहा ले जाता है।  
+बुल्ले शाह, जो कठिनाई तेरी ओर से है,  
+अब प्रियतम का मुड़ना उसे जला देता है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'शीन', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Give thanks, and remain night and day;*  
+*those whom your love keeps ever burning*  
+*become sad and bewildered like an ascetic,*  
+*and behind a thousand warriors sorrow is laid.*  
+*What true word can be said of your Essence without you?*  
+*the long hand sweeps the current away.*  
+*Bulleh Shah, the hardship that is yours*  
+*now the Beloved's turning burns it away.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -4956,51 +5098,59 @@
 
 **सबर ना सुक्ख सहेलियां नूं,**  
 **हिन्दी शब्दार्थ:** सबर (धैर्य/संतोष (सब्र)) ना (नहीं) सुक्ख (सुख) सहेलियां (सखियां) नूं (को) ,  
-**English Gloss:** sabar (patience/endurance) naa (not/nor) sukkh (joy of) saheliyaan (maiden companions) noon (unto) ,
+**English Gloss:** sabar (patience/endurance) naa (not/nor) sukkh (joy of) saheliyaan (maiden companions) noon (unto),
 
 **भेत यार दा नहीं पुछांवदे नी।**  
-**हिन्दी शब्दार्थ:** भेत (भेद) यार (सखा/प्रियतम) दा (द्वारा) नहीं (नहीं है) पुछांवदे (पूछते हैं) नी (हे) ।  
-**English Gloss:** bhet (secret) yaar (Friend/Beloved) da (of) naheen (not) puchhaanvade (they enquire) nee (O) .
+**हिन्दी शब्दार्थ:** भेत (भेद) यार (प्रियतम/सखा) दा (द्वारा) नहीं (निषेध/अभाव) पुछांवदे (पूछते हैं) नी (हे) ।  
+**English Gloss:** bhet (secret) yaar (Friend/Beloved) da (of) naheen (not) puchhaanvade (they enquire) nee (O).
 
 **ख़बर नहीं उन्हां दी आशक हैन रब्ब दे,**  
-**हिन्दी शब्दार्थ:** ख़बर (सुध) नहीं (नहीं है) उन्हां (उनको) दी (की) आशक (सच्चा प्रेमी) हैन (हैं) रब्ब (परमात्मा ने) दे (के/पास) ,  
-**English Gloss:** khabar (heed) naheen (not) unhaan (them) di (the) aashak (true lover) hain (they are) rabb (God) de (of/unto) ,
+**हिन्दी शब्दार्थ:** ख़बर (सुध/समाचार) नहीं (निषेध/अभाव) उन्हां (उनको) दी (की) आशक (सच्चा प्रेमी) हैन (हैं) रब्ब (परमात्मा ने) दे (देना/संबंध) ,  
+**English Gloss:** khabar (heed) naheen (not) unhaan (them) di (the) aashak (true lover) hain (they are) rabb (God) de (of/unto),
 
 **ग़ुल पाए कि धूम मचांवदे नी।**  
-**हिन्दी शब्दार्थ:** ग़ुल (फूल) पाए (फंस गई हो) कि (अथवा) धूम (शोर/प्रसिद्धि) मचांवदे (मचाते हैं) नी (हे) ।  
-**English Gloss:** ghul (flower) paaye (have been stranded) ki (or is it) dhoom (tumult/renown) machaanvade (they stir up/kindle) nee (O) .
+**हिन्दी शब्दार्थ:** ग़ुल (फूल) पाए (प्राप्त किए/स्थित) कि (अथवा) धूम (प्रसिद्धि/धूम) मचांवदे (मचाते हैं) नी (हे) ।  
+**English Gloss:** ghul (flower) paaye (have been stranded) ki (or is it) dhoom (tumult/renown) machaanvade (they stir up/kindle) nee (O).
 
 **जित्थे भाह लग्गी उत्थे ठंढ केही,**  
 **हिन्दी शब्दार्थ:** जित्थे (जहाँ कहीं भी) भाह (आग) लग्गी (लगी) उत्थे (वहाँ/उस लोक में) ठंढ (शीतलता/शांति) केही (कैसा) ,  
-**English Gloss:** jitthe (wherever) bhaah (fire) laggi (struck) utthe (there/in that divine realm) thandh (coolness/peace) kehee (what kind of) ,
+**English Gloss:** jitthe (wherever) bhaah (fire) laggi (struck) utthe (there/in that divine realm) thandh (coolness/peace) kehee (what kind of),
 
 **उत्तों तेल मुवातड़े पांवदे नी।**  
-**हिन्दी शब्दार्थ:** उत्तों (ऊपर से) तेल (तेल/स्नेह) मुवातड़े (मृतप्राय/अभागे) पांवदे (डालते हैं) नी (हे) ।  
-**English Gloss:** utton (from above) tel (oil) muvaatade (near-dead/wretched) paanvade (they put/cast) nee (O) .
+**हिन्दी शब्दार्थ:** उत्तों (ऊपर से) तेल (स्नेह/तैल) मुवातड़े (मृतप्राय/अभागे) पांवदे (डालते हैं) नी (हे) ।  
+**English Gloss:** utton (from above) tel (oil) muvaatade (near-dead/wretched) paanvade (they put/cast) nee (O).
 
 **बुल्ल्हा शाह तों सदा कुरबान होवां,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) तों (पर) सदा (सर्वदा/सदा) कुरबान (न्योछावर/बलिहारी हूँ) होवां (हो जाऊं) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) ton (upon) sadaa (always/forever) kurabaan (sacrifice) hovaan (let me become) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) तों (पर) सदा (सर्वदा) कुरबान (न्योछावर/बलिहारी हूँ) होवां (हो जाऊं) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) ton (upon) sadaa (always/forever) kurabaan (sacrifice) hovaan (let me become),
 
 **ऐवें आशकां नूं लूतियां लांवदे नी।**  
 **हिन्दी शब्दार्थ:** ऐवें (व्यर्थ/यूँ ही) आशकां (प्रेमियों/आशिकों को) नूं (को) लूतियां (चुगलखोर/निंदक) लांवदे (लगाते हैं) नी (हे) ।  
-**English Gloss:** aiven (in vain) aashkaan (unto lovers of God) noon (unto) lootiyaan (slanderers/backbiters) laanvade (they attach) nee (O) .
+**English Gloss:** aiven (in vain) aashkaan (unto lovers of God) noon (unto) lootiyaan (slanderers/backbiters) laanvade (they attach) nee (O).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'सुआद' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+धैर्य से सखियों को सुख नहीं मिलता,  
+वे यार का भेद नहीं पूछतीं।  
+उन्हें रब्ब के आशिकों की ख़बर नहीं,  
+फूल पाकर वे शोर मचाती हैं।  
+जहाँ आग लगी है वहाँ शीतलता कैसी?  
+ऊपर से अभागे तेल डालते हैं।  
+बुल्ले शाह, मैं तुझ पर सदा कुरबान हूँ;  
+यूँ ही आशिकों को निंदक लूतियाँ लगाते हैं।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'सुआद', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*Patience brings no comfort to the companions;*  
+*they do not ask the secret of the Friend.*  
+*They have no news of the lovers of God;*  
+*having found flowers, they raise a clamor.*  
+*Where the fire has caught, how can there be coolness?*  
+*on top of it the wretched pour oil.*  
+*Bulleh Shah, may I be ever sacrificed to you;*  
+*thus the lovers are slandered by the malicious.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -5030,51 +5180,59 @@
 
 **ज़रब लग्गी सांग कलेजड़े विच,**  
 **हिन्दी शब्दार्थ:** ज़रब (चोट/आघात) लग्गी (लगी) सांग (स्वांग/लीला-वेश) कलेजड़े (हृदय/कलेजे में) विच (में/भीतर) ,  
-**English Gloss:** zarab (blow/strike of love) laggi (struck) saang (role/guise) kalejade (in the tender heart) vich (within/in) ,
+**English Gloss:** zarab (blow/strike of love) laggi (struck) saang (role/guise) kalejade (in the tender heart) vich (within/in),
 
 **केही लग्गी अग्ग मैं खड़ी रोवनी हां।**  
-**हिन्दी शब्दार्थ:** केही (कैसा) लग्गी (लगी) अग्ग (अग्नि) मैं (मैंने) खड़ी (खड़ी हुई) रोवनी (रोना) हां (हूँ) ।  
-**English Gloss:** kehee (what kind of) laggi (struck) agg (fire) main (I) khadee (standing) rovnee (weeping) haan (am) .
+**हिन्दी शब्दार्थ:** केही (कैसा) लग्गी (लगी) अग्ग (अग्नि) मैं (स्वयं/वक्ता) खड़ी (खड़ी हुई) रोवनी (रोना) हां (हूँ) ।  
+**English Gloss:** kehee (what kind of) laggi (struck) agg (fire) main (I) khadee (standing) rovnee (weeping) haan (am).
 
 **तेरे दरश शराब अज़ाब होया,**  
-**हिन्दी शब्दार्थ:** तेरे (तेरे विरह के) दरश (दीदार/दर्शन) शराब (प्रेम-मदिरा/शराब) अज़ाब (यातना) होया (हुआ) ,  
-**English Gloss:** tere (in Your) darash (vision/glimpse of Beloved) sharaab (wine of divine love) azaab (torment) hoyaa (occurred) ,
+**हिन्दी शब्दार्थ:** तेरे (तुम्हारा/तुझमें) दरश (दीदार/दर्शन) शराब (प्रेम-मदिरा/शराब) अज़ाब (यातना) होया (हुआ) ,  
+**English Gloss:** tere (in Your) darash (vision/glimpse of Beloved) sharaab (wine of divine love) azaab (torment) hoyaa (occurred),
 
 **फ़ानी हो के ते खड़ी जीवनी हां।**  
-**हिन्दी शब्दार्थ:** फ़ानी (नष्ट/फ़ना) हो (होकर) के (करके) ते (ता (तौबा व पश्चाताप)) खड़ी (खड़ी हुई) जीवनी (जीवन/जीना) हां (हूँ) ।  
-**English Gloss:** faanee (annihilated/dissolved) ho (becoming) ke (and) te (Te (Repentance)) khadee (standing) jeevnee (living/life) haan (am) .
+**हिन्दी शब्दार्थ:** फ़ानी (नष्ट/फ़ना) हो (होना/अस्तित्व) के (संबंधसूचक अव्यय) ते (ता (तौबा व पश्चाताप)) खड़ी (खड़ी हुई) जीवनी (जीवन/जीना) हां (हूँ) ।  
+**English Gloss:** faanee (annihilated/dissolved) ho (becoming) ke (and) te (Te (Repentance)) khadee (standing) jeevnee (living/life) haan (am).
 
 **ज़रा शौंक दा जाम पिला मैनूं,**  
-**हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) शौंक (प्रेम-शौक/उमंग) दा (द्वारा) जाम (प्याला) पिला (पिला दो) मैनूं (मुझे विरह की) ,  
-**English Gloss:** zara (a moment) shaunk (ardent passion/zeal) da (of) jaam (goblet of wine) pilaa (quench/give to drink) mainoon (unto me) ,
+**हिन्दी शब्दार्थ:** ज़रा (क्षण भर भी) शौंक (प्रेम-शौक/उमंग) दा (द्वारा) जाम (प्याला) पिला (पिला दो/प्रदान करो) मैनूं (मुझे विरह की) ,  
+**English Gloss:** zara (a moment) shaunk (ardent passion/zeal) da (of) jaam (goblet of wine) pilaa (quench/give to drink) mainoon (unto me),
 
 **बैठी बेख़ुद हार परोवनी हां।**  
-**हिन्दी शब्दार्थ:** बैठी (बैठ चुकी) बेख़ुद (आत्म-विस्मृत/मस्त) हार (पराजय/माला) परोवनी (पिरोना) हां (हूँ) ।  
-**English Gloss:** baithi (seated) bekhud (self-forgetful/in ecstasy) haar (defeat/garland) parovnee (threading beads) haan (am) .
+**हिन्दी शब्दार्थ:** बैठी (आसीन/बैठ गई) बेख़ुद (आत्म-विस्मृत/मस्त) हार (पराजय/माला) परोवनी (पिरोना) हां (हूँ) ।  
+**English Gloss:** baithi (seated) bekhud (self-forgetful/in ecstasy) haar (defeat/garland) parovnee (threading beads) haan (am).
 
 **बुल्ल्हा शाह वेखां घर दे विच खली,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) वेखां (देखूँ) घर (आशियाना) दे (के/पास) विच (में/भीतर) खली (खड़ी हुई/रिक्त) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) vekhaan (let me see) ghar (home/refuge) de (of/unto) vich (within/in) khalee (standing/empty) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) वेखां (देखूँ) घर (निवास/हृदय-गृह) दे (देना/संबंध) विच (में/भीतर) खली (खड़ी हुई/रिक्त) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) vekhaan (let me see) ghar (home/refuge) de (of/unto) vich (within/in) khalee (standing/empty),
 
 **सजदा करदी ते हत्थ जोड़नी हां।**  
 **हिन्दी शब्दार्थ:** सजदा (प्रणाम/दण्डवत (सजदा)) करदी (करती) ते (ता (तौबा व पश्चाताप)) हत्थ (हाथ) जोड़नी (जोड़ना) हां (हूँ) ।  
-**English Gloss:** sajdaa (prostration/bowing low) karadee (make) te (Te (Repentance)) hatth (hands) joadnee (to unite/join) haan (am) .
+**English Gloss:** sajdaa (prostration/bowing low) karadee (make) te (Te (Repentance)) hatth (hands) joadnee (to unite/join) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'ज़ुआद' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+कलेजे में स्वाँग की तरह चोट लगी,  
+कैसी आग लगी है—मैं खड़ी रोती हूँ।  
+तेरा दीदार शराब और अज़ाब बन गया,  
+फ़ना होकर भी मैं यहाँ जीवित खड़ी हूँ।  
+क्षण भर के लिए शौक का प्याला पिला दे मुझे,  
+मैं बैठी बेख़ुद होकर माला पिरोती हूँ।  
+बुल्ले शाह, मैं घर को खाली खड़ा देखती हूँ,  
+और सजदा करती हूँ, हाथ जोड़े हुए।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'ज़ुआद', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*A wound struck like a spear in my heart;*  
+*what fire has caught—I stand and weep.*  
+*Your vision has become wine and torment;*  
+*annihilated, I stand here living still.*  
+*Give me a sip of the cup of longing;*  
+*I sit self-forgetful, stringing a garland.*  
+*Bulleh Shah, I see the house standing empty;*  
+*I bow in prostration and fold my hands.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -5104,51 +5262,59 @@
 
 **फ़हम ना होर ख़्याल मैनूं,**  
 **हिन्दी शब्दार्थ:** फ़हम (समझ/विवेक) ना (नहीं) होर (और अधिक) ख़्याल (विचार/स्मृति) मैनूं (मुझे विरह की) ,  
-**English Gloss:** faham (intellect/comprehension) naa (not/nor) hor (further) khyaal (contemplation/memory) mainoon (unto me) ,
+**English Gloss:** faham (intellect/comprehension) naa (not/nor) hor (further) khyaal (contemplation/memory) mainoon (unto me),
 
 **डिट्ठे यार दे तत्तड़े जीवनी हां।**  
-**हिन्दी शब्दार्थ:** डिट्ठे (देखे) यार (सखा/प्रियतम) दे (के/पास) तत्तड़े (अभागे/तपे हुए) जीवनी (जीवन/जीना) हां (हूँ) ।  
-**English Gloss:** ditthe (beheld/seen) yaar (Friend/Beloved) de (of/unto) tattade (wretched/burning) jeevnee (living/life) haan (am) .
+**हिन्दी शब्दार्थ:** डिट्ठे (देखे) यार (प्रियतम/सखा) दे (देना/संबंध) तत्तड़े (अभागे/तपे हुए) जीवनी (जीवन/जीना) हां (हूँ) ।  
+**English Gloss:** ditthe (beheld/seen) yaar (Friend/Beloved) de (of/unto) tattade (wretched/burning) jeevnee (living/life) haan (am).
 
 **कदे सीख़ ते कहर खलो के ते,**  
-**हिन्दी शब्दार्थ:** कदे (कभी/कदाचित) सीख़ (सींक/शूल) ते (ता (तौबा व पश्चाताप)) कहर (प्रकोप/कहर) खलो (खड़े हो जाओ) के (करके) ते (ता (तौबा व पश्चाताप)) ,  
-**English Gloss:** kade (ever/sometimes) seekh (roasting skewer/spit) te (Te (Repentance)) kahar (divine wrath/calamity) khalo (stand/halt) ke (and) te (Te (Repentance)) ,
+**हिन्दी शब्दार्थ:** कदे (कभी/कदाचित) सीख़ (सींक/शूल) ते (ता (तौबा व पश्चाताप)) कहर (प्रकोप/कहर) खलो (खड़े हो जाओ) के (संबंधसूचक अव्यय) ते (ता (तौबा व पश्चाताप)) ,  
+**English Gloss:** kade (ever/sometimes) seekh (roasting skewer/spit) te (Te (Repentance)) kahar (divine wrath/calamity) khalo (stand/halt) ke (and) te (Te (Repentance)),
 
 **जाम वसल दा बैठी पीवनी हां।**  
-**हिन्दी शब्दार्थ:** जाम (प्याला) वसल (एकाकार/मिलन) दा (द्वारा) बैठी (बैठ चुकी) पीवनी (पीना) हां (हूँ) ।  
-**English Gloss:** jaam (goblet of wine) vasal (divine union) da (of) baithi (seated) peevnee (drinking) haan (am) .
+**हिन्दी शब्दार्थ:** जाम (प्याला) वसल (एकाकार/मिलन) दा (द्वारा) बैठी (आसीन/बैठ गई) पीवनी (पीना) हां (हूँ) ।  
+**English Gloss:** jaam (goblet of wine) vasal (divine union) da (of) baithi (seated) peevnee (drinking) haan (am).
 
 **मैं की जाणदी इशक अखाड़्यां नूं,**  
-**हिन्दी शब्दार्थ:** मैं (मैंने) की (क्या) जाणदी (जानती है) इशक (दिव्य प्रेम (इश्क)) अखाड़्यां (अखाड़ों में) नूं (को) ,  
-**English Gloss:** main (I) kee (what) jaandee (knows fem.) ishak (Divine Love) akhaadyaan (in the arenas) noon (unto) ,
+**हिन्दी शब्दार्थ:** मैं (स्वयं/वक्ता) की (संबंधसूचक/किया) जाणदी (जानती है) इशक (दिव्य प्रेम (इश्क)) अखाड़्यां (अखाड़ों में) नूं (को) ,  
+**English Gloss:** main (I) kee (what) jaandee (knows fem.) ishak (Divine Love) akhaadyaan (in the arenas) noon (unto),
 
 **सस्सी वांङ शुतरीं कुरलावनी हां।**  
-**हिन्दी शब्दार्थ:** सस्सी (सस्सी (विरहिणी नायिका)) वांङ (की तरह) शुतरीं (ऊंटों पर) कुरलावनी (विलाप करना) हां (हूँ) ।  
-**English Gloss:** sassee (Sassi (devoted lover)) vaanng (like) shutareen (on camels) kurlaavnee (lamentation/wailing) haan (am) .
+**हिन्दी शब्दार्थ:** सस्सी (विरहिणी नायिका) वांङ (की तरह) शुतरीं (ऊंटों पर) कुरलावनी (विलाप करना) हां (हूँ) ।  
+**English Gloss:** sassee (Sassi (devoted lover)) vaanng (like) shutareen (on camels) kurlaavnee (lamentation/wailing) haan (am).
 
 **बुल्ल्हा शाह थीं दूर दराज़ होया,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) थीं (से) दूर (दूर/परे) दराज़ (दीर्घ/लंबा) होया (हुआ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) theen (from) door (distant/far) daraaz (extended/long) hoyaa (occurred) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) थीं (से) दूर (दूरी पर) दराज़ (दीर्घ/लंबा) होया (हुआ) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) theen (from) door (distant/far) daraaz (extended/long) hoyaa (occurred),
 
 **जे कर मिले महबूब तां भी जीवनी हां।**  
-**हिन्दी शब्दार्थ:** जे (यदि) कर (करके) मिले (मुझे प्राप्त हो) महबूब (प्रियतम) तां (तो) भी (भी/अपीतु) जीवनी (जीवन/जीना) हां (हूँ) ।  
-**English Gloss:** je (if) kar (doing) mile (to obtain) mahaboob (Beloved) taan (then) bhee (also/even) jeevnee (living/life) haan (am) .
+**हिन्दी शब्दार्थ:** जे (यदि) कर (करके/क्रिया) मिले (मुझे प्राप्त हो) महबूब (प्रियतम) तां (तो) भी (समुच्चय/भी) जीवनी (जीवन/जीना) हां (हूँ) ।  
+**English Gloss:** je (if) kar (doing) mile (to obtain) mahaboob (Beloved) taan (then) bhee (also/even) jeevnee (living/life) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'फ़े' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+अब मुझे न समझ है न कोई ख़्याल,  
+यार की दृष्टि से जले हुए ही जीते हैं।  
+कभी सीख पर, कभी कहर में खड़े होकर,  
+मैं बैठी मिलन का प्याला पीती हूँ।  
+मैं इश्क के अखाड़ों को क्या जानूँ?  
+सस्सी की तरह ऊँटनी पर विलाप करती हूँ।  
+बुल्ले शाह दूर-दराज़ हो गया है,  
+यदि महबूब मिल जाए तो तब भी जीवन है।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'फ़े', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*I have no understanding or thought left;*  
+*through the Beloved's glance the scorched live.*  
+*Sometimes on a spit, sometimes standing in wrath,*  
+*I sit and drink the cup of union.*  
+*What do I know of the wrestling rings of love?*  
+*like Sassi I cry out on camel-back.*  
+*Bulleh Shah has gone far away;*  
+*if the Beloved meets me, even then I live.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -5178,51 +5344,59 @@
 
 **कबूल ज़रूर जां इशक कीता,**  
 **हिन्दी शब्दार्थ:** कबूल (स्वीकार/प्रसन्न) ज़रूर (अवश्य/निश्चित) जां (जब) इशक (दिव्य प्रेम (इश्क)) कीता (किया है) ,  
-**English Gloss:** kabool (accepted/approved) zaroor (certainly/surely) jaan (when) ishak (Divine Love) keetaa (made) ,
+**English Gloss:** kabool (accepted/approved) zaroor (certainly/surely) jaan (when) ishak (Divine Love) keetaa (made),
 
 **आहे होर ते हुन कायी होर होए।**  
 **हिन्दी शब्दार्थ:** आहे (थे) होर (और अधिक) ते (ता (तौबा व पश्चाताप)) हुन (अब) कायी (कोई भी) होर (और अधिक) होए (होते हैं) ।  
-**English Gloss:** aahe (were) hor (further) te (Te (Repentance)) hun (now) kaayee (any at all) hor (further) hoe (become) .
+**English Gloss:** aahe (were) hor (further) te (Te (Repentance)) hun (now) kaayee (any at all) hor (further) hoe (become).
 
 **हुन समझ लै पहलां की आखनी हां,**  
-**हिन्दी शब्दार्थ:** हुन (अब) समझ (अज्ञान में) लै (ले) पहलां (पहले) की (क्या) आखनी (कहना/बताना) हां (हूँ) ,  
-**English Gloss:** hun (now) samajh (foolishly) lai (bringing) pahlaan (before/first) kee (what) aakhnee (telling/saying) haan (am) ,
+**हिन्दी शब्दार्थ:** हुन (अब) समझ (बोध/समझना) लै (ले) पहलां (पहले) की (संबंधसूचक/किया) आखनी (कहना/बताना) हां (हूँ) ,  
+**English Gloss:** hun (now) samajh (foolishly) lai (bringing) pahlaan (before/first) kee (what) aakhnee (telling/saying) haan (am),
 
 **मैं सुन्दर थीं तख़त लाहौर होए।**  
-**हिन्दी शब्दार्थ:** मैं (मैंने) सुन्दर (मनोहर/सुंदर) थीं (से) तख़त (सिंहासन पर) लाहौर (लाहौर नगर) होए (होते हैं) ।  
-**English Gloss:** main (I) sundar (beautiful/radiant) theen (from) takhat (upon royal throne) laahaur (Lahore city) hoe (become) .
+**हिन्दी शब्दार्थ:** मैं (स्वयं/वक्ता) सुन्दर (मनोहर) थीं (से) तख़त (सिंहासन पर) लाहौर (लाहौर नगर) होए (होते हैं) ।  
+**English Gloss:** main (I) sundar (beautiful/radiant) theen (from) takhat (upon royal throne) laahaur (Lahore city) hoe (become).
 
 **सभ्भे लोक पए हत्थ जोड़दे ने,**  
-**हिन्दी शब्दार्थ:** सभ्भे (सभी) लोक (संसारी लोग) पए (पैदा हुए हैं) हत्थ (हाथ) जोड़दे (जोड़ते हैं) ने (ने (कारक)) ,  
-**English Gloss:** sabhbhe (all) lok (worldly people) pae (arose) hatth (hands) joadde (they join/unite) ne (by (agent marker)) ,
+**हिन्दी शब्दार्थ:** सभ्भे (सभी) लोक (संसारी लोग) पए (पैदा हुए हैं) हत्थ (हाथ) जोड़दे (जोड़ते हैं) ने (कर्ता-चिह्न) ,  
+**English Gloss:** sabhbhe (all) lok (worldly people) pae (arose) hatth (hands) joadde (they join/unite) ne (by (agent marker)),
 
 **साडे कामनां दे गिले ज़ोर होए।**  
-**हिन्दी शब्दार्थ:** साडे (हमारे) कामनां (कामनाओं में) दे (के/पास) गिले (शिकवे/उलाहने) ज़ोर (गर्व/दबदबा है) होए (होते हैं) ।  
-**English Gloss:** saade (our) kaamnaan (in worldly desires) de (of/unto) gile (complaints/grievances) zor (pride and sway) hoe (become) .
+**हिन्दी शब्दार्थ:** साडे (हमारे) कामनां (कामनाओं में) दे (देना/संबंध) गिले (शिकवे/उलाहने) ज़ोर (गर्व/दबदबा है) होए (होते हैं) ।  
+**English Gloss:** saade (our) kaamnaan (in worldly desires) de (of/unto) gile (complaints/grievances) zor (pride and sway) hoe (become).
 
 **बुल्ल्हा शाह दा भेत ना दस्सनी हां,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) दा (द्वारा) भेत (भेद) ना (नहीं) दस्सनी (बताना) हां (हूँ) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) da (of) bhet (secret) naa (not/nor) dassnee (to tell/disclose) haan (am) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) दा (द्वारा) भेत (भेद) ना (नहीं) दस्सनी (बताना) हां (हूँ) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) da (of) bhet (secret) naa (not/nor) dassnee (to tell/disclose) haan (am),
 
 **हम तों अन्न्हे वांग मनसूर होए।**  
-**हिन्दी शब्दार्थ:** हम (हम/साधक जन) तों (पर) अन्न्हे (अंधे) वांग (तरह) मनसूर (मंसूर हल्लाज) होए (होते हैं) ।  
-**English Gloss:** ham (we) ton (upon) annhe (blind) vaang (like) manasoor (Mansur Hallaj) hoe (become) .
+**हिन्दी शब्दार्थ:** हम (वयं/हम लोग) तों (पर) अन्न्हे (अंधे) वांग (तरह) मनसूर (मंसूर हल्लाज) होए (होते हैं) ।  
+**English Gloss:** ham (we) ton (upon) annhe (blind) vaang (like) manasoor (Mansur Hallaj) hoe (become).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'कुआफ़' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+जब इश्क को बिना शर्त कबूल कर लिया,  
+तो उसमें और भी कुछ है, अब कुछ और ही होता है।  
+अब पहले की कही बात समझ ले,  
+मैं लाहौर के तख़्त पर सुंदर बैठी थी।  
+सारे लोग हाथ जोड़कर मेरे आगे गिरते थे,  
+और हमारी कामनाओं के शिकवे बलवती हो गए।  
+बुल्ले शाह का भेद मैं नहीं बताऊँगी;  
+हमारे सामने मंसूर अंधे की तरह हो गया।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'कुआफ़', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*When one accepts love without question,*  
+*there is more, and now something else happens.*  
+*Now take heed of what was said before;*  
+*I was beautiful on the throne of Lahore.*  
+*All the people fall at my feet with folded hands,*  
+*and complaints against our desires grow strong.*  
+*I will not reveal Bulleh Shah's secret;*  
+*before us Mansur was like a blind man.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 
@@ -5252,51 +5426,59 @@
 
 **केहियां कानियां लग्गियां नी,**  
 **हिन्दी शब्दार्थ:** केहियां (कैसी-कैसी) कानियां (इश्क के तीर लगे हैं) लग्गियां (लगीं) नी (हे) ,  
-**English Gloss:** kehiyaan (what wondrous/strange sort) kaaniyaan (arrows pierced) laggiyaan (struck/kindled) nee (O) ,
+**English Gloss:** kehiyaan (what wondrous/strange sort) kaaniyaan (arrows pierced) laggiyaan (struck/kindled) nee (O),
 
 **गईआं सहल कलेजे नूं डस्स गईआं।**  
 **हिन्दी शब्दार्थ:** गईआं (गई) सहल (सरल/सुगम) कलेजे (हृदय में) नूं (को) डस्स (बताओ/कहो) गईआं (गई) ।  
-**English Gloss:** gaiyaan (go) sahal (easy/effortless) kaleje (in heart) noon (unto) dass (tell/disclose) gaiyaan (go) .
+**English Gloss:** gaiyaan (go) sahal (easy/effortless) kaleje (in heart) noon (unto) dass (tell/disclose) gaiyaan (go).
 
 **पट्ट पट्ट कढ्ढां होर लग्गे,**  
 **हिन्दी शब्दार्थ:** पट्ट (रेशम/कीमती वस्त्र) पट्ट (रेशम/कीमती वस्त्र) कढ्ढां (निकालूँ) होर (और अधिक) लग्गे (लगे) ,  
-**English Gloss:** patt (fine silk) patt (fine silk) kaddhaan (let me draw out) hor (further) lagge (began) ,
+**English Gloss:** patt (fine silk) patt (fine silk) kaddhaan (let me draw out) hor (further) lagge (began),
 
 **बन्द बन्द थौं पट्ट के स्ट्ट गईआं।**  
-**हिन्दी शब्दार्थ:** बन्द (बंद/कैदी) बन्द (बंद/कैदी) थौं (स्थान से) पट्ट (रेशम/कीमती वस्त्र) के (करके) स्ट्ट (फेंकना/त्यागना) गईआं (गई) ।  
-**English Gloss:** band (bound/shut) band (bound/shut) thaun (from the place) patt (fine silk) ke (and) stt (to cast away) gaiyaan (go) .
+**हिन्दी शब्दार्थ:** बन्द (बंद/कैदी) बन्द (बंद/कैदी) थौं (स्थान से) पट्ट (रेशम/कीमती वस्त्र) के (संबंधसूचक अव्यय) स्ट्ट (फेंकना/त्यागना) गईआं (गई) ।  
+**English Gloss:** band (bound/shut) band (bound/shut) thaun (from the place) patt (fine silk) ke (and) stt (to cast away) gaiyaan (go).
 
 **जिवें साहबां साथ लुटा दित्ता,**  
 **हिन्दी शब्दार्थ:** जिवें (जैसे) साहबां (साहिबों/स्वामियों) साथ (संग) लुटा (लुटाकर/अर्पित कर) दित्ता (दिया है) ,  
-**English Gloss:** jiven (like/as) saahbaan (masters/lords) saath (company) lutaa (squandering/offering all) ditta (given) ,
+**English Gloss:** jiven (like/as) saahbaan (masters/lords) saath (company) lutaa (squandering/offering all) ditta (given),
 
 **तिवें कूंज वांगर कुरलावनी हां।**  
 **हिन्दी शब्दार्थ:** तिवें (उसी प्रकार/वैसे) कूंज (कुंजार पक्षी/विरहिणी आत्मा) वांगर (समान/की तरह) कुरलावनी (विलाप करना) हां (हूँ) ।  
-**English Gloss:** tiven (in that same manner) koonj (crane bird/yearning soul) vaangar (like/similar to) kurlaavnee (lamentation/wailing) haan (am) .
+**English Gloss:** tiven (in that same manner) koonj (crane bird/yearning soul) vaangar (like/similar to) kurlaavnee (lamentation/wailing) haan (am).
 
 **बुल्ल्हा शाह दे इशक हैरान कीती,**  
-**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (बादशाह/गुरु) दे (के/पास) इशक (दिव्य प्रेम (इश्क)) हैरान (विस्मित/हैरान) कीती (बना दिया) ,  
-**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) de (of/unto) ishak (Divine Love) hairaan (astonished/bewildered) keetee (made) ,
+**हिन्दी शब्दार्थ:** बुल्ल्हा (हे बुल्ले शाह!) शाह (गुरु/स्वामी) दे (देना/संबंध) इशक (दिव्य प्रेम (इश्क)) हैरान (विस्मित/हैरान) कीती (बना दिया) ,  
+**English Gloss:** bullhaa (O Bulleh!) shaah (Master King) de (of/unto) ishak (Divine Love) hairaan (astonished/bewildered) keetee (made),
 
 **अउसियां पांवदी ते पछोतावनी हां।**  
 **हिन्दी शब्दार्थ:** अउसियां (विरह के शकुन) पांवदी (डालती है) ते (ता (तौबा व पश्चाताप)) पछोतावनी (पश्चाताप करना) हां (हूँ) ।  
-**English Gloss:** ausiyaan (omens of longing) paanvadee (puts into) te (Te (Repentance)) pachhotaavnee (regretting/repenting) haan (am) .
+**English Gloss:** ausiyaan (omens of longing) paanvadee (puts into) te (Te (Repentance)) pachhotaavnee (regretting/repenting) haan (am).
 
 ### काव्यात्मक अनुवाद (Poetic Translations)
 
 #### हिन्दी काव्यात्मक भावार्थ (Hindi Poetic Meaning)
 
-अक्षर 'काफ' की साधना में, अंतर के कपाट खोले,  
-संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।  
-सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,  
-बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!  
+हे सखी, कैसी-कैसी बातें कानों तक पहुँचीं,  
+वे सहज ही चली गईं और कलेजे को बेध गईं।  
+मैं एक के बाद एक रेशमी परदे उठाती हूँ, और लगते जाते हैं,  
+बंद-बंद दरवाज़ों से मैं बाहर फेंक दी गई।  
+जैसे साहब आपस में लूट बाँट लेते हैं,  
+वैसे ही मैं कूंज पक्षी की तरह विलाप करती हूँ।  
+बुल्ले शाह के इश्क ने मुझे हैरान कर दिया;  
+विरह के शकुन पड़ते हैं और मैं पश्चाताप करती हूँ।  
 
 #### English Poetic Translation
 
-*In the contemplation of letter 'काफ', the inner gates swing wide;*  
-*Forsaking empty worldly pomps, the soul speaks with her Guide.*  
-*Through Master's wisdom drinking deep the nectar of Oneness inside;*  
-*Bulleh Shah! Before such Love, all mortal shadows hide!*  
+*What tales have reached your ears, O friend?*  
+*they went easily and pierced the heart.*  
+*I take off one silken veil after another, more are added,*  
+*from every closed door I was cast out.*  
+*As the lords divided the spoils among themselves,*  
+*so I, like the kunj bird, am left wailing.*  
+*Bulleh Shah's love has left me bewildered;*  
+*the signs of separation fall, and I repent.*  
 
 ### दार्शनिक एवं सूफी व्याख्या (Sufi & Philosophical Commentary)
 

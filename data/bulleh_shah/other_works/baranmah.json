@@ -8,13 +8,13 @@
     "lines_annotated": [
       {
         "original": "अस्सू लिखूं सन्देसवा वाचे मेरा पी ।",
-        "hindi_gloss": "अस्सू (अश्विन/क्वार माह में) लिखूं (लिखती हूँ) सन्देसवा (प्रेम-संदेश/पाती) वाचे (पढ़े/बांचे) मेरा (मेरा) पी (प्रियतम/शौह) ।",
-        "english_gloss": "assu (in autumn month of Assu) likhoon (I write) sandeswa (message/letter of love) vaache (may read) mera (my) pee (Beloved Lord) ."
+        "hindi_gloss": "अस्सू (अश्विन/क्वार माह में) लिखूं (लिखती हूँ) सन्देसवा (प्रेम-संदेश/पाती) वाचे (पढ़े/बांचे) मेरा (स्वयं का) पी (प्रियतम/शौह) ।",
+        "english_gloss": "assu (in autumn month of Assu) likhoon (I write) sandeswa (message/letter of love) vaache (may read) mera (my) pee (Beloved Lord)."
       },
       {
         "original": "गमन किया तुम काहे को जो कलमल आया जी ।",
-        "hindi_gloss": "गमन (प्रस्थान/दूर जाना) किया (किया) तुम (तुमने) काहे (किसलिए) को (को) जो (जिससे) कलमल (व्याकुल/तड़प) आया (आ गया है) जी (हृदय/मन में) ।",
-        "english_gloss": "gaman (departure/parting) kiya (made) tum (you) kaahe (why) ko (unto) jo (that) kalmal (restless agony) aaya (has gripped) jee (my heart) ."
+        "hindi_gloss": "गमन (प्रस्थान/दूर जाना) किया (सम्पन्न किया) तुम (तुमने) काहे (किसलिए) को (कर्म-चिह्न/ओर) जो (जिससे) कलमल (व्याकुल/तड़प) आया (आ गया है) जी (हृदय/मन में) ।",
+        "english_gloss": "gaman (departure/parting) kiya (made) tum (you) kaahe (why) ko (unto) jo (that) kalmal (restless agony) aaya (has gripped) jee (my heart)."
       },
       {
         "original": "अस्सू असां तुसाडी आस, साडी जिन्द तुसाडे पास,",
@@ -29,7 +29,7 @@
       {
         "original": "सूलां साड़ियां ।",
         "hindi_gloss": "सूलां (विरह की शूलों/कांटों ने) साड़ियां (जला/दहका दिया है) ।",
-        "english_gloss": "soolaan (thorns/spikes of separation) saadiyaan (have scorched me) ."
+        "english_gloss": "soolaan (thorns/spikes of separation) saadiyaan (have scorched me)."
       },
       {
         "original": "सूलां साड़ी रही बेहाल, मुट्ठी तदों ना गईआं नाल,",
@@ -44,13 +44,12 @@
       {
         "original": "प्यारे मारियां ।१।",
         "hindi_gloss": "प्यारे (प्रियतम के विरह बाणों ने) मारियां (मार डाला है) ।१।",
-        "english_gloss": "pyaare (by the Beloved's darts) maariyaan (slain am I) .1."
+        "english_gloss": "pyaare (by the Beloved's darts) maariyaan (slain am I).1."
       }
     ],
     "poetic_hindi": [
       "अस्सू में पाती लिखूं, बांचे मेरा पीव,",
       "क्यों परदेस सिधारे तुम, तड़पे मेरा जीव!",
-      "",
       "अस्सू में बस तेरी आस, तेरे संग मेरी जान,",
       "अन्तर्मन में विरह-दहन, सूखे अस्थि-मसान।",
       "शूलों ने तन झुलसाया,",
@@ -61,7 +60,6 @@
     "poetic_english": [
       "In Assu I write my heart's plea, may my Sweetheart read,",
       "Why did You depart so far, leaving my soul to bleed?",
-      "",
       "In Assu, You remain my only hope, my breath rests in Your hand,",
       "Love's deep embers sear my core, drying flesh across the land.",
       "Cruel thorns have scorched my soul,",
@@ -80,13 +78,13 @@
     "lines_annotated": [
       {
         "original": "कहो कत्तक कैसी जो बण्यु कठन सो भोग ।",
-        "hindi_gloss": "कहो (कहो सखी) कत्तक (कार्तिक माह में) कैसी (कैसी दशा है) जो (जो) बण्यु (बन पड़ा है) कठन (कठिन/असह्य) सो (वह) भोग (विरह-दुख का भोग) ।",
-        "english_gloss": "kaho (tell me) kattak (in month of Kattak) kaisi (how) jo (which) banyu (has become) kathan (unbearable) so (that) bhog (suffering of longing) ."
+        "hindi_gloss": "कहो (कहो सखी) कत्तक (कार्तिक माह में) कैसी (कैसी दशा है) जो (संबंधवाचक सर्वनाम) बण्यु (बन पड़ा है) कठन (कठिन/असह्य) सो (वह) भोग (विरह-दुख का भोग) ।",
+        "english_gloss": "kaho (tell me) kattak (in month of Kattak) kaisi (how) jo (which) banyu (has become) kathan (unbearable) so (that) bhog (suffering of longing)."
       },
       {
         "original": "सीस कप्पर हत्थ जोड़ के मांगे भीख संजोग ।",
-        "hindi_gloss": "सीस (सिर पर) कप्पर (वस्त्र/कफ़न बांधकर) हत्थ (हाथ) जोड़ (जोड़कर) के (के) मांगे (मांगती है) भीख (भिक्षा) संजोग (मिलन/संयोग की) ।",
-        "english_gloss": "sees (head) kappar (cloth of renunciation) hatth (hands) jod (folding) ke (and) maange (begs) bheekh (alms) sanjog (of Divine Union) ."
+        "hindi_gloss": "सीस (सिर पर) कप्पर (वस्त्र/कफ़न बांधकर) हत्थ (हाथ) जोड़ (जोड़कर) के (संबंधसूचक अव्यय) मांगे (मांगती है) भीख (भिक्षा) संजोग (मिलन/संयोग की) ।",
+        "english_gloss": "sees (head) kappar (cloth of renunciation) hatth (hands) jod (folding) ke (and) maange (begs) bheekh (alms) sanjog (of Divine Union)."
       },
       {
         "original": "कत्तक ग्या तुम्बन कत्तन, लग्गी चाट तां होईआ अत्तण,",
@@ -101,28 +99,27 @@
       {
         "original": "शामे वासते ।",
         "hindi_gloss": "शामे (प्रियतम/ईश्वर के) वासते (वास्ते/हेतु) ।",
-        "english_gloss": "shaame (for the Beloved Master's) vaaste (sake alone) ."
+        "english_gloss": "shaame (for the Beloved Master's) vaaste (sake alone)."
       },
       {
         "original": "हुन मैं मोयी बेदरदा लोका, कोयी देयो उच्ची चड़्ह के होका,",
-        "hindi_gloss": "हुन (अब) मैं (मैं) मोयी (मर गई हूँ हे) बेदरदा (निष्ठुर/बेदर्द) लोका (संसार के लोगो), कोयी (कोई तो) देयो (दे दे) उच्ची (ऊंचे स्थान पर) चड़्ह (चढ़कर) के (के) होका (पुकार/संदेश),",
+        "hindi_gloss": "हुन (अब) मैं (स्वयं/वक्ता) मोयी (मर गई हूँ हे) बेदरदा (निष्ठुर/बेदर्द) लोका (संसार के लोगो), कोयी (कोई तो) देयो (दे दे) उच्ची (ऊंचे स्थान पर) चड़्ह (चढ़कर) के (संबंधसूचक अव्यय) होका (पुकार/संदेश),",
         "english_gloss": "hun (now) main (I) moyi (am dying, O) bedarda (unfeeling) loka (people of world), koyi (someone) deyo (give) uchhi (on high) chadh (climbing) ke (and) hoka (proclamation/call),"
       },
       {
         "original": "मेरा उन संग नेहुं चिरोका, बुल्ल्हा शहु बिन जीवन औखा,",
-        "hindi_gloss": "मेरा (मेरा) उन (उनके) संग (साथ) नेहुं (प्रेम) चिरोका (प्राचीन/युगों-युगों का है), बुल्ल्हा (बुल्ले शाह) शहु (प्रभु) बिन (बिना) जीवन (जीना) औखा (दूभर है),",
+        "hindi_gloss": "मेरा (स्वयं का) उन (उनके) संग (साथ) नेहुं (प्रेम) चिरोका (प्राचीन/युगों-युगों का है), बुल्ल्हा (बुल्ले शाह) शहु (प्रभु) बिन (बिना) जीवन (जीना) औखा (दूभर है),",
         "english_gloss": "mera (my) un (with Him) sang (with) nehun (love) chiroka (is eternal/since primordial dawn), bullha (O Bulleh) shahu (the Beloved Lord) bin (without) jeevan (life) aukha (is hard),"
       },
       {
         "original": "जांदा पास ते ।२।",
         "hindi_gloss": "जांदा (चला जा रहा है) पास (समीप) ते (ही काल) ।२।",
-        "english_gloss": "jaanda (is slipping away) paas (from close) te (unto the end) .2."
+        "english_gloss": "jaanda (is slipping away) paas (from close) te (unto the end).2."
       }
     ],
     "poetic_hindi": [
       "कहो री सखी! कार्तिक में कैसे कटे यह विरह-काल,",
       "शीश कफन बांधे मांगूं, प्रीतम के मिलन की भाल।",
-      "",
       "छूट गया कातना-पिरोना, छूटा सखियों का समाज,",
       "दर-दर घूमे बावरी, कब पार करे साजन जहाज!",
       "श्याम के वास्ते!",
@@ -133,7 +130,6 @@
     "poetic_english": [
       "Speak, O sister, how to endure Kattak's sorrow and strain,",
       "With shorn pride and folded hands, I beg union free of pain.",
-      "",
       "Spinning and wheel are all forgotten, the maidens' ring left behind,",
       "At every door I cry aloud, may the ferryman my vessel bind,",
       "For my Sweetheart's sake!",
@@ -153,12 +149,12 @@
       {
         "original": "मघ्घर मैं कर रहियां सोध के सभ उच्चे नीचे वेख ।",
         "hindi_gloss": "मघ्घर (मार्गशीर्ष/अगहन में) मैं (मैंने) कर (करके) रहियां (देख लिया) सोध (शोध/खोज) के (करके) सभ (सारे) उच्चे (ऊंचे व) नीचे (नीचे पंथों को) वेख (देखकर) ।",
-        "english_gloss": "magghar (in Magghar) main (I) kar (doing) rahiyaan (have completed) sodh (scrutiny/search) ke (and) sabh (all) uchhe (high and) neeche (low paths) vekh (surveying) ."
+        "english_gloss": "magghar (in Magghar) main (I) kar (doing) rahiyaan (have completed) sodh (scrutiny/search) ke (and) sabh (all) uchhe (high and) neeche (low paths) vekh (surveying)."
       },
       {
         "original": "पड़्ह पंडत पोथी भाल रहे हरि हरि से रहे अलेख ।",
         "hindi_gloss": "पड़्ह (पढ़कर) पंडत (पंडित/विद्वान) पोथी (शास्त्र/किताबें) भाल (ढूंढ) रहे (रहे हैं पर), हरि (प्रभु) हरि (परमेश्वर) से (तो उनसे) रहे (रह गए) अलेख (अलख/अकथनीय) ।",
-        "english_gloss": "padh (reading) pandat (scholars/priests) pothi (scriptures) bhaal (seeking) rahe (remain), hari (the Lord) hari (God) se (yet from them) rahe (remains) alekh (unwritten/beyond words) ."
+        "english_gloss": "padh (reading) pandat (scholars/priests) pothi (scriptures) bhaal (seeking) rahe (remain), hari (the Lord) hari (God) se (yet from them) rahe (remains) alekh (unwritten/beyond words)."
       },
       {
         "original": "मघ्घर मैं घर किद्धर जांदा, राकश नेहुं हड्डां नूं खांदा,",
@@ -173,11 +169,11 @@
       {
         "original": "बांदी हो रहां ।",
         "hindi_gloss": "बांदी (उनकी दासी/कनीज) हो (होकर) रहां (रहूँगी) ।",
-        "english_gloss": "baandi (handmaiden/slave) ho (becoming) rahaan (I shall abide) ."
+        "english_gloss": "baandi (handmaiden/slave) ho (becoming) rahaan (I shall abide)."
       },
       {
         "original": "जो कोयी सानूं यार मिलावे, सोज़े-अलम थीं सरद करावे,",
-        "hindi_gloss": "जो (जो) कोयी (कोई) सानूं (मुझे) यार (प्रियतम से) मिलावे (मिला दे), सोज़े-अलम (दुख की ज्वाला) थीं (से) सरद (शीतल/शांत) करावे (कर दे),",
+        "hindi_gloss": "जो (संबंधवाचक सर्वनाम) कोयी (कोई) सानूं (मुझे) यार (प्रियतम से) मिलावे (मिला दे), सोज़े-अलम (दुख की ज्वाला) थीं (से) सरद (शीतल/शांत) करावे (कर दे),",
         "english_gloss": "jo (whoever) koyi (any) saanoon (unto me) yaar (the Beloved) milaave (unites), soze-alam (from grief's blazing furnace) theen (from) sarad (cool/healed) karaave (renders),"
       },
       {
@@ -188,13 +184,12 @@
       {
         "original": "भावें सो रहां ।३।",
         "hindi_gloss": "भावें (चाहे शय्या पर) सो (सोती भी) रहां (रहूँ) ।३।",
-        "english_gloss": "bhaaven (even if on bed) so (lying asleep) rahaan (I remain) .3."
+        "english_gloss": "bhaaven (even if on bed) so (lying asleep) rahaan (I remain).3."
       }
     ],
     "poetic_hindi": [
       "मघ्घर में मैंने खोज लिया, देख लिए सब ऊंचे-नीचे मत,",
       "पोथी पढ़-पढ़ पंडित हारे, अलख रहे वो प्यारे सत!",
-      "",
       "कहाँ जाऊं इस मघ्घर में, इश्क दानव बन अस्थि चबाये,",
       "सुलग-सुलग मन रोये मेरा, कोई तो मेरे लाल को लाये!",
       "दासी बन रहूँगी!",
@@ -205,7 +200,6 @@
     "poetic_english": [
       "In Magghar I explored it all, surveying high and low degree,",
       "Scholars pore over scrolls in vain, yet God remains Unfathomed, free!",
-      "",
       "Where shall I turn in bitter cold? Love's giant gnaws my marrow dry,",
       "Smoldering slow, my spirit weeps; bring back my Jewel before I die!",
       "His handmaid I shall be!",
@@ -225,12 +219,12 @@
       {
         "original": "पोह हुन पुछूं जा के तुम न्यारे रहो क्युं मीत ।",
         "hindi_gloss": "पोह (पौष मास में) हुन (अब) पुछूं (पूछती हूँ) जा (जाकर) के (कि) तुम (आप) न्यारे (अलग/विमुख) रहो (रहते हो) क्युं (क्यों) मीत (हे सखा/मित्र) ।",
-        "english_gloss": "poh (in freezing Poh) hun (now) puchhoon (I ask) ja (going) ke (that) tum (you) nyaare (aloof/apart) raho (remain) kyon (why) meet (O Friend) ."
+        "english_gloss": "poh (in freezing Poh) hun (now) puchhoon (I ask) ja (going) ke (that) tum (you) nyaare (aloof/apart) raho (remain) kyon (why) meet (O Friend)."
       },
       {
         "original": "किस मोहन मन मोह ल्या जो पत्थर कीनो चीत ।",
-        "hindi_gloss": "किस (किस) मोहन (मोहिनी/अन्य आकर्षण ने) मन (आपका मन) मोह (चुरा/मोह) ल्या (लिया है) जो (जिससे) पत्थर (पाषाणवत् कठोर) कीनो (कर लिया) चीत (हृदय को) ।",
-        "english_gloss": "kis (which) mohan (enchantress/allure) man (your heart) moh (charmed) lya (has taken) jo (that) patthar (into stone) keeno (you turned) cheet (your soul) ."
+        "hindi_gloss": "किस (किस व्यक्ति/किसे) मोहन (मोहिनी/अन्य आकर्षण ने) मन (आपका मन) मोह (चुरा/मोह) ल्या (लिया है) जो (जिससे) पत्थर (पाषाणवत् कठोर) कीनो (कर लिया) चीत (हृदय को) ।",
+        "english_gloss": "kis (which) mohan (enchantress/allure) man (your heart) moh (charmed) lya (has taken) jo (that) patthar (into stone) keeno (you turned) cheet (your soul)."
       },
       {
         "original": "पानी पोह पवन भट्ठ पईआं, लद्दे होत तां उघड़ गईआं,",
@@ -239,13 +233,13 @@
       },
       {
         "original": "ना संग मापे सज्जन सईआं, प्यारे इशक चवाती लईआं,",
-        "hindi_gloss": "ना (न तो) संग (साथ हैं) मापे (माता-पिता), सज्जन (सज्जन) सईआं (सहेलियाँ), प्यारे (प्रियतम के) इशक (इश्क ने) चवाती (अग्नि की मशाल/चिंगारी) लईआं (सुलगा दी है),",
+        "hindi_gloss": "ना (न तो) संग (साथ हैं) मापे (माता-पिता), सज्जन (प्रियतम/साधु) सईआं (सहेलियाँ), प्यारे (प्रियतम के) इशक (इश्क ने) चवाती (अग्नि की मशाल/चिंगारी) लईआं (सुलगा दी है),",
         "english_gloss": "na (neither) sang (with me are) maape (parents), sajjan (kinsmen) saiyaan (friends), pyaare (the Beloved's) ishq (Divine Love) chavaati (a burning brand) laiyaan (has ignited),"
       },
       {
         "original": "दुक्खां रोलियां ।",
         "hindi_gloss": "दुक्खां (दुखों ने धूल में) रोलियां (रौल/रौंद दिया है) ।",
-        "english_gloss": "dukkhaan (by woes) roliyaan (I am trampled into dust) ."
+        "english_gloss": "dukkhaan (by woes) roliyaan (I am trampled into dust)."
       },
       {
         "original": "कड़ कड़ कप्पन कड़क ड्राए, मारूथल विच बेड़े पाए,",
@@ -254,19 +248,18 @@
       },
       {
         "original": "ज्यूंदी मोयी नी मेरी माए, बुल्ल्हा शौह क्युं अजे ना आए,",
-        "hindi_gloss": "ज्यूंदी (जीते जी) मोयी (मर गई हूँ) नी (हे) मेरी (मेरी) माए (मां), बुल्ल्हा (बुल्ले शाह के) शौह (स्वामी) क्युं (क्यों) अजे (अभी तक) ना (नहीं) आए (आए),",
+        "hindi_gloss": "ज्यूंदी (जीते जी) मोयी (मर गई हूँ) नी (हे) मेरी (मुझसे संबंधित) माए (मां), बुल्ल्हा (बुल्ले शाह के) शौह (स्वामी) क्युं (क्यों) अजे (अभी तक) ना (नहीं) आए (आ पहुँचे),",
         "english_gloss": "jyundi (living yet) moyi (dead am I) nee (O) meri (my) maaye (mother), bullha (Bulleh's) shahu (Master Lord) kyon (why) aje (still) na (not) aaye (has come),"
       },
       {
         "original": "हंझू डोहलियां ।४।",
         "hindi_gloss": "हंझू (आंसुओं को) डोहलियां (बहा/उड़ेल रही हूँ) ।४।",
-        "english_gloss": "hanjhoo (tears of blood) dohliyaan (I pour forth) .4."
+        "english_gloss": "hanjhoo (tears of blood) dohliyaan (I pour forth).4."
       }
     ],
     "poetic_hindi": [
       "पोह में पूछूं जाकर प्रीतम, क्यों तुम मुझसे दूर रहे?",
       "किस मोहन ने मन मोहा तेरा, पत्थर क्यों यह चित्त भये?",
-      "",
       "शीत-पवन भी भट्ठी लागे, विरह-भार ने तन तोड़ा,",
       "न माता-पिता, न सखी-सहेली, इश्क-मशाल ने सब छोड़ा!",
       "दुखों ने धूल बनाया!",
@@ -277,7 +270,6 @@
     "poetic_english": [
       "In frozen Poh I go to ask: why do You stay so far away?",
       "What charm has turned Your heart to flint, turning from love astray?",
-      "",
       "Poh's icy wind scorches like fire; beneath grief's load I bend and break,",
       "No kin, no mother, no comrade stands; Love's torch has kept my soul awake,",
       "By sorrows crushed to clay!",
@@ -296,17 +288,17 @@
     "lines_annotated": [
       {
         "original": "माघी नहावन मैं चल्ली जो तीरथ कर सम्यान ।",
-        "hindi_gloss": "माघी (माघ संक्रांति पर) नहावन (स्नान करने) मैं (मैं) चल्ली (चली) जो (जो कि) तीरथ (तीर्थों पर) कर (करके) सम्यान (तैयारी/सामान) ।",
-        "english_gloss": "maghi (on festival of Maghi) nahaavan (to bathe) main (I) challi (set out) jo (who) teerath (to holy shrines) kar (making) samyaan (preparation) ."
+        "hindi_gloss": "माघी (माघ संक्रांति पर) नहावन (स्नान करने) मैं (स्वयं/वक्ता) चल्ली (चली) जो (जो कि) तीरथ (तीर्थों पर) कर (करके) सम्यान (तैयारी/सामान) ।",
+        "english_gloss": "maghi (on festival of Maghi) nahaavan (to bathe) main (I) challi (set out) jo (who) teerath (to holy shrines) kar (making) samyaan (preparation)."
       },
       {
         "original": "गज्ज गज्ज बरसे मेघला मैं रो रो करां इशनान ।",
-        "hindi_gloss": "गज्ज (गरज) गज्ज (गरजकर) बरसे (बरसता है) मेघला (आंसुओं का बादल), मैं (मैं तो) रो (रो) रो (रोकर) करां (करती हूँ) इशनान (स्नान) ।",
-        "english_gloss": "gajj (thundering) gajj (and rumbling) barse (pours) meghla (cloud of weeping), main (I) ro (weeping) ro (weeping) karaan (perform) ishnaan (my ablution) ."
+        "hindi_gloss": "गज्ज (गरज) गज्ज (गरजकर) बरसे (बरसता है) मेघला (आंसुओं का बादल), मैं (मैं तो) रो (रोकर) रो (रोकर) करां (करती हूँ) इशनान (स्नान) ।",
+        "english_gloss": "gajj (thundering) gajj (and rumbling) barse (pours) meghla (cloud of weeping), main (I) ro (weeping) ro (weeping) karaan (perform) ishnaan (my ablution)."
       },
       {
         "original": "माघ महीने गए उलांघ, नवीं मुहबत बहुती तांघ,",
-        "hindi_gloss": "माघ (माघ के) महीने (महीने भी) गए (बीतते) उलांघ (लांघ/गुजर गए), नवीं (नित्य नूतन) मुहबत (इश्क की) बहुती (प्रबल) तांघ (तड़प/उत्कंठा है),",
+        "hindi_gloss": "माघ (माघ के) महीने (मास) गए (बीतते) उलांघ (लांघ/गुजर गए), नवीं (नित्य नूतन) मुहबत (इश्क की) बहुती (प्रबल) तांघ (तड़प/उत्कंठा है),",
         "english_gloss": "magh (of Magh) maheene (months) gaye (went) ulaangh (passing by), naveen (ever new) muhabat (of Divine Love) bahuti (intense) taangh (yearning),"
       },
       {
@@ -317,11 +309,11 @@
       {
         "original": "दुआईं की करां ।",
         "hindi_gloss": "दुआईं (अब इसके सिवा और कौन सी दुआ) की (क्या) करां (मांगूँ) ।",
-        "english_gloss": "duaaeen (what prayers) ki (what) karaan (can I make else) ."
+        "english_gloss": "duaaeen (what prayers) ki (what) karaan (can I make else)."
       },
       {
         "original": "आखां प्यारे मैं वल्ल आ तेरे मुक्ख वेखन दा चाअ,",
-        "hindi_gloss": "आखां (कहती हूँ) प्यारे (हे प्रियतम) मैं (मेरी) वल्ल (ओर) आ (आओ), तेरे (तेरे) मुक्ख (मुखड़े को) वेखन (देखने) दा (का) चाअ (तीव्र चाव/उमंग है),",
+        "hindi_gloss": "आखां (कहती हूँ) प्यारे (हे प्रियतम) मैं (मेरी) वल्ल (ओर) आ (आओ), तेरे (तुम्हारा/तुझमें) मुक्ख (मुखड़े को) वेखन (देखने) दा (का) चाअ (तीव्र चाव/उमंग है),",
         "english_gloss": "aakhaan (I implore) pyaare (O Beloved) main (my) vall (toward) aa (come), tere (your) mukkh (face) vekhan (to behold) da (the) chaa (fervent joy),"
       },
       {
@@ -332,13 +324,12 @@
       {
         "original": "तेरी हो रहां ।५।",
         "hindi_gloss": "तेरी (सदा तेरी ही) हो (होकर) रहां (रहूँगी) ।५।",
-        "english_gloss": "teri (yours alone) ho (becoming) rahaan (I shall remain) .5."
+        "english_gloss": "teri (yours alone) ho (becoming) rahaan (I shall remain).5."
       }
     ],
     "poetic_hindi": [
       "माघी नहाने लोग चले, तीर्थ-स्नान की ठाने बात,",
       "विरह-मेघ बरसे नैनों से, आंसुओं में नहाऊं दिन-रात!",
-      "",
       "माघ मास भी बीता जाए, प्रेम-लगन की नूतन चाह,",
       "इश्क मुअज़्ज़िन अज़ान सुनावे, पिया-नमाज़ ही मेरी राह!",
       "क्या और दुआ मांगूँ!",
@@ -349,7 +340,6 @@
     "poetic_english": [
       "Crowds go to bathe on Maghi's feast at shrines across the land,",
       "Yet thunderclouds weep from my eyes; in grief's own bath I stand!",
-      "",
       "Magh departs on chilling breeze, love's longing ever new and high,",
       "Love's Muezzin sounds the sacred call across my inner sky!",
       "What other prayer remains?",
@@ -368,13 +358,13 @@
     "lines_annotated": [
       {
         "original": "फग्गन फुले खेत ज्युं बण तिन फूल सिंगार ।",
-        "hindi_gloss": "फग्गन (फाल्गुन में) फुले (फूल उठे हैं) खेत (खेत), ज्युं (जैसे) बण (वन) तिन (तृण/उपवन) फूल (फूलों का) सिंगार (श्रृंगार धारण किए हों) ।",
-        "english_gloss": "phaggan (in Phaggan) phule (bloomed) khet (fields), jyun (as though) ban (woods) tin (blades of grass) phool (blossoms') singaar (adornment wear) ."
+        "hindi_gloss": "फग्गन (फाल्गुन में) फुले (फूल उठे हैं) खेत (खेत/खलिहान), ज्युं (जैसे) बण (वन) तिन (तृण/उपवन) फूल (फूलों का) सिंगार (श्रृंगार धारण किए हों) ।",
+        "english_gloss": "phaggan (in Phaggan) phule (bloomed) khet (fields), jyun (as though) ban (woods) tin (blades of grass) phool (blossoms') singaar (adornment wear)."
       },
       {
         "original": "हर डाली फुल्ल पत्तियां गल फूलन दे हार ।",
         "hindi_gloss": "हर (प्रत्येक) डाली (डाल पर) फुल्ल (पुष्प व) पत्तियां (नवपल्लव हैं), गल (गले में) फूलन (फूलों) दे (के) हार (हार सजे हैं) ।",
-        "english_gloss": "har (every) daali (bough) phull (flowers and) pattiaan (leaves), gal (in neck) phoolan (of flowers) de (the) haar (garlands rest) ."
+        "english_gloss": "har (every) daali (bough) phull (flowers and) pattiaan (leaves), gal (in neck) phoolan (of flowers) de (the) haar (garlands rest)."
       },
       {
         "original": "होरी खेलन सईआं फग्गन, मेरे नैन झलारीं वग्गण,",
@@ -383,17 +373,17 @@
       },
       {
         "original": "औखे ज्युंद्यां दे दिन तग्गन, सीने बान प्रेम दे लग्गण,",
-        "hindi_gloss": "औखे (कठिनता से) ज्युंद्यां (जीते जी) दे (के) दिन (दिन) तग्गन (कटते हैं), सीने (हृदय में) बान (तीर) प्रेम (इश्क) दे (के) लग्गण (चुभते हैं),",
+        "hindi_gloss": "औखे (कठिनता से) ज्युंद्यां (जीते जी) दे (के) दिन (दिवस) तग्गन (कटते हैं), सीने (हृदय में) बान (तीर) प्रेम (इश्क) दे (के) लग्गण (चुभते हैं),",
         "english_gloss": "aukhe (with hardship) jyundyaan (of living) de (the) din (days) taggan (pass), seene (in bosom) baan (arrows) prem (of Love) de (the) laggan (strike deep),"
       },
       {
         "original": "होरी हो रही ।",
-        "hindi_gloss": "होरी (होली) हो (हो) रही (रही है) ।",
-        "english_gloss": "hori (Holi's frenzy) ho (is being) rahi (celebrated) ."
+        "hindi_gloss": "होरी (होली) हो (होना/अस्तित्व) रही (स्थित/रह गई) ।",
+        "english_gloss": "hori (Holi's frenzy) ho (is being) rahi (celebrated)."
       },
       {
         "original": "जो कुझ रोज़ अज़ल थीं होई, लिखी कलम ना मेटे कोई,",
-        "hindi_gloss": "जो (जो) कुझ (कुछ) रोज़ (दिवस) अज़ल (सृष्टि के प्रथम दिन/तकदीर) थीं (से) होई (तय हुआ), लिखी (विधाता की लिखी) कलम (लेख को) ना (नहीं) मेटे (मिटा सकता) कोई (कोई भी),",
+        "hindi_gloss": "जो (संबंधवाचक सर्वनाम) कुझ (कुछ) रोज़ (दिवस) अज़ल (सृष्टि के प्रथम दिन/तकदीर) थीं (से) होई (तय हुआ), लिखी (विधाता की लिखी) कलम (लेख को) ना (नहीं) मेटे (मिटा सकता) कोई (अनिश्चित व्यक्ति),",
         "english_gloss": "jo (whatever) kujh (something) roz (on Day of) azal (Eternity) theen (from) hoyi (transpired), likhi (written) kalam (the pen's decree) na (none) mete (can erase) koyi (anyone),"
       },
       {
@@ -403,14 +393,13 @@
       },
       {
         "original": "जिस नूं रो रही ।६।",
-        "hindi_gloss": "जिस (जिसके विरह में) नूं (को मैं) रो (रो) रही (रही हूँ) ।६।",
-        "english_gloss": "jis (for whom) noon (unto) ro (weeping) rahi (I remain) .6."
+        "hindi_gloss": "जिस (जिसके विरह में) नूं (को मैं) रो (रोकर) रही (रही हूँ) ।६।",
+        "english_gloss": "jis (for whom) noon (unto) ro (weeping) rahi (I remain).6."
       }
     ],
     "poetic_hindi": [
       "फाल्गुन में फूले सब खेत, डाल-डाल श्रृंगार सजा,",
       "गले में फूलों के हैं हार, प्रकृति का उत्सव है रज़ा!",
-      "",
       "सखियाँ खेलें रंग-गुलाल, मेरे नयनों से बहती धार,",
       "जीना हुआ कठिन अब मोरा, सीने बींधे तीर कटार!",
       "होली मची रे!",
@@ -421,7 +410,6 @@
     "poetic_english": [
       "In Phaggan bloom the joyful fields, woods wear their floral gown,",
       "On every bough soft petals rest, green branches bowing down.",
-      "",
       "Maidens dance in Holi's colors, while tears stream down my cheeks,",
       "Life's days drag heavy on my soul, Love's arrow pierced and speaks!",
       "While Holi plays around!",
@@ -440,17 +428,17 @@
     "lines_annotated": [
       {
         "original": "चेत चमन विच कोइलां नित्त कू कू करन पुकार ।",
-        "hindi_gloss": "चेत (चैत्र मास में) चमन (उपवन) विच (में) कोइलां (कोयलें) नित्त (नित्य) कू (कू-) कू (कू) करन (करती हैं) पुकार (पुकार/गान) ।",
-        "english_gloss": "chet (in Chet) chaman (in gardens) vich (within) koilaan (cuckoos) nitt (ceaselessly) koo (coo-) koo (coo) karan (make) pukaar (call) ."
+        "hindi_gloss": "चेत (चैत्र मास में) चमन (उपवन) विच (में) कोइलां (कोयलें) नित्त (नित्य) कू (पुकार/कू-ध्वनि) कू (पुकार/कू-ध्वनि) करन (करती हैं) पुकार (पुकार/गान) ।",
+        "english_gloss": "chet (in Chet) chaman (in gardens) vich (within) koilaan (cuckoos) nitt (ceaselessly) koo (coo-) koo (coo) karan (make) pukaar (call)."
       },
       {
         "original": "मैं सुन सुन झुर झुर मर रही कब घर आवे यार ।",
-        "hindi_gloss": "मैं (मैं) सुन (सुन) सुन (सुनकर) झुर (झुर) झुर (झुरकर/तड़पकर) मर (मर) रही (रही हूँ कि) कब (कब) घर (मेरे हृदय-गृह) आवे (आएगा) यार (प्रियतम) ।",
-        "english_gloss": "main (I) sun (hearing) sun (and hearing) jhur (wasting) jhur (in sorrow) mar (perishing) rahi (remain) kab (when) ghar (home) aave (shall come) yaar (my Beloved) ."
+        "hindi_gloss": "मैं (स्वयं/वक्ता) सुन (श्रवण कर) सुन (सुनकर) झुर (तड़पकर/घुलकर) झुर (झुरकर/तड़पकर) मर (मृत्यु/नाश) रही (रही हूँ कि) कब (किस समय) घर (मेरे हृदय-गृह) आवे (आएगा) यार (प्रियतम) ।",
+        "english_gloss": "main (I) sun (hearing) sun (and hearing) jhur (wasting) jhur (in sorrow) mar (perishing) rahi (remain) kab (when) ghar (home) aave (shall come) yaar (my Beloved)."
       },
       {
         "original": "हुन की करां जो आया चेत, बण तिन फूल रहे सभ खेत,",
-        "hindi_gloss": "हुन (अब) की (क्या) करां (करूँ) जो (जो) आया (आ गया) चेत (चैत्र), बण (वन) तिन (तृण) फूल (फूल) रहे (रहे हैं) सभ (समस्त) खेत (खलिहान),",
+        "hindi_gloss": "हुन (अब) की (क्या) करां (करूँ) जो (संबंधवाचक सर्वनाम) आया (आ गया) चेत (चैत्र), बण (वन) तिन (तृण) फूल (पुष्प) रहे (स्थित रहे) सभ (समस्त) खेत (खलिहान),",
         "english_gloss": "hun (now) ki (what) karaan (shall I do) jo (since) aaya (has arrived) chet (Chet), ban (woods) tin (meadows) phool (flowering) rahe (are) sabh (all) khet (fields),"
       },
       {
@@ -460,8 +448,8 @@
       },
       {
         "original": "हुन मैं हारियां ।",
-        "hindi_gloss": "हुन (अब) मैं (मैं) हारियां (हार गई हूँ) ।",
-        "english_gloss": "hun (now) main (I) haariyaan (have surrendered/lost) ."
+        "hindi_gloss": "हुन (अब) मैं (स्वयं/वक्ता) हारियां (हार गई हूँ) ।",
+        "english_gloss": "hun (now) main (I) haariyaan (have surrendered/lost)."
       },
       {
         "original": "हुन मैं हार्या आपना आप, तुसाडा इशक असाडा खाप,",
@@ -470,19 +458,18 @@
       },
       {
         "original": "तेरे नेहुं दा शुक्या ताप, बुल्ल्हा शौह की लायआ पाप,",
-        "hindi_gloss": "तेरे (तेरे) नेहुं (प्रेम) दा (का) शुक्या (दहक उठा है) ताप (ज्वर/ताप), बुल्ल्हा (हे बुल्ले शाह) शौह (प्रभु) की (क्या) लायआ (लगा दिया है) पाप (दोष),",
+        "hindi_gloss": "तेरे (तुम्हारा/तुझमें) नेहुं (प्रेम) दा (का) शुक्या (दहक उठा है) ताप (ज्वर/ताप), बुल्ल्हा (हे बुल्ले शाह) शौह (प्रभु) की (क्या) लायआ (लगा दिया है) पाप (दोष),",
         "english_gloss": "tere (Your) nehun (of passion) da (the) shukya (roaring) taap (fever), bullha (O Bulleh) shahu (Master Lord) ki (what) laaya (have I incurred) paap (sin),"
       },
       {
         "original": "कारे हारियां ।७।",
         "hindi_gloss": "कारे (सारे कर्म-प्रयत्न में) हारियां (हार गई हूँ) ।७।",
-        "english_gloss": "kaare (in all my striving) haariyaan (I am vanquished) .7."
+        "english_gloss": "kaare (in all my striving) haariyaan (I am vanquished).7."
       }
     ],
     "poetic_hindi": [
       "चेत-चमन में कोयल बोले, कू-कू करे पुकार री,",
       "सुन-सुन कर मैं झुर-झुर हारी, कब घर आवे यार री!",
-      "",
       "क्या करूँ अब आया चैत, महके उपवन महके खेत,",
       "अपना भेद न देता साजन, उसकी जीत मेरी है हार!",
       "मैं तो हार गई!",
@@ -493,7 +480,6 @@
     "poetic_english": [
       "In Chet's green bowers cuckoos sing, calling their tender note,",
       "Listening, I waste in agony: when comes the Friend remote?",
-      "",
       "What shall I do as Chet arrives, when fields and woodlands shine?",
       "He keeps His sacred mystery veiled; the victory is Thine, the loss is mine,",
       "Now I am undone!",
@@ -512,13 +498,13 @@
     "lines_annotated": [
       {
         "original": "बसाखी दा दिन कठन है जो संग मीत ना हो ।",
-        "hindi_gloss": "बसाखी (वैशाखी) दा (का) दिन (दिन) कठन (कठिन/दुखदायी) है (है) जो (यदि) संग (साथ) मीत (प्रियतम) ना (नहीं) हो (हो) ।",
-        "english_gloss": "basaakhi (of Vaisakhi) da (the) din (day) kathan (is painful) hai (is) jo (if) sang (with me) meet (Beloved) na (not) ho (be) ."
+        "hindi_gloss": "बसाखी (वैशाखी) दा (का) दिन (दिवस) कठन (कठिन/दुखदायी) है (वर्तमान स्थिति) जो (यदि) संग (साथ) मीत (प्रियतम) ना (नहीं) हो (होना/अस्तित्व) ।",
+        "english_gloss": "basaakhi (of Vaisakhi) da (the) din (day) kathan (is painful) hai (is) jo (if) sang (with me) meet (Beloved) na (not) ho (be)."
       },
       {
         "original": "मैं किस को आगे जा कहूं इक मंडी भा दो ।",
-        "hindi_gloss": "मैं (मैं) किस (किसके) को (को) आगे (सामने) जा (जाकर) कहूं (कहूँ कि) इक (एक ही) मंडी (बाज़ार में) भा (भाव/मूल्य) दो (दो अलग-अलग क्यों हैं) ।",
-        "english_gloss": "main (I) kis (whom) ko (unto) aage (before) ja (going) kahoon (shall say that) ik (in one) mandi (marketplace) bha (prices) do (are two) ."
+        "hindi_gloss": "मैं (स्वयं/वक्ता) किस (किसके) को (कर्म-चिह्न/ओर) आगे (सामने) जा (जाकर) कहूं (कहूँ कि) इक (एक ही) मंडी (बाज़ार में) भा (भाव/मूल्य) दो (दो अलग-अलग क्यों हैं) ।",
+        "english_gloss": "main (I) kis (whom) ko (unto) aage (before) ja (going) kahoon (shall say that) ik (in one) mandi (marketplace) bha (prices) do (are two)."
       },
       {
         "original": "तां मन भावें सुक्ख बसाख, गुच्छियां पईआं पक्की दाख,",
@@ -527,17 +513,17 @@
       },
       {
         "original": "लाखी घर लै आया लाख, तां मैं बात ना सक्कां आख,",
-        "hindi_gloss": "लाखी (संसार का व्यापारी) घर (घर में) लै (ले) आया (आया) लाख (लाखों का धन), तां (पर) मैं (मैं) बात (अपने विरह की व्यथा) ना (नहीं) सक्कां (सकती) आख (कह),",
+        "hindi_gloss": "लाखी (संसार का व्यापारी) घर (घर में) लै (ले) आया (प्रकट हुआ/पहुँचा) लाख (लाखों का धन), तां (पर) मैं (स्वयं/वक्ता) बात (अपने विरह की व्यथा) ना (नहीं) सक्कां (सकती) आख (कह),",
         "english_gloss": "laakhi (wealthy trader) ghar (home) lai (bringing) aaya (brought) laakh (millions of gold), taan (yet) main (I) baat (my tale of woe) na (cannot) sakkaan (be able) aakh (to utter),"
       },
       {
         "original": "कौतां वालियां ।",
         "hindi_gloss": "कौतां (सुहाग/पति) वालियां (वाली स्त्रियाँ अपने घर में मग्न हैं) ।",
-        "english_gloss": "kautaan (husband/spouse) vaaliyaan (those with beloved revel in pride) ."
+        "english_gloss": "kautaan (husband/spouse) vaaliyaan (those with beloved revel in pride)."
       },
       {
         "original": "कौतां वालियां डाढा ज़ोर, हुन मैं झुर झुर होईआं होर,",
-        "hindi_gloss": "कौतां (पतियों) वालियां (वाली स्त्रियों का) डाढा (बड़ा प्रबल) ज़ोर (गर्व/दबदबा है), हुन (अब) मैं (मैं) झुर (झुर) झुर (झुरकर) होईआं (हो गई हूँ) होर (कृशकाय/अधमरी),",
+        "hindi_gloss": "कौतां (पतियों) वालियां (वाली स्त्रियों का) डाढा (बड़ा प्रबल) ज़ोर (गर्व/दबदबा है), हुन (अब) मैं (स्वयं/वक्ता) झुर (तड़पकर/घुलकर) झुर (झुरकर) होईआं (हो गई हूँ) होर (कृशकाय/अधमरी),",
         "english_gloss": "kautaan (of spouses) vaaliyaan (those who possess) daadha (great) zor (pride and sway), hun (now) main (I) jhur (sorrowing) jhur (sorrowing) hoiyaan (have become) hor (frail and altered),"
       },
       {
@@ -548,13 +534,12 @@
       {
         "original": "जिन घत्त गालियां ।८।",
         "hindi_gloss": "जिन (जिसने मुझे) घत्त (डालकर विरह में) गालियां (पिघला/गला दिया है) ।८।",
-        "english_gloss": "jin (who) ghatt (plunging) gaaliyaan (has melted me away) .8."
+        "english_gloss": "jin (who) ghatt (plunging) gaaliyaan (has melted me away).8."
       }
     ],
     "poetic_hindi": [
       "वैशाखी का दिन भारी लागे, जो संग मीत न होय,",
       "एक ही मंडी में दो भाव, जाकर कहूँ किससे रोय?",
-      "",
       "पकी दाख गुच्छों में झूले, वैशाख का आनंद महान,",
       "लाखों लेकर लौटे व्यापारी, सुहागिनों की शान!",
       "पिया-संग वाली!",
@@ -565,7 +550,6 @@
     "poetic_english": [
       "Vaisakhi's fair is cruel torment when the Beloved is not near,",
       "In one bazaar two different prices—to whom can I weep my tear?",
-      "",
       "Ripe grape clusters hang in gardens, spring's sweet vintage flows,",
       "Traders bring home gold and treasure, while the wedded bride glows,",
       "With her sweet mate!",
@@ -584,13 +568,13 @@
     "lines_annotated": [
       {
         "original": "जेठ जेही जोहे अगन है जब के बिछड़े मीत ।",
-        "hindi_gloss": "जेठ (ज्येष्ठ माह) जेही (जैसी) जोहे (देखने में आती है) अगन (लू/अग्नि) है (है), जब (जब) के (से) बिछड़े (बिछुड़ गए हैं) मीत (प्रियतम) ।",
-        "english_gloss": "jeth (of Jeth) jehi (such) johe (is witnessed) agan (blazing fire) hai (is), jab (ever since) ke (that) bichhde (parted) meet (my Beloved) ."
+        "hindi_gloss": "जेठ (ज्येष्ठ माह) जेही (जैसी) जोहे (देखने में आती है) अगन (लू/अग्नि) है (वर्तमान स्थिति), जब (जिस समय) के (से) बिछड़े (बिछुड़ गए हैं) मीत (प्रियतम) ।",
+        "english_gloss": "jeth (of Jeth) jehi (such) johe (is witnessed) agan (blazing fire) hai (is), jab (ever since) ke (that) bichhde (parted) meet (my Beloved)."
       },
       {
         "original": "सुन सुन घुन घुन झुर मरूं जो तुमरी येह परीत ।",
-        "hindi_gloss": "सुन (सुन) सुन (सुनकर) घुन (भीतर ही) घुन (भीतर घुन समान घुलकर) झुर (झुर-झुरकर) मरूं (मर रही हूँ), जो (कैसी) तुमरी (आपकी) येह (यह) परीत (प्रीत/अनोखा प्रेम है) ।",
-        "english_gloss": "sun (hearing) sun (hearing) ghun (inwardly) ghun (gnawed like moth) jhur (sorrowing) maroon (I perish), jo (what) tumri (your) yeh (this) pareet (strange love) ."
+        "hindi_gloss": "सुन (श्रवण कर) सुन (सुनकर) घुन (भीतर ही) घुन (भीतर घुन समान घुलकर) झुर (झुर-झुरकर) मरूं (मर रही हूँ), जो (कैसी) तुमरी (आपकी) येह (यह) परीत (प्रीत/अनोखा प्रेम है) ।",
+        "english_gloss": "sun (hearing) sun (hearing) ghun (inwardly) ghun (gnawed like moth) jhur (sorrowing) maroon (I perish), jo (what) tumri (your) yeh (this) pareet (strange love)."
       },
       {
         "original": "लूआं धुप्पां पौंदियां जेठ, मजलिस बहन्दी बागां हेठ,",
@@ -599,13 +583,13 @@
       },
       {
         "original": "तत्ती ठंडी वग्गे पेठ, दफ़तर कढ्ढ पुराने सेठ,",
-        "hindi_gloss": "तत्ती (तप्त वायु) ठंडी (शीतल वायु) वग्गे (चलती है) पेठ (उदर/अंतर में), दफ़तर (कर्मों के खाते) कढ्ढ (निकालते हैं) पुराने (पुराने) सेठ (यमधर्म/कर्मफलदाता),",
+        "hindi_gloss": "तत्ती (तप्त वायु) ठंडी (शीतल वायु) वग्गे (चलती है) पेठ (उदर/अंतर में), दफ़तर (कर्मों के खाते) कढ्ढ (निकालते हैं) पुराने (प्राचीन) सेठ (यमधर्म/कर्मफलदाता),",
         "english_gloss": "tatti (scalding) thandi (chilling) vagge (blows) peth (in belly/inner core), daftar (ledgers of karma) kaddh (pull out) puraane (ancient) seth (judgment accountants),"
       },
       {
         "original": "मुहरा खाणियां ।",
         "hindi_gloss": "मुहरा (विष/हलाहल) खाणियां (खाने वाली हूँ) ।",
-        "english_gloss": "muhra (deadly poison) khaaniyaan (doomed to swallow) ."
+        "english_gloss": "muhra (deadly poison) khaaniyaan (doomed to swallow)."
       },
       {
         "original": "अज्ज कल्ल्ह सद्द होयी अलबत्ता, हुन मैं आह कलेजा तत्ता,",
@@ -614,19 +598,18 @@
       },
       {
         "original": "ना घर कौंत ना दाना भत्ता, बुल्ल्हा शौह होरां संग रत्ता,",
-        "hindi_gloss": "ना (न तो) घर (घर में) कौंत (प्रियतम हैं) ना (न) दाना (अन्न) भत्ता (भोजन/राशन), बुल्ल्हा (हे बुल्ले शाह) शौह (प्रभु के) होरां (चरणों के) संग (संग) रत्ता (रंग गई हूँ),",
+        "hindi_gloss": "ना (न तो) घर (घर में) कौंत (प्रियतम हैं) ना (न) दाना (अन्न) भत्ता (भोजन/राशन), बुल्ल्हा (हे बुल्ले शाह) शौह (प्रभु के) होरां (चरणों के) संग (साथ) रत्ता (रंग गई हूँ),",
         "english_gloss": "na (neither) ghar (at home is) kaunt (spouse) na (nor) daana (grain) bhatta (sustenance), bullha (O Bulleh) shahu (the Master) horaan (their) sang (with) ratta (dyed red),"
       },
       {
         "original": "सीने कानियां ।੯।",
         "hindi_gloss": "सीने (सीने में) कानियां (इश्क के तीर लगे हैं) ।੯।",
-        "english_gloss": "seene (in the breast) kaaniyaan (arrows pierced) .9."
+        "english_gloss": "seene (in the breast) kaaniyaan (arrows pierced).9."
       }
     ],
     "poetic_hindi": [
       "जेठ में भड़की विरह की ज्वाला, जब से बिछुड़े यार,",
       "घुन की तरह मैं घुलती जाऊं, कैसी तेरी प्यार?",
-      "",
       "लू और धूप झुलसाए जेठ में, लोग बैठे बागीचों की छाँव,",
       "अंतस में चले तप्त बयार, यमराज निकाले कर्म-लेखा ठाँव!",
       "जहर पिया!",
@@ -637,7 +620,6 @@
     "poetic_english": [
       "Such blazing furnace Jeth displays since my Friend took flight,",
       "Like rot within a hidden beam, I waste away from sight.",
-      "",
       "Fierce heatwaves blow and sunbeams scorch; men rest in shady grove,",
       "While fiery winds scour through my core, and ledgers open above,",
       "Poison to taste!",
@@ -656,13 +638,13 @@
     "lines_annotated": [
       {
         "original": "हाड़ सोहे मोहे झट पटे जो लग्गी प्रेम की आग ।",
-        "hindi_gloss": "हाड़ (आषाढ़ मास में) सोहे (शोभित होती है/दहकती है) मोहे (मुझको) झट (क्षण भर में) पटे (उखाड़ फेंकने वाली) जो (जो) लग्गी (लगी है) प्रेम (इश्क) की (की) आग (अग्नि) ।",
-        "english_gloss": "haad (in Harh) sohe (burns fiercely) mohe (unto me) jhat (instantly) pate (uprooting) jo (which) laggi (struck) prem (of Love) ki (the) aag (fire) ."
+        "hindi_gloss": "हाड़ (आषाढ़ मास में) सोहे (शोभित होती है/दहकती है) मोहे (मुझको) झट (क्षण भर में) पटे (उखाड़ फेंकने वाली) जो (संबंधवाचक सर्वनाम) लग्गी (लगी है) प्रेम (इश्क) की (संबंधसूचक/किया) आग (अग्नि) ।",
+        "english_gloss": "haad (in Harh) sohe (burns fiercely) mohe (unto me) jhat (instantly) pate (uprooting) jo (which) laggi (struck) prem (of Love) ki (the) aag (fire)."
       },
       {
         "original": "जिस लागे तिस जल बुझे जो भौर जलावे भाग ।",
         "hindi_gloss": "जिस (जिसको) लागे (लगती है) तिस (वही) जल (जलकर) बुझे (शांत/विलीन होता है) जो (जैसे) भौर (भ्रमर/पतंगा) जलावे (जला देता है अपने) भाग (भाग्य को) ।",
-        "english_gloss": "jis (whom) laage (it touches) tis (he alone) jal (burning) bujhe (extinguishes/merges) jo (as) bhaur (the moth) jalaave (burns) bhaag (its destiny in flame) ."
+        "english_gloss": "jis (whom) laage (it touches) tis (he alone) jal (burning) bujhe (extinguishes/merges) jo (as) bhaur (the moth) jalaave (burns) bhaag (its destiny in flame)."
       },
       {
         "original": "हुन की करां जो आया हाड़्ह, तन विच इशक तपायआ भाड़,",
@@ -671,17 +653,17 @@
       },
       {
         "original": "तेरे इशक ने दित्ता साड़, रोवन अक्खियां करन पुकार,",
-        "hindi_gloss": "तेरे (तेरे) इशक (इश्क) ने (ने) दित्ता (दिया है) साड़ (जला), रोवन (रोती हैं) अक्खियां (आँखें और) करन (करती हैं) पुकार (क्रंदन),",
+        "hindi_gloss": "तेरे (तुम्हारा/तुझमें) इशक (इश्क) ने (कर्ता-चिह्न) दित्ता (दिया है) साड़ (जला), रोवन (रोती हैं) अक्खियां (आँखें और) करन (करती हैं) पुकार (क्रंदन),",
         "english_gloss": "tere (Your) ishq (Love) ne (has) ditta (given) saad (burn), rovan (weep) akkhiyaan (eyes) karan (making) pukaar (lament),"
       },
       {
         "original": "तेरे हावड़े ।",
         "hindi_gloss": "तेरे (तेरे विरह के) हावड़े (हाहाकार में) ।",
-        "english_gloss": "tere (in Your) haavde (desperate gasps) ."
+        "english_gloss": "tere (in Your) haavde (desperate gasps)."
       },
       {
         "original": "हाड़े घत्तां शामी अग्गे, कासद लै के पातर वग्गे,",
-        "hindi_gloss": "हाड़े (विनतियाँ/गुहार) घत्तां (डालती हूँ) शामी (श्याम/प्रभु के) अग्गे (आगे), कासद (दूत/संदेशवाहक) लै (लेकर) के (के) पातर (प्रेम-पत्र) वग्गे (दौड़ता है),",
+        "hindi_gloss": "हाड़े (विनतियाँ/गुहार) घत्तां (डालती हूँ) शामी (श्याम/प्रभु के) अग्गे (आगे), कासद (दूत/संदेशवाहक) लै (लेकर) के (संबंधसूचक अव्यय) पातर (प्रेम-पत्र) वग्गे (दौड़ता है),",
         "english_gloss": "haade (pleas/prayers) ghattaan (I pour) shaami (before the Lord) agge (forth), kaasad (messenger) lai (taking) ke (and) paatar (the scroll) vagge (runs swiftly),"
       },
       {
@@ -692,13 +674,12 @@
       {
         "original": "शामी बाहवड़े ।१०।",
         "hindi_gloss": "शामी (हे मेरे श्याम) बाहवड़े (बाँहें पकड़कर उबार लो) ।१०।",
-        "english_gloss": "shaami (O my Beloved) baahvade (grasp my hand and redeem) .10."
+        "english_gloss": "shaami (O my Beloved) baahvade (grasp my hand and redeem).10."
       }
     ],
     "poetic_hindi": [
       "आषाढ़ में दहके विरह की आग, पल में उजाड़े चैन,",
       "जैसे पतंगा जले शमा पर, वैसे तरसें नैन!",
-      "",
       "क्या करूँ अब आ गया आषाढ़, तन की भट्ठी इश्क जलाए,",
       "तेरे विरह ने झुलसा डाला, रो-रो आँखें शोर मचाये!",
       "तेरी पुकार!",
@@ -709,7 +690,6 @@
     "poetic_english": [
       "In Harh the fire of longing flares, shattering peace in flight,",
       "As moths consume their fated wings upon the candle's light.",
-      "",
       "What shall I do as Harh arrives? Love's furnace scorches deep,",
       "Your passion burned my every fiber; in desperate cries I weep,",
       "Pleading for grace!",
@@ -729,12 +709,12 @@
       {
         "original": "सावन सोहे मेघला घट सोहे करतार ।",
         "hindi_gloss": "सावन (श्रावण मास में) सोहे (शोभित होते हैं) मेघला (वर्षा के बादल), घट (प्रत्येक अंतर्मन में) सोहे (विराजते हैं) करतार (सच्चे करतार/परमेश्वर) ।",
-        "english_gloss": "saawan (in Sawan) sohe (are adorned) meghla (clouds of rain), ghat (in every heart) sohe (resides) kartaar (the Divine Creator) ."
+        "english_gloss": "saawan (in Sawan) sohe (are adorned) meghla (clouds of rain), ghat (in every heart) sohe (resides) kartaar (the Divine Creator)."
       },
       {
         "original": "ठौर ठौर इनायत बसे पपीहा करे पुकार ।",
         "hindi_gloss": "ठौर (स्थान-) ठौर (स्थान पर) इनायत (गुरु शाह इनायत की कृपा) बसे (बस रही है), पपीहा (पपीहा पक्षी) करे (करता है) पुकार (स्वाति बूंद की पुकार) ।",
-        "english_gloss": "thaur (in every place) thaur (and spot) inaayat (grace of Shah Inayat) base (abides), papeeha (the rainbird) kare (makes) pukaar (its thirsty plea) ."
+        "english_gloss": "thaur (in every place) thaur (and spot) inaayat (grace of Shah Inayat) base (abides), papeeha (the rainbird) kare (makes) pukaar (its thirsty plea)."
       },
       {
         "original": "सोहन मलेहारा सारे सावन, दूती दुक्ख लग्गे उट्ठ जावण,",
@@ -749,11 +729,11 @@
       {
         "original": "आसां पुन्नियां ।",
         "hindi_gloss": "आसां (मेरी सारी आशाएं) पुन्नियां (पूर्ण हो गई हैं) ।",
-        "english_gloss": "aasaan (all longings) punniyaan (have been fulfilled) ."
+        "english_gloss": "aasaan (all longings) punniyaan (have been fulfilled)."
       },
       {
         "original": "मेरियां आसां रब्ब पुचाईआं, मैं तां उन संग अक्खियां लाईआं,",
-        "hindi_gloss": "मेरियां (मेरी) आसां (मनोकामनाएं) रब्ब (परमात्मा ने) पुचाईआं (पूर्ण कर दी हैं), मैं (मैंने) तां (तो) उन (उन प्रभु के) संग (संग) अक्खियां (नैन) लाईआं (जोड़ लिए हैं),",
+        "hindi_gloss": "मेरियां (मेरी) आसां (मनोकामनाएं) रब्ब (परमात्मा ने) पुचाईआं (पूर्ण कर दी हैं), मैं (मैंने) तां (तो) उन (उन प्रभु के) संग (साथ) अक्खियां (नैन) लाईआं (जोड़ लिए हैं),",
         "english_gloss": "meriyaan (my) aasaan (prayers) rabb (God) puchaiyaan (has brought to pass), main (I) taan (indeed) un (with Him) sang (with) akkhiyaan (my eyes) laaiyaan (have bound),"
       },
       {
@@ -764,13 +744,12 @@
       {
         "original": "आसां पुन्नियां ।११।",
         "hindi_gloss": "आसां (मेरी आशाएं) पुन्नियां (पूर्ण हो गईं) ।११।",
-        "english_gloss": "aasaan (all hopes) punniyaan (are fulfilled) .11."
+        "english_gloss": "aasaan (all hopes) punniyaan (are fulfilled).11."
       }
     ],
     "poetic_hindi": [
       "सावन में शोभित मेघ-घटा, घट-घट में करतार बसे,",
       "ठौर-ठौर इनायत बरसे, पपीहा पी-पी पुकार करे!",
-      "",
       "सारे सावन मल्हार सुहावे, दुख-द्वेष सब दूर भगावे,",
       "बालक खेलें, सखियाँ गावें, मेरे घर रंग-रंगीला आवे!",
       "आशा पूरी हुई!",
@@ -781,7 +760,6 @@
     "poetic_english": [
       "In Sawan, rainclouds grace the sky; God dwells in every soul,",
       "Inayat's grace pours everywhere, the rainbird cries made whole!",
-      "",
       "Sweet raga Malhar echoes around, driving distress away,",
       "Children frolic, maidens sing, the Radiant Lord enters today!",
       "My hopes are crowned!",
@@ -800,13 +778,13 @@
     "lines_annotated": [
       {
         "original": "भादों भावे तब सखी जो पल पल होवे मिलाप ।",
-        "hindi_gloss": "भादों (भाद्रपद का महीना) भावे (तभी सुहावना लगता है) तब (तब हे) सखी (सखी), जो (जब) पल (प्रतिपल) पल (क्षण-क्षण) होवे (होता रहे) मिलाप (प्रियतम से दिव्य मिलन) ।",
-        "english_gloss": "bhaadon (Bhadon) bhaave (pleases) tab (then, O) sakhi (sister), jo (when) pal (moment to) pal (moment) hove (occurs) milaap (Divine Union) ."
+        "hindi_gloss": "भादों (भाद्रपद का महीना) भावे (तभी सुहावना लगता है) तब (तब हे) सखी (सहेली/स्वसृ), जो (जब) पल (प्रतिपल) पल (क्षण-क्षण) होवे (होता रहे) मिलाप (प्रियतम से दिव्य मिलन) ।",
+        "english_gloss": "bhaadon (Bhadon) bhaave (pleases) tab (then, O) sakhi (sister), jo (when) pal (moment to) pal (moment) hove (occurs) milaap (Divine Union)."
       },
       {
         "original": "जो घट देखूं खोल्ह के घट घट दे विच आप आ",
-        "hindi_gloss": "जो (जिस भी) घट (हृदय/घट को) देखूं (देखती हूँ) खोल्ह (खोलकर) के (करके), घट (घट-) घट (घट) दे (के) विच (अंदर) आप (वह परमात्मा स्वयं ही) आ (विद्यमान है) ।",
-        "english_gloss": "jo (whatever) ghat (heart/vessel) dekhoon (I gaze into) kholh (opening) ke (and), ghat (heart to) ghat (heart) de (of) vich (within) aap (He Himself) aa (is manifest) ."
+        "hindi_gloss": "जो (जिस भी) घट (हृदय/घट को) देखूं (देखती हूँ) खोल्ह (खोलकर) के (करके), घट (हृदय/पात्र) घट (हृदय/पात्र) दे (के) विच (अंदर) आप (वह परमात्मा स्वयं ही) आ (विद्यमान है) ।",
+        "english_gloss": "jo (whatever) ghat (heart/vessel) dekhoon (I gaze into) kholh (opening) ke (and), ghat (heart to) ghat (heart) de (of) vich (within) aap (He Himself) aa (is manifest)."
       },
       {
         "original": "हुन भादों भाग जगाआ, साहब कुदरत सेती आया,",
@@ -821,7 +799,7 @@
       {
         "original": "तां मैं लक्ख्या ।",
         "hindi_gloss": "तां (तब) मैं (मैंने इस सत्य को) लक्ख्या (पहचाना/जाना) ।",
-        "english_gloss": "taan (then) main (I) lakkhiya (beheld and realized) ."
+        "english_gloss": "taan (then) main (I) lakkhiya (beheld and realized)."
       },
       {
         "original": "आखर उमरे होयी तसल्ला, पल पल मंगन नैन तजल्ला,",
@@ -830,19 +808,18 @@
       },
       {
         "original": "जो कुझ होसी करसी अल्ल्हा, बुल्ल्हा शौह बिन कुझ ना भल्ला,",
-        "hindi_gloss": "जो (जो) कुझ (कुछ भी) होसी (होगा) करसी (करेगा) अल्ल्हा (अल्लाह/परमेश्वर), बुल्ल्हा (हे बुल्ले शाह) शौह (प्रभु) बिन (बिना) कुझ (कुछ भी) ना (नहीं) भल्ला (भला/शुभ है),",
+        "hindi_gloss": "जो (संबंधवाचक सर्वनाम) कुझ (कुछ भी) होसी (होगा) करसी (करेगा) अल्ल्हा (अल्लाह/परमेश्वर), बुल्ल्हा (हे बुल्ले शाह) शौह (प्रभु) बिन (बिना) कुझ (कुछ भी) ना (नहीं) भल्ला (भला/शुभ है),",
         "english_gloss": "jo (whatever) kujh (thing) hosi (shall be) karsi (Allah shall decree) allha (God), bullha (O Bulleh) shahu (Lord) bin (without) kujh (nothing) na (not) bhalla (is good),"
       },
       {
         "original": "प्रेम रस चक्ख्या ।१२।",
         "hindi_gloss": "प्रेम (दिव्य प्रेम का) रस (अमृत-रस) चक्ख्या (मैंने चख लिया है) ।१२।",
-        "english_gloss": "prem (of Divine Love) ras (the nectar) chakkhya (I have tasted) .12."
+        "english_gloss": "prem (of Divine Love) ras (the nectar) chakkhya (I have tasted).12."
       }
     ],
     "poetic_hindi": [
       "भादों तभी सुहाए सखी, जब पल-पल होवे मिलन,",
       "खोल के देखूँ घट-घट को, हर घट में विराजे साजन!",
-      "",
       "भादों में जागा भाग्य मेरा, कुदरत संग मालिक आया,",
       "हर प्राणी में वो ही समाया, शाह इनायत ने भेद लखाया!",
       "तब मैंने पहचाना!",
@@ -853,7 +830,6 @@
     "poetic_english": [
       "Bhadon is sweet, O sister dear, when every moment brings embrace,",
       "When looking deep in every heart, I see the Lord's own smiling face!",
-      "",
       "In Bhadon, blessed fortune woke; with cosmic majesty He came,",
       "Dwelling within each living form—Shah Inayat revealed His Name,",
       "And opened my eyes!",

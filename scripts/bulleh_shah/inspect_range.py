@@ -1,10 +1,14 @@
 import json
 import os
 
-with open("data/raw_kafian.json", "r", encoding="utf-8") as f:
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
+
+with open(os.path.join(DATA_DIR, "raw_kafian.json"), "r", encoding="utf-8") as f:
     raw = json.load(f)
 
-with open("data/temp_inspect.txt", "w", encoding="utf-8") as out:
+output_path = os.path.join(DATA_DIR, "temp_inspect.txt")
+with open(output_path, "w", encoding="utf-8") as out:
     for k in raw:
         if 26 <= k["id"] <= 30:
             out.write(f"=== KAFI {k['id']}: {k['title']} ===\n")
@@ -16,6 +20,6 @@ with open("data/temp_inspect.txt", "w", encoding="utf-8") as out:
 
 
 
-print("Wrote to data/temp_inspect.txt")
+print(f"Wrote to {output_path}")
 
 

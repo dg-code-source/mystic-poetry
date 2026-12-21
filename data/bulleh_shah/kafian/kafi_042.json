@@ -8,33 +8,33 @@
       "lines": [
         {
           "original": "किते मुल्लां हो बुलेंदे हो, किते सुन्नत फ़रज़ दसेंदे हो,",
-          "hindi_gloss": "किते (कहीं) मुल्लां (मुल्ला/मौलवी) हो (होकर) बुलेंदे हो (अज़ान पुकारते हो), किते (कहीं) सुन्नत (सुन्नत) फ़रज़ (और फ़र्ज़ के नियम) दसेंदे हो (सिखाते हो),",
+          "hindi_gloss": "किते (कहीं) मुल्लां (मुल्ला/मौलवी) हो (होकर) बुलेंदे हो (अज़ान पुकारते हो), किते (कहीं) सुन्नत (सुन्नत/परंपरा) फ़रज़ (और फ़र्ज़ के नियम) दसेंदे हो (सिखाते हो),",
           "english_gloss": "kite (somewhere) mullaan (mullah) ho (becoming) bulende ho (call to prayer), kite (somewhere) sunnat (Sunnah) faraz (obligatory duties) dasende ho (teach),"
         },
         {
           "original": "किते राम दुहाई देंदे हो, किते मत्थे तिलक लगाईदा ।",
-          "hindi_gloss": "किते (कहीं) राम (राम नाम की) दुहाई (दुहाई) देंदे हो (देते हो), किते (और कहीं) मत्थे (माथे पर) तिलक (तिलक) लगाईदा (लगाए घूमते हो) ।",
-          "english_gloss": "kite (somewhere) raam (Lord Rama's) duhaaee (invocation) dende ho (give), kite (somewhere) matthe (on forehead) tilak (sacred mark) lagaaeeda (wear) ."
+          "hindi_gloss": "किते (कहीं) राम (राम नाम की) दुहाई (आर्त पुकार) देंदे हो (देते हो), किते (और कहीं) मत्थे (माथे पर) तिलक (माथे का पवित्र चिह्न) लगाईदा (लगाए घूमते हो) ।",
+          "english_gloss": "kite (somewhere) raam (Lord Rama's) duhaaee (invocation) dende ho (give), kite (somewhere) matthe (on forehead) tilak (sacred mark) lagaaeeda (wear)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब भला) किस थीं (किससे) आप (अपने-आप को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thine own Self) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thine own Self) chhupaa-eeda (art hiding)."
         },
         {
           "original": "मैं मेरी है कि तेरी है, इह अंत भसम दी ढेरी है,",
-          "hindi_gloss": "मैं मेरी (यह 'मैं और मेरा') है कि (अथवा) तेरी (तेरी है), इह (यह शरीर) अंत (अंत में) भसम (राख) दी (की) ढेरी (ढेरी मात्र) है,",
+          "hindi_gloss": "मैं मेरी (यह 'मैं और मेरा') है कि (अथवा) तेरी (तुम्हारी), इह (यह शरीर) अंत (अंत में) भसम (राख) दी (की) ढेरी (ढेरी मात्र) है,",
           "english_gloss": "main meree (this 'I and mine') hai ki (or is it) teree (thine), eh (this body) ant (in the end) bhasam (ashes) dee (of) dheree (heap) hai (is),"
         },
         {
           "original": "इह ढेरी पिया ने घेरी है, ढेरी नूं नाच नचाईदा ।",
-          "hindi_gloss": "इह (इस माटी की) ढेरी (ढेरी को) पिया ने (प्रियतम ने चारों ओर से) घेरी है (घेर रखा है), ढेरी नूं (और इस माटी की देह को कठपुतली की नाईं) नाच (नाच) नचाईदा (नचाया जा रहा है) ।",
-          "english_gloss": "eh (this) dheree (heap of clay) piya ne (Beloved) gheree hai (has encompassed), dheree noon (unto this clay heap) naach (dance) nachaa-eeda (makes dance) ."
+          "hindi_gloss": "इह (इस माटी की) ढेरी (ढेरी को) पिया ने (प्रियतम ने चारों ओर से) घेरी है (घेर रखा है), ढेरी नूं (और इस माटी की देह को कठपुतली की नाईं) नाच (प्रेम-नृत्य) नचाईदा (नचाया जा रहा है) ।",
+          "english_gloss": "eh (this) dheree (heap of clay) piya ne (Beloved) gheree hai (has encompassed), dheree noon (unto this clay heap) naach (dance) nachaa-eeda (makes dance)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाओगे) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "किते बेसिर चौड़ां पाओगे, किते जोड़ इनसान हंढाओगे,",
@@ -43,28 +43,28 @@
         },
         {
           "original": "किते आदम हवा बण आओगे, कदी मैथों वी भुल्ल जाईदा ।",
-          "hindi_gloss": "किते (कहीं) आदम (आदम) हवा (और हव्वा) बण (बनकर) आओगे (आते हो), कदी (क्या कभी) मैथों वी (मुझसे भी अपनी पहचान) भुल्ल (भुलाई) जाईदा (जा सकती है) ।",
-          "english_gloss": "kite (somewhere) aadam (Adam) hava (Eve) ban (becoming) aaoge (comest), kadee (can ever) maithon vee (from me too) bhull (forgotten) jaa-eeda (be) ."
+          "hindi_gloss": "किते (कहीं) आदम (प्रथम मानव) हवा (और हव्वा) बण (बनकर) आओगे (आते हो), कदी (क्या कभी) मैथों वी (मुझसे भी अपनी पहचान) भुल्ल (भुलाई) जाईदा (जा सकती है) ।",
+          "english_gloss": "kite (somewhere) aadam (Adam) hava (Eve) ban (becoming) aaoge (comest), kadee (can ever) maithon vee (from me too) bhull (forgotten) jaa-eeda (be)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने-आप को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thine own Self) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thine own Self) chhupaa-eeda (art hiding)."
         },
         {
           "original": "बाहर ज़ाहर डेरा पायो, आपे ढों ढों ढोल बजायो,",
-          "hindi_gloss": "बाहर (संसार में) ज़ाहर (प्रत्यक्ष रूप से) डेरा (अपना डेरा) पायो (डाला है), आपे (स्वयं ही) ढों ढों (डंका बजाकर) ढोल (ढोल) बजायो (बजाते हो),",
+          "hindi_gloss": "बाहर (संसार में) ज़ाहर (प्रत्यक्ष रूप से) डेरा (अपना डेरा) पायो (डाला है), आपे (स्वयं ही) ढों ढों (डंका बजाकर) ढोल (मृदंग/वाद्य) बजायो (बजाते हो),",
           "english_gloss": "baahar (outwardly) zaahar (manifestly) dera (camp) paayo (pitched), aape (thyself) dhon dhon (drumbeat) dhol (drum) bajaayo (soundest),"
         },
         {
           "original": "जग ते आपना आप जितायो, फिर अबदुल्ल दे घर धाईदा।",
           "hindi_gloss": "जग ते (संसार पर) आपना आप (अपनी महिमा का डंका) जितायो (जताया), फिर (और फिर पैग़ंबर मुहम्मद के पिता) अबदुल्ल (अब्दुल्लाह) दे (के) घर (घर में शिशु बनकर) धाईदा (दौड़ आते हो) ।",
-          "english_gloss": "jag te (upon the world) aapna aap (thy glory) jitaayo (proclaimed), phir (then) abdull (Abdullah's) de (of) ghar (home) dhaa-eeda (rushest) ."
+          "english_gloss": "jag te (upon the world) aapna aap (thy glory) jitaayo (proclaimed), phir (then) abdull (Abdullah's) de (of) ghar (home) dhaa-eeda (rushest)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (स्वयं को) छुपाईदा (छिपाओगे) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "जो भाल तुसाडी करदा है, मोयां तों अग्गे मरदा है,",
@@ -74,12 +74,12 @@
         {
           "original": "उह मोयां वी तैथों डरदा है, मत मोयां नूं मार कुहाईदा ।",
           "hindi_gloss": "उह (वह) मोयां वी (मरकर भी) तैथों (तुमसे) डरदा है (डरता है कि), मत (कहीं तुम) मोयां नूं (मरे हुए को पुनः विरह में) मार (मार-मारकर) कुहाईदा (तड़पा न डालो) ।",
-          "english_gloss": "uh (he) moyaan vee (even dead) taithon (of thee) darda hai (fears), mat (lest) moyaan noon (the already dead) maar (striking) kuhaa-eeda (torture) ."
+          "english_gloss": "uh (he) moyaan vee (even dead) taithon (of thee) darda hai (fears), mat (lest) moyaan noon (the already dead) maar (striking) kuhaa-eeda (torture)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "बिन्दराबन में गऊआं चरावे, लंका चढ़ के नाद वजावे,",
@@ -88,13 +88,13 @@
         },
         {
           "original": "मक्के दा बण हाजी आवे, वाह वाह रंग वटाईदा ।",
-          "hindi_gloss": "मक्के दा (मक्का का) बण (बनकर) हाजी (हाजी) आवे (आता है), वाह वाह (वाह-वाह! कैसा अद्भुत) रंग (रंग-रूप) वटाईदा (बदलते हो) ।",
-          "english_gloss": "makke da (of Mecca) ban (becoming) haajee (pilgrim) aave (comes), vaah vaah (marvelous!) rang (guise) vataa-eeda (thou exchangest) ."
+          "hindi_gloss": "मक्के दा (मक्का का) बण (बनकर) हाजी (हज यात्री) आवे (आता है), वाह वाह (वाह-वाह! कैसा अद्भुत) रंग (रंग-रूप) वटाईदा (बदलते हो) ।",
+          "english_gloss": "makke da (of Mecca) ban (becoming) haajee (pilgrim) aave (comes), vaah vaah (marvelous!) rang (guise) vataa-eeda (thou exchangest)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "मनसूर तुसां ते आया ए तुसां सूली पकड़ चढ़ाइआ ए,",
@@ -103,13 +103,13 @@
         },
         {
           "original": "मेरा भाई बाबल जाइआ ए दियो खून बहा मेरे भाई दा ।",
-          "hindi_gloss": "मेरा (वह मेरा) भाई (सगा भाई) बाबल जाइआ (आदि-पिता परमात्मा का जन्मा) ए (था), दियो (मुझे दो) खून बहा (ख़ून का बदला/दियत) मेरे (मेरे) भाई (भाई) दा (का) ।",
-          "english_gloss": "mera (my) bhaaee (brother) baabal jaaia (father-born) e (was), diyo (give) khoon baha (blood-money) mere (my) bhaaee (brother's) da (of) ."
+          "hindi_gloss": "मेरा (वह मेरा) भाई (सगा भाई) बाबल जाइआ (आदि-पिता परमात्मा का जन्मा) ए (था), दियो (मुझे दो) खून बहा (ख़ून का बदला/दियत) मेरे (मेरा/संबंधित) भाई (भ्राता/सखा) दा (का) ।",
+          "english_gloss": "mera (my) bhaaee (brother) baabal jaaia (father-born) e (was), diyo (give) khoon baha (blood-money) mere (my) bhaaee (brother's) da (of)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "तुसीं सभनीं भेसीं थींदे हो, आपे मद आपे पींदे हो,",
@@ -119,27 +119,27 @@
         {
           "original": "मैनूं हर जा तुसीं दसींदे हो, आपे आप को आप चुकाईदा ।",
           "hindi_gloss": "मैनूं (मुझको) हर जा (हर स्थान पर) तुसीं (तुम ही) दसींदे हो (दिखाई देते हो), आपे (स्वयं ही) आप को (अपने-आप को) आप (स्वयं) चुकाईदा (परखते और चुकाते हो) ।",
-          "english_gloss": "mainoon (unto me) har jaa (everywhere) tuseen (thou) daseende ho (art visible), aape (thyself) aap ko (to thyself) aap (thyself) chukaa-eeda (satisfiest) ."
+          "english_gloss": "mainoon (unto me) har jaa (everywhere) tuseen (thou) daseende ho (art visible), aape (thyself) aap ko (to thyself) aap (thyself) chukaa-eeda (satisfiest)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाओगे) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "हुण पास तुसाडे वस्सांगी, ना बेदिल हो के नस्सांगी,",
-          "hindi_gloss": "हुण (अब मैं) पास (पास) तुसाडे (तुम्हारे ही) वस्सांगी (बसूँगी), ना (नहीं) बेदिल (निराश) हो के (होकर) नस्सांगी (भागूँगी),",
+          "hindi_gloss": "हुण (अब मैं) पास (समीप) तुसाडे (तुम्हारे ही) वस्सांगी (बसूँगी), ना (नहीं) बेदिल (निराश) हो के (होकर) नस्सांगी (भागूँगी),",
           "english_gloss": "hun (now) paas (near) tusaade (thee) vassaangee (shall abide), na (not) bedil (broken-hearted) ho ke (becoming) nassaangee (shall flee),"
         },
         {
           "original": "सभ भेत तुसाडे दस्सांगी, क्यों मैनूं अंग ना लाईदा ।",
           "hindi_gloss": "सभ (सारे) भेत (रहस्य) तुसाडे (तुम्हारे संसार को) दस्सांगी (बता दूँगी), क्यों (तुम क्यों भला) मैनूं (मुझको) अंग (अपने आलिंगन में) ना (नहीं) लाईदा (लगाते) ।",
-          "english_gloss": "sabh (all) bhet (secrets) tusaade (thine) dassaangee (shall reveal), kyon (why) mainoon (me) ang (to bosom) na (not) laa-eeda (dost embrace) ."
+          "english_gloss": "sabh (all) bhet (secrets) tusaade (thine) dassaangee (shall reveal), kyon (why) mainoon (me) ang (to bosom) na (not) laa-eeda (dost embrace)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाओगे) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "वाह जिस पर करम अवेहा है, तहकीक उह वी तैं जेहा है,",
@@ -149,12 +149,12 @@
         {
           "original": "सच्च सही रवायत एहा है, तेरी नज़र मेहर तर जाईदा ।",
           "hindi_gloss": "सच्च (सत्य) सही (और प्रामाणिक) रवायत (परंपरा/कथन) एहा है (यही है कि), तेरी (तुम्हारी) नज़र (कृपादृष्टि और) मेहर (महरबानी से भवसागर) तर जाईदा (तर जाया जाता है) ।",
-          "english_gloss": "sachh (truth) sahee (authentic) ravaayat (tradition) eha hai (is this), teree (thy) nazar (glance) mehar (of grace) tar jaa-eeda (one crosses over) ."
+          "english_gloss": "sachh (truth) sahee (authentic) ravaayat (tradition) eha hai (is this), teree (thy) nazar (glance) mehar (of grace) tar jaa-eeda (one crosses over)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाओगे) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "विच भांबड़ बाग़ लवाईदा, जेहड़ा विचों आप वखाईदा,",
@@ -164,27 +164,27 @@
         {
           "original": "जां अलफों अहद बणाईदा, तां बातन क्या बतलाईदा ।",
           "hindi_gloss": "जां (जब) अलफों ('अलिफ़' से) अहद ('अहद' / परम एकत्व) बणाईदा (बनता है), तां (तब) बातन (आंतरिक गूढ़ रहस्यों को) क्या (क्या कहकर) बतलाईदा (बतलाया जाए) ।",
-          "english_gloss": "jaan (when) alafon (from Alif) ahad (Ahad/the One) banaa-eeda (is made), taan (then) baatan (hidden truths) kya (what) batlaa-eeda (can be expressed) ."
+          "english_gloss": "jaan (when) alafon (from Alif) ahad (Ahad/the One) banaa-eeda (is made), taan (then) baatan (hidden truths) kya (what) batlaa-eeda (can be expressed)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "बेली अल्लाह वाली मालक हो, तुसीं आपे आपने सालक हो,",
-          "hindi_gloss": "बेली (हे सखा!) अल्लाह (अल्लाह) वाली (और औलिया के) मालक हो (स्वामी हो), तुसीं (तुम) आपे (स्वयं ही) आपने (अपने मार्ग के) सालक (साधक/पथिक) हो,",
+          "hindi_gloss": "बेली (हे सखा!) अल्लाह (परमेश्वर) वाली (और औलिया के) मालक हो (स्वामी हो), तुसीं (तुम) आपे (स्वयं ही) आपने (अपने मार्ग के) सालक (साधक/पथिक) हो,",
           "english_gloss": "belee (O Friend) allaah (Allah) vaalee (guardian/saint's) maalak ho (Master art thou), tuseen (thou) aape (thyself) aapne (thy own) saalak (seeker/traveler) ho (art),"
         },
         {
           "original": "आपे ख़लकत आप ख़ालक हो, आपे अमर मअरूफ़ कराईदा ।",
           "hindi_gloss": "आपे (स्वयं ही) ख़लकत (सृष्टि) आप (और स्वयं ही) ख़ालक (सृजनहार) हो, आपे (स्वयं ही शुभ धर्म-कर्म का) अमर मअरूफ़ (आदेश) कराईदा (करवाते हो) ।",
-          "english_gloss": "aape (thyself) khalkat (creation) aap (thyself) khaalak (Creator) ho (art), aape (thyself) amar ma'roof (moral injunctions) karaa-eeda (prescribest) ."
+          "english_gloss": "aape (thyself) khalkat (creation) aap (thyself) khaalak (Creator) ho (art), aape (thyself) amar ma'roof (moral injunctions) karaa-eeda (prescribest)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाओगे) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "किधरे चोर हो किधरे काज़ी हो, किते मम्बर ते बह वाअज़ी हो,",
@@ -194,12 +194,12 @@
         {
           "original": "किते तेग़ बहादर ग़ाज़ी हो, आपे आपणा कटक चढ़ाईदा ।",
           "hindi_gloss": "किते (कहीं) तेग़ बहादर (हाथ में तलवार लिए शूरवीर) ग़ाज़ी हो (ग़ाज़ी बने हो), आपे (स्वयं ही) आपणा (अपनी ही सेना का) कटक (कटक/दल) चढ़ाईदा (चढ़ा लाते हो) ।",
-          "english_gloss": "kite (somewhere) teg bahaadar (valiant sword-bearing) gaazee ho (warrior art), aape (thyself) aapna (thine own) katak (army) chadhaa-eeda (leadest into battle) ."
+          "english_gloss": "kite (somewhere) teg bahaadar (valiant sword-bearing) gaazee ho (warrior art), aape (thyself) aapna (thine own) katak (army) chadhaa-eeda (leadest into battle)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "आपे यूसफ़ कैद करायो, यूनस मच्छली तों निगलायो,",
@@ -209,12 +209,12 @@
         {
           "original": "साबर कीड़े घत्त बहायो, फेर उहनां तख़त चढ़ाईदा ।",
           "hindi_gloss": "साबर (धैर्यवान अय्यूब के शरीर में) कीड़े घत्त (कीड़े डालकर) बहायो (तपाया), फेर (और फिर) उहनां (उन सबको साम्राज्य के) तख़त (सिंहासन पर) चढ़ाईदा (आसीन किया) ।",
-          "english_gloss": "saabar (the patient Job) keede ghatt (casting worms) bahaayo (tested), pher (then) uhnaan (them) takhat (upon the throne) chadhaa-eeda (exalted) ."
+          "english_gloss": "saabar (the patient Job) keede ghatt (casting worms) bahaayo (tested), pher (then) uhnaan (them) takhat (upon the throne) chadhaa-eeda (exalted)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाओगे) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thyself) chhupaa-eeda (art hiding)."
         },
         {
           "original": "बुल्ल्हा शौह हुण सही सिंञाते हो, हर सूरत नाल पछाते हो,",
@@ -224,16 +224,110 @@
         {
           "original": "किते आते हो किते जाते हो, हुण मैथों भुल्ल ना जाईदा ।",
           "hindi_gloss": "किते (चाहे कहीं) आते हो (आते हो) किते (या कहीं) जाते हो (जाते हो), हुण (अब) मैथों (मुझसे अपने रूप को) भुल्ल ना (छिपाया नहीं) जाईदा (जा सकता) ।",
-          "english_gloss": "kite (somewhere) aate ho (thou comest) kite (somewhere) jaate ho (thou goest), hun (now) maithon (from me) bhull na (forgotten/hidden) jaa-eeda (canst be) ."
+          "english_gloss": "kite (somewhere) aate ho (thou comest) kite (somewhere) jaate ho (thou goest), hun (now) maithon (from me) bhull na (forgotten/hidden) jaa-eeda (canst be)."
         },
         {
           "original": "हुण किस थीं आप छुपाईदा ।",
           "hindi_gloss": "हुण (अब) किस थीं (किससे) आप (अपने को) छुपाईदा (छिपाते हो) ।",
-          "english_gloss": "hun (now) kis theen (from whom) aap (thine own Self) chhupaa-eeda (art hiding) ."
+          "english_gloss": "hun (now) kis theen (from whom) aap (thine own Self) chhupaa-eeda (art hiding)."
         }
       ],
       "hindi_meaning": "कहीं मुल्ला बनकर बाँग पुकारते हो, कहीं सुन्नत और फ़र्ज़ के नियम सिखाते हो,  \nकहीं 'राम-राम' की दुहाई देते हो, कहीं माथे पर तिलक लगाकर घूमते हो!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nयह 'मैं-मेरी' और 'तेरा-तेरी' क्या है? अंत में यह शरीर केवल राख की एक ढेरी है!  \nइस माटी की ढेरी को साजन ने चारों ओर से घेर रखा है, और इसे कठपुतली की नाईं नचा रहा है!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nकहीं असीम शून्य में विस्तार पाते हो, कहीं हाड़-मांस जोड़कर मनुष्य का रूप धरते हो,  \nकहीं आदम और हव्वा बनकर आते हो—भला क्या कभी मुझसे भी अपनी पहचान छिपा सकते हो?  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nसंसार में खुलेआम अपना डेरा जमाया, और स्वयं ही अपनी महिमा का ढोल बजाया!  \nसारी दुनिया पर अपना प्रभुत्व जताया, और फिर अब्दुल्लाह के घर में नन्हे बालक बनकर आ गए!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nजो तुम्हारी खोज में निकलता है, वह शारीरिक मृत्यु से पूर्व ही अपने अहंकार से मर जाता है!  \nवह मरकर भी तुमसे डरता है, कि कहीं तुम मरे हुए को पुनः विरह की आग में न तपा दो!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nवृंदावन में गायें चराते हो, लंका पर चढ़ाई करके शंख बजाते हो,  \nमक्के का हाजी बनकर चले आते हो—वाह-वाह! क्या अद्भुत रंग बदलते हो!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nमंसूर तुम्हारे ही द्वार पर आया था, और तुमने उसे पकड़कर सूली पर चढ़ा दिया!  \nवह तो मेरा सगा भाई और परम पिता का जाया था, मुझे मेरे भाई के ख़ून का बदला चुकाओ!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nतुम ही हर वेश में प्रकट होते हो, स्वयं ही प्रेम की शराब बनते हो और स्वयं ही उसे पीते हो!  \nमुझे तो हर जगह बस तुम ही दिखाई देते हो, स्वयं ही अपना हिसाब चुकाते हो!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nअब तो मैं तुम्हारे ही पास रहूँगी, निराश होकर कभी तुमसे दूर नहीं भागूँगी!  \nतुम्हारे सारे भेद दुनिया के सामने खोल दूँगी, तुम मुझे अपने गले से क्यों नहीं लगाते?  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nजिस पर तुम्हारी ऐसी कृपा हो जाती है, वह भी साक्षात तुम्हारे ही समान ब्रह्म-स्वरूप हो जाता है!  \nयही सत्य और प्रामाणिक वचन है कि तुम्हारी कृपादृष्टि से ही यह भवसागर पार किया जाता है!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nजलते हुए अंगारों में फूलों का बाग़ खिला देते हो, और उस बाग़ के बीच से साक्षात दर्शन देते हो!  \nजब 'अलिफ़' से उस अद्वैत 'अहद' का सृजन हुआ, तो उस आंतरिक रहस्य का क्या बखान किया जाए!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nहे मित्र! तुम ही औलिया के स्वामी हो, और स्वयं ही अपने मार्ग के साधक हो!  \nतुम ही सृष्टि हो और तुम ही सृजनहार हो, स्वयं ही धर्म के नियम बनाते हो!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nकहीं चोर बने बैठे हो, कहीं न्याय करने वाले क़ाज़ी हो, कहीं मिंबर पर बैठकर उपदेश देते हो,  \nकहीं हाथ में तलवार लिए शूरवीर ग़ाज़ी हो, और स्वयं ही अपनी सेना का दल चढ़ा लाते हो!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nस्वयं ही यूसुफ़ को कैद कराया, यूनुस को मछली के पेट से निगलवाया,  \nअय्यूब के शरीर में कीड़े डालकर परीक्षा ली, और फिर उन सबको साम्राज्य के सिंहासन पर बिठा दिया!  \nअब भला अपने-आपको किससे छिपा रहे हो?  \n\nहे बुल्ले के प्राण-स्वामी! अब मैंने आपको भली-भाँति पहचान लिया है, हर सूरत और रूप में आपको जान लिया है!  \nचाहे कहीं से आओ या कहीं को जाओ, अब आप मुझसे छिप नहीं सकते!  \nअब भला अपने-आपको किससे छिपा रहे हो?",
-      "english_meaning": "Here as a mullah shouting the dawn call to prayer,  \nThere preaching strict rituals and dogmas with care,  \nHere invoking Rama’s name with hands uplifted high,  \nThere wearing the sandal tilak beneath the open sky!  \nFrom whom art Thou hiding Thyself now?  \n\nWhat is this \"I and mine\", or \"thou and thine\" in the dust?  \nIn the end, this body is a heap of ash that returns to crust!  \nYet this heap of clay is besieged by the Beloved from above,  \nMade to dance upon earth by the puppet-strings of Love!  \nFrom whom art Thou hiding Thyself now?  \n\nHere expanding boundless into formless space,  \nThere weaving bones and sinews to build a human face!  \nHere stepping forth as Adam and Eve upon the sod—  \nCanst Thou ever conceal Thine identity from me, O God?  \nFrom whom art Thou hiding Thyself now?  \n\nThou didst pitch Thy royal pavilion in broad, manifest light,  \nSounding the victory drum before the universe's sight!  \nProclaiming Thy sovereignty over all lands and sea,  \nThen running into Abdullah’s home as a babe in sweet decree!  \nFrom whom art Thou hiding Thyself now?  \n\nWhoever seeks Thee dies to the ego before mortal breath is spent,  \nYet even after dying, he trembles before Thy holy intent,  \nLest Thou strike the already slain with fresh yearnings anew!  \nFrom whom art Thou hiding Thyself now?  \n\nGrazing herds in Vrindavan as the flute-playing cowherd boy,  \nStorming Lanka’s fortresses with conch-horns of warlike joy!  \nArriving at Mecca’s shrine as a pilgrim pure and white—  \nMarvelous, O marvelous, are Thy masks of cosmic delight!  \nFrom whom art Thou hiding Thyself now?  \n\nMansur Hallaj came running to Thy sanctuary of grace,  \nAnd Thou didst seize him and raise him to the gallows’ place!  \nHe was my own brother, born of the same celestial sire—  \nPay me the ransom of my brother's blood from Thy fire!  \nFrom whom art Thou hiding Thyself now?  \n\nThou art manifested in every single guise under the sun,  \nThou art Thyself the wine and the drinker merged in one!  \nIn every atom and star, Thou alone dost appear to me,  \nSettling Thine own accounts through Thine own decree!  \nFrom whom art Thou hiding Thyself now?  \n\nNow beside Thee shall I abide, never to flee in grief,  \nI shall unveil all Thy secrets to the world without relief!  \nWhy dost Thou delay to take me to Thy radiant breast?  \nFrom whom art Thou hiding Thyself now?  \n\nBlessed is the soul upon whom Thy grace falls complete,  \nFor truly he becomes one with Thee at Thy feet!  \nThis is the authentic scripture, ancient and true:  \nA single glance of Thy mercy ferries the spirit through!  \nFrom whom art Thou hiding Thyself now?  \n\nIn roaring flames Thou plantest a garden of fragrant flowers,  \nAnd gazest out in splendor from within those blooming bowers!  \nWhen the singular Alif unfolds into the Primordial One,  \nWhat words can utter the mystery beneath the sun?  \nFrom whom art Thou hiding Thyself now?  \n\nO Friend, Thou art the Sovereign Lord of every saint and seer,  \nThyself the pilgrim walking the path both far and near!  \nThyself the creation and Thyself the Maker divine,  \nCommanding virtue through every holy line!  \nFrom whom art Thou hiding Thyself now?  \n\nHere a thief lurking in shadows, there the judge upon the bench,  \nHere preaching on the mosque’s high pulpit in Arabic and French!  \nHere the valiant warrior wielding the battle blade,  \nLeading Thine own armies in grand crusade!  \nFrom whom art Thou hiding Thyself now?  \n\nThou didst plunge Joseph into the well and prison dark,  \nHadst Jonah swallowed in the belly of the sea’s vast shark!  \nTortured Job with biting worms upon his patient frame,  \nThen raised them all to thrones of everlasting fame!  \nFrom whom art Thou hiding Thyself now?  \n\nBulleh's Sovereign Lord! Now I recognize Thee through and through,  \nIn every single countenance I behold Thy vision true!  \nWhether Thou comest near or departest far away,  \nThou canst no longer hide Thy face from me today!  \nFrom whom art Thou hiding Thyself now?"
+      "english_meaning": "Here as a mullah shouting the dawn call to prayer,  \nThere preaching strict rituals and dogmas with care,  \nHere invoking Rama’s name with hands uplifted high,  \nThere wearing the sandal tilak beneath the open sky!  \nFrom whom art Thou hiding Thyself now?  \n\nWhat is this \"I and mine\", or \"thou and thine\" in the dust?  \nIn the end, this body is a heap of ash that returns to crust!  \nYet this heap of clay is besieged by the Beloved from above,  \nMade to dance upon earth by the puppet-strings of Love!  \nFrom whom art Thou hiding Thyself now?  \n\nHere expanding boundless into formless space,  \nThere weaving bones and sinews to build a human face!  \nHere stepping forth as Adam and Eve upon the sod—  \nCanst Thou ever conceal Thine identity from me, O God?  \nFrom whom art Thou hiding Thyself now?  \n\nThou didst pitch Thy royal pavilion in broad, manifest light,  \nSounding the victory drum before the universe's sight!  \nProclaiming Thy sovereignty over all lands and sea,  \nThen running into Abdullah’s home as a babe in sweet decree!  \nFrom whom art Thou hiding Thyself now?  \n\nWhoever seeks Thee dies to the ego before mortal breath is spent,  \nYet even after dying, he trembles before Thy holy intent,  \nLest Thou strike the already slain with fresh yearnings anew!  \nFrom whom art Thou hiding Thyself now?  \n\nGrazing herds in Vrindavan as the flute-playing cowherd boy,  \nStorming Lanka’s fortresses with conch-horns of warlike joy!  \nArriving at Mecca’s shrine as a pilgrim pure and white—  \nMarvelous, O marvelous, are Thy masks of cosmic delight!  \nFrom whom art Thou hiding Thyself now?  \n\nMansur Hallaj came running to Thy sanctuary of grace,  \nAnd Thou didst seize him and raise him to the gallows’ place!  \nHe was my own brother, born of the same celestial sire—  \nPay me the ransom of my brother's blood from Thy fire!  \nFrom whom art Thou hiding Thyself now?  \n\nThou art manifested in every single guise under the sun,  \nThou art Thyself the wine and the drinker merged in one!  \nIn every atom and star, Thou alone dost appear to me,  \nSettling Thine own accounts through Thine own decree!  \nFrom whom art Thou hiding Thyself now?  \n\nNow beside Thee shall I abide, never to flee in grief,  \nI shall unveil all Thy secrets to the world without relief!  \nWhy dost Thou delay to take me to Thy radiant breast?  \nFrom whom art Thou hiding Thyself now?  \n\nBlessed is the soul upon whom Thy grace falls complete,  \nFor truly he becomes one with Thee at Thy feet!  \nThis is the authentic scripture, ancient and true:  \nA single glance of Thy mercy ferries the spirit through!  \nFrom whom art Thou hiding Thyself now?  \n\nIn roaring flames Thou plantest a garden of fragrant flowers,  \nAnd gazest out in splendor from within those blooming bowers!  \nWhen the singular Alif unfolds into the Primordial One,  \nWhat words can utter the mystery beneath the sun?  \nFrom whom art Thou hiding Thyself now?  \n\nO Friend, Thou art the Sovereign Lord of every saint and seer,  \nThyself the pilgrim walking the path both far and near!  \nThyself the creation and Thyself the Maker divine,  \nCommanding virtue through every holy line!  \nFrom whom art Thou hiding Thyself now?  \n\nHere a thief lurking in shadows, there the judge upon the bench,  \nHere preaching on the mosque’s high pulpit in Arabic and French!  \nHere the valiant warrior wielding the battle blade,  \nLeading Thine own armies in grand crusade!  \nFrom whom art Thou hiding Thyself now?  \n\nThou didst plunge Joseph into the well and prison dark,  \nHadst Jonah swallowed in the belly of the sea’s vast shark!  \nTortured Job with biting worms upon his patient frame,  \nThen raised them all to thrones of everlasting fame!  \nFrom whom art Thou hiding Thyself now?  \n\nBulleh's Sovereign Lord! Now I recognize Thee through and through,  \nIn every single countenance I behold Thy vision true!  \nWhether Thou comest near or departest far away,  \nThou canst no longer hide Thy face from me today!  \nFrom whom art Thou hiding Thyself now?",
+      "poetic_hindi": [
+        "कहीं मुल्ला बनकर बाँग पुकारते हो, कहीं सुन्नत और फ़र्ज़ के नियम सिखाते हो,",
+        "कहीं 'राम-राम' की दुहाई देते हो, कहीं माथे पर तिलक लगाकर घूमते हो!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "यह 'मैं-मेरी' और 'तेरा-तेरी' क्या है? अंत में यह शरीर केवल राख की एक ढेरी है!",
+        "इस माटी की ढेरी को साजन ने चारों ओर से घेर रखा है, और इसे कठपुतली की नाईं नचा रहा है!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "कहीं असीम शून्य में विस्तार पाते हो, कहीं हाड़-मांस जोड़कर मनुष्य का रूप धरते हो,",
+        "कहीं आदम और हव्वा बनकर आते हो—भला क्या कभी मुझसे भी अपनी पहचान छिपा सकते हो?",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "संसार में खुलेआम अपना डेरा जमाया, और स्वयं ही अपनी महिमा का ढोल बजाया!",
+        "सारी दुनिया पर अपना प्रभुत्व जताया, और फिर अब्दुल्लाह के घर में नन्हे बालक बनकर आ गए!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "जो तुम्हारी खोज में निकलता है, वह शारीरिक मृत्यु से पूर्व ही अपने अहंकार से मर जाता है!",
+        "वह मरकर भी तुमसे डरता है, कि कहीं तुम मरे हुए को पुनः विरह की आग में न तपा दो!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "वृंदावन में गायें चराते हो, लंका पर चढ़ाई करके शंख बजाते हो,",
+        "मक्के का हाजी बनकर चले आते हो—वाह-वाह! क्या अद्भुत रंग बदलते हो!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "मंसूर तुम्हारे ही द्वार पर आया था, और तुमने उसे पकड़कर सूली पर चढ़ा दिया!",
+        "वह तो मेरा सगा भाई और परम पिता का जाया था, मुझे मेरे भाई के ख़ून का बदला चुकाओ!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "तुम ही हर वेश में प्रकट होते हो, स्वयं ही प्रेम की शराब बनते हो और स्वयं ही उसे पीते हो!",
+        "मुझे तो हर जगह बस तुम ही दिखाई देते हो, स्वयं ही अपना हिसाब चुकाते हो!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "अब तो मैं तुम्हारे ही पास रहूँगी, निराश होकर कभी तुमसे दूर नहीं भागूँगी!",
+        "तुम्हारे सारे भेद दुनिया के सामने खोल दूँगी, तुम मुझे अपने गले से क्यों नहीं लगाते?",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "जिस पर तुम्हारी ऐसी कृपा हो जाती है, वह भी साक्षात तुम्हारे ही समान ब्रह्म-स्वरूप हो जाता है!",
+        "यही सत्य और प्रामाणिक वचन है कि तुम्हारी कृपादृष्टि से ही यह भवसागर पार किया जाता है!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "जलते हुए अंगारों में फूलों का बाग़ खिला देते हो, और उस बाग़ के बीच से साक्षात दर्शन देते हो!",
+        "जब 'अलिफ़' से उस अद्वैत 'अहद' का सृजन हुआ, तो उस आंतरिक रहस्य का क्या बखान किया जाए!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "हे मित्र! तुम ही औलिया के स्वामी हो, और स्वयं ही अपने मार्ग के साधक हो!",
+        "तुम ही सृष्टि हो और तुम ही सृजनहार हो, स्वयं ही धर्म के नियम बनाते हो!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "कहीं चोर बने बैठे हो, कहीं न्याय करने वाले क़ाज़ी हो, कहीं मिंबर पर बैठकर उपदेश देते हो,",
+        "कहीं हाथ में तलवार लिए शूरवीर ग़ाज़ी हो, और स्वयं ही अपनी सेना का दल चढ़ा लाते हो!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "स्वयं ही यूसुफ़ को कैद कराया, यूनुस को मछली के पेट से निगलवाया,",
+        "अय्यूब के शरीर में कीड़े डालकर परीक्षा ली, और फिर उन सबको साम्राज्य के सिंहासन पर बिठा दिया!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?",
+        "हे बुल्ले के प्राण-स्वामी! अब मैंने आपको भली-भाँति पहचान लिया है, हर सूरत और रूप में आपको जान लिया है!",
+        "चाहे कहीं से आओ या कहीं को जाओ, अब आप मुझसे छिप नहीं सकते!",
+        "अब भला अपने-आपको किससे छिपा रहे हो?"
+      ],
+      "poetic_english": [
+        "Here as a mullah shouting the dawn call to prayer, There preaching strict rituals and dogmas with care,",
+        "Here invoking Rama’s name with hands uplifted high, There wearing the sandal tilak beneath the open sky!",
+        "From whom art Thou hiding Thyself now?",
+        "What is this \"I and mine\", or \"thou and thine\" in the dust? In the end, this body is a heap of ash that returns to crust!",
+        "Yet this heap of clay is besieged by the Beloved from above, Made to dance upon earth by the puppet-strings of Love!",
+        "From whom art Thou hiding Thyself now?",
+        "Here expanding boundless into formless space, There weaving bones and sinews to build a human face!",
+        "Here stepping forth as Adam and Eve upon the sod— Canst Thou ever conceal Thine identity from me, O God?",
+        "From whom art Thou hiding Thyself now?",
+        "Thou didst pitch Thy royal pavilion in broad, manifest light, Sounding the victory drum before the universe's sight!",
+        "Proclaiming Thy sovereignty over all lands and sea, Then running into Abdullah’s home as a babe in sweet decree!",
+        "From whom art Thou hiding Thyself now?",
+        "Whoever seeks Thee dies to the ego before mortal breath is spent,",
+        "Yet even after dying, he trembles before Thy holy intent, Lest Thou strike the already slain with fresh yearnings anew!",
+        "From whom art Thou hiding Thyself now?",
+        "Grazing herds in Vrindavan as the flute-playing cowherd boy, Storming Lanka’s fortresses with conch-horns of warlike joy!",
+        "Arriving at Mecca’s shrine as a pilgrim pure and white— Marvelous, O marvelous, are Thy masks of cosmic delight!",
+        "From whom art Thou hiding Thyself now?",
+        "Mansur Hallaj came running to Thy sanctuary of grace, And Thou didst seize him and raise him to the gallows’ place!",
+        "He was my own brother, born of the same celestial sire— Pay me the ransom of my brother's blood from Thy fire!",
+        "From whom art Thou hiding Thyself now?",
+        "Thou art manifested in every single guise under the sun, Thou art Thyself the wine and the drinker merged in one!",
+        "In every atom and star, Thou alone dost appear to me, Settling Thine own accounts through Thine own decree!",
+        "From whom art Thou hiding Thyself now?",
+        "Now beside Thee shall I abide, never to flee in grief,",
+        "I shall unveil all Thy secrets to the world without relief! Why dost Thou delay to take me to Thy radiant breast?",
+        "From whom art Thou hiding Thyself now?",
+        "Blessed is the soul upon whom Thy grace falls complete, For truly he becomes one with Thee at Thy feet!",
+        "This is the authentic scripture, ancient and true: A single glance of Thy mercy ferries the spirit through!",
+        "From whom art Thou hiding Thyself now?",
+        "In roaring flames Thou plantest a garden of fragrant flowers, And gazest out in splendor from within those blooming bowers!",
+        "When the singular Alif unfolds into the Primordial One, What words can utter the mystery beneath the sun?",
+        "From whom art Thou hiding Thyself now?",
+        "O Friend, Thou art the Sovereign Lord of every saint and seer, Thyself the pilgrim walking the path both far and near!",
+        "Thyself the creation and Thyself the Maker divine, Commanding virtue through every holy line!",
+        "From whom art Thou hiding Thyself now?",
+        "Here a thief lurking in shadows, there the judge upon the bench, Here preaching on the mosque’s high pulpit in Arabic and French!",
+        "Here the valiant warrior wielding the battle blade, Leading Thine own armies in grand crusade!",
+        "From whom art Thou hiding Thyself now?",
+        "Thou didst plunge Joseph into the well and prison dark, Hadst Jonah swallowed in the belly of the sea’s vast shark!",
+        "Tortured Job with biting worms upon his patient frame, Then raised them all to thrones of everlasting fame!",
+        "From whom art Thou hiding Thyself now?",
+        "Bulleh's Sovereign Lord! Now I recognize Thee through and through, In every single countenance I behold Thy vision true!",
+        "Whether Thou comest near or departest far away, Thou canst no longer hide Thy face from me today!",
+        "From whom art Thou hiding Thyself now?"
+      ]
     }
   ]
 }

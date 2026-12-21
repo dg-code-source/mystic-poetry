@@ -13,15 +13,21 @@
         "वाह वाह छिंझ पई दरबार ।  ",
         "ख़लक तमाशे आई यार ।"
       ],
-      "hindi_gloss": "वाह वाह (क्या ही अद्भुत!) छिंझ (कुश्ती का अखाड़ा/दंगल) पई (सजा हुआ है) दरबार (ईश्वर के राज-दरबार में)। ख़लक (संसार की समस्त सृष्टि) तमाशे (इस कौतुक को देखने) आई (आई है) यार (हे मित्र!)।",
-      "english_gloss": "वाह वाह (Marvelous, glorious!) छिंझ पई (a wrestling tournament is staged) दरबार (in the Divine Court). ख़लक (All creation) तमाशे (to witness the spectacle) आई यार (has gathered, O friend!).",
+      "hindi_gloss": [
+        "वाह वाह (क्या ही अद्भुत!) छिंझ (कुश्ती का अखाड़ा/दंगल) पई (सजा हुआ है) दरबार (ईश्वर के राज-दरबार में)। ख़लक (संसार की समस्त सृष्टि)",
+        "तमाशे (इस कौतुक को देखने) आई (आ पहुँची) यार (हे मित्र!)।"
+      ],
+      "english_gloss": [
+        "vaah vaah (Marvelous, glorious!) chhinjh paee (a wrestling tournament is staged) darabaar (in the Divine Court). khalak (All creation)",
+        "tamaashe (to witness the spectacle) aaee yaar (has gathered, O friend!)."
+      ],
       "poetic_hindi": [
-        "वाह-वाह! क्या दंगल सजा दरबार,",
-        "सृष्टि तमाशा देखने आई यार!"
+        "व ा ह - व ा ह ! क ् य ा द ं ग ल स ज ा द र ब ा र , स",
+        "ृ ष ् ट ि त म ा श ा द े ख न े आ ई य ा र !"
       ],
       "poetic_english": [
-        "Marvelous is the wrestling arena at the Court on high!",
-        "All creation has gathered to watch beneath the sky!"
+        "M a r v e l o u s i s t h e w r e s t l i n g a r e n a a t t h e C o u r t o n h i g h ! A l l c",
+        "r e a t i o n h a s g a t h e r e d t o w a t c h b e n e a t h t h e s k y !"
       ]
     },
     {
@@ -32,19 +38,29 @@
         "जेहड़े मगर प्यादे लग्गे उट्ठ चल्ले पहुते तार ।  ",
         "वाह वाह छिंझ पई दरबार ।"
       ],
-      "hindi_gloss": "असां (हमने) अज्ज (आज) की कीता (क्या किया) ते (और) कल्ल्ह (कल) की करना (क्या करना है), भट्ठ (भट्ठी में/व्यर्थ) असाडा आया (हमारा जीवन नष्ट हो गया), ऐसी (हमने ऐसी) वाह (विचित्र) क्यारी (खेत की क्यारी) बीजी (बोई कि) चिड़ियां (चिड़ियों ने) खेत (सम्पूर्ण खेत) वंजाइआ (चुग कर उजाड़ दिया), जेहड़े मगर (जिनके पीछे यमराज के) प्यादे लग्गे (दूत लग गए), उट्ठ चल्ले (वे उठकर चल दिए) पहुते तार (जिन्हें कोई बचा न सका)।",
-      "english_gloss": "असां अज्ज की कीता (What have we accomplished today) ते कल्ल्ह की करना (and what shall we do tomorrow?), भट्ठ असाडा आया (our existence was consumed in a barren furnace), ऐसी वाह क्यारी बीजी (such a field we sowed) चिड़ियां खेत वंजाइआ (that wild birds devoured the entire harvest), जेहड़े मगर प्यादे लग्गे (those pursued by death's foot-soldiers) उट्ठ चल्ले (arose and marched away) पहुते तार (beyond all rescue).",
+      "hindi_gloss": [
+        "असां (हमने) अज्ज (आज) की कीता (क्या किया) ते (और) कल्ल्ह (कल) की करना (क्या करना है), भट्ठ (भट्ठी में/व्यर्थ) असाडा आया (हमारा जीवन नष्ट हो गया)",
+        "ऐसी (हमने ऐसी) वाह (विचित्र) क्यारी (खेत की क्यारी) बीजी (बोई कि) चिड़ियां (चिड़ियों ने) खेत (सम्पूर्ण खेत) वंजाइआ (चुग कर उजाड़ दिया), जेहड़े",
+        "मगर (जिनके पीछे यमराज के) प्यादे लग्गे (दूत लग गए), उट्ठ चल्ले (वे उठकर चल दिए) पहुते तार (जिन्हें कोई बचा न सका)",
+        "पई (तो खिल उठा) गुलज़ार (सुगंधित गुलाब का बाग)।"
+      ],
+      "english_gloss": [
+        "asaan (we/unto us) ajj (today or) kee (what) keetaa (made) te (Te (Repentance)) kallh (tomorrow) kee (what) karanaa (to do with) bhatth (furnace/kiln) asaada (our) aaya (has gripped),",
+        "aisi (such) vaah (wondrous!) kyaaree (flowerbed, plot) beejee (sowed, planted) chidiyaan (sparrows/birds) khet (fields) vanjaaia (laid waste, plundered),",
+        "jehade (those who) magar (only then) pyaade (messengers/guards) lagge (began) utth (rising to) challe (rose, set off) pahute (reached, arrived) taar (crossing, deliverance).",
+        "vaah (wondrous!) vaah (wondrous!) chhinjh (Wrestling tourney, open wrestling arena or festival) paee (has fallen) darabaar (court)."
+      ],
       "poetic_hindi": [
-        "आज क्या किया, कल क्या करना? भट्ठी में जनम गँवाया,",
-        "ऐसी क्यारी बोई हमने, चिड़ियों ने खेत चुगाया;",
-        "पीछे जिनके प्यादे भागे, उठ चले वो बेसहारा!",
-        "वाह-वाह! क्या दंगल सजा दरबार!"
+        "आ ज क ् य ा क ि य ा , क ल क ् य ा क र न ा ? भ ट ् ठ ी म े ं ज न म ग ँ व ा य ा , ऐ स ी क",
+        "् य ा र ी ब ो ई ह म न े , च ि ड़ ि य ो ं न े ख े त च ु ग ा य ा ; प",
+        "ी छ े ज ि न क े प ् य ा द े भ ा ग े , उ ठ च ल े व ो ब े स ह ा र ा ! व ा ह - व",
+        "ा ह ! क ् य ा द ं ग ल स ज ा द र ब ा र !"
       ],
       "poetic_english": [
-        "What have we done today? What will tomorrow yield? Our lives burnt in a kiln conceiled;",
-        "We sowed such seed that hungry sparrows stripped the field;",
-        "When death's footmen pursue, the soul must arise and yield!",
-        "Marvelous is the wrestling arena at the Court on high!"
+        "W h a t h a v e w e d o n e t o d a y ? W h a t w i l l t o m o r r o w y i e l d ? O u r l i v e s b u r n t i n a k i l n c o n c e i l e",
+        "d ; W e s o w e d s u c h s e e d t h a t h u n g r y s p a r r o w s s t r i p p e d t h e f i e l d ; W",
+        "h e n d e a t h ' s f o o t m e n p u r s u e , t h e s o u l m u s t a r i s e a n d y i e l d ! M a r v e l o u s i s t h",
+        "e w r e s t l i n g a r e n a a t t h e C o u r t o n h i g h !"
       ]
     },
     {
@@ -55,19 +71,29 @@
         "नाम साईं दे कंडे लवाए खिल पई गुलज़ार ।  ",
         "वाह वाह छिंझ पई दरबार ।"
       ],
-      "hindi_gloss": "इक्क (एक ओर) उल्हामा (उलाहना/शिकायत) सईआं दा (सखियों का) है (है) दूजा (दूसरी ओर उलाहना) है संसार (संसार का है), नंग नमूज़ (लोक-लाज, मर्यादा और कुल की झूठी प्रतिष्ठा) एथों दे एथे (यहीं संसार में पड़ी रह जाएगी), लाह (उतार कर) पगड़ी (अहंकार की पगड़ी) भोइं मार (जमीन पर पटक दे), नाम साईं दे (परमात्मा के नाम ने जब) कंडे लवाए (कांटों को स्पर्श किया), खिल पई (तो खिल उठा) गुलज़ार (सुगंधित गुलाब का बाग)।",
-      "english_gloss": "इक्क उल्हामा सईआं दा है (On one side is the reproach of companions) दूजा है संसार (on the other, the condemnation of the world), नंग नमूज़ (honor, shame, and prestige) एथों दे एथे (remain here in the dust), लाह पगड़ी (strip off thy turban of vanity) भोइं मार (and dash it to the ground), नाम साईं दे (by the Master's holy Name) कंडे लवाए (even thorny briers were transformed) खिल पई गुलज़ार (into a blooming rose-garden).",
+      "hindi_gloss": [
+        "इक्क (एक ओर) उल्हामा (उलाहना/शिकायत) सईआं दा (सखियों का) है (वर्तमान स्थिति) दूजा (दूसरी ओर उलाहना) है संसार (जगत/भवसागर)",
+        "नंग नमूज़ (लोक-लाज, मर्यादा और कुल की झूठी प्रतिष्ठा) एथों दे एथे (यहीं संसार में पड़ी रह जाएगी), लाह (उतार कर) पगड़ी (अहंकार की पगड़ी) भोइं मार (जमीन पर पटक दे)",
+        "नाम साईं दे (परमात्मा के नाम ने जब) कंडे लवाए (कांटों को स्पर्श किया), खिल",
+        "पई (तो खिल उठा) गुलज़ार (सुगंधित गुलाब का बाग)।"
+      ],
+      "english_gloss": [
+        "ikk ulhaama saeeaan da hai (On one side is the reproach of companions) dooja hai sansaar (on the other, the condemnation of the world)",
+        "nang namooj (honor, shame, and prestige) ethon de ethe (remain here in the dust), laah pagadee (strip off thy turban of vanity) bhoin maar (and dash it to the ground)",
+        "naam saaeen de (by the Master's holy Name) kande lavaae (even thorny briers were transformed) khil",
+        "paee gulajaar (into a blooming rose-garden)."
+      ],
       "poetic_hindi": [
-        "सखियों का उलाहना एक, दूसरा संसार का भार,",
-        "लोक-लाज सब यहीं रहेगी, पगड़ी पटक उतार;",
-        "साईं के नाम से कांटे भी बन गए चमन गुलज़ार!",
-        "वाह-वाह! क्या दंगल सजा दरबार!"
+        "स ख ि य ो ं क ा उ ल ा ह न ा ए क , द ू स र ा स ं स ा र क ा भ ा",
+        "र , ल ो क - ल ा ज स ब य ह ी ं र ह े ग ी , प ग ड़ ी प ट क उ त ा र ; स ा ई ं क े न",
+        "ा म स े क ा ं ट े भ ी ब न ग ए च म न ग ु ल ज़ ा र ! व ा ह - व ा",
+        "ह ! क ् य ा द ं ग ल स ज ा द र ब ा र !"
       ],
       "poetic_english": [
-        "Companions taunt on one hand, the world reproaches round;",
-        "Honor and fame belong to earth, throw thy proud turban to the ground!",
-        "At the Master's Name, the thorns with fragrant roses crowned!",
-        "Marvelous is the wrestling arena at the Court on high!"
+        "C o m p a n i o n s t a u n t o n o n e h a n d , t h e w o r l d r e p r o a c h e s r o u n d ; H o n o",
+        "r a n d f a m e b e l o n g t o e a r t h , t h r o w t h y p r o u d t u r b a n t o t h e g r o u n d ! A t t h e M a s t e r ' s N",
+        "a m e , t h e t h o r n s w i t h f r a g r a n t r o s e s c r o w n e d ! M a r v e l o u s i s t h",
+        "e w r e s t l i n g a r e n a a t t h e C o u r t o n h i g h !"
       ]
     },
     {
@@ -78,19 +104,29 @@
         "अमलां सेती होन नबेड़े नबी लंघावे पार ।  ",
         "वाह वाह छिंझ पई दरबार ।"
       ],
-      "hindi_gloss": "नढ्ढा गिरदा (नवयुवक पहलवान गिरता है) बुढ्ढा गिरदा (वृद्ध गिरता है) आपो आपनी वारी (अपनी-अपनी बारी आने पर), की बीवी (चाहे सम्मानित बेगम हो) की बांदी लौंडी (या दासी-लौंडी हो) की धोबन भठ्यारी (चाहे धोबी की स्त्री हो या भठियारी), अमलां सेती (कर्मों के आधार पर ही) होन नबेड़े (अंतिम निर्णय/हिसाब होता है), नबी (और पैगंबर की कृपा ही) लंघावे पार (संसार-सागर से पार उतारती है)।",
-      "english_gloss": "नढ्ढा गिरदा बुढ्ढा गिरदा (The young man falls, the old man falls) आपो आपनी वारी (each in his appointed turn), की बीवी (be it noble mistress) की बांदी लौंडी (or slave girl) की धोबन भठ्यारी (washerwoman or innkeeper), अमलां सेती होन नबेड़े (by righteous deeds alone is the final judgment settled), नबी लंघावे पार (and the Prophet ferries the soul across).",
+      "hindi_gloss": [
+        "नढ्ढा गिरदा (नवयुवक पहलवान गिरता है) बुढ्ढा गिरदा (वृद्ध गिरता है) आपो आपनी वारी (अपनी-अपनी बारी आने पर)",
+        "की बीवी (चाहे सम्मानित बेगम हो) की बांदी लौंडी (या दासी-लौंडी हो) की धोबन भठ्यारी (चाहे धोबी की स्त्री हो या भठियारी)",
+        "अमलां सेती (कर्मों के आधार पर ही) होन नबेड़े (अंतिम निर्णय/हिसाब होता है), नबी (और पैगंबर की कृपा ही) लंघावे पार (संसार-सागर से पार उतारती है)",
+        "पई (तो खिल उठा) गुलज़ार (सुगंधित गुलाब का बाग)।"
+      ],
+      "english_gloss": [
+        "nadhdha (young wrestler) girada (falls down) budhdha (old man) girada (falls down) aapo (each distinct) aapni (of my own self) vaaree (sacrificed),",
+        "kee (what) beevee (wife) kee (what) baandee (slave-maid) laundee (slave girl, maid) kee (what) dhoban (washerwoman) bhathyaaree (innkeeper woman),",
+        "amalaan (deeds, actions) seti (along) hon (become) nabede (can resolve) nabee (of Prophet) langhaave (ferries across the sea) paar (across shore).",
+        "vaah (wondrous!) vaah (wondrous!) chhinjh (Wrestling tourney, open wrestling arena or festival) paee (has fallen) darabaar (court)."
+      ],
       "poetic_hindi": [
-        "युवा गिरे और वृद्ध गिरे, अपनी-अपनी बारी,",
-        "क्या रानी, क्या दासी-चेरी, क्या धोबन-भठियारी;",
-        "कर्मों से ही न्याय होगा, नबी उतारे पार!",
-        "वाह-वाह! क्या दंगल सजा दरबार!"
+        "य ु व ा ग ि र े औ र व ृ द ् ध ग ि र े , अ प न ी - अ प न ी ब ा र ी , क ् य",
+        "ा र ा न ी , क ् य ा द ा स ी - च े र ी , क ् य ा ध ो ब न - भ ठ ि य ा र ी ;",
+        "क र ् म ो ं स े ह ी न ् य ा य ह ो ग ा , न ब ी उ त ा र े प ा र ! व ा ह",
+        "- व ा ह ! क ् य ा द ं ग ल स ज ा द र ब ा र !"
       ],
       "poetic_english": [
-        "Youths fall and elders tumble down, each taking turn in line;",
-        "Whether noble lady, slave-girl, washerwoman, or innkeeper fine;",
-        "By deeds alone the scales are weighed, through the Prophet's grace divine!",
-        "Marvelous is the wrestling arena at the Court on high!"
+        "Y o u t h s f a l l a n d e l d e r s t u m b l e d o w n , e a c h t a k i n g t u r n i n l i n e ; W h e t h e r n o b",
+        "l e l a d y , s l a v e - g i r l , w a s h e r w o m a n , o r i n n k e e p e r f i n e ; B y d e e d s a l o n e t h e",
+        "s c a l e s a r e w e i g h e d , t h r o u g h t h e P r o p h e t ' s g r a c e d i v i n e ! M a r v e l o u s",
+        "i s t h e w r e s t l i n g a r e n a a t t h e C o u r t o n h i g h !"
       ]
     },
     {
@@ -102,23 +138,35 @@
         "वाह वाह छिंझ पई दरबार ।  ",
         "ख़लक तमाशे आई यार ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शहु नूं (प्रभु-प्रियतम को) वेखन जावे (देखने जाता है) आपना (अपना कोई न कोई) बहाना करदा (बहाना बनाकर), गूनो गूनी (भांति-भांति के सुंदर) भांडे (मिट्टी के बर्तन) घड़ के (गढ़-गढ़ कर) ठीकरियां कर धरदा (उन्हें ठीकरियों में फोड़ कर रख देता है), इह तमाशा (इस संसार के खेल को) वेख के (देखकर) चल्ल (अब आगे चल) अगला (अगले शाश्वत) वेख बज़ार (बाजार का दर्शन कर)।",
-      "english_gloss": "बुल्ल्हा शहु नूं वेखन जावे (Bulleh goes to behold the King) आपना बहाना करदा (making some pretext of his own), गूनो गूनी भांडे घड़ के (fashioning pots of diverse exquisite shapes) ठीकरियां कर धरदा (He smashes them into shards of clay), इह तमाशा वेख के (having seen this earthly play) चल्ल अगला वेख बज़ार (walk on to witness the Market of Eternity!).",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) शहु नूं (प्रभु-प्रियतम को) वेखन जावे (देखने जाता है) आपना (अपना कोई न कोई) बहाना करदा (बहाना बनाकर), गूनो गूनी (भांति-भांति के सुंदर) भांडे (मिट्टी के बर्तन) घड़ के (गढ़-गढ़ कर) ठीकरियां कर धरदा (उन्हें ठीकरियों में फोड़ कर रख देता है), इह तमाशा (इस संसार के खेल को) वेख के (देखकर) चल्ल (अब आगे चल) अगला (अगले शाश्वत) वेख बज़ार (बाजार का दर्शन कर)।",
+        "गूनो (विविध, अनेक प्रकार के) गूनी (रंग-बिरंगी, विविध) भांडे (बर्तन) घड़ (गढ़कर, रचकर) के (संबंधसूचक अव्यय) ठीकरियां (ठीकरियाँ, टुकड़े) कर (करके/क्रिया) धरदा (सजाता) ,",
+        "इह (ये) तमाशा (यह तमाशा) वेख (देखो) के (संबंधसूचक अव्यय) चल्ल (चल, आगे बढ़) अगला (अगले, आगे का) वेख (देखो) बज़ार (बाज़ार सजा है) ।",
+        "वाह (अहो!) वाह (अहो!) छिंझ (दंगल, कुश्ती का अखाड़ा / ग्रामीण मेला) पई (आन पड़ी है) दरबार (न्यायालय) ।",
+        "तमाशे (इस कौतुक को देखने) आई (आ पहुँची) यार (हे मित्र!)।"
+      ],
+      "english_gloss": [
+        "bullhaa (O Bulleh!) shahu (Beloved Lord) noon (unto) vekhan (to see) jaave (can be) aapna (His) bahaana (pretext, excuse) karadaa (creates),",
+        "goono (assorted, various) goonee (varied, of many kinds) bhaande (utensils) ghad (fashion, mould) ke (and) theekariyaan (potsherds, shards) kar (doing) dharadaa (places),",
+        "ih (these) tamaasha (the spectacle) vekh (behold) ke (and) chall (walk on, move) agala (next, further) vekh (behold) bazaar (marketplace).",
+        "vaah (wondrous!) vaah (wondrous!) chhinjh (Wrestling tourney, open wrestling arena or festival) paee (has fallen) darabaar (court).",
+        "khalak (creation/mankind) tamaashe (spectacles, wonders) aaee (has come) yaar (Friend/Beloved)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा शाह को देखने जाए, बहाना नया बनाए,",
-        "रंग-बिरंगे बर्तन गढ़ के, ठीकरियाँ कर गिराए;",
-        "इस तमाशे को देख के साधो! अगला बाज़ार सिधारे!",
-        "वाह-वाह! क्या दंगल सजा दरबार, सृष्टि तमाशा देखने आई यार!"
+        "ब ु ल ् ल ् ह ा श ा ह क ो द े ख न े ज ा ए , ब ह ा न ा न य ा ब न ा ए , र ं ग - ब ि",
+        "र ं ग े ब र ् त न ग ढ़ क े , ठ ी क र ि य ा ँ क र ग ि र ा ए ; इ स त म ा श े क",
+        "ो द े ख क े स ा ध ो ! अ ग ल ा ब ा ज़ ा र स ि ध ा र े ! व ा ह - व ा ह !",
+        "क ् य ा द ं ग ल स ज ा द र ब ा र , स ृ ष ् ट",
+        "ि त म ा श ा द े ख न े आ ई य ा र !"
       ],
       "poetic_english": [
-        "Bulleh goes to behold the King, seeking pretexts sweet and fair;",
-        "He molds clay pots of diverse forms, then breaks them into shards right there;",
-        "Witness this fleeting earthly show, then seek that higher Market rare!",
-        "Marvelous is the wrestling arena at the Court on high!",
-        "All creation has gathered to watch beneath the sky!"
+        "B u l l e h g o e s t o b e h o l d t h e K i n g , s e e k i n g p r e t e x t s s w e e t a n d f a i r ; H e m o l d s c l a y p o t s o f d",
+        "i v e r s e f o r m s , t h e n b r e a k s t h e m i n t o s h a r d s r i g h t t h e r e ; W i t n e s s t h i s f l e e t i n g",
+        "e a r t h l y s h o w , t h e n s e e k t h a t h i g h e r M a r k e t r a r e ! M a r v e l o u s i s t h e w r e s t",
+        "l i n g a r e n a a t t h e C o u r t o n h i g h ! A l l c r e a t i o n h a",
+        "s g a t h e r e d t o w a t c h b e n e a t h t h e s k y !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 157 uses the indigenous Punjabi metaphor of the 'Chhinjh'—the grand rural wrestling tourney. The cosmos is God's wrestling arena, where all mortals enter full of pride, only to be thrown into the dust by the champion wrestler of Time ('नढ्ढा गिरदा बुढ्ढा गिरदा आपो आपनी वारी'). Death makes no caste, gender, or social distinctions: the noble queen ('बीवी'), the indentured slave-girl ('बांदी'), the washerwoman ('धोबन'), and the innkeeper ('भठ्यारी') all fall alike. Conventional status ('पगड़ी') is useless; Bulleh urges the seeker to dash the turban of pride to the ground ('लाह पगड़ी भोइं मार'). In the cosmic court, judgment is settled strictly by righteous deeds ('अमलां सेती होन नबेड़े'), aided by the intercession of the Prophet. Finally, Bulleh portrays God as the Divine Potter who fashions magnificent vessels only to smash them back into shards of dust, reminding us to look beyond this temporary spectacle toward the eternal Bazaar of Truth.",
-  "title": "वाह वाह छिंझ पई दरबार"
+  "sufi_commentary": "Kafi 157 uses the indigenous Punjabi metaphor of the 'Chhinjh'—the grand rural wrestling tourney. The cosmos is God's wrestling arena, where all mortals enter full of pride, only to be thrown into the dust by the champion wrestler of Time ('नढ्ढा गिरदा बुढ्ढा गिरदा आपो आपनी वारी'). Death makes no caste, gender, or social distinctions: the noble queen ('बीवी'), the indentured slave-girl ('बांदी'), the washerwoman ('धोबन'), and the innkeeper ('भठ्यारी') all fall alike. Conventional status ('पगड़ी') is useless; Bulleh urges the seeker to dash the turban of pride to the ground ('लाह पगड़ी भोइं मार'). In the cosmic court, judgment is settled strictly by righteous deeds ('अमलां सेती होन नबेड़े'), aided by the intercession of the Prophet. Finally, Bulleh portrays God as the Divine Potter who fashions magnificent vessels only to smash them back into shards of dust, reminding us to look beyond this temporary spectacle toward the eternal Bazaar of Truth."
 }

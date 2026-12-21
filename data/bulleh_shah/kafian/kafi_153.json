@@ -13,15 +13,21 @@
         "वेखो नी कर गया माही ।  ",
         "लै दे के दिल हो गया राही ।"
       ],
-      "hindi_gloss": "वेखो नी (अरी सखियो, देखो!) कर गया (कैसा कौतुक कर गया) माही (मेरा प्रियतम चरवाहा माहीवाल)। लै दे के (मेरे मन-प्राण को छीनकर) दिल (मेरा हृदय) हो गया (हो गया है) राही (उसी के मार्ग का बटोही/अनुगामी)।",
-      "english_gloss": "वेखो नी (Behold, O friends!) कर गया माही (what my beloved Herdsman has done!). लै दे के दिल (Taking away my very heart) हो गया राही (He has departed on His way / made my soul a wanderer).",
+      "hindi_gloss": [
+        "वेखो नी (अरी सखियो, देखो!) कर गया (कैसा कौतुक कर गया) माही (मेरा प्रियतम चरवाहा माहीवाल)।",
+        "लै दे के (मेरे मन-प्राण को छीनकर) दिल (मेरा हृदय) हो गया (हो गया है) राही (उसी के मार्ग का बटोही/अनुगामी)।"
+      ],
+      "english_gloss": [
+        "vekho nee (Behold, O friends!) kar gaya maahee (what my beloved Herdsman has done!).",
+        "lai de ke dil (Taking away my very heart) ho gaya raahee (He has departed on His way / made my soul a wanderer)."
+      ],
       "poetic_hindi": [
-        "देखो री! कर गया कैसा माही,",
-        "दिल छीन के हो गया राही!"
+        "द े ख ो र ी ! क र ग य ा क ै स ा म",
+        "ा ह ी , द ि ल छ ी न क े ह ो ग य ा र ा ह ी !"
       ],
       "poetic_english": [
-        "Behold what my Herdsman has done, O friends dear!",
-        "Taking my heart, He has vanished from here!"
+        "B e h o l d w h a t m y H e r d s m a n h a s d o n e , O f r i e n",
+        "d s d e a r ! T a k i n g m y h e a r t , H e h a s v a n i s h e d f r o m h e r e !"
       ]
     },
     {
@@ -31,17 +37,25 @@
         "मैं जेही बुरी बुरिआर वे लोका, मैनूं देवो ओते वल त्राही ।  ",
         "वेखो नी कर गया माही ।"
       ],
-      "hindi_gloss": "अंमां (माता) झिड़के (डांटती-फटकारती है) बाबल (पिता) मारे (मारता है), ताअने (व्यंग्य-बाण) देंदे (देते हैं) वीर (भाई) प्यारे (प्यारे), मैं जेही (मुझ जैसी) बुरी (बुरी/बदनाम) बुरिआर (कुलटा को) वे लोका (हे लोगो!), मैनूं (मुझको) देवो (दिलाओ) ओते वल (उस परमात्मा से) त्राही (त्राण/मुक्ति)।",
-      "english_gloss": "अंमां झिड़के (Mother scolds) बाबल मारे (father beats me), ताअने देंदे वीर प्यारे (my dear brothers shower me with taunts), मैं जेही बुरी बुरिआर वे लोका (unto a disgraced wrongdoer like me, O people!), मैनूं देवो ओते वल त्राही (grant me refuge and salvation from on High).",
+      "hindi_gloss": [
+        "अंमां (माता) झिड़के (डांटती-फटकारती है) बाबल (पिता) मारे (मारता है), ताअने (व्यंग्य-बाण) देंदे (देते हैं) वीर (भाई) प्यारे (प्रियतम)",
+        "मैं जेही (मुझ जैसी) बुरी (बुरी/बदनाम) बुरिआर (कुलटा को) वे लोका (हे लोगो!), मैनूं (मुझको) देवो (दिलाओ) ओते वल (उस परमात्मा से) त्राही (त्राण/मुक्ति)",
+        "वेखो नी (अरी सखियो, देखो!) कर गया (कैसा कौतुक कर गया) माही (मेरा प्रियतम चरवाहा माहीवाल)।"
+      ],
+      "english_gloss": [
+        "anmaan (mothers) jhidake (scolds, rebukes) baabal (father/world) maare (afflicted by), taaane (taunts) dende (He gives) veer (brother, hero) pyaare (by the Beloved's darts),",
+        "main (I) jehi (such) buree (wicked, ill-famed) buriaar (wicked woman, harlot) ve (O Beloved) loka (people of world), mainoon (unto me) devo (give, bestow) ote (toward, unto) vall (toward) traahee (deliverance, rescue).",
+        "vekho (behold) nee (O) kar (doing) gayaa (has departed) maahee (Beloved)."
+      ],
       "poetic_hindi": [
-        "अम्माँ झिड़के, बाबुल मारे, ताने मारें वीर पियारे;",
-        "मुझ जैसी बदनाम को लोगो, दो उस रब से त्राही!",
-        "देखो री! कर गया कैसा माही!"
+        "अ म ् म ा ँ झ ि ड़ क े , ब ा ब ु ल म ा र े , त ा न े म ा र े ं व ी र प ि",
+        "य ा र े ; म ु झ ज ै स ी ब द न ा म क ो ल ो ग ो , द ो उ स र ब स े त ् र ा ह ी ! द े ख ो र",
+        "ी ! क र ग य ा क ै स ा म ा ह ी !"
       ],
       "poetic_english": [
-        "Mother scolds, father beats me in rage; my brothers mock my shameful stage;",
-        "Unto a sinner on this earthly page, grant me deliverance, O Heavenly Sage!",
-        "Behold what my Herdsman has done, O friends dear!"
+        "M o t h e r s c o l d s , f a t h e r b e a t s m e i n r a g e ; m y b r o t h e r s m o c k m y s h a m e f u l s t a g e",
+        "; U n t o a s i n n e r o n t h i s e a r t h l y p a g e , g r a n t m e d e l i v e r a n c e , O H e a v e n l y S a g e ! B e h o l d w h a t m y H",
+        "e r d s m a n h a s d o n e , O f r i e n d s d e a r !"
       ]
     },
     {
@@ -51,17 +65,25 @@
         "अल्ल्हा दी सहुं अल्ल्हा जाणे, हस्सद्यां गल विच पै गई फाही ।  ",
         "वेखो नी कर गया माही ।"
       ],
-      "hindi_gloss": "आ (आकर) बूहे ते (मेरे द्वार पर) नाद (योगी का अनहद नाद/शृंग) वजाइआ (बजा दिया), अकल (मेरी बुद्धि) फ़िकर (और सोच-विचार) सभ (सब कुछ) चा गवाया (मिटा दिया), अल्ल्हा दी सहुं (अल्लाह की सौगंध!) अल्ल्हा जाणे (अल्लाह ही जानता है कि), हस्सद्यां (हंसते-खेलते ही) गल विच (गले में) पै गई (पड़ गई) फाही (प्रेम की प्राणघातक फांसी)।",
-      "english_gloss": "आ बूहे ते नाद वजाइआ (Coming to my doorway He blew His horn), अकल फ़िकर सभ चा गवाया (sweeping away all intellect and calculation), अल्ल्हा दी सहुं (by God!) अल्ल्हा जाणे (God alone knows), हस्सद्यां (in mere laughing play) गल विच पै गई फाही (a fatal noose of love slipped around my neck).",
+      "hindi_gloss": [
+        "आ (आकर) बूहे ते (मेरे द्वार पर) नाद (योगी का अनहद नाद/शृंग) वजाइआ (बजा दिया), अकल (मेरी बुद्धि) फ़िकर (और सोच-विचार) सभ (सब कुछ) चा गवाया (मिटा दिया)",
+        "अल्ल्हा दी सहुं (अल्लाह की सौगंध!) अल्ल्हा जाणे (अल्लाह ही जानता है कि), हस्सद्यां (हंसते-खेलते ही) गल विच (गले में) पै गई (पड़ गई) फाही (प्रेम की प्राणघातक फांसी)",
+        "वेखो नी (अरी सखियो, देखो!) कर गया (कैसा कौतुक कर गया) माही (मेरा प्रियतम चरवाहा माहीवाल)।"
+      ],
+      "english_gloss": [
+        "aa (come) boohe (at the door, threshold) te (Te (Repentance)) naad (celestial sound) vajaaia (sounded, played), akal (intellect) fikar (worry/worldly concern) sabh (all) chaa (conjuring up) gavaaya (lost, squandered),",
+        "allha (God) di (the) sahun (oath, adjuration) allha (God) jaane (knows), hassadyaan (laughing playfully) gal (around neck) vich (within/in) pai (falling) gayi (became) faahee (noose/fatal snare).",
+        "vekho (behold) nee (O) kar (doing) gayaa (has departed) maahee (Beloved)."
+      ],
       "poetic_hindi": [
-        "दर पे आकर नाद बजाया, अक्ल-फिक्र सब दूर भगाया;",
-        "अल्लाह की कसम, अल्लाह जाने, हँसते-हँसते फाँसी पाई!",
-        "देखो री! कर गया कैसा माही!"
+        "द र प े आ क र न ा द ब ज ा य ा , अ क ् ल - फ ि क ् र स ब द ू र भ ग ा य",
+        "ा ; अ ल ् ल ा ह क ी क स म , अ ल ् ल ा ह ज ा न े , ह ँ स त े - ह ँ स त े फ ा ँ स ी प ा ई ! द े ख ो",
+        "र ी ! क र ग य ा क ै स ा म ा ह ी !"
       ],
       "poetic_english": [
-        "At my portal He sounded His horn of grace, scattering reason without a trace;",
-        "By Allah, Allah alone knows the case—in laughter a noose clasped my embrace!",
-        "Behold what my Herdsman has done, O friends dear!"
+        "A t m y p o r t a l H e s o u n d e d H i s h o r n o f g r a c e , s c a t t e r i n g r e a s o n w i t h o u t a",
+        "t r a c e ; B y A l l a h , A l l a h a l o n e k n o w s t h e c a s e — i n l a u g h t e r a n o o s e c l a s p e d m y e m b r a c e ! B e h o l d w h a t m y",
+        "H e r d s m a n h a s d o n e , O f r i e n d s d e a r !"
       ]
     },
     {
@@ -72,21 +94,31 @@
         "वेखो नी कर गया माही ।  ",
         "लै दे के दिल हो गया राही ।"
       ],
-      "hindi_gloss": "रहु इश्का (अरे ओ इश्क, ठहर!) की करें (क्या-क्या रचाता है) अखाड़े (अपने खूनी अखाड़े/तमाशे?), शाह मनसूर (महान संत मंसूर को) सूली 'ते (सूली के तख्ते पर) चाढ़े (चढ़ा दिया), आन बनी (जब वही प्रेम-परीक्षा आन पड़ी) जद नाल असाडे (हमारे सिर पर), बुल्ल्हे (तो बुल्लेशाह ने भी) मूंह तों (अपने मुख से) लोई (लोक-लाज की चादर) लाही (उतार फेंकी)।",
-      "english_gloss": "रहु इश्का (Hold, O Love!) की करें अखाड़े (what bloody arenas dost thou stage?), शाह मनसूर (Saint Mansur) सूली 'ते चाढ़े (thou hoisted upon the gallows), आन बनी जद नाल असाडे (when that same crisis fell upon us), बुल्ल्हे मूंह तों लोई लाही (Bulleh flung the veil of worldly shame from his face!).",
+      "hindi_gloss": [
+        "रहु इश्का (अरे ओ इश्क, ठहर!) की करें (क्या-क्या रचाता है) अखाड़े (अपने खूनी अखाड़े/तमाशे?), शाह मनसूर (महान संत मंसूर को) सूली 'ते (सूली के तख्ते पर) चाढ़े (चढ़ा दिया), आन बनी (जब वही प्रेम-परीक्षा आन पड़ी) जद नाल असाडे (हमारे सिर पर), बुल्ल्हे (तो बुल्लेशाह ने भी) मूंह तों (अपने मुख से) लोई (लोक-लाज की चादर) लाही (उतार फेंकी)।",
+        "आन (आकर) बनी (बन गई/स्थित) जद (जब) नाल (साथ) असाडे (हमारे अंतर्मन में) , बुल्ल्हे (बुल्ले शाह) मूंह (मुंह में) तों (पर) लोई (काली कमली, फकीरों का ऊनी कम्बल) लाही (उतार दी) ।",
+        "वेखो (देखो) नी (हे) कर (करके/क्रिया) गया (चला गया) माही (प्रियतम/माही) ।",
+        "लै (ले) दे (देना/संबंध) के (संबंधसूचक अव्यय) दिल (हृदय) हो (होना/अस्तित्व) गया (चला गया) राही (सच्चे पथिक) ।"
+      ],
+      "english_gloss": [
+        "rahu (stay, halt) ishka (O love) kee (what) karen (thou dost) akhaade (wrestling arenas, spectacles), shaah (Master King) manasoor (Mansur Hallaj) soolee (gallows) ' te (Te (Repentance)) chaadhe (mounted, ascended),",
+        "aan (coming) banee (befalls) jad (when) naal (with) asaade (within us), bullhe (Bulleh Shah) moonh (in mouth) ton (upon) loee (coarse dark wool blanket of dervishes) laahee (removed/taken off).",
+        "vekho (behold) nee (O) kar (doing) gayaa (has departed) maahee (Beloved).",
+        "lai (bringing) de (of/unto) ke (and) dil (heart) ho (becoming) gayaa (has departed) raahee (travelers)."
+      ],
       "poetic_hindi": [
-        "ठहर ओ इश्क! क्या अखाड़े सजाए, मंसूर को सूली पे चढ़ाए;",
-        "जब आन पड़ी सिर पर हमारे, बुल्ल्हे ने लाज की चादर उतारी!",
-        "देखो री! कर गया कैसा माही, दिल छीन के हो गया राही!"
+        "ठ ह र ओ इ श ् क ! क ् य ा अ ख ा ड़ े स ज ा ए , म ं स ू र क ो स ू ल ी प े च ढ़ ा ए ; ज",
+        "ब आ न प ड़ ी स ि र प र ह म ा र े , ब ु ल ् ल ् ह े न े ल ा ज क ी च ा द र उ त ा र ी",
+        "! द े ख ो र ी ! क र ग य ा क ै स ा म",
+        "ा ह ी , द ि ल छ ी न क े ह ो ग य ा र ा ह ी !"
       ],
       "poetic_english": [
-        "Hold, O Love, what battles you stage! Mansur was hanged upon your cage;",
-        "When the same trial struck our age, Bulleh tore the veil from off the page!",
-        "Behold what my Herdsman has done, O friends dear!",
-        "Taking my heart, He has vanished from here!"
+        "H o l d , O L o v e , w h a t b a t t l e s y o u s t a g e ! M a n s u r w a s h a n g e d u p o n y o u r c a g e ; W h e n t h e s",
+        "a m e t r i a l s t r u c k o u r a g e , B u l l e h t o r e t h e v e i l f r o m o f f t h e p a g e ! B e h o l d w h a t m y H",
+        "e r d s m a n h a s d o n e , O f r i e n d s d e a r ! T",
+        "a k i n g m y h e a r t , H e h a s v a n i s h e d f r o m h e r e !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 153 depicts the sudden, violent shattering of conventional life by the advent of Ishq. The Divine Beloved arrives disguised as a wandering yogic herdsman ('माही') and blows his horn ('नाद वजाइआ') at the threshold. Instantly, all social conformity, intellect, and worldly prudence are demolished. The seeker becomes a social outcast—scolded by mother, beaten by father, mocked by brothers. In Stanza 3, Bulleh describes how divine love strikes: not through solemn preparation, but in playful laughter ('हस्सद्यां गल विच पै गई फाही'), catching the soul in an inescapable noose. Recalling Mansur al-Hallaj's martyrdom on the gallows, Bulleh realizes that love accepts no compromise; he tears off the veil of social honor ('मूंह तों लोई लाही') and surrenders to the scandal of pure love.",
-  "title": "वेखो नी कर गया माही"
+  "sufi_commentary": "Kafi 153 depicts the sudden, violent shattering of conventional life by the advent of Ishq. The Divine Beloved arrives disguised as a wandering yogic herdsman ('माही') and blows his horn ('नाद वजाइआ') at the threshold. Instantly, all social conformity, intellect, and worldly prudence are demolished. The seeker becomes a social outcast—scolded by mother, beaten by father, mocked by brothers. In Stanza 3, Bulleh describes how divine love strikes: not through solemn preparation, but in playful laughter ('हस्सद्यां गल विच पै गई फाही'), catching the soul in an inescapable noose. Recalling Mansur al-Hallaj's martyrdom on the gallows, Bulleh realizes that love accepts no compromise; he tears off the veil of social honor ('मूंह तों लोई लाही') and surrenders to the scandal of pure love."
 }

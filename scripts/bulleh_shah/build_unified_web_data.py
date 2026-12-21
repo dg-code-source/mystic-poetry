@@ -16,8 +16,8 @@ Generates:
 import os
 import json
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_DIR = os.path.join(BASE_DIR, "data")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 OTHER_DIR = os.path.join(DATA_DIR, "other_works")
 
 # Load existing 160 Kafian data

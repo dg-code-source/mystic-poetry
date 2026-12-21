@@ -1,13 +1,16 @@
 # -*- coding: utf-8 -*-
+import os
 import sys
 import json
 import re
 
 sys.stdout.reconfigure(encoding='utf-8')
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 
-words_needed = json.load(open('data/words_to_translate.json', encoding='utf-8'))
-lex = json.load(open('data/master_complete_bilingual_lexicon.json', encoding='utf-8'))
-extracted = json.load(open('data/extracted_from_existing.json', encoding='utf-8'))
+words_needed = json.load(open(os.path.join(DATA_DIR, 'words_to_translate.json'), encoding='utf-8'))
+lex = json.load(open(os.path.join(DATA_DIR, 'master_complete_bilingual_lexicon.json'), encoding='utf-8'))
+extracted = json.load(open(os.path.join(DATA_DIR, 'extracted_from_existing.json'), encoding='utf-8'))
 
 # Check which words still need proper Hindi and English meanings
 unmapped = []
@@ -26,6 +29,7 @@ for w in words_needed:
     unmapped.append(w)
 
 print(f"Total words requiring precise classical translation: {len(unmapped)}")
-with open('data/unmapped_words.json', 'w', encoding='utf-8') as f:
+output_path = os.path.join(DATA_DIR, 'unmapped_words.json')
+with open(output_path, 'w', encoding='utf-8') as f:
     json.dump(unmapped, f, ensure_ascii=False, indent=2)
-print("Saved unmapped list to data/unmapped_words.json")
+print(f"Saved unmapped list to {output_path}")

@@ -15,21 +15,23 @@
       ],
       "hindi_gloss": [
         "रातीं (तू रातों में) जागें (जाग-जाग कर) करें (करता है) इबादत (पूजा और नमाज़ का दिखावा),",
-        "रातीं (परंतु रातों में तो) जागन (जागते रहते हैं गली के) कुत्ते (कुत्ते भी),",
+        "रातीं (परंतु रातों में तो) जागन (जागते रहते हैं गली के) कुत्ते (श्वान),",
         "तैथों (वे कुत्ते निष्ठा में तुझसे) उते (कहीं श्रेष्ठ और ऊँचे हैं) ।"
       ],
       "english_gloss": [
-        "रातीं जागें करें इबादत (thou wakest at night to perform ritual worship),",
-        "रातीं जागन कुत्ते (at night dogs keep wakeful vigil too),",
-        "तैथों उते (they are far above thee!) ।"
+        "raateen jaagen karen ibaadat (thou wakest at night to perform ritual worship),",
+        "raateen jaagan kutte (at night dogs keep wakeful vigil too),",
+        "taithon ute (they are far above thee!)."
       ],
       "poetic_hindi": [
         "रात-रात भर जाग कर करता तू इबादत का अभिमान,",
-        "रात-रात भर जागते कुत्ते, तुझसे ऊँचे उनकी शान !"
+        "रात-रात भर जागते कुत्ते,",
+        "तुझसे ऊँचे उनकी शान !"
       ],
       "poetic_english": [
         "Thou keepest vigil all the night to boast of prayer and grace;",
-        "At night the watchdogs keep their watch—they hold a higher place!"
+        "At night the watchdogs keep their watch—they",
+        "hold a higher place!"
       ]
     },
     {
@@ -44,9 +46,9 @@
         "तैथों (वे कुत्ते तुझ दंभी मनुष्य से) उते (कहीं ऊँचे हैं) ।"
       ],
       "english_gloss": [
-        "भौंकणों बन्द मूल ना हुन्दे (they never cease barking in faithful watch),",
-        "जा रूड़ी ते सुत्ते (and go to sleep contented upon the dung-heap),",
-        "तैथों उते (they are far above thee!) ।"
+        "bhaunkanon band mool na hunde (they never cease barking in faithful watch),",
+        "ja roodee te sutte (and go to sleep contented upon the dung-heap),",
+        "taithon ute (they are far above thee!)."
       ],
       "poetic_hindi": [
         "मालिक की रखवाली में भौंकते, पल भर न बंद होते,",
@@ -71,9 +73,9 @@
         "तैथों (वे निष्ठावान कुत्ते तुझसे) उते (कहीं ऊँचे हैं) ।"
       ],
       "english_gloss": [
-        "ख़सम आपने दा दर ना छड्डदे (they never abandon their master's threshold),",
-        "भावें वज्जन जुत्ते (even though beaten with shoes and sticks),",
-        "तैथों उते (they are far above thee!) ।"
+        "khasam aapane da dar na chhaddade (they never abandon their master's threshold),",
+        "bhaaven vajjan jutte (even though beaten with shoes and sticks),",
+        "taithon ute (they are far above thee!)."
       ],
       "poetic_hindi": [
         "मालिक का दर कभी न छोड़ें, चाहे जूतियां बरसें सिर पे,",
@@ -93,14 +95,14 @@
         "तैथों उते ।"
       ],
       "hindi_gloss": [
-        "बुल्ल्हे शाह (बुल्ले शाह कहते हैं कि ऐ मन, तू भी ऐसी वफादारी और प्रेम का) कोई (कोई) रख़त (सामग्री/पूंजी) वेहाज (खरीद/अर्जित) लै (ले),",
-        "नहीं (अन्यथा परमात्मा के दरबार में यह समर्पण की) ते (तो) बाज़ी (बाजी) लै गए (जीत ले जाएँगे ये निष्कपट) कुत्ते (कुत्ते),",
+        "बुल्ल्हे शाह (बुल्ले शाह कहते हैं कि ऐ मन, तू भी ऐसी वफादारी और प्रेम का) कोई (अनिश्चित व्यक्ति) रख़त (सामग्री/पूंजी) वेहाज (खरीद/अर्जित) लै (ले),",
+        "नहीं (अन्यथा परमात्मा के दरबार में यह समर्पण की) ते (तो) बाज़ी (बाजी) लै गए (जीत ले जाएँगे ये निष्कपट) कुत्ते (श्वान),",
         "तैथों (और वे सदा सिद्ध होंगे तुझसे) उते (कहीं श्रेष्ठ और ऊँचे) ।"
       ],
       "english_gloss": [
-        "बुल्ल्हे शाह कोई रख़त वेहाज लै (Bulleh Shah: purchase some true provision of selfless devotion),",
-        "नहीं ते बाज़ी लै गए कुत्ते (otherwise the dogs will win the game of Love),",
-        "तैथों उते (they will stand far above thee!) ।"
+        "bullhe shaah koee rakhat vehaaj lai (Bulleh Shah: purchase some true provision of selfless devotion),",
+        "naheen te baajee lai gae kutte (otherwise the dogs will win the game of Love),",
+        "taithon ute (they will stand far above thee!)."
       ],
       "poetic_hindi": [
         "बुल्ले शाह: कुछ प्रेम-पूंजी कमा ले, सच्ची वफ़ा का सौदा कर,",

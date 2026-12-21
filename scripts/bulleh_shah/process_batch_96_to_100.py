@@ -7,8 +7,8 @@ Completes Part 2 (भाग 2: काफ़ियां 51-100).
 import json
 import os
 
-BASE_DIR = r"c:\my-code\Bulleh-Shah"
-DATA_DIR = os.path.join(BASE_DIR, "data")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 KAFIAN_DIR = os.path.join(DATA_DIR, "kafian")
 CHECKPOINT_FILE = os.path.join(DATA_DIR, "checkpoint.json")
 LEXICON_FILE = os.path.join(DATA_DIR, "punjabi_sufi_lexicon.json")

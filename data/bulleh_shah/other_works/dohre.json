@@ -6,23 +6,23 @@
     "lines_annotated": [
       {
         "original": "आपने तन दी ख़बर ना काई, साजन दी ख़बर ल्यावे कौण।",
-        "hindi_gloss": "आपने (अपने) तन (शरीर के) दी (की) ख़बर (सुध) ना (नहीं) काई (कोई) , साजन (प्रियतम) दी (की) ख़बर (सुध) ल्यावे (लाए) कौण (कौन हूँ) ।",
-        "english_gloss": "aapane (one's own) tan (body) di (the) khabar (heed) naa (not/nor) kaaee (any) , saajan (Beloved) di (the) khabar (heed) lyaave (brings) kaun (am) ."
+        "hindi_gloss": "आपने (अपने) तन (शरीर) दी (की) ख़बर (सुध/समाचार) ना (नहीं) काई (कोई) , साजन (प्रियतम) दी (की) ख़बर (सुध/समाचार) ल्यावे (लाए) कौण (कौन हूँ) ।",
+        "english_gloss": "aapane (one's own) tan (body) di (the) khabar (heed) naa (not/nor) kaaee (any), saajan (Beloved) di (the) khabar (heed) lyaave (brings) kaun (am)."
       },
       {
         "original": "ना हूं ख़ाकी ना हूं आतश , ना हूं पानी पउन ।",
-        "hindi_gloss": "ना (नहीं) हूं (हूँ) ख़ाकी (मिट्टी का बना) ना (नहीं) हूं (हूँ) आतश (अग्नि) , ना (नहीं) हूं (हूँ) पानी (जल) पउन (पवन/वायु) ।",
-        "english_gloss": "naa (not/nor) hoon (I am) khaakee (earthly/mortal) naa (not/nor) hoon (I am) aatash (fire) , naa (not/nor) hoon (I am) paanee (water) paun (wind/vital breath) ."
+        "hindi_gloss": "ना (नहीं) हूं (हूँ/अस्तित्व) ख़ाकी (मिट्टी का बना) ना (नहीं) हूं (हूँ/अस्तित्व) आतश (अग्नि) , ना (नहीं) हूं (हूँ/अस्तित्व) पानी (जल) पउन (पवन/वायु) ।",
+        "english_gloss": "naa (not/nor) hoon (I am) khaakee (earthly/mortal) naa (not/nor) hoon (I am) aatash (fire), naa (not/nor) hoon (I am) paanee (water) paun (wind/vital breath)."
       },
       {
         "original": "कुप्पे विच रोड़ खड़कदे , मूरख आखन बोले कौन ।",
-        "hindi_gloss": "कुप्पे (मशक/चमड़े का बर्तन) विच (में/भीतर) रोड़ (कंकड़) खड़कदे (खड़कते/ध्वनि करते हैं) , मूरख (अज्ञानी/मूर्ख) आखन (कहते हैं) बोले (बोलता है) कौन (कौन व्यक्ति/किसे) ।",
-        "english_gloss": "kuppe (hollow leather flask) vich (within/in) rod (pebbles) khadakade (rattle/clink) , moorakh (fool/ignorant) aakhan (they say) bole (speaks/utters) kaun (who) ."
+        "hindi_gloss": "कुप्पे (मशक/चमड़े का बर्तन) विच (में/भीतर) रोड़ (कंकड़) खड़कदे (खड़कते/ध्वनि करते हैं) , मूरख (अज्ञानी/मूर्ख) आखन (कहते हैं) बोले (बोलता/कहता है) कौन (कौन व्यक्ति) ।",
+        "english_gloss": "kuppe (hollow leather flask) vich (within/in) rod (pebbles) khadakade (rattle/clink), moorakh (fool/ignorant) aakhan (they say) bole (speaks/utters) kaun (who)."
       },
       {
         "original": "बुल्ल्हा साईं घट घट रव्या,ज्युं आटे विच लौन ।",
-        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) साईं (स्वामी/ईश्वर) घट (हृदय/अंतःकरण) घट (हृदय/अंतःकरण) रव्या (समाया हुआ) , ज्युं (जैसे/ज्यों) आटे (आटे में) विच (में/भीतर) लौन (नमक) ।",
-        "english_gloss": "bullhaa (O Bulleh!) saaeen (Lord) ghat (heart/inner being) ghat (heart/inner being) ravyaa (permeating) , jyun (just as) aate (in flour/meal) vich (within/in) laun (salt) ."
+        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) साईं (स्वामी/ईश्वर) घट (हृदय/पात्र) घट (हृदय/पात्र) रव्या (समाया हुआ) , ज्युं (जैसे/ज्यों) आटे (आटे में) विच (में/भीतर) लौन (नमक) ।",
+        "english_gloss": "bullhaa (O Bulleh!) saaeen (Lord) ghat (heart/inner being) ghat (heart/inner being) ravyaa (permeating), jyun (just as) aate (in flour/meal) vich (within/in) laun (salt)."
       }
     ],
     "poetic_hindi": [
@@ -46,23 +46,23 @@
     "lines_annotated": [
       {
         "original": "अल्ल्हा तों मैं ते करज़ बणायआ, हत्थों तूं मेरा करज़ाई ।",
-        "hindi_gloss": "अल्ल्हा (अल्लाह/परमेश्वर) तों (पर) मैं (मैंने) ते (ता (तौबा व पश्चाताप)) करज़ (ऋण/कर्ज) बणायआ (बनाया) , हत्थों (हाथों से) तूं (तू) मेरा (मेरा/अधीन) करज़ाई (ऋणी/कर्जदार) ।",
-        "english_gloss": "allha (God) ton (upon) main (I) te (Te (Repentance)) karaz (spiritual debt) banaayaaa (fashioned) , hatthon (from hands) toon (thou) meraa (my/mine) karazaaee (debtor) ."
+        "hindi_gloss": "अल्ल्हा (अल्लाह/परमेश्वर) तों (पर) मैं (स्वयं/वक्ता) ते (ता (तौबा व पश्चाताप)) करज़ (ऋण/कर्ज) बणायआ (बनाया) , हत्थों (हाथों से) तूं (तू) मेरा (स्वयं का) करज़ाई (ऋणी/कर्जदार) ।",
+        "english_gloss": "allha (God) ton (upon) main (I) te (Te (Repentance)) karaz (spiritual debt) banaayaaa (fashioned), hatthon (from hands) toon (thou) meraa (my/mine) karazaaee (debtor)."
       },
       {
         "original": "ओथे तां मेरी प्रवरिश कीती, जित्थे किसे नूं ख़बर ना काई ।",
-        "hindi_gloss": "ओथे (वहाँ) तां (तो) मेरी (मेरी जीवन-) प्रवरिश (पालन-पोषण) कीती (बना दिया) , जित्थे (जहाँ कहीं भी) किसे (किसी) नूं (को) ख़बर (सुध) ना (नहीं) काई (कोई) ।",
-        "english_gloss": "othe (there) taan (then) meri (my life's) pravarish (sustenance/nurture) keetee (made) , jitthe (wherever) kise (anyone) noon (unto) khabar (heed) naa (not/nor) kaaee (any) ."
+        "hindi_gloss": "ओथे (वहाँ) तां (तो) मेरी (मुझसे संबंधित) प्रवरिश (पालन-पोषण) कीती (बना दिया) , जित्थे (जहाँ कहीं भी) किसे (किसी) नूं (को) ख़बर (सुध/समाचार) ना (नहीं) काई (कोई) ।",
+        "english_gloss": "othe (there) taan (then) meri (my life's) pravarish (sustenance/nurture) keetee (made), jitthe (wherever) kise (anyone) noon (unto) khabar (heed) naa (not/nor) kaaee (any)."
       },
       {
         "original": "ओथों तांहीं आए एथे , जां पहलों रोज़ी आई ।",
-        "hindi_gloss": "ओथों (वहाँ से) तांहीं (तभी) आए (आ गए) एथे (यहाँ) , जां (जब) पहलों (पहले) रोज़ी (आजीविका/प्रारब्ध) आई (आई है) ।",
-        "english_gloss": "othon (from thence) taanheen (that is why) aaye (came) ethe (here) , jaan (when) pahalon (first) rozee (daily bread/destiny) aaee (has come) ."
+        "hindi_gloss": "ओथों (वहाँ से) तांहीं (तभी) आए (आ पहुँचे) एथे (यहाँ) , जां (जब) पहलों (पहले) रोज़ी (आजीविका/प्रारब्ध) आई (आ पहुँची) ।",
+        "english_gloss": "othon (from thence) taanheen (that is why) aaye (came) ethe (here), jaan (when) pahalon (first) rozee (daily bread/destiny) aaee (has come)."
       },
       {
         "original": "बुल्ल्हे शाह है आशक उसदा, जिस तहकीक हकीकत पाई ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) है (है कि) आशक (सच्चा प्रेमी) उसदा (उसका) , जिस (जिसके विरह में) तहकीक (प्रत्यक्ष साक्षात्कार) हकीकत (परम वास्तविकता) पाई (पाई/प्राप्त की) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) hai (is) aashak (true lover) usadaa (his/its) , jis (for whom) tahakeek (direct realization) hakeekat (ultimate reality) paaee (attained) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) है (वर्तमान स्थिति) आशक (सच्चा प्रेमी) उसदा (उसका) , जिस (संबंधवाचक) तहकीक (प्रत्यक्ष साक्षात्कार) हकीकत (परम वास्तविकता) पाई (पाई/प्राप्त की) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) hai (is) aashak (true lover) usadaa (his/its), jis (for whom) tahakeek (direct realization) hakeekat (ultimate reality) paaee (attained)."
       }
     ],
     "poetic_hindi": [
@@ -87,22 +87,22 @@
       {
         "original": "अरबा-अनासर महल बणायो, विच वड़ बैठा आपे ।",
         "hindi_gloss": "अरबा (चार तत्व/चार मूल (अरबा)) - अनासर (पंचतत्व (अनासिर)) महल (भव्य प्रासाद/महल) बणायो (बनाया) , विच (में/भीतर) वड़ (प्रवेश करो) बैठा (बैठा हुआ) आपे (स्वयं ही) ।",
-        "english_gloss": "arbaa (four primary elements) - anaasar (cosmic elements (anasir)) mahal (mansion/palace) banaayo (fashioned/created) , vich (within/in) vad (enter) baithaa (seated) aape (Thyself) ."
+        "english_gloss": "arbaa (four primary elements) - anaasar (cosmic elements (anasir)) mahal (mansion/palace) banaayo (fashioned/created), vich (within/in) vad (enter) baithaa (seated) aape (Thyself)."
       },
       {
         "original": "आपे कुड़ियां आपे नींगर, आपे बणना एं मापे ।",
         "hindi_gloss": "आपे (स्वयं ही) कुड़ियां (युवतियां) आपे (स्वयं ही) नींगर (युवा/किशोर) , आपे (स्वयं ही) बणना (बनना) एं (है) मापे (माता-पिता) ।",
-        "english_gloss": "aape (Thyself) kudiyaan (maidens) aape (Thyself) neengar (youthful boy/lad) , aape (Thyself) bananaa (to become) en (you) maape (parents) ."
+        "english_gloss": "aape (Thyself) kudiyaan (maidens) aape (Thyself) neengar (youthful boy/lad), aape (Thyself) bananaa (to become) en (you) maape (parents)."
       },
       {
         "original": "आपे मरें ते आपे जीवें, आपे करें स्यापे ।",
         "hindi_gloss": "आपे (स्वयं ही) मरें (मरता है) ते (ता (तौबा व पश्चाताप)) आपे (स्वयं ही) जीवें (जैसे/ज्यों) , आपे (स्वयं ही) करें (करता है) स्यापे (मातम/विलाप) ।",
-        "english_gloss": "aape (Thyself) maren (dies) te (Te (Repentance)) aape (Thyself) jeeven (as/just like) , aape (Thyself) karen (thou dost) syaape (mourning/lamentation) ."
+        "english_gloss": "aape (Thyself) maren (dies) te (Te (Repentance)) aape (Thyself) jeeven (as/just like), aape (Thyself) karen (thou dost) syaape (mourning/lamentation)."
       },
       {
         "original": "बुल्ल्हआ जो कुझ कुदरत रब्ब दी, आपे आप सिंञापे ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) जो (जिससे) कुझ (कुछ) कुदरत (सृष्टि के सौन्दर्य के) रब्ब (परमात्मा ने) दी (की) , आपे (स्वयं ही) आप (अहंकार/अस्तित्व) सिंञापे (पहचाना जाए) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) jo (that) kujh (something) kudrat (with Nature's splendor) rabb (God) di (the) , aape (Thyself) aap (selfhood/ego) sinnyaape (is recognized) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) जो (संबंधवाचक सर्वनाम) कुझ (कुछ) कुदरत (सृष्टि के सौन्दर्य के) रब्ब (परमात्मा ने) दी (की) , आपे (स्वयं ही) आप (स्वयं) सिंञापे (पहचाना जाए) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) jo (that) kujh (something) kudrat (with Nature's splendor) rabb (God) di (the), aape (Thyself) aap (selfhood/ego) sinnyaape (is recognized)."
       }
     ],
     "poetic_hindi": [
@@ -126,24 +126,22 @@
     "lines_annotated": [
       {
         "original": "भट्ठ नमाज़ां ते चिकड़ रोज़े, कलमे ते फिर गई स्याही ।",
-        "hindi_gloss": "भट्ठ (भट्ठी में) नमाज़ां (नमाज़ें) ते (ता (तौबा व पश्चाताप)) चिकड़ (कीचड़ में) रोज़े (उपवास/रोज़ा) , कलमे (पवित्र कलमे) ते (ता (तौबा व पश्चाताप)) फिर (फिर भी) गई (गई अपनी) स्याही (कालिमा/स्याही) ।",
-        "english_gloss": "bhatth (furnace/kiln) namaazaan (prayers) te (Te (Repentance)) chikad (mire/mud) roze (fasts) , kalame (holy creed) te (Te (Repentance)) phir (then) gayi (became) syaahee (darkness/ink of sin) ."
+        "hindi_gloss": "भट्ठ (भट्ठी में) नमाज़ां (नमाज़ें) ते (ता (तौबा व पश्चाताप)) चिकड़ (कीचड़ में) रोज़े (उपवास/रोज़ा) , कलमे (पवित्र कलमे) ते (ता (तौबा व पश्चाताप)) फिर (पुनः/इसके बाद) गई (चली गई) स्याही (कालिमा/स्याही) ।",
+        "english_gloss": "bhatth (furnace/kiln) namaazaan (prayers) te (Te (Repentance)) chikad (mire/mud) roze (fasts), kalame (holy creed) te (Te (Repentance)) phir (then) gayi (became) syaahee (darkness/ink of sin)."
       },
       {
         "original": "बुल्ल्हे शाह शहु अन्दरों मिल्या, भुल्ली फिरे लुकाई ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) शहु (स्वामी/प्रियतम (परमात्मा)) अन्दरों (भीतर से) मिल्या (मिला) , भुल्ली (भूल गई) फिरे (भटके) लुकाई (संसार के लोग) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) shahu (Beloved Lord) andaron (from within) milyaa (united with) , bhullee (forgot/erred) phire (wanders) lukaaee (mortals/people) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) शहु (स्वामी/प्रियतम (परमात्मा)) अन्दरों (भीतर से) मिल्या (मिला) , भुल्ली (भूल गई) फिरे (भटके) लुकाई (संसार के लोग) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) shahu (Beloved Lord) andaron (from within) milyaa (united with), bhullee (forgot/erred) phire (wanders) lukaaee (mortals/people)."
       }
     ],
     "poetic_hindi": [
-      "भट्ठी में झोंको नमाज़ें, कीचड़ सम रोज़े जान,",
-      "कलमे पर स्याही फिर गई, जब अंतर मिला भगवान!",
-      "बुल्ले शाह! प्रियतम अंदर पाया, बाहर भटके अज्ञान!"
+      "भट्ठी में नमाज़ें, कीचड़ में रोज़े, कलम की स्याही फिर गई,",
+      "बुल्ले शाह! प्रियतम भीतर मिला, भूला संसार भटकता फिरे!"
     ],
     "poetic_english": [
-      "Into the kiln cast formal prayers, like mud let fastings lie,",
-      "Black ink has washed the sacred creed, as Truth unveiled the eye!",
-      "Bulleh Shah found the Lord within, while world roams blind and high!"
+      "Prayers cast in the kiln, fasts in mire, the pen's ink has run away,",
+      "Bulleh Shah found the Lord within, while the deluded world wanders astray!"
     ],
     "sufi_commentary": "बुल्ले शाह का क्रांतिकारी उद्घोष। वे कहते हैं कि यदि हृदय में निष्कपट प्रेम नहीं, तो केवल बाह्य धार्मिक अनुष्ठान (नमाज़, रोज़ा) व्यर्थ का भार हैं। जब परमात्मा का साक्षात्कार अंतःकरण में हो गया, तो समस्त बाह्य औपचारिकताओं से मुक्ति मिल जाती है।"
   },
@@ -154,13 +152,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हा कसर नाम कसूर है, ओथे मूंहों ना सकन बोल ।",
-        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) कसर (कमी/त्रुटि) नाम (प्रभु-नाम) कसूर (कसूर नगर/त्रुटि) है (है कि) , ओथे (वहाँ) मूंहों (मुख से) ना (नहीं) सकन (सकें) बोल (वाणी/वचन) ।",
-        "english_gloss": "bullhaa (O Bulleh!) kasar (shortcoming/defect) naam (Divine Name) kasoor (town of Kasur / fault) hai (is) , othe (there) moonhon (from the lips) naa (not/nor) sakan (they can/may) bol (word/speech) ."
+        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) कसर (कमी/त्रुटि) नाम (नाम/स्मरण) कसूर (कसूर नगर/त्रुटि) है (वर्तमान स्थिति) , ओथे (वहाँ) मूंहों (मुख से) ना (नहीं) सकन (सकें) बोल (वाणी/वचन) ।",
+        "english_gloss": "bullhaa (O Bulleh!) kasar (shortcoming/defect) naam (Divine Name) kasoor (town of Kasur / fault) hai (is), othe (there) moonhon (from the lips) naa (not/nor) sakan (they can/may) bol (word/speech)."
       },
       {
         "original": "ओथे सच्चे गरदन मारीए, ओथे झूठे करन कलोल ।",
-        "hindi_gloss": "ओथे (वहाँ) सच्चे (सत्यवादी के) गरदन (गर्दन/ग्रीवा) मारीए (मारना चाहिए) , ओथे (वहाँ) झूठे (मिथ्यावादी) करन (करती हैं) कलोल (आमोद-प्रमोद/मौज) ।",
-        "english_gloss": "othe (there) sachche (truthful one) gardan (neck) maareee (one should slay) , othe (there) jhoothe (liars) karan (make) kalol (merriment/play) ."
+        "hindi_gloss": "ओथे (वहाँ) सच्चे (सत्यवादी) गरदन (गर्दन/ग्रीवा) मारीए (मारना चाहिए) , ओथे (वहाँ) झूठे (मिथ्यावादी) करन (करती हैं) कलोल (आमोद-प्रमोद/मौज) ।",
+        "english_gloss": "othe (there) sachche (truthful one) gardan (neck) maareee (one should slay), othe (there) jhoothe (liars) karan (make) kalol (merriment/play)."
       }
     ],
     "poetic_hindi": [
@@ -180,13 +178,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हे चल बावरचीखाने यार दे, जित्थे कोहा कोही हो ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) चल (चल पड़/प्रस्थान कर) बावरचीखाने (रसोईघर में) यार (सखा/प्रियतम) दे (के/पास) , जित्थे (जहाँ कहीं भी) कोहा (काटना/बलि) कोही (कोस भर/वध किया) हो (होकर) ।",
-        "english_gloss": "bullhe (Bulleh Shah) chal (depart/walk forth) baavarchikhaane (in the kitchen) yaar (Friend/Beloved) de (of/unto) , jitthe (wherever) kohaa (slaughter) kohee (slaughtered/measured kos) ho (becoming) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) चल (प्रस्थान कर/चल पड़) बावरचीखाने (रसोईघर में) यार (प्रियतम/सखा) दे (देना/संबंध) , जित्थे (जहाँ कहीं भी) कोहा (काटना/बलि) कोही (कोस भर/वध किया) हो (होना/अस्तित्व) ।",
+        "english_gloss": "bullhe (Bulleh Shah) chal (depart/walk forth) baavarchikhaane (in the kitchen) yaar (Friend/Beloved) de (of/unto), jitthe (wherever) kohaa (slaughter) kohee (slaughtered/measured kos) ho (becoming)."
       },
       {
         "original": "ओथे मोटे कुस्सन बक्करे, तूं लिस्सा मिले ना ढो ।",
         "hindi_gloss": "ओथे (वहाँ) मोटे (स्थूल/भारी) कुस्सन (कटते हैं) बक्करे (बकरे (अहंकार)) , तूं (तू) लिस्सा (दुर्बल/कमज़ोर) मिले (मुझे प्राप्त हो) ना (नहीं) ढो (ढोना/निकट लाना) ।",
-        "english_gloss": "othe (there) mote (thick/dense) kussan (are slaughtered) bakkare (goats of ego) , toon (thou) lissaa (feeble/weak) mile (to obtain) naa (not/nor) dho (to bear/bring near) ."
+        "english_gloss": "othe (there) mote (thick/dense) kussan (are slaughtered) bakkare (goats of ego), toon (thou) lissaa (feeble/weak) mile (to obtain) naa (not/nor) dho (to bear/bring near)."
       }
     ],
     "poetic_hindi": [
@@ -207,22 +205,22 @@
       {
         "original": "बुल्ल्हे नूं लोक मत्तीं देंदे, बुल्ल्हआ तूं जा बहु मसीती ।",
         "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) नूं (को) लोक (संसारी लोग) मत्तीं (बुद्धि/सद्-मम्मतियों) देंदे (वे देते) , बुल्ल्हआ (हे बुल्ले शाह!) तूं (तू) जा (जाकर) बहु (अनेक) मसीती (मस्जिद में) ।",
-        "english_gloss": "bullhe (Bulleh Shah) noon (unto) lok (worldly people) matteen (wise counsels/admonitions) dende (He gives) , bullhaaa (O Bulleh!) toon (thou) ja (going) bahu (many) maseetee (in the mosque) ."
+        "english_gloss": "bullhe (Bulleh Shah) noon (unto) lok (worldly people) matteen (wise counsels/admonitions) dende (He gives), bullhaaa (O Bulleh!) toon (thou) ja (going) bahu (many) maseetee (in the mosque)."
       },
       {
         "original": "विच मसीतां की कुझ हुन्दा, जो दिलों नमाज़ ना कीती ।",
-        "hindi_gloss": "विच (में/भीतर) मसीतां (मस्जिदों में) की (क्या) कुझ (कुछ) हुन्दा (होता है) , जो (जिससे) दिलों (हृदय से) नमाज़ (प्रार्थना) ना (नहीं) कीती (बना दिया) ।",
-        "english_gloss": "vich (within/in) maseetaan (in mosques) kee (what) kujh (something) hundaa (happens/occurs) , jo (that) dilon (from the heart) namaaz (prayer) naa (not/nor) keetee (made) ."
+        "hindi_gloss": "विच (में/भीतर) मसीतां (मस्जिदों में) की (संबंधसूचक/किया) कुझ (कुछ) हुन्दा (होता है) , जो (संबंधवाचक सर्वनाम) दिलों (हृदय से) नमाज़ (प्रार्थना) ना (नहीं) कीती (बना दिया) ।",
+        "english_gloss": "vich (within/in) maseetaan (in mosques) kee (what) kujh (something) hundaa (happens/occurs), jo (that) dilon (from the heart) namaaz (prayer) naa (not/nor) keetee (made)."
       },
       {
         "original": "बाहरों पाक कीते की हुन्दा, जे अन्दरों ना गई पलीती ।",
-        "hindi_gloss": "बाहरों (बाहर से) पाक (पवित्र/निर्मल) कीते (किए हुए) की (क्या) हुन्दा (होता है) , जे (यदि) अन्दरों (भीतर से) ना (नहीं) गई (गई अपनी) पलीती (अपवित्रता/मैल) ।",
-        "english_gloss": "baaharon (from outside) paak (pure/holy) keete (done/performed) kee (what) hundaa (happens/occurs) , je (if) andaron (from within) naa (not/nor) gayi (became) paleetee (filth/impurity) ."
+        "hindi_gloss": "बाहरों (बाहर से) पाक (पवित्र/निर्मल) कीते (किए हुए) की (संबंधसूचक/किया) हुन्दा (होता है) , जे (यदि) अन्दरों (भीतर से) ना (नहीं) गई (चली गई) पलीती (अपवित्रता/मैल) ।",
+        "english_gloss": "baaharon (from outside) paak (pure/holy) keete (done/performed) kee (what) hundaa (happens/occurs), je (if) andaron (from within) naa (not/nor) gayi (became) paleetee (filth/impurity)."
       },
       {
         "original": "बिन मुरशद कामल बुल्ल्हआ,तेरी ऐवें गई इबादत कीती।",
-        "hindi_gloss": "बिन (बिना) मुरशद (सद्गुरु/मार्गदर्शक) कामल (पूर्ण/सिद्ध) बुल्ल्हआ (हे बुल्ले शाह!) , तेरी (सदा तेरी ही) ऐवें (व्यर्थ/यूँ ही) गई (गई अपनी) इबादत (प्रार्थना/भक्ति) कीती (बना दिया) ।",
-        "english_gloss": "bin (without) murashad (spiritual guide/Master) kaamal (perfect/realized) bullhaaa (O Bulleh!) , teri (yours alone) aiven (in vain) gayi (became) ibaadat (worship/devotion) keetee (made) ."
+        "hindi_gloss": "बिन (बिना) मुरशद (सद्गुरु/मार्गदर्शक) कामल (पूर्ण/सिद्ध) बुल्ल्हआ (हे बुल्ले शाह!) , तेरी (तुम्हारी) ऐवें (व्यर्थ/यूँ ही) गई (चली गई) इबादत (प्रार्थना/भक्ति) कीती (बना दिया) ।",
+        "english_gloss": "bin (without) murashad (spiritual guide/Master) kaamal (perfect/realized) bullhaaa (O Bulleh!), teri (yours alone) aiven (in vain) gayi (became) ibaadat (worship/devotion) keetee (made)."
       }
     ],
     "poetic_hindi": [
@@ -246,13 +244,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हे कोलों चुल्ल्हा चंगा, जिस पर ताअम पकाई दा ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) कोलों (से/पास से) चुल्ल्हा (चूल्हा) चंगा (उत्तम/भला) , जिस (जिसके विरह में) पर (किन्तु/परन्तु) ताअम (भोजन/रोटी) पकाई (पकाई/परिपक्व की) दा (द्वारा) ।",
-        "english_gloss": "bullhe (Bulleh Shah) kolon (from) chullhaa (cooking hearth) changaa (good/wholesome) , jis (for whom) par (but/upon) taaam (meal/food) pakaaee (baked/cooked) da (of) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) कोलों (से/पास से) चुल्ल्हा (चूल्हा) चंगा (उत्तम/भला) , जिस (संबंधवाचक) पर (ऊपर/किंतु) ताअम (भोजन/रोटी) पकाई (पकाई/परिपक्व की) दा (द्वारा) ।",
+        "english_gloss": "bullhe (Bulleh Shah) kolon (from) chullhaa (cooking hearth) changaa (good/wholesome), jis (for whom) par (but/upon) taaam (meal/food) pakaaee (baked/cooked) da (of)."
       },
       {
         "original": "रल फ़कीरां मजलिस कीती, भोरा भोरा खाई दा ।",
         "hindi_gloss": "रल (मिलकर) फ़कीरां (फकीरों/दरवेशों को) मजलिस (सभा/संगत) कीती (बना दिया) , भोरा (तनिक/टुकड़ा) भोरा (तनिक/टुकड़ा) खाई (खाई/खड्डा) दा (द्वारा) ।",
-        "english_gloss": "ral (together) fakeeraan (unto ascetic fakirs) majalis (spiritual assembly) keetee (made) , bhoraa (morsel/crumb) bhoraa (morsel/crumb) khaaee (trench/consumed) da (of) ."
+        "english_gloss": "ral (together) fakeeraan (unto ascetic fakirs) majalis (spiritual assembly) keetee (made), bhoraa (morsel/crumb) bhoraa (morsel/crumb) khaaee (trench/consumed) da (of)."
       }
     ],
     "poetic_hindi": [
@@ -272,13 +270,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हे शाह चल ओथे चलीए, जित्थे सारे होवन अन्न्हे ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) चल (चल पड़/प्रस्थान कर) ओथे (वहाँ) चलीए (चलना चाहिए) , जित्थे (जहाँ कहीं भी) सारे (समस्त) होवन (होना) अन्न्हे (अंधे) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) chal (depart/walk forth) othe (there) chaleee (one should depart) , jitthe (wherever) saare (all through) hovan (to be/occur) annhe (blind) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) चल (प्रस्थान कर/चल पड़) ओथे (वहाँ) चलीए (चलना चाहिए) , जित्थे (जहाँ कहीं भी) सारे (समस्त) होवन (होना) अन्न्हे (अंधे) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) chal (depart/walk forth) othe (there) chaleee (one should depart), jitthe (wherever) saare (all through) hovan (to be/occur) annhe (blind)."
       },
       {
         "original": "ना कोई साडी कदर (ज़ात) पछाणे, ना कोई सानूं मन्ने ।",
-        "hindi_gloss": "ना (नहीं) कोई (कोई भी) साडी (हमारी) कदर (मूल्य/प्रतिष्ठा) ( ज़ात (जाति/कुल) ) पछाणे (पहचानेगा) , ना (नहीं) कोई (कोई भी) सानूं (हमें) मन्ने (माने/स्वीकार करे) ।",
-        "english_gloss": "naa (not/nor) koyi (anyone) saadee (our) kadar (worth/honor) ( zaat (caste/lineage) ) pachhaane (can recognize) , naa (not/nor) koyi (anyone) saanoon (to us) manne (obeys/believes) ."
+        "hindi_gloss": "ना (नहीं) कोई (अनिश्चित व्यक्ति) साडी (हमारी) कदर (मूल्य/प्रतिष्ठा) ( ज़ात (जाति/कुल) ) पछाणे (पहचानेगा) , ना (नहीं) कोई (अनिश्चित व्यक्ति) सानूं (हमें) मन्ने (माने/स्वीकार करे) ।",
+        "english_gloss": "naa (not/nor) koyi (anyone) saadee (our) kadar (worth/honor) ( zaat (caste/lineage) ) pachhaane (can recognize), naa (not/nor) koyi (anyone) saanoon (to us) manne (obeys/believes)."
       }
     ],
     "poetic_hindi": [
@@ -298,13 +296,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हे शाह उह कौन है, उतम तेरा यार ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) उह (उसे) कौन (कौन व्यक्ति/किसे) है (है कि) , उतम (सर्वश्रेष्ठ/उत्तम) तेरा (तेरा/तुम्हारा) यार (सखा/प्रियतम) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) uh (him) kaun (who) hai (is) , utam (sublime/supreme) teraa (thy/thine) yaar (Friend/Beloved) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) उह (उसे) कौन (कौन व्यक्ति) है (वर्तमान स्थिति) , उतम (सर्वश्रेष्ठ/उत्तम) तेरा (तुम्हारा) यार (प्रियतम/सखा) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) uh (him) kaun (who) hai (is), utam (sublime/supreme) teraa (thy/thine) yaar (Friend/Beloved)."
       },
       {
         "original": "ओसे के हाथ कुरान है, ओसे गल ज़ुन्नार ।",
-        "hindi_gloss": "ओसे (उसी प्यारे) के (करके) हाथ (कर) कुरान (पवित्र क़ुरआन) है (है कि) , ओसे (उसी प्यारे) गल (गले में) ज़ुन्नार (जनेऊ (यज्ञोपवीत)) ।",
-        "english_gloss": "ose (with Him alone) ke (and) haath (hand) kuraan (Holy Quran) hai (is) , ose (with Him alone) gal (around neck) zunnaar (sacred thread) ."
+        "hindi_gloss": "ओसे (उसी प्यारे) के (संबंधसूचक अव्यय) हाथ (कर/पाणि) कुरान (पवित्र क़ुरआन) है (वर्तमान स्थिति) , ओसे (उसी प्यारे) गल (गले में) ज़ुन्नार (जनेऊ (यज्ञोपवीत)) ।",
+        "english_gloss": "ose (with Him alone) ke (and) haath (hand) kuraan (Holy Quran) hai (is), ose (with Him alone) gal (around neck) zunnaar (sacred thread)."
       }
     ],
     "poetic_hindi": [
@@ -324,13 +322,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ अच्छे दिन ते पिच्छे गए, जब हर से किया ना हेत ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) अच्छे (शुभ/अच्छे) दिन (दिवस) ते (ता (तौबा व पश्चाताप)) पिच्छे (पीछे) गए (बीतते) , जब (जब/जिस काल) हर (भगवान/हरि) से (सा (साबित-क़दम निष्ठा)) किया (किया/संपन्न किया) ना (नहीं) हेत (स्नेह/प्रीति) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) achchhe (fair/good) din (day) te (Te (Repentance)) pichchhe (behind) gaye (went) , jab (when) har (Lord Hari/God) se (Se (Steadfastness)) kiyaa (performed/done) naa (not/nor) het (love/affection) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) अच्छे (शुभ/अच्छे) दिन (दिवस) ते (ता (तौबा व पश्चाताप)) पिच्छे (पीछे) गए (चले गए/बीते) , जब (जिस समय) हर (भगवान/हरि) से (स्रोत/माध्यम) किया (सम्पन्न किया) ना (नहीं) हेत (स्नेह/प्रीति) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) achchhe (fair/good) din (day) te (Te (Repentance)) pichchhe (behind) gaye (went), jab (when) har (Lord Hari/God) se (Se (Steadfastness)) kiyaa (performed/done) naa (not/nor) het (love/affection)."
       },
       {
         "original": "अब पछतावा क्या करे, जब चिड़ियां चुग गई खेत ।",
-        "hindi_gloss": "अब (अब/इस समय) पछतावा (पश्चाताप) क्या (क्यों) करे (करता है) , जब (जब/जिस काल) चिड़ियां (चिड़ियों ने) चुग (चुगकर) गई (गई अपनी) खेत (खलिहान) ।",
-        "english_gloss": "ab (now/at this hour) pachhataavaa (regret) kya (why) kare (makes) , jab (when) chidiyaan (sparrows/birds) chug (pecking/gleaning) gayi (became) khet (fields) ."
+        "hindi_gloss": "अब (इस समय) पछतावा (पश्चाताप) क्या (किस वस्तु/कैसा) करे (करता है) , जब (जिस समय) चिड़ियां (चिड़ियों ने) चुग (चुगकर) गई (चली गई) खेत (खेत/खलिहान) ।",
+        "english_gloss": "ab (now/at this hour) pachhataavaa (regret) kya (why) kare (makes), jab (when) chidiyaan (sparrows/birds) chug (pecking/gleaning) gayi (became) khet (fields)."
       }
     ],
     "poetic_hindi": [
@@ -351,12 +349,12 @@
       {
         "original": "बुल्ल्हआ आशक होइउं रब्ब दा, मुलामत होई लाख ।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) आशक (सच्चा प्रेमी) होइउं (हो गई है तेरी) रब्ब (परमात्मा ने) दा (द्वारा) , मुलामत (लोक-निंदा) होई (तय हुआ) लाख (लाखों प्रकार के) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) aashak (true lover) hoiun (thou hast become) rabb (God) da (of) , mulaamat (reproach/blame) hoyi (transpired) laakh (hundreds of thousands) ."
+        "english_gloss": "bullhaaa (O Bulleh!) aashak (true lover) hoiun (thou hast become) rabb (God) da (of), mulaamat (reproach/blame) hoyi (transpired) laakh (hundreds of thousands)."
       },
       {
         "original": "लोक काफ़र काफ़र आखदे, तूं आहो आहो आख ।",
         "hindi_gloss": "लोक (संसारी लोग) काफ़र (नास्तिक/काफ़िर) काफ़र (नास्तिक/काफ़िर) आखदे (कहते हैं) , तूं (तू) आहो (हाँ/अवश्य) आहो (हाँ/अवश्य) आख (कहो/पहचानो) ।",
-        "english_gloss": "lok (worldly people) kaafar (infidel/heretic) kaafar (infidel/heretic) aakhde (they say) , toon (thou) aaho (yes indeed) aaho (yes indeed) aakh (say/reckon) ."
+        "english_gloss": "lok (worldly people) kaafar (infidel/heretic) kaafar (infidel/heretic) aakhde (they say), toon (thou) aaho (yes indeed) aaho (yes indeed) aakh (say/reckon)."
       }
     ],
     "poetic_hindi": [
@@ -376,13 +374,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ आउंदा साजन वेख के, जांदा मूल ना वेख ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) आउंदा (आता हुआ) साजन (प्रियतम) वेख (देखो) के (करके) , जांदा (जाता हुआ) मूल (जड़) ना (नहीं) वेख (देखो) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) aaundaa (coming) saajan (Beloved) vekh (behold) ke (and) , jaandaa (departing) mool (root/origin) naa (not/nor) vekh (behold) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) आउंदा (आता हुआ) साजन (प्रियतम) वेख (देखो) के (संबंधसूचक अव्यय) , जांदा (जाता हुआ) मूल (जड़) ना (नहीं) वेख (देखो) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) aaundaa (coming) saajan (Beloved) vekh (behold) ke (and), jaandaa (departing) mool (root/origin) naa (not/nor) vekh (behold)."
       },
       {
         "original": "मारे दरद फराक दे, बण बैठे बाहमन शेख ।",
-        "hindi_gloss": "मारे (प्रियतम के विरह के) दरद (पीड़ा) फराक (विरह/वियोग) दे (के/पास) , बण (बनकर) बैठे (बैठे हुए) बाहमन (ब्राह्मण) शेख (धर्माचार्य/शेख) ।",
-        "english_gloss": "maare (afflicted by) darad (pain/grief) faraak (separation/parting) de (of/unto) , ban (becoming) baithe (seated pl.) baahaman (Brahmin priest) shekh (orthodox elder/sheikh) ."
+        "hindi_gloss": "मारे (विरह-पीड़ा से/वश में) दरद (पीड़ा) फराक (विरह/वियोग) दे (देना/संबंध) , बण (बनकर) बैठे (आसीन/बैठे हुए) बाहमन (ब्राह्मण) शेख (धर्माचार्य/शेख) ।",
+        "english_gloss": "maare (afflicted by) darad (pain/grief) faraak (separation/parting) de (of/unto), ban (becoming) baithe (seated pl.) baahaman (Brahmin priest) shekh (orthodox elder/sheikh)."
       }
     ],
     "poetic_hindi": [
@@ -402,13 +400,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ चल सुन्यार दे, जित्थे गहने घड़ीए लाख ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) चल (चल पड़/प्रस्थान कर) सुन्यार (स्वर्णकार/सुनार) दे (के/पास) , जित्थे (जहाँ कहीं भी) गहने (आभूषण/गहने) घड़ीए (गढ़े जाते हैं/निर्मित होते हैं) लाख (लाखों प्रकार के) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) chal (depart/walk forth) sunyaar (goldsmith) de (of/unto) , jitthe (wherever) gahne (ornaments/jewels) ghadeee (are fashioned/crafted) laakh (hundreds of thousands) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) चल (प्रस्थान कर/चल पड़) सुन्यार (स्वर्णकार/सुनार) दे (देना/संबंध) , जित्थे (जहाँ कहीं भी) गहने (आभूषण/गहने) घड़ीए (गढ़े जाते हैं/निर्मित होते हैं) लाख (लाखों प्रकार के) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) chal (depart/walk forth) sunyaar (goldsmith) de (of/unto), jitthe (wherever) gahne (ornaments/jewels) ghadeee (are fashioned/crafted) laakh (hundreds of thousands)."
       },
       {
         "original": "सूरत आपो आपणी, तूं इको रूपा आख ।",
         "hindi_gloss": "सूरत (बाहरी आकार/रूप) आपो (अपनी-अपनी भिन्न) आपणी (अपनी-अपनी अलग/स्वयं की) , तूं (तू) इको (एक ही मात्र) रूपा (चांदी/शुद्ध धातु/मूल तत्व) आख (कहो/पहचानो) ।",
-        "english_gloss": "soorat (outer form/shape) aapo (each distinct) aapanee (one's own distinct) , toon (thou) iko (one single) roopaa (pure silver/radiant metal/essence) aakh (say/reckon) ."
+        "english_gloss": "soorat (outer form/shape) aapo (each distinct) aapanee (one's own distinct), toon (thou) iko (one single) roopaa (pure silver/radiant metal/essence) aakh (say/reckon)."
       }
     ],
     "poetic_hindi": [
@@ -428,13 +426,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ चेरी मुसलमान दी, हिन्दू तों कुरबान ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) चेरी (दासी/सेविका) मुसलमान (समर्पित साधक/मुसलमान) दी (की) , हिन्दू (हिन्दू हैं) तों (पर) कुरबान (न्योछावर/बलिहारी हूँ) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) cheree (handmaiden/servant) musalmaan (true surrendered soul) di (the) , hindoo (Hindu) ton (upon) kurabaan (sacrifice) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) चेरी (दासी/सेविका) मुसलमान (समर्पित साधक) दी (की) , हिन्दू (हिंदू धर्मावलंबी) तों (पर) कुरबान (न्योछावर/बलिहारी हूँ) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) cheree (handmaiden/servant) musalmaan (true surrendered soul) di (the), hindoo (Hindu) ton (upon) kurabaan (sacrifice)."
       },
       {
         "original": "दोहां तों पानी वार पी, जो करे भगवान ।",
-        "hindi_gloss": "दोहां (दोनों) तों (पर) पानी (जल) वार (न्योछावर) पी (प्रियतम/शौह) , जो (जिससे) करे (करता है) भगवान (परमात्मा/भगवान) ।",
-        "english_gloss": "dohaan (both) ton (upon) paanee (water) vaar (sacrifice) pee (Beloved Lord) , jo (that) kare (makes) bhagvaan (Supreme Lord/God) ."
+        "hindi_gloss": "दोहां (दोनों) तों (पर) पानी (जल) वार (न्योछावर) पी (प्रियतम/पीना) , जो (संबंधवाचक सर्वनाम) करे (करता है) भगवान (परमात्मा/भगवान) ।",
+        "english_gloss": "dohaan (both) ton (upon) paanee (water) vaar (sacrifice) pee (Beloved Lord), jo (that) kare (makes) bhagvaan (Supreme Lord/God)."
       }
     ],
     "poetic_hindi": [
@@ -455,12 +453,12 @@
       {
         "original": "बुल्ल्हआ धरमसाला धड़वाई रहन्दे, ठाकुर दुआरे ठग्ग ।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) धरमसाला (धर्मशाला/सराय) धड़वाई (तोलने वाले/बनिया) रहन्दे (रहते हैं) , ठाकुर (ठाकुरद्वारा/मंदिर) दुआरे (द्वार पर) ठग्ग (ठग/धोखेबाज़) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) dharamasaalaa (inn/hospice) dhadavaaee (dishonest weighers) rahande (they abide) , thaakur (temple) duaare (at the holy threshold) thagg (thieves/swindlers) ."
+        "english_gloss": "bullhaaa (O Bulleh!) dharamasaalaa (inn/hospice) dhadavaaee (dishonest weighers) rahande (they abide), thaakur (temple) duaare (at the holy threshold) thagg (thieves/swindlers)."
       },
       {
         "original": "विच मसीतां कुसत्तईए रहन्दे, आशक रहन अलग्ग ।",
         "hindi_gloss": "विच (में/भीतर) मसीतां (मस्जिदों में) कुसत्तईए (असत्यवादी/पाखंडी) रहन्दे (रहते हैं) , आशक (सच्चा प्रेमी) रहन (रहना) अलग्ग (अलग/पृथक) ।",
-        "english_gloss": "vich (within/in) maseetaan (in mosques) kusattaeee (false hypocrites) rahande (they abide) , aashak (true lover) rahan (to remain/abide) alagg (aloof/apart) ."
+        "english_gloss": "vich (within/in) maseetaan (in mosques) kusattaeee (false hypocrites) rahande (they abide), aashak (true lover) rahan (to remain/abide) alagg (aloof/apart)."
       }
     ],
     "poetic_hindi": [
@@ -481,22 +479,22 @@
       {
         "original": "बुल्ल्हआ धरमसाला विच नाहीं, जित्थे मोमन भोग पवाए।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) धरमसाला (धर्मशाला/सराय) विच (में/भीतर) नाहीं (नहीं) , जित्थे (जहाँ कहीं भी) मोमन (सच्चा मोमिन/मुसलमान) भोग (विरह-दुख का भोग) पवाए (डलवाए/पहनाए) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) dharamasaalaa (inn/hospice) vich (within/in) naaheen (not) , jitthe (wherever) moman (orthodox believer) bhog (suffering of longing) pavaae (caused to wear/bestowed) ."
+        "english_gloss": "bullhaaa (O Bulleh!) dharamasaalaa (inn/hospice) vich (within/in) naaheen (not), jitthe (wherever) moman (orthodox believer) bhog (suffering of longing) pavaae (caused to wear/bestowed)."
       },
       {
         "original": "विच्च मसीतां धक्के मिलदे, मुल्लां त्यूड़ी पाए ।",
-        "hindi_gloss": "विच्च (में/अंदर) मसीतां (मस्जिदों में) धक्के (धक्के/तिरस्कार) मिलदे (मिलते हैं) , मुल्लां (मुल्ला-काज़ी) त्यूड़ी (भृकुटि/माथे की सिलवट) पाए (फंस गई हो) ।",
-        "english_gloss": "vichch (in/within) maseetaan (in mosques) dhakke (blows/shoves) milde (they unite) , mullaan (priests/clerics) tyoodee (frown/knitted brow) paaye (have been stranded) ."
+        "hindi_gloss": "विच्च (में/अंदर) मसीतां (मस्जिदों में) धक्के (धक्के/तिरस्कार) मिलदे (मिलते हैं) , मुल्लां (मुल्ला-काज़ी) त्यूड़ी (भृकुटि/माथे की सिलवट) पाए (प्राप्त किए/स्थित) ।",
+        "english_gloss": "vichch (in/within) maseetaan (in mosques) dhakke (blows/shoves) milde (they unite), mullaan (priests/clerics) tyoodee (frown/knitted brow) paaye (have been stranded)."
       },
       {
         "original": "दौलतमन्दां ने बूहआं उत्ते, रोबदार बहाए ।",
-        "hindi_gloss": "दौलतमन्दां (धनवानों को) ने (ने (कारक)) बूहआं (दरवाजे/द्वार) उत्ते (ऊपर) , रोबदार (तेजस्वी/प्रतापी) बहाए (बहा दिए) ।",
-        "english_gloss": "daulatmandaan (the wealthy/rich) ne (by (agent marker)) boohaan (doors/portals) utte (upon) , robdaar (commanding/awe-inspiring) bahaae (shed (tears)/flowed) ."
+        "hindi_gloss": "दौलतमन्दां (धनवानों को) ने (कर्ता-चिह्न) बूहआं (दरवाजे/द्वार) उत्ते (ऊपर) , रोबदार (तेजस्वी/प्रतापी) बहाए (बहा दिए) ।",
+        "english_gloss": "daulatmandaan (the wealthy/rich) ne (by (agent marker)) boohaan (doors/portals) utte (upon), robdaar (commanding/awe-inspiring) bahaae (shed (tears)/flowed)."
       },
       {
         "original": "पकड़ दरवाज़ा रब्ब सच्चे दा,जित्थों दुक्ख दिल दा मिट जाए।",
-        "hindi_gloss": "पकड़ (पकड़कर) दरवाज़ा (द्वार/कपाट) रब्ब (परमात्मा ने) सच्चे (सत्यवादी के) दा (द्वारा) , जित्थों (जहाँ से) दुक्ख (पीड़ा) दिल (हृदय) दा (द्वारा) मिट (मिटकर) जाए (पुत्र/जन्मे हैं) ।",
-        "english_gloss": "pakad (grasping) darvaazaa (portal/doorway) rabb (God) sachche (truthful one) da (of) , jitthon (from where) dukkh (sorrow/grief) dil (heart) da (of) mit (being erased) jaae (sons/born of) ."
+        "hindi_gloss": "पकड़ (पकड़कर/थामकर) दरवाज़ा (द्वार/कपाट) रब्ब (परमात्मा ने) सच्चे (सत्यवादी) दा (द्वारा) , जित्थों (जहाँ से) दुक्ख (पीड़ा) दिल (हृदय) दा (द्वारा) मिट (मिटकर) जाए (पुत्र/जन्मे हैं) ।",
+        "english_gloss": "pakad (grasping) darvaazaa (portal/doorway) rabb (God) sachche (truthful one) da (of), jitthon (from where) dukkh (sorrow/grief) dil (heart) da (of) mit (being erased) jaae (sons/born of)."
       }
     ],
     "poetic_hindi": [
@@ -520,13 +518,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ ग़ैन ग़रूरत साड़ सुट्ट, ते मान खूहे विच पा ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) ग़ैन (ग़ैन (गफ़लत का पर्दा)) ग़रूरत (अहंकार/गर्व) साड़ (जलाकर) सुट्ट (फेंककर/त्यागकर) , ते (ता (तौबा व पश्चाताप)) मान (अहंकार) खूहे (कुएं में) विच (में/भीतर) पा (बड़ा भारी) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) ghain (Ghain (Veil of Delusion)) gharoorat (pride/arrogance) saad (burning) sutt (casting away) , te (Te (Repentance)) maan (pride) khoohe (in the well) vich (within/in) paa (broad mark) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) ग़ैन (गफलत का पर्दा) ग़रूरत (अहंकार/गर्व) साड़ (जलाकर) सुट्ट (फेंककर/त्यागकर) , ते (ता (तौबा व पश्चाताप)) मान (अहंकार) खूहे (कुएं में) विच (में/भीतर) पा (बड़ा भारी) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) ghain (Ghain (Veil of Delusion)) gharoorat (pride/arrogance) saad (burning) sutt (casting away), te (Te (Repentance)) maan (pride) khoohe (in the well) vich (within/in) paa (broad mark)."
       },
       {
         "original": "तन मन दी सुरत गवा वे, घर आप मिलेगा आ  ।",
-        "hindi_gloss": "तन (शरीर के) मन (चित्त) दी (की) सुरत (चेतना/होश) गवा (गंवाकर) वे (हे प्रिय) , घर (आशियाना) आप (अहंकार/अस्तित्व) मिलेगा (मिलेगा/साक्षात्कार होगा) आ (आओ) ।",
-        "english_gloss": "tan (body) man (mind/heart) di (the) surat (consciousness/mind) gavaa (wasting/forfeiting) ve (O Beloved) , ghar (home/refuge) aap (selfhood/ego) milegaa (shall meet) aa (come) ."
+        "hindi_gloss": "तन (शरीर) मन (चित्त/अंतःकरण) दी (की) सुरत (चेतना/होश) गवा (गंवाकर) वे (हे प्रिय) , घर (निवास/हृदय-गृह) आप (स्वयं) मिलेगा (मिलेगा/साक्षात्कार होगा) आ (आओ/आकर) ।",
+        "english_gloss": "tan (body) man (mind/heart) di (the) surat (consciousness/mind) gavaa (wasting/forfeiting) ve (O Beloved), ghar (home/refuge) aap (selfhood/ego) milegaa (shall meet) aa (come)."
       }
     ],
     "poetic_hindi": [
@@ -546,13 +544,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ हर मन्दर में आइके, कहो लेखा द्यो बता ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) हर (भगवान/हरि) मन्दर (मंदिर/अंतर्मन) में (में/भीतर) आइके (आकर) , कहो (कहो सखी) लेखा (हिसाब-किताब) द्यो (दो/प्रदान करो) बता (बता दो) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) har (Lord Hari/God) mandar (temple of heart) men (in/within) aaike (having come) , kaho (tell me) lekhaa (reckoning/account of deeds) dyo (give/bestow) bataa (tell/declare) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) हर (भगवान/हरि) मन्दर (मंदिर/अंतर्मन) में (भीतर) आइके (आकर) , कहो (कहो/बताओ) लेखा (हिसाब-किताब) द्यो (दो/प्रदान करो) बता (बता दो) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) har (Lord Hari/God) mandar (temple of heart) men (in/within) aaike (having come), kaho (tell me) lekhaa (reckoning/account of deeds) dyo (give/bestow) bataa (tell/declare)."
       },
       {
         "original": "पड़्हे पंडित पांधे दूर कीए, अहमक लीए बुला ।",
-        "hindi_gloss": "पड़्हे (पढ़े) पंडित (पंडित/शास्त्रज्ञ) पांधे (पंडित/पुरोहित) दूर (दूर/परे) कीए (किए/बनाए) , अहमक (मूर्ख) लीए (लिए/स्वीकार किए) बुला (बुलाकर) ।",
-        "english_gloss": "padh-dhe (studied/read) pandit (learned scholar/priest) paandhe (astrologer/priest) door (distant/far) keee (done/fashioned) , ahamak (foolish) leee (taken/accepted) bulaa (calling/summoning) ."
+        "hindi_gloss": "पड़्हे (पढ़े) पंडित (शास्त्रज्ञ/पंडित) पांधे (पंडित/पुरोहित) दूर (दूरी पर) कीए (किए/बनाए) , अहमक (मूर्ख) लीए (लिए/स्वीकार किए) बुला (बुलाकर) ।",
+        "english_gloss": "padh-dhe (studied/read) pandit (learned scholar/priest) paandhe (astrologer/priest) door (distant/far) keee (done/fashioned), ahamak (foolish) leee (taken/accepted) bulaa (calling/summoning)."
       }
     ],
     "poetic_hindi": [
@@ -572,13 +570,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ हिजरत विच इसलाम दे, मेरा नित्त है ख़ास अराम ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) हिजरत (प्रवास/आध्यात्मिक यात्रा) विच (में/भीतर) इसलाम (आत्म-समर्पण/इस्लाम) दे (के/पास) , मेरा (मेरा/अधीन) नित्त (नित्य) है (है कि) ख़ास (विशिष्ट/उत्कृष्ट) अराम (विश्राम/शांति) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) hijarat (spiritual migration) vich (within/in) islaam (submission to God/Islam) de (of/unto) , meraa (my/mine) nitt (ceaselessly) hai (is) khaas (chosen/exclusive) araam (rest/peace) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) हिजरत (प्रवास/आध्यात्मिक यात्रा) विच (में/भीतर) इसलाम (आत्म-समर्पण/इस्लाम) दे (देना/संबंध) , मेरा (स्वयं का) नित्त (नित्य) है (वर्तमान स्थिति) ख़ास (विशिष्ट/उत्कृष्ट) अराम (विश्राम/शांति) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) hijarat (spiritual migration) vich (within/in) islaam (submission to God/Islam) de (of/unto), meraa (my/mine) nitt (ceaselessly) hai (is) khaas (chosen/exclusive) araam (rest/peace)."
       },
       {
         "original": "नित्त नित्त मरां ते नित्त नित्त जीवां, मेरा नित्त नित्त कूच मुकाम ।",
-        "hindi_gloss": "नित्त (नित्य) नित्त (नित्य) मरां (मरूं) ते (ता (तौबा व पश्चाताप)) नित्त (नित्य) नित्त (नित्य) जीवां (जीऊं) , मेरा (मेरा/अधीन) नित्त (नित्य) नित्त (नित्य) कूच (प्रस्थान, महाप्रयाण, कूच करना) मुकाम (पड़ाव) ।",
-        "english_gloss": "nitt (ceaselessly) nitt (ceaselessly) maraan (I die) te (Te (Repentance)) nitt (ceaselessly) nitt (ceaselessly) jeevaan (I live) , meraa (my/mine) nitt (ceaselessly) nitt (ceaselessly) kooch (Departure, march onward, passing away) mukaam (station) ."
+        "hindi_gloss": "नित्त (नित्य) नित्त (नित्य) मरां (मरूं) ते (ता (तौबा व पश्चाताप)) नित्त (नित्य) नित्त (नित्य) जीवां (जीऊं) , मेरा (स्वयं का) नित्त (नित्य) नित्त (नित्य) कूच (प्रस्थान/महाप्रयाण) मुकाम (पड़ाव) ।",
+        "english_gloss": "nitt (ceaselessly) nitt (ceaselessly) maraan (I die) te (Te (Repentance)) nitt (ceaselessly) nitt (ceaselessly) jeevaan (I live), meraa (my/mine) nitt (ceaselessly) nitt (ceaselessly) kooch (Departure, march onward, passing away) mukaam (station)."
       }
     ],
     "poetic_hindi": [
@@ -598,13 +596,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ इशक सजन दे आए के, सानूं कीतो सू डूम ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) इशक (दिव्य प्रेम (इश्क)) सजन (प्रियतम) दे (के/पास) आए (आ गए) के (करके) , सानूं (हमें) कीतो (किया) सू (वह) डूम (गायक/भाट/सेवक) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) ishak (Divine Love) sajan (of the Beloved) de (of/unto) aaye (came) ke (and) , saanoon (to us) keeto (did) soo (that) doom (humble bard/singer) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) इशक (दिव्य प्रेम (इश्क)) सजन (प्रियतम) दे (देना/संबंध) आए (आ पहुँचे) के (संबंधसूचक अव्यय) , सानूं (हमें) कीतो (किया) सू (वह) डूम (गायक/भाट/सेवक) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) ishak (Divine Love) sajan (of the Beloved) de (of/unto) aaye (came) ke (and), saanoon (to us) keeto (did) soo (that) doom (humble bard/singer)."
       },
       {
         "original": "उह प्रभा असाडा सख़ी है, मैं सेवा कनूं सूम ।",
-        "hindi_gloss": "उह (उसे) प्रभा (आभा/तेज) असाडा (हमारा) सख़ी (दानी/उदार) है (है कि) , मैं (मैंने) सेवा (भक्ति/सेवा) कनूं (कान से/समीप से) सूम (कंजूस/दरिद्र) ।",
-        "english_gloss": "uh (him) prabhaa (luster/radiance) asaada (our) sakhee (generous benefactor) hai (is) , main (I) sevaa (devoted service) kanoon (from the ear/near) soom (miser/beggar) ."
+        "hindi_gloss": "उह (उसे) प्रभा (आभा/तेज) असाडा (हमारा) सख़ी (दानी/उदार) है (वर्तमान स्थिति) , मैं (स्वयं/वक्ता) सेवा (भक्ति/सेवा) कनूं (कान से/समीप से) सूम (कंजूस/दरिद्र) ।",
+        "english_gloss": "uh (him) prabhaa (luster/radiance) asaada (our) sakhee (generous benefactor) hai (is), main (I) sevaa (devoted service) kanoon (from the ear/near) soom (miser/beggar)."
       }
     ],
     "poetic_hindi": [
@@ -624,13 +622,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ जैसी सूरत ऐन दी, तैसी सूरत ग़ैन।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) जैसी (जैसी/जिस भाँति) सूरत (बाहरी आकार/रूप) ऐन (ऐन (तत्व व ज्ञान)) दी (की) , तैसी (वैसी) सूरत (बाहरी आकार/रूप) ग़ैन (ग़ैन (गफ़लत का पर्दा)) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) jaisee (such as/like) soorat (outer form/shape) ain (Ain (Essence & Gnosis)) di (the) , taisee (such as that) soorat (outer form/shape) ghain (Ghain (Veil of Delusion)) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) जैसी (जिस प्रकार की) सूरत (बाहरी आकार/रूप) ऐन (तत्व और ज्ञान) दी (की) , तैसी (वैसी) सूरत (बाहरी आकार/रूप) ग़ैन (गफलत का पर्दा) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) jaisee (such as/like) soorat (outer form/shape) ain (Ain (Essence & Gnosis)) di (the), taisee (such as that) soorat (outer form/shape) ghain (Ghain (Veil of Delusion))."
       },
       {
         "original": "इक नुक्कते दा फेर है , भुल्ला फिरे जहान ।",
-        "hindi_gloss": "इक (एक ही) नुक्कते (बिंदु (नुक़्ता)) दा (द्वारा) फेर (फिर) है (है कि) , भुल्ला (भूल गया है) फिरे (भटके) जहान (संसार) ।",
-        "english_gloss": "ik (in one) nukkate (mystic dot) da (of) pher (again) hai (is) , bhulla (has forgotten) phire (wanders) jahaan (world) ."
+        "hindi_gloss": "इक (एक ही) नुक्कते (बिंदु (नुक़्ता)) दा (द्वारा) फेर (फिर) है (वर्तमान स्थिति) , भुल्ला (भूल गया है) फिरे (भटके) जहान (संसार) ।",
+        "english_gloss": "ik (in one) nukkate (mystic dot) da (of) pher (again) hai (is), bhulla (has forgotten) phire (wanders) jahaan (world)."
       }
     ],
     "poetic_hindi": [
@@ -651,12 +649,12 @@
       {
         "original": "बुल्ल्हआ जे तूं ग़ाज़ी बणनैं, लक्क बन्न्ह तलवार।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) जे (यदि) तूं (तू) ग़ाज़ी (धर्मयोद्धा/विजेता) बणनैं (बनना) , लक्क (कमर/कटि) बन्न्ह (बांधकर) तलवार (शमशीर/तलवार) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) je (if) toon (thou) ghaazee (spiritual warrior) bannain (to become/take form) , lakk (waist/loins) bannh (binding/fastening) talvaar (sword/blade of Truth) ."
+        "english_gloss": "bullhaaa (O Bulleh!) je (if) toon (thou) ghaazee (spiritual warrior) bannain (to become/take form), lakk (waist/loins) bannh (binding/fastening) talvaar (sword/blade of Truth)."
       },
       {
         "original": "पहलों रंघड़ मार के , पिच्छों काफर मार ।",
-        "hindi_gloss": "पहलों (पहले) रंघड़ (अहंकारी स्वभाव) मार (मारकर) के (करके) , पिच्छों (बाद में) काफर (काफिर/अधर्म-आरोपित) मार (मारकर) ।",
-        "english_gloss": "pahalon (first) ranghad (inner unruly tyrant) maar (striking/killing) ke (and) , pichchhon (afterwards) kaafar (heretic/infidel) maar (striking/killing) ."
+        "hindi_gloss": "पहलों (पहले) रंघड़ (अहंकारी स्वभाव) मार (मारकर) के (संबंधसूचक अव्यय) , पिच्छों (बाद में) काफर (काफिर/अधर्म-आरोपित) मार (मारकर) ।",
+        "english_gloss": "pahalon (first) ranghad (inner unruly tyrant) maar (striking/killing) ke (and), pichchhon (afterwards) kaafar (heretic/infidel) maar (striking/killing)."
       }
     ],
     "poetic_hindi": [
@@ -676,13 +674,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ कनक कौडी कामनी, तीनों ही तलवार ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) कनक (अन्न/गेहूं/सोना) कौडी (कौड़ी/धन) कामनी (कामिनी/वासना) , तीनों (तीनों लोक/गुण) ही (ही (अवधारण)) तलवार (शमशीर/तलवार) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) kanak (grain/gold) kaudee (coin/wealth) kaamanee (lust/sensuality) , teenon (all three) hee (alone/only) talvaar (sword/blade of Truth) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) कनक (अन्न/गेहूं/सोना) कौडी (कौड़ी/धन) कामनी (कामिनी/वासना) , तीनों (तीनों लोक/गुण) ही (बल देने वाला निपात) तलवार (शमशीर/तलवार) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) kanak (grain/gold) kaudee (coin/wealth) kaamanee (lust/sensuality), teenon (all three) hee (alone/only) talvaar (sword/blade of Truth)."
       },
       {
         "original": "आए थे नाम जपन को, और विच्चे लीते मार ।",
-        "hindi_gloss": "आए (आ गए) थे (थे/उपस्थित थे) नाम (प्रभु-नाम) जपन (जाप करना) को (को/की ओर) , और (और/भिन्न) विच्चे (भीतर ही/मध्य में) लीते (लिए) मार (मारकर) ।",
-        "english_gloss": "aaye (came) the (were) naam (Divine Name) japan (to chant/remember) ko (unto/to) , aur (other/different) vichche (within itself) leete (taken) maar (striking/killing) ."
+        "hindi_gloss": "आए (आ पहुँचे) थे (थे/उपस्थित थे) नाम (नाम/स्मरण) जपन (जाप करना) को (कर्म-चिह्न/ओर) , और (तथा/अतिरिक्त) विच्चे (भीतर ही/मध्य में) लीते (लिए) मार (मारकर) ।",
+        "english_gloss": "aaye (came) the (were) naam (Divine Name) japan (to chant/remember) ko (unto/to), aur (other/different) vichche (within itself) leete (taken) maar (striking/killing)."
       }
     ],
     "poetic_hindi": [
@@ -702,13 +700,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ कसूर बेदसतूर, ओथे जाना बण्या ज़रूर ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) कसूर (कसूर नगर/त्रुटि) बेदसतूर (बिना नियम/स्वतंत्र लोक) , ओथे (वहाँ) जाना (जाना/प्रस्थान करना) बण्या (बना) ज़रूर (अवश्य/निश्चित) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) kasoor (town of Kasur / fault) bedasatoor (beyond rules) , othe (there) jaanaa (to depart) banyaa (became) zaroor (certainly/surely) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) कसूर (कसूर नगर/त्रुटि) बेदसतूर (बिना नियम/स्वतंत्र लोक) , ओथे (वहाँ) जाना (प्रस्थान/जाना) बण्या (बना) ज़रूर (अवश्य/निश्चित) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) kasoor (town of Kasur / fault) bedasatoor (beyond rules), othe (there) jaanaa (to depart) banyaa (became) zaroor (certainly/surely)."
       },
       {
         "original": "ना कोई पुन्न ना दान है, ना कोई लाग दसतूर ।",
-        "hindi_gloss": "ना (नहीं) कोई (कोई भी) पुन्न (पुण्य) ना (नहीं) दान (दान/खैरात) है (है कि) , ना (नहीं) कोई (कोई भी) लाग (प्रेम-संबंध/लगन) दसतूर (प्रथा/रीति) ।",
-        "english_gloss": "naa (not/nor) koyi (anyone) punn (merit/virtue) naa (not/nor) daan (charity/alms) hai (is) , naa (not/nor) koyi (anyone) laag (spark of love/attachment) dastoor (custom/tradition) ."
+        "hindi_gloss": "ना (नहीं) कोई (अनिश्चित व्यक्ति) पुन्न (पुण्य) ना (नहीं) दान (दान/खैरात) है (वर्तमान स्थिति) , ना (नहीं) कोई (अनिश्चित व्यक्ति) लाग (प्रेम-संबंध/लगन) दसतूर (प्रथा/रीति) ।",
+        "english_gloss": "naa (not/nor) koyi (anyone) punn (merit/virtue) naa (not/nor) daan (charity/alms) hai (is), naa (not/nor) koyi (anyone) laag (spark of love/attachment) dastoor (custom/tradition)."
       }
     ],
     "poetic_hindi": [
@@ -728,23 +726,23 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ खा हराम ते पड़्ह शुकराना, कर तौबा तरक सवाबों ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) खा (खाओ/भोग करो) हराम (अधर्म/निषिद्ध) ते (ता (तौबा व पश्चाताप)) पड़्ह (पढ़ो) शुकराना (आभार-प्रदर्शन) , कर (करके) तौबा (पश्चाताप) तरक (त्याग/छोड़ना) सवाबों (पुण्य के फल से) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) khaa (eat/consume) haraam (forbidden/unlawful) te (Te (Repentance)) padh (read/recite) shukraanaa (thanksgiving) , kar (doing) taubaa (repentance) tarak (renunciation/abandonment) savaabon (from merit/reward) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) खा (खाओ/भोग करो) हराम (अधर्म/निषिद्ध) ते (ता (तौबा व पश्चाताप)) पड़्ह (पढ़ो) शुकराना (आभार-प्रदर्शन) , कर (करके/क्रिया) तौबा (पश्चाताप) तरक (त्याग/छोड़ना) सवाबों (पुण्य के फल से) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) khaa (eat/consume) haraam (forbidden/unlawful) te (Te (Repentance)) padh (read/recite) shukraanaa (thanksgiving), kar (doing) taubaa (repentance) tarak (renunciation/abandonment) savaabon (from merit/reward)."
       },
       {
         "original": "छोड़ मसीत ते पकड़ किनारा , तेरी छुट्टसी जान अज़ाबों ।",
-        "hindi_gloss": "छोड़ (छोड़कर) मसीत (मस्जिद) ते (ता (तौबा व पश्चाताप)) पकड़ (पकड़कर) किनारा (तट/किनारा) , तेरी (सदा तेरी ही) छुट्टसी (छूटेगा/मुक्त होगा) जान (प्राण/जीवन) अज़ाबों (यातना और बंधन से) ।",
-        "english_gloss": "chhod (leaving) maseet (mosque) te (Te (Repentance)) pakad (grasping) kinaaraa (bank/shore) , teri (yours alone) chhattsee (shall be liberated) jaan (life/soul) azaabon (from torments) ."
+        "hindi_gloss": "छोड़ (छोड़कर) मसीत (मस्जिद) ते (ता (तौबा व पश्चाताप)) पकड़ (पकड़कर/थामकर) किनारा (तट/किनारा) , तेरी (तुम्हारी) छुट्टसी (छूटेगा/मुक्त होगा) जान (प्राण/जीवन) अज़ाबों (यातना और बंधन से) ।",
+        "english_gloss": "chhod (leaving) maseet (mosque) te (Te (Repentance)) pakad (grasping) kinaaraa (bank/shore), teri (yours alone) chhattsee (shall be liberated) jaan (life/soul) azaabon (from torments)."
       },
       {
         "original": "उह हरफ़ ना पड़्हीए मत , रहसी जान जवाबों ।",
-        "hindi_gloss": "उह (उसे) हरफ़ (अक्षर) ना (नहीं) पड़्हीए (पढ़ें) मत (और मति का रहस्य) , रहसी (रहेगा) जान (प्राण/जीवन) जवाबों (उत्तर से) ।",
-        "english_gloss": "uh (him) haraf (letter) naa (not/nor) padheee (let us read) mat (wisdom) , rahasee (shall remain) jaan (life/soul) javaabon (from the reply) ."
+        "hindi_gloss": "उह (उसे) हरफ़ (अक्षर) ना (नहीं) पड़्हीए (पढ़ें) मत (निषेध/मति) , रहसी (रहेगा) जान (प्राण/जीवन) जवाबों (उत्तर से) ।",
+        "english_gloss": "uh (him) haraf (letter) naa (not/nor) padheee (let us read) mat (wisdom), rahasee (shall remain) jaan (life/soul) javaabon (from the reply)."
       },
       {
         "original": "बुल्ल्हे शाह चल ओथे चलीए, जित्थे मन्हा ना करन शराबों ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) चल (चल पड़/प्रस्थान कर) ओथे (वहाँ) चलीए (चलना चाहिए) , जित्थे (जहाँ कहीं भी) मन्हा (निषेध/मनाही) ना (नहीं) करन (करती हैं) शराबों (इश्क-ए-हक़ीकी की शराब की) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) chal (depart/walk forth) othe (there) chaleee (one should depart) , jitthe (wherever) manhaa (prohibition/forbidden) naa (not/nor) karan (make) sharaabon (of Divine Wine) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) चल (प्रस्थान कर/चल पड़) ओथे (वहाँ) चलीए (चलना चाहिए) , जित्थे (जहाँ कहीं भी) मन्हा (निषेध/मनाही) ना (नहीं) करन (करती हैं) शराबों (इश्क-ए-हक़ीकी की शराब की) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) chal (depart/walk forth) othe (there) chaleee (one should depart), jitthe (wherever) manhaa (prohibition/forbidden) naa (not/nor) karan (make) sharaabon (of Divine Wine)."
       }
     ],
     "poetic_hindi": [
@@ -768,13 +766,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ मन मंजोला मुंज दा, किते गोशे बहके कुट्ट ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) मन (चित्त) मंजोला (गट्ठर) मुंज (सरकंडे की मूँज) दा (द्वारा) , किते (कहीं) गोशे (एकांत कोने में) बहके (बैठकर) कुट्ट (कूट/पीस) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) man (mind/heart) manjolaa (bundle/reed) munj (tough fibrous reeds) da (of) , kite (somewhere) goshe (in private corner) bahke (having sat down) kutt (beat/thrash) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) मन (चित्त/अंतःकरण) मंजोला (गट्ठर) मुंज (सरकंडे की मूँज) दा (द्वारा) , किते (कहीं) गोशे (एकांत कोने में) बहके (बैठकर) कुट्ट (कूट/पीस) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) man (mind/heart) manjolaa (bundle/reed) munj (tough fibrous reeds) da (of), kite (somewhere) goshe (in private corner) bahke (having sat down) kutt (beat/thrash)."
       },
       {
         "original": "इह खज़ाना तैनूं अरश दा, तूं संभल संभल के लुट्ट ।",
-        "hindi_gloss": "इह (ये) खज़ाना (खज़ाना) तैनूं (तुझे) अरश (परम धाम (अर्श)) दा (द्वारा) , तूं (तू) संभल (सचेत होकर) संभल (सचेत होकर) के (करके) लुट्ट (लूट लो) ।",
-        "english_gloss": "ih (these) khazaanaa (treasure) tainoon (unto thee) arash (highest heaven) da (of) , toon (thou) sambhal (cautiously/mindfully) sambhal (cautiously/mindfully) ke (and) lutt (plunder) ."
+        "hindi_gloss": "इह (ये) खज़ाना (कोष/निधि) तैनूं (तुझे) अरश (परम धाम (अर्श)) दा (द्वारा) , तूं (तू) संभल (सचेत हो/सँभल) संभल (सचेत हो/सँभल) के (संबंधसूचक अव्यय) लुट्ट (लूट लो) ।",
+        "english_gloss": "ih (these) khazaanaa (treasure) tainoon (unto thee) arash (highest heaven) da (of), toon (thou) sambhal (cautiously/mindfully) sambhal (cautiously/mindfully) ke (and) lutt (plunder)."
       }
     ],
     "poetic_hindi": [
@@ -794,13 +792,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ मैं मिट्टी घुम्यार दी, गल्ल आख ना सकदी एक ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) मैं (मैंने) मिट्टी (धूल/माटी) घुम्यार (कुम्हार/प्रजापति) दी (की) , गल्ल (बात) आख (कहो/पहचानो) ना (नहीं) सकदी (सकती है) एक (एक समान अद्वैत) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) main (I) mittee (dust/clay of mortal body) ghumyaar (potter/creator) di (the) , gall (matter) aakh (say/reckon) naa (not/nor) sakdee (can/is able) ek (one essence) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) मैं (स्वयं/वक्ता) मिट्टी (धूल/माटी) घुम्यार (कुम्हार/प्रजापति) दी (की) , गल्ल (बात) आख (कहो/पहचानो) ना (नहीं) सकदी (सकती है) एक (एक समान अद्वैत) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) main (I) mittee (dust/clay of mortal body) ghumyaar (potter/creator) di (the), gall (matter) aakh (say/reckon) naa (not/nor) sakdee (can/is able) ek (one essence)."
       },
       {
         "original": "ततड़ मेरा क्युं घड़्या, मत जाए अलेक सलेक ।",
-        "hindi_gloss": "ततड़ (तप्त/अभागा) मेरा (मेरा/अधीन) क्युं (क्यों) घड़्या (गढ़ा गया) , मत (और मति का रहस्य) जाए (पुत्र/जन्मे हैं) अलेक (अलेख/लेखा-रहित) सलेक (सुसंस्कृत/सलीकेदार) ।",
-        "english_gloss": "tatad (wretched/suffering) meraa (my/mine) kyun (why) ghadyaa (fashioned/sculpted) , mat (wisdom) jaae (sons/born of) alek (unwritten) salek (graceful/well-mannered) ."
+        "hindi_gloss": "ततड़ (तप्त/अभागा) मेरा (स्वयं का) क्युं (क्यों) घड़्या (गढ़ा गया) , मत (निषेध/मति) जाए (पुत्र/जन्मे हैं) अलेक (अलेख/लेखा-रहित) सलेक (सुसंस्कृत/सलीकेदार) ।",
+        "english_gloss": "tatad (wretched/suffering) meraa (my/mine) kyun (why) ghadyaa (fashioned/sculpted), mat (wisdom) jaae (sons/born of) alek (unwritten) salek (graceful/well-mannered)."
       }
     ],
     "poetic_hindi": [
@@ -821,12 +819,12 @@
       {
         "original": "बुल्ल्हआ मुल्लां अते मसालची, दोहां इक्को चित्त ।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) मुल्लां (मुल्ला-काज़ी) अते (और) मसालची (मशालची/मशालवाहक) , दोहां (दोनों) इक्को (केवल एक) चित्त (हृदय/अंतःकरण) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) mullaan (priests/clerics) ate (and) masaalachee (torch-bearer) , dohaan (both) ikko (is a single) chitt (heart/mind) ."
+        "english_gloss": "bullhaaa (O Bulleh!) mullaan (priests/clerics) ate (and) masaalachee (torch-bearer), dohaan (both) ikko (is a single) chitt (heart/mind)."
       },
       {
         "original": "लोकां करदे चानणा, आप हनेरे विच ।",
-        "hindi_gloss": "लोकां (लोगों) करदे (करते हैं) चानणा (प्रकाश) , आप (अहंकार/अस्तित्व) हनेरे (अंधेरे में) विच (में/भीतर) ।",
-        "english_gloss": "lokaan (people's) karade (make) chaananaa (light) , aap (selfhood/ego) hanere (in darkness) vich (within/in) ."
+        "hindi_gloss": "लोकां (लोगों) करदे (करते हैं) चानणा (प्रकाश) , आप (स्वयं) हनेरे (अंधेरे में) विच (में/भीतर) ।",
+        "english_gloss": "lokaan (people's) karade (make) chaananaa (light), aap (selfhood/ego) hanere (in darkness) vich (within/in)."
       }
     ],
     "poetic_hindi": [
@@ -846,13 +844,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ पैंडे पड़े प्रेम के, किया पैंडा आवागौन ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) पैंडे (रास्ते/मार्ग) पड़े (पड़ गए) प्रेम (इश्क) के (करके) , किया (किया/संपन्न किया) पैंडा (मार्ग) आवागौन (आवागमन (संसार-चक्र)) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) painde (travel paths/journeys) pade (fell/lay) prem (of divine love) ke (and) , kiyaa (performed/done) paindaa (difficult) aavaagaun (cycle of rebirth) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) पैंडे (रास्ते/मार्ग) पड़े (पड़ गए) प्रेम (अनुराग/ईश्वर-प्रेम) के (संबंधसूचक अव्यय) , किया (सम्पन्न किया) पैंडा (मार्ग) आवागौन (आवागमन (संसार-चक्र)) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) painde (travel paths/journeys) pade (fell/lay) prem (of divine love) ke (and), kiyaa (performed/done) paindaa (difficult) aavaagaun (cycle of rebirth)."
       },
       {
         "original": "अंधे को अंधा मिल ग्या, राह बतावे कौन ।",
-        "hindi_gloss": "अंधे (नेत्रहीन/अज्ञानी जन) को (को/की ओर) अंधा (नेत्रहीन/अज्ञानी) मिल (मिलो) ग्या (छूट गया) , राह (मार्ग) बतावे (सिखाता है) कौन (कौन व्यक्ति/किसे) ।",
-        "english_gloss": "andhe (blind persons) ko (unto/to) andhaa (blind/spiritually ignorant) mil (meet) gya (vanished) , raah (way) bataave (reveals) kaun (who) ."
+        "hindi_gloss": "अंधे (नेत्रहीन/अज्ञानी जन) को (कर्म-चिह्न/ओर) अंधा (नेत्रहीन/अज्ञानी) मिल (मिलन/संयुक्त हो) ग्या (छूट गया) , राह (मार्ग) बतावे (सिखाता है) कौन (कौन व्यक्ति) ।",
+        "english_gloss": "andhe (blind persons) ko (unto/to) andhaa (blind/spiritually ignorant) mil (meet) gya (vanished), raah (way) bataave (reveals) kaun (who)."
       }
     ],
     "poetic_hindi": [
@@ -873,12 +871,12 @@
       {
         "original": "बुल्ल्हआ परसों काफ़र थी गइउं, बुत्त पूजा कीती कल्ल्ह ।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) परसों (परसों के दिन) काफ़र (नास्तिक/काफ़िर) थी (थी/विद्यमान थी) गइउं (गई/मैं गया) , बुत्त (मूर्ति/बुत्त) पूजा (आराधना/पूजा) कीती (बना दिया) कल्ल्ह (कल) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) parson (day after tomorrow) kaafar (infidel/heretic) thee (was fem.) gaiun (departed/I went) , butt (idol/statue) poojaa (worship/adoration) keetee (made) kallh (tomorrow) ."
+        "english_gloss": "bullhaaa (O Bulleh!) parson (day after tomorrow) kaafar (infidel/heretic) thee (was fem.) gaiun (departed/I went), butt (idol/statue) poojaa (worship/adoration) keetee (made) kallh (tomorrow)."
       },
       {
         "original": "असीं जा बैठे घर आपणे, ओथे करन ना मिलिया गल्ल ।",
-        "hindi_gloss": "असीं (हम) जा (जाकर) बैठे (बैठे हुए) घर (आशियाना) आपणे (अपने) , ओथे (वहाँ) करन (करती हैं) ना (नहीं) मिलिया (मिला) गल्ल (बात) ।",
-        "english_gloss": "aseen (we) ja (going) baithe (seated pl.) ghar (home/refuge) aapane (one's own) , othe (there) karan (make) naa (not/nor) miliyaa (met/attained) gall (matter) ."
+        "hindi_gloss": "असीं (हम) जा (जाकर) बैठे (आसीन/बैठे हुए) घर (निवास/हृदय-गृह) आपणे (अपने) , ओथे (वहाँ) करन (करती हैं) ना (नहीं) मिलिया (मिला) गल्ल (बात) ।",
+        "english_gloss": "aseen (we) ja (going) baithe (seated pl.) ghar (home/refuge) aapane (one's own), othe (there) karan (make) naa (not/nor) miliyaa (met/attained) gall (matter)."
       }
     ],
     "poetic_hindi": [
@@ -898,13 +896,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ पी शराब ते खा कबाब, हेठ बाल हड्डां दी अग्ग ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) पी (प्रियतम/शौह) शराब (प्रेम-मदिरा/शराब) ते (ता (तौबा व पश्चाताप)) खा (खाओ/भोग करो) कबाब (भुना हुआ मांस/दग्ध हृदय) , हेठ (नीचे) बाल (जलाकर/प्रज्वलित कर) हड्डां (हड्डियों) दी (की) अग्ग (अग्नि) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) pee (Beloved Lord) sharaab (wine of divine love) te (Te (Repentance)) khaa (eat/consume) kabaab (roasted meat/charred heart) , heth (beneath) baal (igniting/burning) haddaan (bones) di (the) agg (fire) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) पी (प्रियतम/पीना) शराब (प्रेम-मदिरा/शराब) ते (ता (तौबा व पश्चाताप)) खा (खाओ/भोग करो) कबाब (भुना हुआ मांस/दग्ध हृदय) , हेठ (नीचे) बाल (जलाकर/प्रज्वलित कर) हड्डां (हड्डियों) दी (की) अग्ग (अग्नि) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) pee (Beloved Lord) sharaab (wine of divine love) te (Te (Repentance)) khaa (eat/consume) kabaab (roasted meat/charred heart), heth (beneath) baal (igniting/burning) haddaan (bones) di (the) agg (fire)."
       },
       {
         "original": "चोरी कर ते भन्न घर रब्ब दा, ओस ठग्गां दे ठग्ग नूं ठग्ग ।",
-        "hindi_gloss": "चोरी (आत्मिक चोरी) कर (करके) ते (ता (तौबा व पश्चाताप)) भन्न (तोड़कर/खंडित कर) घर (आशियाना) रब्ब (परमात्मा ने) दा (द्वारा) , ओस (उस प्रियतम) ठग्गां (पाखंडी ठगों ने) दे (के/पास) ठग्ग (ठग/धोखेबाज़) नूं (को) ठग्ग (ठग/धोखेबाज़) ।",
-        "english_gloss": "choree (spiritual theft) kar (doing) te (Te (Repentance)) bhann (breaking/shattering) ghar (home/refuge) rabb (God) da (of) , os (unto Him) thaggaan (deceivers) de (of/unto) thagg (thieves/swindlers) noon (unto) thagg (thieves/swindlers) ."
+        "hindi_gloss": "चोरी (गुप्त हरण) कर (करके/क्रिया) ते (ता (तौबा व पश्चाताप)) भन्न (तोड़कर/खंडित कर) घर (निवास/हृदय-गृह) रब्ब (परमात्मा ने) दा (द्वारा) , ओस (उस प्रियतम) ठग्गां (पाखंडी ठगों ने) दे (देना/संबंध) ठग्ग (ठग/धोखेबाज़) नूं (को) ठग्ग (ठग/धोखेबाज़) ।",
+        "english_gloss": "choree (spiritual theft) kar (doing) te (Te (Repentance)) bhann (breaking/shattering) ghar (home/refuge) rabb (God) da (of), os (unto Him) thaggaan (deceivers) de (of/unto) thagg (thieves/swindlers) noon (unto) thagg (thieves/swindlers)."
       }
     ],
     "poetic_hindi": [
@@ -924,13 +922,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ काज़ी राज़ी रिशवते, मुल्लां राज़ी मौत ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) काज़ी (न्यायाधीश/काज़ी) राज़ी (प्रसन्न होता है) रिशवते (रिश्वत से) , मुल्लां (मुल्ला-काज़ी) राज़ी (प्रसन्न होता है) मौत (मृत्यु/अजल) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) kaazee (judge) raazee (is pleased) rishavate (with bribes) , mullaan (priests/clerics) raazee (is pleased) maut (death/parting) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) काज़ी (न्यायाधीश) राज़ी (प्रसन्न होता है) रिशवते (रिश्वत से) , मुल्लां (मुल्ला-काज़ी) राज़ी (प्रसन्न होता है) मौत (मृत्यु/अजल) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) kaazee (judge) raazee (is pleased) rishavate (with bribes), mullaan (priests/clerics) raazee (is pleased) maut (death/parting)."
       },
       {
         "original": "आशक राज़ी राग ते, ना परतीत घट होत ।",
-        "hindi_gloss": "आशक (सच्चा प्रेमी) राज़ी (प्रसन्न होता है) राग (दिव्य संगीत/प्रेम) ते (ता (तौबा व पश्चाताप)) , ना (नहीं) परतीत (प्रतीति/विश्वास) घट (हृदय/अंतःकरण) होत (दुखों से) ।",
-        "english_gloss": "aashak (true lover) raazee (is pleased) raag (divine music) te (Te (Repentance)) , naa (not/nor) parteet (faith/conviction) ghat (heart/inner being) hot (griefs) ."
+        "hindi_gloss": "आशक (सच्चा प्रेमी) राज़ी (प्रसन्न होता है) राग (दिव्य संगीत/प्रेम) ते (ता (तौबा व पश्चाताप)) , ना (नहीं) परतीत (प्रतीति/विश्वास) घट (हृदय/पात्र) होत (दुखों से) ।",
+        "english_gloss": "aashak (true lover) raazee (is pleased) raag (divine music) te (Te (Repentance)), naa (not/nor) parteet (faith/conviction) ghat (heart/inner being) hot (griefs)."
       }
     ],
     "poetic_hindi": [
@@ -950,13 +948,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ रंग महल्लीं जा चड़्हउं, लोकी पुच्छन आखन खैर ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) रंग (परम आनंद के) महल्लीं (महलों में) जा (जाकर) चड़्हउं (चढ़ूं) , लोकी (संसार के लोग) पुच्छन (पूछना) आखन (कहते हैं) खैर (कल्याण/भिक्षा) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) rang (in ecstasy) mahallen (in palaces) ja (going) chadhun (let me ascend) , lokee (worldly people) puchchhan (to ask) aakhan (they say) khair (blessing/alms) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) रंग (रूप/आनंद-रंग) महल्लीं (महलों में) जा (जाकर) चड़्हउं (चढ़ूं) , लोकी (संसार के लोग) पुच्छन (पूछना) आखन (कहते हैं) खैर (कल्याण/भिक्षा) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) rang (in ecstasy) mahallen (in palaces) ja (going) chadhun (let me ascend), lokee (worldly people) puchchhan (to ask) aakhan (they say) khair (blessing/alms)."
       },
       {
         "original": "असां इह कुझ दुनियां तों वट्ट्या,मूंह काला ते नीले पैर ।",
-        "hindi_gloss": "असां (हमने/हमें) इह (ये) कुझ (कुछ) दुनियां (संसार के) तों (पर) वट्ट्या (प्राप्त किया/बटा) , मूंह (मुंह में) काला (फ़क़ और कांतिहीन) ते (ता (तौबा व पश्चाताप)) नीले (नीले वस्त्र) पैर (चरण/पैर) ।",
-        "english_gloss": "asaan (we/unto us) ih (these) kujh (something) duniyaan (world's) ton (upon) vattyaa (earned/twisted) , moonh (in mouth) kaalaa (dark/pale) te (Te (Repentance)) neele (blue garments of mourning) pair (feet/steps) ."
+        "hindi_gloss": "असां (हमने/हमें) इह (ये) कुझ (कुछ) दुनियां (संसार के) तों (पर) वट्ट्या (प्राप्त किया/बटा) , मूंह (मुंह में) काला (श्याम/अंधकारमय) ते (ता (तौबा व पश्चाताप)) नीले (नीले वस्त्र) पैर (चरण/पैर) ।",
+        "english_gloss": "asaan (we/unto us) ih (these) kujh (something) duniyaan (world's) ton (upon) vattyaa (earned/twisted), moonh (in mouth) kaalaa (dark/pale) te (Te (Repentance)) neele (blue garments of mourning) pair (feet/steps)."
       }
     ],
     "poetic_hindi": [
@@ -976,13 +974,13 @@
     "lines_annotated": [
       {
         "original": "बुल्ल्हआ सभ मजाज़ी पौड़ियां, तूं हाल हकीकत वेख ।",
-        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) सभ (सब/सम्पूर्ण) मजाज़ी (सांसारिक/लौकिक (मज़ाज़ी)) पौड़ियां (सीढ़ियां) , तूं (तू) हाल (दशा) हकीकत (परम वास्तविकता) वेख (देखो) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) sabh (all) majaazee (metaphorical/worldly) paudiyaan (rungs of ladder) , toon (thou) haal (state) hakeekat (ultimate reality) vekh (behold) ."
+        "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) सभ (सब/सम्पूर्ण) मजाज़ी (सांसारिक/लौकिक) पौड़ियां (सीढ़ियां) , तूं (तू) हाल (दशा) हकीकत (परम वास्तविकता) वेख (देखो) ।",
+        "english_gloss": "bullhaaa (O Bulleh!) sabh (all) majaazee (metaphorical/worldly) paudiyaan (rungs of ladder), toon (thou) haal (state) hakeekat (ultimate reality) vekh (behold)."
       },
       {
         "original": "जो कोई ओथे पहुंच्या चाहे, भुल्ल जाए सलामअलेक ।",
-        "hindi_gloss": "जो (जिससे) कोई (कोई भी) ओथे (वहाँ) पहुंच्या (पहुंचा) चाहे (चाहता है) , भुल्ल (भूल) जाए (पुत्र/जन्मे हैं) सलामअलेक (सलाम/शांति की दुआ) ।",
-        "english_gloss": "jo (that) koyi (anyone) othe (there) pahunchyaa (arrived) chaahe (wills) , bhull (error) jaae (sons/born of) salaam-alek (peace unto you (salaam)) ."
+        "hindi_gloss": "जो (संबंधवाचक सर्वनाम) कोई (अनिश्चित व्यक्ति) ओथे (वहाँ) पहुंच्या (पहुंचा) चाहे (चाहता है) , भुल्ल (भूल) जाए (पुत्र/जन्मे हैं) सलामअलेक (सलाम/शांति की दुआ) ।",
+        "english_gloss": "jo (that) koyi (anyone) othe (there) pahunchyaa (arrived) chaahe (wills), bhull (error) jaae (sons/born of) salaam-alek (peace unto you (salaam))."
       }
     ],
     "poetic_hindi": [
@@ -1003,12 +1001,12 @@
       {
         "original": "बुल्ल्हआ वारे जाईए उन्हां तों,जेहड़े गल्लीं देन प्रचा ।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) वारे (न्योछावर करे) जाईए (जाएं) उन्हां (उनको) तों (पर) , जेहड़े (जो लोग) गल्लीं (बातों में) देन (देने) प्रचा (विश्वास/प्रीति) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) vaare (sacrifices) jaaeee (let us go) unhaan (them) ton (upon) , jehade (those who) galleen (in talks) den (to give) prachaa (loving attachment/faith) ."
+        "english_gloss": "bullhaaa (O Bulleh!) vaare (sacrifices) jaaeee (let us go) unhaan (them) ton (upon), jehade (those who) galleen (in talks) den (to give) prachaa (loving attachment/faith)."
       },
       {
         "original": "सूई सलाई दान करन, ते आहरन लैन छुपा ।",
-        "hindi_gloss": "सूई (सुई) सलाई (सलाई/अंजन की सलाई) दान (दान/खैरात) करन (करती हैं) , ते (ता (तौबा व पश्चाताप)) आहरन (निहाई) लैन (लेना) छुपा (छिपाकर) ।",
-        "english_gloss": "sooyee (needle) salaaee (kohl needle/stylus) daan (charity/alms) karan (make) , te (Te (Repentance)) aaharan (anvil) lain (to take) chhupaa (concealing/hiding) ."
+        "hindi_gloss": "सूई (सीने की सुई) सलाई (सलाई/अंजन की सलाई) दान (दान/खैरात) करन (करती हैं) , ते (ता (तौबा व पश्चाताप)) आहरन (निहाई) लैन (लेना) छुपा (छिपाकर) ।",
+        "english_gloss": "sooyee (needle) salaaee (kohl needle/stylus) daan (charity/alms) karan (make), te (Te (Repentance)) aaharan (anvil) lain (to take) chhupaa (concealing/hiding)."
       }
     ],
     "poetic_hindi": [
@@ -1029,12 +1027,12 @@
       {
         "original": "बुल्ल्हआ वारे जाईए उहनां तों,जेहड़े मारन गप्प सड़प्प ।",
         "hindi_gloss": "बुल्ल्हआ (हे बुल्ले शाह!) वारे (न्योछावर करे) जाईए (जाएं) उहनां (उनको) तों (पर) , जेहड़े (जो लोग) मारन (शिकार करने/मारने) गप्प (झूठ/व्यर्थ प्रलाप) सड़प्प (दंश/झपट्टा) ।",
-        "english_gloss": "bullhaaa (O Bulleh!) vaare (sacrifices) jaaeee (let us go) uhanaan (them) ton (upon) , jehade (those who) maaran (to strike/slay) gapp (idle chatter/gossip) sadapp (viper's strike/bite) ."
+        "english_gloss": "bullhaaa (O Bulleh!) vaare (sacrifices) jaaeee (let us go) uhanaan (them) ton (upon), jehade (those who) maaran (to strike/slay) gapp (idle chatter/gossip) sadapp (viper's strike/bite)."
       },
       {
         "original": "कउडी लभ्भी देन चा , ते बुग़चा घऊ-घप्प ।",
         "hindi_gloss": "कउडी (कौड़ी/तुच्छ मूल्य) लभ्भी (मिल गई/प्राप्त हुई) देन (देने) चा (उठाकर) , ते (ता (तौबा व पश्चाताप)) बुग़चा (कपड़े की बड़ी पोटली जिसमें सामान बांधा जाता है) घऊ (घाव/चोट) - घप्प (गंभीर सन्नाटा/घना) ।",
-        "english_gloss": "kaudee (worthless cowrie shell) labhbhee (was found/attained) den (to give) chaa (conjuring up) , te (Te (Repentance)) bughachaa (bundle of cloth/pack for carrying gear) ghau (wound/injury) - ghapp (dense darkness/silence) ."
+        "english_gloss": "kaudee (worthless cowrie shell) labhbhee (was found/attained) den (to give) chaa (conjuring up), te (Te (Repentance)) bughachaa (bundle of cloth/pack for carrying gear) ghau (wound/injury) - ghapp (dense darkness/silence)."
       }
     ],
     "poetic_hindi": [
@@ -1055,22 +1053,22 @@
       {
         "original": "फिरी रुत्त शगूफ्यां वाली, चिड़ियां चुगन नूं आईआं ।",
         "hindi_gloss": "फिरी (भटकी/घूमी) रुत्त (ऋतु/मौसम) शगूफ्यां (कलियों/विस्मयों) वाली (जैसी) , चिड़ियां (चिड़ियों ने) चुगन (चुगना) नूं (को) आईआं (आई हैं) ।",
-        "english_gloss": "phiree (wandered) rutt (season) shagoofyaan (blossoms/marvels) vaalee (like) , chidiyaan (sparrows/birds) chugan (to glean grain) noon (unto) aaiyaan (have come) ."
+        "english_gloss": "phiree (wandered) rutt (season) shagoofyaan (blossoms/marvels) vaalee (like), chidiyaan (sparrows/birds) chugan (to glean grain) noon (unto) aaiyaan (have come)."
       },
       {
         "original": "इकना नूं जुर्यां लै खाधा, इकना नूं फाहियां लाईआं ।",
         "hindi_gloss": "इकना (एक को) नूं (को) जुर्यां (जुड़ने पर) लै (ले) खाधा (खाया/भोग किया) , इकना (एक को) नूं (को) फाहियां (फांसियां/बंधन) लाईआं (जोड़ लिए हैं) ।",
-        "english_gloss": "ikanaa (some) noon (unto) juryan (upon joining) lai (bringing) khaadhaa (ate/consumed) , ikanaa (some) noon (unto) faahiyaan (snares/nooses) laaiyaan (have bound) ."
+        "english_gloss": "ikanaa (some) noon (unto) juryan (upon joining) lai (bringing) khaadhaa (ate/consumed), ikanaa (some) noon (unto) faahiyaan (snares/nooses) laaiyaan (have bound)."
       },
       {
         "original": "इकना नूं आस मुड़न दी आही, इक सीख कबाब चड़्हाईआं ।",
         "hindi_gloss": "इकना (एक को) नूं (को) आस (आशा) मुड़न (लौटना) दी (की) आही (थी) , इक (एक ही) सीख (शिक्षा/उपदेश) कबाब (भुना हुआ मांस/दग्ध हृदय) चड़्हाईआं (चढ़ाईं) ।",
-        "english_gloss": "ikanaa (some) noon (unto) aas (hope) mudan (to return/turn back) di (the) aahee (was) , ik (in one) seekh (counsel/instruction) kabaab (roasted meat/charred heart) chadhaaeeaan (offered/ascended) ."
+        "english_gloss": "ikanaa (some) noon (unto) aas (hope) mudan (to return/turn back) di (the) aahee (was), ik (in one) seekh (counsel/instruction) kabaab (roasted meat/charred heart) chadhaaeeaan (offered/ascended)."
       },
       {
         "original": "बुल्ल्हे शाह की वस्स उन्हां दे, उह किसमत मार वसाईआं ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) की (क्या) वस्स (वश/नियंत्रण) उन्हां (उनको) दे (के/पास) , उह (उसे) किसमत (प्रारब्ध/भाग्य) मार (मारकर) वसाईआं (बसाईं) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) kee (what) vass (control/sway) unhaan (them) de (of/unto) , uh (him) kismat (destiny/fortune) maar (striking/killing) vasaaeeaan (inhabited/settled) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) की (संबंधसूचक/किया) वस्स (वश/नियंत्रण) उन्हां (उनको) दे (देना/संबंध) , उह (उसे) किसमत (प्रारब्ध/भाग्य) मार (मारकर) वसाईआं (बसाईं) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) kee (what) vass (control/sway) unhaan (them) de (of/unto), uh (him) kismat (destiny/fortune) maar (striking/killing) vasaaeeaan (inhabited/settled)."
       }
     ],
     "poetic_hindi": [
@@ -1094,13 +1092,13 @@
     "lines_annotated": [
       {
         "original": "होर ने सभ्भे गलड़ियां, अल्ल्हा अल्ल्हा दी गल्ल ।",
-        "hindi_gloss": "होर (और अधिक) ने (ने (कारक)) सभ्भे (सभी) गलड़ियां (बातों में/प्रलाप में) , अल्ल्हा (अल्लाह/परमेश्वर) अल्ल्हा (अल्लाह/परमेश्वर) दी (की) गल्ल (बात) ।",
-        "english_gloss": "hor (further) ne (by (agent marker)) sabhbhe (all) galadiyaan (in idle talk) , allha (God) allha (God) di (the) gall (matter) ."
+        "hindi_gloss": "होर (और अधिक) ने (कर्ता-चिह्न) सभ्भे (सभी) गलड़ियां (बातों में/प्रलाप में) , अल्ल्हा (अल्लाह/परमेश्वर) अल्ल्हा (अल्लाह/परमेश्वर) दी (की) गल्ल (बात) ।",
+        "english_gloss": "hor (further) ne (by (agent marker)) sabhbhe (all) galadiyaan (in idle talk), allha (God) allha (God) di (the) gall (matter)."
       },
       {
         "original": "कुझ रौला पायआ आलमां, कुझ कागज़ पाया झल्ल ।",
         "hindi_gloss": "कुझ (कुछ) रौला (हल्ला/विवाद) पायआ (पाया) आलमां (विद्वानों) , कुझ (कुछ) कागज़ (कागज़/पाती) पाया (प्राप्त किया/पाया) झल्ल (सहन कर) ।",
-        "english_gloss": "kujh (something) raulaa (quarrel/noise) paayaaa (attained) aalamaan (scholars) , kujh (something) kaagaz (paper/missive) paayaa (attained/found) jhall (endure) ."
+        "english_gloss": "kujh (something) raulaa (quarrel/noise) paayaaa (attained) aalamaan (scholars), kujh (something) kaagaz (paper/missive) paayaa (attained/found) jhall (endure)."
       }
     ],
     "poetic_hindi": [
@@ -1120,13 +1118,13 @@
     "lines_annotated": [
       {
         "original": "इन को मुक्ख दिखलाए है, जिन सो इस की प्रीत ।",
-        "hindi_gloss": "इन (इन/इनको) को (को/की ओर) मुक्ख (मुखड़े को) दिखलाए (दिखा दिए) है (है कि) , जिन (जिसने मुझे) सो (वह) इस (इस संसार का) की (क्या) प्रीत (प्रेम) ।",
-        "english_gloss": "in (these) ko (unto/to) mukkh (face) dikhlaae (revealed/showed) hai (is) , jin (who) so (that) is (this) kee (what) preet (love) ."
+        "hindi_gloss": "इन (इन/इनको) को (कर्म-चिह्न/ओर) मुक्ख (मुखड़े को) दिखलाए (दिखा दिए) है (वर्तमान स्थिति) , जिन (जिसने मुझे) सो (वह) इस (यह/इसका) की (संबंधसूचक/किया) प्रीत (प्रेम) ।",
+        "english_gloss": "in (these) ko (unto/to) mukkh (face) dikhlaae (revealed/showed) hai (is), jin (who) so (that) is (this) kee (what) preet (love)."
       },
       {
         "original": "इन को ही मिलता है, वोह जो इस के हैं मीत ।",
-        "hindi_gloss": "इन (इन/इनको) को (को/की ओर) ही (ही (अवधारण)) मिलता (प्राप्त होता है) है (है कि) , वोह (वह) जो (जिससे) इस (इस संसार का) के (करके) हैं (है) मीत (हे सखा/मित्र) ।",
-        "english_gloss": "in (these) ko (unto/to) hee (alone/only) miltaa (is obtained/meets) hai (is) , voh (he/that) jo (that) is (this) ke (and) hain (have) meet (O Friend) ."
+        "hindi_gloss": "इन (इन/इनको) को (कर्म-चिह्न/ओर) ही (बल देने वाला निपात) मिलता (प्राप्त होता है) है (वर्तमान स्थिति) , वोह (वह) जो (संबंधवाचक सर्वनाम) इस (यह/इसका) के (संबंधसूचक अव्यय) हैं (बहुवचन सत्ता/होते हैं) मीत (हे सखा/मित्र) ।",
+        "english_gloss": "in (these) ko (unto/to) hee (alone/only) miltaa (is obtained/meets) hai (is), voh (he/that) jo (that) is (this) ke (and) hain (have) meet (O Friend)."
       }
     ],
     "poetic_hindi": [
@@ -1146,13 +1144,13 @@
     "lines_annotated": [
       {
         "original": "इस का मुक्ख इक जोत है, घुंघट है संसार ।",
-        "hindi_gloss": "इस (इस संसार का) का (से) मुक्ख (मुखड़े को) इक (एक ही) जोत (दिव्य ज्योति) है (है कि) , घुंघट (मेरा घूँघट) है (है कि) संसार (जगत्) ।",
-        "english_gloss": "is (this) kaa (from) mukkh (face) ik (in one) jot (divine light) hai (is) , ghunghat (veil) hai (is) sansaar (world) ."
+        "hindi_gloss": "इस (यह/इसका) का (संबंधसूचक) मुक्ख (मुखड़े को) इक (एक ही) जोत (दिव्य ज्योति) है (वर्तमान स्थिति) , घुंघट (मेरा घूँघट) है (वर्तमान स्थिति) संसार (जगत/भवसागर) ।",
+        "english_gloss": "is (this) kaa (from) mukkh (face) ik (in one) jot (divine light) hai (is), ghunghat (veil) hai (is) sansaar (world)."
       },
       {
         "original": "घुंघट में वोह छुप्प ग्या, मुक्ख पर आंचल डार ।",
-        "hindi_gloss": "घुंघट (मेरा घूँघट) में (में/भीतर) वोह (वह) छुप्प (छिपकर) ग्या (छूट गया) , मुक्ख (मुखड़े को) पर (किन्तु/परन्तु) आंचल (दामन/आंचल) डार (पंक्ति/डालकर) ।",
-        "english_gloss": "ghunghat (veil) men (in/within) voh (he/that) chhupp (hidden/in secret) gya (vanished) , mukkh (face) par (but/upon) aanchal (hem of veil/skirt) daar (flock/casting) ."
+        "hindi_gloss": "घुंघट (मेरा घूँघट) में (भीतर) वोह (वह) छुप्प (छिपकर) ग्या (छूट गया) , मुक्ख (मुखड़े को) पर (ऊपर/किंतु) आंचल (दामन/आंचल) डार (पंक्ति/डालकर) ।",
+        "english_gloss": "ghunghat (veil) men (in/within) voh (he/that) chhupp (hidden/in secret) gya (vanished), mukkh (face) par (but/upon) aanchal (hem of veil/skirt) daar (flock/casting)."
       }
     ],
     "poetic_hindi": [
@@ -1173,12 +1171,12 @@
       {
         "original": "इट्ट खड़िके दुक्कुड़ वज्जे, तत्ता होवे चुल्ल्हा ।",
         "hindi_gloss": "इट्ट (ईंट) खड़िके (खड़ककर/आवाज करके) दुक्कुड़ (कष्ट/दुख) वज्जे (बज रहा है) , तत्ता (तप गया है) होवे (होता रहे) चुल्ल्हा (चूल्हा) ।",
-        "english_gloss": "itt (brick) khadike (clinking/rattling) dukkud (pain/tribulation) vajje (plays) , tatta (has heated) hove (occurs) chullhaa (cooking hearth) ."
+        "english_gloss": "itt (brick) khadike (clinking/rattling) dukkud (pain/tribulation) vajje (plays), tatta (has heated) hove (occurs) chullhaa (cooking hearth)."
       },
       {
         "original": "आवन फ़कीर ते खा खा जावण,राज़ी होवे बुल्ल्हा ।",
         "hindi_gloss": "आवन (आना/आगमन) फ़कीर (दरवेश) ते (ता (तौबा व पश्चाताप)) खा (खाओ/भोग करो) खा (खाओ/भोग करो) जावण (दूर होने) , राज़ी (प्रसन्न होता है) होवे (होता रहे) बुल्ल्हा (हे बुल्ले शाह!) ।",
-        "english_gloss": "aavan (arrival/coming) fakeer (dervish/mystic) te (Te (Repentance)) khaa (eat/consume) khaa (eat/consume) jaavan (flee) , raazee (is pleased) hove (occurs) bullhaa (O Bulleh!) ."
+        "english_gloss": "aavan (arrival/coming) fakeer (dervish/mystic) te (Te (Repentance)) khaa (eat/consume) khaa (eat/consume) jaavan (flee), raazee (is pleased) hove (occurs) bullhaa (O Bulleh!)."
       }
     ],
     "poetic_hindi": [
@@ -1198,13 +1196,13 @@
     "lines_annotated": [
       {
         "original": "कनक कौडी कामनी, तीनों ही तलवार ।",
-        "hindi_gloss": "कनक (अन्न/गेहूं/सोना) कौडी (कौड़ी/धन) कामनी (कामिनी/वासना) , तीनों (तीनों लोक/गुण) ही (ही (अवधारण)) तलवार (शमशीर/तलवार) ।",
-        "english_gloss": "kanak (grain/gold) kaudee (coin/wealth) kaamanee (lust/sensuality) , teenon (all three) hee (alone/only) talvaar (sword/blade of Truth) ."
+        "hindi_gloss": "कनक (अन्न/गेहूं/सोना) कौडी (कौड़ी/धन) कामनी (कामिनी/वासना) , तीनों (तीनों लोक/गुण) ही (बल देने वाला निपात) तलवार (शमशीर/तलवार) ।",
+        "english_gloss": "kanak (grain/gold) kaudee (coin/wealth) kaamanee (lust/sensuality), teenon (all three) hee (alone/only) talvaar (sword/blade of Truth)."
       },
       {
         "original": "आया सैं जिस बात को, भूल गई वोह बात ।",
-        "hindi_gloss": "आया (आ गया है) सैं (सैकड़ों) जिस (जिसके विरह में) बात (कथन) को (को/की ओर) , भूल (त्रुटि/भ्रम) गई (गई अपनी) वोह (वह) बात (कथन) ।",
-        "english_gloss": "aaya (has gripped) sain (hundreds) jis (for whom) baat (word/matter) ko (unto/to) , bhool (error/forgetfulness) gayi (became) voh (he/that) baat (word/matter) ."
+        "hindi_gloss": "आया (प्रकट हुआ/पहुँचा) सैं (सैकड़ों) जिस (संबंधवाचक) बात (कथन/विषय) को (कर्म-चिह्न/ओर) , भूल (त्रुटि/भ्रम) गई (चली गई) वोह (वह) बात (कथन/विषय) ।",
+        "english_gloss": "aaya (has gripped) sain (hundreds) jis (for whom) baat (word/matter) ko (unto/to), bhool (error/forgetfulness) gayi (became) voh (he/that) baat (word/matter)."
       }
     ],
     "poetic_hindi": [
@@ -1224,13 +1222,13 @@
     "lines_annotated": [
       {
         "original": "मूंह दिखलावे और छपे, छल बल है जग देस ।",
-        "hindi_gloss": "मूंह (मुंह में) दिखलावे (दिखाएगा) और (और/भिन्न) छपे (छिप जाए) , छल (कपट/माया-छल) बल (न्योछावर/बलिहारी) है (है कि) जग (संसार) देस (देश/वतन) ।",
-        "english_gloss": "moonh (in mouth) dikhalaave (shows) aur (other/different) chhape (gets concealed) , chhal (deception/illusion) bal (sacrificed) hai (is) jag (world's) des (homeland/realm) ."
+        "hindi_gloss": "मूंह (मुंह में) दिखलावे (दिखाएगा) और (तथा/अतिरिक्त) छपे (छिप जाए) , छल (कपट/छलावा) बल (न्योछावर/बलिहारी) है (वर्तमान स्थिति) जग (संसार) देस (देश/वतन) ।",
+        "english_gloss": "moonh (in mouth) dikhalaave (shows) aur (other/different) chhape (gets concealed), chhal (deception/illusion) bal (sacrificed) hai (is) jag (world's) des (homeland/realm)."
       },
       {
         "original": "पास रहे और ना मिले, इस के बिसवे भेस ।",
-        "hindi_gloss": "पास (समीप) रहे (रहे हैं पर) और (और/भिन्न) ना (नहीं) मिले (मुझे प्राप्त हो) , इस (इस संसार का) के (करके) बिसवे (विश्वे (भूमि माप)/संदेह) भेस (वेष/स्वांग) ।",
-        "english_gloss": "paas (near) rahe (remain) aur (other/different) naa (not/nor) mile (to obtain) , is (this) ke (and) bisve (fraction of land/measures) bhes (disguise/garb) ."
+        "hindi_gloss": "पास (समीप) रहे (स्थित रहे) और (तथा/अतिरिक्त) ना (नहीं) मिले (मुझे प्राप्त हो) , इस (यह/इसका) के (संबंधसूचक अव्यय) बिसवे (विश्वे (भूमि माप)/संदेह) भेस (वेष/स्वांग) ।",
+        "english_gloss": "paas (near) rahe (remain) aur (other/different) naa (not/nor) mile (to obtain), is (this) ke (and) bisve (fraction of land/measures) bhes (disguise/garb)."
       }
     ],
     "poetic_hindi": [
@@ -1251,12 +1249,12 @@
       {
         "original": "ना ख़ुदा मसीते लभदा, ना ख़ुदा विच काअबे ।",
         "hindi_gloss": "ना (नहीं) ख़ुदा (परमात्मा) मसीते (मस्जिद में) लभदा (मिलता है) , ना (नहीं) ख़ुदा (परमात्मा) विच (में/भीतर) काअबे (काबा के/तीर्थ के) ।",
-        "english_gloss": "naa (not/nor) khudaa (God) maseete (in the mosque) labhadaa (is found) , naa (not/nor) khudaa (God) vich (within/in) kaabe (unto the Holy Kaaba) ."
+        "english_gloss": "naa (not/nor) khudaa (God) maseete (in the mosque) labhadaa (is found), naa (not/nor) khudaa (God) vich (within/in) kaabe (unto the Holy Kaaba)."
       },
       {
         "original": "ना ख़ुदा कुरान किताबां, ना ख़ुदा नमाज़े ।",
         "hindi_gloss": "ना (नहीं) ख़ुदा (परमात्मा) कुरान (पवित्र क़ुरआन) किताबां (और धर्मग्रंथों में) , ना (नहीं) ख़ुदा (परमात्मा) नमाज़े (नमाज़ में) ।",
-        "english_gloss": "naa (not/nor) khudaa (God) kuraan (Holy Quran) kitaabaan (holy scriptures) , naa (not/nor) khudaa (God) namaaze (in ritual prayer) ."
+        "english_gloss": "naa (not/nor) khudaa (God) kuraan (Holy Quran) kitaabaan (holy scriptures), naa (not/nor) khudaa (God) namaaze (in ritual prayer)."
       }
     ],
     "poetic_hindi": [
@@ -1276,13 +1274,13 @@
     "lines_annotated": [
       {
         "original": "ना ख़ुदा मैं तीरथ डिट्ठा, ऐवें पैंडे झागे ।",
-        "hindi_gloss": "ना (नहीं) ख़ुदा (परमात्मा) मैं (मैंने) तीरथ (तीर्थ) डिट्ठा (देखा) , ऐवें (व्यर्थ/यूँ ही) पैंडे (रास्ते/मार्ग) झागे (पार करे/झेले) ।",
-        "english_gloss": "naa (not/nor) khudaa (God) main (I) teerath (pilgrimage shrine) ditthaa (saw/beheld) , aiven (in vain) painde (travel paths/journeys) jhaage (wades through/endures) ."
+        "hindi_gloss": "ना (नहीं) ख़ुदा (परमात्मा) मैं (स्वयं/वक्ता) तीरथ (तीर्थ) डिट्ठा (देखा) , ऐवें (व्यर्थ/यूँ ही) पैंडे (रास्ते/मार्ग) झागे (पार करे/झेले) ।",
+        "english_gloss": "naa (not/nor) khudaa (God) main (I) teerath (pilgrimage shrine) ditthaa (saw/beheld), aiven (in vain) painde (travel paths/journeys) jhaage (wades through/endures)."
       },
       {
         "original": "बुल्ल्हा शहु जद मुरशद मिल ग्या, टुट्टे सभ तगादे ।",
-        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) शहु (स्वामी/प्रियतम (परमात्मा)) जद (जब) मुरशद (सद्गुरु/मार्गदर्शक) मिल (मिलो) ग्या (छूट गया) , टुट्टे (टूटे हुए) सभ (सब/सम्पूर्ण) तगादे (तकाज़े/ऋण की मांग) ।",
-        "english_gloss": "bullhaa (O Bulleh!) shahu (Beloved Lord) jad (when) murashad (spiritual guide/Master) mil (meet) gya (vanished) , tutte (broken/shattered) sabh (all) tagaade (demands for payment) ."
+        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) शहु (स्वामी/प्रियतम (परमात्मा)) जद (जब) मुरशद (सद्गुरु/मार्गदर्शक) मिल (मिलन/संयुक्त हो) ग्या (छूट गया) , टुट्टे (टूटे हुए) सभ (सब/सम्पूर्ण) तगादे (तकाज़े/ऋण की मांग) ।",
+        "english_gloss": "bullhaa (O Bulleh!) shahu (Beloved Lord) jad (when) murashad (spiritual guide/Master) mil (meet) gya (vanished), tutte (broken/shattered) sabh (all) tagaade (demands for payment)."
       }
     ],
     "poetic_hindi": [
@@ -1302,13 +1300,13 @@
     "lines_annotated": [
       {
         "original": "रंघड़ नालों खिंघर चंगा, जिस पर पैर घसाईदा ।",
-        "hindi_gloss": "रंघड़ (अहंकारी स्वभाव) नालों (से/अपेक्षा) खिंघर (कंकड़/ईंट का टुकड़ा) चंगा (उत्तम/भला) , जिस (जिसके विरह में) पर (किन्तु/परन्तु) पैर (चरण/पैर) घसाईदा (घिसते हो) ।",
-        "english_gloss": "ranghad (inner unruly tyrant) naalon (than) khinghar (burnt brick fragment) changaa (good/wholesome) , jis (for whom) par (but/upon) pair (feet/steps) ghasaaeedaa (is rubbed) ."
+        "hindi_gloss": "रंघड़ (अहंकारी स्वभाव) नालों (से/अपेक्षा) खिंघर (कंकड़/ईंट का टुकड़ा) चंगा (उत्तम/भला) , जिस (संबंधवाचक) पर (ऊपर/किंतु) पैर (चरण/पैर) घसाईदा (घिसते हो) ।",
+        "english_gloss": "ranghad (inner unruly tyrant) naalon (than) khinghar (burnt brick fragment) changaa (good/wholesome), jis (for whom) par (but/upon) pair (feet/steps) ghasaaeedaa (is rubbed)."
       },
       {
         "original": "बुल्ल्हा शहु नूं सोई पावे , जो बक्करा बने कसाई दा ।",
-        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) शहु (स्वामी/प्रियतम (परमात्मा)) नूं (को) सोई (वही है) पावे (पाए) , जो (जिससे) बक्करा (बकरा/बलि-पशु) बने (बने/हो जाए) कसाई (कसाई/वध करने वाला) दा (द्वारा) ।",
-        "english_gloss": "bullhaa (O Bulleh!) shahu (Beloved Lord) noon (unto) soee (is he) paave (attains) , jo (that) bakkraa (he-goat for sacrifice) bane (becomes) kasaayee (butcher/slaughterer) da (of) ."
+        "hindi_gloss": "बुल्ल्हा (हे बुल्ले शाह!) शहु (स्वामी/प्रियतम (परमात्मा)) नूं (को) सोई (वही है) पावे (पाए) , जो (संबंधवाचक सर्वनाम) बक्करा (बकरा/बलि-पशु) बने (बने/हो जाए) कसाई (वध करने वाला) दा (द्वारा) ।",
+        "english_gloss": "bullhaa (O Bulleh!) shahu (Beloved Lord) noon (unto) soee (is he) paave (attains), jo (that) bakkraa (he-goat for sacrifice) bane (becomes) kasaayee (butcher/slaughterer) da (of)."
       }
     ],
     "poetic_hindi": [
@@ -1328,13 +1326,13 @@
     "lines_annotated": [
       {
         "original": "ठाकुर दुआरे ठग्ग बसें, भाई दवार मसीत ।",
-        "hindi_gloss": "ठाकुर (ठाकुरद्वारा/मंदिर) दुआरे (द्वार पर) ठग्ग (ठग/धोखेबाज़) बसें (तू बसे/रहे) , भाई (भ्राता/भाई) दवार (द्वार/दशम द्वार) मसीत (मस्जिद) ।",
-        "english_gloss": "thaakur (temple) duaare (at the holy threshold) thagg (thieves/swindlers) basen (thou dwellest) , bhaaee (brother) davaar (portal/Tenth Gate) maseet (mosque) ."
+        "hindi_gloss": "ठाकुर (ठाकुरद्वारा/मंदिर) दुआरे (द्वार पर) ठग्ग (ठग/धोखेबाज़) बसें (तू बसे/रहे) , भाई (भ्राता/सखा) दवार (द्वार/दशम द्वार) मसीत (मस्जिद) ।",
+        "english_gloss": "thaakur (temple) duaare (at the holy threshold) thagg (thieves/swindlers) basen (thou dwellest), bhaaee (brother) davaar (portal/Tenth Gate) maseet (mosque)."
       },
       {
         "original": "हरि के दवारे भिक्ख बसें, हमरी इह परतीत ।",
-        "hindi_gloss": "हरि (प्रभु) के (करके) दवारे (द्वार पर) भिक्ख (भिक्षा/दान) बसें (तू बसे/रहे) , हमरी (हमारी) इह (ये) परतीत (प्रतीति/विश्वास) ।",
-        "english_gloss": "hari (the Lord) ke (and) davaare (at the holy portal) bhikkh (alms/charity) basen (thou dwellest) , hamaree (our) ih (these) parteet (faith/conviction) ."
+        "hindi_gloss": "हरि (प्रभु) के (संबंधसूचक अव्यय) दवारे (द्वार पर) भिक्ख (भिक्षा/दान) बसें (तू बसे/रहे) , हमरी (हमारी) इह (ये) परतीत (प्रतीति/विश्वास) ।",
+        "english_gloss": "hari (the Lord) ke (and) davaare (at the holy portal) bhikkh (alms/charity) basen (thou dwellest), hamaree (our) ih (these) parteet (faith/conviction)."
       }
     ],
     "poetic_hindi": [
@@ -1354,13 +1352,13 @@
     "lines_annotated": [
       {
         "original": "उह हादी मेरे अन्दर बोल्या, रुड़्ह पुड़्ह गए गुनाहां ।",
-        "hindi_gloss": "उह (उसे) हादी (सद्गुरु/मार्गदर्शक) मेरे (पर मेरे) अन्दर (भीतर) बोल्या (बोला) , रुड़्ह (बहकर) पुड़्ह (चक्की का पाट) गए (बीतते) गुनाहां (पापों/अपराधों) ।",
-        "english_gloss": "uh (him) haadee (true guide) mere (my) andar (within) bolyaa (spoke/uttered) , rudh (swept away in flood) pudh (millstone) gaye (went) gunaahaan (sins/transgressions) ."
+        "hindi_gloss": "उह (उसे) हादी (सद्गुरु/मार्गदर्शक) मेरे (मेरा/संबंधित) अन्दर (भीतर) बोल्या (बोला) , रुड़्ह (बहकर) पुड़्ह (चक्की का पाट) गए (चले गए/बीते) गुनाहां (पापों/अपराधों) ।",
+        "english_gloss": "uh (him) haadee (true guide) mere (my) andar (within) bolyaa (spoke/uttered), rudh (swept away in flood) pudh (millstone) gaye (went) gunaahaan (sins/transgressions)."
       },
       {
         "original": "पहाड़ीं लग्गा बाजरा, शहतूत लग्गे फरवाहां ।",
         "hindi_gloss": "पहाड़ीं (पहाड़ों में) लग्गा (लगा) बाजरा (बाजरे का अन्न) , शहतूत (शहतूत का फल) लग्गे (लगे) फरवाहां (स्वच्छंद/मुक्त) ।",
-        "english_gloss": "pahaadeen (in the mountains) laggaa (struck/ignited) baajraa (millet grain) , shahtoot (mulberry fruit) lagge (began) farvaahaan (carefree/unbound) ."
+        "english_gloss": "pahaadeen (in the mountains) laggaa (struck/ignited) baajraa (millet grain), shahtoot (mulberry fruit) lagge (began) farvaahaan (carefree/unbound)."
       }
     ],
     "poetic_hindi": [
@@ -1380,13 +1378,13 @@
     "lines_annotated": [
       {
         "original": "वहदत दे दर्या दसेंदे, मेरी वहदत कित वल धाई।",
-        "hindi_gloss": "वहदत (अद्वैत (एकेश्वरवाद)) दे (के/पास) दर्या (नदी/दरिया) दसेंदे (बताते हैं) , मेरी (मेरी जीवन-) वहदत (अद्वैत (एकेश्वरवाद)) कित (किस) वल (ओर) धाई (दौड़ी) ।",
-        "english_gloss": "vahadat (divine oneness) de (of/unto) daryaa (river/sea of love) dasende (they disclose/tell) , meri (my life's) vahadat (divine oneness) kit (which) vall (toward) dhaaee (rushed) ."
+        "hindi_gloss": "वहदत (अद्वैत (एकेश्वरवाद)) दे (देना/संबंध) दर्या (नदी/दरिया) दसेंदे (बताते हैं) , मेरी (मुझसे संबंधित) वहदत (अद्वैत (एकेश्वरवाद)) कित (किस) वल (ओर) धाई (दौड़ी) ।",
+        "english_gloss": "vahadat (divine oneness) de (of/unto) daryaa (river/sea of love) dasende (they disclose/tell), meri (my life's) vahadat (divine oneness) kit (which) vall (toward) dhaaee (rushed)."
       },
       {
         "original": "मुरशद कामिल पार लंघायआ , बाझ तुल्हे सरनाही ।",
-        "hindi_gloss": "मुरशद (सद्गुरु/मार्गदर्शक) कामिल (पूर्ण) पार (भवसागर पार) लंघायआ (पार कराया) , बाझ (बिना) तुल्हे (नाव/नावड़ा) सरनाही (तैरने की मशक) ।",
-        "english_gloss": "murashad (spiritual guide/Master) kaamil (perfect) paar (across shore) langhaayaa (ferried across) , baajh (without) tulhe (wooden raft) saranaahee (swimming skin) ."
+        "hindi_gloss": "मुरशद (सद्गुरु/मार्गदर्शक) कामिल (पूर्ण) पार (उस पार/पार होना) लंघायआ (पार कराया) , बाझ (बिना) तुल्हे (नाव/नावड़ा) सरनाही (तैरने की मशक) ।",
+        "english_gloss": "murashad (spiritual guide/Master) kaamil (perfect) paar (across shore) langhaayaa (ferried across), baajh (without) tulhe (wooden raft) saranaahee (swimming skin)."
       }
     ],
     "poetic_hindi": [
@@ -1406,56 +1404,64 @@
     "lines_annotated": [
       {
         "original": "पढ़ पढ़ आलिम फ़ाज़िल होइओं,",
-        "hindi_gloss": "पढ़ (पढ़ो और आचरण करो) पढ़ (पढ़ो और आचरण करो) आलिम (विद्वान) फ़ाज़िल (विद्वान/ज्ञानी) होइओं (हो गया) ,",
-        "english_gloss": "padh (recite/heed) padh (recite/heed) aalim (learned scholar) faazil (eminent scholar) hoion (became) ,"
+        "hindi_gloss": "पढ़ (अध्ययन कर) पढ़ (अध्ययन कर) आलिम (विद्वान) फ़ाज़िल (विद्वान/ज्ञानी) होइओं (हो गया) ,",
+        "english_gloss": "padh (recite/heed) padh (recite/heed) aalim (learned scholar) faazil (eminent scholar) hoion (became),"
       },
       {
         "original": "कदे अपने आप नूं पढ़आई नहीं।",
-        "hindi_gloss": "कदे (कभी/कदाचित) अपने (अपने/स्वयं के) आप (अहंकार/अस्तित्व) नूं (को) पढ़आई (शिक्षा/पढ़ाई) नहीं (नहीं है) ।",
-        "english_gloss": "kade (ever/sometimes) apne (one's own) aap (selfhood/ego) noon (unto) padhaaee (study/learning) naheen (not) ."
+        "hindi_gloss": "कदे (कभी/कदाचित) अपने (स्वयं के) आप (स्वयं) नूं (को) पढ़आई (शिक्षा/पढ़ाई) नहीं (निषेध/अभाव) ।",
+        "english_gloss": "kade (ever/sometimes) apne (one's own) aap (selfhood/ego) noon (unto) padhaaee (study/learning) naheen (not)."
       },
       {
         "original": "जा जा वड़दा एं मन्दिर मसीतीं,",
         "hindi_gloss": "जा (जाकर) जा (जाकर) वड़दा (प्रवेश करता) एं (है) मन्दिर (देवालय/हृदय-मंदिर) मसीतीं (मस्जिदों में) ,",
-        "english_gloss": "ja (going) ja (going) vadadaa (enters) en (you) mandir (temple/sacred heart) maseeteen (in mosques) ,"
+        "english_gloss": "ja (going) ja (going) vadadaa (enters) en (you) mandir (temple/sacred heart) maseeteen (in mosques),"
       },
       {
         "original": "कदे मन अपने विच वड़्याई नहीं ।",
-        "hindi_gloss": "कदे (कभी/कदाचित) मन (चित्त) अपने (अपने/स्वयं के) विच (में/भीतर) वड़्याई (प्रशंसा/बड़ाई) नहीं (नहीं है) ।",
-        "english_gloss": "kade (ever/sometimes) man (mind/heart) apne (one's own) vich (within/in) vadyaaee (glory/praise) naheen (not) ."
+        "hindi_gloss": "कदे (कभी/कदाचित) मन (चित्त/अंतःकरण) अपने (स्वयं के) विच (में/भीतर) वड़्याई (प्रशंसा/बड़ाई) नहीं (निषेध/अभाव) ।",
+        "english_gloss": "kade (ever/sometimes) man (mind/heart) apne (one's own) vich (within/in) vadyaaee (glory/praise) naheen (not)."
       },
       {
         "original": "ऐवें रोज़ शैतान नाल लड़नै,",
         "hindi_gloss": "ऐवें (व्यर्थ/यूँ ही) रोज़ (दिवस) शैतान (इबलीस/शैतान) नाल (साथ) लड़नै (लड़ना) ,",
-        "english_gloss": "aiven (in vain) roz (on Day of) shaitaan (Satan/evil tempter) naal (with) ladnai (to fight/struggle) ,"
+        "english_gloss": "aiven (in vain) roz (on Day of) shaitaan (Satan/evil tempter) naal (with) ladnai (to fight/struggle),"
       },
       {
         "original": "कदे नफ़स अपने नाल लड़्याई नहीं ।",
-        "hindi_gloss": "कदे (कभी/कदाचित) नफ़स (इंद्रिय-अहंकार (नफ़्स)) अपने (अपने/स्वयं के) नाल (साथ) लड़्याई (लड़ाई/झगड़ा) नहीं (नहीं है) ।",
-        "english_gloss": "kade (ever/sometimes) nafas (lower ego) apne (one's own) naal (with) ladyaaee (strife/quarrel) naheen (not) ."
+        "hindi_gloss": "कदे (कभी/कदाचित) नफ़स (इंद्रिय-अहंकार (नफ़्स)) अपने (स्वयं के) नाल (साथ) लड़्याई (लड़ाई/झगड़ा) नहीं (निषेध/अभाव) ।",
+        "english_gloss": "kade (ever/sometimes) nafas (lower ego) apne (one's own) naal (with) ladyaaee (strife/quarrel) naheen (not)."
       },
       {
         "original": "बुल्ल्हे शाह असमानीं उडदियां फड़नै,",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) असमानीं (आकाश में) उडदियां (उड़ती हुई) फड़नै (पकड़ना) ,",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) asamaaneen (in the skies) udadiyaan (flying) phadnai (to seize/grasp) ,"
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) असमानीं (आकाश में) उडदियां (उड़ती हुई) फड़नै (पकड़ना) ,",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) asamaaneen (in the skies) udadiyaan (flying) phadnai (to seize/grasp),"
       },
       {
         "original": "जेहड़ा घर बैठा उहनूं फड़्याई नहीं ।",
-        "hindi_gloss": "जेहड़ा (जो कोई) घर (आशियाना) बैठा (बैठा हुआ) उहनूं (उसको) फड़्याई (पकड़ ली गई) नहीं (नहीं है) ।",
-        "english_gloss": "jehadaa (whoever) ghar (home/refuge) baithaa (seated) uhanoon (unto him) phadyaaee (was seized) naheen (not) ."
+        "hindi_gloss": "जेहड़ा (जो कोई) घर (निवास/हृदय-गृह) बैठा (बैठा हुआ) उहनूं (उसको) फड़्याई (पकड़ ली गई) नहीं (निषेध/अभाव) ।",
+        "english_gloss": "jehadaa (whoever) ghar (home/refuge) baithaa (seated) uhanoon (unto him) phadyaaee (was seized) naheen (not)."
       }
     ],
     "poetic_hindi": [
-      "पढ़-पढ़ कर आलिम-फ़ाज़िल हुआ, कभी अपने आप को पढ़ा ही नहीं,",
-      "जा-जाकर मंदिर-मस्जिद में बैठा, कभी मन के भीतर चढ़ा ही नहीं।",
-      "रोज़ ही व्यर्थ शैतान से लड़ता, कभी अपने नफ़्स से लड़ा ही नहीं,",
-      "बुल्ले शाह! आकाश में उड़ते पंछी पकड़े, जो घर बैठा उसे पकड़ा ही नहीं!"
+      "पढ़-पढ़ कर आलिम-फ़ाज़िल हुआ,",
+      "कभी अपने आप को पढ़ा ही नहीं,",
+      "जा-जाकर मंदिर-मस्जिद में बैठा,",
+      "कभी मन के भीतर चढ़ा ही नहीं।",
+      "रोज़ ही व्यर्थ शैतान से लड़ता,",
+      "कभी अपने नफ़्स से लड़ा ही नहीं,",
+      "बुल्ले शाह! आकाश में उड़ते पंछी पकड़े,",
+      "जो घर बैठा उसे पकड़ा ही नहीं!"
     ],
     "poetic_english": [
-      "You read the books till scholar crowned, yet never read your soul within;",
-      "You rushed to mosque and temple shrine, yet never stepped where Truth had been.",
-      "You fight with Satan day by day, yet never fought your selfish sin;",
-      "Bulleh! You grasp at birds aloft, yet miss the Lord who dwells within!"
+      "You read the books till scholar crowned,",
+      "yet never read your soul within;",
+      "You rushed to mosque and temple shrine,",
+      "yet never stepped where Truth had been.",
+      "You fight with Satan day by day,",
+      "yet never fought your selfish sin;",
+      "Bulleh! You grasp at birds aloft,",
+      "yet miss the Lord who dwells within!"
     ],
     "sufi_commentary": "बुल्ले शाह का सर्वाधिक प्रसिद्ध और अमर दोहा। किताबी ज्ञान, बाह्य इबादत और काल्पनिक शैतान से लड़ने का कोई लाभ नहीं, जब तक मनुष्य अपने ही मन का अध्ययन न करे और अपने भीतर बैठे अहम् (नफ़्स) को परास्त न करे।"
   },
@@ -1466,23 +1472,23 @@
     "lines_annotated": [
       {
         "original": "रब्ब रब्ब करदे बुढ्ढे हो गए मुल्लां पंडित सारे ।",
-        "hindi_gloss": "रब्ब (परमात्मा ने) रब्ब (परमात्मा ने) करदे (करते हैं) बुढ्ढे (वृद्ध जन) हो (होकर) गए (बीतते) मुल्लां (मुल्ला-काज़ी) पंडित (पंडित/शास्त्रज्ञ) सारे (समस्त) ।",
-        "english_gloss": "rabb (God) rabb (God) karade (make) buddh-dhe (aged ones/elders) ho (becoming) gaye (went) mullaan (priests/clerics) pandit (learned scholar/priest) saare (all through) ."
+        "hindi_gloss": "रब्ब (परमात्मा ने) रब्ब (परमात्मा ने) करदे (करते हैं) बुढ्ढे (वृद्ध जन) हो (होना/अस्तित्व) गए (चले गए/बीते) मुल्लां (मुल्ला-काज़ी) पंडित (शास्त्रज्ञ/पंडित) सारे (समस्त) ।",
+        "english_gloss": "rabb (God) rabb (God) karade (make) buddh-dhe (aged ones/elders) ho (becoming) gaye (went) mullaan (priests/clerics) pandit (learned scholar/priest) saare (all through)."
       },
       {
         "original": "रब्ब दा खोज खुरा ना लभ्भा अते सज्जदे कर कर हारे ।",
-        "hindi_gloss": "रब्ब (परमात्मा ने) दा (द्वारा) खोज (अनुसंधान/खोज) खुरा (पदचिह्न/सुराग) ना (नहीं) लभ्भा (मिला) अते (और) सज्जदे (सजदे में) कर (करके) कर (करके) हारे (थके-हारे साधक) ।",
-        "english_gloss": "rabb (God) da (of) khoj (search/quest) khuraa (footprint/trace) naa (not/nor) labhbhaa (was found) ate (and) sajjade (in prostration) kar (doing) kar (doing) haare (exhausted) ."
+        "hindi_gloss": "रब्ब (परमात्मा ने) दा (द्वारा) खोज (अनुसंधान/खोज) खुरा (पदचिह्न/सुराग) ना (नहीं) लभ्भा (मिला) अते (और) सज्जदे (सजदे में) कर (करके/क्रिया) कर (करके/क्रिया) हारे (थके-हारे साधक) ।",
+        "english_gloss": "rabb (God) da (of) khoj (search/quest) khuraa (footprint/trace) naa (not/nor) labhbhaa (was found) ate (and) sajjade (in prostration) kar (doing) kar (doing) haare (exhausted)."
       },
       {
         "original": "रब्ब ते तेरे अन्दर वस्सदा इहदे विच कुरान इशारे ।",
-        "hindi_gloss": "रब्ब (परमात्मा ने) ते (ता (तौबा व पश्चाताप)) तेरे (तेरे विरह के) अन्दर (भीतर) वस्सदा (बसता है) इहदे (इसके) विच (में/भीतर) कुरान (पवित्र क़ुरआन) इशारे (संकेत) ।",
-        "english_gloss": "rabb (God) te (Te (Repentance)) tere (in Your) andar (within) vassadaa (resides) ihade (of this) vich (within/in) kuraan (Holy Quran) ishaare (signs/hints) ."
+        "hindi_gloss": "रब्ब (परमात्मा ने) ते (ता (तौबा व पश्चाताप)) तेरे (तुम्हारा/तुझमें) अन्दर (भीतर) वस्सदा (बसता है) इहदे (इसके) विच (में/भीतर) कुरान (पवित्र क़ुरआन) इशारे (संकेत) ।",
+        "english_gloss": "rabb (God) te (Te (Repentance)) tere (in Your) andar (within) vassadaa (resides) ihade (of this) vich (within/in) kuraan (Holy Quran) ishaare (signs/hints)."
       },
       {
         "original": "बुल्ल्हे शाह रब्ब उहनूं मिलदा जेहड़ा यार तों तन मन वारे ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) रब्ब (परमात्मा ने) उहनूं (उसको) मिलदा (मिलेगा) जेहड़ा (जो कोई) यार (सखा/प्रियतम) तों (पर) तन (शरीर के) मन (चित्त) वारे (न्योछावर करे) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) rabb (God) uhanoon (unto him) miladaa (shall be allowed) jehadaa (whoever) yaar (Friend/Beloved) ton (upon) tan (body) man (mind/heart) vaare (sacrifices) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) रब्ब (परमात्मा ने) उहनूं (उसको) मिलदा (मिलेगा) जेहड़ा (जो कोई) यार (प्रियतम/सखा) तों (पर) तन (शरीर) मन (चित्त/अंतःकरण) वारे (न्योछावर करे) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) rabb (God) uhanoon (unto him) miladaa (shall be allowed) jehadaa (whoever) yaar (Friend/Beloved) ton (upon) tan (body) man (mind/heart) vaare (sacrifices)."
       }
     ],
     "poetic_hindi": [
@@ -1506,23 +1512,23 @@
     "lines_annotated": [
       {
         "original": "तूं वार दे हर शै यार अपने तों जे जित्तनी इशक दी बाज़ी ।",
-        "hindi_gloss": "तूं (तू) वार (न्योछावर) दे (के/पास) हर (भगवान/हरि) शै (वस्तु/चीज़) यार (सखा/प्रियतम) अपने (अपने/स्वयं के) तों (पर) जे (यदि) जित्तनी (जितनी) इशक (दिव्य प्रेम (इश्क)) दी (की) बाज़ी (लीला/खेल) ।",
-        "english_gloss": "toon (thou) vaar (sacrifice) de (of/unto) har (Lord Hari/God) shai (thing/substance) yaar (Friend/Beloved) apne (one's own) ton (upon) je (if) jittnee (as much as) ishak (Divine Love) di (the) baazee (mystic game) ."
+        "hindi_gloss": "तूं (तू) वार (न्योछावर) दे (देना/संबंध) हर (भगवान/हरि) शै (वस्तु/चीज़) यार (प्रियतम/सखा) अपने (स्वयं के) तों (पर) जे (यदि) जित्तनी (जितनी) इशक (दिव्य प्रेम (इश्क)) दी (की) बाज़ी (लीला/खेल) ।",
+        "english_gloss": "toon (thou) vaar (sacrifice) de (of/unto) har (Lord Hari/God) shai (thing/substance) yaar (Friend/Beloved) apne (one's own) ton (upon) je (if) jittnee (as much as) ishak (Divine Love) di (the) baazee (mystic game)."
       },
       {
         "original": "यार दे नां दी तूं नीत खलो जा तैनूं आखन इशक नमाज़ी ।",
-        "hindi_gloss": "यार (सखा/प्रियतम) दे (के/पास) नां (नाम) दी (की) तूं (तू) नीत (नियत/संकल्प) खलो (खड़े हो जाओ) जा (जाकर) तैनूं (तुझे) आखन (कहते हैं) इशक (दिव्य प्रेम (इश्क)) नमाज़ी (नमाज़ी/धर्माचारी) ।",
-        "english_gloss": "yaar (Friend/Beloved) de (of/unto) naan (holy name) di (the) toon (thou) neet (intention/resolve) khalo (stand/halt) ja (going) tainoon (unto thee) aakhan (they say) ishak (Divine Love) namaazee (one performing ritual prayers) ."
+        "hindi_gloss": "यार (प्रियतम/सखा) दे (देना/संबंध) नां (नाम) दी (की) तूं (तू) नीत (नियत/संकल्प) खलो (खड़े हो जाओ) जा (जाकर) तैनूं (तुझे) आखन (कहते हैं) इशक (दिव्य प्रेम (इश्क)) नमाज़ी (नमाज़ी/धर्माचारी) ।",
+        "english_gloss": "yaar (Friend/Beloved) de (of/unto) naan (holy name) di (the) toon (thou) neet (intention/resolve) khalo (stand/halt) ja (going) tainoon (unto thee) aakhan (they say) ishak (Divine Love) namaazee (one performing ritual prayers)."
       },
       {
         "original": "तेरा यार कहे जे तूं घुंगरू पा लै भावें फ़तवे लावे काज़ी ।",
-        "hindi_gloss": "तेरा (तेरा/तुम्हारा) यार (सखा/प्रियतम) कहे (जो कुछ कहे) जे (यदि) तूं (तू) घुंगरू (घुंघरू) पा (बड़ा भारी) लै (ले) भावें (चाहे शय्या पर) फ़तवे (धर्म-निर्णय/आदेश) लावे (लगा लें) काज़ी (न्यायाधीश/काज़ी) ।",
-        "english_gloss": "teraa (thy/thine) yaar (Friend/Beloved) kahe (says what it may) je (if) toon (thou) ghungaroo (ankle bells) paa (broad mark) lai (bringing) bhaaven (even if on bed) fatve (orthodox edicts/decrees) laave (may embrace) kaazee (judge) ."
+        "hindi_gloss": "तेरा (तुम्हारा) यार (प्रियतम/सखा) कहे (जो कुछ कहे) जे (यदि) तूं (तू) घुंगरू (घुंघरू) पा (बड़ा भारी) लै (ले) भावें (चाहे शय्या पर) फ़तवे (धर्म-निर्णय/आदेश) लावे (लगा लें) काज़ी (न्यायाधीश) ।",
+        "english_gloss": "teraa (thy/thine) yaar (Friend/Beloved) kahe (says what it may) je (if) toon (thou) ghungaroo (ankle bells) paa (broad mark) lai (bringing) bhaaven (even if on bed) fatve (orthodox edicts/decrees) laave (may embrace) kaazee (judge)."
       },
       {
         "original": "बुल्ल्हे शाह जग्ग रुसदा रुस्स जावे पर असां यार नूं रक्खना एं राज़ी ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) जग्ग (संसार) रुसदा (रूठता है) रुस्स (रूठकर) जावे (जाता) पर (किन्तु/परन्तु) असां (हमने/हमें) यार (सखा/प्रियतम) नूं (को) रक्खना (रखना/संभालना) एं (है) राज़ी (प्रसन्न होता है) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) jagg (world) rusdaa (becomes sulky/estranged) russ (being displeased) jaave (can be) par (but/upon) asaan (we/unto us) yaar (Friend/Beloved) noon (unto) rakkhnaa (to keep/protect) en (you) raazee (is pleased) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) जग्ग (संसार) रुसदा (रूठता है) रुस्स (रूठकर) जावे (जाता) पर (ऊपर/किंतु) असां (हमने/हमें) यार (प्रियतम/सखा) नूं (को) रक्खना (रखना/संभालना) एं (है) राज़ी (प्रसन्न होता है) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) jagg (world) rusdaa (becomes sulky/estranged) russ (being displeased) jaave (can be) par (but/upon) asaan (we/unto us) yaar (Friend/Beloved) noon (unto) rakkhnaa (to keep/protect) en (you) raazee (is pleased)."
       }
     ],
     "poetic_hindi": [
@@ -1546,23 +1552,23 @@
     "lines_annotated": [
       {
         "original": "ऐन इशक दे महकमे मैं ग्या, अग्गों इशक ने मेरी कड़ई लुट्ट लई ।",
-        "hindi_gloss": "ऐन (ऐन (तत्व व ज्ञान)) इशक (दिव्य प्रेम (इश्क)) दे (के/पास) महकमे (न्यायालय/कचहरी) मैं (मैंने) ग्या (छूट गया) , अग्गों (आगे) इशक (दिव्य प्रेम (इश्क)) ने (ने (कारक)) मेरी (मेरी जीवन-) कड़ई (कड़ाही/लोहे का पात्र) लुट्ट (लूट लो) लई (ली) ।",
-        "english_gloss": "ain (Ain (Essence & Gnosis)) ishak (Divine Love) de (of/unto) mahkame (department/court) main (I) gya (vanished) , agghon (next) ishak (Divine Love) ne (by (agent marker)) meri (my life's) kadee (iron frying pan) lutt (plunder) laee (took) ."
+        "hindi_gloss": "ऐन (तत्व और ज्ञान) इशक (दिव्य प्रेम (इश्क)) दे (देना/संबंध) महकमे (न्यायालय/कचहरी) मैं (स्वयं/वक्ता) ग्या (छूट गया) , अग्गों (आगे) इशक (दिव्य प्रेम (इश्क)) ने (कर्ता-चिह्न) मेरी (मुझसे संबंधित) कड़ई (कड़ाही/लोहे का पात्र) लुट्ट (लूट लो) लई (ली) ।",
+        "english_gloss": "ain (Ain (Essence & Gnosis)) ishak (Divine Love) de (of/unto) mahkame (department/court) main (I) gya (vanished), agghon (next) ishak (Divine Love) ne (by (agent marker)) meri (my life's) kadee (iron frying pan) lutt (plunder) laee (took)."
       },
       {
         "original": "मैं ग्या सां इशक सुदागरे वन्न, अग्गों इशक ने मेरी रसई लुट्ट लई ।",
-        "hindi_gloss": "मैं (मैंने) ग्या (छूट गया) सां (थी) इशक (दिव्य प्रेम (इश्क)) सुदागरे (सौदागर/व्यापारी) वन्न (रंग-रूप) , अग्गों (आगे) इशक (दिव्य प्रेम (इश्क)) ने (ने (कारक)) मेरी (मेरी जीवन-) रसई (पहुंच/संयोग) लुट्ट (लूट लो) लई (ली) ।",
-        "english_gloss": "main (I) gya (vanished) saan (was) ishak (Divine Love) sudaagare (merchant/trader) vann (color/hue) , agghon (next) ishak (Divine Love) ne (by (agent marker)) meri (my life's) rasaee (access/arrival) lutt (plunder) laee (took) ."
+        "hindi_gloss": "मैं (स्वयं/वक्ता) ग्या (छूट गया) सां (थी) इशक (दिव्य प्रेम (इश्क)) सुदागरे (सौदागर/व्यापारी) वन्न (रंग-रूप) , अग्गों (आगे) इशक (दिव्य प्रेम (इश्क)) ने (कर्ता-चिह्न) मेरी (मुझसे संबंधित) रसई (पहुंच/संयोग) लुट्ट (लूट लो) लई (ली) ।",
+        "english_gloss": "main (I) gya (vanished) saan (was) ishak (Divine Love) sudaagare (merchant/trader) vann (color/hue), agghon (next) ishak (Divine Love) ne (by (agent marker)) meri (my life's) rasaee (access/arrival) lutt (plunder) laee (took)."
       },
       {
         "original": "इशक लुटदा वलियां पैग़म्बरां नूं, कईआं बादशाहां दी बादशाही लुट्ट लई ।",
         "hindi_gloss": "इशक (दिव्य प्रेम (इश्क)) लुटदा (लूटता है) वलियां (संतों/औलिया) पैग़म्बरां (पैगंबरों/दूतों को) नूं (को) , कईआं (अनेकों ने) बादशाहां (सम्राटों को) दी (की) बादशाही (राजपद/बादशाहत) लुट्ट (लूट लो) लई (ली) ।",
-        "english_gloss": "ishak (Divine Love) lutadaa (plunders) valiyaan (saints/friends of God) paigambaraan (unto prophets/messengers) noon (unto) , kaiyaan (many people) baadshaahaan (unto emperors) di (the) baadshaahee (sovereignty/kingdom) lutt (plunder) laee (took) ."
+        "english_gloss": "ishak (Divine Love) lutadaa (plunders) valiyaan (saints/friends of God) paigambaraan (unto prophets/messengers) noon (unto), kaiyaan (many people) baadshaahaan (unto emperors) di (the) baadshaahee (sovereignty/kingdom) lutt (plunder) laee (took)."
       },
       {
         "original": "अजे तेरा की लुट्ट्या ऐ  बुल्हआ, ऐस इशक ख़ुदा दी ख़ुदाई लुट्ट लई ।",
-        "hindi_gloss": "अजे (अभी तक) तेरा (तेरा/तुम्हारा) की (क्या) लुट्ट्या (लूटा) ऐ (हे/अरी) बुल्हआ (हे बुल्ले शाह!) , ऐस (इस) इशक (दिव्य प्रेम (इश्क)) ख़ुदा (परमात्मा) दी (की) ख़ुदाई (संसार) लुट्ट (लूट लो) लई (ली) ।",
-        "english_gloss": "aje (still) teraa (thy/thine) kee (what) luttyaa (plundered) ai (O!) bulhaa (O Bulleh!) , ais (this) ishak (Divine Love) khudaa (God) di (the) khudaaee (creation) lutt (plunder) laee (took) ."
+        "hindi_gloss": "अजे (अभी तक) तेरा (तुम्हारा) की (संबंधसूचक/किया) लुट्ट्या (लूटा) ऐ (हे/अरी) बुल्हआ (हे बुल्ले शाह!) , ऐस (इस) इशक (दिव्य प्रेम (इश्क)) ख़ुदा (परमात्मा) दी (की) ख़ुदाई (संसार) लुट्ट (लूट लो) लई (ली) ।",
+        "english_gloss": "aje (still) teraa (thy/thine) kee (what) luttyaa (plundered) ai (O!) bulhaa (O Bulleh!), ais (this) ishak (Divine Love) khudaa (God) di (the) khudaaee (creation) lutt (plunder) laee (took)."
       }
     ],
     "poetic_hindi": [
@@ -1587,22 +1593,22 @@
       {
         "original": "पंजे वकत नमाज़ां पढ़ियां, ते तैनूं लोकी आखन नमाज़ी ।",
         "hindi_gloss": "पंजे (पाँचों तत्व/इंद्रियां) वकत (समय है) नमाज़ां (नमाज़ें) पढ़ियां (पढ़ीं) , ते (ता (तौबा व पश्चाताप)) तैनूं (तुझे) लोकी (संसार के लोग) आखन (कहते हैं) नमाज़ी (नमाज़ी/धर्माचारी) ।",
-        "english_gloss": "panje (all five senses/elements) vakat (time) namaazaan (prayers) padhiyaan (studied/recited) , te (Te (Repentance)) tainoon (unto thee) lokee (worldly people) aakhan (they say) namaazee (one performing ritual prayers) ."
+        "english_gloss": "panje (all five senses/elements) vakat (time) namaazaan (prayers) padhiyaan (studied/recited), te (Te (Repentance)) tainoon (unto thee) lokee (worldly people) aakhan (they say) namaazee (one performing ritual prayers)."
       },
       {
         "original": "जंग कर के मुड़ जित्त घर आइउं, तैनूं लोकी आखन ग़ाज़ी ।",
-        "hindi_gloss": "जंग (युद्ध/आंतरिक संग्राम) कर (करके) के (करके) मुड़ (मुड़कर) जित्त (जिस) घर (आशियाना) आइउं (आकर/मैं आया) , तैनूं (तुझे) लोकी (संसार के लोग) आखन (कहते हैं) ग़ाज़ी (धर्मयोद्धा/विजेता) ।",
-        "english_gloss": "jang (battle/inner jihad) kar (doing) ke (and) mud (turning back) jitt (whichever) ghar (home/refuge) aaiun (having arrived) , tainoon (unto thee) lokee (worldly people) aakhan (they say) ghaazee (spiritual warrior) ."
+        "hindi_gloss": "जंग (युद्ध/आंतरिक संग्राम) कर (करके/क्रिया) के (संबंधसूचक अव्यय) मुड़ (मुड़कर) जित्त (जिस) घर (निवास/हृदय-गृह) आइउं (आकर/मैं आया) , तैनूं (तुझे) लोकी (संसार के लोग) आखन (कहते हैं) ग़ाज़ी (धर्मयोद्धा/विजेता) ।",
+        "english_gloss": "jang (battle/inner jihad) kar (doing) ke (and) mud (turning back) jitt (whichever) ghar (home/refuge) aaiun (having arrived), tainoon (unto thee) lokee (worldly people) aakhan (they say) ghaazee (spiritual warrior)."
       },
       {
         "original": "चढ़ इनसाफ़ दी कुरसी बैठों, तैनूं लोकी आखन काज़ी ।",
-        "hindi_gloss": "चढ़ (मिंबर पर चढ़कर) इनसाफ़ (न्याय/इंसाफ) दी (की) कुरसी (ईश्वरीय सिंहासन (अर्श)) बैठों (बैठने से) , तैनूं (तुझे) लोकी (संसार के लोग) आखन (कहते हैं) काज़ी (न्यायाधीश/काज़ी) ।",
-        "english_gloss": "chadh (mounting pulpit) insaaf (justice/equity) di (the) kursee (divine throne (kursi)) baithon (from sitting) , tainoon (unto thee) lokee (worldly people) aakhan (they say) kaazee (judge) ."
+        "hindi_gloss": "चढ़ (आरोहण कर/चढ़कर) इनसाफ़ (न्याय/इंसाफ) दी (की) कुरसी (ईश्वरीय सिंहासन (अर्श)) बैठों (बैठने से) , तैनूं (तुझे) लोकी (संसार के लोग) आखन (कहते हैं) काज़ी (न्यायाधीश) ।",
+        "english_gloss": "chadh (mounting pulpit) insaaf (justice/equity) di (the) kursee (divine throne (kursi)) baithon (from sitting), tainoon (unto thee) lokee (worldly people) aakhan (they say) kaazee (judge)."
       },
       {
         "original": "बुल्ल्हे शाह तूं कुझ वी नहीं खट्ट्या, जे तूं यार ना कीता राज़ी ।",
-        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (बादशाह/गुरु) तूं (तू) कुझ (कुछ) वी (भी) नहीं (नहीं है) खट्ट्या (कमाई की) , जे (यदि) तूं (तू) यार (सखा/प्रियतम) ना (नहीं) कीता (किया है) राज़ी (प्रसन्न होता है) ।",
-        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) toon (thou) kujh (something) vee (even) naheen (not) khattyaa (earned/amassed) , je (if) toon (thou) yaar (Friend/Beloved) naa (not/nor) keetaa (made) raazee (is pleased) ."
+        "hindi_gloss": "बुल्ल्हे (बुल्ले शाह) शाह (गुरु/स्वामी) तूं (तू) कुझ (कुछ) वी (भी) नहीं (निषेध/अभाव) खट्ट्या (कमाई की) , जे (यदि) तूं (तू) यार (प्रियतम/सखा) ना (नहीं) कीता (किया है) राज़ी (प्रसन्न होता है) ।",
+        "english_gloss": "bullhe (Bulleh Shah) shaah (Master King) toon (thou) kujh (something) vee (even) naheen (not) khattyaa (earned/amassed), je (if) toon (thou) yaar (Friend/Beloved) naa (not/nor) keetaa (made) raazee (is pleased)."
       }
     ],
     "poetic_hindi": [
@@ -1626,23 +1632,23 @@
     "lines_annotated": [
       {
         "original": "जे मैं तैनूं बाहर ढूंडां, ते मेरे अन्दर कौन समाना ।",
-        "hindi_gloss": "जे (यदि) मैं (मैंने) तैनूं (तुझे) बाहर (बाहर/संसार में) ढूंडां (ढूंढती हूँ) , ते (ता (तौबा व पश्चाताप)) मेरे (पर मेरे) अन्दर (भीतर) कौन (कौन व्यक्ति/किसे) समाना (समाहित होना) ।",
-        "english_gloss": "je (if) main (I) tainoon (unto thee) baahar (outside) dhoondaan (I search) , te (Te (Repentance)) mere (my) andar (within) kaun (who) samaanaa (to merge/permeate) ."
+        "hindi_gloss": "जे (यदि) मैं (स्वयं/वक्ता) तैनूं (तुझे) बाहर (बाहरी जगत) ढूंडां (ढूंढती हूँ) , ते (ता (तौबा व पश्चाताप)) मेरे (मेरा/संबंधित) अन्दर (भीतर) कौन (कौन व्यक्ति) समाना (समाहित होना) ।",
+        "english_gloss": "je (if) main (I) tainoon (unto thee) baahar (outside) dhoondaan (I search), te (Te (Repentance)) mere (my) andar (within) kaun (who) samaanaa (to merge/permeate)."
       },
       {
         "original": "जे मैं तैनूं अन्दर ढूंडां, फेर मुकई्ईअत जाना ।",
-        "hindi_gloss": "जे (यदि) मैं (मैंने) तैनूं (तुझे) अन्दर (भीतर) ढूंडां (ढूंढती हूँ) , फेर (फिर) मुकई्ईअत (सीमित/बद्ध) जाना (जाना/प्रस्थान करना) ।",
-        "english_gloss": "je (if) main (I) tainoon (unto thee) andar (within) dhoondaan (I search) , pher (again) mukaeeeeat (confined/conditioned) jaanaa (to depart) ."
+        "hindi_gloss": "जे (यदि) मैं (स्वयं/वक्ता) तैनूं (तुझे) अन्दर (भीतर) ढूंडां (ढूंढती हूँ) , फेर (फिर) मुकई्ईअत (सीमित/बद्ध) जाना (प्रस्थान/जाना) ।",
+        "english_gloss": "je (if) main (I) tainoon (unto thee) andar (within) dhoondaan (I search), pher (again) mukaeeeeat (confined/conditioned) jaanaa (to depart)."
       },
       {
         "original": "सभ कुझ तूं एं ते सभ विच तूं एं, ते मैं तैनूं सभ तों पाक पछाना ।",
-        "hindi_gloss": "सभ (सब/सम्पूर्ण) कुझ (कुछ) तूं (तू) एं (है) ते (ता (तौबा व पश्चाताप)) सभ (सब/सम्पूर्ण) विच (में/भीतर) तूं (तू) एं (है) , ते (ता (तौबा व पश्चाताप)) मैं (मैंने) तैनूं (तुझे) सभ (सब/सम्पूर्ण) तों (पर) पाक (पवित्र/निर्मल) पछाना (पहचाना) ।",
-        "english_gloss": "sabh (all) kujh (something) toon (thou) en (you) te (Te (Repentance)) sabh (all) vich (within/in) toon (thou) en (you) , te (Te (Repentance)) main (I) tainoon (unto thee) sabh (all) ton (upon) paak (pure/holy) pachhaanaa (recognized) ."
+        "hindi_gloss": "सभ (सब/सम्पूर्ण) कुझ (कुछ) तूं (तू) एं (है) ते (ता (तौबा व पश्चाताप)) सभ (सब/सम्पूर्ण) विच (में/भीतर) तूं (तू) एं (है) , ते (ता (तौबा व पश्चाताप)) मैं (स्वयं/वक्ता) तैनूं (तुझे) सभ (सब/सम्पूर्ण) तों (पर) पाक (पवित्र/निर्मल) पछाना (पहचाना) ।",
+        "english_gloss": "sabh (all) kujh (something) toon (thou) en (you) te (Te (Repentance)) sabh (all) vich (within/in) toon (thou) en (you), te (Te (Repentance)) main (I) tainoon (unto thee) sabh (all) ton (upon) paak (pure/holy) pachhaanaa (recognized)."
       },
       {
         "original": "मैं वी तूं एं ते तूं वी तूं एं, ऐथे बुल्ल्हा कौन निमाना ।",
-        "hindi_gloss": "मैं (मैंने) वी (भी) तूं (तू) एं (है) ते (ता (तौबा व पश्चाताप)) तूं (तू) वी (भी) तूं (तू) एं (है) , ऐथे (यहाँ) बुल्ल्हा (हे बुल्ले शाह!) कौन (कौन व्यक्ति/किसे) निमाना (दीन/विनम्र) ।",
-        "english_gloss": "main (I) vee (even) toon (thou) en (you) te (Te (Repentance)) toon (thou) vee (even) toon (thou) en (you) , aithe (here) bullhaa (O Bulleh!) kaun (who) nimaanaa (humble/lowly) ."
+        "hindi_gloss": "मैं (स्वयं/वक्ता) वी (भी) तूं (तू) एं (है) ते (ता (तौबा व पश्चाताप)) तूं (तू) वी (भी) तूं (तू) एं (है) , ऐथे (यहाँ) बुल्ल्हा (हे बुल्ले शाह!) कौन (कौन व्यक्ति) निमाना (दीन/विनम्र) ।",
+        "english_gloss": "main (I) vee (even) toon (thou) en (you) te (Te (Repentance)) toon (thou) vee (even) toon (thou) en (you), aithe (here) bullhaa (O Bulleh!) kaun (who) nimaanaa (humble/lowly)."
       }
     ],
     "poetic_hindi": [

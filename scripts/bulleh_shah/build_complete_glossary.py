@@ -9,9 +9,9 @@ import os
 import json
 import re
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEXICON_PATH = os.path.join(BASE_DIR, "data", "punjabi_sufi_lexicon.json")
-OUTPUT_PATH = os.path.join(BASE_DIR, "data", "expanded_lexicon.json")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+LEXICON_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "punjabi_sufi_lexicon.json")
+OUTPUT_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "expanded_lexicon.json")
 
 # Load existing base lexicon
 with open(LEXICON_PATH, "r", encoding="utf-8") as f:

@@ -20,55 +20,19 @@ if sys.stdout.encoding != 'utf-8':
     except Exception:
         pass
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEXICON_PATH = os.path.join(BASE_DIR, "data", "master_complete_bilingual_lexicon.json")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+import gloss_repair
+
+LEXICON_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "master_complete_bilingual_lexicon.json")
 
 with open(LEXICON_PATH, "r", encoding="utf-8") as f:
     LEXICON = json.load(f)
 
-# Romanization helper
 def romanize(text):
-    vowels = {'अ': 'a', 'आ': 'aa', 'इ': 'i', 'ई': 'ee', 'उ': 'u', 'ऊ': 'oo', 'ऋ': 'ri', 'ए': 'e', 'ऐ': 'ai', 'ओ': 'o', 'औ': 'au'}
-    matras = {'ा': 'aa', 'ि': 'i', 'ी': 'ee', 'ु': 'u', 'ू': 'oo', 'ृ': 'ri', 'े': 'e', 'ै': 'ai', 'ो': 'o', 'ौ': 'au'}
-    consonants = {
-        'क': 'k', 'ख': 'kh', 'ग': 'g', 'घ': 'gh', 'ङ': 'ng',
-        'च': 'ch', 'छ': 'chh', 'ज': 'j', 'झ': 'jh', 'ञ': 'ny',
-        'ट': 't', 'ठ': 'th', 'ड': 'd', 'ढ': 'dh', 'ण': 'n',
-        'त': 't', 'थ': 'th', 'द': 'd', 'ध': 'dh', 'न': 'n',
-        'प': 'p', 'फ': 'ph', 'ब': 'b', 'भ': 'bh', 'म': 'm',
-        'य': 'y', 'र': 'r', 'ल': 'l', 'व': 'v', 'श': 'sh', 'ष': 'sh', 'स': 's', 'ह': 'h',
-        'क़': 'q', 'ख़': 'kh', 'ग़': 'gh', 'ज़': 'z', 'फ़': 'f', 'ड़': 'd', 'ढ़': 'dh'
-    }
-    chars = list(text)
-    n = len(chars)
-    res = []
-    i = 0
-    while i < n:
-        c = chars[i]
-        if c in vowels:
-            res.append(vowels[c])
-        elif c in consonants:
-            base = consonants[c]
-            if i + 1 < n:
-                nxt = chars[i+1]
-                if nxt == '्':
-                    res.append(base)
-                    i += 1
-                elif nxt in matras:
-                    res.append(base + matras[nxt])
-                    i += 1
-                else:
-                    res.append(base + 'a')
-            else:
-                res.append(base)
-        elif c in matras:
-            res.append(matras[c])
-        elif c in ['ं', 'ँ']:
-            res.append('n')
-        i += 1
-    out = ''.join(res)
-    out = re.sub(r'a+$', 'a', out)
-    return out if out else text
+    return gloss_repair.romanize(text)
 
 def clean_token(token):
     # Remove punctuation, numbers, danda, quotes
@@ -122,7 +86,9 @@ def generate_line_gloss(line):
         hi_parts.append(f"{cw} ({hi})")
         en_parts.append(f"{rom} ({en})")
         
-    return " ".join(hi_parts), " ".join(en_parts)
+    hi_line = gloss_repair.repair_hindi_gloss(" ".join(hi_parts))
+    en_line = gloss_repair.repair_english_gloss(" ".join(en_parts))
+    return hi_line, en_line
 
 if __name__ == "__main__":
     test_lines = [

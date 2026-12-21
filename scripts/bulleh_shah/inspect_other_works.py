@@ -4,9 +4,11 @@ import re
 import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+RAW_OTHER_WORKS_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_other_works")
 
 for name in ['gandhan', 'dohre', 'siharfian']:
-    path = f'data/raw_other_works/{name}.html'
+    path = os.path.join(RAW_OTHER_WORKS_DIR, f'{name}.html')
     with open(path, 'r', encoding='utf-8') as f:
         html = f.read()
     print(f'==============================')

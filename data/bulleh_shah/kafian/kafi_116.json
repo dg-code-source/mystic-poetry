@@ -14,11 +14,11 @@
       ],
       "hindi_gloss": [
         "नित्त (नित्य/प्रतिदिन) पढ़ना (पढ़ता और रटता) एं (है तू) इसतग़फ़्फ़ार (अस्तग़फिरुल्लाह/क्षमा-याचना का पाठ),",
-        "कैसी (कैसी खोखली और ढोंगी) तौबा (तौबा/पश्चाताप) है (है) इह (यह तेरी) यार (ऐ मित्र) ?"
+        "कैसी (कैसी खोखली और ढोंगी) तौबा (तौबा/पश्चाताप) है (वर्तमान स्थिति) इह (यह तेरी) यार (ऐ मित्र) ?"
       ],
       "english_gloss": [
-        "नित्त पढ़ना एं (constantly thou recitest) इसतग़फ़्फ़ार (Istighfar / 'God forgive me'),",
-        "कैसी तौबा है (what manner of repentance is this) इह यार (O my friend) ?"
+        "nitt padhana en (constantly thou recitest) isatagaphphaar (Istighfar / 'God forgive me'),",
+        "kaisee tauba hai (what manner of repentance is this) ih yaar (O my friend)?"
       ],
       "poetic_hindi": [
         "नित्य रटता है तू 'अस्तग़फ़िरुल्लाह', कैसी तौबा है यह यार?",
@@ -38,12 +38,12 @@
       "hindi_gloss": [
         "सांवें (मूलधन बराबर) दे (देकर) के (करके) लवें (वसूल करता है तू) सवाई (सवा गुना/सूद-सहित), वाध्यां (ब्याज/वृद्धि की) दी (की) तूं (तूने) बाज़ी (बाज़ी/जुए का धंधा) लाई (लगा रखा है),",
         "मुसलमानी (सच्ची इस्लामी धर्मपरायणता) इह (यह) किथों (कहाँ से) पाई (सीखी है तूने), इह (यही है क्या) तुहाडा (तुम्हारा अधम) किरदार (चरित्र/आचरण) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "नित्त (नित्य) पढ़ना (पढ़ता) एं (है तू) इसतग़फ़्फ़ार (अस्तग़फिरुल्लाह)"
       ],
       "english_gloss": [
-        "सांवें दे के लवें सवाई (giving principal and reaping a quarter more in usury), वाध्यां दी तूं बाज़ी लाई (thou hast laid out a market of compound interest),",
-        "मुसलमानी इह किथों पाई (where didst thou find such true Islam), इह तुहाडा किरदार (is this thy shameful character) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "saanven de ke laven savaaee (giving principal and reaping a quarter more in usury), vaadhyaan dee toon baajee laaee (thou hast laid out a market of compound interest),",
+        "musalamaanee ih kithon paaee (where didst thou find such true Islam), ih tuhaada kiradaar (is this thy shameful character).",
+        "nitt padhana en isatagaphphaar (constantly thou chantest 'Lord forgive')"
       ],
       "poetic_hindi": [
         "मूल देकर सवाया वसूले, ब्याज का तूने खेल रचाया,",
@@ -65,12 +65,12 @@
       "hindi_gloss": [
         "जिथे (जहाँ तुझको) ना (नहीं) जाना (जाना चाहिए था) ओथे (वहाँ पाप-स्थलों पर) जाएं (तू जाता है), माल (दूसरों का) पराइआ (पराया धन/अमानत) मूंह (मुँह में) धर (रखकर हड़प) खाएं (खा जाता है),",
         "कूड़ (झूठ सिद्ध करने के लिए) किताबां (पवित्र धर्मग्रंथों को) सिर (अपने सिर) ते (पर) चाएं (उठाकर झूठी कसमें खाता है), फिर (फिर भी संसार में चाहता है कि रहे) तेरा (तेरा झूठा) इतबार (विश्वास/साख) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "नित्त (नित्य) पढ़ना (पढ़ता) एं (है तू) इसतग़फ़्फ़ार (अस्तग़फिरुल्लाह)"
       ],
       "english_gloss": [
-        "जिथे ना जाना ओथे जाएं (thou goest where thou shouldst never tread), माल पराइआ मूंह धर खाएं (swallowing up the wealth of others without dread),",
-        "कूड़ किताबां सिर ते चाएं (bearing sacred scriptures on head to swear false oaths), फिर तेरा इतबार (yet demanding that folk trust thy word) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "jithe na jaana othe jaaen (thou goest where thou shouldst never tread), maal paraaia moonh dhar khaaen (swallowing up the wealth of others without dread),",
+        "kood kitaabaan sir te chaaen (bearing sacred scriptures on head to swear false oaths), phir tera itabaar (yet demanding that folk trust thy word).",
+        "nitt padhana en isatagaphphaar (constantly thou chantest 'Lord forgive')"
       ],
       "poetic_hindi": [
         "जहाँ न जाना वहाँ तू जाए, दूसरों का धन हड़प के खाए,",
@@ -92,12 +92,12 @@
       "hindi_gloss": [
         "ज़ालम (अत्याचारी लोग) ज़ुलमों (अत्याचार करने से) नाहीं (तनिक भी नहीं) ड्रदे (डरते), आपनी (अपने ही कुकर्मों के) अमलीं (कर्मों की मार से) आपे (स्वयं ही) मरदे (नष्ट हो जाते हैं),",
         "मूंहों (केवल मुख से) तौबा (तौबा पुकारते हैं) दिलों (परंतु अपने हृदय से सच्चा पश्चाताप) ना (नहीं) करदे (करते), एथे (इस लोक में भी और) ओथे (परलोक में भी) होन (होते हैं वे घोर) खुआर (अपमानित/रुसवा) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "नित्त (नित्य) पढ़ना (पढ़ता) एं (है तू) इसतग़फ़्फ़ार (अस्तग़फिरुल्लाह)"
       ],
       "english_gloss": [
-        "ज़ालम ज़ुलमों नाहीं ड्रदे (tyrants shrink not from tyranny), आपनी अमलीं आपे मरदे (perish by their own evil deeds),",
-        "मूंहों तौबा दिलों ना करदे (repent with lips but never from heart), एथे ओथे होन खुआर (disgraced and ruined here and in the hereafter) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "jaalam julamon naaheen drade (tyrants shrink not from tyranny), aapanee amaleen aape marade (perish by their own evil deeds),",
+        "moonhon tauba dilon na karade (repent with lips but never from heart), ethe othe hon khuaar (disgraced and ruined here and in the hereafter).",
+        "nitt padhana en isatagaphphaar (constantly thou chantest 'Lord forgive')"
       ],
       "poetic_hindi": [
         "ज़ालिम ज़ुल्म से नहीं डरते, अपने ही कर्मों से मरते,",
@@ -118,13 +118,13 @@
       ],
       "hindi_gloss": [
         "सौ (चाहे तू सौ) दिन (वर्ष सुख से) जीवें (जी ले, परंतु) इक (एक) दिन (दिन तुझे अवश्य) मरसें (मरना ही पड़ेगा), उस (केवल मृत्यु के) दिन (दिन ही तू अंतिम समय) ख़ौफ (भय) ख़ुदा (परमेश्वर) दा (का) करसें (करेगा),",
-        "इस (तेरी इस पाखंडी) तौबा (तौबा) थीं (से तो) तौबा (सच्ची तौबा) करसें (करने योग्य है), उह (वह दिखावे की) तौबा (तौबा भला) किस (किस) कार (काम आ सकती है) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "इस (तेरी इस पाखंडी) तौबा (पश्चाताप) थीं (से तो) तौबा (सच्ची तौबा) करसें (करने योग्य है), उह (वह दिखावे की) तौबा (तौबा भला) किस (किस व्यक्ति/किसे) कार (काम आ सकती है) ।",
+        "नित्त (नित्य) पढ़ना (पढ़ता) एं (है तू) इसतग़फ़्फ़ार (अस्तग़फिरुल्लाह)"
       ],
       "english_gloss": [
-        "सौ दिन जीवें इक दिन मरसें (live a hundred days, yet one day thou shalt die), उस दिन ख़ौफ ख़ुदा दा करसें (on that death-day alone wilt thou fear God),",
-        "इस तौबा थीं तौबा करसें (one must repent from such false repentance), उह तौबा किस कार (of what avail is such repentance) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार ।"
+        "sau din jeeven ik din marasen (live a hundred days, yet one day thou shalt die), us din khauph khuda da karasen (on that death-day alone wilt thou fear God),",
+        "is tauba theen tauba karasen (one must repent from such false repentance), uh tauba kis kaar (of what avail is such repentance).",
+        "nitt padhana en isatagaphphaar (constantly thou chantest 'Lord forgive')"
       ],
       "poetic_hindi": [
         "सौ दिन जी ले, इक दिन मरेगा, उस दिन रब का खौफ़ करेगा,",
@@ -146,23 +146,27 @@
       ],
       "hindi_gloss": [
         "बुल्ल्हा (बुल्ले शाह कहते हैं) शहु (परमेश्वर की) दी (की) सुनो (सुनो सच्ची) हकायत (कथा/शिक्षा), हादी (सच्चे मार्गदर्शक/मुर्शिद का दामन) फड़िआ (थामने पर ही) होई (प्राप्त होती है सच्ची) हदायत (सद्बुद्धि और मार्गदर्शन),",
-        "मेरा (मेरा) साईं (सद्गुरु स्वामी) शाह (हज़रत शाह) अनायत (इनायत कादरी हैं), उहो (वही कृपा करके जीवात्मा को संसार-सागर से) लंघावे (पार लगाते हैं) पार (पार) ।",
-        "नित्त (नित्य) पढ़ना (पढ़ता) एं (है तू) इसतग़फ़्फ़ार (अस्तग़फिरुल्लाह), कैसी (कैसी खोखली) तौबा (तौबा) है (है) इह (यह तेरी) यार (ऐ यार) ?"
+        "मेरा (स्वयं का) साईं (सद्गुरु स्वामी) शाह (हज़रत शाह) अनायत (इनायत कादरी हैं), उहो (वही कृपा करके जीवात्मा को संसार-सागर से) लंघावे (पार लगाते हैं) पार (उस पार/पार होना) ।",
+        "नित्त (नित्य) पढ़ना (पढ़ता) एं (है तू) इसतग़फ़्फ़ार (अस्तग़फिरुल्लाह)",
+        "कैसी (कैसी खोखली) तौबा (पश्चाताप) है (वर्तमान स्थिति) इह (यह तेरी) यार (ऐ यार) ?"
       ],
       "english_gloss": [
-        "बुल्ल्हा शहु दी सुनो हकायत (Bulleh: listen to the tale of the Sovereign), हादी फड़िआ होई हदायत (clasping the true Guide brings true guidance),",
-        "मेरा साईं शाह अनायत (my Master is Shah Inayat), उहो लंघावे पार (He alone ferries the soul across) ।",
-        "नित्त पढ़ना एं इसतग़फ़्फ़ार (constantly thou chantest 'Lord forgive'), कैसी तौबा है इह यार (what manner of repentance is this, O friend) ?"
+        "bullha shahu dee suno hakaayat (Bulleh: listen to the tale of the Sovereign), haadee phadia hoee hadaayat (clasping the true Guide brings true guidance),",
+        "mera saaeen shaah anaayat (my Master is Shah Inayat), uho langhaave paar (He alone ferries the soul across).",
+        "nitt padhana en isatagaphphaar (constantly thou chantest 'Lord forgive')",
+        "kaisee tauba hai ih yaar (what manner of repentance is this, O friend)?"
       ],
       "poetic_hindi": [
         "बुल्ला कहे सुनो हिकायत: हादी थामे तब मिले हिदायत,",
         "मेरे साईं शाह इनायत, वही पार लगाएँगे नैया आज !",
-        "नित्य रटता है तू 'अस्तग़फ़िरुल्लाह', कैसी तौबा है यह यार?"
+        "नित्य रटता है तू 'अस्तग़फ़िरुल्लाह',",
+        "कैसी तौबा है यह यार?"
       ],
       "poetic_english": [
-        "Says Bulleh: Hear the tale of truth: guidance dawns when the Guide is found;",
-        "My Sovereign Master Shah Inayat steers my boat to holy ground!",
-        "Constantly thou chantest 'Lord forgive!', what repentance is this, O friend?"
+        "Says Bulleh: Hear the tale of truth: guidance dawns when the Guide is found; My Sovereign",
+        "Master Shah Inayat steers my boat to holy ground!",
+        "Constantly thou chantest 'Lord forgive!',",
+        "what repentance is this, O friend?"
       ]
     }
   ],

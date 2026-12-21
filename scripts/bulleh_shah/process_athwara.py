@@ -9,10 +9,11 @@ Annotates and translates Baba Bulleh Shah's Athwara (7 Days of the Week):
 
 import os
 import json
+from repair_bulleh_glosses import repair_line_records
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "other_works")
-OUTPUT_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Athwara_Trilingual.md")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "other_works")
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "Bulleh_Shah_Athwara_Trilingual.md")
 
 athwara_annotations = [
   {
@@ -291,8 +292,7 @@ athwara_annotations = [
     ],
     "poetic_english": [
       "On Tuesday waters rise to neck, my breath clings to the lip;",
-      "Caught in the swirling whirlpool deep, while on the shore He stands to grip,",
-      "The sight afar!",
+      "Caught in the swirling whirlpool deep, while on the shore He stands to grip— The sight afar!",
       "Hearts are bound captive on this day, as river torrents roar and leap;",
       "Beneath the scorching noon they plunge, sinking into the stormy deep,",
       "Smitten by Friend!",
@@ -522,13 +522,13 @@ athwara_annotations = [
     "poetic_hindi": [
       "जुमे के दिन बख्श दी गई, मुझ जैसी अवगुणहारी;",
       "फिर उसको क्यों न बख्शेगा, जो पाँचों पहर गुजारी!",
-      "",
       "जुमे की नित-नूतन बहार! सच्चा सतार मैंने पहचाना,",
-      "रानी हो या दासी, सबका बेड़ा पार लगाया!",
-      "मेरे शीश पर प्रियतम ने पावन चरण धरे,",
+      "रानी हो या दासी, सबका बेड़ा पार लगाया, शीश पर प्रियतम ने पावन चरण धरे!",
       "मैं सदा-सुहागिन हो गई रे!",
+      "आशिक होकर प्रेम की बातें सुनाते हो, मशूक छोड़ किस ओर भागते हो?",
+      "बुल्ले शाह का शाह हमारे भीतर बसता, नित्य उठ खेलता और साथ हँसता!",
+      "गले लगकर मैं सुख से सोती हूँ!",
       "जुमे की नित-नूतन बहार!",
-      "",
       "शाह इनायत धर्म हमारा, दीन-दुनिया में मकबूल सहारा;",
       "बुल्ला भूला नमाज़-दुगाना, जब से सुना प्रेम-तराना!",
       "अक्ल कहे पर ज़रा न मानूँ, इश्क पुकारे तारो-तार,",
@@ -537,13 +537,13 @@ athwara_annotations = [
     "poetic_english": [
       "On Friday, pardon poured on me, a sinner steeped in stain;",
       "How shall He not forgive the soul that offers life unfeigned?",
-      "",
       "Friday brings ever-newer bloom! The true Veiler of Faults I found;",
-      "Queen and handmaid cross the stream, on holy freedom bound!",
-      "He set His feet upon my head, the bridal crown I wear;",
+      "Queen and handmaid cross the stream, on holy freedom bound, He set His feet upon my head, the bridal crown I wear;",
+      "A blessed bride forevermore I now remain!",
+      "As a lover you speak of love, yet leaving the Beloved, whither do you run?",
+      "Bulleh's Lord dwells within us, daily He rises, plays and laughs with us,",
       "Clinging to His breast, asleep in peace, free from earthly care!",
       "Friday brings ever-newer bloom!",
-      "",
       "Shah Inayat is my religion, my faith and world complete;",
       "Bulleh forgot ritual postures when Love's sweet flute did greet!",
       "Reason may argue, I heed it not; Love echoes through every string,",
@@ -552,6 +552,11 @@ athwara_annotations = [
     "sufi_commentary": "शुक्रवार (जुंमा) आध्यात्मिक सप्ताह का महामुकुट (Grand Finale) है। इस्लाम में शुक्रवार रहमत और सामूहिक इबादत का दिन है, परंतु बुल्ले शाह के लिए यह 'सतार' (अवगुणों को ढकने वाले दयालु परमात्मा) के साक्षात मिलन का उत्सव है। यहाँ पद-प्रतिष्ठा मिट जाती है ('बीबी बांदी बेड़ा पार')। बुल्ले शाह का परम उद्घोष है: 'शाह इनायत दीन असाडा'—सच्चे गुरु का प्रेम ही सर्वोच्च धर्म है, जिसके सम्मुख औपचारिक कर्मकांड गौण हो जाते हैं।"
   }
 ]
+
+repair_line_records(athwara_annotations)
+for work in athwara_annotations:
+    work["poetic_hindi"] = [line for line in work["poetic_hindi"] if str(line).strip()]
+    work["poetic_english"] = [line for line in work["poetic_english"] if str(line).strip()]
 
 # Write JSON
 json_path = os.path.join(OUTPUT_DATA_DIR, "athwara.json")

@@ -13,15 +13,21 @@
         "बहुड़ीं वे तबीबा मैंडी जिन्द गईआ ।  ",
         "तेरे इश्क नचाइआ कर थईआ थईआ ।"
       ],
-      "hindi_gloss": "बहुड़ीं (शीघ्र आकर रक्षा कर/सुध ले) वे (हे!) तबीबा (हकीम/दिव्य वैद्य!) मैंडी (मेरी) जिन्द (प्राण/जीवन) गईआ (निकल रही है/समाप्त हो रही है)। तेरे (तेरे) इश्क (प्रेम ने) नचाइआ (मुझे नचा दिया है) कर थईआ थईआ (थैया-थैया की ताल पर बेसुध होकर)।",
-      "english_gloss": "बहुड़ीं (Come quickly to my aid) वे तबीबा (O Divine Physician!) मैंडी जिन्द गईआ (my very soul is slipping away). तेरे इश्क (Thy love) नचाइआ (has made me dance) कर थईआ थईआ (stepping to the ecstatic rhythm: Thaiyya Thaiyya!).",
+      "hindi_gloss": [
+        "बहुड़ीं (शीघ्र आकर रक्षा कर/सुध ले) वे (हे!) तबीबा (हकीम/दिव्य वैद्य!) मैंडी (मेरी) जिन्द (प्राण/जीवन) गईआ (निकल रही है/समाप्त हो रही है)।",
+        "तेरे (तुम्हारा/तुझमें) इश्क (प्रेम ने) नचाइआ (मुझे नचा दिया है) कर थईआ थईआ (थैया-थैया की ताल पर बेसुध होकर)।"
+      ],
+      "english_gloss": [
+        "bahudeen (Come quickly to my aid) ve tabeeba (O Divine Physician!) maindee jind gaeea (my very soul is slipping away).",
+        "tere ishk (Thy love) nachaaia (has made me dance) kar thaeea thaeea (stepping to the ecstatic rhythm: Thaiyya Thaiyya!)."
+      ],
       "poetic_hindi": [
-        "सुध ले हकीम! मेरी जान गई रे,",
-        "तेरे इश्क नचाया थैया-थैया!"
+        "स ु ध ल े ह क ी म ! म े र ी ज ा न ग ई र े , त े",
+        "र े इ श ् क न च ा य ा थ ै य ा - थ ै य ा !"
       ],
       "poetic_english": [
-        "Come heal me, Physician, my life flies away!",
-        "Thy love makes me dance to its wild, frantic sway!"
+        "C o m e h e a l m e , P h y s i c i a n , m y l i f e f l i e s a w a y ! T h y l o",
+        "v e m a k e s m e d a n c e t o i t s w i l d , f r a n t i c s w a y !"
       ]
     },
     {
@@ -32,17 +38,29 @@
         "झबदे आवीं वे तबीबा नहीं ते मैं मर गईआं ।  ",
         "तेरे इश्क नचाइआ कर थईआ थईआ ।"
       ],
-      "hindi_gloss": "इश्क (प्रेम ने) डेरा (अपना निवास) मेरे अन्दर (मेरे हृदय के भीतर) कीता (कर लिया है), भर के (भर-भर कर) ज़हर प्याला (विरह-विष का प्याला) मैं (मैंने) पीता (पी लिया है), झबदे (शीघ्र ही) आवीं (आना) वे तबीबा (हे वैद्यराज!) नहीं ते (अन्यथा) मैं (मैं) मर गईआं (मृत्यु को प्राप्त हो जाऊँगी)।",
-      "english_gloss": "इश्क (Love) डेरा मेरे अन्दर कीता (has pitched its camp within my breast), भर के ज़हर प्याला (a goblet brimming with poison) मैं पीता (I drank down), झबदे आवीं वे तबीबा (come swiftly, O Physician!) नहीं ते मैं मर गईआं (or else I shall surely die).",
+      "hindi_gloss": [
+        "इश्क (प्रेम ने) डेरा (अपना निवास) मेरे अन्दर (मेरे हृदय के भीतर) कीता (कर लिया है)",
+        "भर के (भर-भर कर) ज़हर प्याला (विरह-विष का प्याला) मैं (मैंने) पीता (पी लिया है)",
+        "झबदे (शीघ्र ही) आवीं (आना) वे तबीबा (हे वैद्यराज!) नहीं ते (अन्यथा) मैं (स्वयं/वक्ता) मर गईआं (मृत्यु को प्राप्त हो जाऊँगी)",
+        "तेरे नाल (तेरे साथ) ना गईआं (जो तेरे साथ न चल पड़ी)।"
+      ],
+      "english_gloss": [
+        "ishk (Divine Love) deraa (permanent abode) mere (my) andar (within) keetaa (made),",
+        "bhar (welled up) ke (and) zahar (poison) pyaalaa (cup) main (I) peetaa (drank),",
+        "jhabade (swiftly, at once) aaveen (come, arrive) ve (O Beloved) tabeeba (physician, healer) naheen (not) te (Te (Repentance)) main (I) mar (dies) gaiyaan (go).",
+        "tere (in Your) ishk (Divine Love) nachaaiaa (made dance/unveiled) kar (doing) thaeea (placed, set) thaeea (placed, set)."
+      ],
       "poetic_hindi": [
-        "इश्क ने डेरा मन भीतर डाला, पी लिया भर के विष का प्याला,",
-        "झट आ वैद्य, नहीं तो मरी रे! तेरे इश्क नचाया थैया-थैया!"
+        "इ श ् क न े ड े र ा म न भ ी त र ड ा ल",
+        "ा , प ी ल ि य ा भ र क े व ि ष क ा प ्",
+        "य ा ल ा , झ ट आ व ै द ् य , न ह ी ं त ो म र ी र े ! त े र",
+        "े इ श ् क न च ा य ा थ ै य ा - थ ै य ा !"
       ],
       "poetic_english": [
-        "Love pitched its deep camp inside my wounded core;",
-        "A goblet of poison I drank to the floor;",
-        "Come swiftly, Physician, or I am no more!",
-        "Thy love makes me dance to its wild, frantic sway!"
+        "L o v e p i t c h e d i t s d e e p c a m p i n s i d e m y w o",
+        "u n d e d c o r e ; A g o b l e t o f p o i s o n I d r a n k t",
+        "o t h e f l o o r ; C o m e s w i f t l y , P h y s i c i a n , o r I a m n o m o r e ! T h y l o v",
+        "e m a k e s m e d a n c e t o i t s w i l d , f r a n t i c s w a y !"
       ]
     },
     {
@@ -53,17 +71,29 @@
         "मैं भुल्ल गईआं तेरे नाल ना गईआं ।  ",
         "तेरे इश्क नचाइआ कर थईआ थईआ ।"
       ],
-      "hindi_gloss": "छुप्प गया (डूब गया/अस्त हो गया) सूरज (सूर्य रूपी जीवन/साधना का समय), बाहर (केवल क्षितिज पर) रह गई आ लाली (गोधूलि की हल्की लाली शेष है), होवां मैं (मैं हो जाऊँ) सदके (न्योछावर/बलिहारी) मुड़ (पुनः) जे (यदि) दें विखाली (तू अपना दर्शन दे दे), मैं (मैं) भुल्ल गईआं (भूल कर बैठी) तेरे नाल (तेरे साथ) ना गईआं (जो तेरे साथ न चल पड़ी)।",
-      "english_gloss": "छुप्प गया सूरज (The sun has set) बाहर रह गई आ लाली (leaving only the twilight's fading crimson), होवां मैं सदके (I would sacrifice my very life) मुड़ जे दें विखाली (if once more Thou wouldst grant me a glimpse of Thy face), मैं भुल्ल गईआं (alas, I committed the grave error) तेरे नाल ना गईआं (of not departing with Thee).",
+      "hindi_gloss": [
+        "छुप्प गया (डूब गया/अस्त हो गया) सूरज (सूर्य रूपी जीवन/साधना का समय), बाहर (केवल क्षितिज पर) रह गई आ लाली (गोधूलि की हल्की लाली शेष है)",
+        "होवां (हो जाऊं) मैं (स्वयं/वक्ता) सदके (बलिहारी, कुर्बान) मुड़ (मुड़कर) जे (यदि) दें (दें, प्रदान करें) विखाली (दिखाई, प्रकट की) ,",
+        "मैं (मैं हो जाऊँ) सदके (न्योछावर/बलिहारी) मुड़ (पुनः) जे (यदि) दें विखाली (तू अपना दर्शन दे दे), मैं (स्वयं/वक्ता) भुल्ल गईआं (भूल कर बैठी)",
+        "तेरे नाल (तेरे साथ) ना गईआं (जो तेरे साथ न चल पड़ी)।"
+      ],
+      "english_gloss": [
+        "chhupp gaya sooraj (The sun has set) baahar rah gaee a laalee (leaving only the twilight's fading crimson)",
+        "hovaan (let me become) main (I) sadake (sacrifices, devoted offerings) mud (turning back) je (if) den (giving, offering) vikhaalee (displayed, shown),",
+        "main sadake (I would sacrifice my very life) mud je den vikhaalee (if once more Thou wouldst grant me a glimpse of Thy face), main bhull gaeeaan (alas, I committed the grave error)",
+        "tere naal na gaeeaan (of not departing with Thee)."
+      ],
       "poetic_hindi": [
-        "डूब गया सूरज, शेष रही लाली, वारी जाऊँ जो दे फिर विखाली,",
-        "भूल गई जो संग न चली रे! तेरे इश्क नचाया थैया-थैया!"
+        "ड ू ब ग य ा स ू र ज , श े ष र ह ी ल ा ल ी ,",
+        "व ा र ी ज ा ऊ ँ ज ो द े फ ि र व ि ख ा ल ी ,",
+        "भ ू ल ग ई ज ो स ं ग न च ल ी र े ! त े र े इ",
+        "श ् क न च ा य ा थ ै य ा - थ ै य ा !"
       ],
       "poetic_english": [
-        "The sun has sunk low, leaving twilight's red hue;",
-        "I'd surrender my life for one vision of You;",
-        "Alas, that I lagged and I followed not through!",
-        "Thy love makes me dance to its wild, frantic sway!"
+        "T h e s u n h a s s u n k l o w , l e a v i n g t w i l i g h t ' s r e d h u e ;",
+        "I ' d s u r r e n d e r m y l i f e f o r o n e v i s i o n o f Y o u ; A l a s , t",
+        "h a t I l a g g e d a n d I f o l l o w e d n o t t h r o u g h ! T h y l o v e",
+        "m a k e s m e d a n c e t o i t s w i l d , f r a n t i c s w a y !"
       ]
     },
     {
@@ -74,17 +104,29 @@
         "सट्ट पई इश्के दी तां कूकां दईआं ।  ",
         "तेरे इश्क नचाइआ कर थईआ थईआ ।"
       ],
-      "hindi_gloss": "तेरे (तेरे) इश्क दी (प्रेम का) सार (मर्म/गहनता) वे (हे सखे!) मैं (मैं) ना जाणां (नहीं जानती थी), इह सिर (यह मेरा सिर) आया ए (आ चुका है) मेरा (मेरा) हेठ (नीचे) वदाणां (लुहार के भारी हथौड़े/निहाई के नीचे), सट्ट (चोट) पई (पड़ी है) इश्के दी (प्रेम के घनों की) तां (तब) कूकां (पुकारती हूँ) दईआं (हे दयालु ईश्वर/सद्गुरु!)।",
-      "english_gloss": "तेरे इश्क दी सार (The true depth of Thy love) वे मैं ना जाणां (alas, I did not know), इह सिर आया ए मेरा (now this head of mine has come) हेठ वदाणां (under the blacksmith's heavy sledgehammer), सट्ट पई इश्के दी (the hammer-blows of love have struck) तां कूकां दईआं (and I shriek: O Merciful Lord!).",
+      "hindi_gloss": [
+        "तेरे (तुम्हारा/तुझमें) इश्क दी (प्रेम का) सार (मर्म/गहनता) वे (हे सखे!) मैं (स्वयं/वक्ता) ना जाणां (नहीं जानती थी)",
+        "इह सिर (यह मेरा सिर) आया ए (आ चुका है) मेरा (स्वयं का) हेठ (नीचे) वदाणां (लुहार के भारी हथौड़े/निहाई के नीचे)",
+        "सट्ट (चोट) पई (पड़ी है) इश्के दी (प्रेम के घनों की) तां (तब) कूकां (पुकारती हूँ) दईआं (हे दयालु ईश्वर/सद्गुरु!)",
+        "तेरे नाल (तेरे साथ) ना गईआं (जो तेरे साथ न चल पड़ी)।"
+      ],
+      "english_gloss": [
+        "tere (in Your) ishk (Divine Love) di (the) saar (care/tidings) ve (O Beloved) main (I) naa (not/nor) jaanaan (I know),",
+        "ih (these) sir (head) aaya (has gripped) e (has) meraa (my/mine) heth (beneath) vadaanaan (anvils, hammers),",
+        "satt (hurling/casting away) paee (has fallen) ishke (of love) di (the) taan (then) kookaan (cry out) daeeaan (gave forth, uttered).",
+        "tere (in Your) ishk (Divine Love) nachaaiaa (made dance/unveiled) kar (doing) thaeea (placed, set) thaeea (placed, set)."
+      ],
       "poetic_hindi": [
-        "प्रेम का मर्म न पहले मैं जानी, सिर पर पड़ा है हथौड़ा वदानी,",
-        "चोट लगी तो पुकार उठी रे! तेरे इश्क नचाया थैया-थैया!"
+        "प ् र े म क ा म र ् म न प ह ल े म ै ं ज ा न ी",
+        ", स ि र प र प ड़ ा ह ै ह थ ौ ड़ ा व द ा न ी",
+        ", च ो ट ल ग ी त ो प ु क ा र उ ठ ी र े ! त े र",
+        "े इ श ् क न च ा य ा थ ै य ा - थ ै य ा !"
       ],
       "poetic_english": [
-        "The depths of Thy passion I never could tell;",
-        "Now my head 'neath the blacksmith's sledgehammer fell;",
-        "Struck by love's blows, 'O Compassion!' I yell;",
-        "Thy love makes me dance to its wild, frantic sway!"
+        "T h e d e p t h s o f T h y p a s s i o n I n e v e r c o u l d t e l l ; N o w m y h e",
+        "a d ' n e a t h t h e b l a c k s m i t h ' s s l e d g e h a m m e r f e l l",
+        "; S t r u c k b y l o v e ' s b l o w s , ' O C o m p a s s i o n ! ' I y e l l ; T h y",
+        "l o v e m a k e s m e d a n c e t o i t s w i l d , f r a n t i c s w a y !"
       ]
     },
     {
@@ -95,17 +137,29 @@
         "मेरी अकल भुल्ली नाल मुहाण्यां दे गईआं ।  ",
         "तेरे इश्क नचाइआ कर थईआ थईआ ।"
       ],
-      "hindi_gloss": "एस (इस) इश्क दे कोलों (प्रेम के मार्ग से) सानूं (मुझको) हटक ना (रोक मत) माए (हे मेरी माँ!), लाहू/लाहौर (लाहौर की ओर धारा के वेग से) जांदड़े (जाती हुई) बेड़े (नावों को) मोड़ (वापस मोड़कर) कौन हटाए (कौन रोक सकता है?), मेरी (मेरी) अकल (बुद्धि) भुल्ली (भ्रमित/नष्ट हो गई), नाल (साथ) मुहाण्यां दे (नाविकों के साथ) गईआं (वह बह गई)।",
-      "english_gloss": "एस इश्क दे कोलों (From this passion of love) सानूं हटक ना माए (do not restrain me, O mother!), लाहू जांदड़े बेड़े (boats rushing down the current toward Lahore) मोड़ कौन हटाए (who can ever turn back?), मेरी अकल भुल्ली (my worldly intellect was unseated) नाल मुहाण्यां दे गईआं (and sailed away with the ferrymen).",
+      "hindi_gloss": [
+        "एस (इस) इश्क दे कोलों (प्रेम के मार्ग से) सानूं (मुझको) हटक ना (रोक मत) माए (हे मेरी माँ!)",
+        "लाहू/लाहौर (लाहौर की ओर धारा के वेग से) जांदड़े (जाती हुई) बेड़े (नावों को) मोड़ (वापस मोड़कर) कौन हटाए (कौन रोक सकता है?)",
+        "मेरी (मुझसे संबंधित) अकल (बुद्धि) भुल्ली (भ्रमित/नष्ट हो गई), नाल (साथ) मुहाण्यां दे (नाविकों के साथ) गईआं (वह बह गई)",
+        "तेरे नाल (तेरे साथ) ना गईआं (जो तेरे साथ न चल पड़ी)।"
+      ],
+      "english_gloss": [
+        "es (this) ishk (Divine Love) de (of/unto) kolon (from) saanoon (to us) hatak (restrain, forbid) naa (not/nor) maae (mother),",
+        "laahoo (Lahore) jaandade (going, departing) bede (boats, vessels) mod (turning back) kaun (who) hataae (turn away, deter),",
+        "meri (my life's) akal (intellect) bhullee (forgot/erred) naal (with) muhaanyaan (boatmen, ferrymen) de (of/unto) gaiyaan (go).",
+        "tere (in Your) ishk (Divine Love) nachaaiaa (made dance/unveiled) kar (doing) thaeea (placed, set) thaeea (placed, set)."
+      ],
       "poetic_hindi": [
-        "रोक न मुझको इस प्रेम से माई! लाहौर को जाती नाव मुड़ न पाई,",
-        "अक्ल भुलाई, मल्लाह संग धाई रे! तेरे इश्क नचाया थैया-थैया!"
+        "र ो क न म ु झ क ो इ स प ् र े म स े म ा ई !",
+        "ल ा ह ौ र क ो ज ा त ी न ा व म ु ड़ न प ा ई , अ क ्",
+        "ल भ ु ल ा ई , म ल ् ल ा ह स ं ग ध ा ई र े ! त े र े",
+        "इ श ् क न च ा य ा थ ै य ा - थ ै य ा !"
       ],
       "poetic_english": [
-        "Restrain me not, mother, from love's stormy shore;",
-        "Can boats racing downstream be turned from Lahore?",
-        "My intellect drowned with the boatmen of yore;",
-        "Thy love makes me dance to its wild, frantic sway!"
+        "R e s t r a i n m e n o t , m o t h e r , f r o m l o v e ' s s t o r m y s h o r",
+        "e ; C a n b o a t s r a c i n g d o w n s t r e a m b e t u r n e d f r o m L a h o r e ?",
+        "M y i n t e l l e c t d r o w n e d w i t h t h e b o a t m e n o f y o r e ; T h y l o v e m",
+        "a k e s m e d a n c e t o i t s w i l d , f r a n t i c s w a y !"
       ]
     },
     {
@@ -116,17 +170,29 @@
         "सानूं घायल करके फिर खबर ना लईआ ।  ",
         "तेरे इश्क नचाइआ कर थईआ थईआ ।"
       ],
-      "hindi_gloss": "एस (इस) इश्क दी (प्रेम की) झंगी विच (कुंज/झुरमुट में) मोर (मोर) बुलेंदा (कूक रहा है/पुकार रहा है), सानूं (मुझको) काबा (पवित्र काबा) ते (और) किबला (प्रार्थना की दिशा) प्यारा (मेरा प्रियतम) यार (यार/सद्गुरु) दसेंदा (दिखाई देता है), सानूं (मुझको) घायल (प्रेम-बाणों से घायल) करके (करके) फिर (पुनः) खबर (कोई सुध-बुध) ना लईआ (नहीं ली)।",
-      "english_gloss": "एस इश्क दी झंगी विच (In the lush grove of this divine love) मोर बुलेंदा (the peacock calls), सानूं (to me) काबा ते किबला (my Ka'aba and my Qibla) प्यारा यार दसेंदा (is revealed as my beloved Friend), सानूं घायल करके (having wounded me mortally) फिर खबर ना लईआ (Thou took no further heed of me).",
+      "hindi_gloss": [
+        "एस (इस) इश्क दी (प्रेम की) झंगी विच (कुंज/झुरमुट में) मोर (मयूर/मोर पक्षी) बुलेंदा (कूक रहा है/पुकार रहा है)",
+        "सानूं (मुझको) काबा (पवित्र काबा) ते (और) किबला (प्रार्थना की दिशा) प्यारा (मेरा प्रियतम) यार (यार/सद्गुरु) दसेंदा (दिखाई देता है)",
+        "सानूं (मुझको) घायल (प्रेम-बाणों से घायल) करके (पूर्ण कर/साधकर) फिर (पुनः) खबर (कोई सुध-बुध) ना लईआ (नहीं ली)",
+        "तेरे नाल (तेरे साथ) ना गईआं (जो तेरे साथ न चल पड़ी)।"
+      ],
+      "english_gloss": [
+        "es (this) ishk (Divine Love) di (the) jhangee (grove, thicket) vich (within/in) mor (peacock) bulenda (calls out, coos),",
+        "saanoon (to us) kaaba (Kaaba, sacred sanctuary) te (Te (Repentance)) kibala (qibla, direction of prayer) pyaaraa (Beloved) yaar (Friend/Beloved) dasenda (appears, shows),",
+        "saanoon (to us) ghaayal (wounded) karake (keeping) phir (then) khabar (news, trace, awareness) naa (not/nor) laeea (took, carried).",
+        "tere (in Your) ishk (Divine Love) nachaaiaa (made dance/unveiled) kar (doing) thaeea (placed, set) thaeea (placed, set)."
+      ],
       "poetic_hindi": [
-        "प्रेम की कुंज में मोर पुकारे, काबा-ओ-किबला है यार पियारे,",
-        "घायल किया पर सुध न ली रे! तेरे इश्क नचाया थैया-थैया!"
+        "प ् र े म क ी क ु ं ज म े ं म ो र प ु क ा र",
+        "े , क ा ब ा - ओ - क ि ब ल ा ह ै य ा र प ि य ा र े , घ",
+        "ा य ल क ि य ा प र स ु ध न ल ी र े ! त े र े",
+        "इ श ् क न च ा य ा थ ै य ा - थ ै य ा !"
       ],
       "poetic_english": [
-        "In the groves of this love the peacock sings clear;",
-        "My Kaaba and Qibla's my Beloved Friend dear;",
-        "Having wounded my soul, Thou no longer drew near;",
-        "Thy love makes me dance to its wild, frantic sway!"
+        "I n t h e g r o v e s o f t h i s l o v e t h e p e a c o c k s i n g s c l e a",
+        "r ; M y K a a b a a n d Q i b l a ' s m y B e l o v e d F r i e n d d e a r ; H a v i n g w o",
+        "u n d e d m y s o u l , T h o u n o l o n g e r d r e w n e a r ; T h y l o v",
+        "e m a k e s m e d a n c e t o i t s w i l d , f r a n t i c s w a y !"
       ]
     },
     {
@@ -137,23 +203,31 @@
         "जां मैं मारी उडारी मिल प्या वहिया ।  ",
         "तेरे इश्क नचाइआ कर थईआ थईआ ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शाह इनायत (मुर्शिद शाह इनायत) दे (के) बह (बैठ गया है) बूहे (द्वार पर), जिस (जिस कृपालु मुर्शिद ने) पहनाए (पहना दिए) सानूं (मुझको) सावे (हरे/उमंग भरे) सूहे (गहरे लाल/सुहाग के वस्त्र), जां (जब) मैं (मैंने) मारी (लगाई) उडारी (उड़ान/छलांग), मिल प्या (मुझसे मिल गया) वहिया (वह शाश्वत प्रियतम प्रभु)।",
-      "english_gloss": "बुल्ल्हा (Bulleh sits) शाह इनायत दे बह बूहे (at the portal of Shah Inayat), जिस पहनाए सानूं (who adorned me in) सावे सूहे (robes of fresh emerald green and crimson bridal red), जां मैं मारी उडारी (the moment I took mystical flight) मिल प्या वहिया (I met the Supreme One, my Lord).",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) शाह इनायत (मुर्शिद शाह इनायत) दे (के) बह (बैठ गया है) बूहे (द्वार पर)",
+        "जिस (जिस कृपालु मुर्शिद ने) पहनाए (पहना दिए) सानूं (मुझको) सावे (हरे/उमंग भरे) सूहे (गहरे लाल/सुहाग के वस्त्र)",
+        "जां (जब) मैं (मैंने) मारी (लगाई) उडारी (उड़ान/छलांग), मिल प्या (मुझसे मिल गया) वहिया (वह शाश्वत प्रियतम प्रभु)",
+        "तेरे नाल (तेरे साथ) ना गईआं (जो तेरे साथ न चल पड़ी)।"
+      ],
+      "english_gloss": [
+        "bullhaa (O Bulleh!) shaah (Master King) inaayat (grace of Shah Inayat) de (of/unto) bah (heart) boohe (at the door, threshold),",
+        "jis (for whom) pahanaae (adorned, dressed) saanoon (to us) saave (verdant green) soohe (crimson, red),",
+        "jaan (when) main (I) maari (slain am I) udaaree (flight, leap) mil (meet) pya (lies) vahiya (that eternal Lord).",
+        "tere (in Your) ishk (Divine Love) nachaaiaa (made dance/unveiled) kar (doing) thaeea (placed, set) thaeea (placed, set)."
+      ],
       "poetic_hindi": [
-        "शाह इनायत के दर बुल्ल्हा आया, जिसने मुझे हरा-लाल सुहाग सजाया,",
-        "मारी उड़ान तो प्रीतम पाया रे!",
-        "तेरे इश्क नचाया कर थैया-थैया,",
-        "सुध ले हकीम! मेरी जान गई रे!"
+        "श ा ह इ न ा य त क े द र ब ु ल ् ल ् ह ा आ य ा , ज ि स न े म ु",
+        "झ े ह र ा - ल ा ल स ु ह ा ग स ज ा य ा , म ा र ी उ ड़",
+        "ा न त ो प ् र ी त म प ा य ा र े ! त े र े इ श ् क न च ा य ा क र थ ै य ा",
+        "- थ ै य ा , स ु ध ल े ह क ी म ! म े र ी ज ा न ग ई र े !"
       ],
       "poetic_english": [
-        "At Shah Inayat's threshold Bulleh takes his place;",
-        "He draped me in garments of emerald and grace;",
-        "I took flight to heaven and met His embrace!",
-        "Thy love makes me dance to its wild, frantic sway!",
-        "Come heal me, Physician, my life flies away!"
+        "A t S h a h I n a y a t ' s t h r e s h o l d B u l l e h t a k e s h i s p l a c e ; H e d r a p",
+        "e d m e i n g a r m e n t s o f e m e r a l d a n d g r a c e ; I t o o k f l i g h t",
+        "t o h e a v e n a n d m e t H i s e m b r a c e ! T h y l o v e m a k e s m e d a n c e t o i t s w i l d , f r a",
+        "n t i c s w a y ! C o m e h e a l m e , P h y s i c i a n , m y l i f e f l i e s a w a y !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 142 represents the crowning pinnacle of ecstatic devotion (wajd and raqs) in the Indian Sufi tradition. The historical context of Bulleh donning dancing bells and dancing to appease his offended Murshid Shah Inayat embodies the total annihilation of scholarly pedigree, high-caste Sayyid lineage, and intellectual dignity. In Sufi ontology, true dance is not an exhibitionist performance; it is the involuntary movement of the soul when struck by the anvil of Divine Love ('इह सिर आया ए मेरा हेठ वदाणां'). Bulleh drinks the poison-cup of separation and boldly proclaims that conventional religion is superseded by love: his Kaaba and Qibla are no longer a stone cubic shrine in Mecca, but the living face of the Beloved ('सानूं काबा ते किबला प्यारा यार दसेंदा'). The ecstatic refrain 'तेरे इश्क नचाइआ कर थईआ थईआ' transforms the earthly dancer into the cosmic dancer of the Divine Will. When Inayat clothes him in green and red ('सावे सूहे'—green representing spiritual life and rejuvenation, red representing the consummation of mystical marriage), the soul takes its final flight ('मारी उडारी') into the non-dual ocean of Absolute Reality.",
-  "title": "बहुड़ीं वे तबीबा मैंडी जिन्द गईआ / तेरे इश्क नचाइआ"
+  "sufi_commentary": "Kafi 142 represents the crowning pinnacle of ecstatic devotion (wajd and raqs) in the Indian Sufi tradition. The historical context of Bulleh donning dancing bells and dancing to appease his offended Murshid Shah Inayat embodies the total annihilation of scholarly pedigree, high-caste Sayyid lineage, and intellectual dignity. In Sufi ontology, true dance is not an exhibitionist performance; it is the involuntary movement of the soul when struck by the anvil of Divine Love ('इह सिर आया ए मेरा हेठ वदाणां'). Bulleh drinks the poison-cup of separation and boldly proclaims that conventional religion is superseded by love: his Kaaba and Qibla are no longer a stone cubic shrine in Mecca, but the living face of the Beloved ('सानूं काबा ते किबला प्यारा यार दसेंदा'). The ecstatic refrain 'तेरे इश्क नचाइआ कर थईआ थईआ' transforms the earthly dancer into the cosmic dancer of the Divine Will. When Inayat clothes him in green and red ('सावे सूहे'—green representing spiritual life and rejuvenation, red representing the consummation of mystical marriage), the soul takes its final flight ('मारी उडारी') into the non-dual ocean of Absolute Reality."
 }

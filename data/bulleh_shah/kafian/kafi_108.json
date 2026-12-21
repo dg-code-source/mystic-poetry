@@ -17,8 +17,8 @@
         "मुल्लां (मुल्ला) मैनूं (मुझको) मारदा (मारता) ई (है) ।"
       ],
       "english_gloss": [
-        "मुल्लां (the orthodox cleric/Mullah) मैनूं (me) मारदा ई (beats/chastises) ।",
-        "मुल्लां मैनूं मारदा ई (the Mullah beats me without cause) ।"
+        "mullaan (the orthodox cleric/Mullah) mainoon (me) maarada ee (beats/chastises).",
+        "mullaan mainoon maarada ee (the Mullah beats me without cause)."
       ],
       "poetic_hindi": [
         "मुल्ला मुझको मारता है रे, मुल्ला मुझको मारता है !",
@@ -39,24 +39,26 @@
       "hindi_gloss": [
         "मुल्लां (मुल्ला ने) मैनूं (मुझको विद्या का) सबक (पाठ) पढ़ाइआ (पढ़ाया),",
         "अलफों (परंतु अलिफ़/एक परमात्मा से) अग्गे (आगे बढ़कर) कुझ (कुछ भी मेरे मन में) ना (नहीं) आया (समाया),",
-        "उह (वह मुल्ला केवल द्वैत का अक्षर) बे (बे) ई (ही) बे (बे) पुकारदा (पुकारता और रटवाता रहता) ई (है) ।",
+        "उह (वह मुल्ला केवल द्वैत का अक्षर) बे (विरह-ईंधन/बे अक्षर) ई (ही) बे (विरह-ईंधन/बे अक्षर) पुकारदा (पुकारता और रटवाता रहता) ई (है) ।",
         "मुल्लां (मुल्ला) मैनूं (मुझको) मारदा (मारता) ई (है) ।"
       ],
       "english_gloss": [
-        "मुल्लां मैनूं सबक पढ़ाइआ (the Mullah taught me the lesson),",
-        "अलफों अग्गे कुझ ना आया (beyond Alif, nothing would enter my heart),",
-        "उह बे ई बे पुकारदा ई (he keeps shouting 'Bay! Bay!' demanding duality),",
-        "मुल्लां मैनूं मारदा ई (the Mullah beats me relentlessly) ।"
+        "mullaan mainoon sabak padhaaia (the Mullah taught me the lesson),",
+        "alaphon agge kujh na aaya (beyond Alif, nothing would enter my heart),",
+        "uh be ee be pukaarada ee (he keeps shouting 'Bay! Bay!' demanding duality),",
+        "mullaan mainoon maarada ee (the Mullah beats me relentlessly)."
       ],
       "poetic_hindi": [
-        "मुल्ला ने जब सबक पढ़ाया, अलिफ़ से आगे कुछ न आया,",
+        "मुल्ला ने जब सबक पढ़ाया,",
+        "अलिफ़ से आगे कुछ न आया,",
         "वो 'बे-बे' की रट लगाए, मुझ पर डंडा बरसाए !",
         "मुल्ला मुझको मारता है रे !"
       ],
       "poetic_english": [
-        "The Mullah taught his learned scroll, but past 'Alif' my mind won’t stray;",
-        "He screams for 'Bay' with rigid soul, and beats me when I turn away!",
-        "The Mullah strikes me sore!"
+        "The Mullah taught his learned scroll,",
+        "but past 'Alif' my mind won’t stray;",
+        "He screams for 'Bay' with rigid soul,",
+        "and beats me when I turn away! The Mullah strikes me sore!"
       ]
     }
   ],

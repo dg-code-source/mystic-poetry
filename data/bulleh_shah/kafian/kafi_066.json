@@ -12,10 +12,10 @@
         "केहे लारे देना एं सानूं दो घड़ियां मिल जाईं ।"
       ],
       "hindi_gloss": [
-        "केहे (कैसे झूठे) लारे (आश्वासन/बहाने) देना (देता) एं (है) सानूं (हमें), दो (दो) घड़ियां (घड़ी/पल भर के लिए) मिल (आकर मिल) जाईं (जा) ।"
+        "केहे (कैसे झूठे) लारे (आश्वासन/बहाने) देना (देता) एं (है) सानूं (हमें), दो (दोनों/देना) घड़ियां (घड़ी/पल भर के लिए) मिल (आकर मिल) जाईं (जा) ।"
       ],
       "english_gloss": [
-        "केहे (what) लारे (false promises/excuses) देना (givest) एं (thou) सानूं (unto us), दो (for two) घड़ियां (fleeting moments) मिल (meet) जाईं (come) ।"
+        "kehe (what) laare (false promises/excuses) dena (givest) en (thou) saanoon (unto us), do (for two) ghadiyaan (fleeting moments) mil (meet) jaaeen (come)."
       ],
       "poetic_hindi": [
         "क्यों झूठे लारे देता है, दो घड़ियाँ आ मिल जाईं !"
@@ -38,18 +38,22 @@
         "वेखां (जब मैं देखने लगूँ) तां (तो) मुड़ (पुनः) नाहीं (लोप हो जाता है) ।"
       ],
       "english_gloss": [
-        "नेड़े (close beside) वस्सें (dwellest) थां (abode) ना (not) दस्सें (revealest),",
-        "ढूंडां (should I search) कित (which) वल्ल (way) जाहीं (go),",
-        "आपे (Thyself) झाती (a glimpse) पाई (cast) अहमद (O Ahmad/Beloved),",
-        "वेखां (when I gaze) तां (then) मुड़ (again) नाहीं (art gone) ।"
+        "nede (close beside) vassen (dwellest) thaan (abode) na (not) dassen (revealest),",
+        "dhoondaan (should I search) kit (which) vall (way) jaaheen (go),",
+        "aape (Thyself) jhaatee (a glimpse) paaee (cast) ahamad (O Ahmad/Beloved),",
+        "vekhaan (when I gaze) taan (then) mud (again) naaheen (art gone)."
       ],
       "poetic_hindi": [
-        "निकट बसे, पर पता न देवे, किस पथ ढूँढूँ धाई ?",
-        "अहमद बन कर झलक दिखाई, देखूँ तो छिप जाई !"
+        "निकट बसे, पर पता न देवे,",
+        "किस पथ ढूँढूँ धाई ?",
+        "अहमद बन कर झलक दिखाई,",
+        "देखूँ तो छिप जाई !"
       ],
       "poetic_english": [
-        "Thou dwellest near, yet hidest Thine abode—which way to seek Thee should my footsteps turn?",
-        "As Ahmad Thou didst flash upon the road, yet vanished when my eyes began to burn!"
+        "Thou dwellest near, yet hidest Thine abode—which",
+        "way to seek Thee should my footsteps turn?",
+        "As Ahmad Thou didst flash upon the road,",
+        "yet vanished when my eyes began to burn!"
       ]
     },
     {
@@ -60,24 +64,28 @@
         "कित वल्ल कूक सुणाईं ।"
       ],
       "hindi_gloss": [
-        "आख (कहकर) ग्युं (गया था कि लौटूंगा) मुड़ (पुनः) आइउं (आया) नहीं (नहीं),",
+        "आख (कहकर) ग्युं (गया था कि लौटूंगा) मुड़ (पुनः) आइउं (आया) नहीं (निषेध/अभाव),",
         "सीने (हृदय) दे (के) विच (भीतर) भड़कन (धधक रही हैं) भाहीं (विरह की ज्वालाएं),",
         "इकसे (एक ही) घर (हृदय-घर) विच (में) वसदियां (बसते हुए) रसदियां (आनंद लेते हुए),",
         "कित (किस) वल्ल (दिशा में) कूक (अपनी विरह-पुकार) सुणाईं (सुनाऊँ) ।"
       ],
       "english_gloss": [
-        "आख (promising) ग्युं (wentest) मुड़ (again) आइउं (returned) नहीं (not),",
-        "सीने (chest) दे (of) विच (within) भड़कन (blaze) भाहीं (flames of longing),",
-        "इकसे (in the very same) घर (house/heart) विच (within) वसदियां (dwelling) रसदियां (reveling),",
-        "कित (which) वल्ल (way) कूक (my cry of grief) सुणाईं (should I voice) ।"
+        "aakh (promising) gyun (wentest) mud (again) aaiun (returned) naheen (not),",
+        "seene (chest) de (of) vich (within) bhadakan (blaze) bhaaheen (flames of longing),",
+        "ikase (in the very same) ghar (house/heart) vich (within) vasadiyaan (dwelling) rasadiyaan (reveling),",
+        "kit (which) vall (way) kook (my cry of grief) sunaaeen (should I voice)."
       ],
       "poetic_hindi": [
-        "आने का कह कर गया न लौटा, सीने में आग भड़कती जाए,",
-        "एक ही घर में साथ बसे जब, किसे पुकारूँ हाय ?"
+        "आने का कह कर गया न लौटा,",
+        "सीने में आग भड़कती जाए,",
+        "एक ही घर में साथ बसे जब,",
+        "किसे पुकारूँ हाय ?"
       ],
       "poetic_english": [
-        "Pledging return Thou didst depart unseen, while in my chest the searing embers leap;",
-        "Dwelling together within walls serene, to whom shall I lift up my voice and weep?"
+        "Pledging return Thou didst depart unseen,",
+        "while in my chest the searing embers leap;",
+        "Dwelling together within walls serene,",
+        "to whom shall I lift up my voice and weep?"
       ]
     },
     {
@@ -88,24 +96,28 @@
         "मुक्ख वेखन नूं ना तरसाईं ।"
       ],
       "hindi_gloss": [
-        "पांधी (हे पथिक) जा (जा), मेरा (मेरा) देह (दे दे) सुनेहा (संदेश),",
+        "पांधी (हे पथिक) जा (जाकर), मेरा (स्वयं का) देह (दे दे) सुनेहा (संदेश),",
         "दिल (हृदय) दे (के) उहले (ओट/पर्दे में) लुकदा (छिपना) केहा (कैसा),",
-        "नाम (नाम पर) अल्लाह (अल्लाह के) दे (दे) ना (मत) हो (हो) वैरी (शत्रु/निष्ठुर),",
+        "नाम (नाम पर) अल्लाह (अल्लाह के) दे (देना/संबंध) ना (मत) हो (होना/अस्तित्व) वैरी (शत्रु/निष्ठुर),",
         "मुक्ख (मुखड़ा) वेखन (देखने) नूं (के लिए) ना (मत) तरसाईं (तरसा) ।"
       ],
       "english_gloss": [
-        "पांधी (O traveler) जा (go), मेरा (my) देह (deliver) सुनेहा (message),",
-        "दिल (heart) दे (of) उहले (behind the screen) लुकदा (hiding) केहा (why so),",
-        "नाम (in the name) अल्लाह (of God) दे (give) ना (not) हो (be) वैरी (cruel foe),",
-        "मुक्ख (face) वेखन (to behold) नूं (unto) ना (do not) तरसाईं (make me pine) ।"
+        "paandhee (O traveler) ja (go), mera (my) deh (deliver) suneha (message),",
+        "dil (heart) de (of) uhale (behind the screen) lukada (hiding) keha (why so),",
+        "naam (in the name) allaah (of God) de (give) na (not) ho (be) vairee (cruel foe),",
+        "mukkh (face) vekhan (to behold) noon (unto) na (do not) tarasaaeen (make me pine)."
       ],
       "poetic_hindi": [
-        "हे पथिक! जा मेरा संदेशा दे, दिल की ओट में छिपना कैसा ?",
-        "अल्लाह के नाम पर वैर न साध, मुख देखने को तरसावे ऐसा !"
+        "हे पथिक! जा मेरा संदेशा दे,",
+        "दिल की ओट में छिपना कैसा ?",
+        "अल्लाह के नाम पर वैर न साध,",
+        "मुख देखने को तरसावे ऐसा !"
       ],
       "poetic_english": [
-        "Go, traveler, convey this plea of mine: why lurk behind the curtains of the heart?",
-        "In Allah’s name, be not a foe malign, nor keep me from Thy radiant face apart!"
+        "Go, traveler, convey this plea of mine:",
+        "why lurk behind the curtains of the heart?",
+        "In Allah’s name, be not a foe malign,",
+        "nor keep me from Thy radiant face apart!"
       ]
     },
     {
@@ -118,26 +130,30 @@
       ],
       "hindi_gloss": [
         "बुल्ल्हा (बुल्ला कहता है) शहु (हे शाह/प्रियतम) की (क्या रोग) लाइआ (लगा दिया) मैनूं (मुझको),",
-        "रात (रात) अद्धी (आधी रात के समय) है (होती है) तेरी (तेरी) महमा (महिमा/उपासना),",
-        "औझड़ (बीहड़/घने) बेले (जंगल में जाने से) सभ (हर) कोई (कोई) डरदा (डरता है),",
-        "सो (उसी में) ढूंडां (ढूंढती फिरती हूँ) मैं (मैं) चाईं (उत्साह से) चाईं (चाव-पूर्वक) ।",
+        "रात (निशा) अद्धी (आधी रात के समय) है (वर्तमान स्थिति) तेरी (तुम्हारी) महमा (महिमा/उपासना),",
+        "औझड़ (बीहड़/घने) बेले (जंगल में जाने से) सभ (हर) कोई (अनिश्चित व्यक्ति) डरदा (डरता है),",
+        "सो (उसी में) ढूंडां (ढूंढती फिरती हूँ) मैं (स्वयं/वक्ता) चाईं (उत्साह से) चाईं (चाव-पूर्वक) ।",
         "केहे (कैसे झूठे) लारे (आश्वासन) देना (देता) एं सानूं दो घड़ियां मिल जाईं ।"
       ],
       "english_gloss": [
-        "बुल्ल्हा (Bulleh says) शहु (O Lord) की (what malady) लाइआ (hast inflicted) मैनूं (upon me),",
-        "रात (night) अद्धी (at midnight) है (is) तेरी (Thy) महमा (praise/vigil),",
-        "औझड़ (wild/perilous) बेले (forest) सभ (everyone) कोई (anyone) डरदा (dreads),",
-        "सो (there) ढूंडां (seek) मैं (I) चाईं (with longing) चाईं (with eager zeal) ।",
-        "केहे लारे देना एं सानूं दो घड़ियां मिल जाईं ।"
+        "bullha (Bulleh says) shahu (O Lord) kee (what malady) laaia (hast inflicted) mainoon (upon me),",
+        "raat (night) addhee (at midnight) hai (is) teree (Thy) mahama (praise/vigil),",
+        "aujhad (wild/perilous) bele (forest) sabh (everyone) koee (anyone) darada (dreads),",
+        "so (there) dhoondaan (seek) main (I) chaaeen (with longing) chaaeen (with eager zeal).",
+        "kehe (what) laare (false promises/excuses) dena (givest) en (thou) saanoon (unto us), do (for two) ghadiyaan (fleeting moments) mil (meet) jaaeen (come)."
       ],
       "poetic_hindi": [
-        "बुल्ल्हा शौह! क्या रोग लगाया, आधी रात में सुध तेरी आए,",
-        "बीहड़ वन से जग डरता है, मैं चाव भरी ढूँढती जाए ।",
+        "बुल्ल्हा शौह! क्या रोग लगाया,",
+        "आधी रात में सुध तेरी आए,",
+        "बीहड़ वन से जग डरता है,",
+        "मैं चाव भरी ढूँढती जाए ।",
         "क्यों झूठे लारे देता है, दो घड़ियाँ आ मिल जाईं !"
       ],
       "poetic_english": [
-        "Bulleh’s Great Lord, what fever hast Thou laid, waking my spirit in the midnight deep?",
-        "Through haunted wilds where others shrink afraid, with eager joy my searching footsteps leap.",
+        "Bulleh’s Great Lord, what fever hast Thou laid,",
+        "waking my spirit in the midnight deep?",
+        "Through haunted wilds where others shrink afraid,",
+        "with eager joy my searching footsteps leap.",
         "Why give such promises in vain? Come meet me for two fleeting moments, Love!"
       ]
     }

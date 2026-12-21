@@ -13,15 +13,21 @@
         "उट्ठ गए गवांढों यार,  ",
         "रब्बा हुन की करीए ?"
       ],
-      "hindi_gloss": "उट्ठ गए (कूच कर गए/चले गए) गवांढों (पड़ोस/निकट से) यार (मेरे प्रियतम), रब्बा (हे प्रभु/ईश्वर!) हुन (अब) की करीए (क्या करें/कहाँ जाएं?)।",
-      "english_gloss": "उट्ठ गए (Have departed) गवांढों (from the neighborhood) यार (my Beloved Friend), रब्बा (O Lord!) हुन की करीए (what now shall I do?).",
+      "hindi_gloss": [
+        "उट्ठ गए (कूच कर गए/चले गए) गवांढों (पड़ोस/निकट से) यार (मेरे प्रियतम)",
+        "रब्बा (हे प्रभु/ईश्वर!) हुन (अब) की करीए (क्या करें/कहाँ जाएं?)।"
+      ],
+      "english_gloss": [
+        "utth gae (Have departed) gavaandhon (from the neighborhood) yaar (my Beloved Friend)",
+        "rabba (O Lord!) hun kee kareee (what now shall I do?)."
+      ],
       "poetic_hindi": [
-        "पड़ोस से उठ गए यार प्यारे,",
-        "हे रब! अब क्या करें सहारे?"
+        "प ड़ ो स स े उ ठ ग ए य ा र प ् य ा र े , ह",
+        "े र ब ! अ ब क ् य ा क र े ं स ह ा र े ?"
       ],
       "poetic_english": [
-        "From my close doors my Love has flown;",
-        "O Lord, what shall I do, alone?"
+        "F r o m m y c l o s e d o o r s m y L o v e h a s f l o w",
+        "n ; O L o r d , w h a t s h a l l I d o , a l o n e ?"
       ]
     },
     {
@@ -30,15 +36,21 @@
         "उट्ठ गए हुन बहन्दे नाहीं,होया साथ त्यार,  ",
         "रब्बा हुन की करीए ?"
       ],
-      "hindi_gloss": "उट्ठ गए (वे कूच कर गए) हुन (अब) बहन्दे नाहीं (रुकते या बैठते नहीं), होया (हो चुका है) साथ (काफिला/संगी-साथी) त्यार (प्रस्थान को तैयार), रब्बा हुन की करीए ?",
-      "english_gloss": "उट्ठ गए हुन (They have departed now) बहन्दे नाहीं (they linger or sit no more), होया साथ त्यार (their caravan is fully prepared and set forth), रब्बा हुन की करीए ?",
+      "hindi_gloss": [
+        "उट्ठ गए (वे कूच कर गए) हुन (अब) बहन्दे नाहीं (रुकते या बैठते नहीं), होया (हो चुका है) साथ (काफिला/संगी-साथी) त्यार (प्रस्थान को तैयार)",
+        "रब्बा (हे प्रभु/ईश्वर!) हुन (अब) की करीए (क्या करें/कहाँ जाएं?)।"
+      ],
+      "english_gloss": [
+        "utth gae hun (They have departed now) bahande naaheen (they linger or sit no more), hoya saath tyaar (their caravan is fully prepared and set forth)",
+        "rabba (O Lord!) hun kee kareee (what now shall I do?)."
+      ],
       "poetic_hindi": [
-        "चल दिए अब वो रुकते नाहीं, काफिला तैयार माहीं;",
-        "हे रब! अब क्या करें सहारे?"
+        "च ल द ि ए अ ब व ो र ु क त े न ा ह ी ं , क ा फ ि ल ा त ै य ा र म ा ह ी ं ; ह े",
+        "र ब ! अ ब क ् य ा क र े ं स ह ा र े ?"
       ],
       "poetic_english": [
-        "They linger not, they pause no more; their caravan has left the shore;",
-        "O Lord, what shall I do, alone?"
+        "T h e y l i n g e r n o t , t h e y p a u s e n o m o r e ; t h e i r c a r a v a n h a s l e f t t h e s h o r",
+        "e ; O L o r d , w h a t s h a l l I d o , a l o n e ?"
       ]
     },
     {
@@ -47,15 +59,21 @@
         "दाढ कलेजे बल बल उठदी, भड़के बिरहों नार,  ",
         "रब्बा हुन की करीए ?"
       ],
-      "hindi_gloss": "दाढ (प्रचंड पीड़ा/दाह) कलेजे (हृदय में) बल बल उठदी (सुलग-सुलग कर धधक रही है), भड़के (भड़क उठी है) बिरहों (विरह की) नार (प्रचंड आग), रब्बा हुन की करीए ?",
-      "english_gloss": "दाढ कलेजे (A searing flame in the breast) बल बल उठदी (flares up incessantly), भड़के बिरहों नार (separation's raging fire blazes high), रब्बा हुन की करीए ?",
+      "hindi_gloss": [
+        "दाढ (प्रचंड पीड़ा/दाह) कलेजे (हृदय में) बल बल उठदी (सुलग-सुलग कर धधक रही है), भड़के (भड़क उठी है) बिरहों (विरह की) नार (प्रचंड आग)",
+        "रब्बा (हे प्रभु/ईश्वर!) हुन (अब) की करीए (क्या करें/कहाँ जाएं?)।"
+      ],
+      "english_gloss": [
+        "daadh kaleje (A searing flame in the breast) bal bal uthadee (flares up incessantly), bhadake birahon naar (separation's raging fire blazes high)",
+        "rabba (O Lord!) hun kee kareee (what now shall I do?)."
+      ],
       "poetic_hindi": [
-        "कलेजे में दावानल जागे, विरह-अग्नि भड़क कर भागे;",
-        "हे रब! अब क्या करें सहारे?"
+        "क ल े ज े म े ं द ा व ा न ल ज ा ग े , व ि र ह - अ ग ् न ि भ ड़ क क र भ ा ग े ; ह",
+        "े र ब ! अ ब क ् य ा क र े ं स ह ा र े ?"
       ],
       "poetic_english": [
-        "Within my heart a furnace glows; the fire of grief and parting blows;",
-        "O Lord, what shall I do, alone?"
+        "W i t h i n m y h e a r t a f u r n a c e g l o w s ; t h e f i r e o f g r i e f a n d p a r t i n g b l o w",
+        "s ; O L o r d , w h a t s h a l l I d o , a l o n e ?"
       ]
     },
     {
@@ -64,18 +82,23 @@
         "बुल्ल्हा शहु प्यारे बाझों रहे उरार ना पार,  ",
         "रब्बा हुन की करीए ?"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शहु प्यारे बाझों (उस प्यारे प्रभु-प्रियतम के बिना), रहे (हम रह गए हैं) उरार (न इस किनारे के) ना पार (न उस पार के), रब्बा हुन की करीए ?",
-      "english_gloss": "बुल्ल्हा शहु प्यारे बाझों (Bulleh cries: without the beloved Sovereign Master), रहे उरार ना पार (we are stranded neither on this bank nor on the far shore), रब्बा हुन की करीए ?",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) शहु प्यारे बाझों (उस प्यारे प्रभु-प्रियतम के बिना), रहे (हम रह गए हैं) उरार (न इस किनारे के) ना पार (न उस पार के)",
+        "रब्बा (हे प्रभु/ईश्वर!) हुन (अब) की करीए (क्या करें/कहाँ जाएं?)।"
+      ],
+      "english_gloss": [
+        "bullha shahu pyaare baajhon (Bulleh cries: without the beloved Sovereign Master), rahe uraar na paar (we are stranded neither on this bank nor on the far shore)",
+        "rabba (O Lord!) hun kee kareee (what now shall I do?)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, पिया बिन प्यारे, न इस पार रहे, न उस द्वारे;",
-        "हे रब! अब क्या करें सहारे?"
+        "ब ु ल ् ल ् ह ा क ह े , प ि य ा ब ि न प ् य ा र े , न इ स प ा र र ह े , न उ स द ् व ा र े ;",
+        "ह े र ब ! अ ब क ् य ा क र े ं स ह ा र े ?"
       ],
       "poetic_english": [
-        "Bulleh cries: without that Master grand, neither on near nor far shore I stand;",
-        "O Lord, what shall I do, alone?"
+        "B u l l e h c r i e s : w i t h o u t t h a t M a s t e r g r a n d , n e i t h e r o n n e a r n o r f a r s h o r e I s t a",
+        "n d ; O L o r d , w h a t s h a l l I d o , a l o n e ?"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 151 expresses the terrifying desolation of the sudden spiritual void (Qabd). In Sufi pathwork, the physical or spiritual presence of the Kamil Murshid (Perfect Master) is the anchor of the disciple's universe. When the Beloved's caravan departs ('उट्ठ गए गवांढों यार'), the heart feels completely abandoned. The soul is caught in the existential no-man's-land: 'रहे उरार ना पार'—it has already renounced the worldly shore ('उरार'), yet has not achieved permanent union on the transcendent shore ('पार'). In this searing limbo, the fire of separation ('बिरहों नार') burns away the remaining dross of selfhood.",
-  "title": "उट्ठ गए गवांढों यार"
+  "sufi_commentary": "Kafi 151 expresses the terrifying desolation of the sudden spiritual void (Qabd). In Sufi pathwork, the physical or spiritual presence of the Kamil Murshid (Perfect Master) is the anchor of the disciple's universe. When the Beloved's caravan departs ('उट्ठ गए गवांढों यार'), the heart feels completely abandoned. The soul is caught in the existential no-man's-land: 'रहे उरार ना पार'—it has already renounced the worldly shore ('उरार'), yet has not achieved permanent union on the transcendent shore ('पार'). In this searing limbo, the fire of separation ('बिरहों नार') burns away the remaining dross of selfhood."
 }

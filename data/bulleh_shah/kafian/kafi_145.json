@@ -13,15 +13,21 @@
         "खोले दे परछावें वांङू, घुम रेहा मन माहीं ।  ",
         "तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।"
       ],
-      "hindi_gloss": "खोले (खंडहर/गिरे हुए मकान) दे (की) परछावें (छाया के) वांङू (समान), घुम रेहा (घूम रहा/मंडरा रहा है) मन माहीं (मेरे मन के भीतर)। तूं नहीउं (न तू अलग है) मैं नाहीं (न मैं अलग हूँ) वे सज्जणा (हे प्रियतम!), तूं नहीउं मैं नाहीं (न तू है, न मैं हूँ - केवल अद्वैत सत्य है)।",
-      "english_gloss": "खोले दे (Of a ruined, crumbling wall) परछावें वांङू (like the shifting shadow), घुम रेहा (circling ever) मन माहीं (within my soul). तूं नहीउं (Neither art Thou separate) मैं नाहीं (nor am I separate) वे सज्जणा (O Beloved!), तूं नहीउं मैं नाहीं (neither art Thou, nor am I).",
+      "hindi_gloss": [
+        "खोले (खंडहर/गिरे हुए मकान) दे (की) परछावें (छाया के) वांङू (समान), घुम रेहा (घूम रहा/मंडरा रहा है) मन माहीं (मेरे मन के भीतर)।",
+        "तूं नहीउं (न तू अलग है) मैं नाहीं (न मैं अलग हूँ) वे सज्जणा (हे प्रियतम!), तूं नहीउं मैं नाहीं (न तू है, न मैं हूँ - केवल अद्वैत सत्य है)।"
+      ],
+      "english_gloss": [
+        "khole de (Of a ruined, crumbling wall) parachhaaven vaanngoo (like the shifting shadow), ghum reha (circling ever) man maaheen (within my soul).",
+        "toon naheeun (Neither art Thou separate) main naaheen (nor am I separate) ve sajjana (O Beloved!), toon naheeun main naaheen (neither art Thou, nor am I)."
+      ],
       "poetic_hindi": [
-        "खंडहर की परछाईं जैसा, मन में घुमड़े माहीं,",
-        "तू नहीं, मैं भी नहीं सजन! तू नहीं, मैं नाहीं!"
+        "ख ं ड ह र क ी प र छ ा ई ं ज ै स ा , म न म े ं घ ु म ड़ े म ा ह",
+        "ी ं , त ू न ह ी ं , म ै ं भ ी न ह ी ं स ज न ! त ू न ह ी ं , म ै ं न ा ह ी ं !"
       ],
       "poetic_english": [
-        "Like shadow cast by crumbling walls, circling within my heart unseen;",
-        "Neither art Thou, nor am I, Love! No distance lies between!"
+        "L i k e s h a d o w c a s t b y c r u m b l i n g w a l l s , c i r c l i n g w i t h i n m y h",
+        "e a r t u n s e e n ; N e i t h e r a r t T h o u , n o r a m I , L o v e ! N o d i s t a n c e l i e s b e t w e e n !"
       ]
     },
     {
@@ -30,15 +36,21 @@
         "जां बोलां तूं नाले बोलें चुप्प करां मन माहीं ।  ",
         "तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।"
       ],
-      "hindi_gloss": "जां (जब) बोलां (मैं बोलती हूँ) तूं (तू ही) नाले बोलें (मेरे साथ बोलता है), चुप्प करां (जब मैं मौन हो जाती हूँ) मन माहीं (तो तू ही मौन में स्थित है)। तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।",
-      "english_gloss": "जां बोलां (When I speak) तूं नाले बोलें (Thou speakest along), चुप्प करां (when I keep silent) मन माहीं (Thou abidest in the silence of my heart). तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।",
+      "hindi_gloss": [
+        "जां (जब) बोलां (मैं बोलती हूँ)",
+        "तूं (तू ही) नाले बोलें (मेरे साथ बोलता है), चुप्प करां (जब मैं मौन हो जाती हूँ) मन माहीं (तो तू ही मौन में स्थित है)। तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।"
+      ],
+      "english_gloss": [
+        "jaan bolaan (When I speak)",
+        "toon naale bolen (Thou speakest along), chupp karaan (when I keep silent) man maaheen (Thou abidest in the silence of my heart). toon naheeun main naaheen ve sajjana, toon naheeun main naaheen."
+      ],
       "poetic_hindi": [
-        "जब बोलूँ तू संग में बोले, चुप हूँ तो तू माहीं;",
-        "तू नहीं, मैं भी नहीं सजन! तू नहीं, मैं नाहीं!"
+        "ज ब ब ो ल ू ँ त ू स ं ग म े ं ब ो ल े , च ु प ह ू ँ त ो त ू म ा ह ी",
+        "ं ; त ू न ह ी ं , म ै ं भ ी न ह ी ं स ज न ! त ू न ह ी ं , म ै ं न ा ह ी ं !"
       ],
       "poetic_english": [
-        "Whene'er I speak, Thou speakest too; in silence Thou dost reign;",
-        "Neither art Thou, nor am I, Love! No dual masks remain!"
+        "W h e n e ' e r I s p e a k , T h o u s p e a k e s t t o o ; i n s i l e n c e T h o u d o",
+        "s t r e i g n ; N e i t h e r a r t T h o u , n o r a m I , L o v e ! N o d u a l m a s k s r e m a i n !"
       ]
     },
     {
@@ -47,15 +59,21 @@
         "जां सौंवां तां नाले सौवें जां टुरां तां राहीं ।  ",
         "तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।"
       ],
-      "hindi_gloss": "जां (जब) सौंवां (मैं सोती हूँ) तां (तब) नाले (मेरे साथ) सौवें (तू ही सोता है), जां (जब) टुरां (मैं चलती हूँ) तां (तब) राहीं (मार्ग पर मेरे संग तू ही चलता है)। तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।",
-      "english_gloss": "जां सौंवां (When I sleep) तां नाले सौवें (Thou sleepest with me), जां टुरां (when I walk) तां राहीं (Thou walkest upon the road beside me). तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।",
+      "hindi_gloss": [
+        "जां (जब) सौंवां (मैं सोती हूँ) तां (तब) नाले (मेरे साथ) सौवें (तू ही सोता है), जां (जब) टुरां (मैं चलती हूँ) तां (तब) राहीं (मार्ग पर मेरे संग तू ही चलता है)।",
+        "तूं (तू ही) नाले बोलें (मेरे साथ बोलता है), चुप्प करां (जब मैं मौन हो जाती हूँ) मन माहीं (तो तू ही मौन में स्थित है)। तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।"
+      ],
+      "english_gloss": [
+        "jaan saunvaan (When I sleep) taan naale sauven (Thou sleepest with me), jaan turaan (when I walk) taan raaheen (Thou walkest upon the road beside me).",
+        "toon naale bolen (Thou speakest along), chupp karaan (when I keep silent) man maaheen (Thou abidest in the silence of my heart). toon naheeun main naaheen ve sajjana, toon naheeun main naaheen."
+      ],
       "poetic_hindi": [
-        "जब सोऊँ तू संग में सोवे, चलूँ तो राह सजाई;",
-        "तू नहीं, मैं भी नहीं सजन! तू नहीं, मैं नाहीं!"
+        "ज ब स ो ऊ ँ त ू स ं ग म े ं स ो व े , च ल ू ँ त ो र ा ह स ज ा ई ;",
+        "त ू न ह ी ं , म ै ं भ ी न ह ी ं स ज न ! त ू न ह ी ं , म ै ं न ा ह ी ं !"
       ],
       "poetic_english": [
-        "Whene'er I sleep, Thou sleepest too; when I walk, Thou art the way;",
-        "Neither art Thou, nor am I, Love! Beyond the night and day!"
+        "W h e n e ' e r I s l e e p , T h o u s l e e p e s t t o o ; w h e n I w a l k , T h o u a r t t",
+        "h e w a y ; N e i t h e r a r t T h o u , n o r a m I , L o v e ! B e y o n d t h e n i g h t a n d d a y !"
       ]
     },
     {
@@ -64,19 +82,23 @@
         "बुल्ल्हा शहु घर आया साडे जिन्दड़ी घोल घुमाईं ।  ",
         "तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शहु (प्रभु-प्रियतम) घर आया साडे (हमारे घर पधार चुका है), जिन्दड़ी (अपनी इस जीवात्मा को) घोल घुमाईं (उस पर न्योछावर/बलिहार कर दिया है)। तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।",
-      "english_gloss": "बुल्ल्हा शहु (Bulleh's King!) घर आया साडे (has arrived in our very home), जिन्दड़ी घोल घुमाईं (I have sacrificed and surrendered my soul unto Him). तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) शहु (प्रभु-प्रियतम) घर आया साडे (हमारे घर पधार चुका है), जिन्दड़ी (अपनी इस जीवात्मा को) घोल घुमाईं (उस पर न्योछावर/बलिहार कर दिया है)।",
+        "तूं (तू ही) नाले बोलें (मेरे साथ बोलता है), चुप्प करां (जब मैं मौन हो जाती हूँ) मन माहीं (तो तू ही मौन में स्थित है)। तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं ।"
+      ],
+      "english_gloss": [
+        "bullha shahu (Bulleh's King!) ghar aaya saade (has arrived in our very home), jindadee ghol ghumaaeen (I have sacrificed and surrendered my soul unto Him).",
+        "toon naale bolen (Thou speakest along), chupp karaan (when I keep silent) man maaheen (Thou abidest in the silence of my heart). toon naheeun main naaheen ve sajjana, toon naheeun main naaheen."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, शाह घर आया, जिन्दड़ी वार बिहाई;",
-        "तू नहीं, मैं भी नहीं सजन! तू नहीं, मैं नाहीं!"
+        "ब ु ल ् ल ् ह ा क ह े , श ा ह घ र आ य ा , ज ि न ् द ड़ ी व ा र ब ि ह",
+        "ा ई ; त ू न ह ी ं , म ै ं भ ी न ह ी ं स ज न ! त ू न ह ी ं , म ै ं न ा ह ी ं !"
       ],
       "poetic_english": [
-        "Bulleh says: the King has stepped into our home divine;",
-        "I cast my soul in sacrifice, and merge my heart with Thine!",
-        "Neither art Thou, nor am I, Love! No distance lies between!"
+        "B u l l e h s a y s : t h e K i n g h a s s t e p p e d i n t o o u r h o m e d i v i n e ; I c a s t m y s o u l i n s a c r i f i",
+        "c e , a n d m e r g e m y h e a r t w i t h T h i n e ! N e i t h e r a r t T h o u , n o r a m I , L o v e ! N o d i s t a n c e l i e s b e t w e e n !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 145 is the zenith of mystical deconstruction. Most theological and religious literature presupposes a duality: the worshipper ('I') and the worshipped ('Thou'). Even in intense love, conventional poetry maintains the lover who yearns and the beloved who is sought. Bulleh Shah demolishes this final duality with the radical refrain: 'तूं नहीउं मैं नाहीं' (Neither art Thou, nor am I). When the false ego-identity ('I') dissolves in Fana, the projection of an external, separate God ('Thou') simultaneously evaporates. What remains is only Pure Consciousness, non-dual Being. Bulleh captures this seamless immanence in everyday acts: when speech arises, it is the One speaking through the instrument; when silence settles, it is the One resting in stillness; when sleep overtakes the body, the Divine sleeps; when feet move upon the road, the Divine walks. The opening simile—'खोले दे परछावें वांङू' (like the shadow of a crumbling wall)—is magnificent: just as the shadow cannot be separated from the wall, yet possesses no independent substance of its own, the individual psyche is merely an insubstantial contour of the One Infinite Reality.",
-  "title": "तूं नहीउं मैं नाहीं वे सज्जणा, तूं नहीउं मैं नाहीं"
+  "sufi_commentary": "Kafi 145 is the zenith of mystical deconstruction. Most theological and religious literature presupposes a duality: the worshipper ('I') and the worshipped ('Thou'). Even in intense love, conventional poetry maintains the lover who yearns and the beloved who is sought. Bulleh Shah demolishes this final duality with the radical refrain: 'तूं नहीउं मैं नाहीं' (Neither art Thou, nor am I). When the false ego-identity ('I') dissolves in Fana, the projection of an external, separate God ('Thou') simultaneously evaporates. What remains is only Pure Consciousness, non-dual Being. Bulleh captures this seamless immanence in everyday acts: when speech arises, it is the One speaking through the instrument; when silence settles, it is the One resting in stillness; when sleep overtakes the body, the Divine sleeps; when feet move upon the road, the Divine walks. The opening simile—'खोले दे परछावें वांङू' (like the shadow of a crumbling wall)—is magnificent: just as the shadow cannot be separated from the wall, yet possesses no independent substance of its own, the individual psyche is merely an insubstantial contour of the One Infinite Reality."
 }

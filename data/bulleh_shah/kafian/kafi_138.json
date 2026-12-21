@@ -13,15 +13,21 @@
         "से वणजारे आए नी माए, से वणजारे आए ।  ",
         "लालां दा उह वनज करेंदे, होका आख सुणाए ।"
       ],
-      "hindi_gloss": "से (वे दिव्य) वणजारे (व्यापारी/सौदागर) आए (आए हैं) नी माए (हे मेरी माँ!), से (वे) वणजारे (सौदागर) आए (आए हैं)। लालां (रत्नों/माणिक्यों/रूबी) दा (का) उह (वे) वनज (व्यापार) करेंदे (करते हैं), होका (पुकार/घोषणा) आख (कहकर) सुणाए (सुना रहे हैं)।",
-      "english_gloss": "से (Those) वणजारे (jewel-merchants) आए (have arrived) नी माए (O mother!), से वणजारे आए (those jewel-traders have arrived). लालां दा (In priceless rubies) उह (they) वनज करेंदे (trade), होका आख (shouting their street-cry) सुणाए (they make heard).",
+      "hindi_gloss": [
+        "से (वे दिव्य) वणजारे (व्यापारी/सौदागर) आए (आ पहुँचे) नी माए (हे मेरी माँ!), से (वे) वणजारे (सौदागर) आए (आ पहुँचे)।",
+        "लालां (रत्नों/माणिक्यों/रूबी) दा (का) उह (वे) वनज (व्यापार) करेंदे (करते हैं), होका (पुकार/घोषणा) आख (कहकर) सुणाए (सुना रहे हैं)।"
+      ],
+      "english_gloss": [
+        "se (Those) vanajaare (jewel-merchants) aae (have arrived) nee maae (O mother!), se vanajaare aae (those jewel-traders have arrived).",
+        "laalaan da (In priceless rubies) uh (they) vanaj karende (trade), hoka aakh (shouting their street-cry) sunaae (they make heard)."
+      ],
       "poetic_hindi": [
-        "वे सौदागर आए री माई, वे सौदागर आए,",
-        "रत्नों का व्यापार करें हैं, हाक लगा सुनाए!"
+        "व े स ौ द ा ग र आ ए र ी म ा ई , व े स ौ द ा ग र आ ए , र त",
+        "् न ो ं क ा व ् य ा प ा र क र े ं ह ै ं , ह ा क ल ग ा स ु न ा ए !"
       ],
       "poetic_english": [
-        "Those jewel-merchants have arrived, O mother, their caravans draw near;",
-        "Trading in radiant rubies of love, their clarion call sounds clear!"
+        "T h o s e j e w e l - m e r c h a n t s h a v e a r r i v e d , O m o t h e r , t h e i r c a r a v a n s d r a",
+        "w n e a r ; T r a d i n g i n r a d i a n t r u b i e s o f l o v e , t h e i r c l a r i o n c a l l s o u n d s c l e a r !"
       ]
     },
     {
@@ -33,20 +39,33 @@
         "लोक जानन इह लालां वाले, लईआं मैं भरमाए ।  ",
         "से वणजारे आए नी माए, से वणजारे आए ।"
       ],
-      "hindi_gloss": "लाल (रत्न) ने (हैं) गहने (आभूषण) सोने (स्वर्ण के) साथी (साथी), माए (माँ) नाल (साथ) लै जावां (ले जाऊं), सुण्या (सुना) होका (पुकार) मैं (मेरे) दिल (हृदय में) गुज़री (विचार आया), मैं भी (मैं भी) लाल (रत्न) ल्यावां (खरीद लाऊँ), इक ना इक (एक-न-एक) कन्नां विच (कानों में) पा के (पहनकर) लोकां नूं (लोगों को) दिखलावां (दिखाऊँ), लोक (लोग) जानन (जानें कि) इह (यह) लालां वाले (रत्नों वाली रानी है), लईआं (मैं) मैं भरमाए (सबको भ्रमित करूँ/प्रभावित करूँ)।",
-      "english_gloss": "लाल (Rubies) ने गहने (are ornaments) सोने साथी (companions of gold), माए (mother) नाल (with me) लै जावां (let me take), सुण्या होका (hearing the call) मैं दिल गुज़री (the thought passed my heart), मैं भी (I too) लाल ल्यावां (may bring a ruby), इक ना इक (one at least) कन्नां विच पा के (wearing in my ears) लोकां नूं दिखलावां (show off to people), लोक जानन (people will deem) इह लालां वाले (she possesses rubies), लईआं मैं भरमाए (I will bewitch and impress them all).",
+      "hindi_gloss": [
+        "लाल (रत्न) ने (हैं) गहने (आभूषण) सोने (स्वर्ण के) साथी (सहचर/मित्र), माए (माँ) नाल (साथ) लै जावां (ले जाऊं)",
+        "सुण्या (सुना) होका (पुकार) मैं (मेरे) दिल (हृदय में) गुज़री (विचार आया), मैं भी (मैं भी) लाल (रत्न) ल्यावां (खरीद लाऊँ)",
+        "इक ना इक (एक-न-एक) कन्नां विच (कानों में) पा के (पहनकर) लोकां नूं (लोगों को) दिखलावां (दिखाऊँ)",
+        "लोक (लोग) जानन (जानें कि) इह (यह) लालां वाले (रत्नों वाली रानी है), लईआं (मैं) मैं भरमाए (सबको भ्रमित करूँ/प्रभावित करूँ)",
+        "से), मैथों (मुझसे) चुक्या ना जाए (उठाया नहीं गया)।"
+      ],
+      "english_gloss": [
+        "laal (ruby/beloved) ne (by (agent marker)) gahne (ornaments/jewels) sone (gold, golden) saathee (companions, friends), maae (mother) naal (with) lai (bringing) jaavaan (I go, may I go),",
+        "sunya (heard, listened) hoka (proclamation/call) main (I) dil (heart) gujaree (passed through, arose), main (I) bhee (also/even) laal (ruby/beloved) lyaavaan (I shall bring),",
+        "ik (in one) naa (not/nor) ik (in one) kannaan (in ears) vich (within/in) paa (broad mark) ke (and), lokaan (people's) noon (unto) dikhalaavaan (I shall display, show),",
+        "lok (worldly people) jaanan (they know, understand) ih (these) laalaan (rubies, gems) vaale (of), laeeaan (taken, assumed) main (I) bharmaae (deluded).",
+        "se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came) nee (O) maae (mother), se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came)."
+      ],
       "poetic_hindi": [
-        "सोने-गहने संग लाल लूँ, माँ! मैं भी ले आऊँ,",
-        "कानों में चमका कर जग को अपनी शान दिखाऊँ;",
-        "लोग कहें 'यह लालों वाली', सब पर धाक जमाऊँ,",
-        "वे सौदागर आए री माई, वे सौदागर आए!"
+        "स ो न े - ग ह न े स ं ग ल ा ल ल ू ँ , म ा ँ ! म ै",
+        "ं भ ी ल े आ ऊ ँ , क ा न ो ं म े ं च म क ा क र ज ग क ो अ",
+        "प न ी श ा न द ि ख ा ऊ ँ ; ल ो ग क ह े ं ' य ह ल ा ल ो ं",
+        "व ा ल ी ' , स ब प र ध ा क ज म ा ऊ ँ , व े स ौ द ा",
+        "ग र आ ए र ी म ा ई , व े स ौ द ा ग र आ ए !"
       ],
       "poetic_english": [
-        "Gold and gems are treasures fine; mother, let me buy and wear;",
-        "I thought I too would fetch a ruby to grace my braided hair,",
-        "To flash within my earlobes, and let the townsfolk stare:",
-        "'Behold the maiden crowned in gems!'—such vanity I'd share!",
-        "Those jewel-merchants have arrived, O mother, their caravans draw near!"
+        "G o l d a n d g e m s a r e t r e a s u r e s f i n e ; m o t h e r , l e t m e b u y a n d w e a r",
+        "; I t h o u g h t I t o o w o u l d f e t c h a r u b y t o g r a c e m y b r a i d e d h a i r , T o f l a s h w i",
+        "t h i n m y e a r l o b e s , a n d l e t t h e t o w n s f o l k s t a r e : ' B e h o l d t h e m a i d e n c r o",
+        "w n e d i n g e m s ! ' — s u c h v a n i t y I ' d s h a r e ! T h o s e j e w e l - m e r c h a n",
+        "t s h a v e a r r i v e d , O m o t h e r , t h e i r c a r a v a n s d r a w n e a r !"
       ]
     },
     {
@@ -58,21 +77,33 @@
         "वेखे लाल सुहाने सारे, इक तों इक सवाए ।  ",
         "से वणजारे आए नी माए, से वणजारे आए ।"
       ],
-      "hindi_gloss": "ओड़क (अंततः) जा (जाकर) खलोती (खड़ी हो गई) उहनां ते (उनके सामने), मैं (मैं) मनों (मन से) सधराईआं (अत्यंत लालायित/इच्छुक थी), भाई वे (हे भाई!) लालां वालिओ (रत्न-व्यापारियों!) मैंं वी (मैं भी) लाल (रत्न) लेवन नूं (लेने के लिए) आईआं (आई हूँ), उहनां (उन्होंने) भरे (भरे हुए) सन्दूक (पेटारे) विखाले (दिखाए), मैनूं (मुझमें) रीझां (तीव्र चाह/उमंग) आईआं (जाग उठीं), वेखे (देखे) लाल (रत्न) सुहाने (सुंदर) सारे (सभी), इक तों इक (एक से बढ़कर एक) सवाए (सवाया/श्रेष्ठतर)।",
-      "english_gloss": "ओड़क (At last) जा खलोती (I went and stood) उहनां ते (before them), मैं मनों सधराईआं (my heart filled with longing), भाई वे लालां वालिओ (O brother ruby-merchants!) मैं वी (I too) लाल लेवन नूं (to purchase rubies) आईआं (have come), उहनां (they) भरे सन्दूक (caskets overflowing) विखाले (opened and displayed), मैनूं रीझां आईआं (waves of desire overwhelmed me), वेखे लाल (I beheld the jewels) सुहाने सारे (all exquisitely wondrous), इक तों इक सवाए (each more dazzling than the last).",
+      "hindi_gloss": [
+        "ओड़क (अंततः) जा (जाकर) खलोती (खड़ी हो गई) उहनां ते (उनके सामने), मैं (स्वयं/वक्ता) मनों (मन से) सधराईआं (अत्यंत लालायित/इच्छुक थी)",
+        "भाई वे (हे भाई!) लालां वालिओ (रत्न-व्यापारियों!) मैंं वी (मैं भी) लाल (रत्न) लेवन नूं (लेने के लिए) आईआं (आई हूँ)",
+        "उहनां (उन्होंने) भरे (भरे हुए) सन्दूक (पेटारे) विखाले (दिखाए), मैनूं (मुझमें) रीझां (तीव्र चाह/उमंग) आईआं (जाग उठीं)",
+        "वेखे (देखे) लाल (रत्न) सुहाने (सुंदर) सारे (सभी), इक तों इक (एक",
+        "से बढ़कर एक) सवाए (सवाया/श्रेष्ठतर)।"
+      ],
+      "english_gloss": [
+        "odak (ultimately/in the end) ja (going) khalotee (stands waiting) uhanaan (them) te (Te (Repentance)), main (I) manon (mentally, in mind) sadharaaeeaan (longing, eagerness),",
+        "bhaaee (brother) ve (O Beloved) laalaan (rubies, gems) vaalio (gem merchants) mainn (I, me) vee (even) laal (ruby/beloved) levan (taking, buying) noon (unto) aaiyaan (have come),",
+        "uhanaan (them) bhare (shall fill, bear) sandook (chest, trunk) vikhaale (reveals), mainoon (unto me) reejhaan (longings, yearnings) aaiyaan (have come),",
+        "vekhe (sees) laal (ruby/beloved) suhaane (beautiful, lovely) saare (all through), ik (in one) ton (upon) ik (in one) savaae (more, surpassing).",
+        "se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came) nee (O) maae (mother), se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came)."
+      ],
       "poetic_hindi": [
-        "दौड़ खड़ी जा हाट में उनके, मन में आस सँजोई,",
-        "'हे भाई! मैं लाल खरीदने आई हूँ' मुख बोली;",
-        "खोले पेटारे उन्होंने तो, मैं सुध-बुध खोई,",
-        "एक से बढ़कर एक नगीने, सुंदर रूप समाए!",
-        "वे सौदागर आए री माई, वे सौदागर आए!"
+        "द ौ ड़ ख ड़ ी ज ा ह ा ट म े ं उ न क े , म न म े ं आ स स ँ ज ो ई",
+        ", ' ह े भ ा ई ! म ै ं ल ा ल ख र ी द न े आ ई ह ू ँ ' म ु ख ब ो ल ी ; ख",
+        "ो ल े प े ट ा र े उ न ् ह ो ं न े त ो , म ै ं स ु ध - ब ु ध ख ो ई",
+        ", ए क स े ब ढ़ क र ए क न ग ी न े , स ु ं द र र ू प स म ा ए !",
+        "व े स ौ द ा ग र आ ए र ी म ा ई , व े स ौ द ा ग र आ ए !"
       ],
       "poetic_english": [
-        "At last I stood before their stalls, with yearning heart so bold:",
-        "'O brother traders, I have come to buy your gems untold!'",
-        "They flung their heavy caskets wide, a marvel to behold,",
-        "Each ruby grander than the next, outshining sun and gold!",
-        "Those jewel-merchants have arrived, O mother, their caravans draw near!"
+        "A t l a s t I s t o o d b e f o r e t h e i r s t a l l s , w i t h y e a r n i n g h e a r t s o b o l",
+        "d : ' O b r o t h e r t r a d e r s , I h a v e c o m e t o b u y y o u r g e m s u n t o l d ! ' T h e y f l u n g",
+        "t h e i r h e a v y c a s k e t s w i d e , a m a r v e l t o b e h o l d , E a c h r u b y g r a n d e r t",
+        "h a n t h e n e x t , o u t s h i n i n g s u n a n d g o l d ! T h o s e j e w e l - m e r c h a",
+        "n t s h a v e a r r i v e d , O m o t h e r , t h e i r c a r a v a n s d r a w n e a r !"
       ]
     },
     {
@@ -84,21 +115,33 @@
         "लाज़म हो के मुड़ घर आई, पुच्छन गवांढी आए ।  ",
         "से वणजारे आए नी माए, से वणजारे आए ।"
       ],
-      "hindi_gloss": "भाई वे (हे भाई!) लालां वाल्या (रत्न वाले) वीरा (वीर/भाई!) इन्हां दा (इनका) मुल्ल (मूल्य/कीमत) दसाईं (बताओ), जे (यदि) तूं (तू) आई हैं (आई है) लाल (रत्न) खरीदन (खरीदने), धड़ तों (धड़ से) सीस (सिर) लहाईं (उतार कर भेंट कर), डम्ह (चुभन/डंक) कदी (कभी) सूई दा (एक सुई की भी) ना सहआ (नहीं सही), सिर (अपना मस्तक) किथों (कहाँ से/कैसे) दिता जाई (दिया जा सके?), लाज़म/लाचार (लज्जित/विवश) हो के (होकर) मुड़ (लौटकर) घर (घर) आई (आ गई), पुच्छन (पूछने) गवांढी (पड़ोसी) आए (आए)।",
-      "english_gloss": "भाई वे लालां वाल्या वीरा (O brother jewel-merchant!) इन्हां दा मुल्ल (their price) दसाईं (kindly tell), जे तूं आई हैं (if thou hast come) लाल खरीदन (to buy rubies), धड़ तों (from thy torso) सीस लहाईं (sever thy head and offer it), डम्ह (prick) कदी (ever) सूई दा (of a needle) ना सहआ (I never endured), सिर किथों दिता जाई (how could I give my head?), लाज़म/शर्मिंदा (humiliated and empty-handed) हो के (becoming) मुड़ घर आई (I returned home), पुच्छन (to inquire) गवांढी आए (the neighbors came).",
+      "hindi_gloss": [
+        "भाई वे (हे भाई!) लालां वाल्या (रत्न वाले) वीरा (वीर/भाई!) इन्हां दा (इनका) मुल्ल (मूल्य/कीमत) दसाईं (बताओ)",
+        "जे (यदि) तूं (तू) आई हैं (आई है) लाल (रत्न) खरीदन (खरीदने), धड़ तों (धड़ से) सीस (सिर) लहाईं (उतार कर भेंट कर)",
+        "डम्ह (चुभन/डंक) कदी (कभी) सूई दा (एक सुई की भी) ना सहआ (नहीं सही), सिर (अपना मस्तक) किथों (कहाँ से/कैसे) दिता जाई (दिया जा सके?), लाज़म/लाचार (लज्जित/विवश)",
+        "हो के (होकर) मुड़ (लौटकर) घर (निवास/हृदय-गृह) आई (आ गई), पुच्छन (पूछने) गवांढी (पड़ोसी)",
+        "आए (आ पहुँचे)।"
+      ],
+      "english_gloss": [
+        "bhaaee ve laalaan vaalya veera (O brother jewel-merchant!) inhaan da mull (their price) dasaaeen (kindly tell)",
+        "je toon aaee hain (if thou hast come) laal khareedan (to buy rubies), dhad ton (from thy torso) sees lahaaeen (sever thy head and offer it)",
+        "damh (prick) kadee (ever) sooee da (of a needle) na saha (I never endured), sir kithon dita jaaee (how could I give my head?), laajam/sharminda (humiliated and empty-handed)",
+        "ho ke (becoming) mud ghar aaee (I returned home), puchchhan (to inquire) gavaandhee",
+        "aae (the neighbors came)."
+      ],
       "poetic_hindi": [
-        "'भाई! इन रत्नों की कीमत क्या है, मुझे बताओ?';",
-        "'खरीदना है तो धड़ से अपना शीश उतार चढ़ाओ!';",
-        "सुई की चुभन न सही कभी, अब शीश कहाँ से लाओ?",
-        "लाचार हो घर लौटी मैं, पूछन पड़ोसी आए!",
-        "वे सौदागर आए री माई, वे सौदागर आए!"
+        "' भ ा ई ! इ न र त ् न ो ं क ी क ी म त क ् य ा ह ै , म ु झ े ब त ा ओ ? '",
+        "; ' ख र ी द न ा ह ै त ो ध ड़ स े अ प न ा श ी श उ त ा र च ढ़ ा ओ !",
+        "' ; स ु ई क ी च ु भ न न स ह ी क भ ी , अ ब श ी श क ह ा ँ स े ल ा ओ",
+        "? ल ा च ा र ह ो घ र ल ौ ट ी म ै ं , प ू छ न प ड़ ो स ी आ ए !",
+        "व े स ौ द ा ग र आ ए र ी म ा ई , व े स ौ द ा ग र आ ए !"
       ],
       "poetic_english": [
-        "'Tell me the price, O brother trader, what is the ransom due?'",
-        "'If thou hast come to buy our rubies, sever thy head in two!'",
-        "I who could never bear a needle's prick, what could I dare to do?",
-        "Shamed and bewildered I crept back home, while neighbors mocked anew!",
-        "Those jewel-merchants have arrived, O mother, their caravans draw near!"
+        "' T e l l m e t h e p r i c e , O b r o t h e r t r a d e r , w h a t i s t h e r a n s o m d u e ? ' ' I f t h o u h a s t",
+        "c o m e t o b u y o u r r u b i e s , s e v e r t h y h e a d i n t w o ! ' I w h o c o u l d n e v e r b e a",
+        "r a n e e d l e ' s p r i c k , w h a t c o u l d I d a r e t o d o ? S h a m e d a n d b e w i l d e r e d I c r",
+        "e p t b a c k h o m e , w h i l e n e i g h b o r s m o c k e d a n e w ! T h o s e j e w e l - m e r c h",
+        "a n t s h a v e a r r i v e d , O m o t h e r , t h e i r c a r a v a n s d r a w n e a r !"
       ]
     },
     {
@@ -110,21 +153,33 @@
         "भारा लाल अनमुल्ला ओथों, मैथों चुक्या ना जाए ।  ",
         "से वणजारे आए नी माए, से वणजारे आए ।"
       ],
-      "hindi_gloss": "तूं (तू) जो (जो) गई सैं (गई थी) लाल ख़रीदन (रत्न खरीदने), उच्ची अड्डी चाई नी (एड़ियां उठा-उठा कर इतराती हुई!), केहड़ा (कौन सा) मुहरा (मोहर/रत्न) ओथों (वहाँ से) रन्ने (अरी औरत/सखी!), तूं (तू) लै के (लेकर) घर (घर) आई नी (आई है?), लाल (रत्न) सी (थे) भारे (अति भारी/गंभीर), मैं सां (मैं थी) हलकी (हल्की/छिछली), खाली (खाली) कन्नी (दुपट्टे का कोना) साई नी (लेकर लौटी), भारा (भारी) लाल (रत्न) अनमुल्ला (अमूल्य) ओथों (वहाँ से), मैथों (मुझसे) चुक्या ना जाए (उठाया नहीं गया)।",
-      "english_gloss": "तूं जो गई सैं (Thou who went) लाल ख़रीदन (to buy rubies), उच्ची अड्डी चाई नी (strutting with lifted heels on tiptoe!), केहड़ा मुहरा (which jewel/coin) ओथों (from there) रन्ने (O woman!) तूं लै के (hast thou brought) घर आई नी (home?), लाल सी भारे (The rubies were heavy/profound) मैं सां हलकी (I was frivolous and shallow), खाली कन्नी (with an empty veil's hem) साई नी (I returned), भारा लाल (the weighty ruby) अनमुल्ला (priceless) ओथों (from there), मैथों चुक्या ना जाए (could never be lifted by me).",
+      "hindi_gloss": [
+        "तूं (तू) जो (संबंधवाचक सर्वनाम) गई सैं (गई थी) लाल ख़रीदन (रत्न खरीदने), उच्ची अड्डी चाई नी (एड़ियां उठा-उठा कर इतराती हुई!), केहड़ा (कौन सा)",
+        "मुहरा (मोहर/रत्न) ओथों (वहाँ से) रन्ने (अरी औरत/सखी!), तूं (तू) लै के (लेकर) घर (निवास/हृदय-गृह) आई नी (आई है?)",
+        "लाल (रत्न) सी (थे) भारे (अति भारी/गंभीर), मैं सां (मैं थी) हलकी (हल्की/छिछली), खाली (रिक्त/शून्य) कन्नी (दुपट्टे का कोना) साई नी (लेकर लौटी)",
+        "भारा (भारी) लाल (रत्न) अनमुल्ला (अमूल्य) ओथों (वहाँ",
+        "से), मैथों (मुझसे) चुक्या ना जाए (उठाया नहीं गया)।"
+      ],
+      "english_gloss": [
+        "toon (thou) jo (that) gayi (became) sain (hundreds) laal (ruby/beloved) khareedan (to buy, purchasing), uchchee (high, raised) addee (raised heels in pride) chaaee (lifted on shoulders) nee (O),",
+        "kehadaa (which one) muharaa (Gold coin, precious talisman or gem) othon (from thence) ranne (woman, wife), toon (thou) lai (bringing) ke (and) ghar (home/refuge) aaee (has come) nee (O),",
+        "laal (ruby/beloved) see (were) bhaare (heavier) main (I) saan (was) halakee (light, slight), khaalee (empty) kannee (scarf corner) saaee (pledge/token) nee (O),",
+        "bhaaraa (is) laal (ruby/beloved) anamulla (priceless, invaluable) othon (from thence), maithon (from me) chukya (missed, let slip) naa (not/nor) jaae (sons/born of).",
+        "se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came) nee (O) maae (mother), se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came)."
+      ],
       "poetic_hindi": [
-        "'एड़ियां उठा कर इतराती तू रत्न खरीदने धाई,",
-        "कौन सा हीरा लेकर घर में आई है, ओ माई?';",
-        "'रत्न थे भारी, मैं थी हलकी, खाली पल्ला लाई,",
-        "भारी अमोलक लाल था वो, जो मुझसे उठाया न जाए!'",
-        "वे सौदागर आए री माई, वे सौदागर आए!"
+        "' ए ड़ ि य ा ं उ ठ ा क र इ त र ा त ी त ू र त ् न ख र ी द न े ध ा ई ,",
+        "क ौ न स ा ह ी र ा ल े क र घ र म े ं आ ई ह ै , ओ म ा ई ? ' ; ' र त",
+        "् न थ े भ ा र ी , म ै ं थ ी ह ल क ी , ख ा ल ी प ल ् ल ा ल ा ई , भ",
+        "ा र ी अ म ो ल क ल ा ल थ ा व ो , ज ो म ु झ स े उ ठ ा य ा न ज ा ए ! '",
+        "व े स ौ द ा ग र आ ए र ी म ा ई , व े स ौ द ा ग र आ ए !"
       ],
       "poetic_english": [
-        "'You strutted forth on high-arched heels to buy the gem of pride;",
-        "Which jewel of splendor have you brought back to your hearth inside?'",
-        "'The rubies were weighty, I was frail, my empty veil I tied;",
-        "That priceless gem was far too vast for my weak hands to guide!'",
-        "Those jewel-merchants have arrived, O mother, their caravans draw near!"
+        "' Y o u s t r u t t e d f o r t h o n h i g h - a r c h e d h e e l s t o b u y t h e g e m o f p r i d e ; W h i",
+        "c h j e w e l o f s p l e n d o r h a v e y o u b r o u g h t b a c k t o y o u r h e a r t h i n s i d e ? ' '",
+        "T h e r u b i e s w e r e w e i g h t y , I w a s f r a i l , m y e m p t y v e i l I t i e d ; T h a t p r i c e",
+        "l e s s g e m w a s f a r t o o v a s t f o r m y w e a k h a n d s t o g u i d e ! ' T h o s e j e w e l - m e r c h",
+        "a n t s h a v e a r r i v e d , O m o t h e r , t h e i r c a r a v a n s d r a w n e a r !"
       ]
     },
     {
@@ -136,21 +191,33 @@
         "जिस शाह ने मुल्ल लै के देणा, सो शाह मूंह ना लाए ।  ",
         "से वणजारे आए नी माए, से वणजारे आए ।"
       ],
-      "hindi_gloss": "कच्ची (कच्ची/अपरिपक्व) कच्च (कांच/नकली पत्थर) वेहाजन (खरीदना) जाणां (जानती थी), लाल (सच्चे माणिक्य) वेहाजन (खरीदने) चल्ली (चल पड़ी), पल्ले (पल्ले में) खरच (खर्च/पूंजी) ना (नहीं), साख (साख/प्रतिष्ठा) ना काई (कोई नहीं थी), हत्थों (अपने हाथों) हारन (हारने/लुटने) चल्ली (चल पड़ी), मैं (मैं) मोटी (स्थूल) मुसटंडी (हठीली/अहंकारी) दिस्सां (दिखती हूँ), लाल नूं (रत्न को) चारन (चराने/सस्ता मोल लगाने) चल्ली (चल पड़ी), जिस (जिस) शाह (सर्वेश्वर/सच्चे शाह) ने (ने) मुल्ल (मूल्य) लै के (लेकर) देणा (देना था), सो (वह) शाह (सच्चा स्वामी) मूंह ना लाए (मुँह ही नहीं लगाता)।",
-      "english_gloss": "कच्ची (Immature me) कच्च वेहाजन जाणां (knew only how to barter cheap glass beads), लाल वेहाजन चल्ली (set out to purchase true rubies), पल्ले खरच ना (no capital in my purse) साख ना काई (nor any spiritual credit), हत्थों हारन चल्ली (set out to lose everything by my own hands), मैं मोटी मुसटंडी दिस्सां (coarse, stubborn, and heavy with ego I appear), लाल नूं चारन चल्ली (set out to graze/graze down the jewel), जिस शाह ने (the True King who alone) मुल्ल लै के देणा (accepts the price and bestows), सो शाह (that Master) मूंह ना लाए (does not deign to speak to me).",
+      "hindi_gloss": [
+        "कच्ची (कच्ची/अपरिपक्व) कच्च (कांच/नकली पत्थर) वेहाजन (खरीदना) जाणां (जानती थी), लाल (सच्चे माणिक्य) वेहाजन (खरीदने) चल्ली (चल पड़ी)",
+        "पल्ले (पल्ले में) खरच (खर्च/पूंजी) ना (नहीं), साख (साख/प्रतिष्ठा) ना काई (कोई नहीं थी), हत्थों (अपने हाथों) हारन (हारने/लुटने) चल्ली (चल पड़ी)",
+        "मैं (स्वयं/वक्ता) मोटी (स्थूल) मुसटंडी (हठीली/अहंकारी) दिस्सां (दिखती हूँ), लाल नूं (रत्न को) चारन (चराने/सस्ता मोल लगाने) चल्ली (चल पड़ी)",
+        "जिस (संबंधवाचक) शाह (सर्वेश्वर/सच्चे शाह) ने (कर्ता-चिह्न) मुल्ल (मूल्य) लै के (लेकर) देणा (देना था), सो (वह) शाह (सच्चा स्वामी) मूंह ना लाए (मुँह ही नहीं लगाता)",
+        "से), मैथों (मुझसे) चुक्या ना जाए (उठाया नहीं गया)।"
+      ],
+      "english_gloss": [
+        "kachchee (unbaked/fragile) kachch (glass, fake gem) vehaajan (buying, purchasing) jaanaan (I know), laal (ruby/beloved) vehaajan (buying, purchasing) challee (set forth, walked),",
+        "palle (in one's lap/possession) kharach (expense, funds) naa (not/nor) saakh (prestige, reputation) naa (not/nor) kaaee (any), hatthon (from hands) haaran (to lose) challee (set forth, walked),",
+        "main (I) motee (coarse, stout) musatandee (Coarse, arrogant, stubbornly self-willed) dissaan (I appear, am seen), laal (ruby/beloved) noon (unto) chaaran (grazing, tending cattle) challee (set forth, walked),",
+        "jis (for whom) shaah (Master King) ne (by (agent marker)) mull (for a price) lai (bringing) ke (and) dena (giving, to give), so (that) shaah (Master King) moonh (in mouth) naa (not/nor) laae (applied/kindled).",
+        "se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came) nee (O) maae (mother), se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came)."
+      ],
       "poetic_hindi": [
-        "काँच की परख थी मुझको केवल, लाल खरीदने धाई,",
-        "पास न पूँजी, साख न कोई, बाज़ी हारन आई;",
-        "मोटी-मुस्टंडी अहंकारन, रतन परखने आई,",
-        "जिस शाह ने मोल लगाना था, वो मुँह भी न लगाए!",
-        "वे सौदागर आए री माई, वे सौदागर आए!"
+        "क ा ँ च क ी प र ख थ ी म ु झ क ो क े व ल , ल ा ल ख र ी द न े",
+        "ध ा ई , प ा स न प ू ँ ज ी , स ा ख न क ो ई , ब ा ज़ ी ह ा र न आ",
+        "ई ; म ो ट ी - म ु स ् ट ं ड ी अ ह ं क ा र न , र त न प र ख न े आ ई",
+        ", ज ि स श ा ह न े म ो ल ल ग ा न ा थ ा , व ो म ु ँ ह भ ी न ल ग ा ए ! व े",
+        "स ौ द ा ग र आ ए र ी म ा ई , व े स ौ द ा ग र आ ए !"
       ],
       "poetic_english": [
-        "I who knew only glass and clay, for gems divine made haste;",
-        "With neither coin nor credit left, my soul went out to waste;",
-        "Crude and conceit-bound was my gaze, on holy rubies placed;",
-        "The Sovereign Merchant of the mart turned from me in distaste!",
-        "Those jewel-merchants have arrived, O mother, their caravans draw near!"
+        "I w h o k n e w o n l y g l a s s a n d c l a y , f o r g e m s d i v i n e m a d e h a s t e ; W i t",
+        "h n e i t h e r c o i n n o r c r e d i t l e f t , m y s o u l w e n t o u t t o w a s t e ; C r u d e a",
+        "n d c o n c e i t - b o u n d w a s m y g a z e , o n h o l y r u b i e s p l a c e d ; T h e S o v e r e i g",
+        "n M e r c h a n t o f t h e m a r t t u r n e d f r o m m e i n d i s t a s t e ! T h o s e j e w e l - m e r c h a n t",
+        "s h a v e a r r i v e d , O m o t h e r , t h e i r c a r a v a n s d r a w n e a r !"
       ]
     },
     {
@@ -164,27 +231,43 @@
         "से वणजारे आए नी माए, से वणजारे आए ।  ",
         "लालां दा उह वनज करेंदे, होका आख सुणाए ।"
       ],
-      "hindi_gloss": "गलियां दे विच (गलियों में) फिरें (भटकती फिरती है) दीवानी (दीवानी/पागल बनकर), नी कुड़ीए (अरी युवती/कन्या!) मुट्यारे (नवयौवना!), लाल चुगेंदी (रत्न चुगते-चुगते/खोजते हुए) नाज़क (सुकुमार) होई (हो गई), इह गल्ल (यह बात) कौन (कौन) नितारे (सुलझाए/निपटाए), जा (जब) मैं (मैंने) मुल्ल (मूल्य) ओन्हां नूं (उनसे) पुच्छ्या (पूछा), मुल्ल (मूल्य) करन (करते हैं) उह (वे) भारे (अति भारी), डम्ह (डंक/चुभन) सूई दा (सुई का) कदे ना (कभी नहीं) खाधा/सहा, उह (वे) आखन (कहते हैं) सिर वारे (सिर कुर्बान कर), जेहड़ियां (जो-जो भी साधिकायें) गईआं (गईं) लाल वेहाजन (रत्न खरीदने), उहनां (उन्होंने) सीस (अपने शीश/अहंकार) लुहाए (उतार कर समर्पित कर दिए)।",
-      "english_gloss": "गलियां दे विच फिरें दीवानी (Wandering mad through alleyways) नी कुड़ीए मुट्यारे (O haughty maiden!), लाल चुगेंदी नाज़क होई (seeking rubies thou became delicate and weary), इह गल्ल कौन नितारे (who can settle this dispute?), जा मैं मुल्ल ओन्हां नूं पुच्छ्या (when I asked them the price), मुल्ल करन उह भारे (they demand a stupendous cost), डम्ह सूई दा कदे ना खाधा (never having endured a needle's prick), उह आखन सिर वारे (they demand one's head in sacrifice), जेहड़ियां गईआं लाल वेहाजन (those true lovers who went to buy the rubies), उहनां सीस लुहाए (they severed their heads and laid them down!).",
+      "hindi_gloss": [
+        "गलियां दे विच (गलियों में) फिरें (भटकती फिरती है) दीवानी (दीवानी/पागल बनकर), नी कुड़ीए (अरी युवती/कन्या!) मुट्यारे (नवयौवना!), लाल चुगेंदी (रत्न चुगते-चुगते/खोजते हुए) नाज़क (सुकुमार) होई (हो गई), इह गल्ल (यह बात) कौन (कौन व्यक्ति) नितारे (सुलझाए/निपटाए), जा (जब) मैं (मैंने) मुल्ल (मूल्य) ओन्हां नूं (उनसे) पुच्छ्या (पूछा), मुल्ल (मूल्य) करन (करते हैं) उह (वे) भारे (अति भारी), डम्ह (डंक/चुभन) सूई दा (सुई का) कदे ना (कभी नहीं) खाधा/सहा, उह (वे) आखन (कहते हैं) सिर वारे (सिर कुर्बान कर), जेहड़ियां (जो-जो भी साधिकायें) गईआं (गईं) लाल वेहाजन (रत्न खरीदने), उहनां (उन्होंने) सीस (अपने शीश/अहंकार) लुहाए (उतार कर समर्पित कर दिए)।",
+        "लाल (प्रिय/रक्त-रंजित) चुगेंदी (बीनते हुए, चुगते हुए) नाज़क (सुकुमार, कोमल) होई (तय हुआ) , इह (ये) गल्ल (बात) कौन (कौन व्यक्ति) नितारे (सुलझाए, निपटाए) ,",
+        "जा (जाकर) मैं (स्वयं/वक्ता) मुल्ल (मूल्य पर) ओन्हां (उन्होंने, उनसे) नूं (को) पुच्छ्या (पूछा) , मुल्ल (मूल्य पर) करन (करती हैं) उह (उसे) भारे (भारी हैं) ,",
+        "डम्ह (चुभन, डंक) सूई (सीने की सुई) दा (द्वारा) कदे (कभी/कदाचित) ना (नहीं) खाधा (खाया/भोग किया) , उह (उसे) आखन (कहते हैं) सिर (मस्तक) वारे (न्योछावर करे) ,",
+        "जेहड़ियां (जो-जो स्त्रियाँ) गईआं (गई) लाल (प्रिय/रक्त-रंजित) वेहाजन (खरीदना, मोल लेना) , उहनां (उनको) सीस (सिर पर) लुहाए (मुंडाए, बलि किए) ।",
+        "से), मैथों (मुझसे) चुक्या ना जाए (उठाया नहीं गया)।",
+        "लालां (रत्नों/माणिक्यों/रूबी) दा (का) उह (वे) वनज (व्यापार) करेंदे (करते हैं), होका (पुकार/घोषणा) आख (कहकर) सुणाए (सुना रहे हैं)।"
+      ],
+      "english_gloss": [
+        "galiyaan (streets, lanes) de (of/unto) vich (within/in) phiren (thou wanderest) deevaanee (enamored/mad), nee (O) kudeee (girl, maiden) mutyaare (young maiden),",
+        "laal (ruby/beloved) chugendee (gathering, picking up) naajak (delicate, tender) hoyi (transpired), ih (these) gall (matter) kaun (who) nitaare (settle, resolve),",
+        "ja (going) main (I) mull (for a price) onhaan (them, those) noon (unto) puchchhya (asked, inquired), mull (for a price) karan (make) uh (him) bhaare (heavier),",
+        "damh (sting, twinge) sooyee (needle) da (of) kade (ever/sometimes) naa (not/nor) khaadhaa (ate/consumed), uh (him) aakhan (they say) sir (head) vaare (sacrifices),",
+        "jehadiyaan (those who) gaiyaan (go) laal (ruby/beloved) vehaajan (buying, purchasing), uhanaan (them) sees (on head) luhaae (shaved, got shaved).",
+        "se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came) nee (O) maae (mother), se (Se (Steadfastness)) vanajaare (of divine merchant/soul) aaye (came).",
+        "laalaan (rubies, gems) da (of) uh (him) vanaj (trade, dealings) karende (do, perform), hoka (proclamation/call) aakh (say/reckon) sunaae (announced, recited)."
+      ],
       "poetic_hindi": [
-        "गलियों में दीवानी भटके, अरी मुटियारे कन्या!",
-        "सुई की चुभन सही नहीं, कैसे बनेगी धन्या?",
-        "'शीश चढ़ाओ' व्यापारी का हुक्म यही है भारी,",
-        "जो भी लाल खरीदने पहुँचीं, सीस कटा घर आई!",
-        "वे सौदागर आए री माई, वे सौदागर आए,",
-        "रत्नों का व्यापार करें हैं, हाक लगा सुनाए!"
+        "ग ल ि य ो ं म े ं द ी व ा न ी भ ट क े , अ र ी म ु ट ि य ा र े",
+        "क न ् य ा ! स ु ई क ी च ु भ न स ह ी न ह ी ं , क ै स े",
+        "ब न े ग ी ध न ् य ा ? ' श ी श च ढ़ ा ओ ' व ् य ा प ा र ी क ा ह ु क ्",
+        "म य ह ी ह ै भ ा र ी , ज ो भ ी ल ा ल ख र ी द न े प ह ु",
+        "ँ च ी ं , स ी स क ट ा घ र आ ई ! व े स ौ द ा ग र आ ए र ी म",
+        "ा ई , व े स ौ द ा ग र आ ए , र त ् न ो ं क ा व",
+        "् य ा प ा र क र े ं ह ै ं , ह ा क ल ग ा स ु न ा ए !"
       ],
       "poetic_english": [
-        "Rambling demented through the streets, O maiden proud and vain!",
-        "Seeking the gem thou art worn thin, yet who can clear the plain?",
-        "When I inquired the ruby's price, they named a toll of pain:",
-        "'Sever thy head upon our scales, or seek no heavenly gain!'",
-        "Those souls who truly bought the gem laid down their lives outright!",
-        "Those jewel-merchants have arrived, O mother, their caravans draw near;",
-        "Trading in radiant rubies of love, their clarion call sounds clear!"
+        "R a m b l i n g d e m e n t e d t h r o u g h t h e s t r e e t s , O m a i d e n p r o u d a n d v a i n ! S e e k i",
+        "n g t h e g e m t h o u a r t w o r n t h i n , y e t w h o c a n c l e a r t h e p l a i n ? W h e n I",
+        "i n q u i r e d t h e r u b y ' s p r i c e , t h e y n a m e d a t o l l o f p a i n : ' S e v e r t h y h e a d u p o n o u r s c a",
+        "l e s , o r s e e k n o h e a v e n l y g a i n ! ' T h o s e s o u l s w h o t r u l y b o u g h t t h",
+        "e g e m l a i d d o w n t h e i r l i v e s o u t r i g h t ! T h o s e j e w e l - m e r c h a n t s h a v e",
+        "a r r i v e d , O m o t h e r , t h e i r c a r a v a n s d r a w n e a r ; T r a d i n g",
+        "i n r a d i a n t r u b i e s o f l o v e , t h e i r c l a r i o n c a l l s o u n d s c l e a r !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 138 is a celebrated masterpiece on the economics of Divine Love (Ishq). Bulleh Shah constructs a vivid allegory of jewel merchants (vanjare) representing the Prophets, Perfect Masters (Kamil Murshids), and Divine emissaries who arrive in the transient bazaar of this world offering the priceless 'Lal' (the ruby of Irfan, Gnosis, and Divine Essence). The naive soul (embodied as an immature, vain village maiden, 'कच्ची', 'मोटी मुसटंडी') assumes she can purchase mystical union with worldly currency—social righteousness, superficial rituals, or intellectual gold—so that she may display it as an egoic jewel in her earlobe ('इक ना इक कन्नां विच पा के, लोकां नूं दिखलावां'). But in the spiritual marketplace of Fana (annihilation), external wealth is worthless glass. When she asks the price, the Merchants declare: 'धड़ तों सीस लहाईं' (Sever your head from your torso). The severed head is the classical Sufi symbol for the total destruction of the Nafs (the false ego-identity). The seeker who has never even endured the slight prick of spiritual discipline ('डम्ह कदी सूई दा ना सहआ') recoils in terror. Bulleh concludes with an uncompromising truth: only those lovers who surrender their heads without hesitation ('उहनां सीस लुहाए') can possess the ruby of Divine Reality.",
-  "title": "से वणजारे आए नी माए, से वणजारे आए"
+  "sufi_commentary": "Kafi 138 is a celebrated masterpiece on the economics of Divine Love (Ishq). Bulleh Shah constructs a vivid allegory of jewel merchants (vanjare) representing the Prophets, Perfect Masters (Kamil Murshids), and Divine emissaries who arrive in the transient bazaar of this world offering the priceless 'Lal' (the ruby of Irfan, Gnosis, and Divine Essence). The naive soul (embodied as an immature, vain village maiden, 'कच्ची', 'मोटी मुसटंडी') assumes she can purchase mystical union with worldly currency—social righteousness, superficial rituals, or intellectual gold—so that she may display it as an egoic jewel in her earlobe ('इक ना इक कन्नां विच पा के, लोकां नूं दिखलावां'). But in the spiritual marketplace of Fana (annihilation), external wealth is worthless glass. When she asks the price, the Merchants declare: 'धड़ तों सीस लहाईं' (Sever your head from your torso). The severed head is the classical Sufi symbol for the total destruction of the Nafs (the false ego-identity). The seeker who has never even endured the slight prick of spiritual discipline ('डम्ह कदी सूई दा ना सहआ') recoils in terror. Bulleh concludes with an uncompromising truth: only those lovers who surrender their heads without hesitation ('उहनां सीस लुहाए') can possess the ruby of Divine Reality."
 }

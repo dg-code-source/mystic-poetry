@@ -1,7 +1,11 @@
+import os
 import sys
 import urllib.request
 import re
 import unicodedata
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "raw", "Bulleh_Shah_Kafian.md")
 
 urls = [
     ('भाग 1 (काफ़ियां 1–50)', '', 1, 50),
@@ -87,9 +91,9 @@ for sec_name, sec_url, k_list in sections:
 
 content = '\n'.join(md)
 
-with open(r'c:\my-code\Bulleh-Shah\Bulleh_Shah_Kafian.md', 'w', encoding='utf-8') as f:
+with open(OUTPUT_MD, 'w', encoding='utf-8') as f:
     f.write(content)
 
-print(f'File successfully written to c:\\my-code\\Bulleh-Shah\\Bulleh_Shah_Kafian.md')
+print(f'File successfully written to {OUTPUT_MD}')
 print(f'Total size: {len(content.encode("utf-8"))} bytes')
 print(f'Total lines: {len(content.splitlines())}')

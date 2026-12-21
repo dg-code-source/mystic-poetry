@@ -15,12 +15,12 @@ import re
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WORDS_PATH = os.path.join(BASE_DIR, "data", "words_to_translate.json")
-OUTPUT_PATH = os.path.join(BASE_DIR, "data", "master_complete_bilingual_lexicon.json")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+WORDS_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "words_to_translate.json")
+OUTPUT_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "master_complete_bilingual_lexicon.json")
 
 # Import all parts
-sys.path.append(os.path.join(BASE_DIR, "scripts"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from missing_vocab_part1 import PART1_VOCAB
 from missing_vocab_part2 import PART2_VOCAB
 from missing_vocab_part3 import PART3_VOCAB
@@ -67,16 +67,16 @@ for w, (hi, en) in common_roots.items():
             }
 
 # Priority 4: Extracted from Kafian, Baranmah, Athwara
-if os.path.exists(os.path.join(BASE_DIR, "data", "extracted_from_existing.json")):
-    with open(os.path.join(BASE_DIR, "data", "extracted_from_existing.json"), "r", encoding="utf-8") as f:
+if os.path.exists(os.path.join(BASE_DIR, "data", "bulleh_shah", "extracted_from_existing.json")):
+    with open(os.path.join(BASE_DIR, "data", "bulleh_shah", "extracted_from_existing.json"), "r", encoding="utf-8") as f:
         extracted_clean = json.load(f)
     for w, d in extracted_clean.items():
         if w not in master_lex:
             master_lex[w] = d
 
 # Priority 5: Expanded Lexicon where clean
-if os.path.exists(os.path.join(BASE_DIR, "data", "expanded_lexicon.json")):
-    with open(os.path.join(BASE_DIR, "data", "expanded_lexicon.json"), "r", encoding="utf-8") as f:
+if os.path.exists(os.path.join(BASE_DIR, "data", "bulleh_shah", "expanded_lexicon.json")):
+    with open(os.path.join(BASE_DIR, "data", "bulleh_shah", "expanded_lexicon.json"), "r", encoding="utf-8") as f:
         expanded_lex = json.load(f)
     for w, d in expanded_lex.items():
         if w not in master_lex:

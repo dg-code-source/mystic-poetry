@@ -16,15 +16,15 @@
       ],
       "hindi_gloss": [
         "कहूं (कहीं) वेखूं (मैं देखता हूँ) बाहमन (ब्राह्मणों को) कहूं (तो कहीं) सेखा (शेखों/मुल्लाओं को),",
-        "आप (अपने) आप (आप ही) करन (कर रहे हैं) सभ (सब अपना-अपना) लेखा (तर्क-वितर्क और हिसाब-किताब),",
-        "क्या (कैसे-कैसे) क्या (क्या) खोलिआ (उघाड़ रखे हैं उन्होंने) हुनर (पाखंड और चतुराई के कला-कौशल) सों (के साथ) ।",
+        "आप (अपने) आप (स्वयं) करन (कर रहे हैं) सभ (सब अपना-अपना) लेखा (तर्क-वितर्क और हिसाब-किताब),",
+        "क्या (कैसे-कैसे) क्या (किस वस्तु/कैसा) खोलिआ (उघाड़ रखे हैं उन्होंने) हुनर (पाखंड और चतुराई के कला-कौशल) सों (के साथ) ।",
         "मन (मेरा यह मन तो) अटकियो (अटक/मोहित हो गया है) शाम (श्याम) सुन्दर (सुन्दर परब्रह्म) सों (के साथ) ।"
       ],
       "english_gloss": [
-        "कहूं (somewhere) वेखूं (I see) बाहमन (Brahmins) कहूं (somewhere) सेखा (Sheikhs/Muslim clerics),",
-        "आप आप (each by themselves) करन (calculate) सभ (all) लेखा (accounts/disputes),",
-        "क्या क्या (what manifold) खोलिआ (have displayed) हुनर (clever artifices/tricks) सों (with) ।",
-        "मन (mind/soul) अटकियो (is captivated/enchained) शाम सुन्दर (Shyam Sundar/the Dark Beloved) सों (with) ।"
+        "kahoon (somewhere) vekhoon (I see) baahaman (Brahmins) kahoon (somewhere) sekha (Sheikhs/Muslim clerics),",
+        "aap aap (each by themselves) karan (calculate) sabh (all) lekha (accounts/disputes),",
+        "kya kya (what manifold) kholia (have displayed) hunar (clever artifices/tricks) son (with).",
+        "man (mind/soul) atakiyo (is captivated/enchained) shaam sundar (Shyam Sundar/the Dark Beloved) son (with)."
       ],
       "poetic_hindi": [
         "कहीं पे ब्राह्मण, कहीं पे शेख, हिसाब अपना-अपना जोड़ें,",
@@ -48,15 +48,15 @@
       ],
       "hindi_gloss": [
         "सूझ (सच्ची समझ/ज्ञान) पड़ी (प्रकट हुई) तब (तब जब) राम (परम प्रभु राम की) दुहाई (दुहाई/गंभीर पुकार सुनी),",
-        "हम (हम) तुम (और तुम) एक (सर्वथा एक ही हैं) ना (नहीं है) दूजा (कोई दूसरा) काई (कोई भी),",
-        "इस (इस पावन) प्रेम (प्रेम) नगर (के नगर) के (के) घर (आंतरिक भवन) सों (से) ।",
+        "हम (वयं/हम लोग) तुम (और तुम) एक (सर्वथा एक ही हैं) ना (नहीं है) दूजा (कोई दूसरा) काई (कोई भी),",
+        "इस (इस पावन) प्रेम (अनुराग/ईश्वर-प्रेम) नगर (के नगर) के (संबंधसूचक अव्यय) घर (आंतरिक भवन) सों (से) ।",
         "मन (मेरा मन) अटकियो (अटक गया है) शाम (श्याम) सुन्दर (सुन्दर के चरणों) सों (से) ।"
       ],
       "english_gloss": [
-        "सूझ पड़ी (comprehension dawned) तब (then when) राम (of Ram/Divine) दुहाई (sovereign proclamation/invocation),",
-        "हम (I) तुम (Thou) एक (are one) ना (not) दूजा (second) काई (anyone),",
-        "इस (this) प्रेम (of divine love) नगर (city) के (of) घर (mansion) सों (from/within) ।",
-        "मन (mind) अटकियो (is captivated) शाम सुन्दर (Shyam Sundar) सों (with) ।"
+        "soojh padee (comprehension dawned) tab (then when) raam (of Ram/Divine) duhaaee (sovereign proclamation/invocation),",
+        "ham (I) tum (Thou) ek (are one) na (not) dooja (second) kaaee (anyone),",
+        "is (this) prem (of divine love) nagar (city) ke (of) ghar (mansion) son (from/within).",
+        "man (mind) atakiyo (is captivated) shaam sundar (Shyam Sundar) son (with)."
       ],
       "poetic_hindi": [
         "राम-दुहाई की जब समझी, खुल गया भेद अद्वैत का सार,",
@@ -79,16 +79,16 @@
         "मन अटकियो शाम सुन्दर सों ।"
       ],
       "hindi_gloss": [
-        "पंडित (पंडित) कौन (कौन-सी) कित (किताबें/शास्त्र) लिख (लिखकर) सुणाए (सुनाता है),",
-        "ना (परमात्मा न तो) कहीं (कहीं से) आए (आता है) ना (और न ही) कहीं (कहीं) जाए (जाता है),",
-        "जैसे (जैसे) गुर (गुरु का दिया हुआ) कंगन (कंगन शोभित होता है) कर (हाथ) सों (के साथ अभिन्न होकर) ।",
-        "मन (मेरा मन) अटकियो (मुग्ध हो गया है) शाम (श्याम) सुन्दर (सुन्दर) सों (से) ।"
+        "पंडित (शास्त्रज्ञ/पंडित) कौन (कौन-सी) कित (किताबें/शास्त्र) लिख (लिखकर) सुणाए (सुनाता है),",
+        "ना (परमात्मा न तो) कहीं (कहीं से) आए (आता है) ना (और न ही) कहीं (किसी स्थान पर) जाए (जाता है),",
+        "जैसे (के समान) गुर (गुरु का दिया हुआ) कंगन (कंगन शोभित होता है) कर (हाथ) सों (के साथ अभिन्न होकर) ।",
+        "मन (मेरा मन) अटकियो (मुग्ध हो गया है) शाम (श्याम) सुन्दर (मनोहर) सों (से) ।"
       ],
       "english_gloss": [
-        "पंडित (the scholar/pandit) कौन (which) कित (scriptures/books) लिख (writing) सुणाए (recites),",
-        "ना (neither) कहीं (anywhere) आए (comes) ना (nor) कहीं (anywhere) जाए (departs),",
-        "जैसे (just as) गुर (Guru's) कंगन (bracelet) कर (hand) सों (with, inseparably),",
-        "मन (mind) अटकियो (is hooked) शाम सुन्दर (Shyam Sundar) सों (with) ।"
+        "pandit (the scholar/pandit) kaun (which) kit (scriptures/books) likh (writing) sunaae (recites),",
+        "na (neither) kaheen (anywhere) aae (comes) na (nor) kaheen (anywhere) jaae (departs),",
+        "jaise (just as) gur (Guru's) kangan (bracelet) kar (hand) son (with, inseparably),",
+        "man (mind) atakiyo (is hooked) shaam sundar (Shyam Sundar) son (with)."
       ],
       "poetic_hindi": [
         "पंडित कौन किताबें बांचे, व्यर्थ ही पोथी-पन्ने खोले?",
@@ -112,15 +112,15 @@
       ],
       "hindi_gloss": [
         "बुल्ल्हा (बुल्ले शाह कहते हैं) शहु (उस परम प्रियतम/सद्गुरु) दी (के) पैरीं (चरणों में) पड़ीए (समर्पित हो जाइए),",
-        "सीस (अपने अहंकार रूपी सिर को) काट (काट) कर (करके) आगे (उसके आगे) धरीए (भेंट रख दीजिए),",
-        "हुन (अब तो) मैं (मैं) हर (प्रत्येक रूप में) देखा (देख रहा हूँ) हर (हरि/परमात्मा को ही) हर (प्रत्येक) सों (से) ।",
-        "मन (मेरा मन) अटकियो (मुग्ध हो गया है) शाम (श्याम) सुन्दर (सुन्दर) सों (से) ।"
+        "सीस (अपने अहंकार रूपी सिर को) काट (काटना/छेदना) कर (करके) आगे (उसके आगे) धरीए (भेंट रख दीजिए),",
+        "हुन (अब तो) मैं (स्वयं/वक्ता) हर (प्रत्येक रूप में) देखा (देख रहा हूँ) हर (हरि/परमात्मा को ही) हर (प्रत्येक) सों (से) ।",
+        "मन (मेरा मन) अटकियो (मुग्ध हो गया है) शाम (श्याम) सुन्दर (मनोहर) सों (से) ।"
       ],
       "english_gloss": [
-        "बुल्ल्हा (Bulleh) शहु (Beloved Lord) दी (of) पैरीं (at feet) पड़ीए (let us fall),",
-        "सीस (head of ego) काट कर (severing) आगे (before Him) धरीए (lay/offer),",
-        "हुन (now) मैं (I) हर (Hari/Lord) देखा (behold) हर (in everyone) हर सों (through all beings) ।",
-        "मन (mind) अटकियो (is captivated) शाम सुन्दर (Shyam Sundar) सों (with) ।"
+        "bullha (Bulleh) shahu (Beloved Lord) dee (of) paireen (at feet) padeee (let us fall),",
+        "sees (head of ego) kaat kar (severing) aage (before Him) dhareee (lay/offer),",
+        "hun (now) main (I) har (Hari/Lord) dekha (behold) har (in everyone) har son (through all beings).",
+        "man (mind) atakiyo (is captivated) shaam sundar (Shyam Sundar) son (with)."
       ],
       "poetic_hindi": [
         "बुल्ला कहे: साहिब के चरणों में शीश काट कर धर दीजिए,",

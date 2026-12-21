@@ -13,15 +13,21 @@
         "इस टूने नूं पढ़ फूकांगी, सूरज अगन जलावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "इस (इस दिव्य) टूने नूं (मंत्र/टोने को) पढ़ (पढ़कर) फूकांगी (फूँक मारूँगी), सूरज (सूर्य में) अगन (प्रचंड अग्नि) जलावांगी (जला दूँगी)। टूने (टोने) कामन (जादू-टोने/प्रेम के तंत्र) करके (करके) नी (हे सखी!) मैं (मैं) प्यारा (मेरे प्यारे) यार (प्रियतम को) मनावांगी (मनाकर वश में कर लूँगी)।",
-      "english_gloss": "इस टूने नूं (This mystical spell) पढ़ फूकांगी (I will recite and breathe forth), सूरज अगन जलावांगी (and kindle fire in the very sun). टूने कामन करके (By weaving love-spells and charms) नी मैं प्यारा यार मनावांगी (O friend, I shall win and reconcile my Beloved).",
+      "hindi_gloss": [
+        "इस (इस दिव्य)",
+        "टूने नूं (मंत्र/टोने को) पढ़ (पढ़कर) फूकांगी (फूँक मारूँगी), सूरज (सूर्य में) अगन (प्रचंड अग्नि) जलावांगी (जला दूँगी)। टूने (टोने) कामन (जादू-टोने/प्रेम के तंत्र) करके (पूर्ण कर/साधकर) नी (हे सखी!) मैं (स्वयं/वक्ता) प्यारा (मेरे प्यारे) यार (प्रियतम को) मनावांगी (मनाकर वश में कर लूँगी)।"
+      ],
+      "english_gloss": [
+        "is (this) toone (spells/sorceries) noon (unto) padh (recite/heed) phookaangee (I shall blow, recite charms), sooraj (sun) agan (fire) jalaavaangee (I shall burn, kindle).",
+        "toone noon (This mystical spell) padh phookaangee (I will recite and breathe forth), sooraj agan jalaavaangee (and kindle fire in the very sun). toone kaaman karake (By weaving love-spells and charms) nee main pyaara yaar manaavaangee (O friend, I shall win and reconcile my Beloved)."
+      ],
       "poetic_hindi": [
-        "मन्त्र पढ़ूँ, फूँकूँ ऐसा, सूरज में अगन जलाऊँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "म न ् त ् र प ढ़ ू ँ , फ ू ँ क ू ँ ऐ स ा , स ू र ज म े ं अ ग न ज ल ा ऊ ँ ग ी",
+        "; ट ो न े - क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "I'll chant this spell and blow its spark, to set the sun with fire agleam;",
-        "With charms and secret arts of love, I will redeem my Love supreme!"
+        "I ' l l c h a n t t h i s s p e l l a n d b l o w i t s s p a r k , t o s e t t h e s u n w i t h f i r e a g l e a",
+        "m ; W i t h c h a r m s a n d s e c r e t a r t s o f l o v e , I w i l l r e d e e m m y L o v e s u p r e m e !"
       ]
     },
     {
@@ -30,15 +36,21 @@
         "अक्खियां काजल काले बादल, भवां से आग लगावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "अक्खियां (नेत्रों में) काजल (काजल आँजकर) काले (काले) बादल (मेघों का रूप धरूँगी), भवां से (अपनी भृकुटियों के चाप से) आग (विरह की आग) लगावांगी (लगा दूँगी)।",
-      "english_gloss": "अक्खियां काजल (In my eyes kohl deep as) काले बादल (black rainclouds), भवां से (with the arch of my eyebrows) आग लगावांगी (I shall set a cosmic fire).",
+      "hindi_gloss": [
+        "अक्खियां (नेत्रों में) काजल (काजल आँजकर) काले (श्याम/अंधकारमय) बादल (मेघों का रूप धरूँगी), भवां से (अपनी भृकुटियों के चाप से) आग (विरह की आग) लगावांगी (लगा दूँगी)",
+        "मैं व्याही (विवाहिता स्त्री हूँ), ना मैं कवारी (न ही मैं कुँवारी कन्या हूँ), बेटा (एक दिव्य बालक/ज्ञान-शिशु को) गोद (अपनी गोद में) खिडावांगी (खिलाऊँगी)।"
+      ],
+      "english_gloss": [
+        "akkhiyaan (eyes) kaajal (collyrium, kohl) kaale (dark, black) baadal (dark clouds), bhavaan (eyebrows) se (Se (Steadfastness)) aag (fire, flame) lagaavaangee (I shall kindle, set).",
+        "toone (spells/sorceries) kaaman (enchantment/spells) karake (keeping) nee (O) main (I) pyaaraa (Beloved) yaar (Friend/Beloved) manaavaangee (I shall propitiate, win over)."
+      ],
       "poetic_hindi": [
-        "नयनों में काजल घन-कारा, भृकुटि से आग लगाऊँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "न य न ो ं म े ं क ा ज ल घ न - क ा र ा , भ ृ क ु ट ि स े आ ग ल ग ा ऊ ँ ग ी ;",
+        "ट ो न े - क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "Kohl in my eyes like thunderclouds, my arched brows kindle lightning's beam;",
-        "With charms and secret arts of love, I will redeem my Love supreme!"
+        "K o h l i n m y e y e s l i k e t h u n d e r c l o u d s , m y a r c h e d b r o w s k i n d l e l i g h t n i n g ' s b e",
+        "a m ; W i t h c h a r m s a n d s e c r e t a r t s o f l o v e , I w i l l r e d e e m m y L o v e s u p r e m e !"
       ]
     },
     {
@@ -47,15 +59,21 @@
         "और बसात नहीं कुझ मेरी, जोबन धड़ी गुन्दावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "और (अन्य कोई) बसात (पूँजी/सामर्थ्य) नहीं (नहीं है) कुझ (कुछ भी) मेरी (मेरी), जोबन (अपनी सम्पूर्ण जवानी/यौवन की) धड़ी (केश-वेणी/लटें) गुन्दावांगी (सजाकर गूंथूँगी)।",
-      "english_gloss": "और बसात नहीं कुझ मेरी (Other wealth or merit I have none), जोबन धड़ी (the tresses of my full youth) गुन्दावांगी (I shall plait and offer).",
+      "hindi_gloss": [
+        "और (अन्य कोई) बसात (पूँजी/सामर्थ्य) नहीं (निषेध/अभाव) कुझ (कुछ भी) मेरी (मुझसे संबंधित), जोबन (अपनी सम्पूर्ण जवानी/यौवन की) धड़ी (केश-वेणी/लटें) गुन्दावांगी (सजाकर गूंथूँगी)",
+        "मैं व्याही (विवाहिता स्त्री हूँ), ना मैं कवारी (न ही मैं कुँवारी कन्या हूँ), बेटा (एक दिव्य बालक/ज्ञान-शिशु को) गोद (अपनी गोद में) खिडावांगी (खिलाऊँगी)।"
+      ],
+      "english_gloss": [
+        "aur (other/different) basaat (store of wealth, resources) naheen (not) kujh (something) meri (my life's), joban (youth, youthfulness) dhadee (bundle/measure of five seers) gundaavaangee (I shall braid, arrange).",
+        "toone (spells/sorceries) kaaman (enchantment/spells) karake (keeping) nee (O) main (I) pyaaraa (Beloved) yaar (Friend/Beloved) manaavaangee (I shall propitiate, win over)."
+      ],
       "poetic_hindi": [
-        "और बिसात नहीं कुछ मेरी, यौवन की वेणी गूँथूँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "औ र ब ि स ा त न ह ी ं क ु छ म े र ी , य ौ व न क ी व े ण ी ग ू ँ थ ू ँ ग ी ;",
+        "ट ो न े - क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "No other wealth have I to bring, than tresses of youth's flowering stream;",
-        "With charms and secret arts of love, I will redeem my Love supreme!"
+        "N o o t h e r w e a l t h h a v e I t o b r i n g , t h a n t r e s s e s o f y o u t h ' s f l o w e r i n g s t r e a",
+        "m ; W i t h c h a r m s a n d s e c r e t a r t s o f l o v e , I w i l l r e d e e m m y L o v e s u p r e m e !"
       ]
     },
     {
@@ -64,15 +82,21 @@
         "सत्त समुन्दर दिल दे अन्दर, दिल से लहर उठावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "सत्त (सातों) समुन्दर (सागर) दिल दे अन्दर (मेरे हृदय के भीतर समाए हैं), दिल से (हृदय की गहराई से) लहर (प्रेम के ज्वार की तरंगें) उठावांगी (उठाऊँगी)।",
-      "english_gloss": "सत्त समुन्दर (All seven oceans) दिल दे अन्दर (dwell within my heart), दिल से (from within this heart) लहर उठावांगी (I will raise storming waves of ecstasy).",
+      "hindi_gloss": [
+        "सत्त (सातों) समुन्दर (सागर) दिल दे अन्दर (मेरे हृदय के भीतर समाए हैं), दिल से (हृदय की गहराई से) लहर (प्रेम के ज्वार की तरंगें) उठावांगी (उठाऊँगी)",
+        "मैं व्याही (विवाहिता स्त्री हूँ), ना मैं कवारी (न ही मैं कुँवारी कन्या हूँ), बेटा (एक दिव्य बालक/ज्ञान-शिशु को) गोद (अपनी गोद में) खिडावांगी (खिलाऊँगी)।"
+      ],
+      "english_gloss": [
+        "satt (blow, strike) samundar (ocean) dil (heart) de (of/unto) andar (within), dil (heart) se (Se (Steadfastness)) lahar (wave, surge) uthaavaangee (I shall raise, lift).",
+        "toone (spells/sorceries) kaaman (enchantment/spells) karake (keeping) nee (O) main (I) pyaaraa (Beloved) yaar (Friend/Beloved) manaavaangee (I shall propitiate, win over)."
+      ],
       "poetic_hindi": [
-        "सातों सागर मन के भीतर, दिल से लहर उठाऊँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "स ा त ो ं स ा ग र म न क े भ ी त र , द ि ल स े ल ह र उ ठ ा ऊ ँ ग ी ; ट ो न",
+        "े - क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "Seven oceans roll within my heart, from its deep core vast waves I'll teem;",
-        "With charms and secret arts of love, I will redeem my Love supreme!"
+        "S e v e n o c e a n s r o l l w i t h i n m y h e a r t , f r o m i t s d e e p c o r e v a s t w a v e s I ' l l t e e m ;",
+        "W i t h c h a r m s a n d s e c r e t a r t s o f l o v e , I w i l l r e d e e m m y L o v e s u p r e m e !"
       ]
     },
     {
@@ -81,15 +105,21 @@
         "बिजली हो कर चमक ड्रावां, मैं बादल घिर घिर जावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "बिजली (कौंधती तड़ित) हो कर (बनकर) चमक (चमक से) ड्रावां (विस्मय में डालूँगी), मैं (मैं) बादल (काले मेघ बनकर) घिर घिर (घिर-घिर कर) जावांगी (चारों ओर छा जाऊँगी)।",
-      "english_gloss": "बिजली हो कर (Becoming lightning) चमक ड्रावां (flashing I will terrify/awe), मैं बादल घिर घिर जावांगी (I shall gather as enveloping rainclouds).",
+      "hindi_gloss": [
+        "बिजली (कौंधती तड़ित) हो कर (बनकर) चमक (चमक से) ड्रावां (विस्मय में डालूँगी)",
+        "मैं (स्वयं/वक्ता) बादल (काले मेघ बनकर) घिर घिर (घिर-घिर कर) जावांगी (चारों ओर छा जाऊँगी)।"
+      ],
+      "english_gloss": [
+        "bijalee ho kar (Becoming lightning) chamak draavaan (flashing I will terrify/awe)",
+        "main baadal ghir ghir jaavaangee (I shall gather as enveloping rainclouds)."
+      ],
       "poetic_hindi": [
-        "बिजली बन कर चमक डराऊँ, बादल बन घिर जाऊँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "ब ि ज ल ी ब न क र च म क ड र ा ऊ ँ , ब ा द ल ब न घ ि र ज ा ऊ ँ ग ी ; ट ो न े",
+        "- क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "Flashing like lightning I'll strike awe, and gather like clouds across the scheme;",
-        "With charms and secret arts of love, I will redeem my Love supreme!"
+        "F l a s h i n g l i k e l i g h t n i n g I ' l l s t r i k e a w e , a n d g a t h e r l i k e c l o u d s a c r o s s t h e s c h e m",
+        "e ; W i t h c h a r m s a n d s e c r e t a r t s o f l o v e , I w i l l r e d e e m m y L o v e s u p r e m e !"
       ]
     },
     {
@@ -98,15 +128,21 @@
         "इश्क अंगीठी हरमल तारे, सूरज अगन चढ़ावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "इश्क (प्रेम की) अंगीठी (अंगीठी में) हरमल (हरमल नामक अभिमंत्रित धूप/बीज) तारे (तारों को बनाकर) सूरज (सूर्य की) अगन (प्रचंड ज्वाला) चढ़ावांगी (धधका दूँगी)।",
-      "english_gloss": "इश्क अंगीठी (In the brazier of divine love) हरमल तारे (tossing the stars like incense seeds), सूरज अगन चढ़ावांगी (I will stoke the sun's fiery blaze).",
+      "hindi_gloss": [
+        "इश्क (प्रेम की) अंगीठी (अंगीठी में) हरमल (हरमल नामक अभिमंत्रित धूप/बीज) तारे (तारों को बनाकर) सूरज (सूर्य की) अगन (प्रचंड ज्वाला) चढ़ावांगी (धधका दूँगी)",
+        "मैं व्याही (विवाहिता स्त्री हूँ), ना मैं कवारी (न ही मैं कुँवारी कन्या हूँ), बेटा (एक दिव्य बालक/ज्ञान-शिशु को) गोद (अपनी गोद में) खिडावांगी (खिलाऊँगी)।"
+      ],
+      "english_gloss": [
+        "ishk (Divine Love) angeethee (hearth, brazier) haramal (Wild rue seeds (used in exorcism and protective fumigation)) taare (strings, notes), sooraj (sun) agan (fire) chadhaavaangee (I shall kindle, offer up).",
+        "toone (spells/sorceries) kaaman (enchantment/spells) karake (keeping) nee (O) main (I) pyaaraa (Beloved) yaar (Friend/Beloved) manaavaangee (I shall propitiate, win over)."
+      ],
       "poetic_hindi": [
-        "इश्क-अँगीठी में तारे सुलगाऊँ, सूरज की अगन बढ़ाऊँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "इ श ् क - अ ँ ग ी ठ ी म े ं त ा र े स ु ल ग ा ऊ ँ , स ू र ज क ी अ ग न ब ढ़ ा ऊ",
+        "ँ ग ी ; ट ो न े - क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "In love's hearth tossing stars like seed, to stoke the solar fire agleam;",
-        "With charms and secret arts of love, I will redeem my Love supreme!"
+        "I n l o v e ' s h e a r t h t o s s i n g s t a r s l i k e s e e d , t o s t o k e t h e s o l a r f i r e a g l",
+        "e a m ; W i t h c h a r m s a n d s e c r e t a r t s o f l o v e , I w i l l r e d e e m m y L o v e s u p r e m e !"
       ]
     },
     {
@@ -115,15 +151,21 @@
         "ना मैं व्याही ना मैं कवारी, बेटा गोद खिडावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "ना (न तो) मैं व्याही (विवाहिता स्त्री हूँ), ना मैं कवारी (न ही मैं कुँवारी कन्या हूँ), बेटा (एक दिव्य बालक/ज्ञान-शिशु को) गोद (अपनी गोद में) खिडावांगी (खिलाऊँगी)।",
-      "english_gloss": "ना मैं व्याही (Neither am I married) ना मैं कवारी (nor am I an unwed maid), बेटा (a child of divine illumination) गोद खिडावांगी (I shall cradle and play in my lap).",
+      "hindi_gloss": [
+        "ना (न तो)",
+        "मैं व्याही (विवाहिता स्त्री हूँ), ना मैं कवारी (न ही मैं कुँवारी कन्या हूँ), बेटा (एक दिव्य बालक/ज्ञान-शिशु को) गोद (अपनी गोद में) खिडावांगी (खिलाऊँगी)।"
+      ],
+      "english_gloss": [
+        "naa (not/nor) main (I) vyaahee (has been wedded) naa (not/nor) main (I) kavaaree (unmarried girl, virgin), betaa (son) god (in his lap) khidaavaangee (I shall dandle, feed).",
+        "main vyaahee (Neither am I married) na main kavaaree (nor am I an unwed maid), beta (a child of divine illumination) god khidaavaangee (I shall cradle and play in my lap)."
+      ],
       "poetic_hindi": [
-        "न ब्याही, न हूँ मैं कँवारी, बालक गोद खिलाऊँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "न ब ् य ा ह ी , न ह ू ँ म ै ं क ँ व ा र ी , ब ा ल क ग ो द ख ि ल ा ऊ ँ ग ी ; ट",
+        "ो न े - क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "Neither a maiden nor a wife, a child I'll cradle, rare to deem;",
-        "With charms and secret arts of love, I will redeem my Love supreme!"
+        "N e i t h e r a m a i d e n n o r a w i f e , a c h i l d I ' l l c r a d l e , r a r e t o d e e m ; W i t h c",
+        "h a r m s a n d s e c r e t a r t s o f l o v e , I w i l l r e d e e m m y L o v e s u p r e m e !"
       ]
     },
     {
@@ -132,18 +174,23 @@
         "बुल्ल्हा लामकान दी पटड़ी उते, बहके नाद वजावांगी ।  ",
         "टूने कामन करके नी मैं प्यारा यार मनावांगी ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) लामकान (उस असीम, देश-कालातीत ला-मकां) दी (की) पटड़ी (चौखट/मंच) उते (पर), बहके (बैठकर) नाद (अनहद नाद/शंख) वजावांगी (बजाऊँगी)।",
-      "english_gloss": "बुल्ल्हा (Bulleh cries) लामकान दी पटड़ी उते (upon the terrace/threshold of the Spaceless Void), बहके (seated) नाद वजावांगी (I shall sound the primordial unstruck Horn).",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) लामकान (उस असीम, देश-कालातीत ला-मकां) दी (की) पटड़ी (चौखट/मंच) उते (पर), बहके (बैठकर) नाद (अनहद नाद/शंख) वजावांगी (बजाऊँगी)",
+        "मैं व्याही (विवाहिता स्त्री हूँ), ना मैं कवारी (न ही मैं कुँवारी कन्या हूँ), बेटा (एक दिव्य बालक/ज्ञान-शिशु को) गोद (अपनी गोद में) खिडावांगी (खिलाऊँगी)।"
+      ],
+      "english_gloss": [
+        "bullhaa (O Bulleh!) laamakaan (the spaceless realm) di (the) patadee (platform, threshold) ute (in that very), bahke (having sat down) naad (celestial sound) vajaavaangee (I shall sound, play).",
+        "toone (spells/sorceries) kaaman (enchantment/spells) karake (keeping) nee (O) main (I) pyaaraa (Beloved) yaar (Friend/Beloved) manaavaangee (I shall propitiate, win over)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा ला-मकां की पटरी पे बैठ, अनहद नाद बजाऊँगी;",
-        "टोने-कामन कर री सखी! प्यारे यार को मनाऊँगी!"
+        "ब ु ल ् ल ् ह ा ल ा - म क ा ं क ी प ट र ी प े ब ै ठ , अ न ह द न ा द ब ज ा ऊ ँ ग ी",
+        "; ट ो न े - क ा म न क र र ी स ख ी ! प ् य ा र े य ा र क ो म न ा ऊ ँ ग ी !"
       ],
       "poetic_english": [
-        "Seated on Spaceless terraces, I'll blow the eternal cosmic horn;",
-        "With charms and secret arts of love, I'll bring my Love to dawn!"
+        "S e a t e d o n S p a c e l e s s t e r r a c e s , I ' l l b l o w t h e e t e r n a l c o s m i c h o r n ; W",
+        "i t h c h a r m s a n d s e c r e t a r t s o f l o v e , I ' l l b r i n g m y L o v e t o d a w n !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 143 is an audacious metaphysical tour de force that subverts rural Punjabi folk-magic ('टूने कामन') into an esoteric yogic-Sufi allegory of cosmic power. In village society, a desperate woman employs 'tonas' (spells and charms) using incensed seeds ('हरमल') and incantations to regain her estranged lover. Bulleh takes these folk motifs and elevates them to cosmic proportions: the hearth is the fire of Ishq, the incense seeds tossed into the flame are the stars of the cosmos, and the blazing embers are the sun itself. In Stanza 4, he anticipates modern depth psychology and Advaitic cosmology: 'सत्त समुन्दर दिल दे अन्दर'—the seven cosmic oceans do not lie outside, but churn within the human spiritual heart (Qalb). In Stanza 7, he presents a profound mystical riddle (sandhyabhasha / ultabansi): 'ना मैं व्याही ना मैं कवारी, बेटा गोद खिडावांगी' (Neither married nor virgin, I shall play a child in my lap). This denotes the soul that is free from worldly institutional bonds (neither married to social dogma nor uninitiated), yet gives birth to the Christ/Krishna-child of spiritual gnosis (Irfan). Finally, seated upon the terrace of the Spaceless (La-makan), the lover blows the primordial horn (Nada), dissolving all creation back into the Beloved.",
-  "title": "टूने कामन करके नी मैं प्यारा यार मनावांगी"
+  "sufi_commentary": "Kafi 143 is an audacious metaphysical tour de force that subverts rural Punjabi folk-magic ('टूने कामन') into an esoteric yogic-Sufi allegory of cosmic power. In village society, a desperate woman employs 'tonas' (spells and charms) using incensed seeds ('हरमल') and incantations to regain her estranged lover. Bulleh takes these folk motifs and elevates them to cosmic proportions: the hearth is the fire of Ishq, the incense seeds tossed into the flame are the stars of the cosmos, and the blazing embers are the sun itself. In Stanza 4, he anticipates modern depth psychology and Advaitic cosmology: 'सत्त समुन्दर दिल दे अन्दर'—the seven cosmic oceans do not lie outside, but churn within the human spiritual heart (Qalb). In Stanza 7, he presents a profound mystical riddle (sandhyabhasha / ultabansi): 'ना मैं व्याही ना मैं कवारी, बेटा गोद खिडावांगी' (Neither married nor virgin, I shall play a child in my lap). This denotes the soul that is free from worldly institutional bonds (neither married to social dogma nor uninitiated), yet gives birth to the Christ/Krishna-child of spiritual gnosis (Irfan). Finally, seated upon the terrace of the Spaceless (La-makan), the lover blows the primordial horn (Nada), dissolving all creation back into the Beloved."
 }

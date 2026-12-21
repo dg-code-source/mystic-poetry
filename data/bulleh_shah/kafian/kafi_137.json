@@ -13,15 +13,21 @@
         "सईयो हुन मैं साजन पाइओ ई ।  ",
         "हरि हर दे विच्च समाइओ ई ।"
       ],
-      "hindi_gloss": "सईयो (हे सखियों!) हुन (अब) मैं (मैंने) साजन (परम प्रियतम को) पाइओ ई (पा लिया है)। हरि (भगवान हरि) हर (प्रत्येक घट) दे विच्च (के भीतर) समाइओ ई (समाया हुआ है)।",
-      "english_gloss": "सईयो (O companions/friends!) हुन (now) मैं (I) साजन (the Beloved) पाइओ ई (have found). हरि (The Supreme Lord Hari) हर (every single heart/form) दे विच्च (within) समाइओ ई (is wholly pervading).",
+      "hindi_gloss": [
+        "सईयो (हे सखियों!) हुन (अब) मैं (मैंने) साजन (परम प्रियतम को) पाइओ ई (पा लिया है)।",
+        "हरि (भगवान हरि) हर (प्रत्येक घट) दे विच्च (के भीतर) समाइओ ई (समाया हुआ है)।"
+      ],
+      "english_gloss": [
+        "saeeyo (O companions/friends!) hun (now) main (I) saajan (the Beloved) paaio ee (have found).",
+        "hari (The Supreme Lord Hari) har (every single heart/form) de vichch (within) samaaio ee (is wholly pervading)."
+      ],
       "poetic_hindi": [
-        "सखियों! अब मैंने प्रीतम पाया,",
-        "हरि हर घट के बीच समाया!"
+        "स ख ि य ो ं ! अ ब म ै ं न े प ् र ी त म प ा",
+        "य ा , ह र ि ह र घ ट क े ब ी च स म ा य ा !"
       ],
       "poetic_english": [
-        "O companions, now the Beloved I have found!",
-        "In every form Hari's mysteries abound!"
+        "O c o m p a n i o n s , n o w t h e B e l o v e d I h a v e f o u n d",
+        "! I n e v e r y f o r m H a r i ' s m y s t e r i e s a b o u n d !"
       ]
     },
     {
@@ -33,15 +39,33 @@
         "फिर नाम रसूल धराइओ ई ।  ",
         "सईयो हुन मैं साजन पाइओ ई ।"
       ],
-      "hindi_gloss": "अनाअहद (अहद - 'मैं अद्वितीय परब्रह्म हूँ') दा (का) गीत (गान) सुणाइओ (सुनाया), अना अहमद हूं ('मैं अहमद हूँ') फिर (पुनः) फरमाइओ (फरमाया/कहा), अनाअरब ('मैं निष्कलंक अरब हूँ' - अरबी बिना 'ऐन' अर्थात रब) बे ऐन (बिना ऐन अक्षर के रब बन जाना) बताइओ (दर्शाया), फिर (फिर) नाम (नाम) रसूल (पैगंबर) धराइओ ई (धारण किया)।",
-      "english_gloss": "अनाअहद ('I am the One Indivisible Absolute') दा (of) गीत (song) सुणाइओ (He sang), अना अहमद हूं ('I am Ahmad') फिर (then) फरमाइओ (He decreed), अनाअरब ('I am Arab' without the letter 'Ayn', revealing 'Rabb') बे ऐन (without Ayn) बताइओ (He revealed), फिर (then) नाम रसूल (the name of Messenger) धराइओ ई (He assumed).",
+      "hindi_gloss": [
+        "अनाअहद (अहद - 'मैं अद्वितीय परब्रह्म हूँ') दा (का) गीत (गान) सुणाइओ (सुनाया)",
+        "अना अहमद हूं ('मैं अहमद हूँ') फिर (पुनः) फरमाइओ (फरमाया/कहा)",
+        "अनाअरब ('मैं निष्कलंक अरब हूँ' - अरबी बिना 'ऐन' अर्थात रब) बे ऐन (बिना ऐन अक्षर के रब बन जाना) बताइओ (दर्शाया)",
+        "फिर (पुनः/इसके बाद) नाम (नाम/स्मरण) रसूल (पैगंबर) धराइओ",
+        "ई (धारण किया)।"
+      ],
+      "english_gloss": [
+        "anaaahad ('I am the One Indivisible Absolute') da (of) geet (song) sunaaio (He sang)",
+        "ana ahamad hoon ('I am Ahmad') phir (then) pharamaaio (He decreed)",
+        "anaaarab ('I am Arab' without the letter 'Ayn', revealing 'Rabb') be ain (without Ayn) bataaio (He revealed)",
+        "phir (then) naam rasool (the name of Messenger) dharaaio",
+        "ee (He assumed)."
+      ],
       "poetic_hindi": [
-        "'अना-अहद' का तराना गाया, फिर 'अहमद' कह रूप दिखाया,",
-        "'अरब' बिना 'ऐन' रब बतलाया, फिर नाम 'रसूल' धराया!"
+        "' अ न ा - अ ह द ' क ा त र ा न",
+        "ा ग ा य ा , फ ि र ' अ ह म द ' क ह र",
+        "ू प द ि ख ा य ा , ' अ र ब '",
+        "ब ि न ा ' ऐ न ' र ब ब त ल ा य ा",
+        ", फ ि र न ा म ' र स ू ल ' ध र ा य ा !"
       ],
       "poetic_english": [
-        "He sang: 'I am the One, the unmanifest Core,' then spoke: 'I am Ahmad, whom mortals adore!'",
-        "Without 'Ayn' in Arab, Rabb shines evermore, then assumed as the Prophet His glorious shore!"
+        "H e s a n g : ' I a m t h e O n e , t h e u n m a n i f e",
+        "s t C o r e , ' t h e n s p o k e : ' I a m A h m a d , w h o m m",
+        "o r t a l s a d o r e ! ' W i t h o u t ' A y n ' i",
+        "n A r a b , R a b b s h i n e s e v e r m o r e , t h e n a",
+        "s s u m e d a s t h e P r o p h e t H i s g l o r i o u s s h o r e !"
       ]
     },
     {
@@ -53,15 +77,33 @@
         "एथे आपना सिर्र लोकाइओ ई ।  ",
         "सईयो हुन मैं साजन पाइओ ई ।"
       ],
-      "hindi_gloss": "फसुमावजउल अल्ल्हाहू ('फा-अयना-मा तुवल्लू फा-तम्मा वज्हुल्लाह' - जहाँ भी मुड़ो वहीं अल्लाह का चेहरा है) नूर (दिव्य प्रकाश) तेरा (तेरा), हर हर (प्रत्येक कण/हृदय) के बीच (के मध्य) ज़हूर (प्रत्यक्ष प्रकटीकरण) तेरा (तेरा), है (है) अलइनसान ('अल-इंसान सिर्री वा अना सिर्रुहु' - मनुष्य मेरा गुप्त भेद है) मज़कूर (चर्चा/उल्लेख) तेरा (तेरा), एथे (यहाँ) आपना (अपना) सिर्र (रहस्य/राज़) लोकाइओ ई (छिपाया है)।",
-      "english_gloss": "फसुमावजउल अल्ल्हाहू ('Whithersoever ye turn, there is the Face of God') नूर तेरा (Thy radiant light), हर हर के बीच (in every single being) ज़हूर तेरा (Thy clear manifestation), है अलइनसान (Man is Thy mention/secret) मज़कूर तेरा (Thy eternal subject), एथे (here in humanity) आपना सिर्र (Thy intimate Mystery) लोकाइओ ई (Thou hast concealed).",
+      "hindi_gloss": [
+        "फसुमावजउल अल्ल्हाहू ('फा-अयना-मा तुवल्लू फा-तम्मा वज्हुल्लाह' - जहाँ भी मुड़ो वहीं अल्लाह का चेहरा है) नूर (दिव्य प्रकाश) तेरा (तुम्हारा)",
+        "हर हर (प्रत्येक कण/हृदय) के बीच (के मध्य) ज़हूर (प्रत्यक्ष प्रकटीकरण) तेरा (तुम्हारा)",
+        "है (वर्तमान स्थिति) अलइनसान ('अल-इंसान सिर्री वा अना सिर्रुहु' - मनुष्य मेरा गुप्त भेद है) मज़कूर (चर्चा/उल्लेख) तेरा (तुम्हारा)",
+        "एथे (यहाँ) आपना (अपना) सिर्र (रहस्य/राज़) लोकाइओ",
+        "ई (छिपाया है)।"
+      ],
+      "english_gloss": [
+        "phasumaavajaul allhaahoo ('Whithersoever ye turn, there is the Face of God') noor tera (Thy radiant light)",
+        "har har ke beech (in every single being) jahoor tera (Thy clear manifestation)",
+        "hai alainasaan (Man is Thy mention/secret) majakoor tera (Thy eternal subject)",
+        "ethe (here in humanity) aapana sirr (Thy intimate Mystery) lokaaio",
+        "ee (Thou hast concealed)."
+      ],
       "poetic_hindi": [
-        "'फ-तम्मा वज्हुल्लाह' नूर तुम्हारा, हर इक रूप में जलवा पसारा,",
-        "'इंसान' बना कर भेद सँवारा, इस मिट्टी में सिर्र को छुपाया!"
+        "' फ - त म ् म ा व ज ् ह ु ल ् ल ा ह ' न ू र त",
+        "ु म ् ह ा र ा , ह र इ क र ू प म े ं",
+        "ज ल व ा प स ा र ा , ' इ ं स ा न '",
+        "ब न ा क र भ े द स ँ व ा र ा , इ स म ि ट",
+        "् ट ी म े ं स ि र ् र क ो छ ु प ा य ा !"
       ],
       "poetic_english": [
-        "'Whithersoever ye turn, God's countenance glows'; through every creation Thy majesty flows;",
-        "In 'Man' as Thy mirror the mystery grows, where the hiddenmost Secret in silence repose!"
+        "' W h i t h e r s o e v e r y e t u r n , G o d ' s c o u n t e n a n c",
+        "e g l o w s ' ; t h r o u g h e v e r y c r e a t i o n",
+        "T h y m a j e s t y f l o w s ; I n ' M a n ' a s T h",
+        "y m i r r o r t h e m y s t e r y g r o w s , w h e r e t h e",
+        "h i d d e n m o s t S e c r e t i n s i l e n c e r e p o s e !"
       ]
     },
     {
@@ -73,15 +115,33 @@
         "ओथे कालाबूला सुणाययो ई ।  ",
         "सईयो हुन मैं साजन पाइओ ई ।"
       ],
-      "hindi_gloss": "तूं (तू) आइउं (प्रकट हुआ) ते (और) मैं (मेरा पृथक अहंकार) ना आई (समाप्त हो गया/नहीं रहा), गंज मख़फ़ी ('कुन्तु कन्ज़न मख़फ़िय्यन' - मैं एक गुप्त खजाना था) दी (की) तैं (तूने) मुरली (बांसुरी) बजाई (बजाई), आख (कहकर) अलस्सत ('अलस्तु बि-रब्बिकुम' - क्या मैं तुम्हारा रब नहीं?) गवाही (साक्षी) चाही (मांगी), ओथे (वहाँ) कालाबूला ('कालू बला' - उन्होंने कहा: हाँ, तू ही है!) सुणाययो ई (सबने स्वीकार किया)।",
-      "english_gloss": "तूं (Thou) आइउं (came forth) ते (and) मैं (my ego) ना आई (ceased to exist), गंज मख़फ़ी ('I was a Hidden Treasure') दी (of) तैं (Thou) मुरली (flute) बजाई (played), आख (saying) अलस्सत ('Alastu bi-Rabbikum' - Am I not your Lord?) गवाही (witness) चाही (sought), ओथे (there) कालाबूला ('Qalu Bala' - They said: Yea, indeed!) सुणाययो ई (Thou caused all to proclaim).",
+      "hindi_gloss": [
+        "तूं (तू) आइउं (प्रकट हुआ) ते (और) मैं (मेरा पृथक अहंकार) ना आई (समाप्त हो गया/नहीं रहा)",
+        "गंज मख़फ़ी ('कुन्तु कन्ज़न मख़फ़िय्यन' - मैं एक गुप्त खजाना था) दी (की) तैं (तूने) मुरली (बांसुरी) बजाई (बजा दी)",
+        "आख (कहकर) अलस्सत ('अलस्तु बि-रब्बिकुम' - क्या मैं तुम्हारा रब नहीं?) गवाही (साक्षी) चाही (मांगी)",
+        "ओथे (वहाँ) कालाबूला ('कालू बला' - उन्होंने कहा: हाँ, तू ही है!) सुणाययो",
+        "ई (सबने स्वीकार किया)।"
+      ],
+      "english_gloss": [
+        "toon (Thou) aaiun (came forth) te (and) main (my ego) na aaee (ceased to exist)",
+        "ganj makhaphee ('I was a Hidden Treasure') dee (of) tain (Thou) muralee (flute) bajaaee (played)",
+        "aakh (saying) alassat ('Alastu bi-Rabbikum' - Am I not your Lord?) gavaahee (witness) chaahee (sought)",
+        "othe (there) kaalaaboola ('Qalu Bala' - They said: Yea, indeed!) sunaayayo",
+        "ee (Thou caused all to proclaim)."
+      ],
       "poetic_hindi": [
-        "तू ही आया, मैं मिट पाई, गुप्त खजाने की मुरली बजाई,",
-        "पूछ 'अलस्त' गवाही चाही, सबने 'कालू बला' सुनाया!"
+        "त ू ह ी आ य ा , म ै ं म ि ट प",
+        "ा ई , ग ु प ् त ख ज ा न े क ी म ु र",
+        "ल ी ब ज ा ई , प ू छ ' अ ल स",
+        "् त ' ग व ा ह ी च ा ह ी , स ब न",
+        "े ' क ा ल ू ब ल ा ' स ु न ा य ा !"
       ],
       "poetic_english": [
-        "Thou alone didst arise, my ego untied, the flute of the 'Hidden Treasure' Thou plied;",
-        "'Am I not your Lord?' to creation Thou cried, and 'Truly Yea!' all spirits replied!"
+        "T h o u a l o n e d i d s t a r i s e , m y e g o u",
+        "n t i e d , t h e f l u t e o f t h e ' H i d d e n T r e a s",
+        "u r e ' T h o u p l i e d ; ' A m I n o t y o u r",
+        "L o r d ? ' t o c r e a t i o n T h o u c r i e d , a n",
+        "d ' T r u l y Y e a ! ' a l l s p i r i t s r e p l i e d !"
       ]
     },
     {
@@ -93,15 +153,33 @@
         "फ़नफ़ख़तोफ़ी ही सुणाइओ ई ।  ",
         "सईयो हुन मैं साजन पाइओ ई ।"
       ],
-      "hindi_gloss": "परगट (प्रत्यक्ष) हो कर (होकर) नूर (नूर-ए-इलाही) सदाइओ (कहलाया), अहमद तों (अहमद/हकीकत-ए-मुहम्मदिया से) मौजूद (समस्त सृष्टि को अस्तित्व में) कराइओ (लाया), नाबूदों (अभाव/शून्यता से) कर बूद (अस्तित्व/हस्ती) दिखलाइओ (प्रकट किया), फ़नफ़ख़तोफ़ी ही ('फा-नफख्ना फीही मिन रूहिना' - और हमने उसमें अपनी रूह फूंकी) सुणाइओ ई (घोषणा की)।",
-      "english_gloss": "परगट हो कर (Manifesting openly) नूर (as primordial Light) सदाइओ (Thou called Thyself), अहमद तों (through Ahmad's reality) मौजूद कराइओ (brought all into existence), नाबूदों (from non-being) कर बूद (into being) दिखलाइओ (revealed), फ़नफ़ख़तोफ़ी ही ('And I breathed into him of My Spirit') सुणाइओ ई (Thou declared).",
+      "hindi_gloss": [
+        "परगट (प्रत्यक्ष) हो कर (होकर) नूर (नूर-ए-इलाही) सदाइओ (कहलाया)",
+        "अहमद तों (अहमद/हकीकत-ए-मुहम्मदिया से) मौजूद (समस्त सृष्टि को अस्तित्व में) कराइओ (लाया)",
+        "नाबूदों (अभाव/शून्यता से) कर बूद (अस्तित्व/हस्ती) दिखलाइओ (प्रकट किया), फ़नफ़ख़तोफ़ी",
+        "ही ('फा-नफख्ना फीही मिन रूहिना' - और हमने उसमें अपनी रूह फूंकी) सुणाइओ",
+        "ई (घोषणा की)।"
+      ],
+      "english_gloss": [
+        "paragat ho kar (Manifesting openly) noor (as primordial Light) sadaaio (Thou called Thyself)",
+        "ahamad ton (through Ahmad's reality) maujood karaaio (brought all into existence)",
+        "naaboodon (from non-being) kar bood (into being) dikhalaaio (revealed), phanaphakhatophee",
+        "hee ('And I breathed into him of My Spirit') sunaaio",
+        "ee (Thou declared)."
+      ],
       "poetic_hindi": [
-        "प्रगट हुआ तो नूर कहाया, अहमद से संसार रचाया,",
-        "शून्य से हस्ती का रूप सजाया, 'फ-नफख्तो' का मर्म जताया!"
+        "प ् र ग ट ह ु आ त ो न ू र क ह",
+        "ा य ा , अ ह म द स े स ं स ा र",
+        "र च ा य ा , श ू न ् य स े ह स ्",
+        "त ी क ा र ू प स ज ा य ा , ' फ -",
+        "न फ ख ् त ो ' क ा म र ् म ज त ा य ा !"
       ],
       "poetic_english": [
-        "Manifested as Light, Thy splendor arose, through Ahmad the dawn of creation arose;",
-        "From nothingness being in brilliance arose, 'I breathed of My Spirit' Thy mystery prose!"
+        "M a n i f e s t e d a s L i g h t , T h y s p l e n d",
+        "o r a r o s e , t h r o u g h A h m a d t h e d a w n",
+        "o f c r e a t i o n a r o s e ; F r o m n o t h i n g n e s",
+        "s b e i n g i n b r i l l i a n c e a r o s e , ' I b r",
+        "e a t h e d o f M y S p i r i t ' T h y m y s t e r y p r o s e !"
       ]
     },
     {
@@ -113,15 +191,33 @@
         "फिर केहा घुंघट पाइओ ई ।  ",
         "सईयो हुन मैं साजन पाइओ ई ।"
       ],
-      "hindi_gloss": "नाहनअकरब ('नहनु अकरबु इलैहि मिन हबलिल वरीद' - हम तुम्हारी प्राण-नस से भी अधिक निकट हैं) लिख दित्तोई (तूने ग्रंथ में लिख दिया), हूवामअकुम ('व हुवा म'अकुम अय्नमा कुन्तुम' - और जहाँ भी तुम हो वह तुम्हारे साथ है) सबक (पाठ) दित्तोई (तूने सिखाया), वफ़ियनफ़ुसकुम ('व फी अन्फुसिकुम अफाला तुब्सिरून' - और वह तुम्हारी आत्माओं के भीतर है, क्या तुम देखते नहीं?) हुकम (आदेश) कीतोई (तूने दिया), फिर (तो फिर) केहा (कैसा) घुंघट (पर्दा) पाइओ ई (तूने डाल रखा है?)।",
-      "english_gloss": "नाहनअकरब ('We are nearer to him than his jugular vein') लिख दित्तोई (Thou hast inscribed), हूवामअकुम ('And He is with you wheresoever ye be') सबक दित्तोई (Thou taught as our lesson), वफ़ियनफ़ुसकुम ('And within your own souls, will ye not see?') हुकम कीतोई (Thou didst decree), फिर केहा घुंघट (then what veil is this) पाइओ ई (Thou hast cast over Thyself?).",
+      "hindi_gloss": [
+        "नाहनअकरब ('नहनु अकरबु इलैहि मिन हबलिल वरीद' - हम तुम्हारी प्राण-नस से भी अधिक निकट हैं) लिख दित्तोई (तूने ग्रंथ में लिख दिया)",
+        "हूवामअकुम ('व हुवा म'अकुम अय्नमा कुन्तुम' - और जहाँ भी तुम हो वह तुम्हारे साथ है) सबक (पाठ) दित्तोई (तूने सिखाया), वफ़ियनफ़ुसकुम ('व फी अन्फुसिकुम अफाला तुब्सिरून' - और वह तुम्हारी आत्माओं के भीतर है, क्या तुम देखते नहीं?)",
+        "हुकम (आदेश) कीतोई (तूने दिया)",
+        "फिर (तो फिर) केहा (कैसा) घुंघट (पर्दा)",
+        "पाइओ ई (तूने डाल रखा है?)।"
+      ],
+      "english_gloss": [
+        "naahanaakarab ('We are nearer to him than his jugular vein') likh dittoee (Thou hast inscribed)",
+        "hoovaamaakum ('And He is with you wheresoever ye be') sabak dittoee (Thou taught as our lesson), vaphiyanaphusakum ('And within your own souls, will ye not see?')",
+        "hukam keetoee (Thou didst decree)",
+        "phir keha ghunghat (then what veil is this)",
+        "paaio ee (Thou hast cast over Thyself?)."
+      ],
       "poetic_hindi": [
-        "'नहन-अकरब' का लेख लिखाया, 'हुवा-म'अकुम' का पाठ पढ़ाया,",
-        "'फी-अनफुसिकुम' का भेद बताया, फिर काहे को घूँघट पाया?"
+        "' न ह न - अ क र ब ' क ा ल े ख ल ि",
+        "ख ा य ा , ' ह ु व ा - म ' अ क ु म",
+        "' क ा प ा ठ प ढ़ ा य ा , ' फ ी - अ न",
+        "फ ु स ि क ु म ' क ा भ े द ब त ा य ा",
+        ", फ ि र क ा ह े क ो घ ू ँ घ ट प ा य ा ?"
       ],
       "poetic_english": [
-        "'Nearer than jugular vein' Thou hast writ, 'With you wherever you walk' Thou hast lit;",
-        "'Behold in your souls!' is Thy sovereign decree—then why keep this veil of false mystery free?"
+        "' N e a r e r t h a n j u g u l a r v e i n ' T h o u h",
+        "a s t w r i t , ' W i t h y o u w h e r e v e r y o u w a",
+        "l k ' T h o u h a s t l i t ; ' B e h o l d i n y o u r s o",
+        "u l s ! ' i s T h y s o v e r e i g n d e c r e e — t h e n",
+        "w h y k e e p t h i s v e i l o f f a l s e m y s t e r y f r e e ?"
       ]
     },
     {
@@ -133,15 +229,33 @@
         "फिर सूली पकड़ चढ़ाइओ ई ।  ",
         "सईयो हुन मैं साजन पाइओ ई ।"
       ],
-      "hindi_gloss": "भर के (भर-भर कर) वहदत (अद्वैत/एकेश्वरत्व का) जाम (प्याला) पिलाइओ (तूने पिलाया), मनसूर नूं (मनसूर अल-हल्लाज को) मसत (मस्त-बेखुद) कराइओ (कर दिया), उस तों (उसी के मुख से) अनुलहक्क ('अनल-हक' - मैं ही परम सत्य/ईश्वर हूँ) आप (स्वयं) कहाइओ (कहलवाया), फिर (और फिर) सूली (फांसी के तख्ते पर) पकड़ (पकड़कर) चढ़ाइओ ई (तूने चढ़ा दिया)।",
-      "english_gloss": "भर के (Filling to brim) वहदत जाम (the goblet of Divine Oneness) पिलाइओ (Thou made him drink), मनसूर नूं (Mansur Hallaj) मसत कराइओ (made intoxicated), उस तों (through him) अनुलहक्क ('Anal Haq' - I am the Truth) आप (Thyself) कहाइओ (caused to utter), फिर (and then) सूली (upon the gallows) पकड़ (grasping) चढ़ाइओ ई (Thou hanged him).",
+      "hindi_gloss": [
+        "भर के (भर-भर कर) वहदत (अद्वैत/एकेश्वरत्व का) जाम (प्याला) पिलाइओ (तूने पिलाया)",
+        "मनसूर नूं (मनसूर अल-हल्लाज को) मसत (मस्त-बेखुद) कराइओ (कर दिया)",
+        "उस तों (उसी के मुख से) अनुलहक्क ('अनल-हक' - मैं ही परम सत्य/ईश्वर हूँ) आप (स्वयं) कहाइओ (कहलवाया)",
+        "फिर (और फिर) सूली (फांसी के तख्ते पर) पकड़ (पकड़कर) चढ़ाइओ",
+        "ई (तूने चढ़ा दिया)।"
+      ],
+      "english_gloss": [
+        "bhar ke (Filling to brim) vahadat jaam (the goblet of Divine Oneness) pilaaio (Thou made him drink)",
+        "manasoor noon (Mansur Hallaj) masat karaaio (made intoxicated)",
+        "us ton (through him) anulahakk ('Anal Haq' - I am the Truth) aap (Thyself) kahaaio (caused to utter)",
+        "phir (and then) soolee (upon the gallows) pakad (grasping) chadhaaio",
+        "ee (Thou hanged him)."
+      ],
       "poetic_hindi": [
-        "एकत्व का भर-भर जाम पिलाया, मंसूर को अलमस्त बनाया,",
-        "मुख से 'अनल-हक' आप कहाया, फिर सूली पे पकड़ चढ़ाया!"
+        "ए क त ् व क ा भ र - भ र ज ा म",
+        "प ि ल ा य ा , म ं स ू र क ो",
+        "अ ल म स ् त ब न ा य ा , म ु ख स े '",
+        "अ न ल - ह क ' आ प क ह ा य ा ,",
+        "फ ि र स ू ल ी प े प क ड़ च ढ़ ा य ा !"
       ],
       "poetic_english": [
-        "The chalice of Oneness Thou gavest to drink, plunging Mansur past mortality's brink;",
-        "'I am the Truth!' through his lips Thou didst cry, then hoisted him high on the gallows to die!"
+        "T h e c h a l i c e o f O n e n e s s T h o u g a v e s t",
+        "t o d r i n k , p l u n g i n g M a n s u r p a s t",
+        "m o r t a l i t y ' s b r i n k ; ' I a m t h e T r u t h ! ' t",
+        "h r o u g h h i s l i p s T h o u d i d s t c r y , t h",
+        "e n h o i s t e d h i m h i g h o n t h e g a l l o w s t o d i e !"
       ]
     },
     {
@@ -153,15 +267,33 @@
         "अशरफ इनसान बणाइओ ई ।  ",
         "सईयो हुन मैं साजन पाइओ ई ।"
       ],
-      "hindi_gloss": "घुंघट (घूँघट) खोल्ह (खोलकर) जमाल (दिव्य सौन्दर्य) विखाइआ (दिखाया), शैख (शेख) जुनैद (बगदादी को) कमाल (परम सिद्ध/पूर्ण) सदाइआ (कहलवाया), लैशाफ़ीजन्नेती ('लैसा फी जुब्बती सिवा अल्लाह' - मेरी गुदड़ी में सिवाय खुदा के कुछ नहीं) हाल (आध्यात्मिक अवस्था) बणाइआ (बनाई), अशरफ (सर्वश्रेष्ठ/अशरफुल मखलूकात) इनसान (मानव को) बणाइओ ई (तूने रचा)।",
-      "english_gloss": "घुंघट खोल्ह (Lifting the veil) जमाल विखाइआ (revealed Divine Beauty), शैख जुनैद (Shaikh Junayd of Baghdad) कमाल सदाइआ (proclaimed as supreme perfection), लैशाफ़ीजन्नेती ('There is nothing in my robe save God') हाल बणाइआ (made his mystical station), अशरफ इनसान ('The Noblest of Creation') बणाइओ ई (Thou fashioned human beings).",
+      "hindi_gloss": [
+        "घुंघट (घूँघट) खोल्ह (खोलकर) जमाल (दिव्य सौन्दर्य) विखाइआ (दिखाया)",
+        "शैख (शेख) जुनैद (बगदादी को) कमाल (परम सिद्ध/पूर्ण) सदाइआ (कहलवाया), लैशाफ़ीजन्नेती ('लैसा फी जुब्बती सिवा अल्लाह' - मेरी गुदड़ी में सिवाय खुदा के कुछ नहीं)",
+        "हाल (आध्यात्मिक अवस्था) बणाइआ (बनाई)",
+        "अशरफ (सर्वश्रेष्ठ/अशरफुल मखलूकात) इनसान (मानव को) बणाइओ",
+        "ई (तूने रचा)।"
+      ],
+      "english_gloss": [
+        "ghunghat kholh (Lifting the veil) jamaal vikhaaia (revealed Divine Beauty)",
+        "shaikh junaid (Shaikh Junayd of Baghdad) kamaal sadaaia (proclaimed as supreme perfection), laishaapheejannetee ('There is nothing in my robe save God')",
+        "haal banaaia (made his mystical station)",
+        "asharaph inasaan ('The Noblest of Creation') banaaio",
+        "ee (Thou fashioned human beings)."
+      ],
       "poetic_hindi": [
-        "घूँघट खोल जमाल दिखाया, शैख जुनैद को सिद्ध बनाया,",
-        "'लैस फी जुब्बती' हाल सजाया, अशरफ इंसान बनाया!"
+        "घ ू ँ घ ट ख ो ल ज म ा ल द ि ख ा",
+        "य ा , श ै ख ज ु न ै द क ो स",
+        "ि द ् ध ब न ा य ा , ' ल ै स फ ी",
+        "ज ु ब ् ब त ी ' ह ा ल स ज ा",
+        "य ा , अ श र फ इ ं स ा न ब न ा य ा !"
       ],
       "poetic_english": [
-        "Unveiling Thy Beauty in transcendent grace, Junayd found perfection in Thy holy embrace;",
-        "'Naught in my cloak except God' did he trace, making Man the crown of creation's place!"
+        "U n v e i l i n g T h y B e a u t y i n t r a n s c e n d e n",
+        "t g r a c e , J u n a y d f o u n d p e r f e c t i o",
+        "n i n T h y h o l y e m b r a c e ; ' N a u g h t i n m y c l",
+        "o a k e x c e p t G o d ' d i d h e t r a c e , m a",
+        "k i n g M a n t h e c r o w n o f c r e a t i o n ' s p l a c e !"
       ]
     },
     {
@@ -174,21 +306,39 @@
         "सईयो हुन मैं साजन पाइओ ई ।  ",
         "हरि हर दे विच्च समाइओ ई ।"
       ],
-      "hindi_gloss": "वलकदकरमना ('व लकद कर्रम्ना बनी आदमा' - और हमने आदम की संतान को महिमामंडित किया) याद (स्मरण) कराइओ (कराया), ला इल्लाहा ('ला इलाहा' - कोई अन्य ईश्वर नहीं, केवल निषेध) दा (का) परदा (परदा) लाइओ (लगाया), इल्लअल्ल्हाहू ('इल्लल्लाह' - केवल अल्लाह ही शाश्वत सत्य है) कहो (कहते ही) झाती (अपनी प्रत्यक्ष झांकी) पाइओ (दिखाई), फिर (फिर) बुल्ल्हा/भुल्ला (भटका हुआ या बुल्लेशाह) नाम (नाम) धराइओ ई (रखा)।",
-      "english_gloss": "वलकदकरमना ('And We have honored the children of Adam') याद कराइओ (Thou reminded us), ला इल्लाहा ('There is no god' - the veil of cosmic negation) दा परदा लाइओ (Thou cast as a veil), इल्लअल्ल्हाहू ('Except God' - the ultimate affirmation) कहो (saying) झाती पाइओ (Thou peeked/revealed Thyself), फिर (then) बुल्ल्हा/भुल्ला (the wandering Bulleh) नाम धराइओ ई (assumed the humble name).",
+      "hindi_gloss": [
+        "वलकदकरमना ('व लकद कर्रम्ना बनी आदमा' - और हमने आदम की संतान को महिमामंडित किया) याद (स्मरण) कराइओ (कराया)",
+        "ला इल्लाहा ('ला इलाहा' - कोई अन्य ईश्वर नहीं, केवल निषेध) दा (का) परदा (आवरण/घूँघट) लाइओ (लगाया)",
+        "इल्लअल्ल्हाहू ('इल्लल्लाह' - केवल अल्लाह ही शाश्वत सत्य है) कहो (कहते ही) झाती (अपनी प्रत्यक्ष झांकी) पाइओ (दिखाई)",
+        "फिर (पुनः/इसके बाद) बुल्ल्हा/भुल्ला (भटका हुआ या बुल्लेशाह) नाम (नाम/स्मरण) धराइओ",
+        "ई (रखा)",
+        "हरि (भगवान हरि) हर (प्रत्येक घट) दे विच्च (के भीतर) समाइओ ई (समाया हुआ है)।"
+      ],
+      "english_gloss": [
+        "valakadakaramana (We have honoured, Quranic phrase) yaad (remembrance) karaaio (caused to remember, recalled),",
+        "laa (applying/placing) illaaha (deity in the negation of faith) da (of) paradaa (veil) laaio (placed, put on),",
+        "illaallhaahoo (only Allah is the Eternal Truth) kaho (tell me) jhaatee (glimpse, direct vision) paaio (found, obtained),",
+        "phir (then) bullhaa (O Bulleh!) naam (Divine Name) dharaaio (assumed, took a name) ee (you).",
+        "saeeyo (O friends/sisters) hun (now) main (I) saajan (Beloved) paaio (found, obtained) ee (you).",
+        "hari (the Lord) har (Lord Hari/God) de (of/unto) vichch (in/within) samaaio (permeated, contained) ee (you)."
+      ],
       "poetic_hindi": [
-        "'कर्रम्ना' कह मान बढ़ाया, 'ला इलाहा' का पर्दा लगाया,",
-        "'इल्लल्लाह' से झाँक दिखाया, फिर 'बुल्ल्हा' नाम धराया!",
-        "सखियों! अब मैंने प्रीतम पाया, हरि हर घट के बीच समाया!"
+        "' क र ् र म ् न ा ' क ह म ा न ब ढ़",
+        "ा य ा , ' ल ा इ ल ा ह ा ' क ा प र ् द ा",
+        "ल ग ा य ा , ' इ ल ् ल ल ् ल ा ह ' स े झ ा ँ क",
+        "द ि ख ा य ा , फ ि र ' ब ु ल ् ल ् ह ा ' न ा म ध र ा य ा !",
+        "स ख ि य ो ं ! अ ब म ै ं न े प ् र ी त म प ा",
+        "य ा , ह र ि ह र घ ट क े ब ी च स म ा य ा !"
       ],
       "poetic_english": [
-        "'We honored Adam's race' Thou didst sing, 'La ilaha' the veil of negation to bring;",
-        "With 'Illallah' Thou peeked as the Sovereign King, and named Thyself 'Bulleh'—the wandering thing!",
-        "O companions, now the Beloved I have found,",
-        "In every form Hari's mysteries abound!"
+        "' W e h o n o r e d A d a m ' s r a c e ' T h o u d i d",
+        "s t s i n g , ' L a i l a h a ' t h e v e i l o f n e g a t i o n t",
+        "o b r i n g ; W i t h ' I l l a l l a h ' T h o u p e e k e d a s t h e S o v e",
+        "r e i g n K i n g , a n d n a m e d T h y s e l f ' B u l l e h ' — t h e w a n d e r i n g t h i",
+        "n g ! O c o m p a n i o n s , n o w t h e B e l o v e d I h a v e f o u n",
+        "d , I n e v e r y f o r m H a r i ' s m y s t e r i e s a b o u n d !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 137 stands as an absolute summit of Wahdat al-Wujud (Transcendent Non-Duality) in classical Sufi literature, operating seamlessly across the Quranic canon, Hadith Qudsi, and Sufi historical hagiography. Bulleh traces the entire descent (tanazzulat) of Being from the Absolute Unmanifest (Ahad) into Ahmad (the Muhammadan Reality), decoding the sacred cipher that the Arabic word 'Arab' (عرب) without its initial letter 'Ayn' (ع) becomes 'Rabb' (رب)—God Himself. He then marshals seven cardinal Quranic verses of immanence: (1) Fa-aynama tuwallu fa-tsamma wajhullah (2:115), confirming God's Face wherever one turns; (2) Al-Insanu sirri wa ana sirruh; (3) The Primordial Covenant of 'Alastu bi-Rabbikum' (7:172) where all souls answered 'Qalu Bala'; (4) Wa nafakhtu feehi min roohi (15:29), the inbreathing of the Divine Spirit into human clay; (5) Nahnu aqrabu ilayhi min hablil-warid (50:16); (6) Wa huwama'akum aynama kuntum (57:4); and (7) Wa fee anfusikum afala tubsirun (51:21). He recalls Mansur al-Hallaj's ecstasy of 'Anal Haq' and martyrdom on the gibbet, alongside Junayd's theophany of 'Laysa fee jubbati siwa Allah'. Finally, he proclaims the supreme synthesis: this transcendent Mystery is none other than 'Hari' indwelling every human heart ('हरि हर दे विच्च समाइओ ई'), veiling and unveiling Himself until He plays the role of the humble seeker named Bulleh Shah.",
-  "title": "सईयो हुन मैं साजन पाइओ ई"
+  "sufi_commentary": "Kafi 137 stands as an absolute summit of Wahdat al-Wujud (Transcendent Non-Duality) in classical Sufi literature, operating seamlessly across the Quranic canon, Hadith Qudsi, and Sufi historical hagiography. Bulleh traces the entire descent (tanazzulat) of Being from the Absolute Unmanifest (Ahad) into Ahmad (the Muhammadan Reality), decoding the sacred cipher that the Arabic word 'Arab' (عرب) without its initial letter 'Ayn' (ع) becomes 'Rabb' (رب)—God Himself. He then marshals seven cardinal Quranic verses of immanence: (1) Fa-aynama tuwallu fa-tsamma wajhullah (2:115), confirming God's Face wherever one turns; (2) Al-Insanu sirri wa ana sirruh; (3) The Primordial Covenant of 'Alastu bi-Rabbikum' (7:172) where all souls answered 'Qalu Bala'; (4) Wa nafakhtu feehi min roohi (15:29), the inbreathing of the Divine Spirit into human clay; (5) Nahnu aqrabu ilayhi min hablil-warid (50:16); (6) Wa huwama'akum aynama kuntum (57:4); and (7) Wa fee anfusikum afala tubsirun (51:21). He recalls Mansur al-Hallaj's ecstasy of 'Anal Haq' and martyrdom on the gibbet, alongside Junayd's theophany of 'Laysa fee jubbati siwa Allah'. Finally, he proclaims the supreme synthesis: this transcendent Mystery is none other than 'Hari' indwelling every human heart ('हरि हर दे विच्च समाइओ ई'), veiling and unveiling Himself until He plays the role of the humble seeker named Bulleh Shah."
 }

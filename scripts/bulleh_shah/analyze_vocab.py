@@ -1,11 +1,14 @@
+import os
 import sys, json, re
 from collections import Counter
 
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
 sys.stdout.reconfigure(encoding='utf-8')
-lex = json.load(open('data/punjabi_sufi_lexicon.json', encoding='utf-8'))
+lex = json.load(open(os.path.join(DATA_DIR, 'punjabi_sufi_lexicon.json'), encoding='utf-8'))
 counts = Counter()
 for fname in ['dohre.json', 'gandhan.json', 'siharfian.json']:
-    data = json.load(open(f'data/raw_extracted/{fname}', encoding='utf-8'))
+    data = json.load(open(os.path.join(DATA_DIR, 'raw_extracted', fname), encoding='utf-8'))
     txt = json.dumps(data, ensure_ascii=False)
     raw_words = re.findall(r'[\u0900-\u097F]+', txt)
     for rw in raw_words:

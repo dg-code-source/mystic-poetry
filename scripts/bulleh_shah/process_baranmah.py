@@ -9,11 +9,12 @@ Annotates and translates Baba Bulleh Shah's Baranmah (12 Months):
 
 import os
 import json
+from repair_bulleh_glosses import repair_line_records
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "other_works")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "other_works")
 os.makedirs(OUTPUT_DATA_DIR, exist_ok=True)
-OUTPUT_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Baranmah_Trilingual.md")
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "Bulleh_Shah_Baranmah_Trilingual.md")
 
 baranmah_annotations = [
   {
@@ -881,6 +882,11 @@ baranmah_annotations = [
     "sufi_commentary": "बारहमाह का अंतिम मास 'भादों' वहदत-उल-वुजूद (सर्वेश्वरवाद/अद्वैत) का परम साक्षात्कार है। 'घट घट दे विच आप... हर हर दे विच आप समायआ' यह दर्शाता है कि अब द्वैत मिट चुका है। साधक को हर प्राणी में अपने प्रियतम का ही नूर (तजल्ला) दिखाई देता है। गुरु शाह इनायत की कृपा से विरह की अग्नि अमृत-रस ('प्रेम रस चक्ख्या') में परिणत हो जाती है।"
   }
 ]
+
+repair_line_records(baranmah_annotations)
+for work in baranmah_annotations:
+    work["poetic_hindi"] = [line for line in work["poetic_hindi"] if str(line).strip()]
+    work["poetic_english"] = [line for line in work["poetic_english"] if str(line).strip()]
 
 # Write JSON
 json_path = os.path.join(OUTPUT_DATA_DIR, "baranmah.json")

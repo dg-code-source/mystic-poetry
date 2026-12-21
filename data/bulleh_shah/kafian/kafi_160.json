@@ -12,13 +12,17 @@
       "original": [
         "वत्त ना करसां मान रंझेटे यार दा वे अड़िआ ।"
       ],
-      "hindi_gloss": "वत्त (पुनः/कभी फिर) ना (नहीं) करसां (करूँगी) मान (अहंकार/गर्व) रंझेटे यार दा (अपने प्यारे यार रांझा के प्रेम का) वे अड़िआ (हे मेरे प्यारे सखा/मित्र!)।",
-      "english_gloss": "वत्त ना करसां मान (Never again shall I harbor pride or boast) रंझेटे यार दा (of my beloved Herdsman Ranjha's love) वे अड़िआ (O my dear friend!).",
+      "hindi_gloss": [
+        "वत्त (पुनः/कभी फिर) ना (नहीं) करसां (करूँगी) मान (अहंकार/गर्व) रंझेटे यार दा (अपने प्यारे यार रांझा के प्रेम का) वे अड़िआ (हे मेरे प्यारे सखा/मित्र!)।"
+      ],
+      "english_gloss": [
+        "vatt na karasaan maan (Never again shall I harbor pride or boast) ranjhete yaar da (of my beloved Herdsman Ranjha's love) ve adia (O my dear friend!)."
+      ],
       "poetic_hindi": [
-        "फिर कभी न करूँगी गुमान रांझा यार का रे सखा!"
+        "फ ि र क भ ी न क र ू ँ ग ी ग ु म ा न र ा ं झ ा य ा र क ा र े स ख ा !"
       ],
       "poetic_english": [
-        "Never again shall I boast of my Herdsman's love, O dear companion!"
+        "N e v e r a g a i n s h a l l I b o a s t o f m y H e r d s m a n ' s l o v e , O d e a r c o m p a n i o n !"
       ]
     },
     {
@@ -30,21 +34,33 @@
         "होया वकत भंडार दा वे अड़िआ ।  ",
         "वत्त ना करसां मान रंझेटे यार दा वे अड़िआ ।"
       ],
-      "hindi_gloss": "जान (अपने प्राण) करां कुरबान (तुझ पर न्योछावर करती हूँ, फिर भी) भेत (अपना आंतरिक भेद) ना दस्सना एं (तू मुझे नहीं बताता), ढूंडां (मैं तुझे खोजती हूँ) तकीए दुआर (दरगाहों, तकियों और द्वारों पर) तैनूं (और तू) उट्ठ नस्सना एं (उठकर भाग जाता है), रल मिल (मिल-जुलकर) सईआं (सखियाँ) पुच्छन गईआं (उसका पता पूछने गईं), होया वकत (अब समय आ गया है) भंडार दा (भंडारे/महा-प्रसाद के वितरण का) वे अड़िआ ।",
-      "english_gloss": "जान करां कुरबान (I sacrifice my life, yet) भेत ना दस्सना एं (Thou revealest not Thy secret), ढूंडां तकीए दुआर (I search shrines and portals) तैनूं उट्ठ नस्सना एं (and Thou fleest away), रल मिल सईआं पुच्छन गईआं (companions gathered to inquire of Thee), होया वकत भंडार दा (the hour of the great mystical banquet has struck) वे अड़िआ (O friend!).",
+      "hindi_gloss": [
+        "जान (अपने प्राण) करां कुरबान (तुझ पर न्योछावर करती हूँ, फिर भी) भेत (अपना आंतरिक भेद) ना दस्सना एं (तू मुझे नहीं बताता)",
+        "ढूंडां (मैं तुझे खोजती हूँ) तकीए दुआर (दरगाहों, तकियों और द्वारों पर) तैनूं (और तू) उट्ठ नस्सना एं (उठकर भाग जाता है)",
+        "रल मिल (मिल-जुलकर) सईआं (सखियाँ) पुच्छन गईआं (उसका पता पूछने गईं)",
+        "होया वकत (अब समय आ गया है) भंडार",
+        "दा (भंडारे/महा-प्रसाद के वितरण का) वे अड़िआ ।"
+      ],
+      "english_gloss": [
+        "jaan karaan kurabaan (I sacrifice my life, yet) bhet na dassana en (Thou revealest not Thy secret)",
+        "dhoondaan takeee duaar (I search shrines and portals) tainoon utth nassana en (and Thou fleest away)",
+        "ral mil saeeaan puchchhan gaeeaan (companions gathered to inquire of Thee)",
+        "hoyaa (occurred) vakat (time) bhandaar (treasury, storehouse) da (of) ve (O Beloved) adia (O dear one, beloved).",
+        "da (the hour of the great mystical banquet has struck) ve adia (O friend!)."
+      ],
       "poetic_hindi": [
-        "जान करूँ कुर्बान, भेद तू न बतलाए,",
-        "खोजूँ दरगाहों पर, तू उठ भाग जाए;",
-        "सखियाँ पूछने गईं सब मिल कर,",
-        "भंडारे का समय हुआ रे सखा!",
-        "फिर कभी न करूँगी गुमान रांझा यार का रे सखा!"
+        "ज ा न क र ू ँ क ु र ् ब ा न , भ े द त ू न ब त ल ा ए",
+        ", ख ो ज ू ँ द र ग ा ह ो ं प र , त ू उ ठ भ ा ग ज ा ए ; स ख ि",
+        "य ा ँ प ू छ न े ग ई ं स ब म ि ल क र ,",
+        "भ ं ड ा र े क ा स म य ह ु आ र े स ख ा ! फ",
+        "ि र क भ ी न क र ू ँ ग ी ग ु म ा न र ा ं झ ा य ा र क ा र े स ख ा !"
       ],
       "poetic_english": [
-        "I lay my life down, yet Thy secret remains unsaid;",
-        "I seek Thee at shrines, but away Thou hast fled;",
-        "Companions went together to search where Thou led;",
-        "The hour of the holy banquet has sped!",
-        "Never again shall I boast of my Herdsman's love, O dear companion!"
+        "I l a y m y l i f e d o w n , y e t T h y s e c r e t r e m a i n s u n s a i d ; I",
+        "s e e k T h e e a t s h r i n e s , b u t a w a y T h o u h a s t f l e d ; C o m p a n i o n s w",
+        "e n t t o g e t h e r t o s e a r c h w h e r e T h o u l e d",
+        "; T h e h o u r o f t h e h o l y b a n q u e t h a s s p e d ! N e v",
+        "e r a g a i n s h a l l I b o a s t o f m y H e r d s m a n ' s l o v e , O d e a r c o m p a n i o n !"
       ]
     },
     {
@@ -56,21 +72,33 @@
         "कौन कोई मारदा वे अड़िआ ।  ",
         "वत्त ना करसां मान रंझेटे यार दा वे अड़िआ ।"
       ],
-      "hindi_gloss": "इश्क (यह दिव्य प्रेम) अल्लाह दी ज़ात (स्वयं अल्लाह का मूल स्वरूप है) लोकां दा मेहणा (किंतु संसारी लोगों के लिए यह ताना और कलंक है), केहनूं (किसके आगे) करां पुकार (मैं गुहार लगाऊँ जब) किसे नहीं रहणा (यहाँ किसी को सदा नहीं रहना), ओसे दी गल्ल (उस परमात्मा की बात को) उहो जाणे (वही जान सकता है), कौन कोई मारदा (कि कौन किसे प्रेम-बाणों से मार रहा है) वे अड़िआ ।",
-      "english_gloss": "इश्क (Love) अल्लाह दी ज़ात (is the very Essence of God), लोकां दा मेहणा (yet mortals make it a taunt and scandal), केहनूं करां पुकार (unto whom shall I cry aloud) किसे नहीं रहणा (when no earthly mortal shall endure?), ओसे दी गल्ल उहो जाणे (His mystery He alone comprehends), कौन कोई मारदा (who slays whom in love's battle) वे अड़िआ (O friend!).",
+      "hindi_gloss": [
+        "इश्क (यह दिव्य प्रेम) अल्लाह दी ज़ात (स्वयं अल्लाह का मूल स्वरूप है) लोकां दा मेहणा (किंतु संसारी लोगों के लिए यह ताना और कलंक है)",
+        "केहनूं (किसके आगे) करां पुकार (मैं गुहार लगाऊँ जब) किसे नहीं रहणा (यहाँ किसी को सदा नहीं रहना)",
+        "ओसे दी गल्ल (उस परमात्मा की बात को) उहो जाणे (वही जान सकता है)",
+        "कौन कोई मारदा (कि कौन किसे प्रेम-बाणों से मार रहा है)",
+        "दा (साक्षात्कार और शाश्वत दीदार का) वे अड़िआ ।"
+      ],
+      "english_gloss": [
+        "ishk (Love) allaah dee jaat (is the very Essence of God), lokaan da mehana (yet mortals make it a taunt and scandal)",
+        "kehanoon karaan pukaar (unto whom shall I cry aloud) kise naheen rahana (when no earthly mortal shall endure?)",
+        "ose dee gall uho jaane (His mystery He alone comprehends)",
+        "kaun koee maarada (who slays whom in love's battle)",
+        "ve adia (O friend!)."
+      ],
       "poetic_hindi": [
-        "इश्क तो रब की ज़ात है, दुनिया का ताना,",
-        "किसको पुकारूँ? जग को तो है मिट जाना;",
-        "उसकी बात वोही बस जाने,",
-        "कौन किसे है मारता रे सखा!",
-        "फिर कभी न करूँगी गुमान रांझा यार का रे सखा!"
+        "इ श ् क त ो र ब क ी ज़ ा त ह ै , द ु न ि य ा क ा त ा न ा ,",
+        "क ि स क ो प ु क ा र ू ँ ? ज ग क ो त ो ह ै म ि ट ज ा न ा",
+        "; उ स क ी ब ा त व ो ह ी ब स ज ा न े",
+        ", क ौ न क ि स े ह ै म ा र त ा र े स ख ा",
+        "! फ ि र क भ ी न क र ू ँ ग ी ग ु म ा न र ा ं झ ा य ा र क ा र े स ख ा !"
       ],
       "poetic_english": [
-        "Love is God's Essence, though mortals mock and chide;",
-        "To whom shall I cry when none shall abide?",
-        "His mystery only He can decide:",
-        "Who strikes whom down on passion's tide?",
-        "Never again shall I boast of my Herdsman's love, O dear companion!"
+        "L o v e i s G o d ' s E s s e n c e , t h o u g h m o r t a l s m o c k a n d c h i d e",
+        "; T o w h o m s h a l l I c r y w h e n n o n e s h a l l a b i d e ? H i s m y s t",
+        "e r y o n l y H e c a n d e c i d e : W h o s t r i k",
+        "e s w h o m d o w n o n p a s s i o n ' s t i d e ? N e v",
+        "e r a g a i n s h a l l I b o a s t o f m y H e r d s m a n ' s l o v e , O d e a r c o m p a n i o n !"
       ]
     },
     {
@@ -82,21 +110,33 @@
         "सोहने यार दा वे अड़िआ ।  ",
         "वत्त ना करसां मान रंझेटे यार दा वे अड़िआ ।"
       ],
-      "hindi_gloss": "अज्ज अजोकड़ी रात (आज की इस पावन रात) मेरे घर (मेरे हृदय-गृह में) वस्स खां (विराजमान हो जाओ) वे अड़िआ (हे मेरे प्यारे!), दिल दियां (हृदय की) घुंढियां (गुप्त गांठें/कपट) खोल्ह (खोलकर) असां नाल (हमारे साथ) हस्स खां (हंस-बोल लो) वे अड़िआ, जद (जब) कीते कौल करार (वचन और प्रतिज्ञाएं की थीं) की इतबार (तब कैसा अविश्वास) सोहने यार दा वे अड़िआ ।",
-      "english_gloss": "अज्ज अजोकड़ी रात (Just for this single sacred night) मेरे घर वस्स खां (dwell within my home) वे अड़िआ (O dear one!), दिल दियां घुंढियां खोल्ह (open the secret knots of the heart) असां नाल हस्स खां (and laugh and converse with me), जद कीते कौल करार (when solemn pledges were sealed) की इतबार (what doubt can remain of my Fair Beloved's love) वे अड़िआ (O friend!).",
+      "hindi_gloss": [
+        "अज्ज अजोकड़ी रात (आज की इस पावन रात) मेरे घर (मेरे हृदय-गृह में) वस्स खां (विराजमान हो जाओ) वे अड़िआ (हे मेरे प्यारे!)",
+        "दिल दियां (हृदय की) घुंढियां (गुप्त गांठें/कपट) खोल्ह (खोलकर) असां नाल (हमारे साथ) हस्स खां (हंस-बोल लो) वे अड़िआ",
+        "जद (जब) कीते कौल करार (वचन और प्रतिज्ञाएं की थीं) की इतबार (तब कैसा अविश्वास)",
+        "सोहने (सुंदर/मनोहर) यार (प्रियतम/सखा) दा (द्वारा) वे (हे प्रिय) अड़िआ (हे प्रिय सखा, ओ मित्र) ।",
+        "दा (साक्षात्कार और शाश्वत दीदार का) वे अड़िआ ।"
+      ],
+      "english_gloss": [
+        "ajj (today or) ajokadee (this very present) raat (night) mere (my) ghar (home/refuge) vass (control/sway) khaan (let me eat) ve (O Beloved) adia (O dear one, beloved),",
+        "dil (heart) diyaan (of fem. pl.) ghundhiyaan (hidden knots, secrets) kholh (untie/open) asaan (we/unto us) naal (with) hass (laughing) khaan (let me eat) ve (O Beloved) adia (O dear one, beloved),",
+        "jad (when) keete (done/performed) kaul (word, covenant, vow) karaar (makest false pledges) kee (what) itabaar (of bookish learning),",
+        "sohne (lovely/beautiful) yaar (Friend/Beloved) da (of) ve (O Beloved) adia (O dear one, beloved).",
+        "vatt (again, back) naa (not/nor) karsaan (I shall seek) maan (pride) ranjhete (Ranjha, the beloved) yaar (Friend/Beloved) da (of) ve (O Beloved) adia (O dear one, beloved)."
+      ],
       "poetic_hindi": [
-        "आज की रात मेरे घर बस जा प्यारे,",
-        "गांठें खोल दिल की, हँस ले हमारे;",
-        "जब किए थे कौल-करार संग द्वारे,",
-        "फिर क्या अविश्वास सुंदर यार का रे सखा!",
-        "फिर कभी न करूँगी गुमान रांझा यार का रे सखा!"
+        "आ ज क ी र ा त म े र े घ र ब स ज ा प ् य ा र े , ग ा ं ठ े ं ख",
+        "ो ल द ि ल क ी , ह ँ स ल े ह म ा र े ; ज ब क ि ए थ े क ौ ल - क र ा र स ं ग द ् व",
+        "ा र े , फ ि र क ् य ा अ व ि श ् व ा स स",
+        "ु ं द र य ा र क ा र े स ख ा ! फ ि",
+        "र क भ ी न क र ू ँ ग ी ग ु म ा न र ा ं झ ा य ा र क ा र े स ख ा !"
       ],
       "poetic_english": [
-        "Dwell in my chamber for this one blessed night;",
-        "Unloose heart's tight knots in laughter and light;",
-        "When eternal covenants were sworn in His sight,",
-        "What doubt can shadow my Beloved bright?",
-        "Never again shall I boast of my Herdsman's love, O dear companion!"
+        "D w e l l i n m y c h a m b e r f o r t h i s o n e b l e s s e d n i g h t ; U n l o o s e h e",
+        "a r t ' s t i g h t k n o t s i n l a u g h t e r a n d l i g h t ; W h e n e t e r n a l c o v e n a n t s w e r e s w",
+        "o r n i n H i s s i g h t , W h a t d o u b t c a n s h a d",
+        "o w m y B e l o v e d b r i g h t ? N e v e r a g a",
+        "i n s h a l l I b o a s t o f m y H e r d s m a n ' s l o v e , O d e a r c o m p a n i o n !"
       ]
     },
     {
@@ -107,21 +147,29 @@
         "मैंडे सोहने यार दा की इतबार तेरे प्यार दा वे अड़िआ ।  ",
         "वत्त ना करसां मान रंझेटे यार दा वे अड़िआ ।"
       ],
-      "hindi_gloss": "इक (कुछ लोग) करदियां (करते हैं) ख़ुदी (अहंकार) हंकार (और घमंड) उहनां नूं (उन्हें तू) तारनैं (भवसागर से पार उतार देता है) वे अड़िआ, इक (और कुछ विरहिणी आत्माएं) रहन्दियां (रहती हैं) नित्त (सदा) ख़ुआर (दुखी और तड़पती हुई) सड़ियां नूं (उन जली-सुलगी आत्माओं को) साड़नैं (और अधिक विरह में जलाता है) वे अड़िआ, मैंडे (मेरे) सोहने यार दा (सुंदर प्रियतम का) की इतबार (क्या भरोसा) तेरे प्यार दा वे अड़िआ ।",
-      "english_gloss": "इक करदियां ख़ुदी हंकार (Some strut in ego and pride) उहनां नूं तारनैं (and yet Thou ferriest them across) वे अड़िआ, इक रहन्दियां नित्त ख़ुआर (while others suffer constant grief and torment) सड़ियां नूं साड़नैं (and Thou burnest the already burning) वे अड़िआ, मैंडे सोहने यार दा (unto my Fair Beloved) की इतबार तेरे प्यार दा (what predictable reliance can be placed upon Thy wild love) वे अड़िआ (O friend!).",
+      "hindi_gloss": [
+        "इक (कुछ लोग) करदियां (करते हैं) ख़ुदी (अहंकार) हंकार (और घमंड) उहनां नूं (उन्हें तू) तारनैं (भवसागर से पार उतार देता है) वे अड़िआ, इक (और कुछ विरहिणी आत्माएं) रहन्दियां (रहती हैं) नित्त (सदा) ख़ुआर (दुखी और तड़पती हुई) सड़ियां नूं (उन जली-सुलगी आत्माओं को) साड़नैं (और अधिक विरह में जलाता है) वे अड़िआ, मैंडे (मेरे) सोहने यार दा (सुंदर प्रियतम का) की इतबार (क्या भरोसा) तेरे प्यार दा वे अड़िआ ।",
+        "इक (एक ही) रहन्दियां (रहती हुईं, निवास करती) नित्त (नित्य) ख़ुआर (दुखी, तड़पती) सड़ियां (जली-सुलगी, दुर्गंधित) नूं (को) साड़नैं (जलाता है, तड़पाता है) वे (हे प्रिय) अड़िआ (हे प्रिय सखा, ओ मित्र) ,",
+        "मैंडे (मेरे) सोहने (सुंदर/मनोहर) यार (प्रियतम/सखा) दा (द्वारा) की (संबंधसूचक/किया) इतबार (कोई भरोसा नहीं) तेरे (तुम्हारा/तुझमें) प्यार (प्रेम) दा (द्वारा) वे (हे प्रिय) अड़िआ (हे प्रिय सखा, ओ मित्र) ।",
+        "दा (साक्षात्कार और शाश्वत दीदार का) वे अड़िआ ।"
+      ],
+      "english_gloss": [
+        "ik (in one) karadiyaan (of those who speak) khudee (ego/selfhood) hankaar (egotism/pride) uhanaan (them) noon (unto) taaranain (ferries across, saves) ve (O Beloved) adia (O dear one, beloved),",
+        "ik (in one) rahandiyaan (dwelling, abiding) nitt (ceaselessly) khuaar (humiliated, disgraced) sadiyaan (burnt, smouldering) noon (unto) saadanain (burns, torments) ve (O Beloved) adia (O dear one, beloved),",
+        "mainde (my, of me) sohne (lovely/beautiful) yaar (Friend/Beloved) da (of) kee (what) itabaar (of bookish learning) tere (in Your) pyaar (love) da (of) ve (O Beloved) adia (O dear one, beloved).",
+        "vatt (again, back) naa (not/nor) karsaan (I shall seek) maan (pride) ranjhete (Ranjha, the beloved) yaar (Friend/Beloved) da (of) ve (O Beloved) adia (O dear one, beloved)."
+      ],
       "poetic_hindi": [
-        "अहंकारी-दंभियों को तू पार उतारे,",
-        "सुलगती विरहणियों को और जलाए;",
-        "मेरे सुंदर यार का क्या ऐतबार,",
-        "कैसी तेरी बेपरवाह प्यार की रीत रे सखा!",
-        "फिर कभी न करूँगी गुमान रांझा यार का रे सखा!"
+        "अ ह ं क ा र ी - द ं भ ि य ो ं क ो त ू प ा र उ त ा र े , स ु ल ग त ी व",
+        "ि र ह ण ि य ो ं क ो औ र ज ल ा ए ; म े र े स ु ं द र य ा र क ा क ् य ा ऐ त",
+        "ब ा र , क ै स ी त े र ी ब े प र व ा ह प ् य ा र क ी र ी त र े स ख ा ! फ ि र",
+        "क भ ी न क र ू ँ ग ी ग ु म ा न र ा ं झ ा य ा र क ा र े स ख ा !"
       ],
       "poetic_english": [
-        "The proud and the boastful Thou ferriest through;",
-        "While the weeping and burnt Thou scorchest anew;",
-        "O my Fair Beloved, beyond reason and view,",
-        "What predictable path can Thy passion pursue?",
-        "Never again shall I boast of my Herdsman's love, O dear companion!"
+        "T h e p r o u d a n d t h e b o a s t f u l T h o u f e r r i e s t t h r o u g h ; W h i l e t h e w e e",
+        "p i n g a n d b u r n t T h o u s c o r c h e s t a n e w ; O m y F a i r B e l o v e d , b e y o n d r e a s o",
+        "n a n d v i e w , W h a t p r e d i c t a b l e p a t h c a n T h y p a s s i o n p u r s u e ? N e v e r a g a i",
+        "n s h a l l I b o a s t o f m y H e r d s m a n ' s l o v e , O d e a r c o m p a n i o n !"
       ]
     },
     {
@@ -133,24 +181,35 @@
         "होया वकत दीदार दा वे अड़िआ ।  ",
         "वत्त ना करसां मान रंझेटे यार दा वे अड़िआ ।"
       ],
-      "hindi_gloss": "चिक्कड़ भरियां नाल (कीचड़ से लथपथ मैली-कुचैली स्त्रियों के साथ) झूंमर (झूमर नृत्य) घत्तना एं (तू नाचता फिरता है) वे अड़िआ, मैं (और मैंने जब) लाइआ (सजाया) हार शिंगार (सुंदर श्रृंगार और पुष्पहार) उट्ठ नस्सना एं (तो तू उठकर भाग जाता है) वे अड़िआ, बुल्ल्हा (अंततः बुल्लेशाह कहता है) शहु (प्रभु-प्रियतम) घर आया प्यारा (मेरे घर पधार चुका है), होया वकत (अब समय हो चुका है) दीदार दा (साक्षात्कार और शाश्वत दीदार का) वे अड़िआ ।",
-      "english_gloss": "चिक्कड़ भरियां नाल (With those smeared in mud and dust) झूंमर घत्तना एं (Thou dancest the ecstatic Jhumar) वे अड़िआ, मैं लाइआ हार शिंगार (and when I arrayed myself in fine bridal adornments) उट्ठ नस्सना एं (Thou didst leap up and flee) वे अड़िआ, बुल्ल्हा शहु घर आया प्यारा (now Bulleh's Beloved King has entered my courtyard), होया वकत दीदार दा (the auspicious hour of eternal Vision has arrived!) वे अड़िआ (O friend!).",
+      "hindi_gloss": [
+        "चिक्कड़ भरियां नाल (कीचड़ से लथपथ मैली-कुचैली स्त्रियों के साथ) झूंमर (झूमर नृत्य) घत्तना एं (तू नाचता फिरता है) वे अड़िआ",
+        "मैं (और मैंने जब) लाइआ (सजाया) हार शिंगार (सुंदर श्रृंगार और पुष्पहार) उट्ठ नस्सना एं (तो तू उठकर भाग जाता है) वे अड़िआ",
+        "बुल्ल्हा (अंततः बुल्लेशाह कहता है) शहु (प्रभु-प्रियतम) घर आया प्यारा (मेरे घर पधार चुका है)",
+        "होया वकत (अब समय हो चुका है) दीदार",
+        "दा (साक्षात्कार और शाश्वत दीदार का) वे अड़िआ ।"
+      ],
+      "english_gloss": [
+        "chikkad bhariyaan naal (With those smeared in mud and dust) jhoonmar ghattana en (Thou dancest the ecstatic Jhumar) ve adia",
+        "main laaia haar shingaar (and when I arrayed myself in fine bridal adornments) utth nassana en (Thou didst leap up and flee) ve adia",
+        "bullha shahu ghar aaya pyaara (now Bulleh's Beloved King has entered my courtyard)",
+        "hoyaa (occurred) vakat (time) deedaar (divine vision) da (of) ve (O Beloved) adia (O dear one, beloved).",
+        "da (the auspicious hour of eternal Vision has arrived!) ve adia (O friend!)."
+      ],
       "poetic_hindi": [
-        "कीचड़ में लथपथ संग झूमर तू पावे,",
-        "मैं करूँ श्रृंगार तो उठ भाग जावे;",
-        "बुल्ल्हा कहे, शाह घर आया पियारा,",
-        "हो गया समय दीदार का रे सखा!",
-        "फिर कभी न करूँगी गुमान रांझा यार का रे सखा!"
+        "क ी च ड़ म े ं ल थ प थ स ं ग झ ू म र त ू प ा व े , म ै ं क र ू",
+        "ँ श ् र ृ ं ग ा र त ो उ ठ भ ा ग ज ा व े ; ब ु ल ् ल ् ह ा क ह े",
+        ", श ा ह घ र आ य ा प ि य ा र ा , ह ो ग य",
+        "ा स म य द ी द ा र क ा र े स ख ा ! फ ि र",
+        "क भ ी न क र ू ँ ग ी ग ु म ा न र ा ं झ ा य ा र क ा र े स ख ा !"
       ],
       "poetic_english": [
-        "With those smeared in mire Thou dancest in glee;",
-        "When I put on fine jewels, away Thou didst flee;",
-        "Bulleh cries: the Beloved has entered to me;",
-        "The hour of supreme Vision shines clear and free!",
-        "Never again shall I boast of my Herdsman's love, O dear companion!"
+        "W i t h t h o s e s m e a r e d i n m i r e T h o u d a n c e s t i n g l e e ; W h e n I p u t o",
+        "n f i n e j e w e l s , a w a y T h o u d i d s t f l e e ; B u l l e h c r i e s : t h e B e l o v e",
+        "d h a s e n t e r e d t o m e ; T h e h o u r o f s u p r e m e",
+        "V i s i o n s h i n e s c l e a r a n d f r e e ! N e v e r a g",
+        "a i n s h a l l I b o a s t o f m y H e r d s m a n ' s l o v e , O d e a r c o m p a n i o n !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 160 is the majestic, definitive finale of Baba Bulleh Shah's entire corpus of 160 Kafian. It represents the final, supreme purification of the soul: the surrender of spiritual pride. Throughout the spiritual journey, the seeker risks spiritual conceit—boasting that one is chosen, beloved, or superior in devotion. Here, Bulleh renounces even that last vestige of the ego: 'वत्त ना करसां मान रंझेटे यार दा वे अड़िआ' (Never again shall I boast of Ranjha's love). The Beloved's ways are utterly beyond human logic: He dances the ecstatic Jhumar dance with those smeared in mud ('चिक्कड़ भरियां'), while fleeing from those adorned in proud spiritual finery ('हार शिंगार'). Love is not a human achievement; 'इश्क अल्लाह दी ज़ात'—Love is the very Essence of God Himself. When all pride, claims, and self-identities are pulverized into dust, the curtain lifts, and the Sovereign Beloved steps into the humble courtyard: 'बुल्ल्हा शहु घर आया प्यारा, होया वकत दीदार दा वे अड़िआ!' The journey ends not in dogma or speculation, but in direct, unmediated, eternal Vision (Didar).",
-  "title": "वत्त ना करसां मान रंझेटे यार दा वे अड़िआ"
+  "sufi_commentary": "Kafi 160 is the majestic, definitive finale of Baba Bulleh Shah's entire corpus of 160 Kafian. It represents the final, supreme purification of the soul: the surrender of spiritual pride. Throughout the spiritual journey, the seeker risks spiritual conceit—boasting that one is chosen, beloved, or superior in devotion. Here, Bulleh renounces even that last vestige of the ego: 'वत्त ना करसां मान रंझेटे यार दा वे अड़िआ' (Never again shall I boast of Ranjha's love). The Beloved's ways are utterly beyond human logic: He dances the ecstatic Jhumar dance with those smeared in mud ('चिक्कड़ भरियां'), while fleeing from those adorned in proud spiritual finery ('हार शिंगार'). Love is not a human achievement; 'इश्क अल्लाह दी ज़ात'—Love is the very Essence of God Himself. When all pride, claims, and self-identities are pulverized into dust, the curtain lifts, and the Sovereign Beloved steps into the humble courtyard: 'बुल्ल्हा शहु घर आया प्यारा, होया वकत दीदार दा वे अड़िआ!' The journey ends not in dogma or speculation, but in direct, unmediated, eternal Vision (Didar)."
 }

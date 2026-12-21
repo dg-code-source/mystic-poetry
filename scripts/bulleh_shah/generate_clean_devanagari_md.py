@@ -12,8 +12,8 @@ With zero external links.
 import os
 import json
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXTRACTED_DIR = os.path.join(BASE_DIR, "data", "raw_extracted")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+EXTRACTED_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_extracted")
 
 # 1. Baranmah
 with open(os.path.join(EXTRACTED_DIR, "baranmah.json"), "r", encoding="utf-8") as f:
@@ -36,7 +36,7 @@ for item in b_data:
         b_md.append(f"{l}  ")
     b_md.append("\n---\n")
 
-with open(os.path.join(BASE_DIR, "Bulleh_Shah_Baranmah.md"), "w", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "content", "bulleh_shah", "raw", "Bulleh_Shah_Baranmah.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(b_md))
 
 # 2. Athwara
@@ -61,7 +61,7 @@ for item in a_data:
         a_md.append(f"{l}  ")
     a_md.append("\n---\n")
 
-with open(os.path.join(BASE_DIR, "Bulleh_Shah_Athwara.md"), "w", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "content", "bulleh_shah", "raw", "Bulleh_Shah_Athwara.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(a_md))
 
 # 3. Gandhan
@@ -85,7 +85,7 @@ for item in g_data:
         g_md.append(f"{l}  ")
     g_md.append("\n---\n")
 
-with open(os.path.join(BASE_DIR, "Bulleh_Shah_Gandhan.md"), "w", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "content", "bulleh_shah", "raw", "Bulleh_Shah_Gandhan.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(g_md))
 
 # 4. Dohre
@@ -110,7 +110,7 @@ for item in d_data:
         d_md.append(f"{l}  ")
     d_md.append("\n---\n")
 
-with open(os.path.join(BASE_DIR, "Bulleh_Shah_Dohre.md"), "w", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "content", "bulleh_shah", "raw", "Bulleh_Shah_Dohre.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(d_md))
 
 # 5. Siharfian
@@ -144,7 +144,7 @@ for cycle in s_data:
             s_md.append(f"{l}  ")
         s_md.append("\n---\n")
 
-with open(os.path.join(BASE_DIR, "Bulleh_Shah_Siharfian.md"), "w", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "content", "bulleh_shah", "raw", "Bulleh_Shah_Siharfian.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(s_md))
 
 print("Created all 5 clean Devanagari Markdown editions:")

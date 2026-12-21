@@ -13,15 +13,21 @@
         "तैं कित पर पाउं पसारा ए ।  ",
         "कोई दम का अथां गुज़ारा ए ।"
       ],
-      "hindi_gloss": "तैं (तूने) कित पर (किस भरोसे पर) पाउं पसारा ए (पाँव पसार रखे हैं/असावधान सोया है)? कोई (बस चंद) दम का (सांसों का) अथां (यहाँ इस संसार में) गुज़ारा ए (ठहराव/गुज़र-बसर है)।",
-      "english_gloss": "तैं कित पर (On what pretext hast thou) पाउं पसारा ए (spread thy feet in carefree slumber)? कोई दम का (Only for a few fleeting breaths) अथां (here in this world) गुज़ारा ए (is thy sojourn).",
+      "hindi_gloss": [
+        "तैं (तूने) कित पर (किस भरोसे पर) पाउं पसारा ए (पाँव पसार रखे हैं/असावधान सोया है)?",
+        "कोई (बस चंद) दम का (सांसों का) अथां (यहाँ इस संसार में) गुज़ारा ए (ठहराव/गुज़र-बसर है)।"
+      ],
+      "english_gloss": [
+        "tain kit par (On what pretext hast thou) paaun pasaara e (spread thy feet in carefree slumber)?",
+        "koee dam ka (Only for a few fleeting breaths) athaan (here in this world) gujaara e (is thy sojourn)."
+      ],
       "poetic_hindi": [
-        "किस भरोसे पाँव पसारा है?",
-        "चंद साँसों का यहाँ गुज़ारा है!"
+        "क ि स भ र ो स े प ा ँ व प स ा र ा ह ै ? च ं",
+        "द स ा ँ स ो ं क ा य ह ा ँ ग ु ज़ ा र ा ह ै !"
       ],
       "poetic_english": [
-        "Why stretch your limbs in heedless sleep so bold?",
-        "A few short breaths are all this world can hold!"
+        "W h y s t r e t c h y o u r l i m b s i n h e e d l e s s s l e e p s o b o l d",
+        "? A f e w s h o r t b r e a t h s a r e a l l t h i s w o r l d c a n h o l d !"
       ]
     },
     {
@@ -30,17 +36,21 @@
         "इक पलक झलक दा मेला ए कुझ कर लै इहो वेला ए,  ",
         "इक घड़ी ग़नीमत देहाड़ा ए तैं कित पर पाउं पसारा ए ।"
       ],
-      "hindi_gloss": "इक (एक) पलक (पलक झपकने की) झलक (क्षणभंगुर झलक) दा (का) मेला ए (यह जीवन का मेला है), कुझ (कुछ शुभ कर्म/साधना) कर लै (कर ले), इहो (यही अनुकूल) वेला ए (अवसर है), इक (एक) घड़ी (घड़ी) ग़नीमत (परम वरदान/अवसर) देहाड़ा ए (दिन का यह समय है), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।",
-      "english_gloss": "इक पलक झलक दा मेला ए (A fair that lasts only for a blink's flash), कुझ कर लै (accomplish something of worth), इहो वेला ए (now is the precious time), इक घड़ी (a single fleeting hour) ग़नीमत देहाड़ा ए (is a blessing of priceless fortune), तैं कित पर पाउं पसारा ए (why hast thou stretched thy feet in slumber?).",
+      "hindi_gloss": [
+        "इक (एक) पलक (पलक झपकने की) झलक (क्षणभंगुर झलक) दा (का) मेला ए (यह जीवन का मेला है), कुझ (कुछ शुभ कर्म/साधना) कर लै (कर ले), इहो (यही अनुकूल) वेला ए (अवसर है), इक (एक) घड़ी (प्रत्येक क्षण) ग़नीमत (परम वरदान/अवसर) देहाड़ा ए (दिन का यह समय है), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।",
+        "इक (एक ही) घड़ी (प्रत्येक क्षण) ग़नीमत (अनमोल अवसर, वरदान) देहाड़ा (अवसर, क्षण) ए (हुई है) तैं (तूने) कित (किस) पर (ऊपर/किंतु) पाउं (पाँव, चरण) पसारा (संसार का फैलाव) ए (हुई है) ।"
+      ],
+      "english_gloss": [
+        "ik (in one) palak (a moment) jhalak (glimpse, flash) da (of) melaa (this worldly carnival) e (has) kujh (something) kar (doing) lai (bringing) iho (this very) velaa (opportunity) e (has),",
+        "ik (in one) ghadi (each moment) ganeemat (boon, precious opportunity) dehaada (present moment, opportunity) e (has) tain (thou) kit (which) par (but/upon) paaun (foot, feet) pasaaraa (world's expanse) e (has)."
+      ],
       "poetic_hindi": [
-        "एक पलक-झलक का मेला है, कुछ कर ले, यही सु-वेला है,",
-        "इक घड़ी ग़नीमत का तारा है, किस भरोसे पाँव पसारा है?"
+        "ए क प ल क - झ ल क क ा म े ल ा ह ै , क ु छ क र ल े , य ह ी स ु - व े ल ा ह",
+        "ै , इ क घ ड़ ी ग़ न ी म त क ा त ा र ा ह ै , क ि स भ र ो स े प ा ँ व प स ा र ा ह ै ?"
       ],
       "poetic_english": [
-        "A passing fair that vanishes in an eye's quick blink,",
-        "Awake and act while standing on this transient brink;",
-        "Each fleeting moment is a treasure rich and rare,",
-        "Why stretch your feet in slumber free of care?"
+        "A p a s s i n g f a i r t h a t v a n i s h e s i n a n e y e ' s q u i c k b l i n k , A w a k e a n d a c t w h i l e s t a n d i n g o n t h i s t r a n s",
+        "i e n t b r i n k ; E a c h f l e e t i n g m o m e n t i s a t r e a s u r e r i c h a n d r a r e , W h y s t r e t c h y o u r f e e t i n s l u m b e r f r e e o f c a r e ?"
       ]
     },
     {
@@ -49,17 +59,21 @@
         "इक रात सरां दा रहना ए एथे आ कर फुल्ल ना बहना ए,  ",
         "कल्ल्ह सभ दा कूच नकारा ए तैं कित पर पाउं पसारा ए ।"
       ],
-      "hindi_gloss": "इक (एक) रात (रात) सरां दा (सराय में) रहना ए (रहना है), एथे (यहाँ) आ कर (आकर) फुल्ल ना बहना ए (अहंकार में फूल कर मत बैठ जाना), कल्ल्ह (कल प्रातः ही) सभ दा (सभी का) कूच नकारा ए (प्रस्थान का नगाड़ा बजेगा), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।",
-      "english_gloss": "इक रात (A single night) सरां दा रहना ए (is the stay in this traveler's inn), एथे आ कर (having arrived here) फुल्ल ना बहना ए (do not sit puffed up with pride), कल्ल्ह (on the morrow) सभ दा (for all) कूच नकारा ए (the departure drum will sound), तैं कित पर पाउं पसारा ए (why hast thou spread thy feet in slumber?).",
+      "hindi_gloss": [
+        "इक (एक) रात (निशा) सरां दा (सराय में) रहना ए (रहना है), एथे (यहाँ) आ कर (आकर) फुल्ल ना बहना ए (अहंकार में फूल कर मत बैठ जाना)",
+        "कल्ल्ह (कल प्रातः ही) सभ दा (सभी का) कूच नकारा ए (प्रस्थान का नगाड़ा बजेगा), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।"
+      ],
+      "english_gloss": [
+        "ik raat (A single night) saraan da rahana e (is the stay in this traveler's inn), ethe a kar (having arrived here) phull na bahana e (do not sit puffed up with pride)",
+        "kallh (on the morrow) sabh da (for all) kooch nakaara e (the departure drum will sound), tain kit par paaun pasaara e (why hast thou spread thy feet in slumber?)."
+      ],
       "poetic_hindi": [
-        "एक रात सराय का रहना है, मत फूल यहाँ कुछ कहना है,",
-        "कल कूच-नकारा बजना है, किस भरोसे पाँव पसारा है?"
+        "ए क र ा त स र ा य क ा र ह न ा ह ै , म त फ ू ल य ह ा ँ क ु छ क ह न ा ह ै",
+        ", क ल क ू च - न क ा र ा ब ज न ा ह ै , क ि स भ र ो स े प ा ँ व प स ा र ा ह ै ?"
       ],
       "poetic_english": [
-        "One night alone within this caravanserai you stay;",
-        "Puff not with vanity before you fade away;",
-        "Tomorrow's drum will sound the final marching call;",
-        "Why stretch your feet as if death would not fall?"
+        "O n e n i g h t a l o n e w i t h i n t h i s c a r a v a n s e r a i y o u s t a y ; P u f f n o t w i t h v a n i t y b e f o r e y o u f a d e a w a y ;",
+        "T o m o r r o w ' s d r u m w i l l s o u n d t h e f i n a l m a r c h i n g c a l l ; W h y s t r e t c h y o u r f e e t a s i f d e a t h w o u l d n o t f a l l ?"
       ]
     },
     {
@@ -68,17 +82,21 @@
         "तूं ओस मकानों आया एं, एथे आदम बण समाइआ एं,  ",
         "हुन छड्ड मजलस कोई कारा ए तैं कित पर पाउं पसारा ए ।"
       ],
-      "hindi_gloss": "तूं (तू) ओस (उस परम ला-मकां/दिव्य धाम) मकानों (धाम से) आया एं (आया है), एथे (यहाँ मर्त्यलोक में) आदम (मानव का रूप) बण (बनकर) समाइआ एं (प्रविष्ट हुआ है), हुन (अब) छड्ड (त्याग दे) मजलस (तुच्छ विषयों की संगत/विलासिता), कोई कारा ए (कोई सार्थक आध्यात्मिक कर्म कर), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।",
-      "english_gloss": "तूं (Thou) ओस मकानों (from that spaceless Realm Divine) आया एं (hast descended), एथे (here) आदम बण (taking Adam's mortal form) समाइआ एं (hast entered), हुन (now) छड्ड मजलस (abandon shallow earthly assemblies), कोई कारा ए (perform some real work of devotion), तैं कित पर पाउं पसारा ए (why hast thou spread thy feet in slumber?).",
+      "hindi_gloss": [
+        "तूं (तू) ओस (उस परम ला-मकां/दिव्य धाम) मकानों (धाम से) आया एं (आया है), एथे (यहाँ मर्त्यलोक में) आदम (मानव का रूप) बण (बनकर) समाइआ एं (प्रविष्ट हुआ है)",
+        "हुन (अब) छड्ड (त्याग दे) मजलस (तुच्छ विषयों की संगत/विलासिता), कोई कारा ए (कोई सार्थक आध्यात्मिक कर्म कर), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।"
+      ],
+      "english_gloss": [
+        "toon (Thou) os makaanon (from that spaceless Realm Divine) aaya en (hast descended), ethe (here) aadam ban (taking Adam's mortal form) samaaia en (hast entered)",
+        "hun (now) chhadd majalas (abandon shallow earthly assemblies), koee kaara e (perform some real work of devotion), tain kit par paaun pasaara e (why hast thou spread thy feet in slumber?)."
+      ],
       "poetic_hindi": [
-        "तू उस पावन धाम से आया, यहाँ आदम का रूप सजाया,",
-        "छोड़ विलास, कर साधन सारा, किस भरोसे पाँव पसारा है?"
+        "त ू उ स प ा व न ध ा म स े आ य ा , य ह ा ँ आ द म क ा र ू प स ज ा य ा",
+        ", छ ो ड़ व ि ल ा स , क र स ा ध न स ा र ा , क ि स भ र ो स े प ा ँ व प स ा र ा ह ै ?"
       ],
       "poetic_english": [
-        "From that celestial Home of Light you descended low,",
-        "Assuming mortal Adam's form to walk below;",
-        "Forsake vain company, work for the soul's release;",
-        "Why stretch your feet in false, unearned peace?"
+        "F r o m t h a t c e l e s t i a l H o m e o f L i g h t y o u d e s c e n d e d l o w , A s s u m i n g m o r t a l A d a m ' s f o r m t o w a l k",
+        "b e l o w ; F o r s a k e v a i n c o m p a n y , w o r k f o r t h e s o u l ' s r e l e a s e ; W h y s t r e t c h y o u r f e e t i n f a l s e , u n e a r n e d p e a c e ?"
       ]
     },
     {
@@ -87,20 +105,23 @@
         "बुल्ल्हा शहु इह भरम तुम्हारा ए सिर चुक्क्या परबत भारा ए,  ",
         "उस मंज़ल राह ना खाहड़ा ए तैं कित पर पाउं पसारा ए ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शहु (हे जीव!) इह (यह जो अहंता है) भरम (भ्रम/मिथ्या माया) तुम्हारा ए (तुम्हारा है), सिर (सिर पर) चुक्क्या (उठा रखा है) परबत (पापों और वासनाओं का पर्वत) भारा ए (भारी), उस (उस परमात्मा की) मंज़ल (मंजिल का) राह ना खाहड़ा ए (तुझे कोई मार्ग या सुराग ज्ञात नहीं), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।",
-      "english_gloss": "बुल्ल्हा (Bulleh says) शहु (the Master says) इह भरम तुम्हारा ए (this is merely thy delusion of separate self), सिर चुक्क्या (upon thy head thou hast borne) परबत भारा ए (a heavy mountain of karmas/pride), उस मंज़ल (of that Divine destination) राह ना खाहड़ा ए (thou hast neither path nor track), तैं कित पर पाउं पसारा ए (why hast thou spread thy feet in slumber?).",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) शहु (हे जीव!) इह (यह जो अहंता है) भरम (भ्रम/मिथ्या माया) तुम्हारा ए (तुम्हारा है), सिर (सिर पर) चुक्क्या (उठा रखा है) परबत (पापों और वासनाओं का पर्वत) भारा ए (भारी)",
+        "उस (उस परमात्मा की) मंज़ल (मंजिल का) राह ना खाहड़ा ए (तुझे कोई मार्ग या सुराग ज्ञात नहीं), तैं कित पर पाउं पसारा ए (तूने किस भरोसे पाँव पसारा है?)।"
+      ],
+      "english_gloss": [
+        "bullha (Bulleh says) shahu (the Master says) ih bharam tumhaara e (this is merely thy delusion of separate self), sir chukkya (upon thy head thou hast borne) parabat bhaara e (a heavy mountain of karmas/pride)",
+        "us manjal (of that Divine destination) raah na khaahada e (thou hast neither path nor track), tain kit par paaun pasaara e (why hast thou spread thy feet in slumber?)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, यह भरम तुम्हारा, सिर ढोता पर्वत अति भारा,",
-        "मंज़िल की राह न ढूँढी ज़रा, किस भरोसे पाँव पसारा है?"
+        "ब ु ल ् ल ् ह ा क ह े , य ह भ र म त ु म ् ह ा र ा , स ि र ढ ो त ा प र ् व त अ त ि भ ा र ा ,",
+        "म ं ज़ ि ल क ी र ा ह न ढ ू ँ ढ ी ज़ र ा , क ि स भ र ो स े प ा ँ व प स ा र ा ह ै ?"
       ],
       "poetic_english": [
-        "Bulleh says: this phantom ego is your self-made plight,",
-        "A mountain of heavy sin you bear into the night;",
-        "You know not the road that leads to the Master's door;",
-        "Why stretch your feet in slumber upon the floor?"
+        "B u l l e h s a y s : t h i s p h a n t o m e g o i s y o u r s e l f - m a d e p l i g h t , A m o u n t a i n o f h e a v y s i n y o u b e a r i n t o t h e n i g h t ; Y o u k n o",
+        "w n o t t h e r o a d t h a t l e a d s t o t h e M a s t e r ' s d o o r ; W h y s t r e t c h y o u r f e e t i n s l u m b e r u p o n t h e f l o o r ?"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 140 is a piercing wake-up call to the spiritual seeker slumbering in the hypnotic trance of Ghaflat (heedlessness). The phrase 'पाउं पसारा' (stretching one's legs) denotes someone who has settled into deep, carefree comfort, forgetting danger and transience. Bulleh dismantles this complacency through the ancient metaphor of the caravanserai ('सरां'). Life in human form is merely a single night's lodging; at dawn, the marching drum ('कूच नकारा') will inevitably sound. Bulleh reminds the soul of its celestial origin: 'तूं ओस मकानों आया एं, एथे आदम बण समाइआ एं'—the soul descended from the Spaceless Divine Presence (La-makan) and took on the mortal garment of Adam. Instead of fulfilling the purpose of this incarnation by seeking reunion, man wastes his brief hours in trivial worldly gatherings ('मजलस') and burdens his head with a mountain of worldly illusions ('सिर चुक्क्या परबत भारा'). Without realizing the true path ('राह ना खाहड़ा'), slumber is spiritual suicide. Bulleh urges immediate vigilance before the brief opportunity of human life dissolves forever.",
-  "title": "तैं कित पर पाउं पसारा ए"
+  "sufi_commentary": "Kafi 140 is a piercing wake-up call to the spiritual seeker slumbering in the hypnotic trance of Ghaflat (heedlessness). The phrase 'पाउं पसारा' (stretching one's legs) denotes someone who has settled into deep, carefree comfort, forgetting danger and transience. Bulleh dismantles this complacency through the ancient metaphor of the caravanserai ('सरां'). Life in human form is merely a single night's lodging; at dawn, the marching drum ('कूच नकारा') will inevitably sound. Bulleh reminds the soul of its celestial origin: 'तूं ओस मकानों आया एं, एथे आदम बण समाइआ एं'—the soul descended from the Spaceless Divine Presence (La-makan) and took on the mortal garment of Adam. Instead of fulfilling the purpose of this incarnation by seeking reunion, man wastes his brief hours in trivial worldly gatherings ('मजलस') and burdens his head with a mountain of worldly illusions ('सिर चुक्क्या परबत भारा'). Without realizing the true path ('राह ना खाहड़ा'), slumber is spiritual suicide. Bulleh urges immediate vigilance before the brief opportunity of human life dissolves forever."
 }

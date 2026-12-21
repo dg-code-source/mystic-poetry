@@ -22,12 +22,12 @@ if sys.stdout.encoding != 'utf-8':
 
 from sufi_gloss_engine import generate_line_gloss
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "other_works")
-OUTPUT_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Dohre_Trilingual.md")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "other_works")
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "Bulleh_Shah_Dohre_Trilingual.md")
 
 # Load raw dohre
-with open(os.path.join(BASE_DIR, "data", "raw_extracted", "dohre.json"), "r", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_extracted", "dohre.json"), "r", encoding="utf-8") as f:
     raw_dohre = json.load(f)
 
 # Comprehensive curation for all 56 Dohre
@@ -83,14 +83,12 @@ dohre_data = {
     4: {
         "theme": "कर्मकांड का तिरस्कार एवं अंतर का साक्षात्कार (Beyond Orthodoxy)",
         "poetic_hi": [
-            "भट्ठी में झोंको नमाज़ें, कीचड़ सम रोज़े जान,",
-            "कलमे पर स्याही फिर गई, जब अंतर मिला भगवान!",
-            "बुल्ले शाह! प्रियतम अंदर पाया, बाहर भटके अज्ञान!"
+            "भट्ठी में नमाज़ें, कीचड़ में रोज़े, कलम की स्याही फिर गई,",
+            "बुल्ले शाह! प्रियतम भीतर मिला, भूला संसार भटकता फिरे!"
         ],
         "poetic_en": [
-            "Into the kiln cast formal prayers, like mud let fastings lie,",
-            "Black ink has washed the sacred creed, as Truth unveiled the eye!",
-            "Bulleh Shah found the Lord within, while world roams blind and high!"
+            "Prayers cast in the kiln, fasts in mire, the pen's ink has run away,",
+            "Bulleh Shah found the Lord within, while the deluded world wanders astray!"
         ],
         "commentary": "बुल्ले शाह का क्रांतिकारी उद्घोष। वे कहते हैं कि यदि हृदय में निष्कपट प्रेम नहीं, तो केवल बाह्य धार्मिक अनुष्ठान (नमाज़, रोज़ा) व्यर्थ का भार हैं। जब परमात्मा का साक्षात्कार अंतःकरण में हो गया, तो समस्त बाह्य औपचारिकताओं से मुक्ति मिल जाती है।"
     },
@@ -665,16 +663,24 @@ dohre_data = {
     51: {
         "theme": "अपने आप को पढ़ना (Read Thyself)",
         "poetic_hi": [
-            "पढ़-पढ़ कर आलिम-फ़ाज़िल हुआ, कभी अपने आप को पढ़ा ही नहीं,",
-            "जा-जाकर मंदिर-मस्जिद में बैठा, कभी मन के भीतर चढ़ा ही नहीं।",
-            "रोज़ ही व्यर्थ शैतान से लड़ता, कभी अपने नफ़्स से लड़ा ही नहीं,",
-            "बुल्ले शाह! आकाश में उड़ते पंछी पकड़े, जो घर बैठा उसे पकड़ा ही नहीं!"
+            "पढ़-पढ़ कर आलिम-फ़ाज़िल हुआ,",
+            "कभी अपने आप को पढ़ा ही नहीं,",
+            "जा-जाकर मंदिर-मस्जिद में बैठा,",
+            "कभी मन के भीतर चढ़ा ही नहीं।",
+            "रोज़ ही व्यर्थ शैतान से लड़ता,",
+            "कभी अपने नफ़्स से लड़ा ही नहीं,",
+            "बुल्ले शाह! आकाश में उड़ते पंछी पकड़े,",
+            "जो घर बैठा उसे पकड़ा ही नहीं!"
         ],
         "poetic_en": [
-            "You read the books till scholar crowned, yet never read your soul within;",
-            "You rushed to mosque and temple shrine, yet never stepped where Truth had been.",
-            "You fight with Satan day by day, yet never fought your selfish sin;",
-            "Bulleh! You grasp at birds aloft, yet miss the Lord who dwells within!"
+            "You read the books till scholar crowned,",
+            "yet never read your soul within;",
+            "You rushed to mosque and temple shrine,",
+            "yet never stepped where Truth had been.",
+            "You fight with Satan day by day,",
+            "yet never fought your selfish sin;",
+            "Bulleh! You grasp at birds aloft,",
+            "yet miss the Lord who dwells within!"
         ],
         "commentary": "बुल्ले शाह का सर्वाधिक प्रसिद्ध और अमर दोहा। किताबी ज्ञान, बाह्य इबादत और काल्पनिक शैतान से लड़ने का कोई लाभ नहीं, जब तक मनुष्य अपने ही मन का अध्ययन न करे और अपने भीतर बैठे अहम् (नफ़्स) को परास्त न करे।"
     },

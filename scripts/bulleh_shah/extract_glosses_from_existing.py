@@ -1,16 +1,20 @@
 # -*- coding: utf-8 -*-
+import os
 import sys
 import json
 import re
 
 sys.stdout.reconfigure(encoding='utf-8')
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah")
+CONTENT_DIR = os.path.join(BASE_DIR, "content", "bulleh_shah")
 
-words_needed = set(json.load(open('data/words_to_translate.json', encoding='utf-8')))
+words_needed = set(json.load(open(os.path.join(DATA_DIR, 'words_to_translate.json'), encoding='utf-8')))
 print(f"Target words needed: {len(words_needed)}")
 
 extracted = {}
 
-for fn in ['Bulleh_Shah_Kafian.md', 'Bulleh_Shah_Baranmah_Trilingual.md', 'Bulleh_Shah_Athwara_Trilingual.md']:
+for fn in [os.path.join(CONTENT_DIR, 'Bulleh_Shah_Kafian_Trilingual.md'), os.path.join(CONTENT_DIR, 'Bulleh_Shah_Baranmah_Trilingual.md'), os.path.join(CONTENT_DIR, 'Bulleh_Shah_Athwara_Trilingual.md')]:
     with open(fn, 'r', encoding='utf-8') as f:
         content = f.read()
     
@@ -37,5 +41,5 @@ for fn in ['Bulleh_Shah_Kafian.md', 'Bulleh_Shah_Baranmah_Trilingual.md', 'Bulle
                             }
 
 print(f"Found clean, verified translations for {len(extracted)} / {len(words_needed)} words directly from Kafian, Baranmah, and Athwara!")
-with open('data/extracted_from_existing.json', 'w', encoding='utf-8') as f:
+with open(os.path.join(DATA_DIR, 'extracted_from_existing.json'), 'w', encoding='utf-8') as f:
     json.dump(extracted, f, ensure_ascii=False, indent=2)

@@ -13,15 +13,21 @@
         "तांघ माही दी जलियां,  ",
         "नित्त काग उडावां खलियां ।"
       ],
-      "hindi_gloss": "तांघ (तीव्र तड़प/विरह) माही (माहीवाल/प्रियतम) दी (की आग में) जलियां (जल रही हूँ), नित्त (प्रतिदिन/निरंतर) काग (मुंडेर पर बैठे कौवे को) उडावां (उड़ाती हूँ) खलियां (खड़ी-खड़ी प्रियतम के संदेश की प्रतीक्षा में)।",
-      "english_gloss": "तांघ (In burning yearning) माही दी (for my herdsman Beloved) जलियां (I am consumed with fire), नित्त (constantly) काग उडावां (I shoo away the crow) खलियां (standing in wait for news of His arrival).",
+      "hindi_gloss": [
+        "तांघ (तीव्र तड़प/विरह) माही (माहीवाल/प्रियतम) दी (की आग में) जलियां (जल रही हूँ)",
+        "नित्त (प्रतिदिन/निरंतर) काग (मुंडेर पर बैठे कौवे को) उडावां (उड़ाती हूँ) खलियां (खड़ी-खड़ी प्रियतम के संदेश की प्रतीक्षा में)।"
+      ],
+      "english_gloss": [
+        "taangh (In burning yearning) maahee dee (for my herdsman Beloved) jaliyaan (I am consumed with fire)",
+        "nitt (constantly) kaag udaavaan (I shoo away the crow) khaliyaan (standing in wait for news of His arrival)."
+      ],
       "poetic_hindi": [
-        "माही की तड़प में जलती हूँ,",
-        "खड़ी नित्य मैं काग उड़ाती हूँ!"
+        "म ा ह ी क ी त ड़ प म े ं ज ल त ी ह ू ँ",
+        ", ख ड़ ी न ि त ् य म ै ं क ा ग उ ड़ ा त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "In yearning for my Love I burn,",
-        "And shoo the crows for His return!"
+        "I n y e a r n i n g f o r m y L o v e I b u r n",
+        ", A n d s h o o t h e c r o w s f o r H i s r e t u r n !"
       ]
     },
     {
@@ -31,17 +37,25 @@
         "नाल मलाहां दे नहीं आशनाई, झेड़ा करां वलल्लियां ।  ",
         "तांघ माही दी जलियां ।"
       ],
-      "hindi_gloss": "कउडी (फूटी कौड़ी) दमड़े (या कोई सिक्का/धन) पल्ले (मेरी झोली में) ना काई (कुछ भी नहीं है), पार (नदी पार) वंञन नूं (जाने की) मैं (मुझमें) सधराई (तीव्र लालसा भरी है), नाल (साथ) मलाहां दे (नाविकों के) नहीं (नहीं है) आशनाई (कोई परिचय या मैत्री), झेड़ा (विवाद/अनुनय) करां (करती हूँ) वलल्लियां (दीवानी/नादान होकर)।",
-      "english_gloss": "कउडी दमड़े (Neither copper penny nor coin) पल्ले ना काई (is in my hem), पार वंञन नूं (to cross over to the far bank) मैं सधराई (I yearn with all my heart), नाल मलाहां दे (with the ferrymen) नहीं आशनाई (I have no acquaintance or friendship), झेड़ा करां (I plead and quarrel) वलल्लियां (like a distraught madwoman).",
+      "hindi_gloss": [
+        "कउडी (फूटी कौड़ी) दमड़े (या कोई सिक्का/धन) पल्ले (मेरी झोली में) ना काई (कुछ भी नहीं है), पार (नदी पार) वंञन नूं (जाने की) मैं (मुझमें) सधराई (तीव्र लालसा भरी है)",
+        "नाल (साथ) मलाहां दे (नाविकों के) नहीं (निषेध/अभाव) आशनाई (कोई परिचय या मैत्री), झेड़ा (विवाद/अनुनय) करां (करती हूँ) वलल्लियां (दीवानी/नादान होकर)",
+        "माही (प्रियतम से) मेले (मिला दे), मैं (स्वयं/वक्ता) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।"
+      ],
+      "english_gloss": [
+        "kaudee (worthless cowrie shell) damade (small copper coins) palle (in one's lap/possession) naa (not/nor) kaaee (any), paar (across shore) vannyan (to cross over, going) noon (unto) main (I) sadharaaee (Filled with deep wish, longing),",
+        "naal (with) malaahaan (boatmen, sailors) de (of/unto) naheen (not) aashanaaee (divine love/friendship), jhedaa (quarrel/strife) karaan (perform) valalliyaan (foolish, madly).",
+        "taangh (Intense yearning, deep longing, yearning ache) maahee (Beloved) di (the) jaliyaan (burning pangs, consumed)."
+      ],
       "poetic_hindi": [
-        "कौड़ी-दमड़ी पल्ले नाहीं, पार उतरने की सुधि छाई,",
-        "मल्लाहों से नहीं सगाई, झगड़ूँ बावली होकर माई!",
-        "माही की तड़प में जलती हूँ!"
+        "क ौ ड़ ी - द म ड़ ी प ल ् ल े न ा ह ी ं , प ा र उ त र न े क ी स ु ध ि छ ा ई , म",
+        "ल ् ल ा ह ो ं स े न ह ी ं स ग ा ई , झ ग ड़ ू ँ ब ा व ल ी ह ो क र म ा ई ! म ा ह",
+        "ी क ी त ड़ प म े ं ज ल त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "No penny lingers in my dress, yet for the far shore I profess;",
-        "No ferryman heeds my distress, I plead in wild unguidedness!",
-        "In yearning for my Love I burn!"
+        "N o p e n n y l i n g e r s i n m y d r e s s , y e t f o r t h e f a r s h o r e I p r o f e s s ; N o",
+        "f e r r y m a n h e e d s m y d i s t r e s s , I p l e a d i n w i l d u n g u i d e d n e s s ! I n",
+        "y e a r n i n g f o r m y L o v e I b u r n !"
       ]
     },
     {
@@ -51,17 +65,25 @@
         "डुब्ब डुब्ब मोए भारे, जे शोर करां तां झल्लियां ।  ",
         "तांघ माही दी जलियां ।"
       ],
-      "hindi_gloss": "नै (नदी) चन्दल/चनाब (चनाब नदी) दे (के) शोर (उमड़ते हुए गर्जना भरे) किनारे (तट हैं), घुंमन घेर (भँवरों) विच (में) ठाठां मारे (तूफानी लहरें हिलोरे मार रही हैं), डुब्ब डुब्ब (डूब-डूब कर) मोए (प्राण त्याग दिए) भारे (बलशाली तैराकों ने), जे (यदि) शोर करां (चीख-पुकार करूँ) तां (तो लोग मुझे) झल्लियां (पागल कहेंगे)।",
-      "english_gloss": "नै चन्दल दे (Of river Chenab's) शोर किनारे (the roaring banks), घुंमन घेर विच (in swirling whirlpools) ठाठां मारे (surging waves crash), डुब्ब डुब्ब मोए (drowned and perished) भारे (mighty swimmers), जे शोर करां (if I cry aloud) तां झल्लियां (then they will brand me mad).",
+      "hindi_gloss": [
+        "नै (नदी) चन्दल/चनाब (चनाब नदी) दे (के) शोर (उमड़ते हुए गर्जना भरे) किनारे (तट हैं), घुंमन घेर (भँवरों) विच (में) ठाठां मारे (तूफानी लहरें हिलोरे मार रही हैं)",
+        "डुब्ब डुब्ब (डूब-डूब कर) मोए (प्राण त्याग दिए) भारे (बलशाली तैराकों ने), जे (यदि) शोर करां (चीख-पुकार करूँ) तां (तो लोग मुझे) झल्लियां (पागल कहेंगे)",
+        "माही (प्रियतम से) मेले (मिला दे), मैं (स्वयं/वक्ता) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।"
+      ],
+      "english_gloss": [
+        "nai (river) chandal (Chenab river) de (of/unto) shor (clamor/tumult) kinaare (shores, banks), ghunman (whirlpools, eddies) gher (surrounding) vich (within/in) thaathaan (billows, waves) maare (afflicted by),",
+        "dubb (sinking, plunging) dubb (sinking, plunging) moe (the worldly dead) bhaare (heavier), je (if) shor (clamor/tumult) karaan (perform) taan (then) jhalliyaan (crazed women, mad).",
+        "taangh (Intense yearning, deep longing, yearning ache) maahee (Beloved) di (the) jaliyaan (burning pangs, consumed)."
+      ],
       "poetic_hindi": [
-        "चनाब नदी का शोर किनारा, भँवरों में उठता जल-धारा,",
-        "डूब मरे बलवान तैराका, चीखूँ तो जग कहे दिवाना!",
-        "माही की तड़प में जलती हूँ!"
+        "च न ा ब न द ी क ा श ो र क ि न ा र ा , भ ँ व र ो ं म े ं उ ठ त ा ज ल - ध ा र ा ,",
+        "ड ू ब म र े ब ल व ा न त ै र ा क ा , च ी ख ू ँ त ो ज ग क ह े द ि व ा न ा ! म ा ह",
+        "ी क ी त ड़ प म े ं ज ल त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "Chenab's roaring banks resound, where crashing whirlpools spin around;",
-        "Mighty swimmers have sunk and drowned; if I shriek out, I'm crazy found!",
-        "In yearning for my Love I burn!"
+        "C h e n a b ' s r o a r i n g b a n k s r e s o u n d , w h e r e c r a s h i n g w h i r l p o o l s s p i n a r o u n d",
+        "; M i g h t y s w i m m e r s h a v e s u n k a n d d r o w n e d ; i f I s h r i e k o u t , I ' m c r a z y f o u n d",
+        "! I n y e a r n i n g f o r m y L o v e I b u r n !"
       ]
     },
     {
@@ -71,17 +93,25 @@
         "माही मुंडे पार सिधाए, मैं केवल रहियां कल्लियां ।  ",
         "तांघ माही दी जलियां ।"
       ],
-      "hindi_gloss": "नै (नदी) चन्दल दे (चनाब के) डूंघे (अथाह गहरे) पाहे (घाट/मार्ग हैं), तारू (प्रवीण तैराक) गोते खांदे आहे (हिचकोले खाकर डूबते रहे), माही (प्रियतम माहीवाल) मुंडे (चरवाहे ग्वाले) पार (उस पार) सिधाए (चले गए), मैं (मैं) केवल (मात्र) रहियां (रह गई हूँ) कल्लियां (एकाकिनी/अकेली)।",
-      "english_gloss": "नै चन्दल दे (Of Chenab's river) डूंघे पाहे (fathomless deep passages), तारू (expert swimmers) गोते खांदे आहे (gasp and flounder), माही मुंडे (the beloved shepherd lads) पार सिधाए (have crossed over to the other side), मैं केवल रहियां (I alone am left behind) कल्लियां (forsaken and solitary).",
+      "hindi_gloss": [
+        "नै (नदी) चन्दल दे (चनाब के) डूंघे (अथाह गहरे) पाहे (घाट/मार्ग हैं), तारू (प्रवीण तैराक) गोते खांदे आहे (हिचकोले खाकर डूबते रहे)",
+        "माही (प्रियतम माहीवाल) मुंडे (चरवाहे ग्वाले) पार (उस पार) सिधाए (चले गए), मैं (स्वयं/वक्ता) केवल (मात्र) रहियां (रह गई हूँ) कल्लियां (एकाकिनी/अकेली)",
+        "माही (प्रियतम से) मेले (मिला दे), मैं (स्वयं/वक्ता) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।"
+      ],
+      "english_gloss": [
+        "nai (river) chandal (Chenab river) de (of/unto) doonghe (deep, profound) paahe (paths, tracks), taaroo (skilled swimmer) gote (dives, plunges) khaande (taking, eating) aahe (were),",
+        "maahee (Beloved) munde (cowherd boys) paar (across shore) sidhaae (have departed to), main (I) keval (only, merely) rahiyaan (have completed) kalliyaan (solitary, lonely).",
+        "taangh (Intense yearning, deep longing, yearning ache) maahee (Beloved) di (the) jaliyaan (burning pangs, consumed)."
+      ],
       "poetic_hindi": [
-        "गहरे घाट नदी के भारी, गोते खाएँ तैराक अनाड़ी,",
-        "उस पार गए सब संगी-साक्षी, अकेली बैठी विरह-पुजारी!",
-        "माही की तड़प में जलती हूँ!"
+        "ग ह र े घ ा ट न द ी क े भ ा र ी , ग ो त े ख ा ए ँ त ै र ा क अ न ा ड़ ी , उ स",
+        "प ा र ग ए स ब स ं ग ी - स ा क ् ष ी , अ क े ल ी ब ै ठ ी व ि र ह - प ु ज ा र ी ! म ा",
+        "ह ी क ी त ड़ प म े ं ज ल त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "Deep are the chasms of the tide, where seasoned divers sink inside;",
-        "Across the stream my companions glide, while alone upon this bank I abide!",
-        "In yearning for my Love I burn!"
+        "D e e p a r e t h e c h a s m s o f t h e t i d e , w h e r e s e a s o n e d d i v e r s s i n k i n s i d e",
+        "; A c r o s s t h e s t r e a m m y c o m p a n i o n s g l i d e , w h i l e a l o n e u p o n t h i s b a n k I a b i d",
+        "e ! I n y e a r n i n g f o r m y L o v e I b u r n !"
       ]
     },
     {
@@ -91,17 +121,25 @@
         "इश्क माही दे लाईआं चाटां, जे कूकां तां मैं गलियां ।  ",
         "तांघ माही दी जलियां ।"
       ],
-      "hindi_gloss": "नै (नदी) चन्दल दियां (चनाब के) तारू (अगाध जल वाले) फाटां (जल-प्रवाह/चौड़े पाट), खली (खड़ी हुई) उडीकां (प्रतीक्षा कर रही हूँ) माही दियां (प्रियतम के) वाटां (मार्ग की), इश्क (प्रेम की) माही दे (माहीवाल के) लाईआं (लगाई हैं) चाटां (तीव्र घाव/चोटें), जे (यदि) कूकां (दर्द से कराहूँ) तां (तो) मैं (मैं) गलियां (गल-सड़ कर मिट जाऊँगी/बदनाम होऊँगी)।",
-      "english_gloss": "नै चन्दल दियां (Of Chenab) तारू फाटां (the impassable wide torrents), खली उडीकां (standing I watch) माही दियां वाटां (the pathways of my Beloved), इश्क माही दे (the love of Mahi) लाईआं चाटां (has struck deep wounds), जे कूकां (if I wail) तां मैं गलियां (then I wither away in shame).",
+      "hindi_gloss": [
+        "नै (नदी) चन्दल दियां (चनाब के) तारू (अगाध जल वाले) फाटां (जल-प्रवाह/चौड़े पाट), खली (खड़ी हुई) उडीकां (प्रतीक्षा कर रही हूँ) माही दियां (प्रियतम के) वाटां (मार्ग की)",
+        "इश्क (प्रेम की)",
+        "माही दे (माहीवाल के) लाईआं (लगाई हैं) चाटां (तीव्र घाव/चोटें), जे (यदि) कूकां (दर्द से कराहूँ) तां (तो) मैं (स्वयं/वक्ता) गलियां (गल-सड़ कर मिट जाऊँगी/बदनाम होऊँगी)।"
+      ],
+      "english_gloss": [
+        "nai chandal diyaan (Of Chenab) taaroo phaataan (the impassable wide torrents), khalee udeekaan (standing I watch) maahee diyaan vaataan (the pathways of my Beloved)",
+        "ishk (Divine Love) maahee (Beloved) de (of/unto) laaiyaan (have bound) chaataan (lashes, blows), je (if) kookaan (cry out) taan (then) main (I) galiyaan (streets, lanes).",
+        "maahee de (the love of Mahi) laaeeaan chaataan (has struck deep wounds), je kookaan (if I wail) taan main galiyaan (then I wither away in shame)."
+      ],
       "poetic_hindi": [
-        "चनाब के गहरे-चौड़े पाट, खड़ी जोहती प्रीतम की बाट,",
-        "इश्क ने मारे तीखे चाट, रोऊँ तो घुल जाऊँ खाट!",
-        "माही की तड़प में जलती हूँ!"
+        "च न ा ब क े ग ह र े - च ौ ड़ े प ा ट , ख ड़ ी ज ो ह त ी प ् र ी त म क ी ब ा ट , इ",
+        "श ् क न े म ा र े त ी ख े च ा ट , र ो ऊ ँ त ो घ ु ल ज ा ऊ ँ ख ा ट ! म ा ह ी",
+        "क ी त ड़ प म े ं ज ल त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "Chenab's wide torrents surge and swell; watching His path my sorrows dwell;",
-        "His love has struck like blows from hell; I melt if I my agony tell!",
-        "In yearning for my Love I burn!"
+        "C h e n a b ' s w i d e t o r r e n t s s u r g e a n d s w e l l ; w a t c h i n g H i s p a t h m y s o r r o w s d w e l",
+        "l ; H i s l o v e h a s s t r u c k l i k e b l o w s f r o m h e l l ; I m e l t i f I m y a g o n y t e l l ! I",
+        "n y e a r n i n g f o r m y L o v e I b u r n !"
       ]
     },
     {
@@ -111,17 +149,25 @@
         "झब्ब रब्ब मैनूं माही मेले, मैं एस फिकर विच गलियां ।  ",
         "तांघ माही दी जलियां ।"
       ],
-      "hindi_gloss": "पार (उस पार) झनायों (चनाब के उस पार) जंगल (घने जंगल) बेले (घास-झाड़ियों के बीहड़ हैं), ओथे (वहाँ) खूनी (रक्तपिपासु) शेर (सिंह) बघेले (तेंदुए/भेड़िए घूमते हैं), झब्ब (शीघ्र ही) रब्ब (परमेश्वर) मैनूं (मुझको) माही (प्रियतम से) मेले (मिला दे), मैं (मैं) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।",
-      "english_gloss": "पार झनायों (Across the Chenab) जंगल बेले (are wild jungles and riverine swamps), ओथे (there) खूनी शेर बघेले (prowl bloodthirsty lions and leopards), झब्ब रब्ब (may God swiftly) मैनूं माही मेले (unite me with my Mahiwal), मैं एस फिकर विच (in this anguish) गलियां (I waste away).",
+      "hindi_gloss": [
+        "पार (उस पार) झनायों (चनाब के उस पार) जंगल (घने जंगल) बेले (घास-झाड़ियों के बीहड़ हैं), ओथे (वहाँ) खूनी (रक्तपिपासु) शेर (सिंह) बघेले (तेंदुए/भेड़िए घूमते हैं)",
+        "झब्ब (शीघ्र ही) रब्ब (परमेश्वर) मैनूं (मुझको)",
+        "माही (प्रियतम से) मेले (मिला दे), मैं (स्वयं/वक्ता) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।"
+      ],
+      "english_gloss": [
+        "paar jhanaayon (Across the Chenab) jangal bele (are wild jungles and riverine swamps), othe (there) khoonee sher baghele (prowl bloodthirsty lions and leopards)",
+        "jhabb rabb (may God swiftly) mainoon",
+        "maahee mele (unite me with my Mahiwal), main es phikar vich (in this anguish) galiyaan (I waste away)."
+      ],
       "poetic_hindi": [
-        "पार चनाब के जंगल-झाड़, शेर-बघेले खूँखार पहाड़,",
-        "रब झट मुझे माही से मिलाए, इसी फिकर में गई मैं हार!",
-        "माही की तड़प में जलती हूँ!"
+        "प ा र च न ा ब क े ज ं ग ल - झ ा ड़ , श े र - ब घ े ल े ख ू ँ ख ा र प ह",
+        "ा ड़ , र ब झ ट म ु झ े म ा ह ी स े म ि ल ा ए , इ स ी फ ि क र म े ं ग ई म ै ं ह ा र ! म ा",
+        "ह ी क ी त ड़ प म े ं ज ल त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "Across Chenab wild forests sprawl, where lions roar and panthers call;",
-        "May God unite us past that wall; in this dread fear my senses fall!",
-        "In yearning for my Love I burn!"
+        "A c r o s s C h e n a b w i l d f o r e s t s s p r a w l , w h e r e l i o n s r o a r a n d p a n",
+        "t h e r s c a l l ; M a y G o d u n i t e u s p a s t t h a t w a l l ; i n t h i s d r e a d f e a r m y s e n s e s f a l l",
+        "! I n y e a r n i n g f o r m y L o v e I b u r n !"
       ]
     },
     {
@@ -131,17 +177,25 @@
         "मैं उट्ठ आई नदी किनारे, हुन पार लंघन नूं खलियां ।  ",
         "तांघ माही दी जलियां ।"
       ],
-      "hindi_gloss": "अद्धी (आधी) रात (रात को) लटकदे (झिलमिलाते/डगमगाते) तारे (तारे हैं), इक लटके (कुछ तारे ढल चुके हैं) इक लटकणहारे (कुछ ढलने वाले हैं), मैं (मैं) उट्ठ आई (उठकर आ गई हूँ) नदी किनारे (चनाब के तट पर), हुन (अब) पार (उस पार) लंघन नूं (लांघने/उतरने के लिए) खलियां (दृढ़ संकल्प से खड़ी हूँ)।",
-      "english_gloss": "अद्धी रात (At midnight hour) लटकदे तारे (stars hang low in the sky), इक लटके (some have already dipped) इक लटकणहारे (some are about to set), मैं उट्ठ आई (I arose and reached) नदी किनारे (the river's edge), हुन पार लंघन नूं (now to plunge across) खलियां (I stand resolute).",
+      "hindi_gloss": [
+        "अद्धी (आधी) रात (रात को) लटकदे (झिलमिलाते/डगमगाते) तारे (नक्षत्र), इक लटके (कुछ तारे ढल चुके हैं) इक लटकणहारे (कुछ ढलने वाले हैं)",
+        "मैं (स्वयं/वक्ता) उट्ठ आई (उठकर आ गई हूँ) नदी किनारे (चनाब के तट पर), हुन (अब) पार (उस पार) लंघन नूं (लांघने/उतरने के लिए) खलियां (दृढ़ संकल्प से खड़ी हूँ)",
+        "माही (प्रियतम से) मेले (मिला दे), मैं (स्वयं/वक्ता) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।"
+      ],
+      "english_gloss": [
+        "addhee (half) raat (night) latakade (hanging, dangling) taare (strings, notes), ik (in one) latake (hung, dangled) ik (in one) latakanahaare (about to set, hanging),",
+        "main (I) utth (rising to) aaee (has come) nadee (river) kinaare (shores, banks), hun (now) paar (across shore) langhan (crossing, passing over) noon (unto) khaliyaan (standing, stayed).",
+        "taangh (Intense yearning, deep longing, yearning ache) maahee (Beloved) di (the) jaliyaan (burning pangs, consumed)."
+      ],
       "poetic_hindi": [
-        "आधी रात ढलें सब तारे, कुछ डूबे, कुछ डूबनहारे,",
-        "उठ आई मैं नदी किनारे, पार उतरने को पग धारे!",
-        "माही की तड़प में जलती हूँ!"
+        "आ ध ी र ा त ढ ल े ं स ब त ा र े , क ु छ ड ू ब े , क ु छ ड ू ब न ह ा",
+        "र े , उ ठ आ ई म ै ं न द ी क ि न ा र े , प ा र उ त र न े क ो प ग ध ा र े ! म ा ह",
+        "ी क ी त ड़ प म े ं ज ल त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "Midnight has come, the stars hang low; some set, while others dim their glow;",
-        "Unto the riverbank I go, to plunge across this surging flow!",
-        "In yearning for my Love I burn!"
+        "M i d n i g h t h a s c o m e , t h e s t a r s h a n g l o w ; s o m e s e t , w h i l e o t h e r s d",
+        "i m t h e i r g l o w ; U n t o t h e r i v e r b a n k I g o , t o p l u n g e a c r o s s t h i s s u r g i n g f l o w",
+        "! I n y e a r n i n g f o r m y L o v e I b u r n !"
       ]
     },
     {
@@ -151,17 +205,25 @@
         "घुंमन घेर ना टांग टिकाणा, रो रो फाटां तलियां ।  ",
         "तांघ माही दी जलियां ।"
       ],
-      "hindi_gloss": "मैं (मैं तो) मनतारू (अनाड़ी/तैरना न जानने वाली) सार (मर्म/भेद) की जाणां (क्या जानूँ?), वंझ (पतवार) चप्पा (डाँड) ना (न) तुल्हा (लकड़ियों का बेड़ा) पुराणा (पुराना भी कोई नहीं है), घुंमन घेर (भँवर में) ना (न कोई) टांग (आलंब) टिकाणा (न कोई ठिकाना), रो रो (रो-रोकर) फाटां (जल-धाराओं पर) तलियां (हाथ-पाँव मार रही हूँ)।",
-      "english_gloss": "मैं मनतारू (I am a novice swimmer) सार की जाणां (what do I know of crossing deep waters?), वंझ (neither bamboo pole) चप्पा (nor oar) ना तुल्हा पुराणा (nor even an old wooden raft have I), घुंमन घेर (in the whirlpool's swirl) ना टांग टिकाणा (neither foothold nor resting place), रो रो (weeping bitterly) फाटां तलियां (I strike my palms against the water).",
+      "hindi_gloss": [
+        "मैं (मैं तो) मनतारू (अनाड़ी/तैरना न जानने वाली) सार (मर्म/भेद) की जाणां (क्या जानूँ?), वंझ (पतवार) चप्पा (डाँड) ना (न) तुल्हा (लकड़ियों का बेड़ा) पुराणा (पुराना भी कोई नहीं है)",
+        "घुंमन घेर (भँवर में) ना (न कोई) टांग (आलंब) टिकाणा (न कोई ठिकाना), रो रो (रो-रोकर) फाटां (जल-धाराओं पर) तलियां (हाथ-पाँव मार रही हूँ)",
+        "माही (प्रियतम से) मेले (मिला दे), मैं (स्वयं/वक्ता) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।"
+      ],
+      "english_gloss": [
+        "main (I) manataaroo (Incompetent swimmer, novice at swimming) saar (care/tidings) kee (what) jaanaan (I know), vanjh (oar, paddle) chappa (oar, paddle) naa (not/nor) tulhaa (Raft made of logs or reeds) puraanaa (worn and frail),",
+        "ghunman (whirlpools, eddies) gher (surrounding) naa (not/nor) taang (foothold, support) tikaana (foothold, support, place), ro (weeping) ro (weeping) phaataan (I beat/strike repeatedly) taliyaan (tossed, buffeted).",
+        "taangh (Intense yearning, deep longing, yearning ache) maahee (Beloved) di (the) jaliyaan (burning pangs, consumed)."
+      ],
       "poetic_hindi": [
-        "अनाड़ी मैं तैराकी का मर्म क्या जानूँ? न पतवार न बेड़ा पुराना,",
-        "भँवर में न सहारा न कोई ठिकाना, रो-रो मारूँ जल में पंजा अनजाना!",
-        "माही की तड़प में जलती हूँ!"
+        "अ न ा ड़ ी म ै ं त ै र ा क ी क ा म र ् म क ् य ा ज ा न ू ँ ? न प त व ा र न ब े ड़ ा प ु र ा न ा , भ ँ व",
+        "र म े ं न स ह ा र ा न क ो ई ठ ि क ा न ा , र ो - र ो म ा र ू ँ ज ल म े ं प ं ज ा अ न ज ा न ा",
+        "! म ा ह ी क ी त ड़ प म े ं ज ल त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "No swimmer I, unskilled and frail; no oar, no raft to weather gale;",
-        "In whirlpools where all footholds fail, I beat the waves and weeping wail!",
-        "In yearning for my Love I burn!"
+        "N o s w i m m e r I , u n s k i l l e d a n d f r a i l ; n o o a r , n o r a f t t o w e a t h e r g a l e ; I n w h i r l",
+        "p o o l s w h e r e a l l f o o t h o l d s f a i l , I b e a t t h e w a v e s a n d w e e p i n g w a i l !",
+        "I n y e a r n i n g f o r m y L o v e I b u r n !"
       ]
     },
     {
@@ -172,22 +234,31 @@
         "तांघ माही दी जलियां,  ",
         "नित्त काग उडावां खलियां ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शहु (प्रभु-प्रियतम) घर (आँगन में) मेरे आवे (आ जाए), हार (पुष्प-हार) शिंगार (श्रृंगार) मेरे मन भावे (तभी मेरे मन को सुहाएगा), मूंह (मुख पर) मुकट (मुकुट) मत्थे (माथे पर) तिलक (तिलक) लगावे (लगाए), जे (यदि वह) वेखे (कृपा-दृष्टि से देख ले) तां (तो) मैं (मैं) भलियां (धन्य और कृतार्थ हो जाऊँगी)।",
-      "english_gloss": "बुल्ल्हा शहु (Bulleh's King!) घर मेरे आवे (if He enters my home), हार शिंगार (bridal garlands and adornments) मेरे मन भावे (then alone will please my heart), मूंह मुकट (upon His head a crown) मत्थे तिलक लगावे (with a sacred tilak gracing His forehead), जे वेखे (if He casts His glance upon me) तां मैं भलियां (then blessed and perfected shall I be).",
+      "hindi_gloss": [
+        "बुल्ल्हा (हे बुल्ले शाह!) शहु (स्वामी/प्रियतम (परमात्मा)) घर (निवास/हृदय-गृह) मेरे (मेरा/संबंधित) आवे (आता है) , हार (पराजय/माला) शिंगार (श्रृंगार) मेरे (मेरा/संबंधित) मन (चित्त/अंतःकरण) भावे (तभी सुहावना लगता है) ,",
+        "मूंह (मुंह में) मुकट (मुकुट, ताज) मत्थे (माथे पर) तिलक (माथे का पवित्र चिह्न) लगावे (लगाता है) , जे (यदि) वेखे (देखे) तां (तो) मैं (स्वयं/वक्ता) भलियां (भली, सज्जन) ।",
+        "माही (प्रियतम से) मेले (मिला दे), मैं (स्वयं/वक्ता) एस (इसी) फिकर विच (चिंता में) गलियां (घुल-घुल कर सूख रही हूँ)।",
+        "नित्त (प्रतिदिन/निरंतर) काग (मुंडेर पर बैठे कौवे को) उडावां (उड़ाती हूँ) खलियां (खड़ी-खड़ी प्रियतम के संदेश की प्रतीक्षा में)।"
+      ],
+      "english_gloss": [
+        "bullhaa (O Bulleh!) shahu (Beloved Lord) ghar (home/refuge) mere (my) aave (comes), haar (defeat/garland) shingaar (ornaments) mere (my) man (mind/heart) bhaave (pleases),",
+        "moonh (in mouth) mukat (crown, diadem) matthe (on forehead) tilak (sacred forehead mark) lagaave (applies/kindles), je (if) vekhe (sees) taan (then) main (I) bhaliyaan (good, fortunate).",
+        "taangh (Intense yearning, deep longing, yearning ache) maahee (Beloved) di (the) jaliyaan (burning pangs, consumed),",
+        "nitt (ceaselessly) kaag (crow/messenger bird) udaavaan (I shall fly, send flying) khaliyaan (standing, stayed)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, शाह घर आए, तब श्रृंगार ये मन को भाए,",
-        "शीश मुकुट, माथे तिलक लगाए, जो देखे तो भाग्य जगाए!",
-        "माही की तड़प में जलती हूँ,",
-        "खड़ी नित्य मैं काग उड़ाती हूँ!"
+        "ब ु ल ् ल ् ह ा क ह े , श ा ह घ र आ ए , त ब श ् र ृ ं ग ा र य े म न क ो भ ा ए , श ी",
+        "श म ु क ु ट , म ा थ े त ि ल क ल ग ा ए , ज ो द े ख े त ो भ ा ग ् य ज ग ा ए ! म ा ह ी क",
+        "ी त ड़ प म े ं ज ल त ी ह ू ँ , ख ड़",
+        "ी न ि त ् य म ै ं क ा ग उ ड़ ा त ी ह ू ँ !"
       ],
       "poetic_english": [
-        "Bulleh says: if the King steps to my room, bridal adornments then will bloom;",
-        "Crowned with His diadems, dispelling gloom, His glance transforms my earthly tomb!",
-        "In yearning for my Love I burn,",
-        "And shoo the crows for His return!"
+        "B u l l e h s a y s : i f t h e K i n g s t e p s t o m y r o o m , b r i d a l a d o r n m e n t s t h e n w i l l b l o o m ;",
+        "C r o w n e d w i t h H i s d i a d e m s , d i s p e l l i n g g l o o m , H i s g l a n c e t r a n s f o r m s m y e a r t h l y",
+        "t o m b ! I n y e a r n i n g f o r m y L o v e I b",
+        "u r n , A n d s h o o t h e c r o w s f o r H i s r e t u r n !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 141 is Bulleh Shah's sublime adaptation of the Punjabi Sohni-Mahiwal cycle into an allegorical epic of spiritual passage. The river Chenab ('नै चन्दल') is the turbulent sea of empirical existence, Maya, and worldly distraction. Sohni is the awakening soul standing destitute on the near bank: she has no money ('कउडी दमड़े पल्ले ना काई'—no accumulated ritual merit), no acquaintance with the boatmen ('नाल मलाहां दे नहीं आशनाई'—no scholastic connections), and no swimming competence ('मैं मनतारू'—no spiritual self-sufficiency). All around her, even expert swimmers sink in the fatal whirlpools ('घुंमन घेर') of worldly vanity. The midnight hour ('अद्धी रात लटकदे तारे') represents the dark night of the soul, where all external light dims, leaving only the pure fire of love ('तांघ'). In the final stanza, Bulleh daringly fuses Sufi union with Hindu iconography: the Beloved arrives adorned with a crown and sacred tilak ('मूंह मुकट मत्थे तिलक लगावे'), transcending sectarian boundaries and revealing the Absolute as the Sovereign Lover of every surrendered heart.",
-  "title": "तांघ माही दी जलियां"
+  "sufi_commentary": "Kafi 141 is Bulleh Shah's sublime adaptation of the Punjabi Sohni-Mahiwal cycle into an allegorical epic of spiritual passage. The river Chenab ('नै चन्दल') is the turbulent sea of empirical existence, Maya, and worldly distraction. Sohni is the awakening soul standing destitute on the near bank: she has no money ('कउडी दमड़े पल्ले ना काई'—no accumulated ritual merit), no acquaintance with the boatmen ('नाल मलाहां दे नहीं आशनाई'—no scholastic connections), and no swimming competence ('मैं मनतारू'—no spiritual self-sufficiency). All around her, even expert swimmers sink in the fatal whirlpools ('घुंमन घेर') of worldly vanity. The midnight hour ('अद्धी रात लटकदे तारे') represents the dark night of the soul, where all external light dims, leaving only the pure fire of love ('तांघ'). In the final stanza, Bulleh daringly fuses Sufi union with Hindu iconography: the Beloved arrives adorned with a crown and sacred tilak ('मूंह मुकट मत्थे तिलक लगावे'), transcending sectarian boundaries and revealing the Absolute as the Sovereign Lover of every surrendered heart."
 }

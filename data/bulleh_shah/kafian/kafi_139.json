@@ -13,15 +13,21 @@
         "सुनो तुम इश्क की बाज़ी, मलायक है कहां राज़ी,  ",
         "यहां बिरहों पर है गाज़ी, वेखां फिर कौन हारेगा ।"
       ],
-      "hindi_gloss": "सुनो (सुनो) तुम (तुम सब) इश्क (दिव्य प्रेम) की (की) बाज़ी (दांव/जुआ/खेल), मलायक (देवदूत/फरिश्ते) है कहां (कहाँ भला) राज़ी (सहमति दे सके?), यहां (इस भूमि पर) बिरहों (विरह-व्यथा) पर है (पर आरूढ़) गाज़ी (शूरवीर/योद्धा), वेखां (देखते हैं) फिर (फिर) कौन (कौन) हारेगा (परास्त होता है)।",
-      "english_gloss": "सुनो तुम (Listen ye) इश्क की बाज़ी (to the cosmic wager of Love), मलायक (the angels) है कहां राज़ी (how could they ever agree to bear it?), यहां (here on earth) बिरहों पर (upon separation's steed) है गाज़ी (is the true warrior), वेखां फिर (let us see then) कौन हारेगा (who will suffer defeat).",
+      "hindi_gloss": [
+        "सुनो (ध्यान से सुनो) तुम (तुम सब) इश्क (दिव्य प्रेम) की (संबंधसूचक/किया) बाज़ी (दांव/जुआ/खेल), मलायक (देवदूत/फरिश्ते) है कहां (कहाँ भला) राज़ी (सहमति दे सके?)",
+        "यहां (इस भूमि पर) बिरहों (विरह-व्यथा) पर है (पर आरूढ़) गाज़ी (शूरवीर/योद्धा), वेखां (देखते हैं) फिर (पुनः/इसके बाद) कौन (कौन व्यक्ति) हारेगा (परास्त होता है)।"
+      ],
+      "english_gloss": [
+        "suno tum (Listen ye) ishk kee baajee (to the cosmic wager of Love), malaayak (the angels) hai kahaan raajee (how could they ever agree to bear it?)",
+        "yahaan (here on earth) birahon par (upon separation's steed) hai gaajee (is the true warrior), vekhaan phir (let us see then) kaun haarega (who will suffer defeat)."
+      ],
       "poetic_hindi": [
-        "सुनो तुम प्रेम की बाज़ी, मलक कब इसमें थे राज़ी?",
-        "यहाँ तो विरह का ग़ाज़ी, परख लें कौन हारेगा!"
+        "स ु न ो त ु म प ् र े म क ी ब ा ज़ ी , म ल क क ब इ स म े ं थ े र ा",
+        "ज़ ी ? य ह ा ँ त ो व ि र ह क ा ग़ ा ज़ ी , प र ख ल े ं क ौ न ह ा र े ग ा !"
       ],
       "poetic_english": [
-        "Hearken unto Love's cosmic game, which angels shrank from in their dread;",
-        "Here separation rides the field, to see which warrior loses head!"
+        "H e a r k e n u n t o L o v e ' s c o s m i c g a m e , w h i c h a n g e l s s h r a n k f r o m i n t h e i r",
+        "d r e a d ; H e r e s e p a r a t i o n r i d e s t h e f i e l d , t o s e e w h i c h w a r r i o r l o s e s h e a d !"
       ]
     },
     {
@@ -30,15 +36,21 @@
         "साजन की भाल हुन होई, मैं लहू नैन भर रोई,  ",
         "नच्चे हम लाह कर लोई, हैरत के पत्थर मारेगा ।"
       ],
-      "hindi_gloss": "साजन (प्रियतम) की (की) भाल (खोज/तलाश) हुन (अब) होई (आरम्भ हुई), मैं (मैं) लहू (रक्त) नैन भर (नेत्रों से अश्रुओं के रूप में) रोई (रोई हूँ), नच्चे (नाचे) हम (हम) लाह कर (उतार कर) लोई (लोक-लाज की चादर), हैरत (विस्मय/हैरानी) के (के) पत्थर (पत्थर) मारेगा (यह संसार हम पर बरसाएगा)।",
-      "english_gloss": "साजन की भाल (The quest for the Beloved) हुन होई (has now begun), मैं लहू नैन भर रोई (I wept weeping tears of blood), नच्चे हम (I danced) लाह कर लोई (flinging aside the shawl of worldly shame), हैरत के पत्थर मारेगा (the world will pelt stones of bewilderment).",
+      "hindi_gloss": [
+        "साजन (प्रियतम) की (संबंधसूचक/किया) भाल (खोज/तलाश) हुन (अब) होई (आरम्भ हुई), मैं (स्वयं/वक्ता) लहू (रक्त) नैन भर (नेत्रों से अश्रुओं के रूप में) रोई (रोई हूँ)",
+        "नच्चे (नाचे) हम (वयं/हम लोग) लाह कर (उतार कर) लोई (लोक-लाज की चादर), हैरत (विस्मय/हैरानी) के (संबंधसूचक अव्यय) पत्थर (पाषाण/कठोर) मारेगा (यह संसार हम पर बरसाएगा)।"
+      ],
+      "english_gloss": [
+        "saajan kee bhaal (The quest for the Beloved) hun hoee (has now begun), main lahoo nain bhar roee (I wept weeping tears of blood)",
+        "nachche ham (I danced) laah kar loee (flinging aside the shawl of worldly shame), hairat ke patthar maarega (the world will pelt stones of bewilderment)."
+      ],
       "poetic_hindi": [
-        "हुई साजन की जब जोई, लहू नयनों से मैं रोई,",
-        "उतार लाज की लोई, जगत पत्थर चलाएगा!"
+        "ह ु ई स ा ज न क ी ज ब ज ो ई , ल ह ू न य न ो ं स े म ै ं र",
+        "ो ई , उ त ा र ल ा ज क ी ल ो ई , ज ग त प त ् थ र च ल ा ए ग ा !"
       ],
       "poetic_english": [
-        "The quest for my Beloved woke, tears of red blood my eyelids shed;",
-        "I danced, casting my veil aside, though stones of wonder strike my head!"
+        "T h e q u e s t f o r m y B e l o v e d w o k e , t e a r s o f r e d b l o o d m y e y e l i d s s h e d ; I",
+        "d a n c e d , c a s t i n g m y v e i l a s i d e , t h o u g h s t o n e s o f w o n d e r s t r i k e m y h e a d !"
       ]
     },
     {
@@ -47,15 +59,21 @@
         "महूरत पूछ कर जाऊं, साजन को देखने पाऊं,  ",
         "उसे मैं ले गले लाऊं, नहीं फिर खुद गुज़ारेगा ।"
       ],
-      "hindi_gloss": "महूरत (शुभ मुहूर्त) पूछ कर (पूछकर) जाऊं (चल पड़ूँ), साजन को (प्रियतम का) देखने पाऊं (दीदार पा सकूँ), उसे (उसे) मैं (मैं) ले गले लाऊं (गले से लगा लूँ), नहीं फिर (अन्यथा वह) खुद (मेरी सत्ता को) गुज़ारेगा (नष्ट/मिटा देगा)।",
-      "english_gloss": "महूरत पूछ कर जाऊं (Let me consult the auspicious moment and set forth), साजन को देखने पाऊं (that I may behold the Beloved), उसे मैं ले गले लाऊं (clasp Him closely in my embrace), नहीं फिर खुद गुज़ारेगा (lest my fragile self be wholly obliterated).",
+      "hindi_gloss": [
+        "महूरत (शुभ मुहूर्त) पूछ कर (पूछकर) जाऊं (चल पड़ूँ), साजन को (प्रियतम का) देखने पाऊं (दीदार पा सकूँ)",
+        "उसे (उसको/उस प्रभु को) मैं (स्वयं/वक्ता) ले गले लाऊं (गले से लगा लूँ), नहीं फिर (अन्यथा वह) खुद (मेरी सत्ता को) गुज़ारेगा (नष्ट/मिटा देगा)।"
+      ],
+      "english_gloss": [
+        "mahoorat poochh kar jaaoon (Let me consult the auspicious moment and set forth), saajan ko dekhane paaoon (that I may behold the Beloved)",
+        "use main le gale laaoon (clasp Him closely in my embrace), naheen phir khud gujaarega (lest my fragile self be wholly obliterated)."
+      ],
       "poetic_hindi": [
-        "मुहूरत पूछ कर धाऊँ, पिया के दरस को पाऊँ,",
-        "उसे मैं कंठ लगाऊँ, नहीं तो खुद मिटाएगा!"
+        "म ु ह ू र त प ू छ क र ध ा ऊ ँ , प ि य ा क े द र स क ो प ा ऊ",
+        "ँ , उ स े म ै ं क ं ठ ल ग ा ऊ ँ , न ह ी ं त ो ख ु द म ि ट ा ए ग ा !"
       ],
       "poetic_english": [
-        "I seek the blessed hour to fly, to gaze upon His face supreme;",
-        "To hold Him closely to my breast, or vanish in His fiery beam!"
+        "I s e e k t h e b l e s s e d h o u r t o f l y , t o g a z e u p o n H i s f a c e s u p r",
+        "e m e ; T o h o l d H i m c l o s e l y t o m y b r e a s t , o r v a n i s h i n H i s f i e r y b e a m !"
       ]
     },
     {
@@ -64,15 +82,21 @@
         "इश्क की तेग़ से मूई, नहीं वोह ज़ात की दूई,  ",
         "और पिया पिया कर मूई, मोयां विच रूह चितारेगा ।"
       ],
-      "hindi_gloss": "इश्क (प्रेम) की (की) तेग़ (तलवार) से (से) मूई (मृत्यु को प्राप्त हुई), नहीं (नहीं रही) वोह (वह) ज़ात (अस्तित्व) की (की) दूई (द्वैत/द्वैतभाव), और (और) पिया पिया (पिया-पिया की पुकार) कर (करके) मूई (मर मिटी), मोयां विच (मृतकों में) रूह (आत्मा को) चितारेगा (पुनर्जीवित/अमर कर देगा)।",
-      "english_gloss": "इश्क की तेग़ से मूई (Slain by Love's celestial sword), नहीं वोह ज़ात की दूई (the duality of selfhood vanished), और पिया पिया कर मूई (calling 'Beloved! Beloved!' I died), मोयां विच (amongst the dead) रूह चितारेगा (He will resurrect the spirit into immortality).",
+      "hindi_gloss": [
+        "इश्क (प्रेम) की (संबंधसूचक/किया) तेग़ (तलवार) से (स्रोत/माध्यम) मूई (मृत्यु को प्राप्त हुई), नहीं (नहीं रही) वोह (वह) ज़ात (अस्तित्व) की (संबंधसूचक/किया) दूई (द्वैत/द्वैतभाव)",
+        "और (तथा/अतिरिक्त) पिया पिया (पिया-पिया की पुकार) कर (करके) मूई (मर मिटी), मोयां विच (मृतकों में) रूह (आत्मा को) चितारेगा (पुनर्जीवित/अमर कर देगा)।"
+      ],
+      "english_gloss": [
+        "ishk kee teg se mooee (Slain by Love's celestial sword), naheen voh jaat kee dooee (the duality of selfhood vanished)",
+        "aur piya piya kar mooee (calling 'Beloved! Beloved!' I died), moyaan vich (amongst the dead) rooh chitaarega (He will resurrect the spirit into immortality)."
+      ],
       "poetic_hindi": [
-        "कटी तलवार से प्रेम की, मिटी सब द्वैत की छाया,",
-        "'पिया-पिया' जप कर मरी, उसने मृतकों में रूह जगाया!"
+        "क ट ी त ल व ा र स े प ् र े म क ी , म ि ट ी स ब द ् व ै त क ी छ ा य ा ,",
+        "' प ि य ा - प ि य ा ' ज प क र म र ी , उ स न े म ृ त क ो ं म े ं र ू ह ज ग ा य ा !"
       ],
       "poetic_english": [
-        "Slain by the sabre of His love, duality was carved away;",
-        "Crying 'Beloved!' I expired; He breathed life into mortal clay!"
+        "S l a i n b y t h e s a b r e o f H i s l o v e , d u a l i t y w a s c a r v e d a w a y ; C",
+        "r y i n g ' B e l o v e d ! ' I e x p i r e d ; H e b r e a t h e d l i f e i n t o m o r t a l c l a y !"
       ]
     },
     {
@@ -81,15 +105,21 @@
         "साजन की भाल सर दिया, लहू मध अपना पिया,  ",
         "कफ़न बाहों से सी लिया, लहद में पा उतारेगा ।"
       ],
-      "hindi_gloss": "साजन (प्रियतम) की (की) भाल (तलाश में) सर (अपना शीश) दिया (दे दिया), लहू (रक्त रूपी) मध (मदिरा) अपना (अपना) पिया (पी लिया), कफ़न (कफ़न) बाहों से (अपनी भुजाओं से) सी लिया (सील लिया), लहद (कब्र/समाधि) में (में) पा (डालकर) उतारेगा (वह मुझे उतारेगा)।",
-      "english_gloss": "साजन की भाल (In quest of the Beloved) सर दिया (I surrendered my head), लहू मध अपना पिया (I drank my own blood as wine), कफ़न (the shroud) बाहों से सी लिया (I stitched with my own arms), लहद में (into the tomb) पा उतारेगा (He will lower me down).",
+      "hindi_gloss": [
+        "साजन (प्रियतम) की (संबंधसूचक/किया) भाल (तलाश में) सर (अपना शीश) दिया (दे दिया), लहू (रक्त रूपी) मध (मदिरा) अपना (स्वयं का) पिया (पी लिया), कफ़न (मृत शरीर का वस्त्र)",
+        "बाहों से (अपनी भुजाओं से) सी लिया (सील लिया), लहद (कब्र/समाधि) में (भीतर) पा (डालकर) उतारेगा (वह मुझे उतारेगा)।"
+      ],
+      "english_gloss": [
+        "saajan kee bhaal (In quest of the Beloved) sar diya (I surrendered my head), lahoo madh apana piya (I drank my own blood as wine), kaphan (the shroud)",
+        "baahon se see liya (I stitched with my own arms), lahad men (into the tomb) pa utaarega (He will lower me down)."
+      ],
       "poetic_hindi": [
-        "खोज में शीश भी वार दिया, लहू को मदिरा मान पिया,",
-        "कफ़न को बाहों से सीया, वो लहद में अब उतारेगा!"
+        "ख ो ज म े ं श ी श भ ी व ा र द ि य ा , ल ह ू क ो म द ि र ा म ा न प ि",
+        "य ा , क फ़ न क ो ब ा ह ो ं स े स ी य ा , व ो ल ह द म े ं अ ब उ त ा र े ग ा !"
       ],
       "poetic_english": [
-        "I gave my head upon His search, and drank my blood like vintage wine;",
-        "I stitched my shroud with my own arms, to rest within His grave divine!"
+        "I g a v e m y h e a d u p o n H i s s e a r c h , a n d d r a n k m y b l o o d l i k e v i n t a g e w i n",
+        "e ; I s t i t c h e d m y s h r o u d w i t h m y o w n a r m s , t o r e s t w i t h i n H i s g r a v e d i v i n e !"
       ]
     },
     {
@@ -98,18 +128,23 @@
         "बुल्ल्हा शहु इश्क है तेरा, उसी ने जी लिया मेरा,  ",
         "मेरे घर बार कर फेरा, वेखां सिर कौन वारेगा ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शहु (हे प्रभु-स्वामी!) इश्क (यह प्रेम) है तेरा (तेरा ही है), उसी ने (उसी प्रेम ने) जी (प्राण/जीवन) लिया (हरण कर लिया) मेरा (मेरा), मेरे (मेरे) घर (घर-आँगन) बार (द्वार पर) कर फेरा (एक फेरा लगा/चरण धर), वेखां (देखूं तो सही) सिर (अपना शीश) कौन (कौन प्रेमी) वारेगा (कुर्बान करता है)।",
-      "english_gloss": "बुल्ल्हा शहु (Bulleh's Master!) इश्क है तेरा (Thy love it is), उसी ने (that very love) जी लिया मेरा (has claimed my life), मेरे घर बार (to my home and hearth) कर फेरा (make a round/visit), वेखां (let me see) सिर कौन वारेगा (who will sacrifice their head for Thee).",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) शहु (हे प्रभु-स्वामी!) इश्क (यह प्रेम) है तेरा (तुम्हारा), उसी ने (उसी प्रेम ने) जी (प्राण/जीवन) लिया (हरण कर लिया) मेरा (स्वयं का)",
+        "मेरे (मेरा/संबंधित) घर (घर-आँगन) बार (द्वार पर) कर फेरा (एक फेरा लगा/चरण धर), वेखां (देखूं तो सही) सिर (अपना शीश) कौन (कौन प्रेमी) वारेगा (कुर्बान करता है)।"
+      ],
+      "english_gloss": [
+        "bullha shahu (Bulleh's Master!) ishk hai tera (Thy love it is), usee ne (that very love) jee liya mera (has claimed my life)",
+        "mere ghar baar (to my home and hearth) kar phera (make a round/visit), vekhaan (let me see) sir kaun vaarega (who will sacrifice their head for Thee)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, यह इश्क तुम्हारा, जिसने मुझको जीत सँवारा,",
-        "आ जा मेरे घर-द्वारे, देखूँ कौन शीश वारेगा!"
+        "ब ु ल ् ल ् ह ा क ह े , य ह इ श ् क त ु म ् ह ा र ा , ज ि स न े म ु झ क ो ज ी त स ँ व",
+        "ा र ा , आ ज ा म े र े घ र - द ् व ा र े , द े ख ू ँ क ौ न श ी श व ा र े ग ा !"
       ],
       "poetic_english": [
-        "Bulleh cries: King, Thy love alone has seized my life and claimed its throne;",
-        "Step to my portal, let it be shown: who gives his head to be Thine own!"
+        "B u l l e h c r i e s : K i n g , T h y l o v e a l o n e h a s s e i z e d m y l i f e a n d c l a i m e d i t s t h r o n e",
+        "; S t e p t o m y p o r t a l , l e t i t b e s h o w n : w h o g i v e s h i s h e a d t o b e T h i n e o w n !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 139 is an impassioned meditation on the cosmic drama of Ishq and the primordial Trust (Amanat). The opening line directly echoes Quran 33:72, where the heavens, earth, and angels shrank from carrying the agonizing wager of Love ('मलायक है कहां राज़ी'). The angels, created of light, know only adoration without tribulation; only human beings, forged of clay and spirit, possess the capacity to ride the battle-steed of separation ('बिरहों पर है गाज़ी') and conquer ego through voluntary death. The imagery of drinking one's own blood as wine ('लहू मध अपना पिया') and stitching one's own shroud ('कफ़न बाहों से सी लिया') evokes the profound Sufi doctrine of 'Mootoo qabla an tamootoo' (Die before you die). True love is not a romantic indulgence; it is a decapitating blade ('इश्क की तेग़') that amputates the illusion of duality ('नहीं वोह ज़ात की दूई'). When Bulleh asks the Master to grace his courtyard to see who is willing to lay down their head, he challenges the formalist world to show if any ritualist possesses the supreme courage of self-annihilation.",
-  "title": "सुनो तुम इश्क की बाज़ी, मलायक है कहां राज़ी"
+  "sufi_commentary": "Kafi 139 is an impassioned meditation on the cosmic drama of Ishq and the primordial Trust (Amanat). The opening line directly echoes Quran 33:72, where the heavens, earth, and angels shrank from carrying the agonizing wager of Love ('मलायक है कहां राज़ी'). The angels, created of light, know only adoration without tribulation; only human beings, forged of clay and spirit, possess the capacity to ride the battle-steed of separation ('बिरहों पर है गाज़ी') and conquer ego through voluntary death. The imagery of drinking one's own blood as wine ('लहू मध अपना पिया') and stitching one's own shroud ('कफ़न बाहों से सी लिया') evokes the profound Sufi doctrine of 'Mootoo qabla an tamootoo' (Die before you die). True love is not a romantic indulgence; it is a decapitating blade ('इश्क की तेग़') that amputates the illusion of duality ('नहीं वोह ज़ात की दूई'). When Bulleh asks the Master to grace his courtyard to see who is willing to lay down their head, he challenges the formalist world to show if any ritualist possesses the supreme courage of self-annihilation."
 }

@@ -13,15 +13,21 @@
         "वाह वाह रमज़ सजन दी होर ।  ",
         "आशक बिनां ना समझे कोर ।"
       ],
-      "hindi_gloss": "वाह वाह (अहा, क्या ही अद्भुत!) रमज़ (गूढ़ संकेत/गुप्त रहस्य) सजन दी (प्रियतम का) होर (अलौकिक और अद्वितीय है)। आशक बिनां (सच्चे प्रेमी के अतिरिक्त) ना समझे (नहीं समझ सकता) कोर (अंधा बुद्धिवादी/अज्ञानी)।",
-      "english_gloss": "वाह वाह (How sublime and wondrous!) रमज़ सजन दी (is the secret cipher of the Beloved) होर (utterly unique and beyond grasp). आशक बिनां (Save for the true lover) ना समझे कोर (no blind worldly soul can ever comprehend).",
+      "hindi_gloss": [
+        "वाह वाह (अहा, क्या ही अद्भुत!) रमज़ (गूढ़ संकेत/गुप्त रहस्य) सजन दी (प्रियतम का) होर (अलौकिक और अद्वितीय है)।",
+        "आशक बिनां (सच्चे प्रेमी के अतिरिक्त) ना समझे (नहीं समझ सकता) कोर (अंधा बुद्धिवादी/अज्ञानी)।"
+      ],
+      "english_gloss": [
+        "vaah vaah (How sublime and wondrous!) ramaj sajan dee (is the secret cipher of the Beloved) hor (utterly unique and beyond grasp).",
+        "aashak binaan (Save for the true lover) na samajhe kor (no blind worldly soul can ever comprehend)."
+      ],
       "poetic_hindi": [
-        "वाह-वाह! सजन का भेद है न्यारा,",
-        "आशिक बिना न जाने अंधा जग सारा!"
+        "व ा ह - व ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा ,",
+        "आ श ि क ब ि न ा न ज ा न े अ ं ध ा ज ग स ा र ा !"
       ],
       "poetic_english": [
-        "Sublime is the cipher my Beloved weaves;",
-        "Which none but the lover's deep heart perceives!"
+        "S u b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s ; W h i c",
+        "h n o n e b u t t h e l o v e r ' s d e e p h e a r t p e r c e i v e s !"
       ]
     },
     {
@@ -31,17 +37,25 @@
         "इस दा मूल ना खाना धोखा, जंगल बसती मिले ना ठोर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "कोठे ते चढ़ (छत पर चढ़कर) देवां (देती हूँ) होका (पुकार/घोषणा), इश्क (दिव्य प्रेम का सौदा) वेहाज्यु कोई ना लोका (हे लोगो, कोई मत खरीदना!), इस दा (इसके विषय में) मूल ना खाना (कदापि मत खाना) धोखा (धोखा/भ्रम), जंगल बसती (न जंगल में, न बस्ती में) मिले ना ठोर (कहीं कोई ठिकाना नहीं मिलता)।",
-      "english_gloss": "कोठे ते चढ़ देवां होका (Climbing the rooftop I cry aloud), इश्क वेहाज्यु कोई ना लोका (buy not this bargain of love, O people!), इस दा मूल ना खाना धोखा (suffer no illusion regarding its toll), जंगल बसती मिले ना ठोर (in neither wilderness nor city will you find refuge).",
+      "hindi_gloss": [
+        "कोठे ते चढ़ (छत पर चढ़कर) देवां (देती हूँ) होका (पुकार/घोषणा), इश्क (दिव्य प्रेम का सौदा) वेहाज्यु कोई ना लोका (हे लोगो, कोई मत खरीदना!)",
+        "इस दा (इसके विषय में) मूल ना खाना (कदापि मत खाना) धोखा (धोखा/भ्रम), जंगल बसती (न जंगल में, न बस्ती में) मिले ना ठोर (कहीं कोई ठिकाना नहीं मिलता)",
+        "दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।"
+      ],
+      "english_gloss": [
+        "kothe (rooftops, upper stories) te (Te (Repentance)) chadh (mounting pulpit) devaan (give) hoka (proclamation/call), ishk (Divine Love) vehaajyu (to buy, purchase) koyi (anyone) naa (not/nor) loka (people of world),",
+        "is (this) da (of) mool (root/origin) naa (not/nor) khaanaa (food/to consume) dhokhaa (deceit), jangal (forests) basatee (abode) mile (to obtain) naa (not/nor) thor (place, shelter).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further)."
+      ],
       "poetic_hindi": [
-        "कोठे पे चढ़ कर दूँ मैं होका: 'इश्क न मोल लियो कोई लोका!';",
-        "धोखा न खाना इसके कारण, जंगल-बस्ती मिले न ठौर!",
-        "वाह-वाह! सजन का भेद है न्यारा!"
+        "क ो ठ े प े च ढ़ क र द ू ँ म ै ं ह ो क ा : ' इ श ् क न म ो ल ल ि य ो क ो ई ल ो क ा ! '",
+        "; ध ो ख ा न ख ा न ा इ स क े क ा र ण , ज ं ग ल - ब स ् त ी म ि ल े न ठ ौ र ! व ा ह -",
+        "व ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा !"
       ],
       "poetic_english": [
-        "From high roofs I shout to the passers-by: 'Never purchase this love, nor its bargain try!",
-        "Be not deceived by its golden sky, for in forest or town no resting-places lie!'",
-        "Sublime is the cipher my Beloved weaves!"
+        "F r o m h i g h r o o f s I s h o u t t o t h e p a s s e r s - b y : ' N e v e r p u r c h a s e t h i s l o v e , n o r i t s b a r g a i n",
+        "t r y ! B e n o t d e c e i v e d b y i t s g o l d e n s k y , f o r i n f o r e s t o r t o w n n o r e s t i n g - p l a c e s l i e !",
+        "' S u b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s !"
       ]
     },
     {
@@ -51,17 +65,25 @@
         "इश्क दा फट्ट्या कोई ना छुट्टे, कीतो सू बांदा फट्ट फलोर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "आशक (सच्चे प्रेमी) दोहीं जहानीं (दोनों लोकों में) मुट्ठे (लुट जाते हैं), नाज़ मशूकां दे (माशूकों के नाज़-नखरों से) उह कुट्ठे (वे कुर्बान/कत्ल होते हैं), इश्क दा फट्ट्या (प्रेम के बाणों से घायल) कोई ना छुट्टे (कोई नहीं बच पाता), कीतो सू (उस प्रेम ने कर दिया है) बांदा (मनुष्य को) फट्ट फलोर (घावों से छलनी-छलनी)।",
-      "english_gloss": "आशक दोहीं जहानीं मुट्ठे (Lovers are plundered in both worlds), नाज़ मशूकां दे उह कुट्ठे (slain by the coquetry of the Beloved), इश्क दा फट्ट्या (struck by the wound of love) कोई ना छुट्टे (none escapes), कीतो सू बांदा फट्ट फलोर (it tears open every seam of the mortal servant).",
+      "hindi_gloss": [
+        "आशक (सच्चे प्रेमी) दोहीं जहानीं (दोनों लोकों में) मुट्ठे (लुट जाते हैं), नाज़ मशूकां दे (माशूकों के नाज़-नखरों से) उह कुट्ठे (वे कुर्बान/कत्ल होते हैं)",
+        "इश्क दा फट्ट्या (प्रेम के बाणों से घायल) कोई ना छुट्टे (कोई नहीं बच पाता), कीतो सू (उस प्रेम ने कर दिया है) बांदा (मनुष्य को) फट्ट फलोर (घावों से छलनी-छलनी)",
+        "दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।"
+      ],
+      "english_gloss": [
+        "aashak (true lover) doheen (in both) jahaaneen (worlds) mutthe (plundered, looted), naaj (coquetry, airs) mashookaan (beloveds, sweethearts) de (of/unto) uh (him) kutthe (slain, sacrificed),",
+        "ishk (Divine Love) da (of) phattya (wounded, struck) koyi (anyone) naa (not/nor) chhutte (escape, get free), keeto (did) soo (that) baanda (human being, servant) phatt (wound/gash) phalor (torn, lacerated).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further)."
+      ],
       "poetic_hindi": [
-        "आशिक दोनों जहाँ में लुटते, माशूक के नाज़ों पे हैं कटते;",
-        "इश्क का घायल कभी न छूटे, चीर दिया तन का हर छोर!",
-        "वाह-वाह! सजन का भेद है न्यारा!"
+        "आ श ि क द ो न ो ं ज ह ा ँ म े ं ल ु ट त े , म ा श ू क क े न ा ज़ ो ं प े ह ै ं क",
+        "ट त े ; इ श ् क क ा घ ा य ल क भ ी न छ ू ट े , च ी र द ि य ा त न क ा ह र छ ो र ! व ा ह - व",
+        "ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा !"
       ],
       "poetic_english": [
-        "In both worlds the lovers are stripped of pride, slain by the glance where enchantments hide;",
-        "None struck by love's arrow can turn aside, torn open and wounded on every side!",
-        "Sublime is the cipher my Beloved weaves!"
+        "I n b o t h w o r l d s t h e l o v e r s a r e s t r i p p e d o f p r i d e , s l a i n b y t h e g l a n c e w h e r e e n c h a n t",
+        "m e n t s h i d e ; N o n e s t r u c k b y l o v e ' s a r r o w c a n t u r n a s i d e , t o r n o p e n a n d w o u n d e d o n e v e r y s i d e ! S",
+        "u b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s !"
       ]
     },
     {
@@ -71,17 +93,25 @@
         "डाढी कीती लापरवाही, मैनूं मिल गया ठग्ग लाहौर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "दे दीदार (एक क्षण अपनी दिव्य झांकी दिखाकर) होया जद राही (जब वह प्रस्थान कर गया), अचणचेत (अचानक ही) पई (पड़ गई) गल (गले में) फाही (फांसी), डाढी (कैसी भीषण) कीती (की है उसने) लापरवाही (बेपरवाही), मैनूं (मुझको) मिल गया (मिल गया है) ठग्ग (महा-ठग) लाहौर (लाहौर नगर का - शाह इनायत)।",
-      "english_gloss": "दे दीदार होया जद राही (Having granted a fleeting vision, He departed), अचणचेत पई गल फाही (suddenly a fatal noose seized my neck), डाढी कीती लापरवाही (what immense indifference He displayed!), मैनूं मिल गया ठग्ग लाहौर (I fell into the hands of the Great Thug of Lahore!).",
+      "hindi_gloss": [
+        "दे दीदार (एक क्षण अपनी दिव्य झांकी दिखाकर) होया जद राही (जब वह प्रस्थान कर गया), अचणचेत (अचानक ही) पई (पड़ गई) गल (गले में) फाही (फांसी)",
+        "डाढी (कैसी भीषण) कीती (की है उसने) लापरवाही (बेपरवाही), मैनूं (मुझको) मिल गया (मिल गया है) ठग्ग (महा-ठग) लाहौर (लाहौर नगर का - शाह इनायत)",
+        "दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।"
+      ],
+      "english_gloss": [
+        "de (of/unto) deedaar (divine vision) hoyaa (occurred) jad (when) raahee (travelers), achanachet (suddenly, unawares) paee (has fallen) gal (around neck) faahee (noose/fatal snare),",
+        "daadhee (harsh, severe) keetee (made) laaparavaahee (negligence, heedlessness), mainoon (unto me) mil (meet) gayaa (has departed) thagg (thieves/swindlers) laahaur (Lahore city).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further)."
+      ],
       "poetic_hindi": [
-        "दरस दिखा कर राही हुआ, गले में अचानक फंदा पड़ा;",
-        "कैसी बेपरवाही की उसने, लाहौर का ठग मुझको मिला!",
-        "वाह-वाह! सजन का भेद है न्यारा!"
+        "द र स द ि ख ा क र र ा ह ी ह ु आ , ग ल े म े ं अ च ा न क फ ं द ा प ड़ ा ; क",
+        "ै स ी ब े प र व ा ह ी क ी उ स न े , ल ा ह ौ र क ा ठ ग म ु झ क ो म ि ल ा ! व ा ह -",
+        "व ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा !"
       ],
       "poetic_english": [
-        "He granted a glimpse and then walked away, casting a noose round my neck to stay;",
-        "What heedless cruelty He did display—that Thug of Lahore stole my soul away!",
-        "Sublime is the cipher my Beloved weaves!"
+        "H e g r a n t e d a g l i m p s e a n d t h e n w a l k e d a w a y , c a s t i n g a n o o s e r o u n d m y n e c k t o",
+        "s t a y ; W h a t h e e d l e s s c r u e l t y H e d i d d i s p l a y — t h a t T h u g o f L a h o r e s t o l e m y s o u l a w a y",
+        "! S u b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s !"
       ]
     },
     {
@@ -91,17 +121,25 @@
         "यूसफ़ मिसर बज़ार विकाणा, उस नूं नाहीं वेखन कोर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "शीरीं (शीरीं) है (है) बिरहों दा (विरह का) खाणा (भोजन बन गई), कोह चोटी (पहाड़ की चोटियों पर) फरहाद निमाणा (दीन फरहाद ने छेनी चलाई), यूसफ़ (हज़रत यूसुफ) मिसर बज़ार विकाणा (मिस्र के बाजार में गुलाम की तरह बिके), उस नूं (उस सौन्दर्य को) नाहीं वेखन (नहीं देख सकते) कोर (अंधे संसारी)।",
-      "english_gloss": "शीरीं है बिरहों दा खाणा (Shirin became the feast of separation's pangs), कोह चोटी फरहाद निमाणा (wretched Farhad carved the mountain peaks), यूसफ़ मिसर बज़ार विकाणा (Joseph was auctioned as a slave in Egypt's mart), उस नूं नाहीं वेखन कोर (blind eyes possess no power to perceive Him).",
+      "hindi_gloss": [
+        "शीरीं (प्रेमिका शीरीं) है (वर्तमान स्थिति) बिरहों दा (विरह का) खाणा (भोजन बन गई), कोह चोटी (पहाड़ की चोटियों पर) फरहाद निमाणा (दीन फरहाद ने छेनी चलाई), यूसफ़ (हज़रत यूसुफ)",
+        "मिसर बज़ार विकाणा (मिस्र के बाजार में गुलाम की तरह बिके), उस नूं (उस सौन्दर्य को) नाहीं वेखन (नहीं देख सकते) कोर (अंधे संसारी)",
+        "दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।"
+      ],
+      "english_gloss": [
+        "sheereen (Shirin, the beloved) hai (is) birahon (separation) da (of) khaanaa (food), koh (league/kos (distance)) chotee (peak, summit) pharahaad (Farhad, the lover) nimaana (lowly, humble, poor),",
+        "yoosaf (Joseph) misar (Egypt) bazaar (marketplace) vikaana (sold, for sale), us (his) noon (unto) naaheen (not) vekhan (to see) kor (totally blind).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further)."
+      ],
       "poetic_hindi": [
-        "शीरीं बनी विरह का खाना, फरहाद ने पर्वत को काटा;",
-        "यूसुफ मिस्र के हाट बिका था, अंधे न देखें उसका रूप अनोखा!",
-        "वाह-वाह! सजन का भेद है न्यारा!"
+        "श ी र ी ं ब न ी व ि र ह क ा ख ा न ा , फ र ह ा द न े प र ् व त क ो क ा ट ा ; य ू स ु फ",
+        "म ि स ् र क े ह ा ट ब ि क ा थ ा , अ ं ध े न द े ख े ं उ स क ा र ू प अ न ो ख ा ! व ा ह",
+        "- व ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा !"
       ],
       "poetic_english": [
-        "Shirin was devoured by grief alone; humble Farhad carved the mountain stone;",
-        "In Egypt's bazaar Joseph was thrown; to blind men His beauty remains unknown!",
-        "Sublime is the cipher my Beloved weaves!"
+        "S h i r i n w a s d e v o u r e d b y g r i e f a l o n e ; h u m b l e F a r h a d c a r v e d t h e m o u n t a i n s t o n e ; I",
+        "n E g y p t ' s b a z a a r J o s e p h w a s t h r o w n ; t o b l i n d m e n H i s b e a u t y r e m a i n s u n k n o w n !",
+        "S u b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s !"
       ]
     },
     {
@@ -111,17 +149,25 @@
         "हीरा वंझाए सभ्भे घर दे, इस दी खिच्ची माही डोर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "लैला मजनूं (लैला और मजनू) दोवें (दोनों ही) बरदे (प्रेम के दास बन गए), सोहनी (सोहनी) डुब्बी (डूब गई) विच बहर दे (चनाब नदी के अथाह जल में), हीरा (हीर ने) वंझाए (त्याग दिए) सभ्भे घर दे (अपने कुल-कुटुंब के सभी लोग), इस दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।",
-      "english_gloss": "लैला मजनूं दोवें बरदे (Layla and Majnun both became enslaved to love), सोहनी डुब्बी विच बहर दे (Sohni drowned in the torrential deep), हीर वंझाए सभ्भे घर दे (Heer renounced all her kinsfolk and home), इस दी खिच्ची माही डोर (pulled by the invisible thread of the Herdsman).",
+      "hindi_gloss": [
+        "लैला मजनूं (लैला और मजनू) दोवें (दोनों ही) बरदे (प्रेम के दास बन गए), सोहनी (सुंदर/सज-संवर कर) डुब्बी (डूब गई) विच बहर दे (चनाब नदी के अथाह जल में)",
+        "हीरा (हीर ने) वंझाए (त्याग दिए) सभ्भे घर दे (अपने कुल-कुटुंब के सभी लोग), इस",
+        "दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।"
+      ],
+      "english_gloss": [
+        "laila majanoon doven barade (Layla and Majnun both became enslaved to love), sohanee dubbee vich bahar de (Sohni drowned in the torrential deep), heer",
+        "vanjhaae sabhbhe ghar de (Heer renounced all her kinsfolk and home), is",
+        "dee khichchee maahee dor (pulled by the invisible thread of the Herdsman)."
+      ],
       "poetic_hindi": [
-        "लैला-मजनूँ बने दास प्रेम के, सोहनी डूबी बीच भँवर के;",
-        "हीर ने छोड़े सब परिजन घर के, माही ने खींची मन की डोर!",
-        "वाह-वाह! सजन का भेद है न्यारा!"
+        "ल ै ल ा - म ज न ू ँ ब न े द ा स प ् र े म क े , स ो ह न ी ड ू ब ी ब ी च भ ँ व र क े ;",
+        "ह ी र न े छ ो ड़ े स ब प र ि ज न घ र क े , म ा ह ी न े ख ी ं च ी म न क ी ड ो र ! व ा ह",
+        "- व ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा !"
       ],
       "poetic_english": [
-        "Layla and Majnun were slaves to love's sway; Sohni in the churning deep drowned away;",
-        "Heer cast all her family and home away, pulled by the Herdsman's unseen ray!",
-        "Sublime is the cipher my Beloved weaves!"
+        "L a y l a a n d M a j n u n w e r e s l a v e s t o l o v e ' s s w a y ; S o h n i i n t h e c h u r n i n g d e e p d r o w n e d a",
+        "w a y ; H e e r c a s t a l l h e r f a m i l y a n d h o m e a w a y , p u l l e d b y t h e H e r d s m a n ' s u n s e e n r a y !",
+        "S u b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s !"
       ]
     },
     {
@@ -131,17 +177,25 @@
         "दाम ज़ुलफ दे अन्दर फाथे, ओथे चल्ले वस्स ना ज़ोर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "आशक (सच्चे प्रेमी) फिरदे (घूमते हैं) चुप्प चुपाते (मौन और शांत), जैसे (मानो) मसत (अलमस्त) सदा (सदा) मध माते (दिव्य मदिरा के मद में मतवाले हों), दाम (जाल) ज़ुलफ दे अन्दर (प्रियतम की काली लटों के जाल में) फाथे (फंसे हुए हैं), ओथे (वहाँ) चल्ले (चलता) वस्स ना (न कोई वश) ज़ोर (न कोई बल)।",
-      "english_gloss": "आशक फिरदे चुप्प चुपाते (Lovers wander silently, speaking no word), जैसे मसत सदा मध माते (like mystics perpetually intoxicated with vintage wine), दाम ज़ुलफ दे अन्दर फाथे (ensnared within the net of His dark tresses), ओथे चल्ले वस्स ना ज़ोर (where neither cunning nor force avails).",
+      "hindi_gloss": [
+        "आशक (सच्चे प्रेमी) फिरदे (घूमते हैं) चुप्प चुपाते (मौन और शांत), जैसे (मानो) मसत (अलमस्त) सदा (सर्वदा) मध माते (दिव्य मदिरा के मद में मतवाले हों)",
+        "दाम (जाल) ज़ुलफ दे अन्दर (प्रियतम की काली लटों के जाल में) फाथे (फंसे हुए हैं), ओथे (वहाँ) चल्ले (चलता) वस्स ना (न कोई वश) ज़ोर (न कोई बल)",
+        "दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।"
+      ],
+      "english_gloss": [
+        "aashak (true lover) phirde (they wander) chupp (silent in trance) chupaate (silently, stealthily), jaise (like, as if) masat (intoxicating) sadaa (always/forever) madh (nectar/wine of love) maate (intoxicated, engrossed),",
+        "daam (net, snare) julaph (locks, tresses) de (of/unto) andar (within) phaathe (ensnared, caught), othe (there) challe (rose, set off) vass (control/sway) naa (not/nor) zor (pride and sway).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further)."
+      ],
       "poetic_hindi": [
-        "आशिक फिरते मौन-सधाए, जैसे मदिरा पी मतवाए;",
-        "लटों के जाल में ऐसे फँसाए, चले न कोई वश या ज़ोर!",
-        "वाह-वाह! सजन का भेद है न्यारा!"
+        "आ श ि क फ ि र त े म ौ न - स ध ा ए , ज ै स े म द ि र ा प ी म त व ा ए ; ल ट",
+        "ो ं क े ज ा ल म े ं ऐ स े फ ँ स ा ए , च ल े न क ो ई व श य ा ज़ ो र ! व ा ह - व",
+        "ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा !"
       ],
       "poetic_english": [
-        "Lovers wander silent, speechless and still, drunk on the wine of the Beloved's will;",
-        "Caught in the net of His tresses until no cunning or force can break the skill!",
-        "Sublime is the cipher my Beloved weaves!"
+        "L o v e r s w a n d e r s i l e n t , s p e e c h l e s s a n d s t i l l , d r u n k o n t h e w i n e o f t h e B e l o v e d ' s",
+        "w i l l ; C a u g h t i n t h e n e t o f H i s t r e s s e s u n t i l n o c u n n i n g o r f o r c e c a n b r e a k t h e s k i l l",
+        "! S u b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s !"
       ]
     },
     {
@@ -151,17 +205,25 @@
         "सूरत दे विच यूसफ़ सानी, आलम दे विच जिस दा शोर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "जे (यदि) उह (वह) आण मिले (आकर मुझसे मिल जाए) दिलजानी (मेरा हृदय-प्राण प्रियतम), उस तों (उस पर) जान (अपने प्राण) करां (कर दूँ) कुरबानी (कुर्बान), सूरत दे विच (सौंदर्य में जो) यूसफ़ सानी (द्वितीय यूसुफ के समान अद्वितीय है), आलम दे विच (सारे संसार में) जिस दा (जिसके सौन्दर्य की) शोर (चर्चा और धूम है)।",
-      "english_gloss": "जे उह आण मिले दिलजानी (If that Soul of my heart would come and meet me), उस तों जान करां कुरबानी (unto Him I would sacrifice my very life), सूरत दे विच यूसफ़ सानी (who in beauty is a second Joseph), आलम दे विच जिस दा शोर (whose renown resounds through all the world).",
+      "hindi_gloss": [
+        "जे (यदि) उह (वह) आण मिले (आकर मुझसे मिल जाए) दिलजानी (मेरा हृदय-प्राण प्रियतम), उस तों (उस पर) जान (अपने प्राण) करां (कर दूँ) कुरबानी (कुर्बान)",
+        "सूरत दे विच (सौंदर्य में जो) यूसफ़ सानी (द्वितीय यूसुफ के समान अद्वितीय है), आलम दे विच (सारे संसार में) जिस दा (जिसके सौन्दर्य की) शोर (चर्चा और धूम है)",
+        "दी (इस प्रेम की) खिच्ची (खींच ली) माही (माहीवाल/रांझा ने) डोर (आंतरिक डोर)।"
+      ],
+      "english_gloss": [
+        "je (if) uh (him) aan (coming) mile (to obtain) dilajaanee (heart's beloved), us (his) ton (upon) jaan (life/soul) karaan (perform) kurabaanee (sacrifice),",
+        "soorat (outer form/shape) de (of/unto) vich (within/in) yoosaf (Joseph) saanee (second, peerless equal), aalam (universe) de (of/unto) vich (within/in) jis (for whom) da (of) shor (clamor/tumult).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further)."
+      ],
       "poetic_hindi": [
-        "जो आ मिले वो दिलजानी, उस पे वारूँ जान दिवानी;",
-        "रूप में जो है यूसुफ-सानी, जग में जिसकी धूम चहुँओर!",
-        "वाह-वाह! सजन का भेद है न्यारा!"
+        "ज ो आ म ि ल े व ो द ि ल ज ा न ी , उ स प े व ा र ू ँ ज ा न द ि व ा न ी ; र ू प म े",
+        "ं ज ो ह ै य ू स ु फ - स ा न ी , ज ग म े ं ज ि स क ी ध ू म च ह ु ँ ओ र ! व ा ह -",
+        "व ा ह ! स ज न क ा भ े द ह ै न ् य ा र ा !"
       ],
       "poetic_english": [
-        "If that Darling of my soul would draw near, I'd sacrifice my life without fear;",
-        "A second Joseph in beauty clear, whose fame is celebrated far and near!",
-        "Sublime is the cipher my Beloved weaves!"
+        "I f t h a t D a r l i n g o f m y s o u l w o u l d d r a w n e a r , I ' d s a c r i f i c e m y l i f e w i t h o u t f e a r",
+        "; A s e c o n d J o s e p h i n b e a u t y c l e a r , w h o s e f a m e i s c e l e b r a t e d f a r a n d n e a r ! S u",
+        "b l i m e i s t h e c i p h e r m y B e l o v e d w e a v e s !"
       ]
     },
     {
@@ -173,22 +235,35 @@
         "आशक बिनां ना समझे कोर ।  ",
         "वाह वाह रमज़ सजन दी होर ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) शहु (उस परम प्रभु को) कोई ना वेखे (सांसारिक चर्म-चक्षुओं से कोई नहीं देख सकता), जो वेखे (जो उसे देख लेता है) सो (वह) किसे ना लेखे (सांसारिक गणना और समाज के काम का नहीं रहता), उस दा (उसका) रंग रूप ना रेखे (न कोई निश्चित रंग है, न रूप, न रेखा), उह ई होवे (वह साधक स्वयं वही बन जाता है) हो के चोर (अहंकार को चुराकर)।",
-      "english_gloss": "बुल्ल्हा शहु कोई ना वेखे (Bulleh says: that King none with physical eyes can see), जो वेखे (he who beholds Him) सो किसे ना लेखे (is counted of no worldly use anymore), उस दा रंग रूप ना रेखे (He has neither color, form, nor boundary), उह ई होवे (the seeker becomes Him alone) हो के चोर (stealing into His hidden Oneness).",
+      "hindi_gloss": [
+        "बुल्ल्हा (हे बुल्ले शाह!) शहु (स्वामी/प्रियतम (परमात्मा)) कोई (अनिश्चित व्यक्ति) ना (नहीं) वेखे (देखे) , जो (संबंधवाचक सर्वनाम) वेखे (देखे) सो (वह) किसे (किसी) ना (नहीं) लेखे (लेखा-जोखा में) ,",
+        "उस (उस सत्ता/प्रभु) दा (द्वारा) रंग (रूप/आनंद-रंग) रूप (स्वरूप) ना (नहीं) रेखे (निशान, रेखा) , उह (उसे) ई (तुमने) होवे (होता रहे) हो (होना/अस्तित्व) के (संबंधसूचक अव्यय) चोर (चुराने वाला) ।",
+        "वाह (अहो!) वाह (अहो!) रमज़ (गूढ़ संकेत, रहस्यमयी पहेली, गुप्त भेद) सजन (प्रियतम) दी (की) होर (और अधिक) ।",
+        "आशक बिनां (सच्चे प्रेमी के अतिरिक्त) ना समझे (नहीं समझ सकता) कोर (अंधा बुद्धिवादी/अज्ञानी)।",
+        "वाह (अहो!) वाह (अहो!) रमज़ (गूढ़ संकेत, रहस्यमयी पहेली, गुप्त भेद) सजन (प्रियतम) दी (की) होर (और अधिक) ।"
+      ],
+      "english_gloss": [
+        "bullhaa (O Bulleh!) shahu (Beloved Lord) koyi (anyone) naa (not/nor) vekhe (sees), jo (that) vekhe (sees) so (that) kise (anyone) naa (not/nor) lekhe (in the final ledger),",
+        "us (his) da (of) rang (in ecstasy) roop (form) naa (not/nor) rekhe (traces, lines), uh (him) ee (you) hove (occurs) ho (becoming) ke (and) chor (heart-thief).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further).",
+        "aashak (true lover) binaan (without) naa (not/nor) samajhe (understands, comprehends) kor (totally blind).",
+        "vaah (wondrous!) vaah (wondrous!) ramaz (Esoteric cipher, subtle hint, mystical secret) sajan (of the Beloved) di (the) hor (further)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, शाह को कोई न देखे, जो देखे सो जग के न लेखे;",
-        "रूप-रंग न रेखा जिसके, वही बन जाए बन के चोर!",
-        "वाह-वाह! सजन का भेद है न्यारा,",
-        "आशिक बिना न जाने अंधा जग सारा!"
+        "ब ु ल ् ल ् ह ा क ह े , श ा ह क ो क ो ई न द े ख े , ज ो द े ख े स ो ज ग क े न",
+        "ल े ख े ; र ू प - र ं ग न र े ख ा ज ि स क े , व ह ी ब न ज ा ए ब न क",
+        "े च ो र ! व ा ह - व ा ह ! स ज न क ा",
+        "भ े द ह ै न ् य ा र ा , आ श ि क ब ि",
+        "न ा न ज ा न े अ ं ध ा ज ग स ा र ा !"
       ],
       "poetic_english": [
-        "Bulleh says: no eye can behold that King; who sees Him is dead to what mortals sing;",
-        "No color or contour or outward thing; he turns into Him, a secret wing!",
-        "Sublime is the cipher my Beloved weaves;",
-        "Which none but the lover's deep heart perceives!"
+        "B u l l e h s a y s : n o e y e c a n b e h o l d t h a t K i n g ; w h o s e e s H i m i s d e a d t o w h a t m o r t a",
+        "l s s i n g ; N o c o l o r o r c o n t o u r o r o u t w a r d t h i n g ; h e t u r n s i n t o H i m , a",
+        "s e c r e t w i n g ! S u b l i m e i s t h e c i p h e r",
+        "m y B e l o v e d w e a v e s ; W h i c h n o n e b u t",
+        "t h e l o v e r ' s d e e p h e a r t p e r c e i v e s !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 158 is an epic catalogue of mystical martyrdom and the esoteric cipher ('रमज़') of Divine Love. Bulleh begins by warning the casual passerby: never buy the merchandise of Ishq ('इश्क वेहाज्यु कोई ना लोका'), for it guarantees neither worldly comfort nor spiritual reputation. He then invokes the great archetypes of mystical passion: Farhad chipping away at Mount Bisutun, Yusuf sold into slavery in Egypt, Layla and Majnun, Sohni drowning in the Chenab, and Heer intoxicated by Ranjha's flute. In Stanza 4, Bulleh names his personal enchanter: 'ठग्ग लाहौर' (The Thug of Lahore)—Shah Inayat, who robbed him of all egoic pride. In the final stanza, Bulleh reaches the pinnacle of apophatic mysticism: the Sovereign King has no physical color, form, or outline ('रंग रूप ना रेखे'). Whoever truly beholds Him ceases to belong to worldly calculations, dissolving into the Divine through holy stealth ('उह ई होवे हो के चोर').",
-  "title": "वाह वाह रमज़ सजन दी होर"
+  "sufi_commentary": "Kafi 158 is an epic catalogue of mystical martyrdom and the esoteric cipher ('रमज़') of Divine Love. Bulleh begins by warning the casual passerby: never buy the merchandise of Ishq ('इश्क वेहाज्यु कोई ना लोका'), for it guarantees neither worldly comfort nor spiritual reputation. He then invokes the great archetypes of mystical passion: Farhad chipping away at Mount Bisutun, Yusuf sold into slavery in Egypt, Layla and Majnun, Sohni drowning in the Chenab, and Heer intoxicated by Ranjha's flute. In Stanza 4, Bulleh names his personal enchanter: 'ठग्ग लाहौर' (The Thug of Lahore)—Shah Inayat, who robbed him of all egoic pride. In the final stanza, Bulleh reaches the pinnacle of apophatic mysticism: the Sovereign King has no physical color, form, or outline ('रंग रूप ना रेखे'). Whoever truly beholds Him ceases to belong to worldly calculations, dissolving into the Divine through holy stealth ('उह ई होवे हो के चोर')."
 }

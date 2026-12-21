@@ -14,17 +14,25 @@
         "पिच्छे डों डों करदी जां, जिस मेरा वतन छुडाया ए ।  ",
         "वल परदे विच पाइआ यार आपे मेल मिलाइआ ए ।"
       ],
-      "hindi_gloss": "हुन (अब) मैं (मैं) मोई (मर मिटी हूँ) नी मेरीए मां (हे मेरी माँ!), मेरी (मेरी कताई की) पूनी (कपास की पूनी) लै गया (छीन कर ले गया) कां (कौआ), पिच्छे (उसके पीछे-पीछे) डों डों (विलाप करती हुई) करदी जां (दौड़ती जाती हूँ), जिस (जिसने) मेरा (मेरा पैतृक) वतन (वतन) छुडाया ए (छुड़वा दिया है)। वल (घूँघट की सिलवटों और) परदे विच (पर्दे के भीतर) पाइआ यार (प्रियतम ने दर्शन दिए हैं) आपे (स्वयं ही उसने) मेल मिलाइआ ए (मुझसे अपना मिलन रचाया है)।",
-      "english_gloss": "हुन मैं मोई (Now I am undone/dead) नी मेरीए मां (O my mother!), मेरी पूनी (my cotton roll) लै गया कां (the crow has snatched away), पिच्छे डों डों करदी जां (crying out in pursuit I run behind it), जिस मेरा वतन छुडाया ए (which caused me to abandon my native home). वल परदे विच (Through the folds of the veil) पाइआ यार (the Beloved showed Himself) आपे मेल मिलाइआ ए (and Himself accomplished our union).",
+      "hindi_gloss": [
+        "हुन (अब) मैं (स्वयं/वक्ता) मोई (मर मिटी हूँ) नी मेरीए मां (हे मेरी माँ!), मेरी (मेरी कताई की) पूनी (कपास की पूनी) लै गया (छीन कर ले गया) कां (कौआ)",
+        "पिच्छे (उसके पीछे-पीछे) डों डों (विलाप करती हुई) करदी जां (दौड़ती जाती हूँ), जिस (जिसने) मेरा (मेरा पैतृक) वतन (स्वदेश/जन्मभूमि) छुडाया ए (छुड़वा दिया है)।",
+        "वल (घूँघट की सिलवटों और) परदे विच (पर्दे के भीतर) पाइआ यार (प्रियतम ने दर्शन दिए हैं) आपे (स्वयं ही उसने) मेल मिलाइआ ए (मुझसे अपना मिलन रचाया है)।"
+      ],
+      "english_gloss": [
+        "hun main moee (Now I am undone/dead) nee mereee maan (O my mother!), meree poonee (my cotton roll) lai gaya kaan (the crow has snatched away)",
+        "pichchhe don don karadee jaan (crying out in pursuit I run behind it), jis mera vatan chhudaaya e (which caused me to abandon my native home).",
+        "val parade vich (Through the folds of the veil) paaia yaar (the Beloved showed Himself) aape mel milaaia e (and Himself accomplished our union)."
+      ],
       "poetic_hindi": [
-        "अब मैं मरी री मेरी माँ! मेरी पूनी ले गया काग,",
-        "पीछे रोती-धोती दौड़ी, जिसने छुड़वाया निज धाम;",
-        "पर्दे की ओट में प्रीतम पाया, उसने खुद ही मेल मिलाया!"
+        "अ ब म ै ं म र ी र ी म े र ी म ा ँ ! म े र ी प ू न ी ल े ग य ा क ा ग , प ी छ े र",
+        "ो त ी - ध ो त ी द ौ ड़ ी , ज ि स न े छ ु ड़ व ा य ा न ि ज ध ा म ; प र ् द े क ी ओ ट",
+        "म े ं प ् र ी त म प ा य ा , उ स न े ख ु द ह ी म े ल म ि ल ा य ा !"
       ],
       "poetic_english": [
-        "Now I am slain, O mother mine! The crow has snatched my spool of twine;",
-        "Weeping I chase its flight divine, which tore me from my native shrine;",
-        "Through veil's soft folds my Love drew near, and forged our union pure and clear!"
+        "N o w I a m s l a i n , O m o t h e r m i n e ! T h e c r o w h a s s n a t c h e d m y s p o o l o f t w i n e ; W e e p i n g",
+        "I c h a s e i t s f l i g h t d i v i n e , w h i c h t o r e m e f r o m m y n a t i v e s h r i n e ; T h r o u g h v e i l ' s s",
+        "o f t f o l d s m y L o v e d r e w n e a r , a n d f o r g e d o u r u n i o n p u r e a n d c l e a r !"
       ]
     },
     {
@@ -34,17 +42,25 @@
         "ज़रबां तेरियां जरनी हां, जिस मैनूं दूर कराइआ ए ।  ",
         "वल परदे विच पाइआ यार आपे मेल मिलाइआ ए ।"
       ],
-      "hindi_gloss": "कांवां (हे कौए!) पूनी (यह कपास की पूनी) दईं (दे देना) पिया दे नां (मेरे प्रियतम के नाम पर), तेरियां (तेरी) मिन्नतां (अनेक प्रार्थनाएं/विनती) करदी हां (करती हूँ), ज़रबां (तेरे कठोर प्रहार/चोटें) तेरियां (तेरी) जरनी हां (सहन करती हूँ), जिस (जिस विरह ने) मैनूं (मुझको) दूर कराइआ ए (प्रियतम से दूर कर दिया है)।",
-      "english_gloss": "कांवां (O crow!) पूनी दईं (surrender this cotton spool) पिया दे नां (in my Beloved's sacred name), तेरियां मिन्नतां करदी हां (I plead with thee with folded hands), ज़रबां तेरियां जरनी हां (I endure thy sharp pecks and strikes), जिस मैनूं दूर कराइआ ए (which has cast me far from Him).",
+      "hindi_gloss": [
+        "कांवां (हे कौए!) पूनी (यह कपास की पूनी) दईं (दे देना) पिया दे नां (मेरे प्रियतम के नाम पर)",
+        "तेरियां (तेरी) मिन्नतां (अनेक प्रार्थनाएं/विनती) करदी हां (करती हूँ), ज़रबां (तेरे कठोर प्रहार/चोटें) तेरियां (तेरी) जरनी हां (सहन करती हूँ), जिस (जिस विरह ने) मैनूं (मुझको) दूर कराइआ",
+        "ए (प्रियतम से दूर कर दिया है)।"
+      ],
+      "english_gloss": [
+        "kaanvaan (O crow!) poonee daeen (surrender this cotton spool) piya de naan (in my Beloved's sacred name)",
+        "teriyaan minnataan karadee haan (I plead with thee with folded hands), jarabaan teriyaan jaranee haan (I endure thy sharp pecks and strikes), jis mainoon door karaaia",
+        "e (which has cast me far from Him)."
+      ],
       "poetic_hindi": [
-        "हे काग! ये पूनी दे पिया के नाम, करती हूँ मैं कोटि प्रणाम;",
-        "सहूँ चोटें तेरी हर शाम, जिसने मुझको दूर कराया!",
-        "पर्दे की ओट में प्रीतम पाया, उसने खुद ही मेल मिलाया!"
+        "ह े क ा ग ! य े प ू न ी द े प ि य ा क े न ा म , क र त ी ह ू ँ म ै ं क ो ट ि प ् र ण ा म ; स ह ू ँ",
+        "च ो ट े ं त े र ी ह र श ा म , ज ि स न े म ु झ क ो द ू र क र ा य ा ! प र ् द े क ी ओ",
+        "ट म े ं प ् र ी त म प ा य ा , उ स न े ख ु द ह ी म े ल म ि ल ा य ा !"
       ],
       "poetic_english": [
-        "O crow, give back that spool of love, in the Name of my Beloved above;",
-        "I plead with tears and suffer blows, which parted me where sorrow flows;",
-        "Through veil's soft folds my Love drew near, and forged our union pure and clear!"
+        "O c r o w , g i v e b a c k t h a t s p o o l o f l o v e , i n t h e N a m e o f m y B e l o v e d a b o v e ; I p l e a d w i t h t e a r s",
+        "a n d s u f f e r b l o w s , w h i c h p a r t e d m e w h e r e s o r r o w f l o w s ; T h r o u g h v e i l ' s s o f",
+        "t f o l d s m y L o v e d r e w n e a r , a n d f o r g e d o u r u n i o n p u r e a n d c l e a r !"
       ]
     },
     {
@@ -54,17 +70,25 @@
         "बे ना ते ना से ना होर, इक्को अलफ़ पढ़ाइआ ए ।  ",
         "वल परदे विच पाइआ यार आपे मेल मिलाइआ ए ।"
       ],
-      "hindi_gloss": "हुन (अब) मैनूं (मुझको) भला ना लग्गदा (अच्छा नहीं लगता) शोर (संसार और शास्त्रों का कोलाहल), मैं घर (मेरे अंतःकरण रूपी घर में) खिड़िआ (खिल उठा है) शुगूफ़ा (एक दिव्य पुष्प/कली) होर (अलौकिक), बे ना (न 'बे' वर्ण) ते ना (न 'ते' वर्ण) से ना होर (न 'से' और अन्य अक्षर), इक्को (एकमात्र) अलफ़ (अद्वैत का अक्षर 'अलिफ़') पढ़ाइआ ए (मुर्शिद ने पढ़ाया है)।",
-      "english_gloss": "हुन मैनूं भला ना लग्गदा शोर (Now I take no pleasure in noisy disputes), मैं घर खिड़िआ शुगूफ़ा होर (within my home a different mystical flower has bloomed), बे ना ते ना से ना होर (neither 'Be', nor 'Te', nor 'Se' nor any other letter), इक्को अलफ़ पढ़ाइआ ए (only the solitary letter 'Alif' of Oneness has my Master taught).",
+      "hindi_gloss": [
+        "हुन (अब) मैनूं (मुझको) भला ना लग्गदा (अच्छा नहीं लगता) शोर (संसार और शास्त्रों का कोलाहल), मैं घर (मेरे अंतःकरण रूपी घर में) खिड़िआ (खिल उठा है) शुगूफ़ा (एक दिव्य पुष्प/कली) होर (अलौकिक)",
+        "बे ना (न 'बे' वर्ण) ते ना (न 'ते' वर्ण) से ना होर (न 'से' और अन्य अक्षर), इक्को (एकमात्र) अलफ़ (अद्वैत का अक्षर 'अलिफ़') पढ़ाइआ",
+        "ए (मुर्शिद ने पढ़ाया है)।"
+      ],
+      "english_gloss": [
+        "hun mainoon bhala na laggada shor (Now I take no pleasure in noisy disputes), main ghar khidia shugoopha hor (within my home a different mystical flower has bloomed)",
+        "be na te na se na hor (neither 'Be', nor 'Te', nor 'Se' nor any other letter), ikko alaph padhaaia",
+        "e (only the solitary letter 'Alif' of Oneness has my Master taught)."
+      ],
       "poetic_hindi": [
-        "अब भाए न जग का शोर, खिला हृदय में गुलशन और;",
-        "न 'बे', न 'ते', न 'से' का दौर, केवल एक 'अलिफ़' पढ़ाया!",
-        "पर्दे की ओट में प्रीतम पाया, उसने खुद ही मेल मिलाया!"
+        "अ ब भ ा ए न ज ग क ा श ो र , ख ि ल ा ह ृ द य म े ं ग ु ल श न औ र ; न ' ब े ' , न ' त े ' , न",
+        "' स े ' क ा द ौ र , क े व ल ए क ' अ ल ि फ ़ ' प ढ़ ा य ा ! प र ् द े क ी ओ",
+        "ट म े ं प ् र ी त म प ा य ा , उ स न े ख ु द ह ी म े ल म ि ल ा य ा !"
       ],
       "poetic_english": [
-        "No noisy chatter soothes my mind; a rarer blossom here I find;",
-        "No 'Be' or 'Te' of scholastic kind—one 'Alif' alone left all behind!",
-        "Through veil's soft folds my Love drew near, and forged our union pure and clear!"
+        "N o n o i s y c h a t t e r s o o t h e s m y m i n d ; a r a r e r b l o s s o m h e r e I f i n d ; N o ' B e ' o r ' T e ' o f s c h o",
+        "l a s t i c k i n d — o n e ' A l i f ' a l o n e l e f t a l l b e h i n d ! T h r o u g h v e i l ' s s o f",
+        "t f o l d s m y L o v e d r e w n e a r , a n d f o r g e d o u r u n i o n p u r e a n d c l e a r !"
       ]
     },
     {
@@ -74,17 +98,25 @@
         "डेरा यार बणाए तां, इह तन बंगला बणाइआ ए ।  ",
         "वल परदे विच पाइआ यार आपे मेल मिलाइआ ए ।"
       ],
-      "hindi_gloss": "हुन (अब) मैनूं (मुझको) मजनूं (मजनू) आखो ना (मत कहो), दिन दिन (दिन-प्रतिदिन) लैला (स्वयं लैला) हुन्दा जां (बनता जा रहा हूँ), डेरा (अपना स्थायी निवास) यार (प्रियतम) बणाए तां (बना सके, इसलिए), इह तन (इस शरीर को) बंगला (सुंदर महल) बणाइआ ए (बना दिया है)।",
-      "english_gloss": "हुन मैनूं मजनूं आखो ना (Call me Majnun no more!), दिन दिन लैला हुन्दा जां (day by day I turn into Layla herself), डेरा यार बणाए तां (so that the Beloved may pitch His camp), इह तन बंगला बणाइआ ए (I have transformed this body into a radiant palace).",
+      "hindi_gloss": [
+        "हुन (अब) मैनूं (मुझको) मजनूं (मजनू) आखो ना (मत कहो), दिन दिन (दिन-प्रतिदिन) लैला (स्वयं लैला) हुन्दा जां (बनता जा रहा हूँ)",
+        "डेरा (अपना स्थायी निवास)",
+        "यार (प्रियतम) बणाए तां (बना सके, इसलिए), इह तन (इस शरीर को) बंगला (सुंदर महल) बणाइआ ए (बना दिया है)।"
+      ],
+      "english_gloss": [
+        "hun mainoon majanoon aakho na (Call me Majnun no more!), din din laila hunda jaan (day by day I turn into Layla herself)",
+        "deraa (permanent abode) yaar (Friend/Beloved) banaae (made, fashioned) taan (then), ih (these) tan (body) bangala (mansion, dwelling) banaaiaa (have fabricated) e (has).",
+        "yaar banaae taan (so that the Beloved may pitch His camp), ih tan bangala banaaia e (I have transformed this body into a radiant palace)."
+      ],
       "poetic_hindi": [
-        "मजनूँ कह कर मत बुलाओ, दिन-दिन लैला बनती जाऊँ;",
-        "यार का डेरा यहाँ सजाऊँ, तन को सुंदर भवन बनाया!",
-        "पर्दे की ओट में प्रीतम पाया, उसने खुद ही मेल मिलाया!"
+        "म ज न ू ँ क ह क र म त ब ु ल ा ओ , द ि न - द ि न ल ै ल ा ब न त ी ज ा ऊ ँ ; य ा र क ा ड े",
+        "र ा य ह ा ँ स ज ा ऊ ँ , त न क ो स ु ं द र भ व न ब न ा य ा ! प र ् द े क",
+        "ी ओ ट म े ं प ् र ी त म प ा य ा , उ स न े ख ु द ह ी म े ल म ि ल ा य ा !"
       ],
       "poetic_english": [
-        "Call me Majnun no more in vain; as Layla now I walk the plain;",
-        "That my Beloved here may reign, this body turns to a palace sane!",
-        "Through veil's soft folds my Love drew near, and forged our union pure and clear!"
+        "C a l l m e M a j n u n n o m o r e i n v a i n ; a s L a y l a n o w I w a l k t h e p l a i n ; T h a t m y B e l o v e d h e",
+        "r e m a y r e i g n , t h i s b o d y t u r n s t o a p a l a c e s a n e ! T h r o u g h v e i l ' s s o",
+        "f t f o l d s m y L o v e d r e w n e a r , a n d f o r g e d o u r u n i o n p u r e a n d c l e a r !"
       ]
     },
     {
@@ -93,18 +125,23 @@
         "बुल्ल्हा इनायत करे हज़ार, इहो कौल इहो तकरार,  ",
         "वल परदे विच पाइआ यार आपे मेल मिलाइआ ए ।"
       ],
-      "hindi_gloss": "बुल्ल्हा (बुल्लेशाह कहता है) इनायत (मुर्शिद शाह इनायत) करे हज़ार (हजारों कृपाएं करे), इहो (यही हमारा) कौल (सत्य वचन) इहो (यही हमारा) तकरार (दृढ़ निश्चय/संवाद है), वल परदे विच पाइआ यार आपे मेल मिलाइआ ए ।",
-      "english_gloss": "बुल्ल्हा (Bulleh cries) इनायत करे हज़ार (may Inayat shower thousands of blessings), इहो कौल (this is the sole covenant) इहो तकरार (this is the immutable declaration): behind the veil the Friend revealed Himself, and Himself accomplished our union.",
+      "hindi_gloss": [
+        "बुल्ल्हा (बुल्लेशाह कहता है) इनायत (मुर्शिद शाह इनायत) करे हज़ार (हजारों कृपाएं करे), इहो (यही हमारा) कौल (सत्य वचन) इहो (यही हमारा) तकरार (दृढ़ निश्चय/संवाद है)",
+        "यार (प्रियतम) बणाए तां (बना सके, इसलिए), इह तन (इस शरीर को) बंगला (सुंदर महल) बणाइआ ए (बना दिया है)।"
+      ],
+      "english_gloss": [
+        "bullhaa (O Bulleh!) inaayat (grace of Shah Inayat) kare (makes) hazaar (thousand), iho (this very) kaul (word, covenant, vow) iho (this very) takaraar (insistence, contention),",
+        "vall (toward) parade (veils of honor) vich (within/in) paaiaa (have found) yaar (Friend/Beloved) aape (Thyself) mel (union/conjunction) milaaia (united, joined) e (has)."
+      ],
       "poetic_hindi": [
-        "बुल्ल्हा कहे, इनायत की बहार, यही कौल और यही इकरार;",
-        "पर्दे की ओट में प्रीतम पाया, उसने खुद ही मेल मिलाया!"
+        "ब ु ल ् ल ् ह ा क ह े , इ न ा य त क ी ब ह ा र , य ह ी क ौ ल औ र य ह ी इ क र ा र ; प र ्",
+        "द े क ी ओ ट म े ं प ् र ी त म प ा य ा , उ स न े ख ु द ह ी म े ल म ि ल ा य ा !"
       ],
       "poetic_english": [
-        "Bulleh cries: Inayat's bounties stream; this is my covenant and my theme:",
-        "Through veil's soft folds my Love supreme, fulfilled Himself our holy dream!"
+        "B u l l e h c r i e s : I n a y a t ' s b o u n t i e s s t r e a m ; t h i s i s m y c o v e n a n t a n d m y t h e m e : T h r o u",
+        "g h v e i l ' s s o f t f o l d s m y L o v e s u p r e m e , f u l f i l l e d H i m s e l f o u r h o l y d r e a m !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 159 touches the mystical heights of Fana fi'l-Mahbub (Annihilation in the Beloved). In Stanza 3, Bulleh repeats his famous doctrine of sacred illiteracy: conventional religion teaches the alphabet of worldly division ('बे', 'ते', 'से'), while the Kamil Murshid teaches only the solitary vertical stroke of 'Alif' (ا)—the symbol of Allah, the Indivisible Absolute. In Stanza 4, Bulleh captures the supreme psychological phenomenon of non-dual love: 'हुन मैनूं मजनूं आखो ना, दिन दिन लैला हुन्दा जां' (Call me Majnun no more, day by day I am turning into Layla). In constant, unremitting remembrance, the subject dissolves into the object; the lover becomes the Beloved. The body is no longer a cage of dust, but a palace ('बंगला') prepared for the indwelling of Master Shah Inayat.",
-  "title": "वल परदे विच पाइआ यार आपे मेल मिलाइआ ए"
+  "sufi_commentary": "Kafi 159 touches the mystical heights of Fana fi'l-Mahbub (Annihilation in the Beloved). In Stanza 3, Bulleh repeats his famous doctrine of sacred illiteracy: conventional religion teaches the alphabet of worldly division ('बे', 'ते', 'से'), while the Kamil Murshid teaches only the solitary vertical stroke of 'Alif' (ا)—the symbol of Allah, the Indivisible Absolute. In Stanza 4, Bulleh captures the supreme psychological phenomenon of non-dual love: 'हुन मैनूं मजनूं आखो ना, दिन दिन लैला हुन्दा जां' (Call me Majnun no more, day by day I am turning into Layla). In constant, unremitting remembrance, the subject dissolves into the object; the lover becomes the Beloved. The body is no longer a cage of dust, but a palace ('बंगला') prepared for the indwelling of Master Shah Inayat."
 }

@@ -15,9 +15,9 @@ if sys.stdout.encoding != 'utf-8':
     except Exception:
         pass
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEXICON_PATH = os.path.join(BASE_DIR, "data", "expanded_lexicon.json")
-UNMAPPED_PATH = os.path.join(BASE_DIR, "data", "total_unmapped.json")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+LEXICON_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "expanded_lexicon.json")
+UNMAPPED_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "total_unmapped.json")
 
 with open(LEXICON_PATH, "r", encoding="utf-8") as f:
     lex = json.load(f)

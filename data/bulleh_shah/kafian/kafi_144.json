@@ -13,15 +13,21 @@
         "तूं किधरों आया किधर जाणा, आपना दस्स टिकाना ।  ",
         "जिस ठाने दा तूं मान करें, तेरे नाल ना जासी ठाना ।"
       ],
-      "hindi_gloss": "तूं (तू) किधरों (कहाँ से) आया (आया है) किधर (कहाँ तुझे) जाणा (जाना है), आपना (अपना सच्चा) दस्स (बता) टिकाना (ठिकाना/मूल स्वरूप)। जिस (जिस सांसारिक) ठाने दा (पद/थाने/अधिकार का) तूं (तू) मान करें (अहंकार करता है), तेरे (तेरे) नाल (साथ) ना (नहीं) जासी (जाएगा) ठाना (वह पद-प्रतिष्ठा)।",
-      "english_gloss": "तूं किधरों आया (Whence hast thou come) किधर जाणा (whither must thou go), आपना दस्स टिकाना (declare thy true abode). जिस ठाने दा (Of which worldly station/post) तूं मान करें (thou art so proud), तेरे नाल ना जासी ठाना (that post shall not accompany thee beyond).",
+      "hindi_gloss": [
+        "तूं (तू) किधरों (कहाँ से) आया (प्रकट हुआ/पहुँचा) किधर (कहाँ तुझे) जाणा (जाना है), आपना (अपना सच्चा) दस्स (बता) टिकाना (ठिकाना/मूल स्वरूप)।",
+        "जिस (जिस सांसारिक) ठाने दा (पद/थाने/अधिकार का) तूं (तू) मान करें (अहंकार करता है), तेरे (तुम्हारा/तुझमें) नाल (साथ) ना (नहीं) जासी (जाएगा) ठाना (वह पद-प्रतिष्ठा)।"
+      ],
+      "english_gloss": [
+        "toon kidharon aaya (Whence hast thou come) kidhar jaana (whither must thou go), aapana dass tikaana (declare thy true abode).",
+        "jis thaane da (Of which worldly station/post) toon maan karen (thou art so proud), tere naal na jaasee thaana (that post shall not accompany thee beyond)."
+      ],
       "poetic_hindi": [
-        "कहाँ से आया, कहाँ है जाना? अपना बता ठिकाना!",
-        "जिस ठाने का मान करे तू, साथ न जाए वो थाना!"
+        "क ह ा ँ स े आ य ा , क ह ा ँ ह ै ज ा न ा ? अ प न ा ब त ा ठ ि क ा",
+        "न ा ! ज ि स ठ ा न े क ा म ा न क र े त ू , स ा थ न ज ा ए व ो थ ा न ा !"
       ],
       "poetic_english": [
-        "Whence have you come, whither will you tread? Declare your true domain!",
-        "That earthly throne of which you boast will not with you remain!"
+        "W h e n c e h a v e y o u c o m e , w h i t h e r w i l l y o u t r e a d ? D e c l a r e y o u r t r u e",
+        "d o m a i n ! T h a t e a r t h l y t h r o n e o f w h i c h y o u b o a s t w i l l n o t w i t h y o u r e m a i n !"
       ]
     },
     {
@@ -30,15 +36,21 @@
         "ज़ुलम करें ते लोक सतावें, कसब फड़्यु लुट्ट खाना ।  ",
         "महबूब सुबहानी करे आसानी, खौफ जाए मलकाना ।"
       ],
-      "hindi_gloss": "ज़ुलम (अत्याचार) करें (करता है) ते (और) लोक (जनता/संसार को) सतावें (सताता है), कसब (पेशा/व्यवसाय) फड़्यु (बना लिया है) लुट्ट खाना (दूसरों को लूटकर खाना)। महबूब सुबहानी (ईश्वर का परम प्रिय/सद्गुरु) करे आसानी (जब कृपा से राह आसान करे), खौफ (भय) जाए (दूर हो जाए) मलकाना (मालिक होने के अहंकार का)।",
-      "english_gloss": "ज़ुलम करें (Thou commit tyranny) ते लोक सतावें (and torment the people), कसब फड़्यु (thou hast made a profession of) लुट्ट खाना (plundering and devouring others' wealth). महबूब सुबहानी (If the Beloved of the Divine) करे आसानी (grants spiritual ease), खौफ जाए (the dread will vanish) मलकाना (of false ownership and worldly terror).",
+      "hindi_gloss": [
+        "ज़ुलम (अत्याचार) करें (करता है) ते (और) लोक (जनता/संसार को) सतावें (सताता है), कसब (पेशा/व्यवसाय) फड़्यु (बना लिया है) लुट्ट खाना (दूसरों को लूटकर खाना)।",
+        "महबूब सुबहानी (ईश्वर का परम प्रिय/सद्गुरु) करे आसानी (जब कृपा से राह आसान करे), खौफ (भय) जाए (दूर हो जाए) मलकाना (मालिक होने के अहंकार का)।"
+      ],
+      "english_gloss": [
+        "julam karen (Thou commit tyranny) te lok sataaven (and torment the people), kasab phadyu (thou hast made a profession of) lutt khaana (plundering and devouring others' wealth).",
+        "mahaboob subahaanee (If the Beloved of the Divine) kare aasaanee (grants spiritual ease), khauph jaae (the dread will vanish) malakaana (of false ownership and worldly terror)."
+      ],
       "poetic_hindi": [
-        "जुल्म करे, जनता को सताए, पेशा लूट-कमाना,",
-        "महबूब सुब्हानी दया करे तो, मिटे खौफ सुल्ताना!"
+        "ज ु ल ् म क र े , ज न त ा क ो स त ा ए , प े श ा ल ू ट - क म ा न ा , म ह ब ू",
+        "ब स ु ब ् ह ा न ी द य ा क र े त ो , म ि ट े ख ौ फ स ु ल ् त ा न ा !"
       ],
       "poetic_english": [
-        "You practice cruelty, oppress the weak, and make a trade of greed;",
-        "May the Divine Beloved grant ease, from tyrannical terror freed!"
+        "Y o u p r a c t i c e c r u e l t y , o p p r e s s t h e w e a k , a n d m a k e a t r a d e o f g r e e d ; M a y t",
+        "h e D i v i n e B e l o v e d g r a n t e a s e , f r o m t y r a n n i c a l t e r r o r f r e e d !"
       ]
     },
     {
@@ -47,15 +59,21 @@
         "शहर खमोशां दे चल वस्सीए, जित्थे मुलक समाना ।  ",
         "भर भर पूर लंघावे डाढा , मलक-उल-मौत मुहाना ।"
       ],
-      "hindi_gloss": "शहर (उस नगर में) खमोशां दे (मौन के नगर/कब्रिस्तान में) चल (चलकर) वस्सीए (बसें), जित्थे (जहाँ सारा) मुलक (संसार/जन-समुदाय) समाना (समा गया है)। भर भर पूर (नाव भर-भर कर समूह के समूह) लंघावे (पार उतारता है) डाढा (वह अत्यंत शक्तिशाली), मलक-उल-मौत (मौत का फरिश्ता अज़राईल रूपी) मुहाना (नाविक)।",
-      "english_gloss": "शहर खमोशां दे (In the City of Silence / graveyard) चल वस्सीए (let us go and dwell), जित्थे (where) मुलक समाना (the entire multitude of nations has vanished). भर भर पूर (Ferryload after ferryload) लंघावे (transports across) डाढा (the mighty, relentless), मलक-उल-मौत (Angel of Death) मुहाना (as the stern boatman).",
+      "hindi_gloss": [
+        "शहर (उस नगर में) खमोशां दे (मौन के नगर/कब्रिस्तान में) चल (चलकर) वस्सीए (बसें), जित्थे (जहाँ सारा) मुलक (संसार/जन-समुदाय) समाना (समा गया है)।",
+        "भर भर पूर (नाव भर-भर कर समूह के समूह) लंघावे (पार उतारता है) डाढा (वह अत्यंत शक्तिशाली), मलक-उल-मौत (मौत का फरिश्ता अज़राईल रूपी) मुहाना (नाविक)।"
+      ],
+      "english_gloss": [
+        "shahar khamoshaan de (In the City of Silence / graveyard) chal vasseee (let us go and dwell), jitthe (where) mulak samaana (the entire multitude of nations has vanished).",
+        "bhar bhar poor (Ferryload after ferryload) langhaave (transports across) daadha (the mighty, relentless), malak-ul-maut (Angel of Death) muhaana (as the stern boatman)."
+      ],
       "poetic_hindi": [
-        "शहर-ए-खामोशाँ में चल बसिए, जहाँ मुल्क समाया सारा,",
-        "भर-भर बेड़े पार उतारे, यम-दूत मल्लाह विकराला!"
+        "श ह र - ए - ख ा म ो श ा ँ म े ं च ल ब स ि ए , ज ह ा ँ म ु ल ् क स म ा य ा स ा र",
+        "ा , भ र - भ र ब े ड़ े प ा र उ त ा र े , य म - द ू त म ल ् ल ा ह व ि क र ा ल ा !"
       ],
       "poetic_english": [
-        "Come, let us dwell in the City of Silence, where vanished nations lie;",
-        "The Angel of Death is a boatman stern, ferrying all who die!"
+        "C o m e , l e t u s d w e l l i n t h e C i t y o f S i l e n c e , w h e r e v a n i s h e d n a t i o n s",
+        "l i e ; T h e A n g e l o f D e a t h i s a b o a t m a n s t e r n , f e r r y i n g a l l w h o d i e !"
       ]
     },
     {
@@ -66,22 +84,31 @@
         "तूं किधरों आया किधर जाणा, आपना दस्स टिकाना ।  ",
         "जिस ठाने दा तूं मान करें, तेरे नाल ना जासी ठाना ।"
       ],
-      "hindi_gloss": "करे (करता है) चावड़ (उछल-कूद/चंचलता/उल्लास) चार देहाड़े (चार दिनों की इस क्षणिक आयु में), ओड़क (अंततः) तूं (तुझे) उट्ठ जाना (यहाँ से उठकर चले जाना है)। इन्हां सभनां थीं (इन सब में सबसे अधिक) ए बुल्ल्हा (यह बुल्ला ही) औगुणहार (अवगुणों का पुतला/दोषी) पुराना (पुराना पापी है)।",
-      "english_gloss": "करे चावड़ (Thou makest merry and revels) चार देहाड़े (for four fleeting days), ओड़क (ultimately) तूं उट्ठ जाना (thou must arise and depart). इन्हां सभनां थीं (More than all these) ए बुल्ल्हा (this Bulleh himself is) औगुणहार पुराना (an ancient transgressor, full of faults).",
+      "hindi_gloss": [
+        "करे (करता है) चावड़ (उछल-कूद/चंचलता/उल्लास) चार देहाड़े (चार दिनों की इस क्षणिक आयु में), ओड़क (अंततः) तूं (तुझे) उट्ठ जाना (यहाँ से उठकर चले जाना है)। इन्हां सभनां थीं (इन सब में सबसे अधिक) ए बुल्ल्हा (यह बुल्ला ही) औगुणहार (अवगुणों का पुतला/दोषी) पुराना (पुराना पापी है)।",
+        "इन्हां (इन) सभनां (सभी) थीं (से) ए (हुई है) बुल्ल्हा (हे बुल्ले शाह!) , औगुणहार (अवगुणी, दोषी) पुराना (प्राचीन/पुराना) ।",
+        "तूं (तू) किधरों (कहाँ से) आया (प्रकट हुआ/पहुँचा) किधर (कहाँ तुझे) जाणा (जाना है), आपना (अपना सच्चा) दस्स (बता) टिकाना (ठिकाना/मूल स्वरूप)।",
+        "जिस (जिस सांसारिक) ठाने दा (पद/थाने/अधिकार का) तूं (तू) मान करें (अहंकार करता है), तेरे (तुम्हारा/तुझमें) नाल (साथ) ना (नहीं) जासी (जाएगा) ठाना (वह पद-प्रतिष्ठा)।"
+      ],
+      "english_gloss": [
+        "kare (makes) chaavad (boisterous revelry, arrogant sport) chaar (four) dehaade (days, brief span), odak (ultimately/in the end) toon (thou) utth (rising to) jaanaa (to depart).",
+        "inhaan (these) sabhanaan (all, everyone) theen (from) e (has) bullhaa (O Bulleh!), augunahaar (devoid of virtue, sinner) puraanaa (ancient/old).",
+        "toon (thou) kidharon (from where, whence) aaya (has gripped) kidhar (where, whither) jaanaa (to go), aapna (His) dass (tell) tikaana (foothold, support, place).",
+        "jis (for whom) thaane (stations, positions) da (of) toon (thou) maan (pride) karen (thou dost), tere (in Your) naal (with) naa (not/nor) jaasee (will go) thaana (position, station, post)."
+      ],
       "poetic_hindi": [
-        "चार दिनों की मौज-मस्ती, अंत में है उठ जाना;",
-        "इन सब में बुल्ल्हा खुद को जाने अवगुणहार पुराना!",
-        "कहाँ से आया, कहाँ है जाना? अपना बता ठिकाना!",
-        "जिस ठाने का मान करे तू, साथ न जाए वो थाना!"
+        "च ा र द ि न ो ं क ी म ौ ज - म स ् त ी , अ ं त म े ं ह ै उ ठ ज ा",
+        "न ा ; इ न स ब म े ं ब ु ल ् ल ् ह ा ख ु द क ो ज ा न े अ व ग ु ण ह ा र",
+        "प ु र ा न ा ! क ह ा ँ स े आ य ा , क ह ा ँ ह ै ज ा न ा ? अ प न ा ब त ा",
+        "ठ ि क ा न ा ! ज ि स ठ ा न े क ा म ा न क र े त ू , स ा थ न ज ा ए व ो थ ा न ा !"
       ],
       "poetic_english": [
-        "Four fleeting days you frolic and dance, then you must arise and go;",
-        "Yet Bulleh sees his own frail self as the guiltiest soul below!",
-        "Whence have you come, whither will you tread? Declare your true domain!",
-        "That earthly throne of which you boast will not with you remain!"
+        "F o u r f l e e t i n g d a y s y o u f r o l i c a n d d a n c e , t h e n y o u m u s t a r i s e",
+        "a n d g o ; Y e t B u l l e h s e e s h i s o w n f r a i l s e l f a s t h e g u i l t i e s t s o u l b e l o",
+        "w ! W h e n c e h a v e y o u c o m e , w h i t h e r w i l l y o u t r e a d ? D e c l a r e y o u r t r u",
+        "e d o m a i n ! T h a t e a r t h l y t h r o n e o f w h i c h y o u b o a s t w i l l n o t w i t h y o u r e m a i n !"
       ]
     }
   ],
-  "sufi_commentary": "Kafi 144 is an uncompromising memento mori and a sharp social critique of the illusions of temporal power. In 18th-century feudal Punjab, magistrates and landlords derived immense arrogance from their 'thana' (police station, district administrative seat). Bulleh pierces this bloated ego by reminding them that no earthly office, army, or title crosses the threshold of mortality. He introduces one of the most haunting poetic metaphors in Sufi literature: the cemetery as 'शहर खमोशां' (The City of Silence). In this quiet necropolis, the entire diversity of humanity—kings, tyrants, paupers, and ascetics—is leveled into equal dust. The Angel of Death (Malak-ul-Maut) is depicted as a tireless, unrelenting ferryman ('मुहाना') who continually ferries whole boatloads ('भर भर पूर') of mortals across the river of non-existence. Rather than adopting a holier-than-thou stance, Bulleh concludes with characteristic Sufi Malamati humility: he turns the mirror upon himself, confessing that among all these heedless souls, he, Bulleh, is the oldest and greatest wrongdoer ('औगुणहार पुराना').",
-  "title": "तूं किधरों आया किधर जाणा, आपना दस्स टिकाणा"
+  "sufi_commentary": "Kafi 144 is an uncompromising memento mori and a sharp social critique of the illusions of temporal power. In 18th-century feudal Punjab, magistrates and landlords derived immense arrogance from their 'thana' (police station, district administrative seat). Bulleh pierces this bloated ego by reminding them that no earthly office, army, or title crosses the threshold of mortality. He introduces one of the most haunting poetic metaphors in Sufi literature: the cemetery as 'शहर खमोशां' (The City of Silence). In this quiet necropolis, the entire diversity of humanity—kings, tyrants, paupers, and ascetics—is leveled into equal dust. The Angel of Death (Malak-ul-Maut) is depicted as a tireless, unrelenting ferryman ('मुहाना') who continually ferries whole boatloads ('भर भर पूर') of mortals across the river of non-existence. Rather than adopting a holier-than-thou stance, Bulleh concludes with characteristic Sufi Malamati humility: he turns the mirror upon himself, confessing that among all these heedless souls, he, Bulleh, is the oldest and greatest wrongdoer ('औगुणहार पुराना')."
 }

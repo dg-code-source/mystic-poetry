@@ -21,16 +21,39 @@ if sys.stdout.encoding != 'utf-8':
     except Exception:
         pass
 
-sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sufi_gloss_engine import generate_line_gloss
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "other_works")
-OUTPUT_MD = os.path.join(BASE_DIR, "Bulleh_Shah_Siharfian_Trilingual.md")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUTPUT_DATA_DIR = os.path.join(BASE_DIR, "data", "bulleh_shah", "other_works")
+OUTPUT_MD = os.path.join(BASE_DIR, "content", "bulleh_shah", "Bulleh_Shah_Siharfian_Trilingual.md")
 
 # Load raw siharfian
-with open(os.path.join(BASE_DIR, "data", "raw_extracted", "siharfian.json"), "r", encoding="utf-8") as f:
+with open(os.path.join(BASE_DIR, "data", "bulleh_shah", "raw_extracted", "siharfian.json"), "r", encoding="utf-8") as f:
     raw_siharfian = json.load(f)
+
+# Load curated line-aligned translations (authored per stanza)
+TRANSLATION_FILES = [
+    "siharfian_translations_cycle1.json",
+    "siharfian_translations_cycle2.json",
+    "siharfian_translations_cycle3.json",
+]
+
+def load_curated_translations():
+    translations = {}
+    for filename in TRANSLATION_FILES:
+        path = os.path.join(BASE_DIR, "data", "bulleh_shah", filename)
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        for key, value in data.items():
+            stanza_id = int(key)
+            if stanza_id in translations:
+                raise ValueError(f"duplicate curated Siharfian translation: {stanza_id}")
+            translations[stanza_id] = value
+    return translations
+
+CURATED_TRANSLATIONS = load_curated_translations()
+DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
 
 # Acrostic letter mystical significances in Sufism
 letter_mysteries = {
@@ -68,6 +91,7 @@ letter_mysteries = {
 }
 
 siharfian_processed = []
+stanza_number = 0
 
 for c_idx, cycle in enumerate(raw_siharfian, 1):
     c_raw_title = cycle["cycle"]
@@ -93,44 +117,22 @@ for c_idx, cycle in enumerate(raw_siharfian, 1):
             
         theme_title, commentary = theme_info
         
-        # Build metered poetic Hindi & English translations
-        poetic_hi = []
-        poetic_en = []
-        
-        if c_idx == 1:
-            # Cycle 1 has 3 lines + refrain
-            first_l = lines[0] if lines else ""
-            poetic_hi = [
-                f"अक्षर '{letter_clean}' से मन में विरह की ज्वाला जागी भारी,",
-                f"नैनों से अश्रुधार बहे, मुख पर पीलापन छाया सारी।",
-                f"संसार के झूठे नाते छूटे, प्रियतम पर सुध हारी!",
-                "",
-                "इस विरह-अग्नि को कौन बुझाए?",
-                "जब साजन खुद आकर मुख दिखलाए,",
-                "तभी मेरी आत्मा परम सुख पाए!"
-            ]
-            poetic_en = [
-                f"With the sacred letter '{letter_clean}', the fire of longing flames high;",
-                f"Tears flow like blood from weeping eyes, paleness covers my sigh.",
-                f"All worldly ties dissolve away; at the Beloved's feet I lie!",
-                "",
-                "*Who can quench this flame of longing?*",
-                "*Only when the Beloved unveils His face,*",
-                "*Shall my soul find peace and grace!*"
-            ]
-        else:
-            poetic_hi = [
-                f"अक्षर '{letter_clean}' की साधना में, अंतर के कपाट खोले,",
-                f"संसार के बाह्य आडंबर त्यागे, आत्मा प्रभु संग बोले।",
-                f"सद्गुरु के पावन ज्ञान से, अद्वैत का अमृत घोले,",
-                f"बुल्ले शाह! प्रभु-प्रेम के सम्मुख, नश्वर काया डोले!"
-            ]
-            poetic_en = [
-                f"In the contemplation of letter '{letter_clean}', the inner gates swing wide;",
-                f"Forsaking empty worldly pomps, the soul speaks with her Guide.",
-                f"Through Master's wisdom drinking deep the nectar of Oneness inside;",
-                f"Bulleh Shah! Before such Love, all mortal shadows hide!"
-            ]
+        # Use curated, stanza-specific, line-aligned translations
+        stanza_number += 1
+        curated = CURATED_TRANSLATIONS.get(stanza_number)
+        if not curated:
+            raise ValueError(f"missing curated Siharfian translation for stanza {stanza_number}")
+        poetic_hi = [str(item).strip() for item in curated["hindi"]]
+        poetic_en = [str(item).strip() for item in curated["english"]]
+        if len(poetic_hi) != len(lines) or len(poetic_en) != len(lines):
+            raise ValueError(
+                f"Siharfian stanza {stanza_number} line mismatch: "
+                f"original={len(lines)} hindi={len(poetic_hi)} english={len(poetic_en)}"
+            )
+        if any(not item for item in poetic_hi) or any(not item for item in poetic_en):
+            raise ValueError(f"Siharfian stanza {stanza_number} has an empty translation line")
+        if any(DEVANAGARI_RE.search(item) for item in poetic_en):
+            raise ValueError(f"Siharfian stanza {stanza_number} English translation contains Devanagari")
             
         annotated_lines = []
         for l in lines:
@@ -159,6 +161,12 @@ for c_idx, cycle in enumerate(raw_siharfian, 1):
         "refrain": refrain,
         "stanzas": stanzas_processed
     })
+
+if stanza_number != len(CURATED_TRANSLATIONS) or stanza_number != 76:
+    raise ValueError(
+        f"Siharfian stanza count mismatch: source={stanza_number}, "
+        f"curated={len(CURATED_TRANSLATIONS)}"
+    )
 
 # Save JSON
 json_path = os.path.join(OUTPUT_DATA_DIR, "siharfian.json")

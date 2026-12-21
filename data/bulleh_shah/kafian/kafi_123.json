@@ -17,8 +17,8 @@
         "प्यारिआ (ऐ प्यारे) सानूं (मुझको यह सांसारिक) मिट्ठड़ा (मीठा) ना (नहीं) लग्गदा (लगता) शोर (व्यर्थ का शोर-शराबा) ।"
       ],
       "english_gloss": [
-        "हुन मैं ते राजी रहनां (now I abide contented in the Divine Will),",
-        "प्यारिआ सानूं मिट्ठड़ा ना लग्गदा शोर (O beloved, worldly clamor no longer sounds sweet to us) ।"
+        "hun main te raajee rahanaan (now I abide contented in the Divine Will),",
+        "pyaaria saanoon mitthada na laggada shor (O beloved, worldly clamor no longer sounds sweet to us)."
       ],
       "poetic_hindi": [
         "अब तो मैं रब की रज़ा में राज़ी रहती हूँ सदा,",
@@ -43,15 +43,16 @@
         "प्यारिआ (ऐ प्यारे) सानूं (मुझको) मिट्ठड़ा (मीठा) ना (नहीं) लग्गदा (लगता) शोर (संसार का यह शोर) ।"
       ],
       "english_gloss": [
-        "मैं घर खिला शगूफा होर (within my home a wondrous blossom has unfurled),",
-        "वेखियां बाग़ बहारां होर (I beheld sublime gardens of eternal spring),",
-        "हुन मैनूं कुझ ना कहणा (now speak no worldly words to me),",
-        "प्यारिआ सानूं मिट्ठड़ा ना लग्गदा शोर (worldly clamor no longer sounds sweet to us) ।"
+        "main ghar khila shagoopha hor (within my home a wondrous blossom has unfurled),",
+        "vekhiyaan baag bahaaraan hor (I beheld sublime gardens of eternal spring),",
+        "hun mainoon kujh na kahana (now speak no worldly words to me),",
+        "pyaaria saanoon mitthada na laggada shor (worldly clamor no longer sounds sweet to us)."
       ],
       "poetic_hindi": [
-        "मेरे घर में खिला अनूठा फूल, देखी अलौकिक वसंत-बहार,",
-        "अब मुझे कुछ न कहो दुनियावालो, फीका लगा यह कोलाहल असार !",
-        "ऐ प्यारे, यह सांसारिक शोर अब मुझको मीठा नहीं लगता !"
+        "मेरे घर में खिला अनूठा फूल,",
+        "देखी अलौकिक वसंत-बहार,",
+        "अब मुझे कुछ न कहो दुनियावालो,",
+        "फीका लगा यह कोलाहल असार ! ऐ प्यारे, यह सांसारिक शोर अब मुझको मीठा नहीं लगता !"
       ],
       "poetic_english": [
         "Within my soul a wondrous flower has opened fresh and fair;",
@@ -70,26 +71,30 @@
       ],
       "hindi_gloss": [
         "हुन (अब) मैं (मैं सांसारिक दृष्टि से) मोई (मर चुकी हूँ) नी (अरी) मेरीए (मेरी) मां (माँ),",
-        "पूनी (चरखे की सूत की पूनी) मेरी (मेरी) लै (लेकर) गया (उड़ गया है) कां (काल रूपी कौआ),",
+        "पूनी (चरखे की सूत की पूनी) मेरी (मुझसे संबंधित) लै (लेकर) गया (उड़ गया है) कां (काल रूपी कौआ),",
         "डो (हाथ हिला-हिलाकर) डो (उड़ाती) करदी (हुई मैं उसके) मगरे (पीछे-पीछे) जां (जाती हूँ),",
-        "पूनी (परंतु फिर कहती हूँ: यह पूनी भी) दे (दे) दईं (दी मैंने अपने) साईं (सच्चे स्वामी) दे (के) नां (नाम पर दान),",
+        "पूनी (परंतु फिर कहती हूँ: यह पूनी भी) दे (देना/संबंध) दईं (दी मैंने अपने) साईं (सच्चे स्वामी) दे (के) नां (नाम पर दान),",
         "प्यारिआ (ऐ प्यारे) सानूं (मुझको) मिट्ठड़ा ना लग्गदा शोर (संसार का शोर मीठा नहीं लगता) ।"
       ],
       "english_gloss": [
-        "हुन मैं मोई नी मेरीए मां (now I am dead to the world, O mother mine),",
-        "पूनी मेरी लै गया कां (the crow of time has carried away my cotton roll),",
-        "डो डो करदी मगरे जां (shooing and running behind it I go),",
-        "पूनी दे दईं साईं दे नां (yet let the cotton roll be surrendered in the Master's Name),",
-        "प्यारिआ सानूं मिट्ठड़ा ना लग्गदा शोर (worldly clamor no longer sounds sweet to us) ।"
+        "hun main moee nee mereee maan (now I am dead to the world, O mother mine),",
+        "poonee meree lai gaya kaan (the crow of time has carried away my cotton roll),",
+        "do do karadee magare jaan (shooing and running behind it I go),",
+        "poonee de daeen saaeen de naan (yet let the cotton roll be surrendered in the Master's Name),",
+        "pyaaria saanoon mitthada na laggada shor (worldly clamor no longer sounds sweet to us)."
       ],
       "poetic_hindi": [
-        "संसार से मैं तो मर गई ओ माँ, पूनी ले उड़ा कौआ चपल,",
-        "पीछे-पीछे दौड़ी उड़ाने, फिर कह दिया: पूनी साहिब के नाम अर्पण !",
+        "संसार से मैं तो मर गई ओ माँ,",
+        "पूनी ले उड़ा कौआ चपल,",
+        "पीछे-पीछे दौड़ी उड़ाने,",
+        "फिर कह दिया: पूनी साहिब के नाम अर्पण !",
         "ऐ प्यारे, यह सांसारिक शोर अब मुझको मीठा नहीं लगता !"
       ],
       "poetic_english": [
-        "Dead to the world am I, O mother! The crow flew with my yarn away;",
-        "I chased it shooing through the fields, then gave it to my Lord to stay!",
+        "Dead to the world am I, O mother!",
+        "The crow flew with my yarn away;",
+        "I chased it shooing through the fields,",
+        "then gave it to my Lord to stay!",
         "Worldly clamor no longer sounds sweet to us!"
       ]
     },
@@ -109,20 +114,24 @@
         "प्यारिआ (ऐ प्यारे) सानूं (मुझको यह) मिट्ठड़ा (मीठा) ना (नहीं) लग्गदा (लगता) शोर (संसार का व्यर्थ शोर) ।"
       ],
       "english_gloss": [
-        "बुल्ल्हा साईं दे नाल प्यार (Bulleh: my love is bound with the Sovereign Lord),",
-        "मेहर इनायत करे हज़ार (Shah Inayat showers thousands of mercies),",
-        "इहो कौल ते इहो करार (this is the sole covenant and solemn pledge),",
-        "दिलबर दे विच रहणा (to abide forever within the Beloved),",
-        "प्यारिआ सानूं मिट्ठड़ा ना लग्गदा शोर (worldly clamor no longer sounds sweet to us) ।"
+        "bullha saaeen de naal pyaar (Bulleh: my love is bound with the Sovereign Lord),",
+        "mehar inaayat kare hajaar (Shah Inayat showers thousands of mercies),",
+        "iho kaul te iho karaar (this is the sole covenant and solemn pledge),",
+        "dilabar de vich rahana (to abide forever within the Beloved),",
+        "pyaaria saanoon mitthada na laggada shor (worldly clamor no longer sounds sweet to us)."
       ],
       "poetic_hindi": [
-        "बुल्ला कहे: साहिब संग प्यार, शाह इनायत की मेहर हज़ार,",
-        "यही वचन और यही प्रण है: दिलबर में रहना निरंतर यार !",
+        "बुल्ला कहे: साहिब संग प्यार,",
+        "शाह इनायत की मेहर हज़ार,",
+        "यही वचन और यही प्रण है:",
+        "दिलबर में रहना निरंतर यार !",
         "ऐ प्यारे, यह सांसारिक शोर अब मुझको मीठा नहीं लगता !"
       ],
       "poetic_english": [
-        "Says Bulleh: Pledged unto the Lord, Shah Inayat pours His grace divine;",
-        "This is my vow, this is my pledge: to dwell within that Heart of mine!",
+        "Says Bulleh: Pledged unto the Lord,",
+        "Shah Inayat pours His grace divine;",
+        "This is my vow, this is my pledge:",
+        "to dwell within that Heart of mine!",
         "Worldly clamor no longer sounds sweet to us!"
       ]
     }
