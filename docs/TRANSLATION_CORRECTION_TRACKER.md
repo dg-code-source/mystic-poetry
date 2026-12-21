@@ -8,14 +8,14 @@
 
 ## Current Status
 
-- **Overall state:** IN PROGRESS — Phases 0–4 complete, Phase 5.1–5.2 complete (`27/33`); commit `e8f21d1` (5.1) pushed to `origin/main`; current 5.2 changes pending commit/push
+- **Overall state:** IN PROGRESS — Phases 0–4 complete, Phase 5.1–5.3 complete (`28/33`); commit `0f10fe5` (5.2) pushed to `origin/main`; current 5.3 changes pending commit/push
 - **Current phase:** Phase 5 — Sant Kabir
-- **Current step:** `5.2` Kabir translation alignment/mapping complete; next pending step `5.3` Rebuild Kabir data and content
+- **Current step:** `5.3` Kabir rebuild/data/content regeneration complete; next pending step `5.4` Kabir checkpoint
 - **Step status:** `[x]` done
-- **Next action:** Begin `5.3`: run `repair_kabir_glosses.py --write`, `align_kabir_translations.py --write`, rebuild `kabir_data.{js,json}` and `kabir_manifest.js` preserving curated content, regenerate all 6 Markdown volumes, run Kabir gate.
+- **Next action:** Begin `5.4` checkpoint: verify 0 placeholders, structural blanks excluded, alignment, content/data parity, and idempotent rebuild; report and stop before Phase 6.
 - **Blockers:** none
 - **Last updated:** 2026-12-21
-- **Working tree note:** 5.2 changes only: added `scripts/kabir/align_kabir_translations.py` (dry run: 156/101 misaligned → 0; 72 Hindi/17 English reflowed; 84+84 explicit Granthavali line maps; 186 paired English Salok preserved), extended `scripts/audit_all_translations.py` to validate explicit line translation arrays, and updated `assets/js/app.js` to prefer explicit line translations. No Kabir corpus/content edits yet.
+- **Working tree note:** 5.3 changes: repaired curated Kabir data (951 gloss pairs/211 works), aligned 156 Hindi/101 English misaligned works, added 84+84 explicit line maps, preserved 186 paired English Salok works, regenerated `kabir_data.{json,js}`, `kabir_manifest.js`, and all 6 `content/kabir/*.md` volumes; rewrote `04`/`05`/`06`/`07` to consume/preserve the final curated dict schema. Kabir gate PASS (562 works, 10,824 lines, 0 failures).
 
 ### Pause / Resume Protocol
 
@@ -36,9 +36,9 @@
 | Phase 2 — Mirabai | 4 | 4 | Complete |
 | Phase 3 — Bulleh Shah | 6 | 6 | Complete |
 | Phase 4 — Ravidas | 4 | 4 | Complete |
-| Phase 5 — Kabir | 2 | 4 | In progress |
+| Phase 5 — Kabir | 3 | 4 | In progress |
 | Phase 6 — Final verification | 0 | 4 | Pending |
-| **Total** | **27** | **33** | **In progress** |
+| **Total** | **28** | **33** | **In progress** |
 
 ---
 
@@ -97,7 +97,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 - [x] **5.1** Fix Kabir lexicon/gloss engine (`03_build_kabir_lexicon.py`, `kabir_gloss_engine.py`): rebuild from clean Ravidas base + 104 custom entries + 100-token curated `gloss_repair_map.json`; remove placeholder/circular fallback paths; confirm structural blank rows remain excluded by the gate.
 - [x] **5.2** Add explicit line alignment/mapping for 156 Hindi/101 English misaligned works: reflow 72 Hindi/17 English paragraph translations (61+11 Salok/Shabad Hindi; 11 Shabad + 6 Salok English), add explicit Granthavali line-translation arrays for 84 Pad/Ramaini/Sakhi works per language while preserving full summary translations; preserve all 186 paired English Salok works and every already-aligned full translation.
-- [ ] **5.3** Rebuild Kabir (`03` → `04` → `06` → `07`, with `05` as required), regenerate all 6 content volumes, run Kabir gate.
+- [x] **5.3** Rebuild Kabir (`03` → `04` → `05` → `06` → `07`) preserving curated data, regenerate all 6 content volumes, run Kabir gate. PASS 562 works / 10,824 lines / 0 failing checks.
 - [ ] **5.4** Kabir checkpoint: verify 0 placeholders, structural blanks excluded, alignment improved, content/data parity; report and stop.
 
 ### Phase 6 — Whole-site final verification
@@ -113,6 +113,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 | Date | Step | Result | Files / Evidence |
 |---|---|---|---|
+| 2026-12-21 | 5.3 | Done | Ran `03_build_kabir_lexicon.py` (4,473 clean entries, unchanged), `repair_kabir_glosses.py --write` (951 pairs across 211 works; 0 remaining placeholders/circular), `align_kabir_translations.py --write` (misaligned 156 hi/101 en → 0; 84+84 explicit line maps; 186 paired English Salok preserved). Rewrote `04_build_kabir_translations.py` as curated-data finalizer (repair, align, validate, preserve schema), adapted `05`/`06`/`07` to final dict schema, regenerated `data/kabir/kabir_data.json` (562 works, 10.7 MB), `kabir_data.js`, `kabir_manifest.js`, and all 6 `content/kabir/*.md` volumes (149 shabad, 245 salok, 84 doha, 8 ramaini, 59 sakhi, 17 pad). Explicit arrays: 84 hi + 84 en, 8,482 entries each, 0 empty non-structural rows. Repeat `04→05→06→07` produced identical SHA-256 for JSON/JS/manifest/all 6 content files. `python3 scripts/audit_all_translations.py --poet kabir --json /tmp/opencode/kabir_audit_5_3.json --summary` → **PASS** (562 works, 10,824 lines, 0 failing checks, 6 content files, 186 paired English works); `git diff --check` exit 0. Phase 5 count 3/4, total 28/33. |
 | 2026-12-21 | 5.2 | Done | Added `scripts/kabir/align_kabir_translations.py`: dry run measured `before_misaligned` hi=156/en=101 → `after_misaligned` 0; reflowed 72 Hindi and 17 English full translations with token preservation; added 84+84 explicit `hindi_line_translations`/`english_line_translations` arrays for Pad/Ramaini/Sakhi while preserving full summaries; preserved 186 paired Salok English translations and 681 already-aligned fields. Generated explicit arrays contain 0 empty non-structural / 0 placeholder / 0 circular / 0 Devanagari-in-English lines. Updated `scripts/audit_all_translations.py` with explicit line-translation validation and `alignment_info` support; updated `assets/js/app.js` to prefer explicit arrays. Verified `alignment_info` reports no fallback for mapped works; existing four poet gates remain PASS (Bulleh 351, Ravidas 208, Farid 134, Mirabai 418; 0 failing). `py_compile` passed; data not written yet (5.3). Phase 5 count 2/4, total 27/33. |
 | 2026-12-21 | 5.1 | Done | Rebuilt `data/kabir/kabir_lexicon.json` via `03_build_kabir_lexicon.py` → 4,473 entries with 0 placeholder/circular/empty/Devanagari-in-English definitions. Added `data/kabir/gloss_repair_map.json` (100 normalized headwords covering all 122 placeholder tokens and 829 circular pairs) and `scripts/kabir/repair_kabir_glosses.py`; dry run repaired 951 pairs across 211 works and left 0 placeholder tokens / 0 circular lines (`hi=0 en=0`). Hardened `kabir_gloss_engine.py` to normalize lexicon keys, remove placeholder fallbacks, and raise on unresolved tokens; `python3 scripts/kabir/kabir_gloss_engine.py` tests passed. `python3 -m py_compile` passed for all 3 scripts; `git diff --check -- scripts/kabir data/kabir docs` exit 0. Lexicon 0 placeholder/circular; structural blank whitelist already enforced by gate (`1,014` rows excluded). Phase 5 count 1/4, total 26/33. |
 | 2026-12-21 | 4.4 | Done | Ravidas checkpoint verified from fresh gate: `python3 scripts/sant_ravidas/verify_web_data.py` exit 0 → PASS 208 works / 1,663 lines / 0 failing checks; placeholders/circular/fallback counts 0; 51 paired Hindi/English works; JSON data list 208 entries, manifest 208 UIDs, 3 content volumes, JS/JSON/content parity PASS. `python3 -m py_compile` on modified scripts passed; `git diff --check -- scripts/sant_ravidas data/sant_ravidas docs` exit 0; full diff check only flags generated Markdown hard-break trailing spaces (1,949 Ravidas lines; existing 6,205 Bulleh lines). Phase 4 complete (4/4), total 25/33. Stopped for phase-gate review; no commit/push. |
@@ -154,4 +155,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - Bulleh gloss repair now uses curated maps (`gloss_repair_map.json`, `gloss_repair_map_en.json`) and deterministic repair scripts (step 3.2); all gloss-defect categories are cleared. Siharfian full translations are now curated and line-aligned from three per-cycle JSON files (step 3.3); Siharfian duplicates, English Devanagari, content parity, and JSON-vs-JS drift are cleared. Step 3.4 added deterministic Kafian translation alignment plus curated repairs for Athwara/Dohre/Gandhan and Baranmah blank filtering; step 3.5 confirmed the full `other → kafian → web` pipeline is reproducible (identical SHA-256 on repeat) and all Bulleh parity/content checks pass. Remaining Bulleh work is the step 3.6 checkpoint/report. `git diff --check` still reports 6,205 trailing-space lines in 6 regenerated Bulleh Markdown files because the generators emit Markdown hard-break double spaces; non-content diff check exits 0, and no script/data whitespace errors are present.
 - Legacy audit entry points now delegate to `scripts/audit_all_translations.py`; they no longer report false 100% success. Baseline defects remain until poet phases run.
 - Gate canonical counts deduplicate Bulleh numeric aliases; raw scans that count aliases as separate works can overcount by one for affected lines (e.g. Bulleh canonical HI placeholders 2 lines/3 tokens vs 3/4 raw).
-- Do not commit/push without explicit user request.
+- Incremental commits and pushes are required for the active correction workflow; never commit unrelated files or secrets.

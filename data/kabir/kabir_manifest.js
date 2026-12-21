@@ -9,7 +9,7 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 1,
-    "title": "शब्द 1: जननी जानत सुतु बडा होतु है",
+    "title": "शब्द 1: जननी जानत सुतु बडा होतु है इतना कु न जानै जि दिन दिन अवध घटतु है",
     "theme": "माता का मोह, घटती आयु और यमराज का हास",
     "theme_en": "The Mother's Fondness and Diminishing Life: The Angel of Death Smiles",
     "first_line": "जननी जानत सुतु बडा होतु है इतना कु न जानै जि दिन दिन अवध घटतु है ॥"
@@ -70,8 +70,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 6,
     "title": "शब्द 6: जिह कुलि पूतु न गिआन बीचारी",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 6)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 6)",
+    "theme": "आत्मज्ञान और नाम से विहीन जीवन की निंदा",
+    "theme_en": "The Rebuke of a Life Devoid of Spiritual Wisdom and the Divine Name",
     "first_line": "जिह कुलि पूतु न गिआन बीचारी ॥"
   },
   {
@@ -82,8 +82,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 7,
     "title": "शब्द 7: जो जन लेहि खसम का नाउ",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 7)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 7)",
+    "theme": "नामधारी भक्तों की महिमा और सहज गुणगान",
+    "theme_en": "The Glory of Those Who Take the Lord's Name and Sing His Praises in Sahaja",
     "first_line": "जो जन लेहि खसम का नाउ ॥"
   },
   {
@@ -93,10 +93,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 8,
-    "title": "शब्द 8: ओइ जु दीसहि अम्बरि तारे",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 8)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 8)",
-    "first_line": "ओइ जु दीसहि अम्बरि तारे ॥"
+    "title": "शब्द 8: ओइ जु दीसहि अंबरि तारे",
+    "theme": "सृष्टि और स्रष्टा का रहस्य — ओइ जु दीसहि अंबरि तारे",
+    "theme_en": "The Mystery of Creation and the Creator — The stars which are seen in the sky",
+    "first_line": "ओइ जु दीसहि अंबरि तारे ॥"
   },
   {
     "uid": "kabir_shabad_9",
@@ -105,10 +105,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 9,
-    "title": "शब्द 9: बेद की पुत्री सिम्रिति भाई",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 9)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 9)",
-    "first_line": "बेद की पुत्री सिम्रिति भाई ॥"
+    "title": "शब्द 9: बेद की पुत्री सिंमृति भाई",
+    "theme": "मृत्यु और काल-बोध — बेद की पुत्री सिंमृति भाई",
+    "theme_en": "Death and the Awareness of Time — The Simritee is the daughter of the Vedas, O Siblings of Destiny.",
+    "first_line": "बेद की पुत्री सिंमृति भाई ॥"
   },
   {
     "uid": "kabir_shabad_10",
@@ -118,8 +118,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 10,
     "title": "शब्द 10: देइ मुहार लगामु पहिरावउ",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 10)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 10)",
+    "theme": "मन और अंतःकरण की साधना — देइ मुहार लगामु पहिरावउ",
+    "theme_en": "The Discipline of the Mind and Inner Being — I have grasped the reins and attached the bridle;",
     "first_line": "देइ मुहार लगामु पहिरावउ ॥"
   },
   {
@@ -130,8 +130,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 11,
     "title": "शब्द 11: आपे पावकु आपे पवना",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 11)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 11)",
+    "theme": "हरि-नाम और स्मरण — आपे पावकु आपे पवना",
+    "theme_en": "The Divine Name and Remembrance — He Himself is the fire, and He Himself is the wind.",
     "first_line": "आपे पावकु आपे पवना ॥"
   },
   {
@@ -142,8 +142,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 12,
     "title": "शब्द 12: जिह सिरि रचि रचि बाधत पाग",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 12)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 12)",
+    "theme": "हरि-नाम और स्मरण — जिह सिरि रचि रचि बाधत पाग",
+    "theme_en": "The Divine Name and Remembrance — That head which was once embellished with the finest turban",
     "first_line": "जिह सिरि रचि रचि बाधत पाग ॥"
   },
   {
@@ -153,10 +153,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 13,
-    "title": "शब्द 13: रे जीअ निलज लाज तोहि नाही",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 13)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 13)",
-    "first_line": "रे जीअ निलज लाज तोहि नाही ॥"
+    "title": "शब्द 13: रे जीअ निलज लाज तुोहि नाही",
+    "theme": "हरि-नाम और स्मरण — रे जीअ निलज लाज तुोहि नाही",
+    "theme_en": "The Divine Name and Remembrance — O shameless being, don't you feel ashamed?",
+    "first_line": "रे जीअ निलज लाज तुोहि नाही ॥"
   },
   {
     "uid": "kabir_shabad_14",
@@ -166,8 +166,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 14,
     "title": "शब्द 14: कउनु को पूतु पिता को का को",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 14)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 14)",
+    "theme": "हरि-नाम और स्मरण — कउनु को पूतु पिता को का को",
+    "theme_en": "The Divine Name and Remembrance — Whose son is he?",
     "first_line": "कउनु को पूतु पिता को का को ॥"
   },
   {
@@ -178,8 +178,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 15,
     "title": "शब्द 15: जलि है सूतकु थलि है सूतकु सूतक ओपति होई",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 15)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 15)",
+    "theme": "हरि-नाम और स्मरण — जलि है सूतकु थलि है सूतकु सूतक ओपति होई",
+    "theme_en": "The Divine Name and Remembrance — There is pollution in the water, and pollution on the land; whatever is…",
     "first_line": "जलि है सूतकु थलि है सूतकु सूतक ओपति होई ॥"
   },
   {
@@ -190,8 +190,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 16,
     "title": "शब्द 16: झगरा एकु निबेरहु राम",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 16)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 16)",
+    "theme": "हरि-नाम और स्मरण — झगरा एकु निबेरहु राम",
+    "theme_en": "The Divine Name and Remembrance — Resolve this one conflict for me, O Lord,",
     "first_line": "झगरा एकु निबेरहु राम ॥"
   },
   {
@@ -201,10 +201,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 17,
-    "title": "शब्द 17: देखौ भाई ग्यान की आई आंधी",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 17)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 17)",
-    "first_line": "देखौ भाई ग्यान की आई आंधी ॥"
+    "title": "शब्द 17: देखौ भाई ग्यान की आई आँधी",
+    "theme": "माया और मोह — देखौ भाई ग्यान की आई आँधी",
+    "theme_en": "Maya and Worldly Attachment — Behold, O Siblings of Destiny, the storm of spiritual wisdom has come.",
+    "first_line": "देखौ भाई ग्यान की आई आँधी ॥"
   },
   {
     "uid": "kabir_shabad_18",
@@ -214,8 +214,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 18,
     "title": "शब्द 18: हरि जसु सुनहि न हरि गुन गावहि",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 18)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 18)",
+    "theme": "हरि-नाम और स्मरण — हरि जसु सुनहि न हरि गुन गावहि",
+    "theme_en": "The Divine Name and Remembrance — They do not listen to the Lord's Praises, and they do not sing the…",
     "first_line": "हरि जसु सुनहि न हरि गुन गावहि ॥"
   },
   {
@@ -226,8 +226,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 19,
     "title": "शब्द 19: जीवत पितर न मानै कोऊ मूएं सिराध कराही",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 19)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 19)",
+    "theme": "मृत्यु और काल-बोध — जीवत पितर न मानै कोऊ मूएं सिराध कराही",
+    "theme_en": "Death and the Awareness of Time — He does not honor his ancestors while they are alive, but he holds…",
     "first_line": "जीवत पितर न मानै कोऊ मूएं सिराध कराही ॥"
   },
   {
@@ -238,8 +238,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 20,
     "title": "शब्द 20: राम जपउ जीअ ऐसे ऐसे",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 20)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 20)",
+    "theme": "हरि-नाम और स्मरण — राम जपउ जीअ ऐसे ऐसे",
+    "theme_en": "The Divine Name and Remembrance — Just as Dhroo and Prahlaad meditated on the Lord, so should you…",
     "first_line": "राम जपउ जीअ ऐसे ऐसे ॥"
   },
   {
@@ -250,8 +250,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 21,
     "title": "शब्द 21: सुरग बासु न बाछीऐ डरीऐ न नरकि निवासु",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 21)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 21)",
+    "theme": "हरि-नाम और स्मरण — सुरग बासु न बाछीऐ डरीऐ न नरकि निवासु",
+    "theme_en": "The Divine Name and Remembrance — Don't wish for a home in heaven, and don't be afraid to live in hell.",
     "first_line": "सुरग बासु न बाछीऐ डरीऐ न नरकि निवासु ॥"
   },
   {
@@ -262,8 +262,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 22,
     "title": "शब्द 22: रे मन तेरो कोइ नही खिंचि लेइ जिनि भारु",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 22)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 22)",
+    "theme": "मृत्यु और काल-बोध — रे मन तेरो कोइ नही खिंचि लेइ जिनि भारु",
+    "theme_en": "Death and the Awareness of Time — O my mind, even if you carry someone's burden, they don't belong to you.",
     "first_line": "रे मन तेरो कोइ नही खिंचि लेइ जिनि भारु ॥"
   },
   {
@@ -273,10 +273,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 23,
-    "title": "शब्द 23: मन रे छाडहु भरमु प्रगट होइ नाचहु इआ माइआ के डांडे",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 23)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 23)",
-    "first_line": "मन रे छाडहु भरमु प्रगट होइ नाचहु इआ माइआ के डांडे ॥"
+    "title": "शब्द 23: मन रे छाडहु भरमु प्रगट होइ नाचहु इआ माइआ के डाँडे",
+    "theme": "मन और अंतःकरण की साधना — मन रे छाडहु भरमु प्रगट होइ नाचहु इआ माइआ के",
+    "theme_en": "The Discipline of the Mind and Inner Being — O people, O victims of this Maya, abandon your doubts and dance out in…",
+    "first_line": "मन रे छाडहु भरमु प्रगट होइ नाचहु इआ माइआ के डाँडे ॥"
   },
   {
     "uid": "kabir_shabad_24",
@@ -286,8 +286,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 24,
     "title": "शब्द 24: लख चउरासीह जीअ जोनि महि भ्रमत नंदु बहु थाको रे",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 24)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 24)",
+    "theme": "जन्म-मरण और भवसागर — लख चउरासीह जीअ जोनि महि भ्रमत नंदु बहु थाको",
+    "theme_en": "Birth, Death and the Ocean of Existence — Wandering through 8.4 million incarnations, Krishna's father Nand was…",
     "first_line": "लख चउरासीह जीअ जोनि महि भ्रमत नंदु बहु थाको रे ॥"
   },
   {
@@ -298,8 +298,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 25,
     "title": "शब्द 25: निंदउ निंदउ मो कउ लोगु निंदउ",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 25)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 25)",
+    "theme": "हरि-नाम और स्मरण — निंदउ निंदउ मो कउ लोगु निंदउ",
+    "theme_en": "The Divine Name and Remembrance — Slander me, slander me - go ahead, people, and slander me.",
     "first_line": "निंदउ निंदउ मो कउ लोगु निंदउ ॥"
   },
   {
@@ -310,8 +310,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 27,
     "title": "शब्द 27: हिंदू तुरक कहा ते आए किनि एह राह चलाई",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 27)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 27)",
+    "theme": "हरि-नाम और स्मरण — हिंदू तुरक कहा ते आए किनि एह राह चलाई",
+    "theme_en": "The Divine Name and Remembrance — Where have the Hindus and Muslims come from?",
     "first_line": "हिंदू तुरक कहा ते आए किनि एह राह चलाई ॥"
   },
   {
@@ -321,9 +321,9 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 28,
-    "title": "शब्द 28: जब लगु तेलु दीवे मुखि बाती तब सूझै सभु कोई ॥",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 28)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 28)",
+    "title": "शब्द 28: जब लगु तेलु दीवे मुखि बाती तब सूझै सभु कोई",
+    "theme": "देह की नश्वरता — जब लगु तेलु दीवे मुखि बाती तब सूझै सभु कोई",
+    "theme_en": "The Perishability of the Body — As long as the oil and the wick are in the lamp, everything is…",
     "first_line": "जब लगु तेलु दीवे मुखि बाती तब सूझै सभु कोई ॥"
   },
   {
@@ -334,8 +334,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 29,
     "title": "शब्द 29: सुतु अपराध करत है जेते",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 29)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 29)",
+    "theme": "हरि-नाम और स्मरण — सुतु अपराध करत है जेते",
+    "theme_en": "The Divine Name and Remembrance — As many mistakes as the son commits,",
     "first_line": "सुतु अपराध करत है जेते ॥"
   },
   {
@@ -346,8 +346,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 30,
     "title": "शब्द 30: हज हमारी गोमती तीर",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 30)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 30)",
+    "theme": "हरि-नाम और स्मरण — हज हमारी गोमती तीर",
+    "theme_en": "The Divine Name and Remembrance — My pilgrimage to Mecca is on the banks of the Gomati River;",
     "first_line": "हज हमारी गोमती तीर ॥"
   },
   {
@@ -358,8 +358,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 31,
     "title": "शब्द 31: पाती तोरै मालिनी पाती पाती जीउ",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 31)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 31)",
+    "theme": "हरि-नाम और स्मरण — पाती तोरै मालिनी पाती पाती जीउ",
+    "theme_en": "The Divine Name and Remembrance — You tear off the leaves, O gardener, but in each and every leaf, there…",
     "first_line": "पाती तोरै मालिनी पाती पाती जीउ ॥"
   },
   {
@@ -370,8 +370,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 32,
     "title": "शब्द 32: बारह बरस बालपन बीते बीस बरस कछु तपु न कीओ",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 32)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 32)",
+    "theme": "हरि-नाम और स्मरण — बारह बरस बालपन बीते बीस बरस कछु तपु न कीओ",
+    "theme_en": "The Divine Name and Remembrance — Twelve years pass in childhood, and for another twenty years, he does…",
     "first_line": "बारह बरस बालपन बीते बीस बरस कछु तपु न कीओ ॥"
   },
   {
@@ -381,10 +381,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 33,
-    "title": "शब्द 33: काहू दीन्हे पाट पट्मबर काहू पलघ निवारा",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 33)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 33)",
-    "first_line": "काहू दीन्हे पाट पट्मबर काहू पलघ निवारा ॥"
+    "title": "शब्द 33: काहू दीन्ने पाट पटंबर काहू पलघ निवारा",
+    "theme": "हरि-नाम और स्मरण — काहू दीन्ने पाट पटंबर काहू पलघ निवारा",
+    "theme_en": "The Divine Name and Remembrance — To some, the Lord has given silks and satins, and to some, beds…",
+    "first_line": "काहू दीन्ने पाट पटंबर काहू पलघ निवारा ॥"
   },
   {
     "uid": "kabir_shabad_34",
@@ -394,8 +394,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 34,
     "title": "शब्द 34: हम मसकीन खुदाई बंदे तुम राजसु मनि भावै",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 34)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 34)",
+    "theme": "मन और अंतःकरण की साधना — हम मसकीन खुदाई बंदे तुम राजसु मनि भावै",
+    "theme_en": "The Discipline of the Mind and Inner Being — I am Your humble servant, Lord; Your Praises are pleasing to my mind.",
     "first_line": "हम मसकीन खुदाई बंदे तुम राजसु मनि भावै ॥"
   },
   {
@@ -405,10 +405,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 35,
-    "title": "शब्द 35: गगन नगरि इक बूंद न बरखै नादु कहा जु समाना",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 35)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 35)",
-    "first_line": "गगन नगरि इक बूंद न बरखै नादु कहा जु समाना ॥"
+    "title": "शब्द 35: गगन नगरि इक बूँद न बरखै नादु कहा जु समाना",
+    "theme": "मन और अंतःकरण की साधना — गगन नगरि इक बूँद न बरखै नादु कहा जु समाना",
+    "theme_en": "The Discipline of the Mind and Inner Being — From the city of the Tenth Gate, the sky of the mind, not even a drop…",
+    "first_line": "गगन नगरि इक बूँद न बरखै नादु कहा जु समाना ॥"
   },
   {
     "uid": "kabir_shabad_36",
@@ -418,8 +418,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 36,
     "title": "शब्द 36: सरपनी ते ऊपरि नही बलीआ",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 36)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 36)",
+    "theme": "माया और मोह — सरपनी ते ऊपरि नही बलीआ",
+    "theme_en": "Maya and Worldly Attachment — No one is more powerful than the she-serpent Maya,",
     "first_line": "सरपनी ते ऊपरि नही बलीआ ॥"
   },
   {
@@ -429,10 +429,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 37,
-    "title": "शब्द 37: कहा सुआन कउ सिम्रिति सुनाए",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 37)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 37)",
-    "first_line": "कहा सुआन कउ सिम्रिति सुनाए ॥"
+    "title": "शब्द 37: कहा सुआन कउ सिमृति सुनाए",
+    "theme": "हरि-नाम और स्मरण — कहा सुआन कउ सिमृति सुनाए",
+    "theme_en": "The Divine Name and Remembrance — Why bother to read the Simritees to a dog?",
+    "first_line": "कहा सुआन कउ सिमृति सुनाए ॥"
   },
   {
     "uid": "kabir_shabad_38",
@@ -441,10 +441,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 38,
-    "title": "शब्द 38: लंका सा कोटु समुंद सी खाई",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 38)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 38)",
-    "first_line": "लंका सा कोटु समुंद सी खाई ॥"
+    "title": "शब्द 38: लंका सा कोटु समुँद सी खाई",
+    "theme": "हरि-नाम और स्मरण — लंका सा कोटु समुँद सी खाई",
+    "theme_en": "The Divine Name and Remembrance — A fortress like that of Sri Lanka, with the ocean as a moat around it",
+    "first_line": "लंका सा कोटु समुँद सी खाई ॥"
   },
   {
     "uid": "kabir_shabad_39",
@@ -454,8 +454,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 39,
     "title": "शब्द 39: हम घरि सूतु तनहि नित ताना कंठि जनेऊ तुमारे",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 39)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 39)",
+    "theme": "आडंबर और भेदभाव का खंडन — हम घरि सूतु तनहि नित ताना कंठि जनेऊ तुमारे",
+    "theme_en": "Refutation of Ritualism and Discrimination — In my house, I constantly weave the thread, while you wear the thread…",
     "first_line": "हम घरि सूतु तनहि नित ताना कंठि जनेऊ तुमारे ॥"
   },
   {
@@ -466,8 +466,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 40,
     "title": "शब्द 40: रोजा धरै मनावै अलहु सुआदति जीअ संघारै",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 40)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 40)",
+    "theme": "आडंबर और भेदभाव का खंडन — रोजा धरै मनावै अलहु सुआदति जीअ संघारै",
+    "theme_en": "Refutation of Ritualism and Discrimination — You keep your fasts to please Allah, while you murder other beings for…",
     "first_line": "रोजा धरै मनावै अलहु सुआदति जीअ संघारै ॥"
   },
   {
@@ -478,8 +478,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 41,
     "title": "शब्द 41: करवतु भला न करवट तेरी",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 41)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 41)",
+    "theme": "देह की नश्वरता — करवतु भला न करवट तेरी",
+    "theme_en": "The Perishability of the Body — I would rather be cut apart by a saw, than have You turn Your back on…",
     "first_line": "करवतु भला न करवट तेरी ॥"
   },
   {
@@ -489,10 +489,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 42,
-    "title": "शब्द 42: कोरी को काहू मरमु न जानां",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 42)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 42)",
-    "first_line": "कोरी को काहू मरमु न जानां ॥"
+    "title": "शब्द 42: कोरी को काहू मरमु न जानाँ",
+    "theme": "हरि-नाम और स्मरण — कोरी को काहू मरमु न जानाँ",
+    "theme_en": "The Divine Name and Remembrance — No one knows the secret of God, the Cosmic Weaver.",
+    "first_line": "कोरी को काहू मरमु न जानाँ ॥"
   },
   {
     "uid": "kabir_shabad_43",
@@ -501,10 +501,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 43,
-    "title": "शब्द 43: अंतरि मैलु जे तीरथ नावै तिसु बैकुंठ न जानां",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 43)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 43)",
-    "first_line": "अंतरि मैलु जे तीरथ नावै तिसु बैकुंठ न जानां ॥"
+    "title": "शब्द 43: अंतरि मैलु जे तीरथ नावै तिसु बैकुँठ न जानाँ",
+    "theme": "हरि-नाम और स्मरण — अंतरि मैलु जे तीरथ नावै तिसु बैकुँठ न जानाँ",
+    "theme_en": "The Divine Name and Remembrance — With filth within the heart, even if one bathes at sacred places of…",
+    "first_line": "अंतरि मैलु जे तीरथ नावै तिसु बैकुँठ न जानाँ ॥"
   },
   {
     "uid": "kabir_shabad_44",
@@ -513,10 +513,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 44,
-    "title": "शब्द 44: चारि पाव दुइ सिंग गुंग मुख तब कैसे गुन गईहै",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 44)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 44)",
-    "first_line": "चारि पाव दुइ सिंग गुंग मुख तब कैसे गुन गईहै ॥"
+    "title": "शब्द 44: चारि पाव दुइ सिंग गुँग मुख तब कैसे गुन गईहै",
+    "theme": "हरि-नाम और स्मरण — चारि पाव दुइ सिंग गुँग मुख तब कैसे गुन गईहै",
+    "theme_en": "The Divine Name and Remembrance — With four feet, two horns and a mute mouth, how could you sing the…",
+    "first_line": "चारि पाव दुइ सिंग गुँग मुख तब कैसे गुन गईहै ॥"
   },
   {
     "uid": "kabir_shabad_45",
@@ -526,8 +526,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 45,
     "title": "शब्द 45: मुसि मुसि रोवै कबीर की माई",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 45)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 45)",
+    "theme": "हरि-नाम और स्मरण — मुसि मुसि रोवै कबीर की माई",
+    "theme_en": "The Divine Name and Remembrance — Kabeer's mother sobs, cries and bewails",
     "first_line": "मुसि मुसि रोवै कबीर की माई ॥"
   },
   {
@@ -538,8 +538,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 46,
     "title": "शब्द 46: बुत पूजि पूजि हिंदू मूए तुरक मूए सिरु नाई",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 46)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 46)",
+    "theme": "मृत्यु और काल-बोध — बुत पूजि पूजि हिंदू मूए तुरक मूए सिरु नाई",
+    "theme_en": "Death and the Awareness of Time — Worshipping their idols, the Hindus die; the Muslims die bowing their…",
     "first_line": "बुत पूजि पूजि हिंदू मूए तुरक मूए सिरु नाई ॥"
   },
   {
@@ -550,8 +550,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 47,
     "title": "शब्द 47: जब जरीऐ तब होइ भसम तनु रहै किरम दल खाई",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 47)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 47)",
+    "theme": "मृत्यु और काल-बोध — जब जरीऐ तब होइ भसम तनु रहै किरम दल खाई",
+    "theme_en": "Death and the Awareness of Time — When the body is burnt, it turns to ashes; if it is not cremated, then…",
     "first_line": "जब जरीऐ तब होइ भसम तनु रहै किरम दल खाई ॥"
   },
   {
@@ -562,8 +562,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 48,
     "title": "शब्द 48: बेद पुरान सभै मत सुनि कै करी करम की आसा",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 48)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 48)",
+    "theme": "मृत्यु और काल-बोध — बेद पुरान सभै मत सुनि कै करी करम की आसा",
+    "theme_en": "Death and the Awareness of Time — Listening to all the teachings of the Vedas and the Puraanas, I wanted…",
     "first_line": "बेद पुरान सभै मत सुनि कै करी करम की आसा ॥"
   },
   {
@@ -574,8 +574,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 49,
     "title": "शब्द 49: दुइ दुइ लोचन पेखा",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 49)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 49)",
+    "theme": "हरि-नाम और स्मरण — दुइ दुइ लोचन पेखा",
+    "theme_en": "The Divine Name and Remembrance — With both of my eyes, I look around;",
     "first_line": "दुइ दुइ लोचन पेखा ॥"
   },
   {
@@ -586,8 +586,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 50,
     "title": "शब्द 50: जा के निगम दूध के ठाटा",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 50)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 50)",
+    "theme": "हरि-नाम और स्मरण — जा के निगम दूध के ठाटा",
+    "theme_en": "The Divine Name and Remembrance — Let the sacred scriptures be your milk and cream,",
     "first_line": "जा के निगम दूध के ठाटा ॥"
   },
   {
@@ -598,8 +598,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 51,
     "title": "शब्द 51: जिह बाझु न जीआ जाई",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 51)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 51)",
+    "theme": "आत्मज्ञान और विवेक — जिह बाझु न जीआ जाई",
+    "theme_en": "Self-Knowledge and Discernment — Without Him, we cannot even live;",
     "first_line": "जिह बाझु न जीआ जाई ॥"
   },
   {
@@ -610,8 +610,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 52,
     "title": "शब्द 52: किआ पड़ीऐ किआ गुनीऐ",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 52)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 52)",
+    "theme": "हरि-नाम और स्मरण — किआ पड़ीऐ किआ गुनीऐ",
+    "theme_en": "The Divine Name and Remembrance — What use is it to read, and what use is it to study?",
     "first_line": "किआ पड़ीऐ किआ गुनीऐ ॥"
   },
   {
@@ -621,10 +621,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 53,
-    "title": "शब्द 53: ह्रिदै कपटु मुख गिआनी",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 53)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 53)",
-    "first_line": "ह्रिदै कपटु मुख गिआनी ॥"
+    "title": "शब्द 53: हृदै कपटु मुख गिआनी",
+    "theme": "आत्मज्ञान और विवेक — हृदै कपटु मुख गिआनी",
+    "theme_en": "Self-Knowledge and Discernment — In his heart there is deception, and yet in his mouth are words of…",
+    "first_line": "हृदै कपटु मुख गिआनी ॥"
   },
   {
     "uid": "kabir_shabad_54",
@@ -634,8 +634,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 54,
     "title": "शब्द 54: बहु परपंच करि पर धनु लिआवै",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 54)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 54)",
+    "theme": "मन और अंतःकरण की साधना — बहु परपंच करि पर धनु लिआवै",
+    "theme_en": "The Discipline of the Mind and Inner Being — Practicing great hypocrisy, he acquires the wealth of others.",
     "first_line": "बहु परपंच करि पर धनु लिआवै ॥"
   },
   {
@@ -646,8 +646,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 55,
     "title": "शब्द 55: संतहु मन पवनै सुखु बनिआ",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 55)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 55)",
+    "theme": "मन और अंतःकरण की साधना — संतहु मन पवनै सुखु बनिआ",
+    "theme_en": "The Discipline of the Mind and Inner Being — O Saints, my windy mind has now become peaceful and still.",
     "first_line": "संतहु मन पवनै सुखु बनिआ ॥"
   },
   {
@@ -658,8 +658,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 56,
     "title": "शब्द 56: भूखे भगति न कीजै",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 56)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 56)",
+    "theme": "निष्कपट प्रेम और भक्ति — भूखे भगति न कीजै",
+    "theme_en": "Sincere Love and Devotion — I am so hungry, I cannot perform devotional worship service.",
     "first_line": "भूखे भगति न कीजै ॥"
   },
   {
@@ -669,10 +669,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 57,
-    "title": "शब्द 57: सनक सनंद महेस समानां",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 57)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 57)",
-    "first_line": "सनक सनंद महेस समानां ॥"
+    "title": "शब्द 57: सनक सनंद महेस समानाँ",
+    "theme": "हरि-नाम और स्मरण — सनक सनंद महेस समानाँ",
+    "theme_en": "The Divine Name and Remembrance — Beings like Sanak, Sanand, Shiva and Shaysh-naaga - none of them know…",
+    "first_line": "सनक सनंद महेस समानाँ ॥"
   },
   {
     "uid": "kabir_shabad_58",
@@ -681,10 +681,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 58,
-    "title": "शब्द 58: दिन ते पहर पहर ते घरीआं आव घटै तनु छीजै",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 58)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 58)",
-    "first_line": "दिन ते पहर पहर ते घरीआं आव घटै तनु छीजै ॥"
+    "title": "शब्द 58: दिन ते पहर पहर ते घरीआँ आव घटै तनु छीजै",
+    "theme": "मृत्यु और काल-बोध — दिन ते पहर पहर ते घरीआँ आव घटै तनु छीजै",
+    "theme_en": "Death and the Awareness of Time — Day by day, hour by hour, life runs its course, and the body withers…",
+    "first_line": "दिन ते पहर पहर ते घरीआँ आव घटै तनु छीजै ॥"
   },
   {
     "uid": "kabir_shabad_59",
@@ -694,8 +694,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 59,
     "title": "शब्द 59: जो जनु भाउ भगति कछु जानै ता कउ अचरजु काहो",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 59)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 59)",
+    "theme": "हरि-नाम और स्मरण — जो जनु भाउ भगति कछु जानै ता कउ अचरजु काहो",
+    "theme_en": "The Divine Name and Remembrance — That humble being, who knows even a little about loving devotional…",
     "first_line": "जो जनु भाउ भगति कछु जानै ता कउ अचरजु काहो ॥"
   },
   {
@@ -706,8 +706,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 60,
     "title": "शब्द 60: इंद्र लोक सिव लोकहि जैबो",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 60)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 60)",
+    "theme": "हरि-नाम और स्मरण — इंद्र लोक सिव लोकहि जैबो",
+    "theme_en": "The Divine Name and Remembrance — Mortals may go to the Realm of Indra, or the Realm of Shiva,",
     "first_line": "इंद्र लोक सिव लोकहि जैबो ॥"
   },
   {
@@ -718,8 +718,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 61,
     "title": "शब्द 61: राम सिमरि राम सिमरि राम सिमरि भाई",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 61)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 61)",
+    "theme": "हरि-नाम और स्मरण — राम सिमरि राम सिमरि राम सिमरि भाई",
+    "theme_en": "The Divine Name and Remembrance — Remember the Lord, remember the Lord, remember the Lord in meditation…",
     "first_line": "राम सिमरि राम सिमरि राम सिमरि भाई ॥"
   },
   {
@@ -730,8 +730,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 62,
     "title": "शब्द 62: बेद कतेब इफतरा भाई दिल का फिकरु न जाइ",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 62)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 62)",
+    "theme": "आत्मज्ञान और विवेक — बेद कतेब इफतरा भाई दिल का फिकरु न जाइ",
+    "theme_en": "Self-Knowledge and Discernment — The Vedas and the Scriptures are only make-believe, O Siblings of…",
     "first_line": "बेद कतेब इफतरा भाई दिल का फिकरु न जाइ ॥"
   },
   {
@@ -742,8 +742,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 63,
     "title": "शब्द 63: अमलु सिरानो लेखा देना",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 63)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 63)",
+    "theme": "मृत्यु और काल-बोध — अमलु सिरानो लेखा देना",
+    "theme_en": "Death and the Awareness of Time — Your time of service is at its end, and you will have to give your…",
     "first_line": "अमलु सिरानो लेखा देना ॥"
   },
   {
@@ -753,10 +753,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 64,
-    "title": "शब्द 64: थाके नैन स्रवन सुनि थाके थाकी सुंदरि काइआ",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 64)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 64)",
-    "first_line": "थाके नैन स्रवन सुनि थाके थाकी सुंदरि काइआ ॥"
+    "title": "शब्द 64: थाके नैन स्रवन सुनि थाके थाकी सुँदरि काइआ",
+    "theme": "हरि-नाम और स्मरण — थाके नैन स्रवन सुनि थाके थाकी सुँदरि काइआ",
+    "theme_en": "The Divine Name and Remembrance — My eyes are exhausted, and my ears are tired of hearing; my beautiful…",
+    "first_line": "थाके नैन स्रवन सुनि थाके थाकी सुँदरि काइआ ॥"
   },
   {
     "uid": "kabir_shabad_65",
@@ -766,8 +766,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 65,
     "title": "शब्द 65: ऐसो इहु संसारु पेखना रहनु न कोऊ पईहै रे",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 65)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 65)",
+    "theme": "मृत्यु और काल-बोध — ऐसो इहु संसारु पेखना रहनु न कोऊ पईहै रे",
+    "theme_en": "Death and the Awareness of Time — This world is a drama; no one can remain here.",
     "first_line": "ऐसो इहु संसारु पेखना रहनु न कोऊ पईहै रे ॥"
   },
   {
@@ -778,8 +778,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 66,
     "title": "शब्द 66: बिदिआ न परउ बादु नही जानउ",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 66)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 66)",
+    "theme": "हरि-नाम और स्मरण — बिदिआ न परउ बादु नही जानउ",
+    "theme_en": "The Divine Name and Remembrance — I do not read books of knowledge, and I do not understand the debates.",
     "first_line": "बिदिआ न परउ बादु नही जानउ ॥"
   },
   {
@@ -789,10 +789,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 67,
-    "title": "शब्द 67: ग्रिहु तजि बन खंड जाईऐ चुनि खाईऐ कंदा",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 67)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 67)",
-    "first_line": "ग्रिहु तजि बन खंड जाईऐ चुनि खाईऐ कंदा ॥"
+    "title": "शब्द 67: गृहु तजि बन खंड जाईऐ चुनि खाईऐ कंदा",
+    "theme": "कर्म और पाप-पुण्य — गृहु तजि बन खंड जाईऐ चुनि खाईऐ कंदा",
+    "theme_en": "Karma, Sin and Virtue — Abandoning his household, he may go to the forest, and live by eating…",
+    "first_line": "गृहु तजि बन खंड जाईऐ चुनि खाईऐ कंदा ॥"
   },
   {
     "uid": "kabir_shabad_68",
@@ -802,8 +802,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 68,
     "title": "शब्द 68: नित उठि कोरी गागरि आनै लीपत जीउ गइओ",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 68)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 68)",
+    "theme": "हरि-नाम और स्मरण — नित उठि कोरी गागरि आनै लीपत जीउ गइओ",
+    "theme_en": "The Divine Name and Remembrance — Every day, he rises early, and brings a fresh clay pot; he passes his…",
     "first_line": "नित उठि कोरी गागरि आनै लीपत जीउ गइओ ॥"
   },
   {
@@ -814,8 +814,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 69,
     "title": "शब्द 69: संतु मिलै किछु सुनीऐ कहीऐ",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 69)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 69)",
+    "theme": "संत-सत्संग और सच्चा साधक — संतु मिलै किछु सुनीऐ कहीऐ",
+    "theme_en": "The Company of Saints and the True Seeker — When you meet a Saint, talk to him and listen.",
     "first_line": "संतु मिलै किछु सुनीऐ कहीऐ ॥"
   },
   {
@@ -826,8 +826,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 70,
     "title": "शब्द 70: नरू मरै नरु कामि न आवै",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 70)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 70)",
+    "theme": "मृत्यु और काल-बोध — नरू मरै नरु कामि न आवै",
+    "theme_en": "Death and the Awareness of Time — When a man dies, he is of no use to anyone.",
     "first_line": "नरू मरै नरु कामि न आवै ॥"
   },
   {
@@ -837,10 +837,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 71,
-    "title": "शब्द 71: भुजा बांधि भिला करि डारिओ",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 71)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 71)",
-    "first_line": "भुजा बांधि भिला करि डारिओ ॥"
+    "title": "शब्द 71: भुजा बाँधि भिला करि डारिओ",
+    "theme": "मन और अंतःकरण की साधना — भुजा बाँधि भिला करि डारिओ",
+    "theme_en": "The Discipline of the Mind and Inner Being — They tied my arms, bundled me up, and threw me before an elephant.",
+    "first_line": "भुजा बाँधि भिला करि डारिओ ॥"
   },
   {
     "uid": "kabir_shabad_72",
@@ -850,8 +850,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 72,
     "title": "शब्द 72: ना इहु मानसु ना इहु देउ",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 72)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 72)",
+    "theme": "मन और अंतःकरण की साधना — ना इहु मानसु ना इहु देउ",
+    "theme_en": "The Discipline of the Mind and Inner Being — It is not human, and it is not a god.",
     "first_line": "ना इहु मानसु ना इहु देउ ॥"
   },
   {
@@ -862,8 +862,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 73,
     "title": "शब्द 73: तूटे तागे निखुटी पानि",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 73)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 73)",
+    "theme": "संत-सत्संग और सच्चा साधक — तूटे तागे निखुटी पानि",
+    "theme_en": "The Company of Saints and the True Seeker — The threads are broken, and the starch has run out.",
     "first_line": "तूटे तागे निखुटी पानि ॥"
   },
   {
@@ -874,8 +874,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 74,
     "title": "शब्द 74: धंनु गुपाल धंनु गुरदेव",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 74)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 74)",
+    "theme": "हरि-नाम और स्मरण — धंनु गुपाल धंनु गुरदेव",
+    "theme_en": "The Divine Name and Remembrance — Blessed is the Lord of the World.",
     "first_line": "धंनु गुपाल धंनु गुरदेव ॥"
   },
   {
@@ -886,8 +886,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 75,
     "title": "शब्द 75: जिह मुख बेदु गाइत्री निकसै सो किउ ब्रहमनु बिसरु करै",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 75)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 75)",
+    "theme": "हरि-नाम और स्मरण — जिह मुख बेदु गाइत्री निकसै सो किउ ब्रहमनु बि",
+    "theme_en": "The Divine Name and Remembrance — O Brahmin, how can you forget the One, from whose mouth the Vedas and…",
     "first_line": "जिह मुख बेदु गाइत्री निकसै सो किउ ब्रहमनु बिसरु करै ॥"
   },
   {
@@ -897,10 +897,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 76,
-    "title": "शब्द 76: मुंद्रा मोनि दइआ करि झोली पत्र का करहु बीचारु रे",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 76)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 76)",
-    "first_line": "मुंद्रा मोनि दइआ करि झोली पत्र का करहु बीचारु रे ॥"
+    "title": "शब्द 76: मुँद्रा मोनि दइआ करि झोली पत्र का करहु बीचारु रे",
+    "theme": "हरि-नाम और स्मरण — मुँद्रा मोनि दइआ करि झोली पत्र का करहु बीचार",
+    "theme_en": "The Divine Name and Remembrance — Make silence your ear-rings, and compassion your wallet; let meditation…",
+    "first_line": "मुँद्रा मोनि दइआ करि झोली पत्र का करहु बीचारु रे ॥"
   },
   {
     "uid": "kabir_shabad_77",
@@ -910,8 +910,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 77,
     "title": "शब्द 77: पडीआ कवन कुमति तुम लागे",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 77)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 77)",
+    "theme": "हरि-नाम और स्मरण — पडीआ कवन कुमति तुम लागे",
+    "theme_en": "The Divine Name and Remembrance — O Pandit, O religious scholar, in what foul thoughts are you engaged?",
     "first_line": "पडीआ कवन कुमति तुम लागे ॥"
   },
   {
@@ -922,8 +922,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 78,
     "title": "शब्द 78: बनहि बसे किउ पाईऐ जउ लउ मनहु न तजहि बिकार",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 78)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 78)",
+    "theme": "मन और अंतःकरण की साधना — बनहि बसे किउ पाईऐ जउ लउ मनहु न तजहि बिकार",
+    "theme_en": "The Discipline of the Mind and Inner Being — Living in the forest, how will you find Him?",
     "first_line": "बनहि बसे किउ पाईऐ जउ लउ मनहु न तजहि बिकार ॥"
   },
   {
@@ -933,10 +933,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 79,
-    "title": "शब्द 79: उदक समुंद सलल की साखिआ नदी तरंग समावहिगे",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 79)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 79)",
-    "first_line": "उदक समुंद सलल की साखिआ नदी तरंग समावहिगे ॥"
+    "title": "शब्द 79: उदक समुँद सलल की साखिआ नदी तरंग समावहिगे",
+    "theme": "हरि-नाम और स्मरण — उदक समुँद सलल की साखिआ नदी तरंग समावहिगे",
+    "theme_en": "The Divine Name and Remembrance — Like drops of water in the water of the ocean, and like waves in the…",
+    "first_line": "उदक समुँद सलल की साखिआ नदी तरंग समावहिगे ॥"
   },
   {
     "uid": "kabir_shabad_80",
@@ -946,8 +946,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 80,
     "title": "शब्द 80: जिनि गड़ कोट कीए कंचन के छोडि गइआ सो रावनु",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 80)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 80)",
+    "theme": "मृत्यु और काल-बोध — जिनि गड़ कोट कीए कंचन के छोडि गइआ सो रावनु",
+    "theme_en": "Death and the Awareness of Time — Raawan made castles and fortresses of gold, but he had to abandon them…",
     "first_line": "जिनि गड़ कोट कीए कंचन के छोडि गइआ सो रावनु ॥१॥"
   },
   {
@@ -958,8 +958,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 81,
     "title": "शब्द 81: देही गावा जीउ धर महतउ बसहि पंच किरसाना",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 81)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 81)",
+    "theme": "देह की नश्वरता — देही गावा जीउ धर महतउ बसहि पंच किरसाना",
+    "theme_en": "The Perishability of the Body — The body is a village, and the soul is the owner and farmer; the five…",
     "first_line": "देही गावा जीउ धर महतउ बसहि पंच किरसाना ॥"
   },
   {
@@ -970,8 +970,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 82,
     "title": "शब्द 82: राजन कउनु तुमारै आवै",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 82)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 82)",
+    "theme": "हरि-नाम और स्मरण — राजन कउनु तुमारै आवै",
+    "theme_en": "The Divine Name and Remembrance — O king, who will come to you?",
     "first_line": "राजन कउनु तुमारै आवै ॥"
   },
   {
@@ -982,8 +982,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 83,
     "title": "शब्द 83: दीनु बिसारिओ रे दिवाने दीनु बिसारिओ रे",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 83)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 83)",
+    "theme": "हरि-नाम और स्मरण — दीनु बिसारिओ रे दिवाने दीनु बिसारिओ रे",
+    "theme_en": "The Divine Name and Remembrance — You have forgotten your religion, O madman; you have forgotten your…",
     "first_line": "दीनु बिसारिओ रे दिवाने दीनु बिसारिओ रे ॥"
   },
   {
@@ -994,8 +994,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 84,
     "title": "शब्द 84: उसतति निंदा दोऊ बिबरजित तजहु मानु अभिमाना",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 84)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 84)",
+    "theme": "अहंकार, काम-क्रोध और लोभ पर विजय — उसतति निंदा दोऊ बिबरजित तजहु मानु अभिमाना",
+    "theme_en": "Victory over Ego, Desire, Anger and Greed — Those who ignore both praise and slander, who reject egotistical pride…",
     "first_line": "उसतति निंदा दोऊ बिबरजित तजहु मानु अभिमाना ॥"
   },
   {
@@ -1005,10 +1005,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 85,
-    "title": "शब्द 85: काम क्रोध त्रिसना के लीने गति नही एकै जानी",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 85)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 85)",
-    "first_line": "काम क्रोध त्रिसना के लीने गति नही एकै जानी ॥"
+    "title": "शब्द 85: काम क्रोध तृसना के लीने गति नही एकै जानी",
+    "theme": "हरि-नाम और स्मरण — काम क्रोध तृसना के लीने गति नही एकै जानी",
+    "theme_en": "The Divine Name and Remembrance — You are engrossed with unsatisfied sexual desire and unresolved anger…",
+    "first_line": "काम क्रोध तृसना के लीने गति नही एकै जानी ॥"
   },
   {
     "uid": "kabir_shabad_86",
@@ -1018,8 +1018,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 86,
     "title": "शब्द 86: टेढी पाग टेढे चले लागे बीरे खान",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 86)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 86)",
+    "theme": "निष्कपट प्रेम और भक्ति — टेढी पाग टेढे चले लागे बीरे खान",
+    "theme_en": "Sincere Love and Devotion — Your turban is crooked, and you walk crooked; and now you have started…",
     "first_line": "टेढी पाग टेढे चले लागे बीरे खान ॥"
   },
   {
@@ -1030,8 +1030,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 87,
     "title": "शब्द 87: चारि दिन अपनी नउबति चले बजाइ",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 87)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 87)",
+    "theme": "मन और अंतःकरण की साधना — चारि दिन अपनी नउबति चले बजाइ",
+    "theme_en": "The Discipline of the Mind and Inner Being — The mortal beats the drum for a few days, and then he must depart.",
     "first_line": "चारि दिन अपनी नउबति चले बजाइ ॥"
   },
   {
@@ -1041,10 +1041,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 88,
-    "title": "शब्द 88: नांगे आवनु नांगे जाना",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 88)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 88)",
-    "first_line": "नांगे आवनु नांगे जाना ॥"
+    "title": "शब्द 88: नाँगे आवनु नाँगे जाना",
+    "theme": "बाह्य तप और देह-दंड — नाँगे आवनु नाँगे जाना",
+    "theme_en": "External Austerity and Bodily Mortification — Naked we come, and naked we go.",
+    "first_line": "नाँगे आवनु नाँगे जाना ॥"
   },
   {
     "uid": "kabir_shabad_89",
@@ -1054,8 +1054,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 89,
     "title": "शब्द 89: मैला ब्रहमा मैला इंदु",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 89)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 89)",
+    "theme": "सृष्टि और स्रष्टा का रहस्य — मैला ब्रहमा मैला इंदु",
+    "theme_en": "The Mystery of Creation and the Creator — Brahma is polluted, and Indra is polluted.",
     "first_line": "मैला ब्रहमा मैला इंदु ॥"
   },
   {
@@ -1066,8 +1066,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 90,
     "title": "शब्द 90: मनु करि मका किबला करि देही",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 90)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 90)",
+    "theme": "मन और अंतःकरण की साधना — मनु करि मका किबला करि देही",
+    "theme_en": "The Discipline of the Mind and Inner Being — Let your mind be Mecca, and your body the temple of worship.",
     "first_line": "मनु करि मका किबला करि देही ॥"
   },
   {
@@ -1078,8 +1078,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 91,
     "title": "शब्द 91: गंगा कै संगि सलिता बिगरी",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 91)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 91)",
+    "theme": "हरि-नाम और स्मरण — गंगा कै संगि सलिता बिगरी",
+    "theme_en": "The Divine Name and Remembrance — When the stream flows into the Ganges, then it becomes the Ganges.",
     "first_line": "गंगा कै संगि सलिता बिगरी ॥"
   },
   {
@@ -1089,10 +1089,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 92,
-    "title": "शब्द 92: माथे तिलकु हथि माला बानां",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 92)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 92)",
-    "first_line": "माथे तिलकु हथि माला बानां ॥"
+    "title": "शब्द 92: माथे तिलकु हथि माला बानाँ",
+    "theme": "हरि-नाम और स्मरण — माथे तिलकु हथि माला बानाँ",
+    "theme_en": "The Divine Name and Remembrance — Some apply ceremonial marks to their foreheads, hold malas in their…",
+    "first_line": "माथे तिलकु हथि माला बानाँ ॥"
   },
   {
     "uid": "kabir_shabad_93",
@@ -1102,8 +1102,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 93,
     "title": "शब्द 93: उलटि जाति कुल दोऊ बिसारी",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 93)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 93)",
+    "theme": "आडंबर और भेदभाव का खंडन — उलटि जाति कुल दोऊ बिसारी",
+    "theme_en": "Refutation of Ritualism and Discrimination — Turning away from the world, I have forgotten both my social class and…",
     "first_line": "उलटि जाति कुल दोऊ बिसारी ॥"
   },
   {
@@ -1114,8 +1114,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 94,
     "title": "शब्द 94: निरधन आदरु कोई न देइ",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 94)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 94)",
+    "theme": "हरि-नाम और स्मरण — निरधन आदरु कोई न देइ",
+    "theme_en": "The Divine Name and Remembrance — No one respects the poor man.",
     "first_line": "निरधन आदरु कोई न देइ ॥"
   },
   {
@@ -1125,10 +1125,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 95,
-    "title": "शब्द 95: सो मुलां जो मन सिउ लरै",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 95)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 95)",
-    "first_line": "सो मुलां जो मन सिउ लरै ॥"
+    "title": "शब्द 95: सो मुलाँ जो मन सिउ लरै",
+    "theme": "मृत्यु और काल-बोध — सो मुलाँ जो मन सिउ लरै",
+    "theme_en": "Death and the Awareness of Time — He alone is a Mullah, who struggles with his mind,",
+    "first_line": "सो मुलाँ जो मन सिउ लरै ॥"
   },
   {
     "uid": "kabir_shabad_96",
@@ -1138,8 +1138,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 96,
     "title": "शब्द 96: जब लगु मेरी मेरी करै",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 96)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 96)",
+    "theme": "अहंकार, काम-क्रोध और लोभ पर विजय — जब लगु मेरी मेरी करै",
+    "theme_en": "Victory over Ego, Desire, Anger and Greed — As long as he cries out, Mine!",
     "first_line": "जब लगु मेरी मेरी करै ॥"
   },
   {
@@ -1149,10 +1149,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 97,
-    "title": "शब्द 97: सभु कोई चलन कहत है ऊहां",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 97)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 97)",
-    "first_line": "सभु कोई चलन कहत है ऊहां ॥"
+    "title": "शब्द 97: सभु कोई चलन कहत है ऊहाँ",
+    "theme": "मन और अंतःकरण की साधना — सभु कोई चलन कहत है ऊहाँ",
+    "theme_en": "The Discipline of the Mind and Inner Being — Everyone speaks of going there,",
+    "first_line": "सभु कोई चलन कहत है ऊहाँ ॥"
   },
   {
     "uid": "kabir_shabad_98",
@@ -1161,10 +1161,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 98,
-    "title": "शब्द 98: गंग गुसाइनि गहिर ग्मभीर",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 98)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 98)",
-    "first_line": "गंग गुसाइनि गहिर ग्मभीर ॥"
+    "title": "शब्द 98: गंग गुसाइनि गहिर गंभीर",
+    "theme": "मन और अंतःकरण की साधना — गंग गुसाइनि गहिर गंभीर",
+    "theme_en": "The Discipline of the Mind and Inner Being — The mother Ganges is deep and profound.",
+    "first_line": "गंग गुसाइनि गहिर गंभीर ॥"
   },
   {
     "uid": "kabir_shabad_99",
@@ -1174,8 +1174,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 99,
     "title": "शब्द 99: मउली धरती मउलिआ अकासु",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 99)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 99)",
+    "theme": "मृत्यु और काल-बोध — मउली धरती मउलिआ अकासु",
+    "theme_en": "Death and the Awareness of Time — The earth is in bloom, and the sky is in bloom.",
     "first_line": "मउली धरती मउलिआ अकासु ॥"
   },
   {
@@ -1185,10 +1185,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 100,
-    "title": "शब्द 100: पंडित जन माते पड़्हि पुरान",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 100)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 100)",
-    "first_line": "पंडित जन माते पड़्हि पुरान ॥"
+    "title": "शब्द 100: पंडित जन माते पड़ि्ि पुरान",
+    "theme": "बाह्य तप और देह-दंड — पंडित जन माते पड़ि्ि पुरान",
+    "theme_en": "External Austerity and Bodily Mortification — The Pandits, the Hindu religious scholars, are intoxicated, reading the…",
+    "first_line": "पंडित जन माते पड़ि्ि पुरान ॥"
   },
   {
     "uid": "kabir_shabad_101",
@@ -1198,8 +1198,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 101,
     "title": "शब्द 101: प्रहलाद पठाए पड़न साल",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 101)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 101)",
+    "theme": "हरि-नाम और स्मरण — प्रहलाद पठाए पड़न साल",
+    "theme_en": "The Divine Name and Remembrance — Prahlaad was sent to school.",
     "first_line": "प्रहलाद पठाए पड़न साल ॥"
   },
   {
@@ -1210,8 +1210,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 102,
     "title": "शब्द 102: माता जूठी पिता भी जूठा जूठे ही फल लागे",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 102)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 102)",
+    "theme": "मृत्यु और काल-बोध — माता जूठी पिता भी जूठा जूठे ही फल लागे",
+    "theme_en": "Death and the Awareness of Time — The mother is impure, and the father is impure.",
     "first_line": "माता जूठी पिता भी जूठा जूठे ही फल लागे ॥"
   },
   {
@@ -1222,8 +1222,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 103,
     "title": "शब्द 103: कहा नर गरबसि थोरी बात",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 103)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 103)",
+    "theme": "हरि-नाम और स्मरण — कहा नर गरबसि थोरी बात",
+    "theme_en": "The Divine Name and Remembrance — O mortal, why are you so proud of small things?",
     "first_line": "कहा नर गरबसि थोरी बात ॥"
   },
   {
@@ -1234,8 +1234,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 104,
     "title": "शब्द 104: राजास्रम मिति नही जानी तेरी",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 104)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 104)",
+    "theme": "संत-सत्संग और सच्चा साधक — राजास्रम मिति नही जानी तेरी",
+    "theme_en": "The Company of Saints and the True Seeker — I do not know the limits of Your Royal Ashram.",
     "first_line": "राजास्रम मिति नही जानी तेरी ॥"
   },
   {
@@ -1246,8 +1246,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 105,
     "title": "शब्द 105: हरि बिनु कउनु सहाई मन का",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 105)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 105)",
+    "theme": "मन और अंतःकरण की साधना — हरि बिनु कउनु सहाई मन का",
+    "theme_en": "The Discipline of the Mind and Inner Being — Other than the Lord, who is the Help and Support of the mind?",
     "first_line": "हरि बिनु कउनु सहाई मन का ॥"
   },
   {
@@ -1258,8 +1258,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 106,
     "title": "शब्द 106: अलहु एकु मसीति बसतु है अवरु मुलखु किसु केरा",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 106)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 106)",
+    "theme": "हरि-नाम और स्मरण — अलहु एकु मसीति बसतु है अवरु मुलखु किसु केरा",
+    "theme_en": "The Divine Name and Remembrance — If the Lord Allah lives only in the mosque, then to whom does the rest…",
     "first_line": "अलहु एकु मसीति बसतु है अवरु मुलखु किसु केरा ॥"
   },
   {
@@ -1293,10 +1293,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 109,
-    "title": "शब्द 109: सुंन संधिआ तेरी देव देवाकर अधपति आदि समाई",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 109)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 109)",
-    "first_line": "सुंन संधिआ तेरी देव देवाकर अधपति आदि समाई ॥"
+    "title": "शब्द 109: सुँन संधिआ तेरी देव देवाकर अधपति आदि समाई",
+    "theme": "हरि-नाम और स्मरण — सुँन संधिआ तेरी देव देवाकर अधपति आदि समाई",
+    "theme_en": "The Divine Name and Remembrance — Hear my prayer, Lord; You are the Divine Light of the Divine, the…",
+    "first_line": "सुँन संधिआ तेरी देव देवाकर अधपति आदि समाई ॥"
   },
   {
     "uid": "kabir_shabad_110",
@@ -1305,7 +1305,7 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 110,
-    "title": "शब्द 110: कोऊ हरि समानि नही राजा ॥",
+    "title": "शब्द 110: कोऊ हरि समानि नही राजा",
     "theme": "हरि के समान कोई राजा नहीं: निर्धन को भूपति बनाने वाला",
     "theme_en": "No Sovereign Equals Hari: Elevating the Destitute to Kingship",
     "first_line": "कोऊ हरि समानि नही राजा ॥"
@@ -1318,8 +1318,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 111,
     "title": "शब्द 111: राखि लेहु हम ते बिगरी",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 111)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 111)",
+    "theme": "मृत्यु और काल-बोध — राखि लेहु हम ते बिगरी",
+    "theme_en": "Death and the Awareness of Time — Save me!",
     "first_line": "राखि लेहु हम ते बिगरी ॥"
   },
   {
@@ -1341,10 +1341,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 113,
-    "title": "शब्द 113: डंडा मुंद्रा खिंथा आधारी",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 113)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 113)",
-    "first_line": "डंडा मुंद्रा खिंथा आधारी ॥"
+    "title": "शब्द 113: डंडा मुँद्रा खिंथा आधारी",
+    "theme": "बाह्य तप और देह-दंड — डंडा मुँद्रा खिंथा आधारी",
+    "theme_en": "External Austerity and Bodily Mortification — He has a walking stick, ear-rings, a patched coat and a begging bowl.",
+    "first_line": "डंडा मुँद्रा खिंथा आधारी ॥"
   },
   {
     "uid": "kabir_shabad_114",
@@ -1353,10 +1353,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 114,
-    "title": "शब्द 114: इन्हि माइआ जगदीस गुसाई तुम्हरे चरन बिसारे",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 114)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 114)",
-    "first_line": "इन्हि माइआ जगदीस गुसाई तुम्हरे चरन बिसारे ॥"
+    "title": "शब्द 114: इनि्ि माइआ जगदीस गुसाई तुम्मरे चरन बिसारे",
+    "theme": "माया और मोह — इनि्ि माइआ जगदीस गुसाई तुम्मरे चरन बिसारे",
+    "theme_en": "Maya and Worldly Attachment — This Maya has made me forget Your feet, O Lord of the World, Master of…",
+    "first_line": "इनि्ि माइआ जगदीस गुसाई तुम्मरे चरन बिसारे ॥"
   },
   {
     "uid": "kabir_shabad_115",
@@ -1366,8 +1366,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 115,
     "title": "शब्द 115: सरीर सरोवर भीतरे आछै कमल अनूप",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 115)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 115)",
+    "theme": "मन और अंतःकरण की साधना — सरीर सरोवर भीतरे आछै कमल अनूप",
+    "theme_en": "The Discipline of the Mind and Inner Being — Within the pool of the body, there is an incomparably beautiful lotus…",
     "first_line": "सरीर सरोवर भीतरे आछै कमल अनूप ॥"
   },
   {
@@ -1378,8 +1378,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 116,
     "title": "शब्द 116: जनम मरन का भ्रमु गइआ गोबिद लिव लागी",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 116)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 116)",
+    "theme": "जन्म-मरण और भवसागर — जनम मरन का भ्रमु गइआ गोबिद लिव लागी",
+    "theme_en": "Birth, Death and the Ocean of Existence — The illusion of birth and death is gone; I lovingly focus on the Lord…",
     "first_line": "जनम मरन का भ्रमु गइआ गोबिद लिव लागी ॥"
   },
   {
@@ -1390,8 +1390,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 117,
     "title": "शब्द 117: चरन कमल जा कै रिदै बसहि सो जनु किउ डोलै देव",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 117)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 117)",
+    "theme": "मन और अंतःकरण की साधना — चरन कमल जा कै रिदै बसहि सो जनु किउ डोलै देव",
+    "theme_en": "The Discipline of the Mind and Inner Being — When Your Lotus Feet dwell within one's heart, why should that person…",
     "first_line": "चरन कमल जा कै रिदै बसहि सो जनु किउ डोलै देव ॥"
   },
   {
@@ -1402,8 +1402,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 118,
     "title": "शब्द 118: आकासि गगनु पातालि गगनु है चहु दिसि गगनु रहाइले",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 118)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 118)",
+    "theme": "हरि-नाम और स्मरण — आकासि गगनु पातालि गगनु है चहु दिसि गगनु रहाइ",
+    "theme_en": "The Divine Name and Remembrance — The Celestial Lord is in the Akaashic ethers of the skies, the…",
     "first_line": "आकासि गगनु पातालि गगनु है चहु दिसि गगनु रहाइले ॥"
   },
   {
@@ -1414,8 +1414,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 119,
     "title": "शब्द 119: खसमु मरै तउ नारि न रोवै",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 119)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 119)",
+    "theme": "माया और मोह — खसमु मरै तउ नारि न रोवै",
+    "theme_en": "Maya and Worldly Attachment — When her husband dies, the woman does not cry.",
     "first_line": "खसमु मरै तउ नारि न रोवै ॥"
   },
   {
@@ -1425,10 +1425,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 120,
-    "title": "शब्द 120: ग्रिहि सोभा जा कै रे नाहि",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 120)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 120)",
-    "first_line": "ग्रिहि सोभा जा कै रे नाहि ॥"
+    "title": "शब्द 120: गृहि सोभा जा कै रे नाहि",
+    "theme": "मन और अंतःकरण की साधना — गृहि सोभा जा कै रे नाहि",
+    "theme_en": "The Discipline of the Mind and Inner Being — When someone's household has no glory,",
+    "first_line": "गृहि सोभा जा कै रे नाहि ॥"
   },
   {
     "uid": "kabir_shabad_121",
@@ -1438,8 +1438,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 121,
     "title": "शब्द 121: जैसे मंदर महि बलहर ना ठाहरै",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 121)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 121)",
+    "theme": "हरि-नाम और स्मरण — जैसे मंदर महि बलहर ना ठाहरै",
+    "theme_en": "The Divine Name and Remembrance — As the house will not stand when the supporting beams are removed from…",
     "first_line": "जैसे मंदर महि बलहर ना ठाहरै ॥"
   },
   {
@@ -1450,8 +1450,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 122,
     "title": "शब्द 122: कूटनु सोइ जु मन कउ कूटै",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 122)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 122)",
+    "theme": "मन और अंतःकरण की साधना — कूटनु सोइ जु मन कउ कूटै",
+    "theme_en": "The Discipline of the Mind and Inner Being — He alone is a pimp, who pounds down his mind.",
     "first_line": "कूटनु सोइ जु मन कउ कूटै ॥"
   },
   {
@@ -1474,8 +1474,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 124,
     "title": "शब्द 124: गुड़ु करि गिआनु धिआनु करि महूआ भउ भाठी मन धारा",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 124)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 124)",
+    "theme": "मन और अंतःकरण की साधना — गुड़ु करि गिआनु धिआनु करि महूआ भउ भाठी मन धार",
+    "theme_en": "The Discipline of the Mind and Inner Being — Make spiritual wisdom the molasses, meditation the flowers, and the…",
     "first_line": "गुड़ु करि गिआनु धिआनु करि महूआ भउ भाठी मन धारा ॥"
   },
   {
@@ -1485,10 +1485,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 125,
-    "title": "शब्द 125: तूं मेरो मेरु परबतु सुआमी ओट गही मै तेरी",
+    "title": "शब्द 125: तूँ मेरो मेरु परबतु सुआमी ओट गही मै तेरी",
     "theme": "तूं मेरो मेरु परबतु: सुमेरु पर्वत की अटूट ओट",
     "theme_en": "Thou Art My Mount Meru: Sheltered Beneath Thy Unshakable Height",
-    "first_line": "तूं मेरो मेरु परबतु सुआमी ओट गही मै तेरी ॥"
+    "first_line": "तूँ मेरो मेरु परबतु सुआमी ओट गही मै तेरी ॥"
   },
   {
     "uid": "kabir_shabad_126",
@@ -1498,8 +1498,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 126,
     "title": "शब्द 126: संता मानउ दूता डानउ इह कुटवारी मेरी",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 126)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 126)",
+    "theme": "हरि-नाम और स्मरण — संता मानउ दूता डानउ इह कुटवारी मेरी",
+    "theme_en": "The Divine Name and Remembrance — I honor and obey the Saints, and punish the wicked; this is my duty as…",
     "first_line": "संता मानउ दूता डानउ इह कुटवारी मेरी ॥"
   },
   {
@@ -1510,8 +1510,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 127,
     "title": "शब्द 127: तरवरु एकु अनंत डार साखा पुहप पत्र रस भरीआ",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 127)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 127)",
+    "theme": "हरि-नाम और स्मरण — तरवरु एकु अनंत डार साखा पुहप पत्र रस भरीआ",
+    "theme_en": "The Divine Name and Remembrance — There is a single tree, with countless branches and twigs; its flowers…",
     "first_line": "तरवरु एकु अनंत डार साखा पुहप पत्र रस भरीआ ॥"
   },
   {
@@ -1522,8 +1522,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 128,
     "title": "शब्द 128: कवन काज सिरजे जग भीतरि जनमि कवन फलु पाइआ",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 128)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 128)",
+    "theme": "मन और अंतःकरण की साधना — कवन काज सिरजे जग भीतरि जनमि कवन फलु पाइआ",
+    "theme_en": "The Discipline of the Mind and Inner Being — For what purpose were you created and brought into the world?",
     "first_line": "कवन काज सिरजे जग भीतरि जनमि कवन फलु पाइआ ॥"
   },
   {
@@ -1534,8 +1534,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 129,
     "title": "शब्द 129: जिह सिमरनि होइ मुकति दुआरु",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 129)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 129)",
+    "theme": "हरि-नाम और स्मरण — जिह सिमरनि होइ मुकति दुआरु",
+    "theme_en": "The Divine Name and Remembrance — Remembering Him in meditation, the door of liberation is found.",
     "first_line": "जिह सिमरनि होइ मुकति दुआरु ॥"
   },
   {
@@ -1546,8 +1546,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 130,
     "title": "शब्द 130: बंधचि बंधनु पाइआ",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 130)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 130)",
+    "theme": "मन और अंतःकरण की साधना — बंधचि बंधनु पाइआ",
+    "theme_en": "The Discipline of the Mind and Inner Being — Maya, the Trapper, has sprung her trap.",
     "first_line": "बंधचि बंधनु पाइआ ॥"
   },
   {
@@ -1558,8 +1558,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 131,
     "title": "शब्द 131: चंदु सूरजु दुइ जोति सरूपु",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 131)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 131)",
+    "theme": "सृष्टि और स्रष्टा का रहस्य — चंदु सूरजु दुइ जोति सरूपु",
+    "theme_en": "The Mystery of Creation and the Creator — The moon and the sun are both the embodiment of light.",
     "first_line": "चंदु सूरजु दुइ जोति सरूपु ॥"
   },
   {
@@ -1570,8 +1570,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 132,
     "title": "शब्द 132: दुनीआ हुसीआर बेदार जागत मुसीअत हउ रे भाई",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 132)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 132)",
+    "theme": "मृत्यु और काल-बोध — दुनीआ हुसीआर बेदार जागत मुसीअत हउ रे भाई",
+    "theme_en": "Death and the Awareness of Time — People of the world, remain awake and aware.",
     "first_line": "दुनीआ हुसीआर बेदार जागत मुसीअत हउ रे भाई ॥"
   },
   {
@@ -1582,8 +1582,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 133,
     "title": "शब्द 133: रिधि सिधि जा कउ फुरी तब काहू सिउ किआ काज",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 133)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 133)",
+    "theme": "हरि-नाम और स्मरण — रिधि सिधि जा कउ फुरी तब काहू सिउ किआ काज",
+    "theme_en": "The Divine Name and Remembrance — You have riches and miraculous spiritual powers; so what business do…",
     "first_line": "रिधि सिधि जा कउ फुरी तब काहू सिउ किआ काज ॥"
   },
   {
@@ -1593,10 +1593,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 134,
-    "title": "शब्द 134: जउ तुम्ह मो कउ दूरि करत हउ तउ तुम मुकति बतावहु",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 134)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 134)",
-    "first_line": "जउ तुम्ह मो कउ दूरि करत हउ तउ तुम मुकति बतावहु ॥"
+    "title": "शब्द 134: जउ तुम्म मो कउ दूरि करत हउ तउ तुम मुकति बतावहु",
+    "theme": "हरि-नाम और स्मरण — जउ तुम्म मो कउ दूरि करत हउ तउ तुम मुकति बताव",
+    "theme_en": "The Divine Name and Remembrance — If You keep me far away from You, then tell me, what is liberation?",
+    "first_line": "जउ तुम्म मो कउ दूरि करत हउ तउ तुम मुकति बतावहु ॥"
   },
   {
     "uid": "kabir_shabad_135",
@@ -1606,8 +1606,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 135,
     "title": "शब्द 135: अनभउ किनै न देखिआ बैरागीअड़े",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 135)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 135)",
+    "theme": "हरि-नाम और स्मरण — अनभउ किनै न देखिआ बैरागीअड़े",
+    "theme_en": "The Divine Name and Remembrance — No one has seen the Fearless Lord, O renunciate.",
     "first_line": "अनभउ किनै न देखिआ बैरागीअड़े ॥"
   },
   {
@@ -1618,8 +1618,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 136,
     "title": "शब्द 136: रामु सिमरु पछुताहिगा मन",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 136)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 136)",
+    "theme": "मृत्यु और काल-बोध — रामु सिमरु पछुताहिगा मन",
+    "theme_en": "Death and the Awareness of Time — Meditate in remembrance on the Lord, or else you will regret it in the…",
     "first_line": "रामु सिमरु पछुताहिगा मन ॥"
   },
   {
@@ -1629,10 +1629,10 @@ window.KABIR_MANIFEST = [
     "genre": "shabad",
     "genre_label": "शब्द",
     "id": 137,
-    "title": "शब्द 137: किनही बनजिआ कांसी तांबा किनही लउग सुपारी",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 137)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 137)",
-    "first_line": "किनही बनजिआ कांसी तांबा किनही लउग सुपारी ॥"
+    "title": "शब्द 137: किनही बनजिआ काँसी ताँबा किनही लउग सुपारी",
+    "theme": "हरि-नाम और स्मरण — किनही बनजिआ काँसी ताँबा किनही लउग सुपारी",
+    "theme_en": "The Divine Name and Remembrance — Some deal in bronze and copper, some in cloves and betel nuts.",
+    "first_line": "किनही बनजिआ काँसी ताँबा किनही लउग सुपारी ॥"
   },
   {
     "uid": "kabir_shabad_138",
@@ -1642,8 +1642,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 138,
     "title": "शब्द 138: री कलवारि गवारि मूढ मति उलटो पवनु फिरावउ",
-    "theme": "सहज समाधि, अनाहत नाद और आत्म-साक्षात्कार (शब्द 138)",
-    "theme_en": "Sahaja Absorption, Unstruck Celestial Melody, and Illumination (Shabad 138)",
+    "theme": "हरि-नाम और स्मरण — री कलवारि गवारि मूढ मति उलटो पवनु फिरावउ",
+    "theme_en": "The Divine Name and Remembrance — You barbaric brute, with your primitive intellect - reverse your breath…",
     "first_line": "री कलवारि गवारि मूढ मति उलटो पवनु फिरावउ ॥"
   },
   {
@@ -1654,8 +1654,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 139,
     "title": "शब्द 139: इहु धनु मेरे हरि को नाउ",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 139)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 139)",
+    "theme": "हरि-नाम और स्मरण — इहु धनु मेरे हरि को नाउ",
+    "theme_en": "The Divine Name and Remembrance — The Name of the Lord - this alone is my wealth.",
     "first_line": "इहु धनु मेरे हरि को नाउ ॥"
   },
   {
@@ -1666,8 +1666,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 140,
     "title": "शब्द 140: गुर सेवा ते भगति कमाई",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 140)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 140)",
+    "theme": "देह की नश्वरता — गुर सेवा ते भगति कमाई",
+    "theme_en": "The Perishability of the Body — Serving the Guru, devotional worship is practiced.",
     "first_line": "गुर सेवा ते भगति कमाई ॥"
   },
   {
@@ -1678,8 +1678,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 141,
     "title": "शब्द 141: सिव की पुरी बसै बुधि सारु",
-    "theme": "प्रभु-स्मरण, अनन्य भक्ति और आत्म-समर्पण (शब्द 141)",
-    "theme_en": "Divine Contemplation, Singleminded Devotion, and Surrender (Shabad 141)",
+    "theme": "आत्मज्ञान और विवेक — सिव की पुरी बसै बुधि सारु",
+    "theme_en": "Self-Knowledge and Discernment — In the City of God, sublime understanding prevails.",
     "first_line": "सिव की पुरी बसै बुधि सारु ॥"
   },
   {
@@ -1690,8 +1690,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 142,
     "title": "शब्द 142: जल महि मीन माइआ के बेधे",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 142)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 142)",
+    "theme": "माया और मोह — जल महि मीन माइआ के बेधे",
+    "theme_en": "Maya and Worldly Attachment — The fish in the water is attached to Maya.",
     "first_line": "जल महि मीन माइआ के बेधे ॥"
   },
   {
@@ -1702,8 +1702,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 143,
     "title": "शब्द 143: सतरि सैइ सलार है जा के",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 143)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 143)",
+    "theme": "जन्म-मरण और भवसागर — सतरि सैइ सलार है जा के",
+    "theme_en": "Birth, Death and the Ocean of Existence — He has 7,000 commanders,",
     "first_line": "सतरि सैइ सलार है जा के ॥"
   },
   {
@@ -1726,8 +1726,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 145,
     "title": "शब्द 145: अगम द्रुगम गड़ि रचिओ बास",
-    "theme": "मृत्यु की अवश्यंभाविता और काल-भय से मुक्ति (शब्द 145)",
-    "theme_en": "Inevitability of Mortality and Overcoming Fear of Death (Shabad 145)",
+    "theme": "हरि-नाम और स्मरण — अगम द्रुगम गड़ि रचिओ बास",
+    "theme_en": "The Divine Name and Remembrance — God constructed a fortress, inaccessible and unreachable, in which He…",
     "first_line": "अगम द्रुगम गड़ि रचिओ बास ॥"
   },
   {
@@ -1738,8 +1738,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 146,
     "title": "शब्द 146: कोटि सूर जा कै परगास",
-    "theme": "बाह्य आडंबर का खंडन और आंतरिक सत्य की खोज (शब्द 146)",
-    "theme_en": "Critique of Outer Ritualism and the Quest for Inner Truth (Shabad 146)",
+    "theme": "हरि-नाम और स्मरण — कोटि सूर जा कै परगास",
+    "theme_en": "The Divine Name and Remembrance — Millions of suns shine for Him,",
     "first_line": "कोटि सूर जा कै परगास ॥"
   },
   {
@@ -1750,8 +1750,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 147,
     "title": "शब्द 147: जोइ खसमु है जाइआ",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 147)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 147)",
+    "theme": "मन और अंतःकरण की साधना — जोइ खसमु है जाइआ",
+    "theme_en": "The Discipline of the Mind and Inner Being — The wife gives birth to her husband.",
     "first_line": "जोइ खसमु है जाइआ ॥"
   },
   {
@@ -1762,8 +1762,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 148,
     "title": "शब्द 148: इसु तन मन मधे मदन चोर",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 148)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 148)",
+    "theme": "अहंकार, काम-क्रोध और लोभ पर विजय — इसु तन मन मधे मदन चोर",
+    "theme_en": "Victory over Ego, Desire, Anger and Greed — Within the body and mind are thieves like sexual desire,",
     "first_line": "इसु तन मन मधे मदन चोर ॥"
   },
   {
@@ -1774,8 +1774,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 149,
     "title": "शब्द 149: नाइकु एकु बनजारे पाच",
-    "theme": "माया का भ्रम और सांसारिक आसक्ति से मुक्ति (शब्द 149)",
-    "theme_en": "Transcending the Snares of Maya and Worldly Delusion (Shabad 149)",
+    "theme": "संत-सत्संग और सच्चा साधक — नाइकु एकु बनजारे पाच",
+    "theme_en": "The Company of Saints and the True Seeker — There is one merchant and five traders.",
     "first_line": "नाइकु एकु बनजारे पाच ॥"
   },
   {
@@ -1786,8 +1786,8 @@ window.KABIR_MANIFEST = [
     "genre_label": "शब्द",
     "id": 150,
     "title": "शब्द 150: सुरह की जैसी तेरी चाल",
-    "theme": "सद्गुरु की महिमा और शब्द-दीक्षा का प्रभाव (शब्द 150)",
-    "theme_en": "Grace of the True Master and the Transformative Word (Shabad 150)",
+    "theme": "आत्म-विचार और नाम-साधना — सुरह की जैसी तेरी चाल",
+    "theme_en": "Self-Inquiry and the Practice of the Name — You walk like a cow.",
     "first_line": "सुरह की जैसी तेरी चाल ॥"
   },
   {
