@@ -21,7 +21,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 WORDS_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "words_to_translate.json")
-MASTER_PATH = os.path.join(BASE_DIR, "data", "master_complete_bilingual_lexicon.json")
+MASTER_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "master_complete_bilingual_lexicon.json")
 OUTPUT_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "complete_ravidas_lexicon.json")
 
 words_needed = json.load(open(WORDS_PATH, encoding='utf-8'))
@@ -114,8 +114,8 @@ CORE_DICT = {
     "तिन": ("tin", "उन्होंने/उनका", "they/them"),
     "तिन्ह": ("tinh", "उन्होंने", "they"),
     "तिन्हहि": ("tinhhi", "उन्हें", "unto them"),
-    "यहु": ("yahu", "यह", "this"),
-    "यह": ("yah", "यह", "this"),
+    "यहु": ("yahu", "यह देह/यह जगत", "this/this body"),
+    "यह": ("yah", "यह देह/यह जगत", "this/this world"),
     "इहि": ("ihi", "इस", "this"),
     "इन": ("in", "इन", "these"),
     "कवन": ("kavan", "कौन/कैसा", "who/what"),
@@ -124,8 +124,8 @@ CORE_DICT = {
     "कोऊ": ("ko-oo", "कोई भी", "anyone"),
     "काहू": ("kaahoo", "किसी को/किसी से", "anyone/anyone's"),
     "काहु": ("kaahu", "किसी को", "anyone"),
-    "किस": ("kis", "किस", "whom"),
-    "किन": ("kin", "किन", "whom"),
+    "किस": ("kis", "किसको/किसने", "whom/who"),
+    "किन": ("kin", "किनको/किन्होंने", "to whom/by whom"),
     "किआ": ("kiaa", "क्या", "what"),
     "कहा": ("kahaa", "क्या/कहाँ", "what/where"),
     "काहा": ("kaahaa", "क्या", "what"),
@@ -166,7 +166,7 @@ CORE_DICT = {
     "माहे": ("maahe", "में", "in/within"),
     "भीतर": ("bheetar", "भीतर/अंतःकरण में", "inside/within"),
     "भीतरि": ("bheetari", "भीतर/हृदय में", "within the heart"),
-    "ऊपर": ("oopar", "ऊपर", "above/upon"),
+    "ऊपर": ("oopar", "ऊपर/ऊपरी भाग", "above/upon"),
     "ऊपरि": ("oopari", "ऊपर/पर", "upon"),
     "अरु": ("aru", "और", "and"),
     "अरू": ("aroo", "और", "and"),
@@ -188,7 +188,7 @@ CORE_DICT = {
     "जित": ("jit", "जिधर", "wherever"),
     "तित": ("tit", "उधर", "thither"),
     "कित": ("kit", "किधर", "whither"),
-    "कहाँ": ("kahaan", "कहाँ", "where"),
+    "कहाँ": ("kahaan", "किस स्थान पर", "where"),
     "जहाँ": ("jahaan", "जहाँ", "wherever"),
     "तहाँ": ("tahaan", "वहाँ", "there"),
     "इहाँ": ("ihaan", "यहाँ", "here"),
@@ -340,7 +340,7 @@ CORE_DICT = {
     "गज": ("gaj", "गजराज (हाथी)", "the elephant king (Gajendra)"),
     "गीध": ("geedh", "जटायु गीध", "Jatayu the vulture"),
     "सुदामा": ("sudaamaa", "सुदामा जी", "Sudama"),
-    "द्रौपदी": ("draupadee", "द्रौपदी", "Draupadi"),
+    "द्रौपदी": ("draupadee", "भक्त द्रौपदी", "devotee Draupadi"),
     "प्रह्लाद": ("prahlaad", "भक्त प्रह्लाद", "devotee Prahlada"),
     "सनक": ("sanak", "सनक ऋषि", "Sanaka the sage"),
     "सनंदन": ("sanandan", "सनंदन ऋषि", "Sanandana the sage"),

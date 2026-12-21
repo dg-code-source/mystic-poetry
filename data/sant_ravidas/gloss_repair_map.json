@@ -1,0 +1,7398 @@
+{
+  "अँग": {
+    "hi": "अंग-प्रत्यंग में",
+    "en": "in every limb of the body"
+  },
+  "अंकूर": {
+    "hi": "अंकुर/नव-प्रस्फुटन",
+    "en": "sprout, new shoot"
+  },
+  "अंतरजांमी": {
+    "hi": "अंतर्यामी/हृदय में व्याप्त",
+    "en": "indwelling Knower of the heart"
+  },
+  "अंदेसा": {
+    "hi": "अंदेशा/चिंता",
+    "en": "worry, anxious thought"
+  },
+  "अंधियार": {
+    "hi": "अंधकार/अज्ञान",
+    "en": "darkness, spiritual ignorance"
+  },
+  "अंनंता": {
+    "hi": "अनंत परमात्मा",
+    "en": "infinite Lord"
+  },
+  "अंबरीक": {
+    "hi": "अंबरीष राजा (भक्त)",
+    "en": "King Ambarisha, devotee"
+  },
+  "अंमुला": {
+    "hi": "अमूल्य/अमोल",
+    "en": "priceless, invaluable"
+  },
+  "अंम्रित": {
+    "hi": "अमृत",
+    "en": "nectar of immortality"
+  },
+  "अकरंम": {
+    "hi": "अकर्म/कर्म-रहित",
+    "en": "non-action, beyond ritual action"
+  },
+  "अखि": {
+    "hi": "आँख/नेत्र",
+    "en": "eye"
+  },
+  "अखित": {
+    "hi": "आँखों को/आँखों के द्वारा",
+    "en": "to the eyes"
+  },
+  "अछित": {
+    "hi": "अक्षय/अविनाशी",
+    "en": "imperishable, unbroken"
+  },
+  "अजहूँ": {
+    "hi": "अब भी/तब भी",
+    "en": "even now, still"
+  },
+  "अटकि": {
+    "hi": "अटककर/बँधकर",
+    "en": "stuck, fastened"
+  },
+  "अठिसठि": {
+    "hi": "अड़सठ तीर्थ",
+    "en": "sixty-eight pilgrimage sites"
+  },
+  "अण": {
+    "hi": "अणु/सूक्ष्मतम",
+    "en": "atom, minutest particle"
+  },
+  "अणसरूं": {
+    "hi": "अणु-सदृश/अत्यंत सूक्ष्म",
+    "en": "atom-like, exceedingly subtle"
+  },
+  "अतिसै": {
+    "hi": "अत्यंत/बहुत अधिक",
+    "en": "exceedingly, greatly"
+  },
+  "अत्रिय": {
+    "hi": "अत्रि ऋषि",
+    "en": "sage Atri"
+  },
+  "अधारा": {
+    "hi": "आधार/आश्रय",
+    "en": "foundation, support"
+  },
+  "अध्रम": {
+    "hi": "अधर्म/अन्याय",
+    "en": "unrighteousness, sin"
+  },
+  "अनकेहा": {
+    "hi": "अनकहा/अवर्णनीय",
+    "en": "unsaid, ineffable"
+  },
+  "अनतहि": {
+    "hi": "अनंत/असीम",
+    "en": "infinite, boundless"
+  },
+  "अनभई": {
+    "hi": "निर्भय/अभय",
+    "en": "fearless, beyond fear"
+  },
+  "अनाहद": {
+    "hi": "अनाहत/अनाहद शब्द",
+    "en": "unstruck mystic sound"
+  },
+  "अनिन": {
+    "hi": "अन्य/दूसरा",
+    "en": "other, another"
+  },
+  "अनिवरत": {
+    "hi": "निरंतर/अविरत",
+    "en": "ceaseless, continuous"
+  },
+  "अनींल": {
+    "hi": "नीला/नीलवर्ण",
+    "en": "blue, sapphire-hued"
+  },
+  "अनुभवत": {
+    "hi": "अनुभवी/अनुभव किया हुआ",
+    "en": "experienced, realized"
+  },
+  "अनुभौ": {
+    "hi": "अनुभव/आत्मबोध",
+    "en": "direct realization, inner experience"
+  },
+  "अनूपम": {
+    "hi": "अनुपम/अद्वितीय",
+    "en": "incomparable, peerless"
+  },
+  "अपणीं": {
+    "hi": "अपनी/स्वयं की",
+    "en": "one's own"
+  },
+  "अपनी": {
+    "hi": "अपनी/स्वयं की",
+    "en": "one's own"
+  },
+  "अपनीं": {
+    "hi": "अपनी/स्वयं की",
+    "en": "one's own"
+  },
+  "अपनैं": {
+    "hi": "अपने/स्वयं के",
+    "en": "one's own"
+  },
+  "अपनों": {
+    "hi": "अपनों/स्वजनों",
+    "en": "one's own people, loved ones"
+  },
+  "अपमारग": {
+    "hi": "अपमार्ग/कुमार्ग",
+    "en": "wrong path, downward course"
+  },
+  "अपांवन": {
+    "hi": "अपावन/अपवित्र",
+    "en": "impure, unholy"
+  },
+  "अपूरबला": {
+    "hi": "अपूर्व/अद्भुत शक्ति",
+    "en": "unprecedented, wondrous power"
+  },
+  "अप्रमेवं": {
+    "hi": "अप्रमेय/अपरिमेय",
+    "en": "immeasurable, beyond proof"
+  },
+  "अबिछन": {
+    "hi": "अवांछित/अनिच्छित",
+    "en": "undesired, unwanted"
+  },
+  "अबिबेके": {
+    "hi": "अविवेक/अज्ञान के कारण",
+    "en": "through lack of discernment"
+  },
+  "अबोलैं": {
+    "hi": "मौन रहने पर/बिना बोले",
+    "en": "in silence, unspoken"
+  },
+  "अभावनो": {
+    "hi": "अजब विचार/भावना",
+    "en": "strange thought, notion"
+  },
+  "अभावनौं": {
+    "hi": "विचार/भावनाएँ",
+    "en": "thoughts, feelings"
+  },
+  "अभिअंतर": {
+    "hi": "भीतर/अंतर में",
+    "en": "within, inner refuge"
+  },
+  "अभिमांन": {
+    "hi": "अभिमान/गर्व",
+    "en": "pride, ego"
+  },
+  "अमावस": {
+    "hi": "अमावस्या",
+    "en": "new moon"
+  },
+  "अमिनत": {
+    "hi": "अमानत/धरोहर",
+    "en": "sacred trust, deposit"
+  },
+  "अयांणां": {
+    "hi": "अज्ञानी/अयाने",
+    "en": "ignorant ones"
+  },
+  "अयांनां": {
+    "hi": "अज्ञानी लोग",
+    "en": "foolish, ignorant ones"
+  },
+  "अरंड": {
+    "hi": "अरंडी का पौधा",
+    "en": "castor plant"
+  },
+  "अरथ": {
+    "hi": "अर्थ/मतलब",
+    "en": "meaning, purpose"
+  },
+  "अरधैं": {
+    "hi": "आधे भाग में/अर्ध में",
+    "en": "in the lower half, halfway"
+  },
+  "अरोहन": {
+    "hi": "आरोहण/चढ़ाव",
+    "en": "ascent, mounting"
+  },
+  "अलंबन": {
+    "hi": "आलंबन/सहारा",
+    "en": "support, prop"
+  },
+  "अलप": {
+    "hi": "अल्प/थोड़ा",
+    "en": "little, meager"
+  },
+  "अलेप": {
+    "hi": "निर्लेप/लेप-रहित",
+    "en": "unattached, unstained"
+  },
+  "अल्यंकृत": {
+    "hi": "अलंकृत/सज्जित",
+    "en": "adorned, embellished"
+  },
+  "अल्यंक्रत": {
+    "hi": "अलंकृत/सज्जित",
+    "en": "adorned, embellished"
+  },
+  "अवधू": {
+    "hi": "अवधूत/विरक्त संन्यासी",
+    "en": "liberated renunciant, Avadhuta"
+  },
+  "अवलि": {
+    "hi": "अवली/पंक्ति",
+    "en": "series, line, row"
+  },
+  "अष्टाब्रक": {
+    "hi": "अष्टावक्र मुनि",
+    "en": "sage Ashtavakra"
+  },
+  "असंख्यादिक": {
+    "hi": "असंख्य आदि/अगणित",
+    "en": "innumerable, countless"
+  },
+  "असझसि": {
+    "hi": "अज्ञान/असमझ",
+    "en": "foolishness, lack of understanding"
+  },
+  "असटदसा": {
+    "hi": "अट्ठारह सिद्धियाँ",
+    "en": "eighteen yogic attainments"
+  },
+  "असमझसि": {
+    "hi": "असमझ/अज्ञान से",
+    "en": "in ignorance, foolishly"
+  },
+  "असमांना": {
+    "hi": "आकाश/असमान",
+    "en": "sky, heaven"
+  },
+  "असाधिअ": {
+    "hi": "असाध्य/दुर्चिकित्स्य",
+    "en": "incurable, impossible to cure"
+  },
+  "असिव": {
+    "hi": "अशिव/अनिष्ट",
+    "en": "inauspicious, unholy"
+  },
+  "अस्थलि": {
+    "hi": "अस्थिर स्थल में",
+    "en": "in unstable places, transient grounds"
+  },
+  "अहंकारा": {
+    "hi": "अहंकार/घमंड",
+    "en": "ego, pride"
+  },
+  "अहंकारू": {
+    "hi": "अहंकारी/घमंडी",
+    "en": "egotistical, proud"
+  },
+  "अहलां": {
+    "hi": "व्यर्थ/यूँ ही",
+    "en": "in vain, uselessly"
+  },
+  "आंऊँ": {
+    "hi": "आऊँ/आऊँगा",
+    "en": "may I come, I come"
+  },
+  "आंक": {
+    "hi": "अंक/संख्या",
+    "en": "number, mark"
+  },
+  "आंगण": {
+    "hi": "आँगन/प्रांगण",
+    "en": "courtyard"
+  },
+  "आंनैं": {
+    "hi": "अन्य/दूसरों को",
+    "en": "others, unto another"
+  },
+  "आंवन": {
+    "hi": "आना-जाना/आवागमन",
+    "en": "coming and going"
+  },
+  "आऊँ": {
+    "hi": "आऊँ/आऊँगा",
+    "en": "I shall come"
+  },
+  "आखूँ": {
+    "hi": "आँखों/नेत्रों",
+    "en": "eyes"
+  },
+  "आख्यर": {
+    "hi": "अक्षर/शब्द",
+    "en": "imperishable syllable, word"
+  },
+  "आगै": {
+    "hi": "आगे/सम्मुख",
+    "en": "ahead, before"
+  },
+  "आगैं": {
+    "hi": "आगे/सम्मुख",
+    "en": "ahead, before"
+  },
+  "आग्या": {
+    "hi": "आज्ञा/आदेश",
+    "en": "command, divine ordinance"
+  },
+  "आतम": {
+    "hi": "आत्मा/स्वयं",
+    "en": "the Self, soul"
+  },
+  "आतमां": {
+    "hi": "आत्मा में/भीतर आत्मा",
+    "en": "within the Self, in the soul"
+  },
+  "आदंम": {
+    "hi": "आदम/प्रथम मनुष्य",
+    "en": "Adam, primal man"
+  },
+  "आदू": {
+    "hi": "आड़ू (फल)",
+    "en": "peach"
+  },
+  "आपनपौ": {
+    "hi": "अपनापन/स्वयं का",
+    "en": "one's own kinship"
+  },
+  "आये": {
+    "hi": "आए/आ पहुँचे",
+    "en": "came, arrived"
+  },
+  "आयौ": {
+    "hi": "आया/आओ",
+    "en": "come, arrived"
+  },
+  "आरत्य": {
+    "hi": "आरती/उपासना",
+    "en": "lamp worship, adoration"
+  },
+  "आरनूँ": {
+    "hi": "आरूढ़/निकट आया हुआ",
+    "en": "mounted, drawn near"
+  },
+  "आराध्यौ": {
+    "hi": "आराध्य/पूज्य",
+    "en": "adored, worshipful Lord"
+  },
+  "आलोकनां": {
+    "hi": "दर्शन/आलोकन",
+    "en": "vision, beholding the light"
+  },
+  "आवागवनु": {
+    "hi": "आवागमन/जन्म-मरण का चक्र",
+    "en": "cycle of coming and going, rebirth"
+  },
+  "आवो": {
+    "hi": "आओ/आओ!",
+    "en": "come!"
+  },
+  "इकटग": {
+    "hi": "एकत्र/इकट्ठे",
+    "en": "together, gathered"
+  },
+  "इकवीस": {
+    "hi": "इक्कीस",
+    "en": "twenty-one"
+  },
+  "इतराइ": {
+    "hi": "इतराना/घमंड करना",
+    "en": "to strut, pride oneself"
+  },
+  "इनमैं": {
+    "hi": "इनमें/इन्हीं में",
+    "en": "in these, among these"
+  },
+  "इन्द्री": {
+    "hi": "इंद्रियाँ",
+    "en": "senses"
+  },
+  "इन्द्रीयादिक": {
+    "hi": "इंद्रियाँ आदि",
+    "en": "senses and their objects"
+  },
+  "इलल": {
+    "hi": "अल्लाह/ईश्वर",
+    "en": "Allah, the Divine"
+  },
+  "इहिं": {
+    "hi": "इस/इसी प्रकार",
+    "en": "this, in this very manner"
+  },
+  "ईसरू": {
+    "hi": "ईश्वर/प्रभु",
+    "en": "Supreme Lord"
+  },
+  "उंन": {
+    "hi": "उन/उन्होंने",
+    "en": "they, those"
+  },
+  "उचरैं": {
+    "hi": "उच्चारण करें",
+    "en": "may utter, pronounce"
+  },
+  "उचारे": {
+    "hi": "उच्चारण किया/कहा",
+    "en": "uttered, pronounced"
+  },
+  "उड़ि": {
+    "hi": "उड़कर/उड़ गए",
+    "en": "flown away, vanished"
+  },
+  "उड़े": {
+    "hi": "उड़ जाएँ/उड़ते हैं",
+    "en": "fly away, soar"
+  },
+  "उदासा": {
+    "hi": "उदास/विरक्त",
+    "en": "sad, detached"
+  },
+  "उदै": {
+    "hi": "उदय होता है/प्रकट होता है",
+    "en": "rises, dawns"
+  },
+  "उधंरन": {
+    "hi": "उद्धार/ऋण-मुक्ति",
+    "en": "redemption, deliverance"
+  },
+  "उधरन": {
+    "hi": "उद्धार/रक्षा",
+    "en": "deliverance, saving"
+  },
+  "उधरे": {
+    "hi": "उद्धार पाया/बच गए",
+    "en": "were redeemed, saved"
+  },
+  "उधव": {
+    "hi": "उद्धव (कृष्ण के भक्त)",
+    "en": "Uddhava, devotee of Krishna"
+  },
+  "उपकारू": {
+    "hi": "उपकार करने वाला/परोपकारी",
+    "en": "benefactor"
+  },
+  "उपगार": {
+    "hi": "उपकार/एहसान",
+    "en": "favor, obligation"
+  },
+  "उपजि": {
+    "hi": "उपजकर/उत्पन्न होकर",
+    "en": "having arisen, produced"
+  },
+  "उपजी": {
+    "hi": "उपजी/उत्पन्न हुई",
+    "en": "arose, was born"
+  },
+  "उपज्या": {
+    "hi": "उपजा/उत्पन्न हुआ",
+    "en": "arose, originated"
+  },
+  "उपज्यौ": {
+    "hi": "उपजा/उत्पन्न हुआ",
+    "en": "born, produced"
+  },
+  "उपनषद": {
+    "hi": "उपनिषद",
+    "en": "Upanishad"
+  },
+  "उपाई": {
+    "hi": "उपाय/युक्ति",
+    "en": "device, remedy"
+  },
+  "उबरै": {
+    "hi": "उबरता है/बचता है",
+    "en": "is delivered, escapes"
+  },
+  "उभै": {
+    "hi": "उभय/दोनों",
+    "en": "both, either"
+  },
+  "उमांपति": {
+    "hi": "उमापति/भगवान शिव",
+    "en": "Lord Shiva, spouse of Uma"
+  },
+  "उमेदगार": {
+    "hi": "उम्मीदवार/आशा करने वाला",
+    "en": "hope-bearer, expectant seeker"
+  },
+  "उरझाई": {
+    "hi": "उलझी/बँधी",
+    "en": "entangled, caught"
+  },
+  "उरध": {
+    "hi": "ऊर्ध्व/ऊपर",
+    "en": "upward, above"
+  },
+  "उलटि": {
+    "hi": "उलटकर/विपरीत",
+    "en": "perversely, inverted"
+  },
+  "उहॉ": {
+    "hi": "वहाँ",
+    "en": "there"
+  },
+  "ऊँच": {
+    "hi": "ऊँचा/उच्च",
+    "en": "high, lofty"
+  },
+  "ऊपरैं": {
+    "hi": "ऊपर/ऊपर से",
+    "en": "above, from above"
+  },
+  "ऊपिली": {
+    "hi": "ऊपरी/आवरण",
+    "en": "upper coverings, superficial veils"
+  },
+  "ऊभौ": {
+    "hi": "ऊबाऊ/उबाऊ",
+    "en": "tedious, tiresome"
+  },
+  "ऊरमीं": {
+    "hi": "तरंगें/लहरें",
+    "en": "waves, surging desires"
+  },
+  "एको": {
+    "hi": "एक/अद्वितीय",
+    "en": "the One, unique"
+  },
+  "एही": {
+    "hi": "यही/इसी",
+    "en": "this very"
+  },
+  "एैसै": {
+    "hi": "ऐसे/इस प्रकार",
+    "en": "like this, thus"
+  },
+  "ऐसैं": {
+    "hi": "ऐसे/इस प्रकार",
+    "en": "such, in this manner"
+  },
+  "ओछी": {
+    "hi": "नीच/तुच्छ",
+    "en": "lowly, petty"
+  },
+  "औगुन": {
+    "hi": "अवगुण/दोष",
+    "en": "faults, shortcomings"
+  },
+  "औरे": {
+    "hi": "अन्य/और",
+    "en": "other, more"
+  },
+  "औसरि": {
+    "hi": "अवसर पर/मौके पर",
+    "en": "at the occasion, opportunity"
+  },
+  "कंकन": {
+    "hi": "कंकण/कड़े",
+    "en": "bracelet, bangle"
+  },
+  "कंकरू": {
+    "hi": "कंकड़/पत्थर",
+    "en": "pebble, stone"
+  },
+  "कंपण": {
+    "hi": "कंपन/काँपना",
+    "en": "trembling, tremor"
+  },
+  "कंपी": {
+    "hi": "काँपी/कंपित हुई",
+    "en": "trembled, shook"
+  },
+  "कटिलता": {
+    "hi": "कठोरता/कुटिलता",
+    "en": "harshness, crookedness"
+  },
+  "कटे": {
+    "hi": "कटे/काटे गए",
+    "en": "cut off, severed"
+  },
+  "कठन": {
+    "hi": "कठिन/दुर्गम",
+    "en": "difficult, hard"
+  },
+  "कतहूँ": {
+    "hi": "कहीं/किसी स्थान पर",
+    "en": "anywhere, at any place"
+  },
+  "कथैं": {
+    "hi": "कहते हैं/वर्णन करते हैं",
+    "en": "say, narrate"
+  },
+  "कपिल": {
+    "hi": "कपिल मुनि",
+    "en": "sage Kapila"
+  },
+  "कबहूँक": {
+    "hi": "कब?/कभी?",
+    "en": "when? ever?"
+  },
+  "कबहूं": {
+    "hi": "कभी/कदापि",
+    "en": "ever, at any time"
+  },
+  "कबीरू": {
+    "hi": "कबीर जी",
+    "en": "Sant Kabir"
+  },
+  "कमलाकंत": {
+    "hi": "कमलाकांत/कमलापति",
+    "en": "lotus consort, the Radiant Lord"
+  },
+  "कमांण": {
+    "hi": "कमाई/कर्म-कमाई",
+    "en": "earnings, deeds"
+  },
+  "कमि": {
+    "hi": "कमी/न्यूनता",
+    "en": "deficiency, lack"
+  },
+  "कयैं": {
+    "hi": "कितने/कौन-कौन",
+    "en": "how many, which"
+  },
+  "करंम": {
+    "hi": "कर्म/कर्मकांड",
+    "en": "ritual action, deeds"
+  },
+  "करणधार": {
+    "hi": "सहायक/नाविक (मार्गदर्शक)",
+    "en": "helmsman, guide"
+  },
+  "करतल": {
+    "hi": "करतल/हथेली",
+    "en": "palm of the hand"
+  },
+  "करसि": {
+    "hi": "करेगा/करता है",
+    "en": "does, shall do"
+  },
+  "करिये": {
+    "hi": "करिए/करना चाहिए",
+    "en": "one should do"
+  },
+  "करियै": {
+    "hi": "करिए/कीजिए",
+    "en": "do, should do"
+  },
+  "करिहूं": {
+    "hi": "करूँगा/करूँ (मैं)",
+    "en": "I shall do"
+  },
+  "करुणांमै": {
+    "hi": "करुणामय प्रभु",
+    "en": "O compassionate Lord"
+  },
+  "करूँ": {
+    "hi": "करूँ/मैं करता हूँ",
+    "en": "I do"
+  },
+  "करैं": {
+    "hi": "करें/करते हैं",
+    "en": "they do, may do"
+  },
+  "कलपित": {
+    "hi": "कल्पित/मानसिक कल्पना",
+    "en": "imagined, mentally fabricated"
+  },
+  "कलाली": {
+    "hi": "कलाली/शराब बेचनेवाली",
+    "en": "distiller woman, wine-seller"
+  },
+  "कवल": {
+    "hi": "कमल/कमल-चरण",
+    "en": "lotus feet"
+  },
+  "कवलापती": {
+    "hi": "कमलापति/विष्णु/प्रभु",
+    "en": "Lord of the lotus, Supreme Lord"
+  },
+  "कस": {
+    "hi": "कसौटी/परख",
+    "en": "touchstone, test"
+  },
+  "कसूंभं": {
+    "hi": "कुसुंभ/केसरिया-पीला रंग",
+    "en": "safflower's yellow-orange dye"
+  },
+  "कसौटी": {
+    "hi": "कसौटी/परख",
+    "en": "touchstone, test"
+  },
+  "कहाँऊँ": {
+    "hi": "कहाँ कहूँ/किसे कहूँ",
+    "en": "where shall I say, whom can I call"
+  },
+  "कहाँलों": {
+    "hi": "कहाँ तक/कब तक",
+    "en": "how long, until when"
+  },
+  "कहाई": {
+    "hi": "कहलाई/कहा जाता है",
+    "en": "is called, is said"
+  },
+  "कहाऊँ": {
+    "hi": "कहलाऊँ (कहा जाऊँ)",
+    "en": "may I be called"
+  },
+  "कहिए": {
+    "hi": "कहना चाहिए/कहते हैं",
+    "en": "one says, it is said"
+  },
+  "कहैं": {
+    "hi": "कहते हैं",
+    "en": "they say"
+  },
+  "कांणि": {
+    "hi": "कान/कर्ण",
+    "en": "ear"
+  },
+  "कांन्हां": {
+    "hi": "कहाँ",
+    "en": "where"
+  },
+  "कांमना": {
+    "hi": "कामना/इच्छा",
+    "en": "desire, wish"
+  },
+  "कांमिनीं": {
+    "hi": "कामिनी/स्त्री",
+    "en": "woman, desirable woman"
+  },
+  "कांमी": {
+    "hi": "कामी/विषयासक्त",
+    "en": "lustful, desire-ridden"
+  },
+  "कांमीं": {
+    "hi": "कामी/विषयासक्त",
+    "en": "lustful ones"
+  },
+  "काकौ": {
+    "hi": "किसे/किसका",
+    "en": "of whom, whom"
+  },
+  "काछै": {
+    "hi": "पीछे/साथ",
+    "en": "behind, following"
+  },
+  "काटी": {
+    "hi": "काटी/काट डाला",
+    "en": "cut, severed"
+  },
+  "काटै": {
+    "hi": "काटता है/काटे",
+    "en": "cuts off"
+  },
+  "काटैं": {
+    "hi": "काटें/काटते हैं",
+    "en": "cut off"
+  },
+  "काट्यौ": {
+    "hi": "काटा गया/काट डाला",
+    "en": "was cut up"
+  },
+  "कामधैन": {
+    "hi": "कामधेनु (इच्छापूर्ण गाय)",
+    "en": "wish-fulfilling cow"
+  },
+  "कारंन": {
+    "hi": "कारण/हेतु",
+    "en": "cause, reason"
+  },
+  "कारिज": {
+    "hi": "कार्य/काज",
+    "en": "task, purpose"
+  },
+  "कासूँ": {
+    "hi": "किससे/किसको",
+    "en": "to whom, of whom"
+  },
+  "किधौं": {
+    "hi": "क्या/कहाँ",
+    "en": "what, where, or else"
+  },
+  "किम": {
+    "hi": "किम्/क्या",
+    "en": "what, why"
+  },
+  "किरत": {
+    "hi": "कीर्तन/गुणगान",
+    "en": "devotional singing, praise"
+  },
+  "कीन्ह": {
+    "hi": "किया/किए",
+    "en": "did, made"
+  },
+  "कीन्हा": {
+    "hi": "किया/कीना",
+    "en": "did, made"
+  },
+  "कीन्हे": {
+    "hi": "किए/स्वीकार किए",
+    "en": "accepted, done"
+  },
+  "कीन्हैं": {
+    "hi": "किए/किया",
+    "en": "performed, done"
+  },
+  "कीन्हौं": {
+    "hi": "किया/कर डाला",
+    "en": "did, made"
+  },
+  "कीयां": {
+    "hi": "कीं/किए गए",
+    "en": "done, performed"
+  },
+  "कीये": {
+    "hi": "किए/कर डाले",
+    "en": "performed, done"
+  },
+  "कीयैं": {
+    "hi": "किए/किया गया",
+    "en": "done, made"
+  },
+  "कुंजर": {
+    "hi": "हाथी",
+    "en": "elephant"
+  },
+  "कुंडै": {
+    "hi": "कुंड में/जलाशय में",
+    "en": "in the pool"
+  },
+  "कुचिल": {
+    "hi": "कुचला हुआ/दुर्बल",
+    "en": "crushed, frail"
+  },
+  "कुजांण": {
+    "hi": "कुज्ञान/अज्ञान",
+    "en": "perverse knowledge, ignorance"
+  },
+  "कुटंब": {
+    "hi": "कुटुंब/परिवार",
+    "en": "family, relatives"
+  },
+  "कुभांति": {
+    "hi": "कुभाँति/बुरे प्रकार से",
+    "en": "in a bad manner, perversely"
+  },
+  "कुभाती": {
+    "hi": "कुभाँति/दुर्गति",
+    "en": "wicked disposition, bad state"
+  },
+  "कुरांन": {
+    "hi": "कुरान",
+    "en": "Quran"
+  },
+  "कृश्न": {
+    "hi": "कृष्ण",
+    "en": "Krishna"
+  },
+  "केताकि": {
+    "hi": "कितनी बार",
+    "en": "how many times"
+  },
+  "केदारौ": {
+    "hi": "केदार राग",
+    "en": "Kedara musical mode"
+  },
+  "केसवे": {
+    "hi": "केशव (कृष्ण)",
+    "en": "Keshava, Lord Krishna"
+  },
+  "केसों": {
+    "hi": "कैसे/कैसा",
+    "en": "how, like what"
+  },
+  "कैसी": {
+    "hi": "कैसी/किस प्रकार की",
+    "en": "what kind of"
+  },
+  "कैसें": {
+    "hi": "कैसे/किस प्रकार",
+    "en": "how, in what way"
+  },
+  "कौंण": {
+    "hi": "कौन",
+    "en": "who"
+  },
+  "कौड़ी": {
+    "hi": "तुच्छ सिक्का/छोटा मूल्य",
+    "en": "cowrie shell, pittance"
+  },
+  "क्यू": {
+    "hi": "क्यों/किस लिए",
+    "en": "why"
+  },
+  "क्यूं": {
+    "hi": "क्यों/किस लिए",
+    "en": "why"
+  },
+  "क्रितम": {
+    "hi": "मैंने किया/कृत",
+    "en": "done by me, claimed deed"
+  },
+  "खजांनें": {
+    "hi": "खजाने/कोष",
+    "en": "treasures"
+  },
+  "खरच्या": {
+    "hi": "खर्च किया/व्यय किया",
+    "en": "spent, expended"
+  },
+  "खलात": {
+    "hi": "शिरस्त्राण/टोपी",
+    "en": "helmet, headgear"
+  },
+  "खसकी": {
+    "hi": "फिसली/ढलकी",
+    "en": "slipped, fell away"
+  },
+  "खस्त": {
+    "hi": "क्षत-विक्षत/टूटा-फूटा",
+    "en": "battered, worn out"
+  },
+  "खांनां": {
+    "hi": "खानों/गुफाओं में",
+    "en": "in pits, prisons"
+  },
+  "खांलिक": {
+    "hi": "खालिक/रचयिता",
+    "en": "Creator"
+  },
+  "खाडै": {
+    "hi": "खाई/गड्ढा",
+    "en": "pit, ditch"
+  },
+  "खातिर": {
+    "hi": "हेतु/लिए",
+    "en": "for the sake of"
+  },
+  "खानैं": {
+    "hi": "खदानों/गुफाओं में",
+    "en": "in mines, caves"
+  },
+  "खिजमतिगार": {
+    "hi": "खिदमतगार/सेवक",
+    "en": "servant, attendant"
+  },
+  "खिण": {
+    "hi": "क्षण/पल",
+    "en": "moment"
+  },
+  "खीनां": {
+    "hi": "क्षीण/दुर्बल",
+    "en": "weakened, emaciated"
+  },
+  "खुँदाई": {
+    "hi": "खुदाई/खोदना",
+    "en": "digging, excavation"
+  },
+  "खुआरू": {
+    "hi": "ख्वार/अपमानित",
+    "en": "disgraced, ruined"
+  },
+  "खूंब": {
+    "hi": "मशरूम/कुकुरमुत्ता",
+    "en": "mushroom"
+  },
+  "खूबी": {
+    "hi": "अच्छाई/गुण",
+    "en": "excellence, goodness"
+  },
+  "खेंद": {
+    "hi": "खेद/दुःख",
+    "en": "sorrow, distress"
+  },
+  "खेलै": {
+    "hi": "खेलता है/विहार करता है",
+    "en": "plays, sports"
+  },
+  "खोदत": {
+    "hi": "खोदते हुए",
+    "en": "digging"
+  },
+  "खोयां": {
+    "hi": "खो दिया/खोई",
+    "en": "lost, lost oneself"
+  },
+  "खोयौ": {
+    "hi": "खोया/खो गया",
+    "en": "lost"
+  },
+  "गँवाइ": {
+    "hi": "गँवाकर/खोकर",
+    "en": "having lost, wasted"
+  },
+  "गँवायो": {
+    "hi": "गँवाया/नष्ट किया",
+    "en": "lost, wasted"
+  },
+  "गँवार": {
+    "hi": "मूर्ख/अज्ञानी",
+    "en": "fool, rustic simpleton"
+  },
+  "गंजानन": {
+    "hi": "गजानन/हाथी-मुख",
+    "en": "elephant-faced Lord"
+  },
+  "गंवाया": {
+    "hi": "गँवाया/नष्ट किया",
+    "en": "wasted, lost"
+  },
+  "गता": {
+    "hi": "गई/गत",
+    "en": "gone, state"
+  },
+  "गनिका": {
+    "hi": "गणिका/वेश्या (भक्त गणिका)",
+    "en": "courtesan, devotee Ganika"
+  },
+  "गनियाव": {
+    "hi": "गणिका/वेश्या",
+    "en": "courtesan"
+  },
+  "गनीं": {
+    "hi": "संपन्न/धनी/ईश्वर",
+    "en": "rich, the Self-Sufficient"
+  },
+  "गये": {
+    "hi": "गए/नष्ट हुए",
+    "en": "gone"
+  },
+  "गयैं": {
+    "hi": "गए/चले गए",
+    "en": "gone"
+  },
+  "गयौ": {
+    "hi": "गया/चला गया",
+    "en": "gone, departed"
+  },
+  "गरग": {
+    "hi": "गर्ग ऋषि",
+    "en": "sage Garga"
+  },
+  "गरुड़": {
+    "hi": "गरुड़ देव",
+    "en": "Garuda"
+  },
+  "गही": {
+    "hi": "ग्रहण किया/पकड़ा",
+    "en": "grasped, taken hold of"
+  },
+  "गहेली": {
+    "hi": "सहेली/सखी",
+    "en": "female companion, friend"
+  },
+  "गहै": {
+    "hi": "ग्रहण करता है/पकड़ता है",
+    "en": "grasps, seizes"
+  },
+  "गाँऊँ": {
+    "hi": "गाँव/ग्राम",
+    "en": "village"
+  },
+  "गाँठि": {
+    "hi": "गाँठ/बंधन",
+    "en": "knot, tie"
+  },
+  "गाँवणहारा": {
+    "hi": "ग्रामवासी/ग्राम-रक्षक",
+    "en": "villager, village headman"
+  },
+  "गांवणहारा": {
+    "hi": "ग्रामवासी/ग्राम-रक्षक",
+    "en": "villager, village headman"
+  },
+  "गाइ": {
+    "hi": "गाकर/गाया",
+    "en": "having sung"
+  },
+  "गाऊ": {
+    "hi": "गाऊँ/गाता हूँ",
+    "en": "I sing"
+  },
+  "गाऊँ": {
+    "hi": "गाऊँ/गाता हूँ",
+    "en": "I sing"
+  },
+  "गायैं": {
+    "hi": "गाएँ/गाते हैं",
+    "en": "they sing"
+  },
+  "गायो": {
+    "hi": "गाया/गान किया",
+    "en": "sang, chanted"
+  },
+  "गारड़ी": {
+    "hi": "गाड़ी/रथ",
+    "en": "cart, chariot"
+  },
+  "गालै": {
+    "hi": "गालियों से/निंदा से",
+    "en": "by abuse, with slander"
+  },
+  "गालौ": {
+    "hi": "गालों पर/गाल",
+    "en": "on the cheeks"
+  },
+  "गावत": {
+    "hi": "गाते हुए/गाता है",
+    "en": "singing"
+  },
+  "गावतां": {
+    "hi": "गाते हुए/गायकों द्वारा",
+    "en": "while singing"
+  },
+  "गावैं": {
+    "hi": "गाएँ/गाते हैं",
+    "en": "sing"
+  },
+  "गावैगा": {
+    "hi": "गाएगा/गाता है",
+    "en": "will sing"
+  },
+  "गिणीं": {
+    "hi": "गिनी/गिनती की",
+    "en": "counted, reckoned"
+  },
+  "गिलियाँ": {
+    "hi": "गालियाँ/उपहास",
+    "en": "taunts, abuses"
+  },
+  "गिल्यौ": {
+    "hi": "निगल गया/ग्रस्त",
+    "en": "swallowed, consumed"
+  },
+  "गुंण": {
+    "hi": "गुण/सद्गुण",
+    "en": "virtues, qualities"
+  },
+  "गुंन": {
+    "hi": "गुण/गुण (धागा भी)",
+    "en": "virtues, qualities"
+  },
+  "गुणंमई": {
+    "hi": "गुणमयी/गुणों से भरी",
+    "en": "full of virtues"
+  },
+  "गुणर्दुबगेवं": {
+    "hi": "गुणों से दुर्लभ/अगम्य",
+    "en": "whose virtues are hard to attain"
+  },
+  "गुणी": {
+    "hi": "गुणी/सद्गुणी",
+    "en": "virtuous"
+  },
+  "गुणीं": {
+    "hi": "गुणीजन/सद्गुणी लोग",
+    "en": "virtuous people"
+  },
+  "गुनीं": {
+    "hi": "गुणी/गुणवान",
+    "en": "virtuous, endowed with merit"
+  },
+  "गुनें": {
+    "hi": "गुनता है/विचारता है",
+    "en": "reflects, ponders"
+  },
+  "गुनैं": {
+    "hi": "गुनते हैं/विचारते हैं",
+    "en": "reflect, ponder"
+  },
+  "गुफतार": {
+    "hi": "गुफ्तार/वार्तालाप",
+    "en": "speech, conversation"
+  },
+  "गुसांई": {
+    "hi": "गुसाईं/स्वामी/ईश्वर",
+    "en": "Lord, master"
+  },
+  "गुसाईआ": {
+    "hi": "गुसाईं/स्वामी",
+    "en": "Lord, master"
+  },
+  "गूंगो": {
+    "hi": "गूँगा/मूक",
+    "en": "mute"
+  },
+  "गोबिंदे": {
+    "hi": "गोविंदे/गोविंद",
+    "en": "O Govinda"
+  },
+  "गोब्यंद": {
+    "hi": "गोविंद/गोविंद देव",
+    "en": "Govinda, Lord Krishna"
+  },
+  "गोब्यंदा": {
+    "hi": "गोविंदा/गोविंद देव",
+    "en": "Govinda, Lord Krishna"
+  },
+  "गौब्यंद": {
+    "hi": "गोविंद/गोविंद देव",
+    "en": "Govinda, Lord Krishna"
+  },
+  "गौब्यंदे": {
+    "hi": "गोविंदे/गोविंद",
+    "en": "O Govinda"
+  },
+  "ग्यांनी": {
+    "hi": "ज्ञानी/ज्ञानवान",
+    "en": "wise, enlightened"
+  },
+  "ग्यानं": {
+    "hi": "ज्ञान/आत्मज्ञान",
+    "en": "spiritual knowledge, wisdom"
+  },
+  "ग्रब": {
+    "hi": "गर्व/अहंकार",
+    "en": "pride, ego"
+  },
+  "ग्रसित": {
+    "hi": "ग्रस्त/आक्रांत",
+    "en": "afflicted, seized"
+  },
+  "ग्रेह": {
+    "hi": "गृह/धाम",
+    "en": "inaccessible abode"
+  },
+  "घटतौ": {
+    "hi": "घटता है/कम होता है",
+    "en": "decreases, dwindles"
+  },
+  "घटायें": {
+    "hi": "घटाएँ/कम करें",
+    "en": "reduce, diminish"
+  },
+  "घनेरी": {
+    "hi": "घनी/घनेरी (माला)",
+    "en": "dense, thickly woven garland"
+  },
+  "घनो": {
+    "hi": "घन/सघन/बहुत",
+    "en": "dense, intense"
+  },
+  "चंचल": {
+    "hi": "चंचल/अस्थिर",
+    "en": "restless, wavering"
+  },
+  "चंदनों": {
+    "hi": "चंदन/चंदन-सा",
+    "en": "sandalwood"
+  },
+  "चक": {
+    "hi": "चक्र/पहिया",
+    "en": "wheel, cycle"
+  },
+  "चखि": {
+    "hi": "चखकर/स्वाद लेकर",
+    "en": "having tasted"
+  },
+  "चटसाल": {
+    "hi": "पाठशाला/विद्यालय",
+    "en": "school, place of learning"
+  },
+  "चढ़ाइ": {
+    "hi": "चढ़ाकर/अर्पित करके",
+    "en": "having offered, raised"
+  },
+  "चढ़ाऊँ": {
+    "hi": "चढ़ाऊँ/अर्पित करूँ",
+    "en": "may I offer"
+  },
+  "चढ़ी": {
+    "hi": "चढ़ी/बढ़ी",
+    "en": "rose, ascended"
+  },
+  "चत्रभुज": {
+    "hi": "चतुर्भुज/चार भुजाओं वाला",
+    "en": "four-armed Lord"
+  },
+  "चरंन": {
+    "hi": "चरण/चरणों",
+    "en": "feet"
+  },
+  "चलनां": {
+    "hi": "चलना/प्रस्थान करना",
+    "en": "to walk, depart"
+  },
+  "चलाये": {
+    "hi": "चलाए/भगाए",
+    "en": "drove away, set in motion"
+  },
+  "चलावन": {
+    "hi": "चलाने वाला/सारथी",
+    "en": "driver, helmsman"
+  },
+  "चल्या": {
+    "hi": "चला/चल पड़ा",
+    "en": "walked, departed"
+  },
+  "चल्यौ": {
+    "hi": "चला/प्रस्थान किया",
+    "en": "departed, set out"
+  },
+  "चाखि": {
+    "hi": "चाखकर/भोगकर",
+    "en": "having tasted, experienced"
+  },
+  "चाखूँ": {
+    "hi": "चखूँ/स्वाद लूँ",
+    "en": "may I taste"
+  },
+  "चातृगा": {
+    "hi": "चातुर्य/चतुराई",
+    "en": "cleverness, cunning"
+  },
+  "चालै": {
+    "hi": "चलता है/चाल चलता है",
+    "en": "moves, conducts oneself"
+  },
+  "चाल्यौ": {
+    "hi": "चला/चल पड़ा",
+    "en": "set out, departed"
+  },
+  "चाहै": {
+    "hi": "चाहता है/चाहे",
+    "en": "wishes, desires"
+  },
+  "चिंतहु": {
+    "hi": "चिंतित/चिंता में",
+    "en": "anxious, in worry"
+  },
+  "चिवनि": {
+    "hi": "चिह्न/लक्षण",
+    "en": "marks, signs"
+  },
+  "चीन्हे": {
+    "hi": "पहचान/चिह्न",
+    "en": "recognition, signs"
+  },
+  "चीन्हैं": {
+    "hi": "पहचानते हैं",
+    "en": "recognize"
+  },
+  "चुका": {
+    "hi": "पूरी की/चुकाई",
+    "en": "completed, finished"
+  },
+  "चुणि": {
+    "hi": "चुनकर/चुगकर",
+    "en": "picking, selecting"
+  },
+  "चेतनि": {
+    "hi": "चेतना में/सचेतन",
+    "en": "in consciousness, aware"
+  },
+  "चेतै": {
+    "hi": "चेतता है/सावधान होता है",
+    "en": "becomes aware, wakes"
+  },
+  "चेत्या": {
+    "hi": "चेता/सावधान हुआ",
+    "en": "became aware, awakened"
+  },
+  "चेत्यौ": {
+    "hi": "चेताया/सावधान किया",
+    "en": "cautioned, awakened"
+  },
+  "चैतंनि": {
+    "hi": "चेतना में/चित्त में",
+    "en": "in consciousness"
+  },
+  "च्यंतत": {
+    "hi": "चिंतित/व्याकुल",
+    "en": "anxious, worried"
+  },
+  "च्यंतता": {
+    "hi": "चिंता/व्याकुलता",
+    "en": "anxiety, worry"
+  },
+  "च्यंता": {
+    "hi": "चिंता/फिक्र",
+    "en": "worry, concern"
+  },
+  "च्यंतामनि": {
+    "hi": "चिंतामणि/इच्छापूर्ण रत्न",
+    "en": "wish-fulfilling jewel"
+  },
+  "च्यंतौ": {
+    "hi": "चिंतित/चिंता करने पर",
+    "en": "anxious, worrying"
+  },
+  "च्यंतौं": {
+    "hi": "चिंता करूँ/चिंतित होऊँ",
+    "en": "if I worry, become anxious"
+  },
+  "च्यतंत": {
+    "hi": "चिंतित/व्याकुल",
+    "en": "anxious, worried"
+  },
+  "चढ़ाऊँ": {
+    "hi": "चढ़ाऊँ/अर्पित करूँ",
+    "en": "may I offer"
+  },
+  "छड़ि": {
+    "hi": "छड़ी/लाठी",
+    "en": "stick, staff"
+  },
+  "छडि": {
+    "hi": "छड़ी/दंड",
+    "en": "rod, staff"
+  },
+  "छसै": {
+    "hi": "छह सौ (संख्या)",
+    "en": "six hundred"
+  },
+  "छांऊँ": {
+    "hi": "छाँव/छाया",
+    "en": "shade"
+  },
+  "छांड़ि": {
+    "hi": "छोड़कर/त्यागकर",
+    "en": "leaving, abandoning"
+  },
+  "छांव": {
+    "hi": "छाँव/छाया",
+    "en": "shade"
+  },
+  "छांवं": {
+    "hi": "छाँव/छाया",
+    "en": "shade"
+  },
+  "छाड़ी": {
+    "hi": "छोड़ी/त्यागी",
+    "en": "abandoned, given up"
+  },
+  "छाड़ूँ": {
+    "hi": "छोड़ूँ/त्यागूँ",
+    "en": "may I abandon"
+  },
+  "छाड़े": {
+    "hi": "छोड़े/त्यागे",
+    "en": "abandoned, left"
+  },
+  "छाड़ौ": {
+    "hi": "छोड़ा/त्यागा",
+    "en": "abandoned, left"
+  },
+  "छाड़ौं": {
+    "hi": "छोड़ूँ/त्यागूँ",
+    "en": "may I leave"
+  },
+  "छाडेअं": {
+    "hi": "छोड़कर/त्यागकर",
+    "en": "abandoning"
+  },
+  "छाडै": {
+    "hi": "छोड़ता है/त्यागता है",
+    "en": "leaves, gives up"
+  },
+  "छिड़का": {
+    "hi": "छिड़का/बिखेरा",
+    "en": "sprinkled, scattered"
+  },
+  "छिवै": {
+    "hi": "छूता है/स्पर्श करता है",
+    "en": "touches"
+  },
+  "छुड़इया": {
+    "hi": "छुड़ाने वाला/मुक्त कराने वाला",
+    "en": "liberator, deliverer"
+  },
+  "छूटा": {
+    "hi": "छूटा/वंचित रह गया",
+    "en": "left out, missed"
+  },
+  "छूटिये": {
+    "hi": "छूटता है/छोड़ा जाता है",
+    "en": "is abandoned, is let go"
+  },
+  "छूटी": {
+    "hi": "छूटी/गई",
+    "en": "left, lost"
+  },
+  "छैड़ि": {
+    "hi": "छेदकर/खींचकर",
+    "en": "piercing, dragging"
+  },
+  "जंत्रक": {
+    "hi": "यंत्र/शरीर-यंत्र",
+    "en": "bodily machine, organism"
+  },
+  "जंत्रा": {
+    "hi": "यंत्र/तंत्र-मंत्र",
+    "en": "spells, occult devices"
+  },
+  "जंम": {
+    "hi": "जन्म",
+    "en": "birth"
+  },
+  "जंमनिका": {
+    "hi": "जन्म/जन्मांतर",
+    "en": "birth, successive births"
+  },
+  "जइये": {
+    "hi": "जाइए/चलिए",
+    "en": "let us go"
+  },
+  "जगजीवन": {
+    "hi": "जगत के जीवन/विश्व-जीवन",
+    "en": "life of the world"
+  },
+  "जगदीस": {
+    "hi": "जगदीश/जगत के स्वामी",
+    "en": "Lord of the world"
+  },
+  "जग्य": {
+    "hi": "यज्ञ/यज्ञ-अनुष्ठान",
+    "en": "sacrifice, ritual offering"
+  },
+  "जजनि": {
+    "hi": "जप/जपनि",
+    "en": "recitation, muttered prayer"
+  },
+  "जणिं": {
+    "hi": "जनों में/लोगों में",
+    "en": "among people"
+  },
+  "जदपि": {
+    "hi": "यद्यपि/भले ही",
+    "en": "although"
+  },
+  "जनमकै": {
+    "hi": "जन्म-जन्म में/हर जन्म में",
+    "en": "birth after birth"
+  },
+  "जनमें": {
+    "hi": "जन्म में/जन्म लेने पर",
+    "en": "at birth, in birth"
+  },
+  "जनावा": {
+    "hi": "प्रकट किया/जताया",
+    "en": "revealed, made known"
+  },
+  "जनावै": {
+    "hi": "प्रकट करता है/जताता है",
+    "en": "reveals, makes known"
+  },
+  "जपऊ": {
+    "hi": "जप करूँ/जपूँ",
+    "en": "may I chant"
+  },
+  "जपूँ": {
+    "hi": "जपूँ/मंत्र जपूँ",
+    "en": "may I chant"
+  },
+  "जपो": {
+    "hi": "जपो/जप करो",
+    "en": "chant"
+  },
+  "जमइया": {
+    "hi": "यम/यमदूत",
+    "en": "Yama, lord of death"
+  },
+  "जमदंग्नि": {
+    "hi": "जमदग्नि ऋषि",
+    "en": "sage Jamadagni"
+  },
+  "जमदूतनि": {
+    "hi": "यमदूतों ने",
+    "en": "Yama's messengers"
+  },
+  "जमुन": {
+    "hi": "यमुना",
+    "en": "Yamuna"
+  },
+  "जयौ": {
+    "hi": "जय/जय हो",
+    "en": "victory to"
+  },
+  "जरावै": {
+    "hi": "जलाता है/तपाता है",
+    "en": "burns, torments"
+  },
+  "जरैं": {
+    "hi": "जलते हैं/भस्म होते हैं",
+    "en": "burn"
+  },
+  "जलध": {
+    "hi": "सागर/जलधि",
+    "en": "ocean"
+  },
+  "जहॉ": {
+    "hi": "जहाँ",
+    "en": "where"
+  },
+  "जाँऊँ": {
+    "hi": "जाऊँ/जाऊँ",
+    "en": "may I go"
+  },
+  "जांऊँ": {
+    "hi": "जाऊँ/प्रस्थान करूँ",
+    "en": "may I go"
+  },
+  "जांऊं": {
+    "hi": "जाऊँ/जाऊँ",
+    "en": "may I go"
+  },
+  "जांणि": {
+    "hi": "जानकर/समझकर",
+    "en": "knowing, considering"
+  },
+  "जांणिये": {
+    "hi": "जाना जाता है/जानिए",
+    "en": "is known, one should know"
+  },
+  "जांणियै": {
+    "hi": "जानिए/समझिए",
+    "en": "one should know"
+  },
+  "जांणै": {
+    "hi": "जानता है/समझता है",
+    "en": "knows"
+  },
+  "जांनं": {
+    "hi": "जानना/जाना",
+    "en": "to know"
+  },
+  "जांनत": {
+    "hi": "जानते हुए/जानकर",
+    "en": "knowing, aware"
+  },
+  "जांनन": {
+    "hi": "जानने वाला/ज्ञाता",
+    "en": "knower"
+  },
+  "जांननहार": {
+    "hi": "जानने वाला/ज्ञाता",
+    "en": "knower"
+  },
+  "जांनां": {
+    "hi": "जानूँ/जानता हूँ",
+    "en": "may I know"
+  },
+  "जांनीं": {
+    "hi": "जानूँ/समझूँ",
+    "en": "may I know"
+  },
+  "जांनू": {
+    "hi": "जानूँ/जानता हूँ",
+    "en": "I know"
+  },
+  "जांनूँ": {
+    "hi": "जानूँ/समझूँ",
+    "en": "may I know"
+  },
+  "जांनूं": {
+    "hi": "जानूँ/जानता हूँ",
+    "en": "I know"
+  },
+  "जांनै": {
+    "hi": "जानता है/समझता है",
+    "en": "knows"
+  },
+  "जांनैं": {
+    "hi": "जानते हैं/समझते हैं",
+    "en": "they know"
+  },
+  "जांन्यूं": {
+    "hi": "जानूँ/समझूँ",
+    "en": "may I know"
+  },
+  "जांमण": {
+    "hi": "जन्म/उत्पत्ति",
+    "en": "birth, origin"
+  },
+  "जांमै": {
+    "hi": "जन्म लेता है/उत्पन्न होता है",
+    "en": "is born"
+  },
+  "जांवन": {
+    "hi": "जाना/बलि जाना",
+    "en": "to go, be sacrificed"
+  },
+  "जांहिगौ": {
+    "hi": "जाएगा/जाऊँगा",
+    "en": "will go"
+  },
+  "जाको": {
+    "hi": "जिसका/जिसको",
+    "en": "whose, whom"
+  },
+  "जाकौ": {
+    "hi": "जिसका/जिसको",
+    "en": "whose, whom"
+  },
+  "जाकौं": {
+    "hi": "जिसको/जिसके लिए",
+    "en": "to whom, for whom"
+  },
+  "जाणैं": {
+    "hi": "जानते हैं/समझते हैं",
+    "en": "know"
+  },
+  "जाते": {
+    "hi": "जाते हुए/जाने पर",
+    "en": "going, while going"
+  },
+  "जाथैं": {
+    "hi": "जाने से/जाते हुए",
+    "en": "by going"
+  },
+  "जानिये": {
+    "hi": "जानिए/समझिए",
+    "en": "one should know"
+  },
+  "जानूँ": {
+    "hi": "जानूँ/जानता हूँ",
+    "en": "I know"
+  },
+  "जानैं": {
+    "hi": "जानते हैं/समझते हैं",
+    "en": "know"
+  },
+  "जान्यो": {
+    "hi": "जाना/समझा",
+    "en": "known, understood"
+  },
+  "जारि": {
+    "hi": "जलाकर/दहन करके",
+    "en": "burning"
+  },
+  "जाव": {
+    "hi": "जाऊँ/जाना",
+    "en": "may I go, to go"
+  },
+  "जास": {
+    "hi": "जिसका/जिसके",
+    "en": "whose"
+  },
+  "जासूँ": {
+    "hi": "जिससे/जिसके द्वारा",
+    "en": "by whom, from which"
+  },
+  "जाहुगे": {
+    "hi": "जाओगे/जाएँगे",
+    "en": "will go"
+  },
+  "जिती": {
+    "hi": "जीती/विजय पाई",
+    "en": "won, conquered"
+  },
+  "जिभ्या": {
+    "hi": "जीभ/वाणी",
+    "en": "tongue, speech"
+  },
+  "जिसकी": {
+    "hi": "जिसका/जिसकी",
+    "en": "whose"
+  },
+  "जिसकै": {
+    "hi": "जिसका/जिसके पास",
+    "en": "whose"
+  },
+  "जिहिं": {
+    "hi": "जिसमें/जिससे",
+    "en": "in which, by which"
+  },
+  "जिह्वनि": {
+    "hi": "जीभों से/वाणी से",
+    "en": "tongues, speech"
+  },
+  "जीते": {
+    "hi": "जीते/विजयी हुए",
+    "en": "conquered, won"
+  },
+  "जीवैं": {
+    "hi": "जीते हैं/जीवित रहते हैं",
+    "en": "live"
+  },
+  "जुगता": {
+    "hi": "युक्ति/साधन",
+    "en": "device, means"
+  },
+  "जुगतारि": {
+    "hi": "योग के ज्ञाता/युग-युगांतर",
+    "en": "master of yoga, through the ages"
+  },
+  "जुठारी": {
+    "hi": "जूठी/अपवित्र",
+    "en": "defiled, leftovers"
+  },
+  "जुठार्यौ": {
+    "hi": "जूठन/अपवित्र किया",
+    "en": "defiled, made impure"
+  },
+  "जुरा": {
+    "hi": "जरा/बुढ़ापा",
+    "en": "old age, decay"
+  },
+  "जूग": {
+    "hi": "युग/युगों",
+    "en": "ages, eras"
+  },
+  "जूगति": {
+    "hi": "युक्ति/युगों की गति",
+    "en": "ways of the ages"
+  },
+  "जें": {
+    "hi": "जिन्हें/जिसे",
+    "en": "whom"
+  },
+  "जेवरिया": {
+    "hi": "आभूषण/जेवर",
+    "en": "ornaments"
+  },
+  "जैतश्री": {
+    "hi": "जैतश्री राग",
+    "en": "Jaitashri musical mode"
+  },
+  "जैसें": {
+    "hi": "जैसे/जिस प्रकार",
+    "en": "like, as"
+  },
+  "जैसैं": {
+    "hi": "जैसे/समान",
+    "en": "like, as"
+  },
+  "जोड़ै": {
+    "hi": "जोड़ता है/मिलाता है",
+    "en": "joins, couples"
+  },
+  "जोड़ौं": {
+    "hi": "जोड़ूँ/संयुक्त करूँ",
+    "en": "may I join"
+  },
+  "जोरौं": {
+    "hi": "जोड़ूँ/मिलाऊँ",
+    "en": "may I join"
+  },
+  "जोवत": {
+    "hi": "देखते हुए/जागते हुए",
+    "en": "watching, awake"
+  },
+  "ज्यंद": {
+    "hi": "जीवित/जीता",
+    "en": "alive, living"
+  },
+  "ज्यागबलिक": {
+    "hi": "यज्ञ-बलि/आहुति",
+    "en": "sacrificial offering"
+  },
+  "ज्यू": {
+    "hi": "जीव/जीवात्मा",
+    "en": "soul, living being"
+  },
+  "ज्यूं": {
+    "hi": "जैसे/जैसा",
+    "en": "like, as"
+  },
+  "ज्वांनीं": {
+    "hi": "युवतियाँ/स्त्रियाँ",
+    "en": "young women"
+  },
+  "ज्वाब": {
+    "hi": "जवाब/उत्तर",
+    "en": "answer, reply"
+  },
+  "झीनां": {
+    "hi": "क्षीण/पतला",
+    "en": "thin, narrow"
+  },
+  "झूठी": {
+    "hi": "झूठी/मिथ्या",
+    "en": "false, illusory"
+  },
+  "टटनीं": {
+    "hi": "टूटती/विचलित करती",
+    "en": "breaking, disrupting"
+  },
+  "टाँडो": {
+    "hi": "टाँडा/ढेर",
+    "en": "heap, pile"
+  },
+  "टाँडौ": {
+    "hi": "टाँडा/ढेर",
+    "en": "heap, pile"
+  },
+  "टारिये": {
+    "hi": "टाले/हटाता है",
+    "en": "wards off, averts"
+  },
+  "टेरि": {
+    "hi": "पुकारकर/टेरकर",
+    "en": "calling out"
+  },
+  "टोड़ी": {
+    "hi": "टोड़ी राग",
+    "en": "Todi musical mode"
+  },
+  "ठांई": {
+    "hi": "स्थान/ठौर",
+    "en": "place, stead"
+  },
+  "ठांउं": {
+    "hi": "ठौर/स्थान",
+    "en": "place, abode"
+  },
+  "ठांनैं": {
+    "hi": "स्थान पर/ठौर पर",
+    "en": "at the place, in place"
+  },
+  "ठाइंर्": {
+    "hi": "स्थान पर/ठौर",
+    "en": "place, stead"
+  },
+  "ठॉव": {
+    "hi": "ठौर/स्थान",
+    "en": "place, abode"
+  },
+  "डंडवत": {
+    "hi": "दंडवत/प्रणाम",
+    "en": "prostration, bowing down"
+  },
+  "डंडौत": {
+    "hi": "दंडवत/प्रणाम",
+    "en": "prostration, bowing down"
+  },
+  "डंडौति": {
+    "hi": "दंडवत/प्रणाम करना",
+    "en": "prostrations, bowing"
+  },
+  "डरिये": {
+    "hi": "डरना चाहिए/डरें",
+    "en": "should fear, be afraid"
+  },
+  "डसन": {
+    "hi": "डसना/दंश",
+    "en": "biting, sting"
+  },
+  "डूंगै": {
+    "hi": "डूबूँगा/डूबेगा",
+    "en": "will drown, sink"
+  },
+  "डोलै": {
+    "hi": "डोलता है/हिलता है",
+    "en": "sways, wanders"
+  },
+  "ढरवौ": {
+    "hi": "गिराया/ढरवाया",
+    "en": "caused to fall, cast down"
+  },
+  "ढिलड़े": {
+    "hi": "ढीले/शिथिल",
+    "en": "slack, loose"
+  },
+  "ढिलढ़े": {
+    "hi": "ढीले/शिथिल",
+    "en": "slack, loose"
+  },
+  "ढूँढ़न": {
+    "hi": "खोजना/ढूँढ़ना",
+    "en": "to search"
+  },
+  "ढूँढ़े": {
+    "hi": "ढूँढ़ते हैं/खोजते हैं",
+    "en": "search"
+  },
+  "ढूढ़ै": {
+    "hi": "खोजता है/ढूँढ़ता है",
+    "en": "searches"
+  },
+  "तजी": {
+    "hi": "त्यागी/छोड़ी",
+    "en": "abandoned, given up"
+  },
+  "ततकरा": {
+    "hi": "तत्क्षण/तुरंत",
+    "en": "immediately, at once"
+  },
+  "तपनां": {
+    "hi": "तपना/तपश्चर्या",
+    "en": "austerities, burning penance"
+  },
+  "तपूं": {
+    "hi": "तपूँ/तप करूँ",
+    "en": "may I practice austerity"
+  },
+  "तबैं": {
+    "hi": "तब ही/उस समय",
+    "en": "then, at that time"
+  },
+  "तम": {
+    "hi": "तमस/अंधकार-गुण",
+    "en": "tamas, darkness, inertia"
+  },
+  "तरंनि": {
+    "hi": "तरणि/सूर्य",
+    "en": "sun"
+  },
+  "तरुन": {
+    "hi": "तरुण/युवा",
+    "en": "young, youth"
+  },
+  "तरैं": {
+    "hi": "तरें/पार होते हैं",
+    "en": "cross over, are saved"
+  },
+  "तलपत": {
+    "hi": "तड़पते हुए/व्याकुल",
+    "en": "writhing, restless"
+  },
+  "तहॉ": {
+    "hi": "वहाँ",
+    "en": "there"
+  },
+  "तांई": {
+    "hi": "उसके लिए/ताईं",
+    "en": "for that, to that"
+  },
+  "तांण": {
+    "hi": "तान/खिंचाव",
+    "en": "pull, tension, tune"
+  },
+  "तांबौ": {
+    "hi": "ताम्र/ताँबे का",
+    "en": "copper, copper-colored"
+  },
+  "तांव": {
+    "hi": "ताव/ताप/दबाव",
+    "en": "heat, pressure"
+  },
+  "ताका": {
+    "hi": "उसका/उसको",
+    "en": "his, of that"
+  },
+  "ताके": {
+    "hi": "उनके/उसके",
+    "en": "his, of that"
+  },
+  "ताकै": {
+    "hi": "उसको/उसे",
+    "en": "to that, him"
+  },
+  "ताकौ": {
+    "hi": "उसका/उसको",
+    "en": "his, of that"
+  },
+  "ताकौं": {
+    "hi": "उनको/उसको",
+    "en": "to them, to that"
+  },
+  "तामैं": {
+    "hi": "उसमें/उसी में",
+    "en": "in that, in it"
+  },
+  "तारंन": {
+    "hi": "तारने वाला/तारण",
+    "en": "savior, delivering"
+  },
+  "तारतंब": {
+    "hi": "तारतम्य/सामंजस्य",
+    "en": "harmony, equilibrium"
+  },
+  "तारैं": {
+    "hi": "तारें/उद्धार करें",
+    "en": "save, ferry across"
+  },
+  "तिती": {
+    "hi": "वैसी/उसी प्रकार",
+    "en": "so, in that way"
+  },
+  "तिनहूँ": {
+    "hi": "उन्हें/उनके",
+    "en": "to them, their"
+  },
+  "तिरण": {
+    "hi": "तैरना/पार होना",
+    "en": "to swim, cross over"
+  },
+  "तिरिबौ": {
+    "hi": "पार होना/तैरना",
+    "en": "to cross over, be saved"
+  },
+  "तिरैं": {
+    "hi": "तरें/पार हों",
+    "en": "cross over, are saved"
+  },
+  "तिर्यौं": {
+    "hi": "तिर्यक/पशु-योनि",
+    "en": "animal birth, horizontal state"
+  },
+  "तिहारी": {
+    "hi": "तिहारी/तुम्हारी",
+    "en": "your"
+  },
+  "तीजै": {
+    "hi": "तीसरे (पहर)",
+    "en": "third watch of the night"
+  },
+  "तीन्यूं": {
+    "hi": "तीनों",
+    "en": "all three"
+  },
+  "तुझा": {
+    "hi": "तुम्हारा/तेरा",
+    "en": "your"
+  },
+  "तुमते": {
+    "hi": "तुमसे/तुमसे (उत्पन्न)",
+    "en": "from you"
+  },
+  "तुमसरि": {
+    "hi": "तुम्हारे समान/तुम जैसा",
+    "en": "like you, equal to you"
+  },
+  "तुमसे": {
+    "hi": "तुमसे/तुलना में",
+    "en": "than you, from you"
+  },
+  "तुम्हरे": {
+    "hi": "तुम्हारे/आपके",
+    "en": "your"
+  },
+  "तुम्हरै": {
+    "hi": "तुम्हारे/तुम्हारे वियोग में",
+    "en": "your, from you"
+  },
+  "तुम्हैं": {
+    "hi": "तुम्हें/तुमसे",
+    "en": "to you, with you"
+  },
+  "तुलै": {
+    "hi": "तौलता है/तुलना करता है",
+    "en": "weighs, equals"
+  },
+  "तूबां": {
+    "hi": "तूफान/जल-वंवर",
+    "en": "storm, whirlpool"
+  },
+  "तृ": {
+    "hi": "तीन/तीनों",
+    "en": "three, the three"
+  },
+  "तृबिधि": {
+    "hi": "त्रिविध/तीन प्रकार का",
+    "en": "threefold"
+  },
+  "तृसना": {
+    "hi": "तृष्णा/लालसा",
+    "en": "craving, thirst"
+  },
+  "तेरिया": {
+    "hi": "तेरी/तुम्हारी",
+    "en": "your"
+  },
+  "तेरैं": {
+    "hi": "तुम्हारे/आपके",
+    "en": "your"
+  },
+  "तोड़ै": {
+    "hi": "तोड़ता है",
+    "en": "breaks"
+  },
+  "तोडूँ": {
+    "hi": "तोड़ूँ/भंग करूँ",
+    "en": "may I break"
+  },
+  "तोपैं": {
+    "hi": "तोपों से/तोपों द्वारा",
+    "en": "with cannons"
+  },
+  "त्यू": {
+    "hi": "तुम/तेरे",
+    "en": "you, for you"
+  },
+  "त्यूँ": {
+    "hi": "त्यों/उसी प्रकार",
+    "en": "so, in that way"
+  },
+  "त्रासहारी": {
+    "hi": "त्रास हरने वाला/भयनाशक",
+    "en": "remover of fear, terror-destroying"
+  },
+  "त्रिजुग": {
+    "hi": "तीनों युग",
+    "en": "three ages"
+  },
+  "त्रिबधि": {
+    "hi": "त्रिविध/तीन प्रकार की",
+    "en": "threefold"
+  },
+  "त्रिबिधि": {
+    "hi": "त्रिविध/तीन प्रकार",
+    "en": "threefold"
+  },
+  "त्रिभवन": {
+    "hi": "तीनों भुवन/त्रिलोक",
+    "en": "three worlds"
+  },
+  "त्रिसनां": {
+    "hi": "तृष्णा/लालसा",
+    "en": "craving, thirst"
+  },
+  "त्रीलोक": {
+    "hi": "तीनों लोक",
+    "en": "three worlds"
+  },
+  "थंभा": {
+    "hi": "स्तंभ/खंभा",
+    "en": "pillar"
+  },
+  "थंभि": {
+    "hi": "स्तंभित/रुकना",
+    "en": "stand firm, support"
+  },
+  "थनहर": {
+    "hi": "थन/स्तन (ऊधर)",
+    "en": "udder, teat"
+  },
+  "थाके": {
+    "hi": "थक गए/थके हुए",
+    "en": "tired"
+  },
+  "थाकै": {
+    "hi": "थक जाते हैं/थकते हैं",
+    "en": "become tired"
+  },
+  "थाक्यौ": {
+    "hi": "थका/थक गया",
+    "en": "grew tired"
+  },
+  "थेह": {
+    "hi": "स्थान/ठौर/स्थिति",
+    "en": "place, abode, state"
+  },
+  "थोथरी": {
+    "hi": "खोखली/थोथी",
+    "en": "hollow, worthless"
+  },
+  "थोरै": {
+    "hi": "थोड़ा/थोड़े ही",
+    "en": "a little"
+  },
+  "थोरैं": {
+    "hi": "थोड़े-थोड़े/थोड़े से",
+    "en": "a few, little by little"
+  },
+  "ददि": {
+    "hi": "दयालु दाता/स्वामी",
+    "en": "merciful giver, Master"
+  },
+  "दरमादा": {
+    "hi": "भीतर-बाहर/आवागमन",
+    "en": "coming and going"
+  },
+  "दरवै": {
+    "hi": "द्वार पर/दरबार में",
+    "en": "at the door, in the court"
+  },
+  "दरसाइ": {
+    "hi": "दर्शन/प्रकट होना",
+    "en": "vision, manifestation"
+  },
+  "दरहाल": {
+    "hi": "वर्तमान में/इस समय",
+    "en": "at present, currently"
+  },
+  "दवणि": {
+    "hi": "ध्वनि/नाद",
+    "en": "sound, resonance"
+  },
+  "दसअठा": {
+    "hi": "अठारह (संख्या)",
+    "en": "eighteen"
+  },
+  "दसौ": {
+    "hi": "दसों/दस",
+    "en": "ten, all ten"
+  },
+  "दहु": {
+    "hi": "दोनों/दो",
+    "en": "both, the two"
+  },
+  "दहै": {
+    "hi": "जलता है/दहता है",
+    "en": "burns, scorches"
+  },
+  "दांन": {
+    "hi": "दान",
+    "en": "charity, gift"
+  },
+  "दांनां": {
+    "hi": "दाँतों/दाँत",
+    "en": "teeth"
+  },
+  "दांवन": {
+    "hi": "दौड़/दौड़ना",
+    "en": "running, race"
+  },
+  "दारुन": {
+    "hi": "दारुण/भयंकर",
+    "en": "terrible, severe"
+  },
+  "दासानुदासा": {
+    "hi": "दासों का दास/दासानुदास",
+    "en": "servant of servants"
+  },
+  "दिखलावा": {
+    "hi": "दिखावा/प्रदर्शन",
+    "en": "display, show"
+  },
+  "दिखांऊँ": {
+    "hi": "दिखाऊँ/प्रकट करूँ",
+    "en": "may I show"
+  },
+  "दिखाऊँ": {
+    "hi": "दिखाऊँ/प्रकट करूँ",
+    "en": "may I show"
+  },
+  "दिखायें": {
+    "hi": "दिखाएँ/प्रदर्शित करें",
+    "en": "show, display"
+  },
+  "दिड़े": {
+    "hi": "दृढ़/मजबूत",
+    "en": "firm, strong"
+  },
+  "दिढ": {
+    "hi": "दृढ़/मजबूत",
+    "en": "firm, strong"
+  },
+  "दिढ़": {
+    "hi": "दृढ़/मजबूत",
+    "en": "firm, strong"
+  },
+  "दिढी": {
+    "hi": "दृढ़/दुर्ग",
+    "en": "firm, fortress"
+  },
+  "दिनराती": {
+    "hi": "दिन-रात/रात-दिन",
+    "en": "day and night"
+  },
+  "दिये": {
+    "hi": "दिए/प्रदान किए",
+    "en": "gave"
+  },
+  "दिला": {
+    "hi": "दिया/प्रदान किया",
+    "en": "gave, bestowed"
+  },
+  "दिवांनां": {
+    "hi": "दीवानों/पागलों",
+    "en": "madmen, crazed ones"
+  },
+  "दीठै": {
+    "hi": "दृष्टि/देखने में",
+    "en": "in sight, seeing"
+  },
+  "दीनदयाल": {
+    "hi": "दीनों पर दया करने वाला",
+    "en": "merciful to the poor"
+  },
+  "दीवांनि": {
+    "hi": "दीवाने/उन्मत्त",
+    "en": "mad, crazed ones"
+  },
+  "दुरलभ": {
+    "hi": "दुर्लभ/कठिनता से मिलने वाला",
+    "en": "rare, hard to attain"
+  },
+  "दुर्बासा": {
+    "hi": "दुर्वासा ऋषि",
+    "en": "sage Durvasa"
+  },
+  "दुवारै": {
+    "hi": "द्वार पर/दरवाजे पर",
+    "en": "at the door"
+  },
+  "दुष्ट": {
+    "hi": "दुष्ट/पापी",
+    "en": "wicked, evil"
+  },
+  "दुस्करम": {
+    "hi": "दुष्कर्म/बुरे कर्म",
+    "en": "evil deeds, wrong actions"
+  },
+  "दूख": {
+    "hi": "दुःख/कष्ट",
+    "en": "sorrow, suffering"
+  },
+  "दूजै": {
+    "hi": "दूसरे (पहर)",
+    "en": "second watch"
+  },
+  "दूणां": {
+    "hi": "दुगुने/दोगुने",
+    "en": "double, twofold"
+  },
+  "दूरंतर": {
+    "hi": "दूर-दूर तक/दूरांतर",
+    "en": "far distant, distant regions"
+  },
+  "दूरिब": {
+    "hi": "दूर से/दूर ही",
+    "en": "from afar, far away"
+  },
+  "दूलभ": {
+    "hi": "दुर्लभ",
+    "en": "rare"
+  },
+  "दूसर": {
+    "hi": "दूसरा/अन्य",
+    "en": "second, another"
+  },
+  "देऊ": {
+    "hi": "देऊँ/प्रदान करूँ",
+    "en": "may I give"
+  },
+  "देऊँ": {
+    "hi": "देऊँ/प्रदान करूँ",
+    "en": "may I give"
+  },
+  "देखिये": {
+    "hi": "देखिए/देखा जाता है",
+    "en": "see, is seen"
+  },
+  "देखियौ": {
+    "hi": "देखा/अवलोकन किया",
+    "en": "saw, observed"
+  },
+  "देखी": {
+    "hi": "देखी/देखा",
+    "en": "saw, seen"
+  },
+  "देखैं": {
+    "hi": "देखें/देखते हैं",
+    "en": "see"
+  },
+  "देखों": {
+    "hi": "देखो/देखूँ/अवलोकन करूँ",
+    "en": "look, I see"
+  },
+  "देख्या": {
+    "hi": "देखा/अवलोकन किया",
+    "en": "saw, beheld"
+  },
+  "देख्यौ": {
+    "hi": "देखा/अवलोकन किया",
+    "en": "saw, beheld"
+  },
+  "देवाधिदेवा": {
+    "hi": "देवों के अधिदेव/महादेव",
+    "en": "Lord of gods, supreme deity"
+  },
+  "दैहिंगे": {
+    "hi": "देंगे/प्रदान करेंगे",
+    "en": "will give"
+  },
+  "दोऊँ": {
+    "hi": "दोनों/दोनों को",
+    "en": "both"
+  },
+  "दोजग": {
+    "hi": "दो जग/दोनों लोक",
+    "en": "two worlds"
+  },
+  "दोस": {
+    "hi": "दोष/अपराध",
+    "en": "fault, blame"
+  },
+  "दौर्यौ": {
+    "hi": "दौड़ा/भागा",
+    "en": "ran, rushed"
+  },
+  "द्यंभ": {
+    "hi": "दंभ/घमंड",
+    "en": "conceit, hypocrisy"
+  },
+  "द्रपन": {
+    "hi": "दर्पण/आईना",
+    "en": "mirror"
+  },
+  "द्रवौ": {
+    "hi": "द्रवित/पिघलना",
+    "en": "melted, softened"
+  },
+  "द्रिढ": {
+    "hi": "दृढ़/मजबूत",
+    "en": "firm, strong"
+  },
+  "द्रुमती": {
+    "hi": "भक्त स्त्री",
+    "en": "Drumati, a devotee woman"
+  },
+  "द्रोपदी": {
+    "hi": "द्रौपदी",
+    "en": "Draupadi"
+  },
+  "द्रोवणि": {
+    "hi": "द्रोण/द्रोणाचार्य",
+    "en": "Drona"
+  },
+  "द्वती": {
+    "hi": "द्वितीय/दूसरा",
+    "en": "second"
+  },
+  "द्वापरि": {
+    "hi": "द्वापर युग में",
+    "en": "in Dvapara age"
+  },
+  "द्वारैं": {
+    "hi": "द्वारों पर/द्वारा",
+    "en": "at the doors, by"
+  },
+  "धँू": {
+    "hi": "धुआँ/धूम्र",
+    "en": "smoke"
+  },
+  "धंन": {
+    "hi": "धन/संपत्ति",
+    "en": "wealth"
+  },
+  "धंनां": {
+    "hi": "धन/संपत्ति",
+    "en": "wealth, riches"
+  },
+  "धणीं": {
+    "hi": "धनी/संपन्न",
+    "en": "rich, wealthy"
+  },
+  "धरनींधर": {
+    "hi": "पृथ्वी-धर/शेष/पर्वत",
+    "en": "earth-bearer, mountain, Shesha"
+  },
+  "धरूँ": {
+    "hi": "धारण करूँ/ग्रहण करूँ",
+    "en": "may I hold, assume"
+  },
+  "धर्यौ": {
+    "hi": "धारण किया/रखा",
+    "en": "held, placed"
+  },
+  "धावै": {
+    "hi": "दौड़ता है/भागता है",
+    "en": "runs, rushes"
+  },
+  "धावैगा": {
+    "hi": "दौड़ेगा/भागेगा",
+    "en": "will run"
+  },
+  "धीजै": {
+    "hi": "धीरज/स्थिरता",
+    "en": "patience, steadiness"
+  },
+  "धीरज": {
+    "hi": "धीरज/संयम",
+    "en": "patience, composure"
+  },
+  "धुवांयें": {
+    "hi": "धोते हैं/धुलाते हैं",
+    "en": "wash, cleanse"
+  },
+  "धूँ": {
+    "hi": "धुआँ",
+    "en": "smoke"
+  },
+  "धोउँ": {
+    "hi": "धोऊँ/साफ करूँ",
+    "en": "may I wash"
+  },
+  "धोऊँ": {
+    "hi": "धोऊँ/साफ करूँ",
+    "en": "may I wash"
+  },
+  "ध्यांन": {
+    "hi": "ध्यान/चिंतन",
+    "en": "meditation, attention"
+  },
+  "ध्यांनि": {
+    "hi": "ध्यान में/ध्यानी",
+    "en": "in meditation, meditator"
+  },
+  "ध्याइया": {
+    "hi": "ध्याया/ध्यान किया",
+    "en": "meditated on"
+  },
+  "ध्याऊँ": {
+    "hi": "ध्याऊँ/ध्यान करूँ",
+    "en": "may I meditate"
+  },
+  "ध्यानं": {
+    "hi": "ध्यान/चिंतन",
+    "en": "meditation"
+  },
+  "ध्यावै": {
+    "hi": "ध्याता है/ध्यान करता है",
+    "en": "meditates on"
+  },
+  "ध्रू": {
+    "hi": "ध्रुव (भक्त राजा)",
+    "en": "Dhruva, devotee prince"
+  },
+  "नगरि": {
+    "hi": "नगर में/नगरी",
+    "en": "in the city"
+  },
+  "नषेध": {
+    "hi": "निषेध/मनाही",
+    "en": "prohibition, negation"
+  },
+  "नसाइ": {
+    "hi": "नष्ट करके/मिटाकर",
+    "en": "destroying, erasing"
+  },
+  "नसावै": {
+    "hi": "नष्ट करता है/मिटाता है",
+    "en": "destroys, causes to perish"
+  },
+  "नांउं": {
+    "hi": "नाम/नाम (नांव)",
+    "en": "name"
+  },
+  "नांऊं": {
+    "hi": "नाम/नाम को",
+    "en": "name"
+  },
+  "नांनां": {
+    "hi": "नाना/अनेक",
+    "en": "many, various"
+  },
+  "नांही": {
+    "hi": "नहीं/नहीं है",
+    "en": "not, is not"
+  },
+  "नाचैं": {
+    "hi": "नाचें/नृत्य करें",
+    "en": "dance"
+  },
+  "नारदा": {
+    "hi": "नारद ऋषि",
+    "en": "sage Narada"
+  },
+  "निकटि": {
+    "hi": "निकट/पास",
+    "en": "near, proximity"
+  },
+  "निखल": {
+    "hi": "निखिल/संपूर्ण",
+    "en": "complete, entire"
+  },
+  "निग्रुण": {
+    "hi": "निर्गुण/गुणरहित",
+    "en": "attributeless"
+  },
+  "निजाप": {
+    "hi": "निज-जप/अपना जप",
+    "en": "one's own recitation"
+  },
+  "निधांन": {
+    "hi": "निधान/आधार/कोष",
+    "en": "treasure, support"
+  },
+  "निपजै": {
+    "hi": "उत्पन्न होता है/बनता है",
+    "en": "is produced, arises"
+  },
+  "निब्रांन": {
+    "hi": "निर्वाण/मुक्ति",
+    "en": "liberation, nirvana"
+  },
+  "निरंतहि": {
+    "hi": "निरंतर/सदा",
+    "en": "continually, forever"
+  },
+  "निरखि": {
+    "hi": "देखकर/निरखकर",
+    "en": "looking at, observing"
+  },
+  "निरबांन": {
+    "hi": "निर्वाण/मुक्ति",
+    "en": "liberation, nirvana"
+  },
+  "निराकार": {
+    "hi": "निराकार/रूपरहित",
+    "en": "formless"
+  },
+  "निरूपिये": {
+    "hi": "निरूपित है/वर्णित है",
+    "en": "is described, expounded"
+  },
+  "निलज": {
+    "hi": "निर्लज्ज/बेहया",
+    "en": "shameless"
+  },
+  "निवारं": {
+    "hi": "निवारण/हटाना",
+    "en": "removal, prevention"
+  },
+  "निवारि": {
+    "hi": "निवारण करके/दूर करके",
+    "en": "removing, warding off"
+  },
+  "निस": {
+    "hi": "रात/रात्रि",
+    "en": "night"
+  },
+  "निसतारा": {
+    "hi": "निस्तार/मुक्ति",
+    "en": "liberation, crossing over"
+  },
+  "निसदिन": {
+    "hi": "दिन-रात/प्रतिदिन",
+    "en": "day and night, daily"
+  },
+  "निसिबासर": {
+    "hi": "रात-दिन/रात और दिन",
+    "en": "night and day"
+  },
+  "निस्तरै": {
+    "hi": "पार होगा/मुक्त होगा",
+    "en": "will cross over, be liberated"
+  },
+  "निहकांम": {
+    "hi": "निष्काम/इच्छारहित",
+    "en": "desireless, selfless"
+  },
+  "निहचल": {
+    "hi": "अचल/स्थिर",
+    "en": "motionless, unwavering"
+  },
+  "निहारूँ": {
+    "hi": "निहारूँ/देखूँ",
+    "en": "may I gaze at"
+  },
+  "नींदड़ी": {
+    "hi": "नींद/तंद्रा",
+    "en": "sleep, slumber"
+  },
+  "नींदहि": {
+    "hi": "नींद में/नींद से",
+    "en": "in sleep, sleep"
+  },
+  "नीरबिकांर": {
+    "hi": "निर्विकार/विकाररहित",
+    "en": "free from change, immutable"
+  },
+  "नृमल": {
+    "hi": "निर्मल/शुद्ध",
+    "en": "pure, clean"
+  },
+  "नैंक": {
+    "hi": "एक क्षण/थोड़ा",
+    "en": "a moment, a little"
+  },
+  "न्यांणि": {
+    "hi": "ज्ञानी/बुद्धिमान",
+    "en": "wise, intelligent"
+  },
+  "न्यासा": {
+    "hi": "न्यास/आश्रय",
+    "en": "trust, refuge"
+  },
+  "न्रिगुण": {
+    "hi": "निर्गुण/गुणरहित",
+    "en": "attributeless"
+  },
+  "न्रिपति": {
+    "hi": "नृपति/राजा",
+    "en": "king"
+  },
+  "न्रिमल": {
+    "hi": "निर्मल/शुद्ध",
+    "en": "pure, clean"
+  },
+  "न्रिमोल": {
+    "hi": "अनमोल/निर्मूल",
+    "en": "priceless, beyond price"
+  },
+  "पंगल": {
+    "hi": "पंगु/अपाहिज",
+    "en": "crippled, lame"
+  },
+  "पंचू": {
+    "hi": "पाँचों/पंच",
+    "en": "the five, all five"
+  },
+  "पकरैं": {
+    "hi": "पकड़ते हैं/ग्रहण करते हैं",
+    "en": "seize, catch"
+  },
+  "पखांनि": {
+    "hi": "पंख/पक्ष",
+    "en": "wings, sides"
+  },
+  "पखारूँ": {
+    "hi": "पखारूँ/धोऊँ",
+    "en": "may I wash"
+  },
+  "पखालिये": {
+    "hi": "धोना चाहिए/साफ करना",
+    "en": "should wash, cleanse"
+  },
+  "पखालूँ": {
+    "hi": "पखालूँ/धोऊँ",
+    "en": "may I wash"
+  },
+  "पखालै": {
+    "hi": "धोता है/साफ करता है",
+    "en": "washes, cleanses"
+  },
+  "पछतायैं": {
+    "hi": "पछताते हैं/पश्चाताप करें",
+    "en": "regret, repent"
+  },
+  "पछितांणवे": {
+    "hi": "पछतावा/पश्चाताप",
+    "en": "regret, repentance"
+  },
+  "पछितावै": {
+    "hi": "पछताता है/पश्चाताप करता है",
+    "en": "regrets, repents"
+  },
+  "पड़ी": {
+    "hi": "पड़ी/फैली",
+    "en": "lay, fell"
+  },
+  "पड़े": {
+    "hi": "पड़े/गिरे",
+    "en": "fell, lay"
+  },
+  "पड़ै": {
+    "hi": "पड़ता है/पड़े",
+    "en": "falls, befalls"
+  },
+  "पढ़ाऊँ": {
+    "hi": "पढ़ाऊँ/सिखाऊँ",
+    "en": "may I teach"
+  },
+  "पढ़ें": {
+    "hi": "पढ़ते हैं/अध्ययन करते हैं",
+    "en": "read, study"
+  },
+  "पढ़ैं": {
+    "hi": "पढ़ते हैं/अध्ययन करते हैं",
+    "en": "read, study"
+  },
+  "पतितपांवन": {
+    "hi": "पतितों को पावन करने वाला",
+    "en": "purifier of the fallen"
+  },
+  "पतिब्रता": {
+    "hi": "पतिव्रता/सती",
+    "en": "faithful wife, chaste woman"
+  },
+  "पतियाइ": {
+    "hi": "प्रतीति/विश्वास",
+    "en": "trust, confidence"
+  },
+  "पतियानां": {
+    "hi": "पत्नी/पतिव्रता",
+    "en": "wife, faithful woman"
+  },
+  "परंम": {
+    "hi": "परम/सर्वोच्च",
+    "en": "supreme"
+  },
+  "परंमनिधि": {
+    "hi": "परम निधि/सर्वोच्च कोष",
+    "en": "supreme treasure"
+  },
+  "परंमपद": {
+    "hi": "परमपद/मोक्ष",
+    "en": "supreme state, liberation"
+  },
+  "परंमांनंदा": {
+    "hi": "परमानंद/आनंद",
+    "en": "supreme bliss"
+  },
+  "परचे": {
+    "hi": "फैले हुए/परिपूर्ण",
+    "en": "spread out, pervading"
+  },
+  "परताप": {
+    "hi": "परताप/महात्म्य/तेज",
+    "en": "glory, majesty"
+  },
+  "परपंच": {
+    "hi": "परपंच/भ्रम-जाल",
+    "en": "worldly illusion, entanglement"
+  },
+  "परपन": {
+    "hi": "परब्रह्म/परम",
+    "en": "Supreme Being, supreme"
+  },
+  "परपूरुष": {
+    "hi": "परम पुरुष/पुरुषोत्तम",
+    "en": "Supreme Person"
+  },
+  "परमहेत": {
+    "hi": "परम हित/परम कल्याण",
+    "en": "supreme welfare, highest good"
+  },
+  "परमिति": {
+    "hi": "परिमिति/सीमा",
+    "en": "limit, measure"
+  },
+  "परमेसुर": {
+    "hi": "परमेश्वर/ईश्वर",
+    "en": "Supreme Lord"
+  },
+  "परसे": {
+    "hi": "परसों (बीता हुआ)",
+    "en": "day before yesterday"
+  },
+  "परसें": {
+    "hi": "परसों (आगामी)",
+    "en": "day after tomorrow"
+  },
+  "परस्पर": {
+    "hi": "परस्पर/आपस में",
+    "en": "mutual, one another"
+  },
+  "परांण": {
+    "hi": "प्राण/श्वास",
+    "en": "breath, life"
+  },
+  "परायौ": {
+    "hi": "पराया/दूसरे का",
+    "en": "stranger's, another's"
+  },
+  "परिकीजै": {
+    "hi": "परखा जाए/जाँचा जाए",
+    "en": "be tested, examined"
+  },
+  "परितेता": {
+    "hi": "परित्राता/रक्षक",
+    "en": "savior, protector"
+  },
+  "परिहोइये": {
+    "hi": "बचा जाए/त्यागा जाए",
+    "en": "be avoided, remain free from"
+  },
+  "पलट": {
+    "hi": "पलट गया/बदल गया",
+    "en": "turned, changed"
+  },
+  "पसर्यौ": {
+    "hi": "फैला/विस्तृत हुआ",
+    "en": "spread out"
+  },
+  "पहराई": {
+    "hi": "पहरेदार/रक्षक",
+    "en": "watchman, guard"
+  },
+  "पहलै": {
+    "hi": "पहले (पहर)/प्रथम",
+    "en": "first"
+  },
+  "पहिचांनि": {
+    "hi": "पहचान/ज्ञान",
+    "en": "recognition, discernment"
+  },
+  "पहिचानि": {
+    "hi": "पहचान/परख",
+    "en": "recognition, discernment"
+  },
+  "पहिरे": {
+    "hi": "पहने/धारण किए",
+    "en": "wore, put on"
+  },
+  "पहुच्या": {
+    "hi": "पहुँचा/प्राप्त हुआ",
+    "en": "reached, arrived"
+  },
+  "पहुप": {
+    "hi": "फूल/पुष्प",
+    "en": "flower"
+  },
+  "पहूँचई": {
+    "hi": "पहुँचाई/प्राप्त की",
+    "en": "reached, attained"
+  },
+  "पाँचौं": {
+    "hi": "पाँचवाँ/पाँचवें",
+    "en": "fifth"
+  },
+  "पांऊँ": {
+    "hi": "पाऊँ/प्राप्त करूँ",
+    "en": "may I obtain"
+  },
+  "पांचूँ": {
+    "hi": "पाँचों/पाँच",
+    "en": "five, all five"
+  },
+  "पांडे": {
+    "hi": "पंडित/पांडे",
+    "en": "Pandey, brahmin priest"
+  },
+  "पांणी": {
+    "hi": "जल/पानी",
+    "en": "water"
+  },
+  "पांन": {
+    "hi": "पान/जल",
+    "en": "betel leaf, water"
+  },
+  "पांनी": {
+    "hi": "जल/पानी",
+    "en": "water"
+  },
+  "पांवन": {
+    "hi": "पावन/पवित्र",
+    "en": "sacred, purifying"
+  },
+  "पांहन": {
+    "hi": "पाषाण/पत्थर",
+    "en": "stone"
+  },
+  "पांहुनौं": {
+    "hi": "पाहुनों/अतिथियों",
+    "en": "guests"
+  },
+  "पाइबौ": {
+    "hi": "पाना/प्राप्त करना",
+    "en": "to obtain, get"
+  },
+  "पाइयैं": {
+    "hi": "पाया जाता है/प्राप्त किया जाता है",
+    "en": "is obtained"
+  },
+  "पाछै": {
+    "hi": "पीछे/अनुसरण में",
+    "en": "behind, after"
+  },
+  "पाटी": {
+    "hi": "पट्टी/पटिया",
+    "en": "tablet, writing board"
+  },
+  "पायौ": {
+    "hi": "पाया/प्राप्त किया",
+    "en": "obtained, found"
+  },
+  "पारं": {
+    "hi": "पार/परे",
+    "en": "across, beyond"
+  },
+  "पारासुर": {
+    "hi": "पराशर ऋषि",
+    "en": "sage Parashara"
+  },
+  "पार्यौ": {
+    "hi": "पार किया/व्यतीत किया",
+    "en": "crossed, passed"
+  },
+  "पावैगा": {
+    "hi": "पाएगा/प्राप्त करेगा",
+    "en": "will obtain"
+  },
+  "पाहुनो": {
+    "hi": "पाहुन/अतिथि",
+    "en": "guest"
+  },
+  "पिंजरू": {
+    "hi": "पिंजरा/शरीर-पिंजर",
+    "en": "cage, bodily cage"
+  },
+  "पिआरों": {
+    "hi": "प्रियजन/प्यारे",
+    "en": "dear ones, beloved"
+  },
+  "पिछांणि": {
+    "hi": "पहचान/जान",
+    "en": "recognize, know"
+  },
+  "पिछोरे": {
+    "hi": "पीछे रह जाने वाला/पिछड़ा",
+    "en": "left behind, backward"
+  },
+  "पिछौरे": {
+    "hi": "पीछे/पिछले भाग में",
+    "en": "behind, in the rear"
+  },
+  "पिपलक": {
+    "hi": "पिपीलिका/चींटी",
+    "en": "ant"
+  },
+  "पिय": {
+    "hi": "प्रिय/पति",
+    "en": "beloved, husband"
+  },
+  "पीआइया": {
+    "hi": "पिलाया/पान कराया",
+    "en": "caused to drink"
+  },
+  "पीछैं": {
+    "hi": "पीछे/बाद में",
+    "en": "behind, afterwards"
+  },
+  "पीड़ियौ": {
+    "hi": "पीड़ित/दुखी किए",
+    "en": "afflicted, tormented"
+  },
+  "पीवत": {
+    "hi": "पीते हुए/पीता है",
+    "en": "drinking"
+  },
+  "पीवनहारे": {
+    "hi": "पीने वाले/पान करने वाले",
+    "en": "drinkers"
+  },
+  "पीवै": {
+    "hi": "पीता है/पान करता है",
+    "en": "drinks"
+  },
+  "पुगी": {
+    "hi": "पहुँची/आ पहुँची",
+    "en": "arrived, reached"
+  },
+  "पुन्य": {
+    "hi": "पुण्य/पुनीत कर्म",
+    "en": "merit, virtue"
+  },
+  "पुरवन": {
+    "hi": "पूर्व/प्रथम",
+    "en": "former, foremost"
+  },
+  "पुरसलात": {
+    "hi": "परसलात (कठिन पंथ)",
+    "en": "Pursalat, a hard path"
+  },
+  "पुरांणं": {
+    "hi": "पुराने/प्राचीन",
+    "en": "old, ancient"
+  },
+  "पुरांणां": {
+    "hi": "पुराने/पूर्व के",
+    "en": "old, former"
+  },
+  "पुरांन": {
+    "hi": "पुराण/प्राचीन ग्रंथ",
+    "en": "Purana, ancient scripture"
+  },
+  "पुरांननि": {
+    "hi": "पुराणों में/पुराने ग्रंथों में",
+    "en": "in the Puranas"
+  },
+  "पुरिष": {
+    "hi": "पुरुष/महापुरुष",
+    "en": "person, great being"
+  },
+  "पूंनि": {
+    "hi": "पुण्य/पुण्य कर्म",
+    "en": "merit, virtuous deed"
+  },
+  "पूजिये": {
+    "hi": "पूजा जाता है/पूजिए",
+    "en": "is worshipped"
+  },
+  "पूजियै": {
+    "hi": "पूजा जाए/पूजिए",
+    "en": "is worshipped"
+  },
+  "पेखी": {
+    "hi": "देखी/अवलोकित",
+    "en": "seen, beheld"
+  },
+  "पेख्या": {
+    "hi": "देखा/अवलोकन किया",
+    "en": "saw, perceived"
+  },
+  "पैं": {
+    "hi": "पर/लिए",
+    "en": "for, upon"
+  },
+  "पैंनां": {
+    "hi": "धार/किनारा",
+    "en": "sharp edge"
+  },
+  "प्यंड": {
+    "hi": "पिंड/शरीर/देह",
+    "en": "body, mass"
+  },
+  "प्यारो": {
+    "hi": "प्यारे/प्रिय",
+    "en": "dear, beloved"
+  },
+  "प्रकासा": {
+    "hi": "प्रकाश/रोशनी",
+    "en": "light, radiance"
+  },
+  "प्रगटसि": {
+    "hi": "प्रकट होती है/दिखाई देती है",
+    "en": "becomes manifest"
+  },
+  "प्रणतंत": {
+    "hi": "प्रणत/नम्र",
+    "en": "humble, bowed"
+  },
+  "प्रतंग्या": {
+    "hi": "अंग-प्रत्यंग/संकल्प",
+    "en": "limbs, inner resolve"
+  },
+  "प्रतिपारि": {
+    "hi": "विपरीत/पार",
+    "en": "opposite, across"
+  },
+  "प्रतिब्यंबं": {
+    "hi": "प्रतिबिंब/छाया",
+    "en": "reflection"
+  },
+  "प्रबल": {
+    "hi": "प्रबल/तीव्र",
+    "en": "powerful, intense"
+  },
+  "प्रमात्मां": {
+    "hi": "परमात्मा/परम आत्मा",
+    "en": "Supreme Soul"
+  },
+  "प्रमुचित": {
+    "hi": "मुक्त/प्रमुक्त",
+    "en": "liberated, released"
+  },
+  "प्ररगटि": {
+    "hi": "प्रकट/प्रगट",
+    "en": "manifest, revealed"
+  },
+  "प्रहलाद": {
+    "hi": "प्रह्लाद",
+    "en": "Prahlada"
+  },
+  "प्रांणि": {
+    "hi": "प्राणी/जीव",
+    "en": "creature, living being"
+  },
+  "प्रांन": {
+    "hi": "प्राण/जीवन",
+    "en": "life, breath"
+  },
+  "प्रापति": {
+    "hi": "प्राप्ति/उपलब्धि",
+    "en": "attainment"
+  },
+  "प्रितमां": {
+    "hi": "प्रतिमा/मूर्ति",
+    "en": "image, idol"
+  },
+  "फंध": {
+    "hi": "फंदा/जाल",
+    "en": "trap, snare"
+  },
+  "फंधा": {
+    "hi": "फंदा/जाल",
+    "en": "noose, trap"
+  },
+  "फरेस्ता": {
+    "hi": "फरिश्ता/देवदूत",
+    "en": "angel"
+  },
+  "फाँसा": {
+    "hi": "फंदा/फाँसी",
+    "en": "noose, snare"
+  },
+  "फाटे": {
+    "hi": "फटता है/टूटता है",
+    "en": "splits, tears"
+  },
+  "फाटै": {
+    "hi": "फटता है/टूटता है",
+    "en": "splits, tears"
+  },
+  "फाट्यौ": {
+    "hi": "फाड़ा गया/चीरा गया",
+    "en": "was torn, split"
+  },
+  "फार": {
+    "hi": "फल/परिणाम",
+    "en": "fruit, outcome"
+  },
+  "फिकर": {
+    "hi": "चिंता/फिक्र",
+    "en": "worry, concern"
+  },
+  "फिर्यौ": {
+    "hi": "फिरता है/भ्रमण करता है",
+    "en": "wanders, turns around"
+  },
+  "फुनी": {
+    "hi": "फिर/पुनः",
+    "en": "again, once more"
+  },
+  "फुरमांन": {
+    "hi": "फरमान/आदेश",
+    "en": "command, decree"
+  },
+  "फेड़े": {
+    "hi": "पंख/पर",
+    "en": "wings, feathers"
+  },
+  "ब": {
+    "hi": "भी/और",
+    "en": "also, and"
+  },
+  "बँगला": {
+    "hi": "बंगला/महल",
+    "en": "bungalow, palace"
+  },
+  "बँधीं": {
+    "hi": "बँधी/बंधी हुई",
+    "en": "tied, bound"
+  },
+  "बंदत": {
+    "hi": "बंदना करते हुए/प्रणाम करते हुए",
+    "en": "bowing, worshipping"
+  },
+  "बंदे": {
+    "hi": "बंदे/दास/भक्त",
+    "en": "servant, devotee"
+  },
+  "बखांनीं": {
+    "hi": "बखानना/वर्णन करना",
+    "en": "to praise, describe"
+  },
+  "बखांनै": {
+    "hi": "बखानता है/वर्णन करता है",
+    "en": "praises, describes"
+  },
+  "बखांनैं": {
+    "hi": "बखानें/वर्णन करें",
+    "en": "praise, describe"
+  },
+  "बगदालिम": {
+    "hi": "बगदालि (ऋषि)",
+    "en": "sage Bagdali"
+  },
+  "बची": {
+    "hi": "बची/शेष रही",
+    "en": "remained, survived"
+  },
+  "बटक": {
+    "hi": "बट/वट वृक्ष",
+    "en": "banyan tree"
+  },
+  "बठाड़": {
+    "hi": "बैठक/बैठने का स्थान",
+    "en": "seat, sitting place"
+  },
+  "बड़ावै": {
+    "hi": "बढ़ाता है/बड़ा करता है",
+    "en": "increases, magnifies"
+  },
+  "बड़ै": {
+    "hi": "बड़े/बड़प्पन",
+    "en": "great, greatness"
+  },
+  "बड़ैं": {
+    "hi": "बड़े/श्रेष्ठ",
+    "en": "elder, great"
+  },
+  "बढ़ाई": {
+    "hi": "बढ़ाई/प्रशंसा",
+    "en": "praise, magnification"
+  },
+  "बढ़ै": {
+    "hi": "बढ़ता है/बढ़ता जाता है",
+    "en": "increases, grows"
+  },
+  "बणजारिया": {
+    "hi": "बंजारा/बंजारा व्यापारी",
+    "en": "Banjara, itinerant trader"
+  },
+  "बतन": {
+    "hi": "बर्तन/पात्र",
+    "en": "vessel, pot"
+  },
+  "बतांऊँ": {
+    "hi": "बताऊँ/बताता हूँ",
+    "en": "may I tell"
+  },
+  "बताई": {
+    "hi": "बताई/कही",
+    "en": "told, said"
+  },
+  "बतावो": {
+    "hi": "बताओ/बताइए",
+    "en": "tell"
+  },
+  "बदनजर": {
+    "hi": "बुरी नज़र/बदनज़र",
+    "en": "evil eye, bad look"
+  },
+  "बदलै": {
+    "hi": "बदलता है/बदले में देता है",
+    "en": "exchanges, changes"
+  },
+  "बनराइं": {
+    "hi": "वन-लता/वनस्पति",
+    "en": "forest creeper, plant"
+  },
+  "बनावै": {
+    "hi": "बनाता है/रचता है",
+    "en": "makes, assumes"
+  },
+  "बनिजारा": {
+    "hi": "बंजारा/व्यापारी",
+    "en": "Banjara, trader"
+  },
+  "बनिजारौ": {
+    "hi": "बंजारा/व्यापारी",
+    "en": "Banjara, trader"
+  },
+  "बपुरौ": {
+    "hi": "बपुरा/दीन",
+    "en": "poor, wretched"
+  },
+  "बभीषन": {
+    "hi": "विभीषण",
+    "en": "Vibhishana"
+  },
+  "बमेक": {
+    "hi": "ब्रह्म-एक/एक ब्रह्म",
+    "en": "the one Brahman"
+  },
+  "बरजि": {
+    "hi": "बरज/मना कर",
+    "en": "forbid, refrain"
+  },
+  "बरसे": {
+    "hi": "बरसता है/वर्षा करता है",
+    "en": "rains"
+  },
+  "बलदवा": {
+    "hi": "बैल/बलदेव",
+    "en": "bullock, Baladeva"
+  },
+  "बलहीना": {
+    "hi": "बलहीन/शक्तिहीन",
+    "en": "powerless, weak"
+  },
+  "बलिहारा": {
+    "hi": "बलिहार/बलि जाने वाला",
+    "en": "devoted, sacrificed to"
+  },
+  "बसदेव": {
+    "hi": "वासुदेव",
+    "en": "Vasudeva"
+  },
+  "बसिष्टि": {
+    "hi": "वशिष्ठ ऋषि",
+    "en": "sage Vashishtha"
+  },
+  "बसेक": {
+    "hi": "विशेष/विशेषतः",
+    "en": "special, especially"
+  },
+  "बाँधे": {
+    "hi": "बाँधे/बंधन में",
+    "en": "tied, bound"
+  },
+  "बाँध्यौ": {
+    "hi": "बाँधा/बंधन किया",
+    "en": "tied, bound"
+  },
+  "बांटि": {
+    "hi": "बाँटकर/विभाजित करके",
+    "en": "distributing, dividing"
+  },
+  "बांधू": {
+    "hi": "बाँधूँ/बंधन करूँ",
+    "en": "may I bind"
+  },
+  "बांध्यौ": {
+    "hi": "बाँधा/बंधन किया",
+    "en": "tied, bound"
+  },
+  "बांनि": {
+    "hi": "वाणी/भाषा",
+    "en": "speech, language"
+  },
+  "बांनीं": {
+    "hi": "बाँटी/विभाजित",
+    "en": "divided, distributed"
+  },
+  "बांमदेव": {
+    "hi": "वामदेव ऋषि",
+    "en": "sage Vamadeva"
+  },
+  "बाकै": {
+    "hi": "बाकी/शेष",
+    "en": "remaining, left over"
+  },
+  "बाटै": {
+    "hi": "मार्ग/रास्ता",
+    "en": "path, way"
+  },
+  "बाधें": {
+    "hi": "बाधाएँ/रुकावटें",
+    "en": "obstacles, bonds"
+  },
+  "बाधै": {
+    "hi": "बाधता है/बाँधता है",
+    "en": "obstructs, binds"
+  },
+  "बाधौ": {
+    "hi": "बाधा/बंधन",
+    "en": "obstruction, bondage"
+  },
+  "बापुरौ": {
+    "hi": "बपुरा/दीन",
+    "en": "poor, wretched"
+  },
+  "बारनूँ": {
+    "hi": "हाथी/वारण",
+    "en": "elephant"
+  },
+  "बारूणी": {
+    "hi": "मदिरा/बारुणी",
+    "en": "wine, liquor"
+  },
+  "बालमीक": {
+    "hi": "वाल्मीकि",
+    "en": "Valmiki"
+  },
+  "बालमीकौं": {
+    "hi": "वाल्मीकि को/वाल्मीकि",
+    "en": "Valmiki"
+  },
+  "बिकट": {
+    "hi": "विकट/भयंकर",
+    "en": "formidable, terrible"
+  },
+  "बिकांनूं": {
+    "hi": "बिकना/बेचा जाना",
+    "en": "to be sold"
+  },
+  "बिगता": {
+    "hi": "बिगड़ा/नष्ट हुआ",
+    "en": "spoiled, ruined"
+  },
+  "बिगति": {
+    "hi": "विकृति/दुर्गति",
+    "en": "distortion, bad state"
+  },
+  "बिगरां": {
+    "hi": "बिगड़ूँ/बिगाड़ूँ",
+    "en": "be spoiled, corrupt"
+  },
+  "बिगरावै": {
+    "hi": "बिगाड़ता है/नष्ट करता है",
+    "en": "spoils, ruins"
+  },
+  "बिगाइया": {
+    "hi": "बिगाड़ने वाले/दोषी",
+    "en": "corrupters, offenders"
+  },
+  "बिगारी": {
+    "hi": "बिगाड़/विकृति",
+    "en": "corruption, ruin"
+  },
+  "बिगार्यौ": {
+    "hi": "बिगाड़ा/नष्ट किया",
+    "en": "spoiled, ruined"
+  },
+  "बिघनोघ": {
+    "hi": "विघ्नौघ/विघ्न-समूह",
+    "en": "multitude of obstacles"
+  },
+  "बिचारं": {
+    "hi": "विचार/सोच",
+    "en": "thought, consideration"
+  },
+  "बिचारिये": {
+    "hi": "विचार करना चाहिए/विचारिए",
+    "en": "one should consider"
+  },
+  "बिचारूँ": {
+    "hi": "विचारूँ/सोचूँ",
+    "en": "may I consider"
+  },
+  "बिचारैं": {
+    "hi": "विचारते हैं/सोचते हैं",
+    "en": "consider, think"
+  },
+  "बिचार्यौ": {
+    "hi": "विचारा/सोचा",
+    "en": "considered, thought"
+  },
+  "बिचित्र": {
+    "hi": "विचित्र/अद्भुत",
+    "en": "strange, wondrous"
+  },
+  "बिछोहै": {
+    "hi": "वियोग/बिछोह से",
+    "en": "separation, pangs of separation"
+  },
+  "बिजय": {
+    "hi": "विजय",
+    "en": "victory"
+  },
+  "बिटार्यौ": {
+    "hi": "दूषित किया/बिगाड़ा",
+    "en": "defiled, spoiled"
+  },
+  "बिड़द": {
+    "hi": "विरोध/विरुद्ध",
+    "en": "opposition, contrary"
+  },
+  "बिदारि": {
+    "hi": "विदारकर/फाड़कर",
+    "en": "tearing away, removing"
+  },
+  "बिदुर": {
+    "hi": "विदुर",
+    "en": "Vidura"
+  },
+  "बिनवैं": {
+    "hi": "विनती करें/प्रार्थना करें",
+    "en": "plead, entreat"
+  },
+  "बिनसै": {
+    "hi": "नष्ट होता है/मिटता है",
+    "en": "perishes, vanishes"
+  },
+  "बिनांउं": {
+    "hi": "बिना कारण/बिना",
+    "en": "without cause, without"
+  },
+  "बिबधि": {
+    "hi": "बुद्धि/विबुध",
+    "en": "intellect, wise"
+  },
+  "बिबिध": {
+    "hi": "विविध/अनेक प्रकार",
+    "en": "diverse, various"
+  },
+  "बिभचारनीं": {
+    "hi": "विभचारिणी/दुराचारिणी स्त्री",
+    "en": "unchaste woman, adulteress"
+  },
+  "बिभागी": {
+    "hi": "विभागी/भागीदार",
+    "en": "participant, partaker"
+  },
+  "बिमुख": {
+    "hi": "विमुख/विरक्त",
+    "en": "turned away, alienated"
+  },
+  "बियाधि": {
+    "hi": "व्याधि/रोग",
+    "en": "disease, ailment"
+  },
+  "बिरंच": {
+    "hi": "विरंच/ब्रह्मा",
+    "en": "Brahma, the creator"
+  },
+  "बिरख": {
+    "hi": "वृक्ष/पेड़",
+    "en": "tree"
+  },
+  "बिरधि": {
+    "hi": "वृद्ध/बूढ़ा",
+    "en": "old, aged"
+  },
+  "बिरिजित": {
+    "hi": "विराजित/विजित",
+    "en": "resplendent, conquered"
+  },
+  "बिलंबन": {
+    "hi": "विलंब/देरी",
+    "en": "delay"
+  },
+  "बिलंबा": {
+    "hi": "विलंब/देरी",
+    "en": "delay"
+  },
+  "बिलंबे": {
+    "hi": "विलंब/देरी",
+    "en": "delays"
+  },
+  "बिलासा": {
+    "hi": "विलास/भोग-विलास",
+    "en": "luxury, pleasure"
+  },
+  "बिश्न": {
+    "hi": "विष्णु",
+    "en": "Vishnu"
+  },
+  "बिश्रांम": {
+    "hi": "विश्राम/आराम",
+    "en": "rest, repose"
+  },
+  "बिषिया": {
+    "hi": "विषय-भोग/विषया",
+    "en": "sensual pleasure"
+  },
+  "बिष्या": {
+    "hi": "विषय-भोग/विषया",
+    "en": "sensual pleasure"
+  },
+  "बिष्यादिक": {
+    "hi": "विषयादिक/विषय-भोग आदि",
+    "en": "sense objects and pleasures"
+  },
+  "बिसन": {
+    "hi": "विष्णु",
+    "en": "Vishnu"
+  },
+  "बिसरै": {
+    "hi": "भूल जाता है/विस्मृत होता है",
+    "en": "is forgotten"
+  },
+  "बिसवास": {
+    "hi": "विश्वास/भरोसा",
+    "en": "trust, faith"
+  },
+  "बिसारि": {
+    "hi": "भुलाकर/विस्मृत करके",
+    "en": "forgetting, having forgotten"
+  },
+  "बिसारी": {
+    "hi": "भूली/विस्मृत की",
+    "en": "forgot, forsaken"
+  },
+  "बिसारीं": {
+    "hi": "भूलना/विस्मृत करना",
+    "en": "forget"
+  },
+  "बिसार्यौ": {
+    "hi": "भूलाया/विस्मृत किया",
+    "en": "forgot, neglected"
+  },
+  "बिसियार": {
+    "hi": "विषय-व्यवहार/विषयी",
+    "en": "worldly affair, sensual"
+  },
+  "बिसेष": {
+    "hi": "विशेष/खास",
+    "en": "special, particular"
+  },
+  "बिस्तार": {
+    "hi": "विस्तार/फैलाव",
+    "en": "expansion, extent"
+  },
+  "बिहंडनकारी": {
+    "hi": "विखंडनकारी/नाश करने वाला",
+    "en": "destructive, disintegrating"
+  },
+  "बिहूंन": {
+    "hi": "विहीन/रहित",
+    "en": "devoid of, bereft"
+  },
+  "बिहूंनां": {
+    "hi": "विहीन/रहित",
+    "en": "devoid, bereft"
+  },
+  "बीचारी": {
+    "hi": "विचारवती/विचार करने वाली",
+    "en": "reflective, considering"
+  },
+  "बीचारू": {
+    "hi": "विचार करने वाला/विचारक",
+    "en": "one who reflects, thinker"
+  },
+  "बीठल": {
+    "hi": "विट्ठल/विठोबा",
+    "en": "Vitthal, Vithoba"
+  },
+  "बीरां": {
+    "hi": "वीर/वीर पुरुष",
+    "en": "heroes, warriors"
+  },
+  "बूझा": {
+    "hi": "समझा/जाना",
+    "en": "understood, known"
+  },
+  "बूझी": {
+    "hi": "समझी/जानी",
+    "en": "understood, realized"
+  },
+  "बूड़ी": {
+    "hi": "बूढ़ी/वृद्ध",
+    "en": "old woman"
+  },
+  "बेअकलि": {
+    "hi": "बेअक्ली/मूर्खता",
+    "en": "foolishness"
+  },
+  "बेगमपुर": {
+    "hi": "निरंकार का नगर",
+    "en": "Begumpur, city of the Formless"
+  },
+  "बेदियांनत": {
+    "hi": "बेईमान/अधर्मी",
+    "en": "dishonest, faithless"
+  },
+  "बेधियो": {
+    "hi": "बेधा/छेदा",
+    "en": "pierced"
+  },
+  "बेधियौ": {
+    "hi": "बेधा/छेदा",
+    "en": "pierced"
+  },
+  "बेनजरि": {
+    "hi": "बुरी नज़र/बेनजर",
+    "en": "evil eye, evil gaze"
+  },
+  "बेबखत": {
+    "hi": "असमय/बेबख्त",
+    "en": "untimely, ill-fated"
+  },
+  "बेमिहर": {
+    "hi": "बेमेहर/निर्दयी",
+    "en": "merciless, cruel"
+  },
+  "बेसास": {
+    "hi": "बेभरोसा/विश्वासहीन",
+    "en": "faithless, without trust"
+  },
+  "बैकुंठ": {
+    "hi": "वैकुंठ/विष्णुलोक",
+    "en": "Vaikuntha, Vishnu's heaven"
+  },
+  "बैकुंठा": {
+    "hi": "वैकुंठ/विष्णुलोक",
+    "en": "Vaikuntha"
+  },
+  "बैठो": {
+    "hi": "बैठा/बैठ गया",
+    "en": "sat down"
+  },
+  "बैद": {
+    "hi": "वैद्य/चिकित्सक",
+    "en": "physician, healer"
+  },
+  "बैरागणि": {
+    "hi": "वैरागिणी/विरक्त स्त्री",
+    "en": "(raga Gauri Bairagini)"
+  },
+  "बैश्नौं": {
+    "hi": "वैष्णव/भगवान",
+    "en": "Vaishnava, Lord"
+  },
+  "बैसनो": {
+    "hi": "बैठना/बास",
+    "en": "to sit, dwell"
+  },
+  "बोया": {
+    "hi": "बोया/बीज बोया",
+    "en": "sowed"
+  },
+  "बोलतां": {
+    "hi": "बोलते हुए/बोलने से",
+    "en": "speaking, by speaking"
+  },
+  "बोलैं": {
+    "hi": "बोलें/कहें",
+    "en": "speak, say"
+  },
+  "ब्यंद": {
+    "hi": "वेद/ज्ञान",
+    "en": "Veda, knowledge"
+  },
+  "ब्यंव": {
+    "hi": "बिंब/रूप",
+    "en": "image, form"
+  },
+  "ब्यदै": {
+    "hi": "त्यागता है/अलग करता है",
+    "en": "rejects, sets aside"
+  },
+  "ब्याकरन": {
+    "hi": "व्याकरण/वेदांग",
+    "en": "grammar"
+  },
+  "ब्याकुल": {
+    "hi": "व्याकुल/व्यथित",
+    "en": "distraught, distressed"
+  },
+  "ब्याधि": {
+    "hi": "व्याधि/रोग/कष्ट",
+    "en": "affliction, disease"
+  },
+  "ब्याध्य": {
+    "hi": "रोग/व्याधि",
+    "en": "disease, ailment"
+  },
+  "ब्यापक": {
+    "hi": "व्यापक/सर्वव्यापी",
+    "en": "pervasive, all-pervading"
+  },
+  "ब्यापत": {
+    "hi": "व्याप्त/व्याप्त हैं",
+    "en": "pervading, present throughout"
+  },
+  "ब्यापि": {
+    "hi": "व्यापी/व्याप्त",
+    "en": "pervading"
+  },
+  "ब्यापै": {
+    "hi": "व्यापता है/आ घेरता है",
+    "en": "pervades, besets"
+  },
+  "ब्यास": {
+    "hi": "व्यास/वेदव्यास",
+    "en": "Vyasa"
+  },
+  "ब्यौपार": {
+    "hi": "व्यापार/व्यवसाय",
+    "en": "business, trade"
+  },
+  "ब्यौहार": {
+    "hi": "व्यवहार/आचरण",
+    "en": "behavior, conduct"
+  },
+  "ब्रत": {
+    "hi": "व्रत/उपवास",
+    "en": "vow, fast"
+  },
+  "ब्रहमन": {
+    "hi": "ब्राह्मण",
+    "en": "Brahmin"
+  },
+  "ब्रह्मड": {
+    "hi": "ब्रह्मांड",
+    "en": "universe"
+  },
+  "ब्रह्ममेक": {
+    "hi": "ब्रह्म-एक/एक ब्रह्म",
+    "en": "the one Brahman"
+  },
+  "ब्रिद": {
+    "hi": "व्रत/संकल्प",
+    "en": "vow, resolve"
+  },
+  "भँवर": {
+    "hi": "भँवर/भ्रम-चक्र",
+    "en": "whirlpool, delusion"
+  },
+  "भंमदेस": {
+    "hi": "भ्रम-देश/भ्रम का लोक",
+    "en": "land of delusion"
+  },
+  "भइयो": {
+    "hi": "भाई/भाइयों",
+    "en": "brother, brothers"
+  },
+  "भखैं": {
+    "hi": "भक्षण करते हैं/खाते हैं",
+    "en": "devour, eat"
+  },
+  "भगितते": {
+    "hi": "भक्ति से/भक्ति द्वारा",
+    "en": "by devotion"
+  },
+  "भटकावै": {
+    "hi": "भटकाता है/भ्रमित करता है",
+    "en": "leads astray"
+  },
+  "भणत": {
+    "hi": "कहते हुए/भणन करते हुए",
+    "en": "saying, reciting"
+  },
+  "भणि": {
+    "hi": "कहकर/भणन करके",
+    "en": "saying, reciting"
+  },
+  "भणैं": {
+    "hi": "कहें/भणन करें",
+    "en": "say, recite"
+  },
+  "भरमाई": {
+    "hi": "भ्रमित/मोहित",
+    "en": "deluded"
+  },
+  "भरमाया": {
+    "hi": "भ्रमित किया/मोहित किया",
+    "en": "deluded, bewildered"
+  },
+  "भरमो": {
+    "hi": "भ्रम/मोह",
+    "en": "delusion, error"
+  },
+  "भरिदेसी": {
+    "hi": "देश भरने वाला/भरपूर",
+    "en": "filling the land"
+  },
+  "भरिष": {
+    "hi": "भरता है/पोषित करता है",
+    "en": "fills, sustains"
+  },
+  "भरोस": {
+    "hi": "भरोसा/विश्वास",
+    "en": "trust, reliance"
+  },
+  "भरोसा": {
+    "hi": "भरोसा/विश्वास",
+    "en": "trust, reliance"
+  },
+  "भरोसै": {
+    "hi": "भरोसा रखता है/विश्वास करता है",
+    "en": "trusts, relies"
+  },
+  "भर्यौ": {
+    "hi": "भरा हुआ/भरा गया",
+    "en": "filled"
+  },
+  "भलौ": {
+    "hi": "भला/अच्छा",
+    "en": "good, beneficial"
+  },
+  "भवर": {
+    "hi": "भ्रमर/भौंरा",
+    "en": "bee, black bee"
+  },
+  "भांमिनी": {
+    "hi": "भामिनी/स्त्री",
+    "en": "woman, passionate woman"
+  },
+  "भागा": {
+    "hi": "भागा/दौड़ा",
+    "en": "ran away"
+  },
+  "भाजि": {
+    "hi": "भागकर/दौड़कर",
+    "en": "fleeing, having run"
+  },
+  "भाजै": {
+    "hi": "भागता नहीं/छोड़ता नहीं",
+    "en": "does not flee, does not forsake"
+  },
+  "भारज्या": {
+    "hi": "भार/भारीपन",
+    "en": "weight, burden"
+  },
+  "भारू": {
+    "hi": "भार/बोझ",
+    "en": "burden, load"
+  },
+  "भिख्यात": {
+    "hi": "प्रसिद्ध/विख्यात",
+    "en": "renowned, well-known"
+  },
+  "भीषम": {
+    "hi": "भीष्म",
+    "en": "Bhishma"
+  },
+  "भुअंग": {
+    "hi": "भुजंग/सर्प",
+    "en": "serpent"
+  },
+  "भुअंगा": {
+    "hi": "भुजंग/सर्प",
+    "en": "serpent"
+  },
+  "भुगता": {
+    "hi": "भुगतता है/सहता है",
+    "en": "suffers, experiences"
+  },
+  "भुला": {
+    "hi": "भुला/भूल गया",
+    "en": "forgotten, deluded"
+  },
+  "भुलाना": {
+    "hi": "भुलाना/विस्मरण",
+    "en": "forgetting, delusion"
+  },
+  "भुवपाल": {
+    "hi": "भुवनपाल/राजा",
+    "en": "king, lord of the earth"
+  },
+  "भूले": {
+    "hi": "भूले/भूल गए",
+    "en": "forgotten, deluded"
+  },
+  "भेर": {
+    "hi": "भेद/रहस्य",
+    "en": "secret, mystery"
+  },
+  "भेवा": {
+    "hi": "भेदभाव/भेद",
+    "en": "discrimination, difference"
+  },
+  "भेष": {
+    "hi": "वेश/रूप",
+    "en": "guise, appearance"
+  },
+  "भैरूँ": {
+    "hi": "भैरव राग",
+    "en": "Bhairava musical mode"
+  },
+  "भोरे": {
+    "hi": "भोर/भ्रम",
+    "en": "dawn, delusion"
+  },
+  "भ्रंम": {
+    "hi": "भ्रम/मोह",
+    "en": "confusion, delusion"
+  },
+  "भ्रिग": {
+    "hi": "भृंग/भौंरा",
+    "en": "bee"
+  },
+  "भ्रिगु": {
+    "hi": "भृगु ऋषि",
+    "en": "sage Bhrigu"
+  },
+  "मंगल": {
+    "hi": "मंगल/कल्याण",
+    "en": "auspiciousness, welfare"
+  },
+  "मंगिया": {
+    "hi": "माँगा/मंगवाया",
+    "en": "asked for, summoned"
+  },
+  "मंझि": {
+    "hi": "बीच में/मध्य में",
+    "en": "in the middle"
+  },
+  "मंदे": {
+    "hi": "मंदे/नीच कर्म",
+    "en": "base, lowly deeds"
+  },
+  "मगनहारू": {
+    "hi": "मग्न/मस्त",
+    "en": "absorbed, immersed"
+  },
+  "मतिवाला": {
+    "hi": "मतिवाला/उन्मत्त",
+    "en": "intoxicated, frenzied"
+  },
+  "मतीं": {
+    "hi": "बुद्धिमान/मतिमान",
+    "en": "wise, intelligent"
+  },
+  "मधुकीटभारी": {
+    "hi": "मधुमक्खियों से भारी",
+    "en": "heavy with honeybees"
+  },
+  "मनवां": {
+    "hi": "मन/मनवा",
+    "en": "mind"
+  },
+  "मनिख": {
+    "hi": "मनुष्य/मानव",
+    "en": "human being"
+  },
+  "मनीं": {
+    "hi": "मानी/मानते हैं",
+    "en": "believe, accept"
+  },
+  "मनुज": {
+    "hi": "मनुज/मनुष्य",
+    "en": "human, man"
+  },
+  "मनेवं": {
+    "hi": "मनोवांछित/मन में बसा",
+    "en": "dwelling in the mind, desired"
+  },
+  "ममिता": {
+    "hi": "ममता/मोह",
+    "en": "attachment, possessiveness"
+  },
+  "मरियत": {
+    "hi": "मरता है/मृत्यु को प्राप्त होता है",
+    "en": "dies"
+  },
+  "मरियें": {
+    "hi": "मरें/मृत्यु पाएँ",
+    "en": "die"
+  },
+  "मरूँ": {
+    "hi": "मरूँ/मृत्यु पाऊँ",
+    "en": "may I die"
+  },
+  "मलयागिर": {
+    "hi": "मलयगिरि/मलय पर्वत",
+    "en": "Malaya mountain"
+  },
+  "मलियागिर": {
+    "hi": "मलयागिरि/मलय पर्वत",
+    "en": "Malaya mountain"
+  },
+  "महातम": {
+    "hi": "महात्म्य/महिमा",
+    "en": "greatness, glory"
+  },
+  "महादैवी": {
+    "hi": "महादेवी/महामाया",
+    "en": "great goddess, Mahamaya"
+  },
+  "महाबिषई": {
+    "hi": "महाविषयी/अत्यंत विषयासक्त",
+    "en": "deeply sensual, world-entangled"
+  },
+  "महिमां": {
+    "hi": "महिमा/महात्म्य",
+    "en": "glory, greatness"
+  },
+  "महियां": {
+    "hi": "पृथ्वी पर/मही में",
+    "en": "on earth, in the world"
+  },
+  "माँही": {
+    "hi": "मध्य में/में (माँहि)",
+    "en": "in, within"
+  },
+  "मां": {
+    "hi": "में/मध्य",
+    "en": "in, within"
+  },
+  "मांडै": {
+    "hi": "रचता है/माँड़ता है",
+    "en": "creates, arranges"
+  },
+  "मांन": {
+    "hi": "मान/आदर",
+    "en": "honor, respect"
+  },
+  "मांनत": {
+    "hi": "मानता है/स्वीकार करता है",
+    "en": "accepts, regards"
+  },
+  "मांनां": {
+    "hi": "माना/स्वीकार किया",
+    "en": "accepted, regarded"
+  },
+  "मांनि": {
+    "hi": "मानकर/समझकर",
+    "en": "considering, accepting"
+  },
+  "मांनियै": {
+    "hi": "मानिए/स्वीकार कीजिए",
+    "en": "one should accept, regard"
+  },
+  "मांनियैं": {
+    "hi": "मानें/स्वीकार करें",
+    "en": "accept, regard"
+  },
+  "मांनी": {
+    "hi": "मानने वाला/मान्य",
+    "en": "accepting, honored"
+  },
+  "मांनीं": {
+    "hi": "मानी/स्वीकार की",
+    "en": "accepted, agreed"
+  },
+  "मांनूं": {
+    "hi": "मानूँ/समझूँ",
+    "en": "I consider, accept"
+  },
+  "मांनैं": {
+    "hi": "मानें/समझें",
+    "en": "accept, consider"
+  },
+  "मांहीं": {
+    "hi": "में/मध्य में",
+    "en": "in, within"
+  },
+  "माछला": {
+    "hi": "मछली/मत्स्य",
+    "en": "fish"
+  },
+  "मानिषा": {
+    "hi": "मानव/मनुष्य",
+    "en": "human being"
+  },
+  "मानैं": {
+    "hi": "मानता है/स्वीकार करता है",
+    "en": "accepts, believes"
+  },
+  "मान्यो": {
+    "hi": "माना/स्वीकार किया",
+    "en": "accepted, believed"
+  },
+  "माबूँद": {
+    "hi": "विद्यमान/उपस्थित",
+    "en": "present, existent"
+  },
+  "मारकंडेय": {
+    "hi": "मार्कंडेय ऋषि",
+    "en": "sage Markandeya"
+  },
+  "मार्यौ": {
+    "hi": "मारा/दंडित किया",
+    "en": "killed, struck"
+  },
+  "मिग्र": {
+    "hi": "मृग/हिरण",
+    "en": "deer"
+  },
+  "मिटी": {
+    "hi": "मिटी/मिट गई",
+    "en": "erased, vanished"
+  },
+  "मिट्यौ": {
+    "hi": "मिट गया/समाप्त हुआ",
+    "en": "vanished, ceased"
+  },
+  "मिलावैगा": {
+    "hi": "मिलाएगा/एक करेगा",
+    "en": "will unite, merge"
+  },
+  "मिलैं": {
+    "hi": "मिलें/मिलना",
+    "en": "meet, unite"
+  },
+  "मिल्यौ": {
+    "hi": "मिला/प्राप्त हुआ",
+    "en": "met, obtained"
+  },
+  "मिृति": {
+    "hi": "मृत्यु/मृति",
+    "en": "death"
+  },
+  "मुंड़ायौ": {
+    "hi": "मुंडाया/सिर मुंडाया",
+    "en": "shaved the head"
+  },
+  "मुकती": {
+    "hi": "मुक्ति/मुक्त",
+    "en": "liberation, liberated"
+  },
+  "मुगध": {
+    "hi": "मुग्ध/मोहित",
+    "en": "enchanted, infatuated"
+  },
+  "मुचत": {
+    "hi": "मुक्त/छूटता नहीं",
+    "en": "released, not abandoned"
+  },
+  "मुड़ायें": {
+    "hi": "मुंडाएँ/सिर मुंडवाएँ",
+    "en": "shave heads"
+  },
+  "मुरारी": {
+    "hi": "मुरारी/कृष्ण",
+    "en": "Murari, Lord Krishna"
+  },
+  "मुसियत": {
+    "hi": "मुसीबत/कष्ट",
+    "en": "trouble, hardship"
+  },
+  "मूँड": {
+    "hi": "सिर/मूँड़",
+    "en": "head, shaven head"
+  },
+  "मूंड़": {
+    "hi": "सिर/मूँड़",
+    "en": "head"
+  },
+  "मूंरति": {
+    "hi": "मूर्ति/प्रतिमा",
+    "en": "image, idol"
+  },
+  "मूंवां": {
+    "hi": "मुक्ति/मुक्त होकर",
+    "en": "liberation, freed"
+  },
+  "मूरिख": {
+    "hi": "मूर्ख/अज्ञानी",
+    "en": "fool, ignorant"
+  },
+  "मृजादा": {
+    "hi": "मर्यादा/सीमा",
+    "en": "boundary, moral limit"
+  },
+  "मेटहु": {
+    "hi": "मिटाओ/दूर करो",
+    "en": "remove, erase"
+  },
+  "मेरैं": {
+    "hi": "मेरे/मुझमें",
+    "en": "mine, in me"
+  },
+  "मेरौ": {
+    "hi": "मेरा/मेरे",
+    "en": "my"
+  },
+  "मेवं": {
+    "hi": "मेरा/मेरे",
+    "en": "my, mine"
+  },
+  "मोचनां": {
+    "hi": "मोचन/मुक्ति",
+    "en": "liberation, release"
+  },
+  "मोपैं": {
+    "hi": "मुझसे/मेरे पास",
+    "en": "from me, with me"
+  },
+  "मोहियौ": {
+    "hi": "मोहित किया/मुग्ध किया",
+    "en": "deluded, fascinated"
+  },
+  "मोहिला": {
+    "hi": "मोहित किया/मुग्ध किया",
+    "en": "deluded, fascinated"
+  },
+  "याकी": {
+    "hi": "उसकी/जिसकी",
+    "en": "its, whose"
+  },
+  "याकै": {
+    "hi": "उसके/उसके पास",
+    "en": "its, of that"
+  },
+  "यामैं": {
+    "hi": "उसमें/उसी में",
+    "en": "in that"
+  },
+  "याही": {
+    "hi": "इसी/इसी से",
+    "en": "this very, by this"
+  },
+  "यूँ": {
+    "hi": "इस प्रकार/इस तरह",
+    "en": "thus, like this"
+  },
+  "येक": {
+    "hi": "एक/एक ही",
+    "en": "one, single"
+  },
+  "येकमेक": {
+    "hi": "एक-एक/एकमेक",
+    "en": "one and one, each one"
+  },
+  "यौं": {
+    "hi": "ऐसे/इस प्रकार",
+    "en": "thus, in this way"
+  },
+  "र": {
+    "hi": "और/भी",
+    "en": "and, also"
+  },
+  "रंजानी": {
+    "hi": "दुखी/रंजित",
+    "en": "grieved, afflicted"
+  },
+  "रंस": {
+    "hi": "रस/आनंद",
+    "en": "relish, pleasure"
+  },
+  "रचावै": {
+    "hi": "रचाता है/सजाता है",
+    "en": "arranges, creates"
+  },
+  "रजांनां": {
+    "hi": "राजाओं/राजन्",
+    "en": "kings, rulers"
+  },
+  "रटणि": {
+    "hi": "रटना/जप",
+    "en": "repeated recitation"
+  },
+  "रथहि": {
+    "hi": "रथ/रथ को",
+    "en": "chariot"
+  },
+  "रमइया": {
+    "hi": "रमैया/राम",
+    "en": "Ramaiya, Ram"
+  },
+  "रमईया": {
+    "hi": "रमैया/राम",
+    "en": "Ramaiya, Ram"
+  },
+  "रमत": {
+    "hi": "रमता/विहार करता",
+    "en": "playing, delighting"
+  },
+  "रमती": {
+    "hi": "रमती/आनंद लेती",
+    "en": "enjoying, sporting"
+  },
+  "रमसि": {
+    "hi": "रमता है/व्याप्त है",
+    "en": "dwells, delights"
+  },
+  "रमां": {
+    "hi": "रमूँ/रमण करूँ",
+    "en": "may I delight, dwell"
+  },
+  "रमिता": {
+    "hi": "रमण करने वाला/प्रेमी",
+    "en": "one who delights, lover"
+  },
+  "रमै": {
+    "hi": "रमता है/आनंद लेता है",
+    "en": "delights, dwells"
+  },
+  "रमैं": {
+    "hi": "रमूँ/रमण करूँ",
+    "en": "may I delight"
+  },
+  "ररौ": {
+    "hi": "राम-नाम/रटन",
+    "en": "repetition of Ram's name"
+  },
+  "रवंनीं": {
+    "hi": "स्त्री/रमणी",
+    "en": "woman"
+  },
+  "रसके": {
+    "hi": "रस/आनंद",
+    "en": "relish, joy"
+  },
+  "रसनां": {
+    "hi": "जीभ/रसना",
+    "en": "tongue"
+  },
+  "रसनीं": {
+    "hi": "जीभ/रसना",
+    "en": "tongue"
+  },
+  "रसयांन": {
+    "hi": "रसिक/रसज्ञ",
+    "en": "connoisseur, lover of taste"
+  },
+  "रसांइन": {
+    "hi": "रसायन/रस-सार",
+    "en": "essence, elixir"
+  },
+  "रहट": {
+    "hi": "रहट/पहिया",
+    "en": "waterwheel, wheel"
+  },
+  "रहण": {
+    "hi": "रहना/निवास",
+    "en": "dwelling, living"
+  },
+  "रहूँ": {
+    "hi": "रहूँ/निवास करूँ",
+    "en": "may I remain, dwell"
+  },
+  "रह्यां": {
+    "hi": "रहते हुए/रहकर",
+    "en": "remaining, living"
+  },
+  "रह्यो": {
+    "hi": "रहा/स्थित रहा",
+    "en": "remained"
+  },
+  "रांवण": {
+    "hi": "रावण",
+    "en": "Ravana"
+  },
+  "राखूँ": {
+    "hi": "रखूँ/रक्षा करूँ",
+    "en": "may I keep"
+  },
+  "राखौ": {
+    "hi": "रखो/बचाओ",
+    "en": "keep, protect"
+  },
+  "राणां": {
+    "hi": "राजाओं/राजन्",
+    "en": "kings, rulers"
+  },
+  "राधौ": {
+    "hi": "राधा/राधेय",
+    "en": "Radha"
+  },
+  "रामका": {
+    "hi": "राम का/राम-भक्त",
+    "en": "of Ram, Ram's beloved"
+  },
+  "रामगरी": {
+    "hi": "रामगरी राग",
+    "en": "Ramgari musical mode"
+  },
+  "रामचंद": {
+    "hi": "रामचंद्र",
+    "en": "Ramachandra"
+  },
+  "रामनाम": {
+    "hi": "राम का नाम",
+    "en": "Ram's name"
+  },
+  "राया": {
+    "hi": "राजा/स्वामी",
+    "en": "king, lord"
+  },
+  "रिजकअ": {
+    "hi": "रिज्क/जीविका",
+    "en": "sustenance, livelihood"
+  },
+  "रिदौ": {
+    "hi": "हृदय/अंतःकरण",
+    "en": "heart, inner being"
+  },
+  "रिधि": {
+    "hi": "ऋद्धि/समृद्धि",
+    "en": "prosperity, magical attainment"
+  },
+  "रिष": {
+    "hi": "ऋषि/ऋषियों",
+    "en": "sages"
+  },
+  "रिषीकेस": {
+    "hi": "ऋषिकेश/नारायण",
+    "en": "Hrishikesha, Lord Vishnu"
+  },
+  "रुकमांगद": {
+    "hi": "रुक्मांगद",
+    "en": "Rukmangada"
+  },
+  "रुण्डमाला": {
+    "hi": "रुंडमाला/मुंडों की माला",
+    "en": "garland of heads"
+  },
+  "रेंड": {
+    "hi": "पतित/दीन",
+    "en": "wretched, lowly"
+  },
+  "रैंणि": {
+    "hi": "रात्रि में/रात को",
+    "en": "at night"
+  },
+  "रैणिं": {
+    "hi": "रात्रि में/रात को",
+    "en": "at night"
+  },
+  "रोमावली": {
+    "hi": "रोमावली/रोंगटे",
+    "en": "hair on the body, rows of hair"
+  },
+  "लगाऊँ": {
+    "hi": "लगाऊँ/स्थापित करूँ",
+    "en": "may I apply, fix"
+  },
+  "लगावै": {
+    "hi": "लगाता है/आरोपित करता है",
+    "en": "attaches, imputes"
+  },
+  "लटक्यौ": {
+    "hi": "लटका/झूलता हुआ",
+    "en": "hung, dangled"
+  },
+  "लही": {
+    "hi": "पाई/प्राप्त की",
+    "en": "obtained, attained"
+  },
+  "लहूँ": {
+    "hi": "लहू/रक्त",
+    "en": "blood"
+  },
+  "लहै": {
+    "hi": "पाए/प्राप्त करे",
+    "en": "obtains, finds"
+  },
+  "लहैं": {
+    "hi": "लहैं/पाएँ",
+    "en": "obtain, attain"
+  },
+  "लादियौ": {
+    "hi": "लादा/बोझ लादा",
+    "en": "loaded, burdened"
+  },
+  "लादे": {
+    "hi": "लादे/बोझ रखे",
+    "en": "loaded"
+  },
+  "लाद्यौ": {
+    "hi": "लादा/बोझ लादा",
+    "en": "loaded"
+  },
+  "लियो": {
+    "hi": "लिया/ग्रहण किया",
+    "en": "took, assumed"
+  },
+  "लीना": {
+    "hi": "लीन/मग्न",
+    "en": "absorbed, merged"
+  },
+  "लीन्ह": {
+    "hi": "लिया/ग्रहण किया",
+    "en": "took"
+  },
+  "लीया": {
+    "hi": "लिया/ग्रहण किया",
+    "en": "took"
+  },
+  "लीयैं": {
+    "hi": "लेकर/ग्रहण करके",
+    "en": "taking, adopting"
+  },
+  "लीयौ": {
+    "hi": "लिया/ग्रहण किया",
+    "en": "took"
+  },
+  "लुकाइ": {
+    "hi": "छिपाकर/छिपे हुए",
+    "en": "hiding, secretly"
+  },
+  "लुनियें": {
+    "hi": "काटते हैं/फसल काटें",
+    "en": "reap, harvest"
+  },
+  "लुबधि": {
+    "hi": "लुब्ध/लालची",
+    "en": "greedy, attached"
+  },
+  "लूँ": {
+    "hi": "लूँ/ग्रहण करूँ",
+    "en": "may I take"
+  },
+  "लूटै": {
+    "hi": "लूटता है/हर लेता है",
+    "en": "robs, plunders"
+  },
+  "लेऊँ": {
+    "hi": "लेऊँ/ग्रहण करूँ",
+    "en": "may I take"
+  },
+  "लेखियैं": {
+    "hi": "लिखे जाते हैं/गिने जाते हैं",
+    "en": "are written, counted"
+  },
+  "लेखौ": {
+    "hi": "लेखा/हिसाब",
+    "en": "account, reckoning"
+  },
+  "लेख्यौ": {
+    "hi": "लेखा/हिसाब किया",
+    "en": "accounted, reckoned"
+  },
+  "लेसी": {
+    "hi": "लेखा लेगा/गिनेगा",
+    "en": "will take account"
+  },
+  "लेहू": {
+    "hi": "लेऊँ/ग्रहण करूँ",
+    "en": "take, accept"
+  },
+  "ल्याऊँ": {
+    "hi": "लाऊँ/आनूँ",
+    "en": "may I bring"
+  },
+  "वां": {
+    "hi": "उन/उसको",
+    "en": "those, them"
+  },
+  "वांथैं": {
+    "hi": "उनसे/उससे",
+    "en": "from those, than those"
+  },
+  "वाकी": {
+    "hi": "वाणी/वचन",
+    "en": "speech, words"
+  },
+  "वारूँ": {
+    "hi": "वारूँ/अर्पित करूँ",
+    "en": "may I offer"
+  },
+  "विचरत": {
+    "hi": "विचरते हुए/घूमते हुए",
+    "en": "wandering"
+  },
+  "विधाता": {
+    "hi": "विधाता/सृष्टिकर्ता",
+    "en": "Creator, ordainer"
+  },
+  "विश्रांम": {
+    "hi": "विश्राम/आराम",
+    "en": "rest"
+  },
+  "विश्राम": {
+    "hi": "विश्राम/आराम",
+    "en": "rest"
+  },
+  "विष्याधि": {
+    "hi": "विषय-व्याधि",
+    "en": "disease of worldly desires"
+  },
+  "विस्वामित्र": {
+    "hi": "विश्वामित्र",
+    "en": "Vishvamitra"
+  },
+  "वोंछी": {
+    "hi": "चाही/इच्छित",
+    "en": "desired, wished for"
+  },
+  "वोखदी": {
+    "hi": "औषधि/दवा",
+    "en": "medicine, remedy"
+  },
+  "व्याकुल": {
+    "hi": "व्याकुल/बेचैन",
+    "en": "distraught, restless"
+  },
+  "श्रपनी": {
+    "hi": "शाप देने वाली/श्रापिणी",
+    "en": "cursing, accursed"
+  },
+  "श्रबंगि": {
+    "hi": "श्रवण/सुनने में कुशल",
+    "en": "skilled in hearing"
+  },
+  "श्रबपति": {
+    "hi": "सर्वेश्वर/स्वामी",
+    "en": "Lord of all"
+  },
+  "श्रवणं": {
+    "hi": "श्रवण/सुनना",
+    "en": "hearing, listening"
+  },
+  "श्रवनां": {
+    "hi": "कानों से/श्रवण द्वारा",
+    "en": "with ears, by hearing"
+  },
+  "श्रिंगी": {
+    "hi": "शृंगी ऋषि",
+    "en": "sage Shringi"
+  },
+  "सँगति": {
+    "hi": "संगति/सत्संग",
+    "en": "fellowship, good company"
+  },
+  "संक्या": {
+    "hi": "संख्या/गिनती",
+    "en": "number, count"
+  },
+  "संजम": {
+    "hi": "संयम/आत्म-नियंत्रण",
+    "en": "self-restraint"
+  },
+  "संतापहारी": {
+    "hi": "संताप हरने वाला",
+    "en": "remover of suffering"
+  },
+  "संतुति": {
+    "hi": "स्तुति/प्रशंसा",
+    "en": "praise, eulogy"
+  },
+  "संपटि": {
+    "hi": "संपत्ति/धन",
+    "en": "wealth, property"
+  },
+  "संपति": {
+    "hi": "संपत्ति/धन",
+    "en": "wealth, property"
+  },
+  "संभारा": {
+    "hi": "संभार/रचना",
+    "en": "arrangement, form"
+  },
+  "संभारि": {
+    "hi": "संभालकर/स्मरण करके",
+    "en": "remembering, maintaining"
+  },
+  "संम": {
+    "hi": "शम/शांति",
+    "en": "peace, tranquility"
+  },
+  "संमझि": {
+    "hi": "समझकर/विचार करके",
+    "en": "understanding, considering"
+  },
+  "संमदि": {
+    "hi": "समुद्र/सागर",
+    "en": "ocean, sea"
+  },
+  "संवारि": {
+    "hi": "सँवारकर/ठीक करके",
+    "en": "arranging, adorning"
+  },
+  "संसारू": {
+    "hi": "संसार/दुनिया",
+    "en": "world"
+  },
+  "सऊ": {
+    "hi": "वह भी/सो",
+    "en": "that too, he"
+  },
+  "सकति": {
+    "hi": "शक्ति/सामर्थ्य",
+    "en": "power, strength"
+  },
+  "सकिसंता": {
+    "hi": "शक्तिमान/सामर्थ्यवान",
+    "en": "powerful, capable"
+  },
+  "सकिसता": {
+    "hi": "सामर्थ्य/शक्ति",
+    "en": "capability, power"
+  },
+  "सकू": {
+    "hi": "सकूँ/समर्थ होऊँ",
+    "en": "may I be able"
+  },
+  "सक्या": {
+    "hi": "सका/समर्थ हुआ",
+    "en": "could, was able"
+  },
+  "सचिदांनंद": {
+    "hi": "सच्चिदानंद",
+    "en": "being-consciousness-bliss"
+  },
+  "सजि": {
+    "hi": "सजकर/अलंकृत होकर",
+    "en": "adorned, decorated"
+  },
+  "सजोबन": {
+    "hi": "साज-श्रृंगार/यौवन",
+    "en": "adornment, youth"
+  },
+  "सतजुग": {
+    "hi": "सतयुग",
+    "en": "Satya age"
+  },
+  "सतिनामु": {
+    "hi": "सतनाम/सच्चा नाम",
+    "en": "Satnam, true name"
+  },
+  "सतिबादी": {
+    "hi": "सत्यवादी/सच बोलने वाला",
+    "en": "truthful speaker"
+  },
+  "सतिम्रिद": {
+    "hi": "सत्य-मित्र/सत्यनिष्ठ",
+    "en": "true friend, truthful"
+  },
+  "सधारन": {
+    "hi": "साधारण/सामान्य",
+    "en": "ordinary, common"
+  },
+  "सनकादि": {
+    "hi": "सनक आदि ऋषि",
+    "en": "Sanaka and other sages"
+  },
+  "सनकादिक": {
+    "hi": "सनक आदि/सनकादिक",
+    "en": "Sanaka and others"
+  },
+  "सनबंध": {
+    "hi": "संबंध/बंधन",
+    "en": "connection, bond"
+  },
+  "सनमुख": {
+    "hi": "सम्मुख/सामने",
+    "en": "facing, in front"
+  },
+  "सनिकादिक": {
+    "hi": "सनकादिक/सनक आदि",
+    "en": "Sanaka and others"
+  },
+  "सनिकादिका": {
+    "hi": "सनकादिक/सनक आदि",
+    "en": "Sanaka and others"
+  },
+  "सनेह": {
+    "hi": "स्नेह/प्रेम",
+    "en": "affection, love"
+  },
+  "सनेहं": {
+    "hi": "स्नेह/प्रेम से",
+    "en": "with affection"
+  },
+  "सबका": {
+    "hi": "सबका/सभी का",
+    "en": "everyone's, of all"
+  },
+  "सबको": {
+    "hi": "सबको/सभी को",
+    "en": "to all, everyone"
+  },
+  "सबहिन": {
+    "hi": "सबसे/सभी से",
+    "en": "from all, everyone"
+  },
+  "सबेरिया": {
+    "hi": "सवेरे/प्रातःकाल",
+    "en": "in the morning"
+  },
+  "समंदे": {
+    "hi": "समुद्र/सागर",
+    "en": "ocean"
+  },
+  "समंन": {
+    "hi": "समान/तुल्य",
+    "en": "equal, alike"
+  },
+  "समइयै": {
+    "hi": "समा जाए/विलीन हो",
+    "en": "merge into, be absorbed"
+  },
+  "समक": {
+    "hi": "सम/तुल्य",
+    "en": "equal, even"
+  },
+  "समतुलि": {
+    "hi": "समतुल्य/बराबर",
+    "en": "equal in weight, comparable"
+  },
+  "समरंथ": {
+    "hi": "समर्थ/सहायक",
+    "en": "capable, supporter"
+  },
+  "समांन": {
+    "hi": "समान/तुल्य",
+    "en": "similar, equal"
+  },
+  "समांना": {
+    "hi": "समाना/भरना",
+    "en": "to be contained, fill"
+  },
+  "समांनां": {
+    "hi": "समान/तुल्य",
+    "en": "equal, alike"
+  },
+  "समांही": {
+    "hi": "समाहित/समाया हुआ",
+    "en": "absorbed, contained"
+  },
+  "समायो": {
+    "hi": "समा गया/मिल गया",
+    "en": "merged, entered"
+  },
+  "समावै": {
+    "hi": "समाता है/प्रवेश करता है",
+    "en": "enters, merges"
+  },
+  "समावैगा": {
+    "hi": "समा जाएगा/विलीन होगा",
+    "en": "will merge, be absorbed"
+  },
+  "सयांन": {
+    "hi": "सयान/चतुर/ज्ञानी",
+    "en": "wise, clever"
+  },
+  "सरंन": {
+    "hi": "शरण/आश्रय",
+    "en": "refuge"
+  },
+  "सरगुण": {
+    "hi": "सगुण/गुणयुक्त",
+    "en": "with attributes, embodied"
+  },
+  "सरणि": {
+    "hi": "शरण/आश्रय",
+    "en": "refuge, shelter"
+  },
+  "सरनांगता": {
+    "hi": "शरणागत/शरण में आया हुआ",
+    "en": "one who has taken refuge"
+  },
+  "सरबगि": {
+    "hi": "सर्वग/सर्वव्यापी",
+    "en": "all-pervading"
+  },
+  "सरवेसुर": {
+    "hi": "सर्वेश्वर/सभी देवों के स्वामी",
+    "en": "Lord of all gods"
+  },
+  "सरवै": {
+    "hi": "सँवारता है/पूरा करता है",
+    "en": "arranges, completes"
+  },
+  "सरूपी": {
+    "hi": "सरूप/सुंदर रूप वाला",
+    "en": "beautiful, well-formed"
+  },
+  "सरोदिका": {
+    "hi": "सरोवर/तालाब",
+    "en": "pond, lake"
+  },
+  "सर्यौं": {
+    "hi": "पूरा हुआ/सरा",
+    "en": "accomplished, fulfilled"
+  },
+  "सहंस": {
+    "hi": "सहस्र/हज़ार/अनेक",
+    "en": "thousand, countless"
+  },
+  "सहंस्र": {
+    "hi": "सहस्र/हज़ार",
+    "en": "thousand"
+  },
+  "सहजैं": {
+    "hi": "सहज ही/स्वाभाविक रूप से",
+    "en": "naturally, easily"
+  },
+  "सहिये": {
+    "hi": "सहना चाहिए/सहें",
+    "en": "should endure, bear"
+  },
+  "सहियै": {
+    "hi": "सहा जाता है/सहना चाहिए",
+    "en": "is endured, should bear"
+  },
+  "सहीजे": {
+    "hi": "सहज/आसानी से",
+    "en": "easily, naturally"
+  },
+  "साँचो": {
+    "hi": "सच्चा/सत्य",
+    "en": "true, real"
+  },
+  "सांइंर्": {
+    "hi": "स्वामी/साहिब",
+    "en": "master, lord"
+  },
+  "सांई": {
+    "hi": "स्वामी/ईश्वर",
+    "en": "Lord, master"
+  },
+  "सांईया": {
+    "hi": "स्वामी/स्वामी ने",
+    "en": "Lord, the Lord made"
+  },
+  "साज्यौ": {
+    "hi": "सजाया/रचा हुआ",
+    "en": "adorned, arranged"
+  },
+  "साटि": {
+    "hi": "बदले/बदौलत",
+    "en": "in exchange for, by means of"
+  },
+  "साढै": {
+    "hi": "साढ़े/डेढ़",
+    "en": "one and a half"
+  },
+  "साधें": {
+    "hi": "साधें/सिद्ध करें",
+    "en": "accomplish, practice"
+  },
+  "सिंम्रिति": {
+    "hi": "स्मृति/स्मृतियाँ",
+    "en": "scriptures, remembered texts"
+  },
+  "सिरकै": {
+    "hi": "सिरका/विनेगर",
+    "en": "vinegar"
+  },
+  "सिरांनां": {
+    "hi": "सिरों/सिरहाने",
+    "en": "heads, at the head"
+  },
+  "सिरोमनि": {
+    "hi": "शिरोमणि/श्रेष्ठ",
+    "en": "crest jewel, foremost"
+  },
+  "सिव": {
+    "hi": "शिव",
+    "en": "Shiva"
+  },
+  "सुंणि": {
+    "hi": "सुनकर/सुनो",
+    "en": "having heard, listen"
+  },
+  "सुंनि": {
+    "hi": "शून्य/सूनापन",
+    "en": "void, emptiness"
+  },
+  "सुकचनि": {
+    "hi": "सुवचन/सुकथन",
+    "en": "good words, wise speech"
+  },
+  "सुकमातंम": {
+    "hi": "ऋषि/मुनि",
+    "en": "Sukamatam, a sage"
+  },
+  "सुखका": {
+    "hi": "सुख का/सुख देने वाला",
+    "en": "of bliss, bliss-giving"
+  },
+  "सुठल": {
+    "hi": "सुंदर/सुडौल",
+    "en": "well-formed, handsome"
+  },
+  "सुदांमां": {
+    "hi": "सुदामा",
+    "en": "Sudama"
+  },
+  "सुनसि": {
+    "hi": "सुनो/सुनिए",
+    "en": "listen, hear"
+  },
+  "सुन्य": {
+    "hi": "शून्य/निर्विकार",
+    "en": "void, emptiness"
+  },
+  "सुपिनैं": {
+    "hi": "स्वप्न में/सपने में",
+    "en": "in a dream"
+  },
+  "सुमिरंन": {
+    "hi": "स्मरण/सुमिरन",
+    "en": "remembrance"
+  },
+  "सुमिरन": {
+    "hi": "स्मरण/सुमिरन",
+    "en": "remembrance"
+  },
+  "सुमिरौ": {
+    "hi": "स्मरण करूँ/सुमिरूँ",
+    "en": "may I remember"
+  },
+  "सुमृति": {
+    "hi": "स्मृति/ज्ञान",
+    "en": "memory, recollection"
+  },
+  "सुलितांन": {
+    "hi": "सुल्तान/राजा",
+    "en": "Sultan, king"
+  },
+  "सुलितांनां": {
+    "hi": "सुल्तानों/राजाओं",
+    "en": "Sultans, kings"
+  },
+  "सुव": {
+    "hi": "शुभ/अच्छा",
+    "en": "auspicious, good"
+  },
+  "सुषमन": {
+    "hi": "सुषमन/सुषुम्ना नाड़ी",
+    "en": "Susumna channel"
+  },
+  "सुहागनी": {
+    "hi": "सुहागिनी/सौभाग्यवती स्त्री",
+    "en": "married woman, blessed wife"
+  },
+  "सूं": {
+    "hi": "से/से (सूँ)",
+    "en": "from, with"
+  },
+  "सूंनि": {
+    "hi": "शून्य/सूनापन",
+    "en": "void, emptiness"
+  },
+  "सूते": {
+    "hi": "सोते हुए/सोता है",
+    "en": "sleeping"
+  },
+  "सेऊ": {
+    "hi": "सेवा/सेवा करना",
+    "en": "service, serve"
+  },
+  "सेऊँ": {
+    "hi": "सेवा करूँ/सेवा करूँ",
+    "en": "may I serve"
+  },
+  "सेवग": {
+    "hi": "सेवक/दास",
+    "en": "servant, attendant"
+  },
+  "सेवैं": {
+    "hi": "सेवा करें/सेवा करते हैं",
+    "en": "serve"
+  },
+  "सेष": {
+    "hi": "शेष/शेषनाग",
+    "en": "Shesha, cosmic serpent"
+  },
+  "सोऊँ": {
+    "hi": "सोऊँ/निद्रा लूँ",
+    "en": "may I sleep"
+  },
+  "सोध्यौ": {
+    "hi": "खोजा/विचारा",
+    "en": "searched, examined"
+  },
+  "सोनैं": {
+    "hi": "स्वर्ण/सोना",
+    "en": "gold"
+  },
+  "सोयं": {
+    "hi": "स्वयं/स्वयं ही",
+    "en": "oneself, itself"
+  },
+  "सोवै": {
+    "hi": "सोता है/निद्रा लेता है",
+    "en": "sleeps"
+  },
+  "सौचि": {
+    "hi": "शौच/शुद्धि",
+    "en": "purity, cleanliness"
+  },
+  "स्तवत": {
+    "hi": "स्तुति करते हैं/स्तवन करते हुए",
+    "en": "praising, extolling"
+  },
+  "स्यंघ": {
+    "hi": "सिंह/शेर",
+    "en": "lion"
+  },
+  "स्यंभ": {
+    "hi": "स्वयंभू/ब्रह्मा",
+    "en": "Svayambhu, Brahma"
+  },
+  "स्यूँ": {
+    "hi": "से/साथ",
+    "en": "with, from"
+  },
+  "स्यौं": {
+    "hi": "सब/सभी",
+    "en": "all"
+  },
+  "स्वंभू": {
+    "hi": "स्वयंभू/ब्रह्मा",
+    "en": "Svayambhu, Brahma"
+  },
+  "स्वांति": {
+    "hi": "स्वाति नक्षत्र/स्वाति बूँद",
+    "en": "Swati star, Swati rain"
+  },
+  "स्वांन": {
+    "hi": "श्वान/कुत्ता",
+    "en": "dog"
+  },
+  "स्वांमी": {
+    "hi": "स्वामी/मालिक",
+    "en": "master, lord"
+  },
+  "स्वांमीं": {
+    "hi": "स्वामी/ईश्वर",
+    "en": "Lord, master"
+  },
+  "स्वादि": {
+    "hi": "स्वाद/रुचि",
+    "en": "taste, relish"
+  },
+  "हंम": {
+    "hi": "हम/मैं",
+    "en": "we, I"
+  },
+  "हतै": {
+    "hi": "आघात/मारा गया",
+    "en": "struck, afflicted"
+  },
+  "हनूंमांनु": {
+    "hi": "हनुमान",
+    "en": "Hanuman"
+  },
+  "हमसे": {
+    "hi": "हमसे/हमारी तुलना में",
+    "en": "from us, than us"
+  },
+  "हरिचरन": {
+    "hi": "हरि के चरण",
+    "en": "Hari's feet"
+  },
+  "हरिजस": {
+    "hi": "हरि का यश/कीर्ति",
+    "en": "Hari's glory"
+  },
+  "हरिराई": {
+    "hi": "हरि की माया/हरि-व्याप्ति",
+    "en": "Hari's presence, divine illusion"
+  },
+  "हाकि": {
+    "hi": "पुकारकर/हाँककर",
+    "en": "calling out, shouting"
+  },
+  "हाकै": {
+    "hi": "पुकारता है/हाँकता है",
+    "en": "calls out, cries"
+  },
+  "हाटे": {
+    "hi": "बाजार में/हाट में",
+    "en": "in the market"
+  },
+  "हाटै": {
+    "hi": "हट जाते हैं/दूर होते हैं",
+    "en": "are removed, go away"
+  },
+  "हाढै": {
+    "hi": "हड्डी/अस्थि",
+    "en": "bone"
+  },
+  "हानिरां": {
+    "hi": "हानिरहित/निर्दोष",
+    "en": "harmless, faultless"
+  },
+  "हासि": {
+    "hi": "हँसी/उपहास",
+    "en": "laughter, mockery"
+  },
+  "हींयां": {
+    "hi": "हृदय में/हिय में",
+    "en": "in the heart"
+  },
+  "हीनां": {
+    "hi": "हीन/दीन/बलहीन",
+    "en": "lowly, weak"
+  },
+  "हुसियार": {
+    "hi": "होशियार/चतुर",
+    "en": "clever, alert"
+  },
+  "होऊ": {
+    "hi": "होऊँ/बनूँ",
+    "en": "may I be"
+  },
+  "होह": {
+    "hi": "हो/होना",
+    "en": "be, become"
+  },
+  "ह्वैं": {
+    "hi": "हों/होते हैं",
+    "en": "are, exist"
+  },
+  "अंकमाल": {
+    "hi": "आलिंगन/गले की माला",
+    "en": "embrace/garland"
+  },
+  "अंगद": {
+    "hi": "बालि का पुत्र अंगद",
+    "en": "Angad, son of Bali"
+  },
+  "अंगिरा": {
+    "hi": "प्राचीन ऋषि अंगिरा",
+    "en": "ancient sage Angira"
+  },
+  "अंतकारी": {
+    "hi": "अंत करनेवाला/नाशक",
+    "en": "destroyer/ender"
+  },
+  "अंतरगति": {
+    "hi": "भीतर की वृत्ति/भाव",
+    "en": "inner disposition"
+  },
+  "अंदेस": {
+    "hi": "चिंता/फ़िक्र",
+    "en": "worry/anxiety"
+  },
+  "अंमृत": {
+    "hi": "अमृत",
+    "en": "nectar/immortality"
+  },
+  "अंस": {
+    "hi": "कंधा/भाग",
+    "en": "shoulder/portion"
+  },
+  "अकेला": {
+    "hi": "अकेला/बिना साथी",
+    "en": "alone/without companion"
+  },
+  "अक्रूर": {
+    "hi": "अक्रूर/सरल",
+    "en": "Akrur; gentle"
+  },
+  "अखिर": {
+    "hi": "अंत/आखिर",
+    "en": "end/at last"
+  },
+  "अगस्ति": {
+    "hi": "ऋषि अगस्त्य",
+    "en": "sage Agastya"
+  },
+  "अघ": {
+    "hi": "पाप",
+    "en": "sin"
+  },
+  "अजामिल": {
+    "hi": "पापी ब्राह्मण अजामिल",
+    "en": "Ajamil, the sinful Brahmin"
+  },
+  "अजीत": {
+    "hi": "अजेय",
+    "en": "unconquered"
+  },
+  "अतीत": {
+    "hi": "बीता हुआ/अतिक्रांत",
+    "en": "past/transcended"
+  },
+  "अदृष्टि": {
+    "hi": "अदृश्य/न दिखनेवाला",
+    "en": "unseen"
+  },
+  "अध": {
+    "hi": "आधा/अर्ध",
+    "en": "half"
+  },
+  "अधम": {
+    "hi": "नीच/पापी",
+    "en": "lowest/wicked"
+  },
+  "अधिक": {
+    "hi": "अधिक/बहुत",
+    "en": "more/excessive"
+  },
+  "अधिकाई": {
+    "hi": "अधिकता/बहुतायत",
+    "en": "abundance/excess"
+  },
+  "अनत": {
+    "hi": "सीधा/न झुका हुआ",
+    "en": "unbent/straight"
+  },
+  "अनरस": {
+    "hi": "बेस्वाद/रसहीन",
+    "en": "tasteless/dry"
+  },
+  "अनुगत": {
+    "hi": "पीछे चलनेवाला/अनुयायी",
+    "en": "follower"
+  },
+  "अनुग्रह": {
+    "hi": "कृपा/अनुग्रह",
+    "en": "grace/kindness"
+  },
+  "अनुरागी": {
+    "hi": "प्रेमी/भक्त",
+    "en": "loving/devoted"
+  },
+  "अनेहा": {
+    "hi": "निर्लेप/अनासक्त अवस्था",
+    "en": "unattached state"
+  },
+  "अपराधी": {
+    "hi": "दोषी/पापी",
+    "en": "guilty/sinner"
+  },
+  "अपारा": {
+    "hi": "अपार/असीम",
+    "en": "boundless"
+  },
+  "अबिगत": {
+    "hi": "अविगत/अपरिवर्तनीय",
+    "en": "immutable/unknown"
+  },
+  "अबिनासी": {
+    "hi": "अविनाशी",
+    "en": "indestructible"
+  },
+  "अभागा": {
+    "hi": "भाग्यहीन",
+    "en": "unfortunate"
+  },
+  "अभिमानी": {
+    "hi": "घमंडी",
+    "en": "proud"
+  },
+  "अभ्यास": {
+    "hi": "अभ्यास/आदत",
+    "en": "practice/habit"
+  },
+  "अमरित": {
+    "hi": "अमृत",
+    "en": "nectar/immortality"
+  },
+  "अरदास": {
+    "hi": "प्रार्थना/विनती",
+    "en": "prayer/request"
+  },
+  "अवनि": {
+    "hi": "धरती",
+    "en": "earth"
+  },
+  "अष्टादस": {
+    "hi": "अठारह",
+    "en": "eighteen"
+  },
+  "अस्त": {
+    "hi": "छिपा हुआ/अस्त",
+    "en": "hidden/set"
+  },
+  "अहि": {
+    "hi": "साँप",
+    "en": "serpent"
+  },
+  "आँगन": {
+    "hi": "प्रांगण/आँगन",
+    "en": "courtyard"
+  },
+  "आकार": {
+    "hi": "रूप/आकृति",
+    "en": "form/shape"
+  },
+  "आज": {
+    "hi": "वर्तमान दिन",
+    "en": "today"
+  },
+  "आतुर": {
+    "hi": "व्याकुल/उतावला",
+    "en": "eager/impatient"
+  },
+  "आनंदा": {
+    "hi": "आनंदमय",
+    "en": "blissful"
+  },
+  "आपण": {
+    "hi": "स्वयं/अपना",
+    "en": "oneself/own"
+  },
+  "आव": {
+    "hi": "आयु/जीवन",
+    "en": "life/age"
+  },
+  "आवागवन": {
+    "hi": "जन्म-मरण का चक्र",
+    "en": "cycle of birth and death"
+  },
+  "आसावरी": {
+    "hi": "राग आसावरी",
+    "en": "Raga Asavari"
+  },
+  "आसिरा": {
+    "hi": "सहारा/आश्रय",
+    "en": "support/shelter"
+  },
+  "इन्द्र": {
+    "hi": "देवराज इंद्र",
+    "en": "Indra, king of gods"
+  },
+  "इब": {
+    "hi": "अब",
+    "en": "now"
+  },
+  "इष्ट": {
+    "hi": "प्रिय/अभीष्ट",
+    "en": "beloved/desired"
+  },
+  "इसक": {
+    "hi": "प्रेम/अनुराग",
+    "en": "love/attachment"
+  },
+  "उत्तम": {
+    "hi": "श्रेष्ठ/सर्वोत्तम",
+    "en": "best/supreme"
+  },
+  "उन": {
+    "hi": "उन/उस पर",
+    "en": "upon him/that"
+  },
+  "उपदेस": {
+    "hi": "उपदेश/शिक्षा",
+    "en": "instruction/advice"
+  },
+  "उर": {
+    "hi": "हृदय/वक्ष",
+    "en": "heart/chest"
+  },
+  "ऊर": {
+    "hi": "अंक/हृदय",
+    "en": "bosom/heart"
+  },
+  "ऋषि": {
+    "hi": "ऋषि/मंत्रद्रष्टा",
+    "en": "sage/seer"
+  },
+  "ऐक": {
+    "hi": "एक/अद्वितीय",
+    "en": "one/sole"
+  },
+  "ओछ": {
+    "hi": "तुच्छ/क्षुद्र",
+    "en": "lowly/petty"
+  },
+  "ओपम": {
+    "hi": "उपमा/तुलना",
+    "en": "analogy/simile"
+  },
+  "औघट": {
+    "hi": "कठिन/दुर्गम",
+    "en": "difficult/inaccessible"
+  },
+  "औसान": {
+    "hi": "अंत/मृत्यु",
+    "en": "end/death"
+  },
+  "कंचन": {
+    "hi": "सोना/स्वर्ण",
+    "en": "gold"
+  },
+  "कण": {
+    "hi": "कण/रवा",
+    "en": "particle/grain"
+  },
+  "कतार": {
+    "hi": "पंक्ति/काफ़िला",
+    "en": "row/train"
+  },
+  "कथन": {
+    "hi": "वचन/वर्णन",
+    "en": "speech/description"
+  },
+  "कपड़ा": {
+    "hi": "वस्त्र",
+    "en": "cloth"
+  },
+  "कब": {
+    "hi": "किस समय",
+    "en": "when"
+  },
+  "कम": {
+    "hi": "थोड़ा/न्यून",
+    "en": "little/less"
+  },
+  "करतार": {
+    "hi": "सृष्टिकर्ता/ईश्वर",
+    "en": "Creator/Lord"
+  },
+  "करमा": {
+    "hi": "कर्म/दैव",
+    "en": "karma/fate"
+  },
+  "कराल": {
+    "hi": "विकराल/भयानक",
+    "en": "terrible/fierce"
+  },
+  "कलप": {
+    "hi": "कल्प/युग",
+    "en": "aeon"
+  },
+  "कलिकाल": {
+    "hi": "कलियुग",
+    "en": "Kali Yuga"
+  },
+  "कवण": {
+    "hi": "कौन/किसे",
+    "en": "who/which"
+  },
+  "कवि": {
+    "hi": "कवि/ऋषि",
+    "en": "poet/sage"
+  },
+  "कसब": {
+    "hi": "शिल्प/कर्म",
+    "en": "craft/labor"
+  },
+  "कागदगर": {
+    "hi": "कागज बनानेवाला/लेखक",
+    "en": "paper-maker/scribe"
+  },
+  "काचा": {
+    "hi": "कच्चा/अपरिपक्व",
+    "en": "unripe/raw"
+  },
+  "काची": {
+    "hi": "कच्ची/अस्थिर",
+    "en": "unripe/unbaked"
+  },
+  "कानड़ा": {
+    "hi": "राग कानड़ा",
+    "en": "Raga Kanada"
+  },
+  "कान्ह": {
+    "hi": "श्रीकृष्ण",
+    "en": "Krishna"
+  },
+  "कासी": {
+    "hi": "काशी",
+    "en": "Kashi"
+  },
+  "कीरति": {
+    "hi": "कीर्ति/प्रशंसा",
+    "en": "fame/praise"
+  },
+  "कुंभ": {
+    "hi": "घड़ा/कलश",
+    "en": "pot"
+  },
+  "कुटक": {
+    "hi": "स्वर्ण-पात्र",
+    "en": "golden vessel"
+  },
+  "कुटिल": {
+    "hi": "टेढ़ा/कपटी",
+    "en": "crooked/deceitful"
+  },
+  "कुदाली": {
+    "hi": "कुदाल/छोटा हल",
+    "en": "spade/hoe"
+  },
+  "कूर": {
+    "hi": "निर्दय/क्रूर",
+    "en": "cruel/merciless"
+  },
+  "कूल": {
+    "hi": "किनारा/तट",
+    "en": "shore/bank"
+  },
+  "केता": {
+    "hi": "कितना/कितने",
+    "en": "how much/many"
+  },
+  "केसरि": {
+    "hi": "सिंह",
+    "en": "lion"
+  },
+  "केसौ": {
+    "hi": "केशव/श्रीकृष्ण",
+    "en": "Keshav/Krishna"
+  },
+  "कैवल": {
+    "hi": "केवल/मात्र",
+    "en": "only/alone"
+  },
+  "कोप": {
+    "hi": "क्रोध",
+    "en": "anger"
+  },
+  "कौतिग": {
+    "hi": "आश्चर्य/कौतुक",
+    "en": "wonder/miracle"
+  },
+  "क्यों": {
+    "hi": "किस कारण",
+    "en": "why"
+  },
+  "क्रिया": {
+    "hi": "कर्म/विधि",
+    "en": "action/rite"
+  },
+  "खंडौति": {
+    "hi": "खंडन करता है",
+    "en": "refutes/destroys"
+  },
+  "खरची": {
+    "hi": "खर्च/व्यय",
+    "en": "expenditure"
+  },
+  "खराब": {
+    "hi": "बुरा/दूषित",
+    "en": "bad/ruined"
+  },
+  "खेद": {
+    "hi": "दुःख/पछतावा",
+    "en": "sorrow/regret"
+  },
+  "ख्वाब": {
+    "hi": "स्वप्न/नींद",
+    "en": "dream/sleep"
+  },
+  "गंग": {
+    "hi": "गंगा",
+    "en": "Ganga"
+  },
+  "गंगोदक": {
+    "hi": "गंगाजल",
+    "en": "Ganga water"
+  },
+  "गंदा": {
+    "hi": "मलिन/अशुद्ध",
+    "en": "dirty/impure"
+  },
+  "गंभीर": {
+    "hi": "गहन/गंभीर",
+    "en": "deep/serious"
+  },
+  "गढ़": {
+    "hi": "किला/दुर्ग",
+    "en": "fort/stronghold"
+  },
+  "गणि": {
+    "hi": "गिनना/गणना करना",
+    "en": "count/consider"
+  },
+  "गदमूल": {
+    "hi": "रोग की जड़",
+    "en": "root of disease"
+  },
+  "गमि": {
+    "hi": "पहुँच/गति",
+    "en": "reach/access"
+  },
+  "गवन": {
+    "hi": "गमन/प्रस्थान",
+    "en": "going/departure"
+  },
+  "गवारा": {
+    "hi": "स्वीकार्य/प्रिय",
+    "en": "acceptable/pleasing"
+  },
+  "गहर": {
+    "hi": "गहरा",
+    "en": "deep"
+  },
+  "गाँव": {
+    "hi": "ग्राम/बस्ती",
+    "en": "village"
+  },
+  "गाफिल": {
+    "hi": "असावधान/बेखबर",
+    "en": "heedless/negligent"
+  },
+  "गावन": {
+    "hi": "गायन",
+    "en": "singing"
+  },
+  "गाह": {
+    "hi": "गहराई",
+    "en": "depth"
+  },
+  "गिरि": {
+    "hi": "पर्वत",
+    "en": "mountain"
+  },
+  "गुंड": {
+    "hi": "राग गुंड",
+    "en": "Raga Gund"
+  },
+  "गुनहगार": {
+    "hi": "पापी/दोषी",
+    "en": "sinner/guilty"
+  },
+  "गुप्त": {
+    "hi": "छिपा हुआ/गुप्त",
+    "en": "secret/hidden"
+  },
+  "गुफा": {
+    "hi": "कंदरा/गुफा",
+    "en": "cave"
+  },
+  "गुमराह": {
+    "hi": "पथभ्रष्ट/भटका हुआ",
+    "en": "misguided"
+  },
+  "गुलाल": {
+    "hi": "होली का लाल चूर्ण",
+    "en": "red Holi powder"
+  },
+  "गृह": {
+    "hi": "घर/आवास",
+    "en": "house"
+  },
+  "गेय": {
+    "hi": "गाने योग्य",
+    "en": "worthy of song"
+  },
+  "गैंडा": {
+    "hi": "एक सींगवाला पशु",
+    "en": "rhinoceros"
+  },
+  "गैर": {
+    "hi": "अन्य/पराया",
+    "en": "other/stranger"
+  },
+  "गोपाल": {
+    "hi": "गोपाल/गौपालक",
+    "en": "Gopal, cowherd"
+  },
+  "गोपि": {
+    "hi": "छिपा हुआ/गुप्त",
+    "en": "hidden/secret"
+  },
+  "गोस": {
+    "hi": "गोंद/राल",
+    "en": "gum/resin"
+  },
+  "गौड़": {
+    "hi": "राग गौड़",
+    "en": "Raga Gaud"
+  },
+  "ग्रह": {
+    "hi": "ग्रह/पकड़",
+    "en": "planet/grasping"
+  },
+  "चंद्रहास": {
+    "hi": "तलवार/खड्ग",
+    "en": "sword"
+  },
+  "चढ़ाई": {
+    "hi": "आरोहण/चढ़ाव",
+    "en": "climbing/ascent"
+  },
+  "चतुर": {
+    "hi": "कुशल/चतुर",
+    "en": "clever/skilled"
+  },
+  "चपल": {
+    "hi": "चंचल/अस्थिर",
+    "en": "restless/fickle"
+  },
+  "चमइया": {
+    "hi": "चर्मकार",
+    "en": "leather-worker"
+  },
+  "चलावा": {
+    "hi": "प्रचलन/रिवाज",
+    "en": "custom/practice"
+  },
+  "चहुँ": {
+    "hi": "चारों",
+    "en": "all four"
+  },
+  "चाल": {
+    "hi": "चाल/शैली",
+    "en": "gait/style"
+  },
+  "चाहिए": {
+    "hi": "आवश्यक/इच्छित",
+    "en": "needed/desired"
+  },
+  "चिंतित": {
+    "hi": "चिंताग्रस्त/व्याकुल",
+    "en": "worried/concerned"
+  },
+  "चित्र": {
+    "hi": "विचित्र/रंग-बिरंगा",
+    "en": "variegated"
+  },
+  "चेता": {
+    "hi": "सचेत/चेतन",
+    "en": "conscious/awake"
+  },
+  "चेला": {
+    "hi": "शिष्य",
+    "en": "disciple"
+  },
+  "चोभा": {
+    "hi": "पुल्टिस/बंधन",
+    "en": "poultice/bundle"
+  },
+  "छाया": {
+    "hi": "छाया/आश्रय",
+    "en": "shade/shadow"
+  },
+  "छीन": {
+    "hi": "दुबला/क्षीण",
+    "en": "thin/emaciated"
+  },
+  "छेदि": {
+    "hi": "काटनेवाला/भेदक",
+    "en": "piercing/cutting"
+  },
+  "छै": {
+    "hi": "छह",
+    "en": "six"
+  },
+  "ज": {
+    "hi": "जो/यदि",
+    "en": "who/if"
+  },
+  "जंगम": {
+    "hi": "चलता-फिरता",
+    "en": "movable"
+  },
+  "जंगली": {
+    "hi": "राग जंगली",
+    "en": "Raga Jangli"
+  },
+  "जटाधारी": {
+    "hi": "जटा धारण करनेवाला",
+    "en": "matted-haired ascetic"
+  },
+  "जड़": {
+    "hi": "जड़/अचेतन",
+    "en": "inert/unconscious"
+  },
+  "जती": {
+    "hi": "तपस्वी/यति",
+    "en": "ascetic"
+  },
+  "जनकात्मजा": {
+    "hi": "सीता/जानकी",
+    "en": "Sita/Janaki"
+  },
+  "जय": {
+    "hi": "विजय",
+    "en": "victory"
+  },
+  "जयदेव": {
+    "hi": "गीतगोविंद के रचयिता जयदेव",
+    "en": "Jayadev, author of Gita Govinda"
+  },
+  "जरजरी": {
+    "hi": "जड़ी-बूटी",
+    "en": "medicinal herb"
+  },
+  "जलधर": {
+    "hi": "बादल",
+    "en": "cloud"
+  },
+  "जलधि": {
+    "hi": "सागर",
+    "en": "ocean"
+  },
+  "जाप": {
+    "hi": "जप/आवृत्ति",
+    "en": "recitation/japa"
+  },
+  "जिसा": {
+    "hi": "जैसा/सदृश",
+    "en": "like/as"
+  },
+  "जीति": {
+    "hi": "विजय/जीत",
+    "en": "victory"
+  },
+  "जीय": {
+    "hi": "जीव/प्राणी",
+    "en": "creature/soul"
+  },
+  "जुक्ति": {
+    "hi": "योग/संयोग",
+    "en": "union/yoga"
+  },
+  "जू": {
+    "hi": "आदरसूचक संबोधन",
+    "en": "honorific address"
+  },
+  "जूठा": {
+    "hi": "अपवित्र/झूठा",
+    "en": "impure/leftover"
+  },
+  "जेता": {
+    "hi": "विजेता",
+    "en": "conqueror"
+  },
+  "जोबन": {
+    "hi": "यौवन",
+    "en": "youth"
+  },
+  "ज्ञाता": {
+    "hi": "जाननेवाला/ज्ञानी",
+    "en": "knower"
+  },
+  "ज्यूँ": {
+    "hi": "जैसे/ज्यों",
+    "en": "like/as"
+  },
+  "झारि": {
+    "hi": "झड़ी/धारा",
+    "en": "downpour/stream"
+  },
+  "झाल": {
+    "hi": "ज्वाला/लपट",
+    "en": "flame"
+  },
+  "ठाँव": {
+    "hi": "स्थान/जगह",
+    "en": "place/location"
+  },
+  "डाल": {
+    "hi": "शाखा/टहनी",
+    "en": "branch"
+  },
+  "तपी": {
+    "hi": "तपस्वी/तप करनेवाला",
+    "en": "ascetic"
+  },
+  "तरल": {
+    "hi": "चंचल/तरल",
+    "en": "restless/fluid"
+  },
+  "तव": {
+    "hi": "तेरा/तुम्हारा",
+    "en": "your"
+  },
+  "तवै": {
+    "hi": "तब/उस समय",
+    "en": "then/at that time"
+  },
+  "तस": {
+    "hi": "वैसा/तैसा",
+    "en": "like that"
+  },
+  "ताप": {
+    "hi": "क्लेश/संताप",
+    "en": "affliction/heat"
+  },
+  "तारण": {
+    "hi": "उद्धार/तारने की शक्ति",
+    "en": "deliverance/saving"
+  },
+  "ताही": {
+    "hi": "उसी/उसको",
+    "en": "that very one/to him"
+  },
+  "तिरै": {
+    "hi": "तैरना/पार होना",
+    "en": "to swim/cross"
+  },
+  "तीन": {
+    "hi": "संख्या ३",
+    "en": "three"
+  },
+  "तुम्हारा": {
+    "hi": "आपका/तेरा",
+    "en": "your"
+  },
+  "तेज": {
+    "hi": "तेजस्वी/प्रकाशमय",
+    "en": "radiant"
+  },
+  "तोसा": {
+    "hi": "पाथेय/यात्रा-व्यय",
+    "en": "travel provisions"
+  },
+  "त्यागी": {
+    "hi": "विरक्त/त्याग करनेवाला",
+    "en": "renunciant"
+  },
+  "त्यों": {
+    "hi": "उसी प्रकार",
+    "en": "in that way"
+  },
+  "त्रास": {
+    "hi": "भय/डर",
+    "en": "fear"
+  },
+  "त्रिया": {
+    "hi": "स्त्री/नारी",
+    "en": "woman"
+  },
+  "त्रेता": {
+    "hi": "त्रेता युग",
+    "en": "Treta Yuga"
+  },
+  "थन": {
+    "hi": "स्तन/ऊधर",
+    "en": "udder/breast"
+  },
+  "थल": {
+    "hi": "स्थल/भूमि",
+    "en": "land/place"
+  },
+  "थावर": {
+    "hi": "स्थावर/अचल",
+    "en": "immovable"
+  },
+  "थिति": {
+    "hi": "स्थिति/ठहराव",
+    "en": "stability"
+  },
+  "थिर": {
+    "hi": "स्थिर/ठहरा हुआ",
+    "en": "still/steady"
+  },
+  "थोथरा": {
+    "hi": "दुर्बल/खोखला",
+    "en": "weak/hollow"
+  },
+  "दंग": {
+    "hi": "विस्मित/आश्चर्यचकित",
+    "en": "amazed"
+  },
+  "दई": {
+    "hi": "देवी/ईश्वर",
+    "en": "goddess/Lord"
+  },
+  "दधिसुत": {
+    "hi": "दधीचि ऋषि",
+    "en": "sage Dadhichi"
+  },
+  "दनुज": {
+    "hi": "असुर/राक्षस",
+    "en": "demon"
+  },
+  "दयाल": {
+    "hi": "दयालु/कृपालु",
+    "en": "compassionate"
+  },
+  "दरी": {
+    "hi": "गुफा/खोह",
+    "en": "cave"
+  },
+  "दहन": {
+    "hi": "दाह/जलाना",
+    "en": "burning"
+  },
+  "दामोदर": {
+    "hi": "श्रीकृष्ण",
+    "en": "Krishna"
+  },
+  "दारा": {
+    "hi": "पत्नी/स्त्री",
+    "en": "wife"
+  },
+  "दिगपाल": {
+    "hi": "दिशाओं के रक्षक",
+    "en": "guardians of directions"
+  },
+  "दीनानाथ": {
+    "hi": "दीनों के स्वामी",
+    "en": "Lord of the poor"
+  },
+  "दीयौ": {
+    "hi": "दिया/प्रदान किया",
+    "en": "gave"
+  },
+  "दुनी": {
+    "hi": "संसार/जगत",
+    "en": "world"
+  },
+  "दुबिध": {
+    "hi": "द्विविध/दो प्रकार का",
+    "en": "twofold"
+  },
+  "दुरबल": {
+    "hi": "दुर्बल/कमजोर",
+    "en": "weak"
+  },
+  "दूध": {
+    "hi": "दुग्ध",
+    "en": "milk"
+  },
+  "दूभर": {
+    "hi": "कठिन/दुर्लभ",
+    "en": "difficult"
+  },
+  "दूरी": {
+    "hi": "दूरी/अंतर",
+    "en": "distance"
+  },
+  "दृष्टि": {
+    "hi": "दृष्टि/देखने की शक्ति",
+    "en": "sight/vision"
+  },
+  "देवकी": {
+    "hi": "श्रीकृष्ण की माता देवकी",
+    "en": "Devaki, mother of Krishna"
+  },
+  "देसी": {
+    "hi": "देशी/स्वदेशी",
+    "en": "native/local"
+  },
+  "दै": {
+    "hi": "से/द्वारा",
+    "en": "by/from"
+  },
+  "दोई": {
+    "hi": "दोनों/दो",
+    "en": "both/two"
+  },
+  "दोज": {
+    "hi": "द्वितीया/दूज",
+    "en": "second lunar day"
+  },
+  "द्यौस": {
+    "hi": "दिन/दिवस",
+    "en": "day"
+  },
+  "धरती": {
+    "hi": "पृथ्वी/धरती",
+    "en": "earth"
+  },
+  "धानुक": {
+    "hi": "धनुर्धर/धनुर्धारी",
+    "en": "archer"
+  },
+  "धार": {
+    "hi": "धार/प्रवाह",
+    "en": "stream/edge"
+  },
+  "धारा": {
+    "hi": "धारा/प्रवाह",
+    "en": "current/stream"
+  },
+  "ध्रम": {
+    "hi": "धर्म",
+    "en": "righteousness"
+  },
+  "नख": {
+    "hi": "नाखून",
+    "en": "nail"
+  },
+  "नगन": {
+    "hi": "नग्न/वस्त्रहीन",
+    "en": "naked"
+  },
+  "नरहरि": {
+    "hi": "नृसिंह/नरहरि भगवान",
+    "en": "Lord Narasimha"
+  },
+  "नवका": {
+    "hi": "नौका/नाव",
+    "en": "boat"
+  },
+  "नवनिधि": {
+    "hi": "नौ निधियाँ",
+    "en": "nine treasures"
+  },
+  "नाई": {
+    "hi": "नाई/हज्जाम",
+    "en": "barber"
+  },
+  "नाग": {
+    "hi": "सर्प/नाग",
+    "en": "serpent"
+  },
+  "नाड़ी": {
+    "hi": "नाड़ी/नली",
+    "en": "channel/nerve"
+  },
+  "नाली": {
+    "hi": "नाली/जलमार्ग",
+    "en": "drain/channel"
+  },
+  "नासा": {
+    "hi": "नाश/नाशक",
+    "en": "destruction/destroyer"
+  },
+  "निद्रा": {
+    "hi": "नींद",
+    "en": "sleep"
+  },
+  "निबौली": {
+    "hi": "नीम का फल",
+    "en": "neem fruit"
+  },
+  "निरामय": {
+    "hi": "निरोग/रोगमुक्त",
+    "en": "disease-free"
+  },
+  "निरास": {
+    "hi": "निराशा/आशा-त्याग",
+    "en": "despair"
+  },
+  "निराहार": {
+    "hi": "भोजन-रहित",
+    "en": "without food"
+  },
+  "निवाज": {
+    "hi": "नमाज/प्रार्थना",
+    "en": "prayer/worship"
+  },
+  "निसि": {
+    "hi": "रात्रि/रात",
+    "en": "night"
+  },
+  "नीका": {
+    "hi": "अच्छा/उत्तम",
+    "en": "good/noble"
+  },
+  "नीचे": {
+    "hi": "नीचे/अधीन",
+    "en": "below/lower"
+  },
+  "नेही": {
+    "hi": "प्रेमी/स्नेही",
+    "en": "loving"
+  },
+  "नौ": {
+    "hi": "संख्या ९",
+    "en": "nine"
+  },
+  "पंक": {
+    "hi": "कीचड़",
+    "en": "mud"
+  },
+  "पंथी": {
+    "hi": "पथिक/राही",
+    "en": "traveler"
+  },
+  "पतंगा": {
+    "hi": "पतंग/कीट",
+    "en": "moth/insect"
+  },
+  "पताल": {
+    "hi": "पाताल/अधोलोक",
+    "en": "netherworld"
+  },
+  "पतिव्रत": {
+    "hi": "पति-निष्ठ/सती",
+    "en": "devoted wife"
+  },
+  "पदारथ": {
+    "hi": "पदार्थ/साध्य",
+    "en": "object/goal"
+  },
+  "पद्म": {
+    "hi": "कमल",
+    "en": "lotus"
+  },
+  "पनंग": {
+    "hi": "साँप",
+    "en": "snake"
+  },
+  "पनह": {
+    "hi": "शरण/रक्षा",
+    "en": "refuge/protection"
+  },
+  "परई": {
+    "hi": "पड़ी/प्राप्त हुई",
+    "en": "fell/arose"
+  },
+  "परसाद": {
+    "hi": "कृपा/प्रसाद",
+    "en": "grace/prasad"
+  },
+  "परिवार": {
+    "hi": "घर-परिजन/कुटुंब",
+    "en": "family"
+  },
+  "परोहन": {
+    "hi": "सवारी/आधार",
+    "en": "mount/support"
+  },
+  "पवित": {
+    "hi": "पवित्र",
+    "en": "pure"
+  },
+  "पाँच": {
+    "hi": "संख्या ५",
+    "en": "five"
+  },
+  "पांडव": {
+    "hi": "पांडु के पाँच पुत्र",
+    "en": "Pandavas"
+  },
+  "पाऊँ": {
+    "hi": "प्राप्त करूँ/पाऊँ",
+    "en": "I attain"
+  },
+  "पाखंड": {
+    "hi": "आडंबर/दंभ",
+    "en": "hypocrisy"
+  },
+  "पारा": {
+    "hi": "सीमा/अंत",
+    "en": "limit/end"
+  },
+  "पावक": {
+    "hi": "अग्नि",
+    "en": "fire"
+  },
+  "पियाला": {
+    "hi": "प्याला/पात्र",
+    "en": "cup/bowl"
+  },
+  "पियासा": {
+    "hi": "प्यासा/तृषित",
+    "en": "thirsty"
+  },
+  "पीव": {
+    "hi": "प्रिय/पति",
+    "en": "beloved"
+  },
+  "पुनि": {
+    "hi": "फिर/पुनः",
+    "en": "again"
+  },
+  "पुलस्ति": {
+    "hi": "ऋषि पुलस्त्य",
+    "en": "sage Pulastya"
+  },
+  "पुहप": {
+    "hi": "फूल/पुष्प",
+    "en": "flower"
+  },
+  "पूँजी": {
+    "hi": "संचित धन/पूंजी",
+    "en": "capital/wealth"
+  },
+  "पूर": {
+    "hi": "पूर्ण/व्याप्त",
+    "en": "full/pervading"
+  },
+  "पूरण": {
+    "hi": "भरना/पूर्ण करना",
+    "en": "filling/completing"
+  },
+  "पूरी": {
+    "hi": "पूर्ण/सिद्ध",
+    "en": "complete/accomplished"
+  },
+  "पूर्वी": {
+    "hi": "पूरब का/पूर्वी",
+    "en": "eastern"
+  },
+  "पैकंबर": {
+    "hi": "पैगंबर/संदेशवाहक",
+    "en": "prophet/messenger"
+  },
+  "पौर": {
+    "hi": "नगरवासी/जन",
+    "en": "townsfolk"
+  },
+  "प्यास": {
+    "hi": "प्यास/तृष्णा",
+    "en": "thirst"
+  },
+  "प्र": {
+    "hi": "समक्ष/आगे",
+    "en": "before/forth"
+  },
+  "प्रकट": {
+    "hi": "प्रकाशित/प्रत्यक्ष",
+    "en": "manifest/open"
+  },
+  "प्रकार": {
+    "hi": "भेद/तरह",
+    "en": "kind/manner"
+  },
+  "प्रगट": {
+    "hi": "प्रकट/स्पष्ट",
+    "en": "manifest/clear"
+  },
+  "प्रचेता": {
+    "hi": "प्राचीन ऋषि प्रचेता",
+    "en": "ancient sage Pracheta"
+  },
+  "प्रति": {
+    "hi": "की ओर/प्रत्येक",
+    "en": "toward/each"
+  },
+  "प्रतिपाल": {
+    "hi": "पालन करनेवाला/रक्षक",
+    "en": "protector"
+  },
+  "प्रभुता": {
+    "hi": "प्रभुत्व/महिमा",
+    "en": "lordship/glory"
+  },
+  "प्रभू": {
+    "hi": "ईश्वर/स्वामी",
+    "en": "Lord"
+  },
+  "प्रवाह": {
+    "hi": "धारा/बहाव",
+    "en": "flow/current"
+  },
+  "प्रसेद": {
+    "hi": "पसीना",
+    "en": "sweat"
+  },
+  "प्रीती": {
+    "hi": "प्रीति/प्रेम",
+    "en": "love/affection"
+  },
+  "फिरता": {
+    "hi": "फिरता/भ्रमता",
+    "en": "wandering"
+  },
+  "फूटा": {
+    "hi": "टूटा/भग्न",
+    "en": "broken"
+  },
+  "बंदा": {
+    "hi": "मनुष्य/व्यक्ति",
+    "en": "man/person"
+  },
+  "बछ": {
+    "hi": "बछड़ा/बालक",
+    "en": "calf/child"
+  },
+  "बछरू": {
+    "hi": "बछड़ा",
+    "en": "calf"
+  },
+  "बड़": {
+    "hi": "बड़ा/महान",
+    "en": "great"
+  },
+  "बद": {
+    "hi": "बुरा/दुष्ट",
+    "en": "evil"
+  },
+  "बदकार": {
+    "hi": "दुष्कर्मी/पापी",
+    "en": "evildoer"
+  },
+  "बदबखत": {
+    "hi": "दुर्भाग्यशाली",
+    "en": "unfortunate"
+  },
+  "बधाई": {
+    "hi": "प्रशंसा/बधाई",
+    "en": "praise/congratulation"
+  },
+  "बनजारा": {
+    "hi": "बंजारा/व्यापारी",
+    "en": "traveling trader"
+  },
+  "बनवारी": {
+    "hi": "श्रीकृष्ण (बनवारी)",
+    "en": "Krishna, Banwari"
+  },
+  "बन्दी": {
+    "hi": "कैदी/बंदी",
+    "en": "prisoner"
+  },
+  "बर": {
+    "hi": "वरदान/दूल्हा",
+    "en": "boon/groom"
+  },
+  "बरग": {
+    "hi": "पत्ता/पत्र",
+    "en": "leaf"
+  },
+  "बरी": {
+    "hi": "श्रेष्ठ/बड़ी",
+    "en": "great/supreme"
+  },
+  "बस": {
+    "hi": "वश/अधीन",
+    "en": "under sway"
+  },
+  "बस्त": {
+    "hi": "वस्तु/धन",
+    "en": "substance/wealth"
+  },
+  "बाढ़ी": {
+    "hi": "बाढ़/वृद्धि",
+    "en": "flood/increase"
+  },
+  "बाधा": {
+    "hi": "रुकावट/अवरोध",
+    "en": "obstacle"
+  },
+  "बारी": {
+    "hi": "बारी/अवसर",
+    "en": "turn/opportunity"
+  },
+  "बालक": {
+    "hi": "बालक/पुत्र",
+    "en": "child/son"
+  },
+  "बालदि": {
+    "hi": "बालिका/कन्या",
+    "en": "girl/daughter"
+  },
+  "बाला": {
+    "hi": "युवती/बाला",
+    "en": "young woman"
+  },
+  "बासदेव": {
+    "hi": "वासुदेव/श्रीकृष्ण",
+    "en": "Vasudeva/Krishna"
+  },
+  "बासर": {
+    "hi": "दिन/दिवस",
+    "en": "day"
+  },
+  "बासुरि": {
+    "hi": "दिन/दिवस",
+    "en": "day"
+  },
+  "बिकल": {
+    "hi": "व्याकुल/विकल",
+    "en": "distraught"
+  },
+  "बिथा": {
+    "hi": "पीड़ा/व्यथा",
+    "en": "pain/affliction"
+  },
+  "बिनोद": {
+    "hi": "विनोद/क्रीड़ा",
+    "en": "play/delight"
+  },
+  "बिलाई": {
+    "hi": "बिल्ली/बिलारी",
+    "en": "cat"
+  },
+  "बिष": {
+    "hi": "विष/ज़हर",
+    "en": "poison"
+  },
+  "बिस": {
+    "hi": "विष/ज़हर",
+    "en": "poison"
+  },
+  "बीनती": {
+    "hi": "विनती/प्रार्थना",
+    "en": "humble request"
+  },
+  "बीस": {
+    "hi": "संख्या २०",
+    "en": "twenty"
+  },
+  "बूँद": {
+    "hi": "जलकण",
+    "en": "drop"
+  },
+  "बेअदब": {
+    "hi": "अनादर करनेवाला",
+    "en": "disrespectful"
+  },
+  "बेकरार": {
+    "hi": "बेचैन/व्याकुल",
+    "en": "restless"
+  },
+  "बेगर": {
+    "hi": "श्रम/बेगार",
+    "en": "labor"
+  },
+  "बेता": {
+    "hi": "ज्ञानी/विद्वान",
+    "en": "wise/knowing"
+  },
+  "बेपीर": {
+    "hi": "गुरु-रहित/बेसहारा",
+    "en": "without a guide"
+  },
+  "बैन": {
+    "hi": "वचन/वाणी",
+    "en": "word/speech"
+  },
+  "बैल": {
+    "hi": "वृषभ",
+    "en": "ox"
+  },
+  "बोझा": {
+    "hi": "बोझ/भार",
+    "en": "burden/load"
+  },
+  "बोली": {
+    "hi": "वाणी/बोली",
+    "en": "speech/utterance"
+  },
+  "भक्त": {
+    "hi": "उपासक/सेवक",
+    "en": "devotee"
+  },
+  "भक्ति": {
+    "hi": "ईश्वर-प्रेम/उपासना",
+    "en": "devotion"
+  },
+  "भरथ": {
+    "hi": "भारद्वाज पक्षी",
+    "en": "Bharadvaja bird"
+  },
+  "भल": {
+    "hi": "भला/श्रेष्ठ",
+    "en": "good/auspicious"
+  },
+  "भवंग": {
+    "hi": "साँप",
+    "en": "serpent"
+  },
+  "भवंगा": {
+    "hi": "साँप",
+    "en": "serpent"
+  },
+  "भस्म": {
+    "hi": "राख",
+    "en": "ashes"
+  },
+  "भागवत": {
+    "hi": "भागवत ग्रंथ/ईश्वर-संबंधी",
+    "en": "Bhagavata scripture"
+  },
+  "भाठी": {
+    "hi": "ढलान/धारा",
+    "en": "slope/downflow"
+  },
+  "भारती": {
+    "hi": "वाणी/सरस्वती",
+    "en": "speech/Saraswati"
+  },
+  "भिस्त": {
+    "hi": "स्वर्ग/बहिश्त",
+    "en": "paradise"
+  },
+  "भीड़": {
+    "hi": "जनसमूह/भीड़",
+    "en": "throng/crowd"
+  },
+  "भुज": {
+    "hi": "भुजा/बाँह",
+    "en": "arm"
+  },
+  "भुजंग": {
+    "hi": "साँप",
+    "en": "serpent"
+  },
+  "भुवन": {
+    "hi": "जगत/लोक",
+    "en": "world"
+  },
+  "भुवनपति": {
+    "hi": "त्रिभुवन के स्वामी",
+    "en": "Lord of three worlds"
+  },
+  "भूता": {
+    "hi": "प्राणी/भूत",
+    "en": "beings/spirits"
+  },
+  "भूधर": {
+    "hi": "पर्वत/धराधर",
+    "en": "mountain"
+  },
+  "भृंगी": {
+    "hi": "भ्रमर/भौंरा",
+    "en": "bee/beetle"
+  },
+  "भोजन": {
+    "hi": "आहार/भोजन",
+    "en": "food"
+  },
+  "म": {
+    "hi": "मैं",
+    "en": "I"
+  },
+  "मंझा": {
+    "hi": "बीच का/मध्य",
+    "en": "middle"
+  },
+  "मंडल": {
+    "hi": "मंडल/वृत्त",
+    "en": "circle/region"
+  },
+  "मंत्र": {
+    "hi": "मंत्र/जप",
+    "en": "mantra"
+  },
+  "मंद": {
+    "hi": "मंद/मूर्ख",
+    "en": "dull/dense"
+  },
+  "मकर": {
+    "hi": "मगर/मकर",
+    "en": "sea creature"
+  },
+  "मधुकर": {
+    "hi": "भ्रमर/मधुप",
+    "en": "bee"
+  },
+  "मध्य": {
+    "hi": "बीच/मध्य",
+    "en": "middle"
+  },
+  "मनोरथ": {
+    "hi": "इच्छा/आकांक्षा",
+    "en": "desire"
+  },
+  "मसि": {
+    "hi": "स्याही",
+    "en": "ink"
+  },
+  "महँगी": {
+    "hi": "बहुमूल्य/महंगी",
+    "en": "precious/costly"
+  },
+  "महसूर": {
+    "hi": "घिरा हुआ/आवृत",
+    "en": "surrounded"
+  },
+  "महियाँ": {
+    "hi": "में/भीतर",
+    "en": "within"
+  },
+  "मही": {
+    "hi": "पृथ्वी",
+    "en": "earth"
+  },
+  "महोदधि": {
+    "hi": "महासागर",
+    "en": "ocean"
+  },
+  "माइ": {
+    "hi": "माता/सखी (संबोधन)",
+    "en": "mother/friend"
+  },
+  "माखी": {
+    "hi": "मक्खी",
+    "en": "fly"
+  },
+  "मानी": {
+    "hi": "गर्वीली/मानिनी",
+    "en": "proud woman"
+  },
+  "मिहर": {
+    "hi": "सूर्य",
+    "en": "sun"
+  },
+  "मेर": {
+    "hi": "मिलन/संयोजन",
+    "en": "union"
+  },
+  "मैला": {
+    "hi": "गंदा/मलिन",
+    "en": "dirty"
+  },
+  "मोचन": {
+    "hi": "छुटकारा/मुक्ति",
+    "en": "liberation"
+  },
+  "मोच्छ": {
+    "hi": "मोक्ष/मुक्ति",
+    "en": "liberation"
+  },
+  "मौज": {
+    "hi": "तरंग/उल्लास",
+    "en": "wave/ecstasy"
+  },
+  "यू": {
+    "hi": "इस प्रकार/ऐसे",
+    "en": "thus/so"
+  },
+  "यौ": {
+    "hi": "यह/यही",
+    "en": "this/this very"
+  },
+  "रकत": {
+    "hi": "रक्त/खून",
+    "en": "blood"
+  },
+  "रची": {
+    "hi": "रची/रचना की",
+    "en": "arranged/created"
+  },
+  "रथ": {
+    "hi": "चक्रयुक्त वाहन",
+    "en": "chariot"
+  },
+  "ररंकार": {
+    "hi": "रंकार/राम-नाम",
+    "en": "Rankar, Rama's name"
+  },
+  "रसिक": {
+    "hi": "आनंद लेनेवाला/रसिक",
+    "en": "connoisseur"
+  },
+  "राइ": {
+    "hi": "राजा/राय",
+    "en": "king"
+  },
+  "रामा": {
+    "hi": "राम/भगवान",
+    "en": "Rama/Lord"
+  },
+  "राव": {
+    "hi": "राजा/स्वामी",
+    "en": "king/lord"
+  },
+  "रिषि": {
+    "hi": "ऋषि",
+    "en": "sage"
+  },
+  "रिस": {
+    "hi": "क्रोध/गुस्सा",
+    "en": "anger"
+  },
+  "रुचि": {
+    "hi": "अभिरुचि/प्रीति",
+    "en": "interest/liking"
+  },
+  "लंपट": {
+    "hi": "आसक्त/विषयी",
+    "en": "attached/sensual"
+  },
+  "लाजा": {
+    "hi": "लाज/मान",
+    "en": "honor/shame"
+  },
+  "लीक": {
+    "hi": "लकीर/मार्ग",
+    "en": "line/path"
+  },
+  "लीन": {
+    "hi": "मग्न/लीन",
+    "en": "absorbed"
+  },
+  "लील": {
+    "hi": "लीला/विलास",
+    "en": "divine play"
+  },
+  "लेई": {
+    "hi": "लेप/लसीला",
+    "en": "paste/ointment"
+  },
+  "लेखनी": {
+    "hi": "कलम/लेखनी",
+    "en": "pen"
+  },
+  "लेखी": {
+    "hi": "लिखी/अंकित",
+    "en": "written/inscribed"
+  },
+  "लोप": {
+    "hi": "नाश/कमी",
+    "en": "loss"
+  },
+  "ल्यौ": {
+    "hi": "लौ/ध्यान",
+    "en": "flame/attention"
+  },
+  "वचन": {
+    "hi": "वाणी/वचन",
+    "en": "word/speech"
+  },
+  "वाँ": {
+    "hi": "वहाँ/उस स्थान पर",
+    "en": "there"
+  },
+  "वाका": {
+    "hi": "उसका/वह",
+    "en": "his/that"
+  },
+  "विधि": {
+    "hi": "रीति/विधान",
+    "en": "method/ordinance"
+  },
+  "विप्र": {
+    "hi": "ब्राह्मण",
+    "en": "Brahmin"
+  },
+  "विषम": {
+    "hi": "असमान/विषम",
+    "en": "unequal"
+  },
+  "वै": {
+    "hi": "वह/वैसे",
+    "en": "that/thus"
+  },
+  "वोछा": {
+    "hi": "तुच्छ/नीच",
+    "en": "lowly/despised"
+  },
+  "वोट": {
+    "hi": "बाधा/विघ्न",
+    "en": "obstacle"
+  },
+  "श्रब": {
+    "hi": "सब/समस्त",
+    "en": "all"
+  },
+  "श्रीपति": {
+    "hi": "नारायण/हरि",
+    "en": "Narayan, Lord"
+  },
+  "श्रुति": {
+    "hi": "वेदवाणी/शास्त्र",
+    "en": "scripture"
+  },
+  "षट": {
+    "hi": "छह",
+    "en": "six"
+  },
+  "स": {
+    "hi": "वह/सः",
+    "en": "he/that"
+  },
+  "संकल्प": {
+    "hi": "दृढ़ निश्चय/इरादा",
+    "en": "resolve"
+  },
+  "संकुट": {
+    "hi": "संकट/विपत्ति",
+    "en": "crisis"
+  },
+  "संगी": {
+    "hi": "साथी/मित्र",
+    "en": "companion"
+  },
+  "संदेह": {
+    "hi": "अनिश्चय/भ्रम",
+    "en": "doubt"
+  },
+  "संन्यासी": {
+    "hi": "त्यागी/संन्यासी",
+    "en": "renunciant"
+  },
+  "संसारी": {
+    "hi": "गृहस्थ/सांसारिक",
+    "en": "worldly"
+  },
+  "सक्र": {
+    "hi": "इंद्र/शक्र",
+    "en": "Indra"
+  },
+  "सखा": {
+    "hi": "मित्र/साथी",
+    "en": "friend"
+  },
+  "सगला": {
+    "hi": "सारा/समस्त",
+    "en": "entire/all"
+  },
+  "सगा": {
+    "hi": "संबंधी/अपना",
+    "en": "kin/own"
+  },
+  "सच": {
+    "hi": "सत्य/सच्चा",
+    "en": "truth/true"
+  },
+  "सन": {
+    "hi": "साथ/से",
+    "en": "with/from"
+  },
+  "सनेही": {
+    "hi": "प्रेमी/स्नेही",
+    "en": "loving"
+  },
+  "सभाग": {
+    "hi": "भाग्यशाली",
+    "en": "fortunate"
+  },
+  "समय": {
+    "hi": "काल/समय",
+    "en": "time"
+  },
+  "समाई": {
+    "hi": "समायी/व्याप्त",
+    "en": "merged/pervaded"
+  },
+  "सलिता": {
+    "hi": "नदी/सरिता",
+    "en": "river"
+  },
+  "सलिल": {
+    "hi": "जल/पानी",
+    "en": "water"
+  },
+  "ससि": {
+    "hi": "चंद्रमा",
+    "en": "moon"
+  },
+  "सहिता": {
+    "hi": "सहित/साथ",
+    "en": "together with"
+  },
+  "सहेली": {
+    "hi": "सखी/सहेली",
+    "en": "female friend"
+  },
+  "साइर": {
+    "hi": "चलता-फिरता/भ्रमणशील",
+    "en": "wandering"
+  },
+  "साखि": {
+    "hi": "साक्षी/प्रमाण",
+    "en": "witness"
+  },
+  "सागरा": {
+    "hi": "सागर/समुद्र",
+    "en": "ocean"
+  },
+  "साच": {
+    "hi": "सत्य/सच्चा",
+    "en": "truthful"
+  },
+  "साढ़े": {
+    "hi": "आधे सहित/साढ़े",
+    "en": "and a half"
+  },
+  "साधी": {
+    "hi": "सिद्ध की/साधना की",
+    "en": "accomplished"
+  },
+  "सासा": {
+    "hi": "शास्त्र/स्मृति",
+    "en": "scripture"
+  },
+  "सिधाई": {
+    "hi": "सीधापन/सरलता",
+    "en": "simplicity"
+  },
+  "सीसा": {
+    "hi": "सीस/मस्तक",
+    "en": "head"
+  },
+  "सुकृत": {
+    "hi": "सत्कर्म/पुण्य",
+    "en": "good deeds"
+  },
+  "सुचि": {
+    "hi": "सूई/सूची",
+    "en": "needle"
+  },
+  "सुमृत": {
+    "hi": "स्मृति/स्मरण",
+    "en": "remembered"
+  },
+  "सुर": {
+    "hi": "देवता",
+    "en": "deity"
+  },
+  "सुरसरि": {
+    "hi": "गंगा",
+    "en": "Ganga"
+  },
+  "सुरसुरी": {
+    "hi": "गंगा/देवनदी",
+    "en": "Ganga"
+  },
+  "सुरि": {
+    "hi": "गुरु/ज्ञानी",
+    "en": "sage/guru"
+  },
+  "सूकर": {
+    "hi": "सूअर",
+    "en": "boar"
+  },
+  "सूता": {
+    "hi": "सूत/धागा",
+    "en": "thread"
+  },
+  "सूत्र": {
+    "hi": "सूत्र/धागा",
+    "en": "thread"
+  },
+  "सूही": {
+    "hi": "राग सूही",
+    "en": "Raga Suhi"
+  },
+  "सेई": {
+    "hi": "सेवा/साधना",
+    "en": "service"
+  },
+  "सेस": {
+    "hi": "शेषनाग",
+    "en": "Shesha"
+  },
+  "सोहागा": {
+    "hi": "सुहागा/सौभाग्य",
+    "en": "borax/good fortune"
+  },
+  "स्थिर": {
+    "hi": "स्थिर/अचल",
+    "en": "steady"
+  },
+  "स्यो": {
+    "hi": "सहित/साथ",
+    "en": "along with"
+  },
+  "स्वाति": {
+    "hi": "स्वाति नक्षत्र",
+    "en": "Swati nakshatra"
+  },
+  "स्वान": {
+    "hi": "कुत्ता/श्वान",
+    "en": "dog"
+  },
+  "हंता": {
+    "hi": "मारनेवाला/हंता",
+    "en": "killer"
+  },
+  "हजूर": {
+    "hi": "समक्ष/उपस्थित",
+    "en": "present/before"
+  },
+  "हद": {
+    "hi": "सीमा/अंत",
+    "en": "limit"
+  },
+  "हनोज": {
+    "hi": "अब तक/अभी भी",
+    "en": "still/yet"
+  },
+  "हरता": {
+    "hi": "हरनेवाला/हर्ता",
+    "en": "destroyer"
+  },
+  "हरिजन": {
+    "hi": "भगवान का भक्त",
+    "en": "devotee of God"
+  },
+  "हलाल": {
+    "hi": "वैध/उचित",
+    "en": "lawful"
+  },
+  "हस्त": {
+    "hi": "हाथ",
+    "en": "hand"
+  },
+  "हाड़": {
+    "hi": "हड्डी",
+    "en": "bone"
+  },
+  "हिरसिया": {
+    "hi": "लोभी/हिर्सी",
+    "en": "greedy"
+  },
+  "हुते": {
+    "hi": "थे/हुए",
+    "en": "were"
+  },
+  "होता": {
+    "hi": "होनेवाला/बनता",
+    "en": "happens/becomes"
+  }
+}

@@ -25,6 +25,7 @@ OUTPUT_MD = os.path.join(BASE_DIR, "content", "sant_ravidas", "Sant_Ravidas_Pada
 sys.path.append(os.path.join(BASE_DIR, "scripts", "sant_ravidas"))
 from ravidas_gloss_engine import generate_ravidas_gloss
 from padaavali_translations_data import PADAAVALI_DATA
+from translation_alignment import align_translation
 
 padas = json.load(open(RAW_PATH, encoding='utf-8'))
 print(f"Loaded {len(padas)} Padaavali compositions.")
@@ -59,8 +60,8 @@ for p in padas:
     p_info = PADAAVALI_DATA.get(p_id, {})
     theme_hi = p_info.get("theme_hi", f"आत्म-निवेदन एवं हरि-भक्ति (पद {p_id})")
     theme_en = p_info.get("theme_en", f"Divine Contemplation (Pad {p_id})")
-    hi_v = p_info.get("hi_v", "").strip()
-    en_v = p_info.get("en_v", "").strip()
+    hi_v = align_translation(p_info.get("hi_v", "").strip(), len(lines))
+    en_v = align_translation(p_info.get("en_v", "").strip(), len(lines))
     comm_txt = p_info.get("comm", "").strip()
     
     assert hi_v, f"Missing hi_v for Pad {p_id}"

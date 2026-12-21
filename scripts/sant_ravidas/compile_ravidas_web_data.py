@@ -22,6 +22,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 sys.path.append(os.path.join(BASE_DIR, "scripts", "sant_ravidas"))
 
 from ravidas_gloss_engine import generate_ravidas_gloss
+from translation_alignment import align_translation
 from dohe_translations_data import DOHE_DATA
 from shabad_translations_data import SHABAD_DATA
 from padaavali_translations_data import PADAAVALI_DATA
@@ -68,8 +69,8 @@ for item in shabads:
         hi_glosses.append(hg)
         en_glosses.append(eg)
         
-    hi_v = s_info["hi_v"].strip()
-    en_v = s_info["en_v"].strip()
+    hi_v = align_translation(s_info["hi_v"].strip(), len(lines))
+    en_v = align_translation(s_info["en_v"].strip(), len(lines))
     comm = s_info["comm"].strip()
     uid = f"ravidas_shabad_{s_id}"
     
@@ -118,8 +119,8 @@ for item in dohe:
     
     d_info = DOHE_DATA[d_id]
     theme_hi = d_info.get("theme_hi", f"आत्म-ज्ञान एवं भक्ति (दोहा {d_id})")
-    hi_v = d_info["hi_v"].strip()
-    en_v = d_info["en_v"].strip()
+    hi_v = align_translation(d_info["hi_v"].strip(), len(lines))
+    en_v = align_translation(d_info["en_v"].strip(), len(lines))
     comm = d_info["comm"].strip()
     
     hi_glosses = []
@@ -176,8 +177,8 @@ for item in padas:
     
     p_info = PADAAVALI_DATA[p_id]
     theme_hi = p_info.get("theme_hi", f"आत्म-निवेदन एवं हरि-भक्ति (पद {p_id})")
-    hi_v = p_info["hi_v"].strip()
-    en_v = p_info["en_v"].strip()
+    hi_v = align_translation(p_info["hi_v"].strip(), len(lines))
+    en_v = align_translation(p_info["en_v"].strip(), len(lines))
     comm = p_info["comm"].strip()
     
     # Try to extract Raga if present in lines

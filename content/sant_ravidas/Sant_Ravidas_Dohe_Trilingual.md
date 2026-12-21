@@ -266,8 +266,8 @@ The haughty elephant with all its bulk searches in dust in vain!
 ### 🔍 पदच्छेद एवं त्रिभाषी शब्दार्थ (Word-by-Word Trilingual Gloss)
 
 **पंक्ति 1:** `गुरु मिलीया रविदास जी दीनी ज्ञान की गुटकी`  
-- **हिन्दी शब्दार्थ:** गुरु (सद्गुरु/गुरुदेव) मिलीया (मिलो संबंधी) रविदास (संत रविदास जी) जी (परम आदरणीय प्रभु) दीनी (दी/प्रदान की) ज्ञान (आत्म-ज्ञान/विवेक) की (की/संबंध-सूचक) गुटकी (कबूतर का गुटरगूं)  
-- **English Gloss:** guru (True Spiritual Master) mileeya (meet related) ravidaas (Sant Ravidas) jee (Revered Lord) deenee (granted) gyaan (divine knowledge/gnosis) kee (of) gutkee (cooing of pigeon)  
+- **हिन्दी शब्दार्थ:** गुरु (सद्गुरु/गुरुदेव) मिलीया (मिलो संबंधी) रविदास (संत रविदास जी) जी (हृदय/मन में) दीनी (दी/प्रदान की) ज्ञान (आत्म-ज्ञान/विवेक) की (की/संबंध-सूचक) गुटकी (कबूतर का गुटरगूं)  
+- **English Gloss:** guru (True Spiritual Master) mileeya (meet related) ravidaas (Sant Ravidas) jee (my heart) deenee (granted) gyaan (divine knowledge/gnosis) kee (of) gutkee (cooing of pigeon)  
 
 **पंक्ति 2:** `चोट लगी निजनाम हरी की महारे हिवरे खटकी`  
 - **हिन्दी शब्दार्थ:** चोट (प्रेम की मार/आघात) लगी (लग गई है) निजनाम (परम पावन नाम संबंधी) हरी (श्री हरि प्रभु) की (की/संबंध-सूचक) महारे (पराजय/माला संबंधी) हिवरे (हृदय में) खटकी (हृदय में चुभी)  
@@ -1226,8 +1226,8 @@ Proclaims Ravidas: To the One Creator let all hearts homage bring!
 ### 🔍 पदच्छेद एवं त्रिभाषी शब्दार्थ (Word-by-Word Trilingual Gloss)
 
 **पंक्ति 1:** `रैदास हमारौ राम जी, दशरथ करि सुत नाहिं`  
-- **हिन्दी शब्दार्थ:** रैदास (संत रविदास जी) हमारौ (हमारा (करूँ/को)) राम (सर्वव्यापी परमात्मा) जी (परम आदरणीय प्रभु) , दशरथ (राजा दशरथ) करि (करके/हाथ से) सुत (पुत्र/बेटा) नाहिं (नहीं)  
-- **English Gloss:** raidaas (Sant Ravidas) hamaarau (our (I do/unto)) raam (The All-Pervading Lord (Ram)) jee (Revered Lord) , dashrath (King Dasharatha) kari (having done/with hands) sut (son) naahin (not)  
+- **हिन्दी शब्दार्थ:** रैदास (संत रविदास जी) हमारौ (हमारा (करूँ/को)) राम (सर्वव्यापी परमात्मा) जी (हृदय/मन में) , दशरथ (राजा दशरथ) करि (करके/हाथ से) सुत (पुत्र/बेटा) नाहिं (नहीं)  
+- **English Gloss:** raidaas (Sant Ravidas) hamaarau (our (I do/unto)) raam (The All-Pervading Lord (Ram)) jee (my heart) , dashrath (King Dasharatha) kari (having done/with hands) sut (son) naahin (not)  
 
 **पंक्ति 2:** `राम हमउ मांहि रहयो, बिसब कुटंबह माहिं`  
 - **हिन्दी शब्दार्थ:** राम (सर्वव्यापी परमात्मा) हमउ (हम जीव) मांहि (में/हृदय के भीतर) रहयो (रहा/ठहरा) , बिसब (समस्त विश्व) कुटंबह (परिवार/कुटुम्ब के लोग) माहिं (में/भीतर)  
@@ -1518,8 +1518,8 @@ Who fills all cosmos with His light, an omnipresent flame!
 - **English Gloss:** raidaas (Sant Ravidas) soee (the very same) soora (wild boars/base vices related) bhalaa (well/fortunate) , jo (that) larai (fights/battles the ego) dharam (righteousness) ke (of) het (love/affection)  
 
 **पंक्ति 2:** `अंग−अंग कटि भुंइ गिरै, तउ न छाड़ै खेत`  
-- **हिन्दी शब्दार्थ:** अंग−अंग (अंग−अंग रूप) कटि (काटकर/नष्ट करके) भुंइ (भूमि/धरती) गिरै (गिरता है) , तउ (तब/तो भी) न (नहीं) छाड़ै (छोड़ता है) खेत (खलिहान)  
-- **English Gloss:** angaang (angaang) kati (having severed/destroyed) bhuni (earth/ground) girai (falls down) , tau (then/still) na (not) chhaadai (renounces/leaves) khet (fields)  
+- **हिन्दी शब्दार्थ:** अंग (शरीर के अंग-प्रत्यंग) अंग (शरीर के अंग-प्रत्यंग) कटि (काटकर/नष्ट करके) भुंइ (भूमि/धरती) गिरै (गिरता है) , तउ (तब/तो भी) न (नहीं) छाड़ै (छोड़ता है) खेत (खलिहान)  
+- **English Gloss:** ang (every limb/pore of body) ang (every limb/pore of body) kati (having severed/destroyed) bhuni (earth/ground) girai (falls down) , tau (then/still) na (not) chhaadai (renounces/leaves) khet (fields)  
 
 ### ✍️ पद्यानुवाद (Poetic Translations)
 
@@ -1662,8 +1662,8 @@ Shall plunge into the depths of grief, harvested in spiritual pain!
 - **English Gloss:** raidaas (Sant Ravidas) na (not) poojai (true worship (in/having done)) dehraa (temple/shrine) , aru (and) na (not) masjid (mosque/sanctuary) jaay (may depart)  
 
 **पंक्ति 2:** `जह−तंह ईस का बास है, तंह−तंह सीस नवाय`  
-- **हिन्दी शब्दार्थ:** जह−तंह (जह−तंह रूप) ईस (ईश्वर/प्रभु) का (का/संबंध-सूचक) बास (सुगंध) है (है कि) , तंह−तंह (तंह−तंह रूप) सीस (सिर पर) नवाय (झुकाकर/नमन करके)  
-- **English Gloss:** jahatanh (jahatanh) ees (Supreme Lord) kaa (of) baas (fragrance) hai (is) , tanhatanh (tanhatanh) sees (on head) navaay (bowing down)  
+- **हिन्दी शब्दार्थ:** जह (जहाँ/जिस स्थान पर) तंह (वहाँ) ईस (ईश्वर/प्रभु) का (का/संबंध-सूचक) बास (सुगंध) है (है कि) , तंह (वहाँ) तंह (वहाँ) सीस (सिर पर) नवाय (झुकाकर/नमन करके)  
+- **English Gloss:** jah (wherever) tanh (there) ees (Supreme Lord) kaa (of) baas (fragrance) hai (is) , tanh (there) tanh (there) sees (on head) navaay (bowing down)  
 
 ### ✍️ पद्यानुवाद (Poetic Translations)
 
@@ -2287,7 +2287,7 @@ The Lord Himself arrives at home, making their broken vessel whole!
 - **English Gloss:** jab (at the time when) sabh (all) kari (having done/with hands) doe (both) haath (hand) pag (foot) , doe (both) nain (eyes) doe (both) kaan (twigs/straws)  
 
 **पंक्ति 2:** `रैदास प्रथक कैसे भये, हिन्दू मुसलमान`  
-- **हिन्दी शब्दार्थ:** रैदास (संत रविदास जी) प्रथक (पृथक/अलग) कैसे (किस प्रकार) भये (हो गए) , हिन्दू (हिन्दू हैं) मुसलमान (समर्पित साधक/मुसलमान)  
+- **हिन्दी शब्दार्थ:** रैदास (संत रविदास जी) प्रथक (पृथक/अलग) कैसे (किस प्रकार) भये (हो गए) , हिन्दू (हिंदू धर्मानुयायी) मुसलमान (समर्पित साधक/मुसलमान)  
 - **English Gloss:** raidaas (Sant Ravidas) prathak (separate/distinct) kaise (how) bhaye (became) , hindoo (Hindu) musalmaan (true surrendered soul)  
 
 ### ✍️ पद्यानुवाद (Poetic Translations)

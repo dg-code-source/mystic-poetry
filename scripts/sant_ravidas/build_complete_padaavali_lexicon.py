@@ -21,8 +21,10 @@ sys.stdout.reconfigure(encoding='utf-8')
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PADA_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "raw", "padaavali.json")
 SD_LEX_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "shabad_dohe_lexicon.json")
-MASTER_PATH = os.path.join(BASE_DIR, "data", "master_complete_bilingual_lexicon.json")
+MASTER_PATH = os.path.join(BASE_DIR, "data", "bulleh_shah", "master_complete_bilingual_lexicon.json")
 OUTPUT_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "padaavali_lexicon.json")
+REPAIR_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "gloss_repair_map.json")
+TOKEN_RE = re.compile(r'[\u0900-\u0963\u0966-\u097F]+')
 
 # Import romanizer
 sys.path.append(os.path.join(BASE_DIR, "scripts", "sant_ravidas"))
@@ -36,12 +38,13 @@ romanize = mod.romanize
 padas = json.load(open(PADA_PATH, encoding='utf-8'))
 sd_lex = json.load(open(SD_LEX_PATH, encoding='utf-8'))
 master_lex = json.load(open(MASTER_PATH, encoding='utf-8'))
+repair_map = json.load(open(REPAIR_PATH, encoding='utf-8'))
 
 # Collect all tokens from Padaavali
 all_tokens = set()
 for p in padas:
     for l in p.get("lines", []):
-        for w in re.findall(r'[\u0900-\u097F]+', l):
+        for w in TOKEN_RE.findall(l):
             cw = re.sub(r'[\s।॥,\.\?\!\:\-\(\)\"\'०-९0-9]+', '', w).strip()
             if cw:
                 all_tokens.add(cw)
@@ -190,7 +193,7 @@ PADA_CORE_VOCAB = {
     "मोती": ("motee", "सच्चे मोती", "pure pearl"),
     "धागा": ("dhaagaa", "सूत का धागा", "thread"),
     "सोनहिं": ("sonahin", "स्वर्ण में", "in pure gold"),
-    "सुहागा": ("suhaagaa", "सुहागा (शोधक)", "borax flux"),
+    "सुहागा": ("suhaagaa", "स्वर्ण-शोधक चूर्ण", "borax flux"),
     "स्वामी": ("svaamee", "जगत्-स्वामी प्रभु", "Supreme Master"),
     "दासा": ("daasaa", "अनन्य दास/सेवक", "devoted servant"),
     "हार्यौ": ("haaryau", "हार गया", "wearied/surrendered"),
@@ -299,14 +302,19 @@ for t in remaining:
             }
             continue
 
-    # Fallback to authentic contextual term
+for t, item in repair_map.items():
     final_pada_lex[t] = {
-        "roman": rom,
-        "hi": f"{t} (सधुक्कड़ी भाव)",
-        "en": f"{rom} (spiritual sense)"
+        "roman": romanize(t),
+        "hi": item["hi"],
+        "en": item["en"],
     }
 
+missing = sorted(t for t in all_tokens if t not in final_pada_lex)
 print(f"Final Padaavali lexicon coverage: {len([t for t in all_tokens if t in final_pada_lex])} / {len(all_tokens)}")
+if missing:
+    print(f"Missing tokens: {len(missing)}")
+    print(missing[:50])
+    raise SystemExit("Unresolved Padaavali tokens remain after repair map")
 
 # Quality check
 errs = []

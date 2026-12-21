@@ -951,8 +951,8 @@
   },
   "आई": {
     "roman": "aaee",
-    "hi": "आई है",
-    "en": "has come"
+    "hi": "आ गई/प्राप्त हुई",
+    "en": "came/arrived"
   },
   "आन": {
     "roman": "aan",
@@ -1045,9 +1045,9 @@
     "en": "doing"
   },
   "करना": {
-    "roman": "karanaa",
-    "hi": "करना है",
-    "en": "to do with"
+    "roman": "karnaa",
+    "hi": "करने की क्रिया",
+    "en": "to do"
   },
   "करम": {
     "roman": "karam",
@@ -2111,7 +2111,7 @@
   },
   "हिन्दू": {
     "roman": "hindoo",
-    "hi": "हिन्दू हैं",
+    "hi": "हिंदू धर्मानुयायी",
     "en": "Hindu"
   },
   "हिरदे": {
@@ -5581,8 +5581,8 @@
   },
   "कहते": {
     "roman": "kahte",
-    "hi": "कहते हैं",
-    "en": "they say"
+    "hi": "बोलते/कहा करते",
+    "en": "say/speak"
   },
   "कहनु": {
     "roman": "kahanu",
@@ -10176,32 +10176,32 @@
   },
   "यह": {
     "roman": "yah",
-    "hi": "यह",
-    "en": "this"
+    "hi": "यह देह/यह जगत",
+    "en": "this/this world"
   },
   "किस": {
     "roman": "kis",
-    "hi": "किस",
-    "en": "whom"
+    "hi": "किसको/किसने",
+    "en": "whom/who"
   },
   "किन": {
     "roman": "kin",
-    "hi": "किन",
-    "en": "whom"
+    "hi": "किनको/किन्होंने",
+    "en": "to whom/by whom"
   },
   "ऊपर": {
     "roman": "oopar",
-    "hi": "ऊपर",
+    "hi": "ऊपर/ऊपरी भाग",
     "en": "above/upon"
   },
   "कहाँ": {
     "roman": "kahaan",
-    "hi": "कहाँ",
+    "hi": "किस स्थान पर",
     "en": "where"
   },
   "द्रौपदी": {
     "roman": "draupadee",
-    "hi": "द्रौपदी",
-    "en": "Draupadi"
+    "hi": "भक्त द्रौपदी",
+    "en": "devotee Draupadi"
   }
 }

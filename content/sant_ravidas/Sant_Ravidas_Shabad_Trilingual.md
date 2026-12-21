@@ -95,8 +95,8 @@
 - **English Gloss:** ab (now) mohi (unto me) khoob (wondrous/beauteous) vatan (true spiritual homeland) gah (firm dwelling/refuge) paaee (have found/attained)  
 
 **चरण 6:** `ऊहां खैरि सदा मेरे भाई ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** ऊहां (वहाँ/बेगमपुरा में) खैरि (कल्याण/शांति (ख़ैर)) सदा (सर्वदा/सदा) मेरे (पर मेरे) भाई (हे भाई!/हे मित्र!) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** oohaan (there/in Begampura) khairi (well-being/blessing) sadaa (always/eternally) mere (my) bhaaee (O brother!) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** ऊहां (वहाँ/बेगमपुरा में) खैरि (कल्याण/शांति (ख़ैर)) सदा (सर्वदा/सदा) मेरे (पर मेरे) भाई (हे भाई!/हे मित्र!) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** oohaan (there/in Begampura) khairi (well-being/blessing) sadaa (always/eternally) mere (my) bhaaee (O brother!)  () rahaau (pause/spiritual refrain)  
 
 **चरण 7:** `काइमु दाइमु सदा पातिसाही`  
 - **हिन्दी शब्दार्थ:** काइमु (स्थिर/अटल (क़ायम)) दाइमु (शाश्वत/सदा रहने वाला (दायम)) सदा (सर्वदा/सदा) पातिसाही (सच्ची संप्रभुता)  
@@ -217,8 +217,8 @@ Whosoever is a fellow citizen of this realm, is my beloved kin in every place.
 - **English Gloss:** maaee (O mother/O friend!) gobind (Lord Govind) poojaa (worship/devotion) kahaa (what/where) lai (bringing) charaavau (may I offer)  
 
 **चरण 4:** `अवरु न फूलु अनूपु न पावउ ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** अवरु (कोई दूसरा/अन्य) न (नहीं) फूलु (फूलों का संबंधी) अनूपु (अनुपम परमात्मा) न (नहीं) पावउ (पाता हूँ) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** avaru (another/any other) na (not) phoolu (blossoms' related) anoopu (incomparable Lord) na (not) paavau (I obtain/realize) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** अवरु (कोई दूसरा/अन्य) न (नहीं) फूलु (फूलों का संबंधी) अनूपु (अनुपम परमात्मा) न (नहीं) पावउ (पाता हूँ) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** avaru (another/any other) na (not) phoolu (blossoms' related) anoopu (incomparable Lord) na (not) paavau (I obtain/realize)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `मैलागर बेर्हे है भुइअंगा`  
 - **हिन्दी शब्दार्थ:** मैलागर (मलय पर्वत का चंदन) बेर्हे (घेरे में/चक्कर में) है (है कि) भुइअंगा (विषैले सर्प)  
@@ -321,8 +321,8 @@ Proclaims Ravidas: O Lord, without Thy grace, what salvation have I?
 - **English Gloss:** maatee (mortal clay) ko (unto/toward) putraa (puppet/clay doll) kaise (how) nachatu (dances) hai (is)  
 
 **चरण 2:** `देखै देखै सुनै बोलै दउरिओ फिरतु है ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** देखै (देखकर (करता है/ने)) देखै (देखकर (करता है/ने)) सुनै (सुनकर (करता है/ने)) बोलै (वाणी/वचन (करता है/ने)) दउरिओ (दौड़ा) फिरतु (भटकता हुआ) है (है कि) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** dekhai (beholding (does/by)) dekhai (beholding (does/by)) sunai (hearing (does/by)) bolai (word/speech (does/by)) daurio (ran/hastened) phiratu (wandering aimlessly) hai (is) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** देखै (देखकर (करता है/ने)) देखै (देखकर (करता है/ने)) सुनै (सुनकर (करता है/ने)) बोलै (वाणी/वचन (करता है/ने)) दउरिओ (दौड़ा) फिरतु (भटकता हुआ) है (है कि) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** dekhai (beholding (does/by)) dekhai (beholding (does/by)) sunai (hearing (does/by)) bolai (word/speech (does/by)) daurio (ran/hastened) phiratu (wandering aimlessly) hai (is)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `जब कछु पावै तब गरबु करतु है`  
 - **हिन्दी शब्दार्थ:** जब (जिस समय/जब) कछु (कुछ भी) पावै (प्राप्त करता है) तब (उस समय/तब) गरबु (अहंकार/गर्व) करतु (करते संबंधी) है (है कि)  
@@ -345,8 +345,8 @@ Proclaims Ravidas: O Lord, without Thy grace, what salvation have I?
 - **English Gloss:** kahi (from (unto/in)) ravidaas (Sant Ravidas) baajee (cosmic illusion game) jagu (the world/mortal realm) bhaaee (O brother!)  
 
 **चरण 8:** `बाजीगर सउ मुहि प्रीति बनि आई`  
-- **हिन्दी शब्दार्थ:** बाजीगर (जादूगर/बाजीगर प्रभु) सउ (से) मुहि (मुझको/मुझे) प्रीति (प्रेम संबंधी) बनि (बनकर/वन में) आई (आई है)  
-- **English Gloss:** baajeegar (master magician/juggler) sau (from/with) muhi (unto me) preeti (love related) bani (becoming/in forest) aaee (has come)  
+- **हिन्दी शब्दार्थ:** बाजीगर (जादूगर/बाजीगर प्रभु) सउ (से) मुहि (मुझको/मुझे) प्रीति (प्रेम संबंधी) बनि (बनकर/वन में) आई (आ गई/प्राप्त हुई)  
+- **English Gloss:** baajeegar (master magician/juggler) sau (from/with) muhi (unto me) preeti (love related) bani (becoming/in forest) aaee (came/arrived)  
 
 ### ✍️ पद्यानुवाद (Poetic Translations)
 
@@ -417,8 +417,8 @@ And my heart has bound its eternal love to the Master Puppeteer today!
 - **English Gloss:** raam (The All-Pervading Lord (Ram)) gusaeeaa (Lord of Universe) jee-a (living soul/breath) ke (of) jeevnaa (to live/subsist)  
 
 **चरण 4:** `मोहि न बिसारहु मै जनु तेरा ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** मोहि (मुझको/मुझे) न (नहीं) बिसारहु (सुध/संभाल संबंधी) मै (मैं/मैंने) जनु (मानो/जैसे कि) तेरा (तेरा/प्रभु का) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** mohi (unto me) na (not) bisaarahu (care/tidings related) mai (I/by me) janu (as if/devotee) teraa (thine/Lord's) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** मोहि (मुझको/मुझे) न (नहीं) बिसारहु (सुध/संभाल संबंधी) मै (मैं/मैंने) जनु (मानो/जैसे कि) तेरा (तेरा/प्रभु का) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** mohi (unto me) na (not) bisaarahu (care/tidings related) mai (I/by me) janu (as if/devotee) teraa (thine/Lord's)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `मेरी हरहु बिपति जन करहु सुभाई`  
 - **हिन्दी शब्दार्थ:** मेरी (मेरी जीवन-) हरहु (भगवान/हरि (से/द्वारा)) बिपति (स्वामी संबंधी) जन (भक्त/सेवक) करहु (करके (से/द्वारा)) सुभाई (हे भाई!/हे मित्र! संबंधी)  
@@ -499,8 +499,8 @@ Delay no longer, O Lord, grant Thy servant swift union and salvation!
 - **English Gloss:** naamu (True Name) tero (thy/thine) aartee (supreme cosmic adoration) majnu (sacred inner ablution) muraare (O Lord Murari!)  
 
 **चरण 2:** `हरि के नाम बिनु झूठे सगल पासारे ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** हरि (दुख-हर्ता परमात्मा) के (के/संबंध-सूचक) नाम (परम पावन नाम) बिनु (बिना/रहित) झूठे (मिथ्यावादी) सगल (संपूर्ण/समस्त) पासारे (सुध/संभाल संबंधी) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** hari (The Lord who dispels grief (Hari)) ke (of) naam (Divine Name) binu (without/devoid of) jhoothe (liars) sagal (all/entire) paasaare (care/tidings related) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** हरि (दुख-हर्ता परमात्मा) के (के/संबंध-सूचक) नाम (परम पावन नाम) बिनु (बिना/रहित) झूठे (मिथ्यावादी) सगल (संपूर्ण/समस्त) पासारे (सुध/संभाल संबंधी) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** hari (The Lord who dispels grief (Hari)) ke (of) naam (Divine Name) binu (without/devoid of) jhoothe (liars) sagal (all/entire) paasaare (care/tidings related)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `नामु तेरो आसनो नामु तेरो उरसा नामु तेरा केसरो ले छिटकारे`  
 - **हिन्दी शब्दार्थ:** नामु (सत्य-नाम) तेरो (तेरा) आसनो (आशा (लोग/समूह) संबंधी) नामु (सत्य-नाम) तेरो (तेरा) उरसा (चंदन घिसने की सिल) नामु (सत्य-नाम) तेरा (तेरा/प्रभु का) केसरो (केसर का) ले (लेकर) छिटकारे (कार्य संबंधी)  
@@ -607,8 +607,8 @@ Proclaims Ravidas: Thy Name is my ultimate Aarti; in the True Name alone is Thy 
 - **English Gloss:** jau (if/when) pai (falling) ham (we mortal beings) na (not) paap (sin/transgression) karantaa (the Creator/doer) ahe (is/was) anantaa (Infinite Lord)  
 
 **चरण 4:** `पतित पावन नामु कैसे हुंता ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** पतित (स्वामी संबंधी) पावन (डालते हैं) नामु (सत्य-नाम) कैसे (किस प्रकार) हुंता (था/होता था) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** patit (Lord related) paavan (put/bind) naamu (True Name) kaise (how) huntaa (was/used to be) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** पतित (स्वामी संबंधी) पावन (डालते हैं) नामु (सत्य-नाम) कैसे (किस प्रकार) हुंता (था/होता था) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** patit (Lord related) paavan (put/bind) naamu (True Name) kaise (how) huntaa (was/used to be)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `तुम्ह जु नाइक आछहु अंतरजामी`  
 - **हिन्दी शब्दार्थ:** तुम्ह (तुम/आप) जु (जो/जो कोई) नाइक (नायक/स्वामी प्रभु) आछहु (अच्छे/पवित्र) अंतरजामी (हृदय/भेद संबंधी)  
@@ -695,8 +695,8 @@ Ravidas yearns: Let someone reveal this non-dual equanimity that redeems mortal 
 - **English Gloss:** maadhau (Lord Madhava) satasangati (holy communion related) sarani (head/lake (of/in)) tumhaaree (Thine)  
 
 **चरण 4:** `हम अउगन तुम्ह उपकारी ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** हम (हम सब प्राणी) अउगन (अवगुण/दोष) तुम्ह (तुम/आप) उपकारी (कार्य संबंधी) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** ham (we mortal beings) augan (flaws/shortcomings) tumh (You/Thou) upakaaree (work/deed related) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** हम (हम सब प्राणी) अउगन (अवगुण/दोष) तुम्ह (तुम/आप) उपकारी (कार्य संबंधी) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** ham (we mortal beings) augan (flaws/shortcomings) tumh (You/Thou) upakaaree (work/deed related)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `तुम मखतूल सुपेद सपीअल हम बपुरे जस कीरा`  
 - **हिन्दी शब्दार्थ:** तुम (आप/तुम) मखतूल (रेशमी धागा/पट्ट) सुपेद (श्वेत/सफेद) सपीअल (पीला/फीका) हम (हम सब प्राणी) बपुरे (नगर संबंधी) जस (यश/कीर्ति) कीरा (कीट/कीड़ा)  
@@ -780,8 +780,8 @@ Proclaims Ravidas the tanner: O Sovereign Ram, I take refuge at Thy feet forever
 - **English Gloss:** ramaee-e (of the Omnipresent Lord) si-u (with/from) ik (in one) benatee (prayer) meri (my life's) poonjee (spiritual capital/wealth) raakhu (protect/shelter) muraari (Lord Murari)  
 
 **चरण 3:** `को बनजारो राम को मेरा टांडा लादिआ जाइ रे ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** को (को/की ओर) बनजारो (व्यापारी/सौदागर) राम (सर्वव्यापी परमात्मा) को (को/की ओर) मेरा (मेरा/अधीन) टांडा (कारवां/व्यापारियों का काफिला) लादिआ (लाद लिया) जाइ (जिसका/जब (में/करके)) रे (रा (रज़ा व समर्पण)) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** ko (unto/toward) banjaaro (nomadic merchant) raam (The All-Pervading Lord (Ram)) ko (unto/toward) meraa (my/mine) taandaa (merchant caravan) laadiaa (loaded up) jaai (whose/when (in/having done)) re (Re (Divine Will)) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** को (को/की ओर) बनजारो (व्यापारी/सौदागर) राम (सर्वव्यापी परमात्मा) को (को/की ओर) मेरा (मेरा/अधीन) टांडा (कारवां/व्यापारियों का काफिला) लादिआ (लाद लिया) जाइ (जिसका/जब (में/करके)) रे (रा (रज़ा व समर्पण)) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** ko (unto/toward) banjaaro (nomadic merchant) raam (The All-Pervading Lord (Ram)) ko (unto/toward) meraa (my/mine) taandaa (merchant caravan) laadiaa (loaded up) jaai (whose/when (in/having done)) re (Re (Divine Will))  () rahaau (pause/spiritual refrain)  
 
 **चरण 4:** `हउ बनजारो राम को सहज करउ ब्यापारु`  
 - **हिन्दी शब्दार्थ:** हउ (मैं/अहंभाव) बनजारो (व्यापारी/सौदागर) राम (सर्वव्यापी परमात्मा) को (को/की ओर) सहज (सहज समाधि) करउ (करके) ब्यापारु (भवसागर पार संबंधी)  
@@ -831,9 +831,8 @@ I am a merchant of the Sovereign Ram, trading in spontaneous truth with an open 
 I have laden my vessel with the priceless wealth of Ram's Name, while the world carries poison and grief;
 O tax-collectors of this shore and the beyond, write whatever reckonings bring you relief!
 No rod of the Lord of Death can strike me now, for I have severed illusion's tangled maze;
-This worldly glitter is like the fleeting safflower dye, which swiftly fades before the gaze.
-Proclaims Ravidas the cobbler: The love of my Beloved Ram is dyed in steadfast madder red,
-Which never washes away, enduring luminous through life and dead!
+This worldly glitter is like the fleeting safflower dye, which swiftly fades before the gaze. Proclaims Ravidas the cobbler:
+The love of my Beloved Ram is dyed in steadfast madder red, Which never washes away, enduring luminous through life and dead!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -874,8 +873,8 @@ Which never washes away, enduring luminous through life and dead!
 - **English Gloss:** aise (like this) meraa (my/mine) manu (mind/inner spirit) bikhiaa (poisonous sensory vices) bimohia (unto me related) kachhu (anything/something) aaraa (chisel/saw) paaru (across shore related) na (not) soojh (spiritual insight)  
 
 **चरण 3:** `सगल भवन के नाइका इकु छिनु दरसु दिखाइ जी ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** सगल (संपूर्ण/समस्त) भवन (लोक/सदन) के (के/संबंध-सूचक) नाइका (नायिका/जीवात्मा) इकु (एक/अद्वितीय) छिनु (क्षण भर/पल) दरसु (दर्शन/साक्षात्कार) दिखाइ (खाओ/भोग करो (में/करके) संबंधी) जी (परम आदरणीय प्रभु) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** sagal (all/entire) bhavan (cosmic mansion/realm) ke (of) naaikaa (soul-bride) iku (one/sole) chhinu (single instant/moment) darasu (divine vision) dikhaai (eat/consume (in/having done) related) jee (Revered Lord) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** सगल (संपूर्ण/समस्त) भवन (लोक/सदन) के (के/संबंध-सूचक) नाइका (नायिका/जीवात्मा) इकु (एक/अद्वितीय) छिनु (क्षण भर/पल) दरसु (दर्शन/साक्षात्कार) दिखाइ (खाओ/भोग करो (में/करके) संबंधी) जी (हृदय/मन में) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** sagal (all/entire) bhavan (cosmic mansion/realm) ke (of) naaikaa (soul-bride) iku (one/sole) chhinu (single instant/moment) darasu (divine vision) dikhaai (eat/consume (in/having done) related) jee (my heart)  () rahaau (pause/spiritual refrain)  
 
 **चरण 4:** `मलिन भई मति माधवा तेरी गति लखी न जाइ`  
 - **हिन्दी शब्दार्थ:** मलिन (मैला/अशुद्ध) भई (हो गई) मति (बुद्धि/समझ) माधवा (माधव/ईश्वर संबंधी) तेरी (तेरी/आपकी) गति (परम गति/मुक्ति) लखी (देखी/जानी) न (नहीं) जाइ (जिसका/जब (में/करके))  
@@ -913,9 +912,8 @@ Even so my mind is bewitched by worldly delusion, seeing neither shore nor end o
 O Sovereign Ruler of all cosmic realms! Grant me Thy vision for a single blessed moment, I plead!
 My intellect has grown clouded, O Madhava; Thy transcendent state my finite senses cannot read.
 Shower Thy grace upon me, dispel this lingering veil of doubt, and bestow discerning wisdom clear;
-Great yogic masters fail to exhaust Thy limitless virtues, however far they peer.
-Proclaims Ravidas the tanner: Not through ascetic pride, but by pure loving devotion alone,
-Is the Unfathomable Lord revealed, and His infinite compassion known!
+Great yogic masters fail to exhaust Thy limitless virtues, however far they peer. Proclaims Ravidas the tanner:
+Not through ascetic pride, but by pure loving devotion alone, Is the Unfathomable Lord revealed, and His infinite compassion known!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -976,8 +974,8 @@ Is the Unfathomable Lord revealed, and His infinite compassion known!
 - **English Gloss:** mo (unto me) sau (from/with) ko-oo (anyone) na (not) kahai (chants) samajhaai (foolishly related)  
 
 **चरण 5:** `जा ते आवा गवनु बिलाइ ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** जा (जिसका/जब) ते (से/द्वारा) आवा (आवागमन/आना) गवनु (गमन/जाना) बिलाइ (विलीन होकर) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** jaa (whose/when) te (from/by) aavaa (transmigration/coming) gavanu (departure/journey) bilaai (having vanished/dissolved) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** जा (जिसका/जब) ते (से/द्वारा) आवा (आवागमन/आना) गवनु (गमन/जाना) बिलाइ (विलीन होकर) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** jaa (whose/when) te (from/by) aavaa (transmigration/coming) gavanu (departure/journey) bilaai (having vanished/dissolved)  () rahaau (pause/spiritual refrain)  
 
 **चरण 6:** `बहु बिधि धरम निरूपीऐ करता दीसै सभ लोइ`  
 - **हिन्दी शब्दार्थ:** बहु (अनेक) बिधि (विधि/रीति) धरम (धर्म) निरूपीऐ (स्वरूप संबंधी) करता (करते संबंधी) दीसै (दिखाई देता है) सभ (सब) लोइ (लोग/संसार के प्राणी)  
@@ -1032,16 +1030,17 @@ Is the Unfathomable Lord revealed, and His infinite compassion known!
 - **English Gloss:** anik (manifold/countless) jatan (efforts) nigrah (subjugation of senses) keee (done/fashioned) taaree (averted/dispelled) na (not) tarai (is averted/removed) bhram (illusion/doubt) phaas (noose/shackle)  
 
 **चरण 19:** `प्रेम भगति नही ऊपजै ता ते रविदास उदास ॥8॥1॥`  
-- **हिन्दी शब्दार्थ:** प्रेम (परम प्रेम/इश्क) भगति (प्रेम-भक्ति) नही (नहीं) ऊपजै (उत्पन्न होता है) ता (उस पर/उसका) ते (से/द्वारा) रविदास (संत रविदास जी) उदास (विषादग्रस्त/विरक्त) ॥ ॥ ॥  
-- **English Gloss:** prem (Divine Love) bhagati (loving devotion) nahee (not) oopjai (arises/is born) taa (upon that/his) te (from/by) ravidaas (Sant Ravidas) udaas (sorrowful/detached) . . .  
+- **हिन्दी शब्दार्थ:** प्रेम (परम प्रेम/इश्क) भगति (प्रेम-भक्ति) नही (नहीं) ऊपजै (उत्पन्न होता है) ता (उस पर/उसका) ते (से/द्वारा) रविदास (संत रविदास जी) उदास (विषादग्रस्त/विरक्त) ॥॥॥ ()  
+- **English Gloss:** prem (Divine Love) bhagati (loving devotion) nahee (not) oopjai (arises/is born) taa (upon that/his) te (from/by) ravidaas (Sant Ravidas) udaas (sorrowful/detached)  ()  
 
 ### ✍️ पद्यानुवाद (Poetic Translations)
 
 #### 🇮🇳 हिन्दी काव्यानुवाद
 ```text
-सत्ययुग में सत्य आचरण, त्रेता में यज्ञ-अनुष्ठान, और द्वापर में विधिवत पूजा-अर्चना का विधान था,
-किंतु इन तीनों युगों के तीन नियमों के विपरीत, कलियुग में केवल और केवल प्रभु-नाम ही जीवन का एकमात्र आधार है।
-हे संतों! मैं इस भवसागर से पार कैसे उतरूँ? मुझे कोई तत्वदर्शी समझाकर नहीं बताता,
+सत्ययुग में सत्य आचरण, त्रेता में यज्ञ-अनुष्ठान,
+और द्वापर में विधिवत पूजा-अर्चना का विधान था, किंतु इन तीनों युगों के तीन नियमों के विपरीत,
+कलियुग में केवल और केवल प्रभु-नाम ही जीवन का एकमात्र आधार है। हे संतों!
+मैं इस भवसागर से पार कैसे उतरूँ? मुझे कोई तत्वदर्शी समझाकर नहीं बताता,
 जिससे मेरा यह जन्म-मरण का कष्टदायक आवागमन सदा के लिए विलीन हो जाए।
 संसार में लोग अनेक प्रकार के धर्मों और कर्मकांडों का निरूपण करते हैं, और सब बाह्य क्रियाओं में रत दिखाई देते हैं,
 किंतु ऐसा कौन-सा सच्चा कर्म है जिससे जीव पूर्ण मुक्त हो जाए और जिसे साधने से समस्त सिद्धियां प्राप्त हों?
@@ -1077,8 +1076,9 @@ Even so, when through ancient destiny the seeker meets the Master, the Divine To
 The mind ascends to transcendental heights, unlocking the adamantine gates of despair!
 Righteous devotion cleanses the understanding, cutting delusion's binding snare in twain;
 The soul tastes the nectar of Oneness where Saguna and Nirguna in unity reign.
-Endless austerities were practiced to curb the mind, yet the noose of illusion remains unloosed;
-Until spontaneous loving devotion dawns within, Ravidas stands detached, longing for the Beloved Truth!
+Endless austerities were practiced to curb the mind,
+yet the noose of illusion remains unloosed; Until spontaneous loving devotion dawns within,
+Ravidas stands detached, longing for the Beloved Truth!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -1126,8 +1126,8 @@ Until spontaneous loving devotion dawns within, Ravidas stands detached, longing
 - **English Gloss:** maadho (Lord Madhava) abidiaa (spiritual ignorance) hit (affection/welfare) keen (what (folk/plural))  
 
 **चरण 4:** `बिबेक दीप मलीन ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** बिबेक (विवेक/सत्य-असत्य का ज्ञान) दीप (प्रकाशमान दीपक) मलीन (अपवित्र/मलिन) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** bibek (spiritual discernment) deep (radiant lamp) maleen (stained/unclean) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** बिबेक (विवेक/सत्य-असत्य का ज्ञान) दीप (प्रकाशमान दीपक) मलीन (अपवित्र/मलिन) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** bibek (spiritual discernment) deep (radiant lamp) maleen (stained/unclean)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `त्रिगद जोनि अचेत स्मभव पुंन पाप असोच`  
 - **हिन्दी शब्दार्थ:** त्रिगद (तिरछे चलने वाले पशु/कीट) जोनि (जिससे (के/में)) अचेत (अचेत/बेखबर) स्मभव (संभव/मुमकिन) पुंन (पुण्य कर्म) पाप (पाप/अधर्माचरण) असोच (निश्चिंत/शोक-रहित)  
@@ -1173,15 +1173,13 @@ Until spontaneous loving devotion dawns within, Ravidas stands detached, longing
 ```text
 The deer is snared by sound, the fish by taste, the bee by scent, the moth by radiant sight,
 The wild elephant falls trapped by touch alone—each slain by a single sensory appetite!
-Yet in whose frail heart all five incurable vices dwell together day and night,
-What hope of salvation remains for that mortal, lost in darkness devoid of light?
-O Madhava! This wayward soul has forged its love with ignorance and worldly deceit,
-Whereby the inner lamp of discerning wisdom lies dimmed in defeat!
-In sub-human forms creatures wander unawakened, unburdened by thought of sin or grace;
-Yet having attained this precious human jewel, man clings to vile company in haste!
-Sentient beings across the realms are driven helplessly by deeds of their own making,
-The inescapable noose of Death binds them tight, every earthly remedy forsaking.
-Proclaims Ravidas, Thy detached servant: Quench this burning fever through the Master's wisdom deep,
+Yet in whose frail heart all five incurable vices dwell together day and night, What hope of salvation remains for that mortal,
+lost in darkness devoid of light? O Madhava! This wayward soul has forged its love with ignorance and worldly deceit,
+Whereby the inner lamp of discerning wisdom lies dimmed in defeat! In sub-human forms creatures wander unawakened,
+unburdened by thought of sin or grace; Yet having attained this precious human jewel,
+man clings to vile company in haste! Sentient beings across the realms are driven helplessly by deeds of their own making,
+The inescapable noose of Death binds them tight, every earthly remedy forsaking. Proclaims Ravidas,
+Thy detached servant: Quench this burning fever through the Master's wisdom deep,
 O Dispeller of Devotees' Fear, Supreme Blissful Lord, grant salvation before the final sleep!
 ```
 
@@ -1229,8 +1227,8 @@ O Dispeller of Devotees' Fear, Supreme Blissful Lord, grant salvation before the
 - **English Gloss:** sant (holy saint) chee (of) sangati (holy company) sant (holy saint) kathaa (divine discourse) rasu (nectar of divine essence)  
 
 **चरण 4:** `संत प्रेम माझै दीजै देवा देव ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** संत (संत/महात्मा) प्रेम (परम प्रेम/इश्क) माझै (माझ राग/मध्य में) दीजै (प्रदान कीजिए) देवा (हे देवाधिदेव!) देव (प्रभु/परमेश्वर) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** sant (holy saint) prem (Divine Love) maajhai (Majh raga/in the middle) deejai (please grant) devaa (O Divine Lord!) dev (Divine Lord) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** संत (संत/महात्मा) प्रेम (परम प्रेम/इश्क) माझै (माझ राग/मध्य में) दीजै (प्रदान कीजिए) देवा (हे देवाधिदेव!) देव (प्रभु/परमेश्वर) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** sant (holy saint) prem (Divine Love) maajhai (Majh raga/in the middle) deejai (please grant) devaa (O Divine Lord!) dev (Divine Lord)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `संत आचरण संत चो मारगु संत च ओल्हग ओल्हगणी`  
 - **हिन्दी शब्दार्थ:** संत (संत/महात्मा) आचरण (सदाचार/आचरण) संत (संत/महात्मा) चो (का/की (पंजाबी)) मारगु (पथ संबंधी) संत (संत/महात्मा) च (और) ओल्हग (सेवा/दासता) ओल्हगणी (दासी/सेविका)  
@@ -1271,10 +1269,9 @@ O Dispeller of Devotees' Fear, Supreme Blissful Lord, grant salvation before the
 ```text
 The enlightened saints are Thy very embodiment, O Lord, their fellowship Thy living breath;
 Through the True Master's wisdom, the holy saint is revealed as God transcending death!
-The communion of saints and the nectar of divine discourse from their lips divine,
-Bestow upon me, O Lord of Lords, that sublime love for holy fellowship may shine!
-Let the noble conduct of saints be my conduct, let the path of saints be my sacred way;
-To be the humble servant of Thy devotees is the supreme prayer I pray.
+The communion of saints and the nectar of divine discourse from their lips divine, Bestow upon me,
+O Lord of Lords, that sublime love for holy fellowship may shine! Let the noble conduct of saints be my conduct,
+let the path of saints be my sacred way; To be the humble servant of Thy devotees is the supreme prayer I pray.
 One more wish I beseech from Thee—the wish-fulfilling jewel of devotion pure:
 Never cast me into the wretched company of wicked hypocrites, unrighteous and impure!
 Proclaims Ravidas: Whosoever understands this mystery knows the ultimate decree,
@@ -1324,8 +1321,8 @@ Between the enlightened saint and the Infinite Lord, not the slightest divide ca
 - **English Gloss:** tujhahi (thee (unto/in)) charan (lotus feet) arbind (lotus flower) bhavan (cosmic mansion/realm) manu (mind/inner spirit)  
 
 **चरण 4:** `पान करत पाइओ पाइओ रामईआ धनु ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** पान (बड़ा भारी (लोग/समूह)) करत (करते) पाइओ (प्राप्त किया) पाइओ (प्राप्त किया) रामईआ (राम नाम की संबंधी) धनु (धन/संपत्ति) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** paan (broad mark (folk/plural)) karat (doing) paaio (attained/found) paaio (attained/found) raamaeea (Lord Rama's related) dhanu (wealth/riches) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** पान (बड़ा भारी (लोग/समूह)) करत (करते) पाइओ (प्राप्त किया) पाइओ (प्राप्त किया) रामईआ (राम नाम की संबंधी) धनु (धन/संपत्ति) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** paan (broad mark (folk/plural)) karat (doing) paaio (attained/found) paaio (attained/found) raamaeea (Lord Rama's related) dhanu (wealth/riches)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `स्मपति बिपति पटल माइआ धनु`  
 - **हिन्दी शब्दार्थ:** स्मपति (स्वामी संबंधी) बिपति (स्वामी संबंधी) पटल (पर्दा/आवरण) माइआ (माया/भ्रम) धनु (धन/संपत्ति)  
@@ -1404,8 +1401,8 @@ Proclaims Ravidas: By what virtue would I ever seek release from this sweet bond
 - **English Gloss:** hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) hare (O Hari/dispelled)  
 
 **चरण 2:** `हरि सिमरत जन गए निसतरि तरे ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** हरि (दुख-हर्ता परमात्मा) सिमरत (स्मरण करते हुए) जन (भक्त/सेवक) गए (बीतते) निसतरि (निस्तार पाकर/मुक्त होकर) तरे (पार तर गए) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** hari (The Lord who dispels grief (Hari)) simrat (while meditating) jan (devotee/humble servant) gaye (went) nistari (having been redeemed) tare (crossed over/saved) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** हरि (दुख-हर्ता परमात्मा) सिमरत (स्मरण करते हुए) जन (भक्त/सेवक) गए (बीतते) निसतरि (निस्तार पाकर/मुक्त होकर) तरे (पार तर गए) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** hari (The Lord who dispels grief (Hari)) simrat (while meditating) jan (devotee/humble servant) gaye (went) nistari (having been redeemed) tare (crossed over/saved)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `हरि के नाम कबीर उजागर`  
 - **हिन्दी शब्दार्थ:** हरि (दुख-हर्ता परमात्मा) के (के/संबंध-सूचक) नाम (परम पावन नाम) कबीर (संत कबीर जी) उजागर (प्रकट/प्रकाशित)  
@@ -1502,8 +1499,8 @@ By the True Master's blessing, hell can never claim his spirit or his place!
 - **English Gloss:** maadhave (Lord Madhava related) kiaa (what) kahee-ai (one should speak) bhramu (illusion/doubt) aisaa (such/like this)  
 
 **चरण 4:** `जैसा मानीऐ होइ न तैसा ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** जैसा (जिस प्रकार का) मानीऐ (मानना चाहिए/स्वीकार करें) होइ (होकर) न (नहीं) तैसा (वैसा) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** jaisaa (just as/like) maanee-ai (one should believe/honor) hoi (having become) na (not) taisaa (such/like that) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** जैसा (जिस प्रकार का) मानीऐ (मानना चाहिए/स्वीकार करें) होइ (होकर) न (नहीं) तैसा (वैसा) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** jaisaa (just as/like) maanee-ai (one should believe/honor) hoi (having become) na (not) taisaa (such/like that)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `नरपति एकु सिंघासनि सोइआ सुपने भइआ भिखारी`  
 - **हिन्दी शब्दार्थ:** नरपति (स्वामी संबंधी) एकु (एक ही अद्वैत ब्रह्म) सिंघासनि (तृण/घास संबंधी) सोइआ (वह (में/करके) संबंधी) सुपने (स्वप्न में) भइआ (हुआ/हो गया) भिखारी (याचक/भिखारी)  
@@ -1518,8 +1515,8 @@ By the True Master's blessing, hell can never claim his spirit or his place!
 - **English Gloss:** raaj (realm/kingdom) bhuiang (on limbs related) prasang (divine theme/context) jaise (just as) hahi (they are) ab (now) kachhu (anything/something) maramu (inner secret/mystery) janaaiaa (made known/revealed)  
 
 **चरण 8:** `अनिक कटक जैसे भूलि परे अब कहते कहनु न आइआ`  
-- **हिन्दी शब्दार्थ:** अनिक (अनेक/नाना प्रकार) कटक (कटक/दल) जैसे (जिस प्रकार) भूलि (भूलकर/विस्मृत होकर) परे (दूर) अब (अब/इस समय) कहते (कहते हैं) कहनु (कहना/कथन) न (नहीं) आइआ (आया)  
-- **English Gloss:** anik (manifold/countless) katak (army) jaise (just as) bhooli (having forgotten) pare (aside) ab (now) kahte (they say) kahanu (saying/utterance) na (not) aaiaa (came/arrived)  
+- **हिन्दी शब्दार्थ:** अनिक (अनेक/नाना प्रकार) कटक (कटक/दल) जैसे (जिस प्रकार) भूलि (भूलकर/विस्मृत होकर) परे (दूर) अब (अब/इस समय) कहते (बोलते/कहा करते) कहनु (कहना/कथन) न (नहीं) आइआ (आया)  
+- **English Gloss:** anik (manifold/countless) katak (army) jaise (just as) bhooli (having forgotten) pare (aside) ab (now) kahte (say/speak) kahanu (saying/utterance) na (not) aaiaa (came/arrived)  
 
 **चरण 9:** `सरबे एकु अनेकै सुआमी सभ घट भुगवै सोई`  
 - **हिन्दी शब्दार्थ:** सरबे (सबको संबंधी) एकु (एक ही अद्वैत ब्रह्म) अनेकै (अनेक रूपों में) सुआमी (स्वामी/परमात्मा) सभ (सब) घट (हृदय/शरीर) भुगवै (भोगता है) सोई (वही)  
@@ -1604,8 +1601,8 @@ Proclaims Ravidas: Closer than our own outstretched hand is the Lord; in spontan
 - **English Gloss:** maadhave (Lord Madhava related) jaanat (life/soul related) hahu (art/are) jaisee (just as) taisee (such as that)  
 
 **चरण 4:** `अब कहा करहुगे ऐसी ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** अब (अब/इस समय) कहा (क्या/कहाँ) करहुगे (करके (से/द्वारा) संबंधी) ऐसी (इस विरह रूपी) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** ab (now) kahaa (what/where) karahuge (doing (from/by) related) aisi (such) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** अब (अब/इस समय) कहा (क्या/कहाँ) करहुगे (करके (से/द्वारा) संबंधी) ऐसी (इस विरह रूपी) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** ab (now) kahaa (what/where) karahuge (doing (from/by) related) aisi (such)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `मीनु पकरि फांकिओ अरु काटिओ रांधि कीओ बहु बानी`  
 - **हिन्दी शब्दार्थ:** मीनु (मछली (रस-लोभी) संबंधी) पकरि (पकड़कर) फांकिओ (फांक लिया/निगल गया) अरु (और) काटिओ (काट दिया) रांधि (पकाकर/तैयार करके) कीओ (किया) बहु (अनेक) बानी (वाणी/संत-वचन)  
@@ -1704,8 +1701,8 @@ If the Beloved for whom I pined remains unseen, in sweet agony of longing must I
 - **English Gloss:** na (not) beechaario (four related) raaja (realm/kingdom related) raam (The All-Pervading Lord (Ram)) ko (unto/toward) rasu (nectar of divine essence)  
 
 **चरण 4:** `जिह रस अन रस बीसरि जाही ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** जिह (जिस) रस (अमृत-रस) अन (अन्य/दूसरा) रस (अमृत-रस) बीसरि (भूलकर) जाही (जिसको/जिसके) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** jih (which) ras (nectar) an (other/alien) ras (nectar) beesari (having forgotten) jaahee (whom/whose) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** जिह (जिस) रस (अमृत-रस) अन (अन्य/दूसरा) रस (अमृत-रस) बीसरि (भूलकर) जाही (जिसको/जिसके) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** jih (which) ras (nectar) an (other/alien) ras (nectar) beesari (having forgotten) jaahee (whom/whose)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `जानि अजान भए हम बावर सोच असोच दिवस जाही`  
 - **हिन्दी शब्दार्थ:** जानि (जिसका/जब (के/में)) अजान (प्राण/जीवन संबंधी) भए (हो गए) हम (हम सब प्राणी) बावर (बावरा/भटका हुआ) सोच (चिंता/फिक्र) असोच (निश्चिंत/शोक-रहित) दिवस (दिन/दिवस) जाही (जिसको/जिसके)  
@@ -1739,18 +1736,14 @@ If the Beloved for whom I pined remains unseen, in sweet agony of longing must I
 
 #### 🇬🇧 Poetic English Translation
 ```text
-As the blessed fruit of ancient virtue was this rare human embodiment gained,
-Yet through utter lack of discernment, its golden moments have vanished unprofaned!
-Though one attain the royal throne of Indra with all its heavenly grace,
-Without devotion to Hari, tell me, what worth has such transient place?
-Mortals never tasted the supreme nectar of Sovereign Ram within the soul,
-Drinking a drop of which, all other sensory flavors lose their hollow control!
-Knowing the truth yet acting like madmen, in pointless anxiety our days depart;
-The senses grow mighty and fierce, while the lamp of discernment is dimmed in the heart.
+As the blessed fruit of ancient virtue was this rare human embodiment gained, Yet through utter lack of discernment,
+its golden moments have vanished unprofaned! Though one attain the royal throne of Indra with all its heavenly grace, Without devotion to Hari,
+tell me, what worth has such transient place? Mortals never tasted the supreme nectar of Sovereign Ram within the soul,
+Drinking a drop of which, all other sensory flavors lose their hollow control! Knowing the truth yet acting like madmen,
+in pointless anxiety our days depart; The senses grow mighty and fierce, while the lamp of discernment is dimmed in the heart.
 We preach one doctrine with our lips, yet live another in hypocrisy and pride;
-The unfathomable web of delusion leaves our bewildered mind untried.
-Proclaims Ravidas, Thy humble and sorrowing servant: Cast aside Thy wrath, O Lord of grace,
-Shower Thy divine compassion upon this trembling soul in its final race!
+The unfathomable web of delusion leaves our bewildered mind untried. Proclaims Ravidas, Thy humble and sorrowing servant:
+Cast aside Thy wrath, O Lord of grace, Shower Thy divine compassion upon this trembling soul in its final race!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -1796,8 +1789,8 @@ Shower Thy divine compassion upon this trembling soul in its final race!
 - **English Gloss:** hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) na (not) japahi (chanting/meditation (unto/in)) rasana (nectar (folk/plural) related)  
 
 **चरण 4:** `अवर सभ तिआगि बचन रचना ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** अवर (अन्य/दूसरा) सभ (सब) तिआगि (त्याग करके) बचन (वाणी) रचना (सृष्टि/रचना) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** avar (other/another) sabh (all) tiaagi (having renounced) bachan (word) rachnaa (creation/cosmic design) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** अवर (अन्य/दूसरा) सभ (सब) तिआगि (त्याग करके) बचन (वाणी) रचना (सृष्टि/रचना) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** avar (other/another) sabh (all) tiaagi (having renounced) bachan (word) rachnaa (creation/cosmic design)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `नाना खिआन पुरान बेद बिधि चउतीस अखर मांही`  
 - **हिन्दी शब्दार्थ:** नाना (अनेक प्रकार के) खिआन (आख्यान/कथा) पुरान (अमर नगर/धाम (लोग/समूह)) बेद (वेदों) बिधि (विधि/रीति) चउतीस (चौंतीस अक्षर) अखर (अक्षर/अविनाशी शब्द) मांही (भीतर ही)  
@@ -1888,8 +1881,8 @@ Proclaims Ravidas: Divine radiance dawns within the heart, banishing the dread o
 - **English Gloss:** maadhave (Lord Madhava related) tum (You/Thou) na (not) torahu (break ye) tau (then/still) ham (we mortal beings) nahee (not) torahi (they break)  
 
 **चरण 4:** `तुम सिउ तोरि कवन सिउ जोरहि ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** तुम (आप/तुम) सिउ (से/साथ) तोरि (तोड़कर) कवन (कौन/कैसा) सिउ (से/साथ) जोरहि (जोड़ते हैं/संग्रह करते हैं) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** tum (You/Thou) si-u (with/from) tori (having broken) kavan (who/what) si-u (with/from) jorahi (they gather/join) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** तुम (आप/तुम) सिउ (से/साथ) तोरि (तोड़कर) कवन (कौन/कैसा) सिउ (से/साथ) जोरहि (जोड़ते हैं/संग्रह करते हैं) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** tum (You/Thou) si-u (with/from) tori (having broken) kavan (who/what) si-u (with/from) jorahi (they gather/join)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `जउ तुम दीवरा तउ हम बाती`  
 - **हिन्दी शब्दार्थ:** जउ (यदि/जब) तुम (आप/तुम) दीवरा (छोटा दीपक) तउ (तब/तो भी) हम (हम सब प्राणी) बाती (दीप की वर्तिका/बाती)  
@@ -2004,8 +1997,8 @@ Singing in ecstasies of pure devotion, Ravidas places in Thee his eternal trust!
 - **English Gloss:** praanee (life-breath/soul related) kiaa (what) meraa (my/mine) kiaa (what) teraa (thine/Lord's)  
 
 **चरण 4:** `जैसे तरवर पंखि बसेरा ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** जैसे (जिस प्रकार) तरवर (विशाल वृक्ष) पंखि (पक्षी/चिड़िया) बसेरा (रैन-बसेरा/अल्पकालिक वास) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** jaise (just as) tarvar (great tree) pankhi (bird) baseraa (night shelter/transient stay) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** जैसे (जिस प्रकार) तरवर (विशाल वृक्ष) पंखि (पक्षी/चिड़िया) बसेरा (रैन-बसेरा/अल्पकालिक वास) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** jaise (just as) tarvar (great tree) pankhi (bird) baseraa (night shelter/transient stay)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `राखहु कंध उसारहु नीवां`  
 - **हिन्दी शब्दार्थ:** राखहु (रक्षा कीजिए/रखो) कंध (कंधा/दीवार) उसारहु (सुध/संभाल संबंधी) नीवां (नीचा/विनम्र)  
@@ -2108,8 +2101,8 @@ Yet declares Ravidas the cobbler: O Sovereign King Ramachandra, I seek Thy refug
 - **English Gloss:** chamarataa (humble leather-worker saint) gaanthi (knot/tie) na (not) jana-ee (gave birth)  
 
 **चरण 2:** `लोगु गठावै पनही ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** लोगु (संसार के लोग) गठावै (गांठता है/जोड़ता है) पनही (चमड़े की जूती) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** logu (worldly folk) gathaavai (stitches leather/repairs) panhee (leather shoe/footwear) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** लोगु (संसार के लोग) गठावै (गांठता है/जोड़ता है) पनही (चमड़े की जूती) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** logu (worldly folk) gathaavai (stitches leather/repairs) panhee (leather shoe/footwear)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `आर नही जिह तोपउ`  
 - **हिन्दी शब्दार्थ:** आर (चर्मकार का सूजा/आर) नही (नहीं) जिह (जिस) तोपउ (तोपूँ/सीऊँ (चमड़ा))  
@@ -2202,8 +2195,8 @@ No business remains between my liberated soul and the grim Lord of Death!
 - **English Gloss:** hau (I/ego) bali (offering sacrifice/devoted) bali (offering sacrifice/devoted) jaau (whose/when) ramaeeaa (All-Pervading Lord (Ramaiya)) kaarane (work/deed related)  
 
 **चरण 4:** `कारन कवन अबोल ॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** कारन (कार्य (लोग/समूह)) कवन (कौन/कैसा) अबोल (मौन/शांत) ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** kaaran (work/deed (folk/plural)) kavan (who/what) abol (silent) . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** कारन (कार्य (लोग/समूह)) कवन (कौन/कैसा) अबोल (मौन/शांत) ॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** kaaran (work/deed (folk/plural)) kavan (who/what) abol (silent)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `बहुत जनम बिछुरे थे माधउ इहु जनमु तुम्हारे लेखे`  
 - **हिन्दी शब्दार्थ:** बहुत (अनेक संबंधी) जनम (जन्म/जीवन) बिछुरे (बिछड़ गए) थे (थे/उपस्थित थे) माधउ (भगवान माधव) इहु (यह) जनमु (मानव जन्म) तुम्हारे (आपके) लेखे (लेखा-जोखा में)  
@@ -2227,16 +2220,12 @@ No business remains between my liberated soul and the grim Lord of Death!
 
 #### 🇬🇧 Poetic English Translation
 ```text
-None is so utterly destitute as me, none so boundless in mercy as Thee;
-What further trial or testament, O Lord, need there ever be?
-Thy comforting words have won my heart, dissolving all worldly fear;
-Bestow Thy full perfection now upon Thy servant dear!
-I surrender my breath and being unto that All-Pervading King;
-Why dost Thou remain silent, O Lord, withholding the grace I sing?
-For countless births we wandered apart in separation's deep night,
-Yet this present birth is consecrated wholly to Thy celestial light!
-Proclaims Ravidas: I live solely on the longing hope to behold Thy face,
-Eons have passed since my weeping eyes drank in Thy divine embrace!
+None is so utterly destitute as me, none so boundless in mercy as Thee; What further trial or testament,
+O Lord, need there ever be? Thy comforting words have won my heart, dissolving all worldly fear;
+Bestow Thy full perfection now upon Thy servant dear! I surrender my breath and being unto that All-Pervading King;
+Why dost Thou remain silent, O Lord, withholding the grace I sing? For countless births we wandered apart in separation's deep night,
+Yet this present birth is consecrated wholly to Thy celestial light! Proclaims Ravidas:
+I live solely on the longing hope to behold Thy face, Eons have passed since my weeping eyes drank in Thy divine embrace!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -2280,8 +2269,8 @@ Eons have passed since my weeping eyes drank in Thy divine embrace!
 - **English Gloss:** meri (my life's) preeti (love related) gobind (Lord Govind) si-u (with/from) jini (do not/who) ghatai (heart/inner being (does/by))  
 
 **चरण 4:** `मै तउ मोलि महगी लई जीअ सटै ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** मै (मैं/मैंने) तउ (तब/तो भी) मोलि (मोल लेकर/खरीदकर) महगी (महंगी/दुर्लभ) लई (ली) जीअ (जीवात्मा/प्राण) सटै (फेंकता है/त्यागता है) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** mai (I/by me) tau (then/still) moli (by purchasing) mahgee (costly/precious) laee (took) jee-a (living soul/breath) satai (casts away/discards) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** मै (मैं/मैंने) तउ (तब/तो भी) मोलि (मोल लेकर/खरीदकर) महगी (महंगी/दुर्लभ) लई (ली) जीअ (जीवात्मा/प्राण) सटै (फेंकता है/त्यागता है) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** mai (I/by me) tau (then/still) moli (by purchasing) mahgee (costly/precious) laee (took) jee-a (living soul/breath) satai (casts away/discards)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `साधसंगति बिना भाउ नही ऊपजै भाव बिनु भगति नही होइ तेरी`  
 - **हिन्दी शब्दार्थ:** साधसंगति (सत्संगति संबंधी) बिना (बिना/रहित) भाउ (भाव/मूल्य) नही (नहीं) ऊपजै (उत्पन्न होता है) भाव (प्रेम-भाव) बिनु (बिना/रहित) भगति (प्रेम-भक्ति) नही (नहीं) होइ (होकर) तेरी (तेरी/आपकी)  
@@ -2305,16 +2294,12 @@ Eons have passed since my weeping eyes drank in Thy divine embrace!
 
 #### 🇬🇧 Poetic English Translation
 ```text
-Let my inner consciousness remember Thee, let mine eyes behold Thy form so sweet,
-Let mine ears be filled with Thy glorious praise, and let my mind bow at Thy lotus feet!
-May my soul become a honeybee resting in the chamber of Thy sacred grace,
-While my tongue chants the immortal nectar of Ram's Name in every place!
-Let not my holy love for Govind ever diminish, fade, or die;
-I purchased this priceless divine treasure at the cost of my life's own sigh!
-Without holy fellowship, sacred love never awakens within the breast,
-And devoid of divine love, no true adoration can ever stand the test!
-Proclaims Ravidas: Unto the Sovereign King I raise this humble plea:
-Preserve the honor of Thy servant, O Ram, through all eternity!
+Let my inner consciousness remember Thee, let mine eyes behold Thy form so sweet, Let mine ears be filled with Thy glorious praise,
+and let my mind bow at Thy lotus feet! May my soul become a honeybee resting in the chamber of Thy sacred grace,
+While my tongue chants the immortal nectar of Ram's Name in every place! Let not my holy love for Govind ever diminish,
+fade, or die; I purchased this priceless divine treasure at the cost of my life's own sigh! Without holy fellowship,
+sacred love never awakens within the breast, And devoid of divine love, no true adoration can ever stand the test!
+Proclaims Ravidas: Unto the Sovereign King I raise this humble plea: Preserve the honor of Thy servant, O Ram, through all eternity!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -2358,8 +2343,8 @@ Preserve the honor of Thy servant, O Ram, through all eternity!
 - **English Gloss:** naath (Lord/Protector) kachhoo-a (anything at all) na (not) jaanau (life/soul)  
 
 **चरण 2:** `मनु माइआ कै हाथि बिकानउ ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** मनु (मन/अंतःकरण) माइआ (माया/भ्रम) कै (के/का) हाथि (कर संबंधी) बिकानउ (तिनके ही संबंधी) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** manu (mind/inner spirit) maaiaa (cosmic illusion) kai (of) haathi (hand related) bikaanau (twigs/straws related) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** मनु (मन/अंतःकरण) माइआ (माया/भ्रम) कै (के/का) हाथि (कर संबंधी) बिकानउ (तिनके ही संबंधी) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** manu (mind/inner spirit) maaiaa (cosmic illusion) kai (of) haathi (hand related) bikaanau (twigs/straws related)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `तुम कहीअत हौ जगत गुर सुआमी`  
 - **हिन्दी शब्दार्थ:** तुम (आप/तुम) कहीअत (कहा जाता है) हौ (हूँ/मैं) जगत (संसार) गुर (गुरु के) सुआमी (स्वामी/परमात्मा)  
@@ -2374,8 +2359,8 @@ Preserve the honor of Thy servant, O Ram, through all eternity!
 - **English Gloss:** in (unto all these) panchan (unto the five vices) mero (my/mine) manu (mind/inner spirit) ju (who/whoever) bigaario (sullied/spoiled)  
 
 **चरण 6:** `पलु पलु हरि जी ते अंतरु पारिओ`  
-- **हिन्दी शब्दार्थ:** पलु (एक पल/क्षण) पलु (एक पल/क्षण) हरि (दुख-हर्ता परमात्मा) जी (परम आदरणीय प्रभु) ते (से/द्वारा) अंतरु (हृदय/भेद संबंधी) पारिओ (भवसागर पार संबंधी)  
-- **English Gloss:** palu (a moment) palu (a moment) hari (The Lord who dispels grief (Hari)) jee (Revered Lord) te (from/by) antaru (inner heart/distinction related) paario (across shore related)  
+- **हिन्दी शब्दार्थ:** पलु (एक पल/क्षण) पलु (एक पल/क्षण) हरि (दुख-हर्ता परमात्मा) जी (हृदय/मन में) ते (से/द्वारा) अंतरु (हृदय/भेद संबंधी) पारिओ (भवसागर पार संबंधी)  
+- **English Gloss:** palu (a moment) palu (a moment) hari (The Lord who dispels grief (Hari)) jee (my heart) te (from/by) antaru (inner heart/distinction related) paario (across shore related)  
 
 **चरण 7:** `जत देखउ तत दुख की रासी`  
 - **हिन्दी शब्दार्थ:** जत (यत्न/प्रयत्न) देखउ (देखकर) तत (तत्व/परम सत्य) दुख (कष्ट/संताप) की (की/संबंध-सूचक) रासी (पूंजी/राशि)  
@@ -2504,8 +2489,8 @@ Save for the sanctuary of Raghunath, who else can shelter me?
 - **English Gloss:** so (that/the same) kat (where/why) jaanai (life/soul (does/by)) peer (spiritual master) paraaee (other/alien)  
 
 **चरण 6:** `जा कै अंतरि दरदु न पाई ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** जा (जिसका/जब) कै (के/का) अंतरि (हृदय के भीतर) दरदु (हृदय का दर्द/पीड़ा) न (नहीं) पाई (प्राप्त कर लिया) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** jaa (whose/when) kai (of) antari (within the heart) daradu (pain of separation) na (not) paaee (have found/attained) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** जा (जिसका/जब) कै (के/का) अंतरि (हृदय के भीतर) दरदु (हृदय का दर्द/पीड़ा) न (नहीं) पाई (प्राप्त कर लिया) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** jaa (whose/when) kai (of) antari (within the heart) daradu (pain of separation) na (not) paaee (have found/attained)  () rahaau (pause/spiritual refrain)  
 
 **चरण 7:** `दुखी दुहागनि दुइ पख हीनी`  
 - **हिन्दी शब्दार्थ:** दुखी (पीड़ित/दुखी) दुहागनि (अभागिन/त्यागी हुई स्त्री) दुइ (दो (द्वैत)) पख (पक्ष/तरफ) हीनी (ही (अवधारण) (लोग/समूह) संबंधी)  
@@ -2618,8 +2603,8 @@ As it pleaseth Thee, O Lord, redeem my soul and unlock the golden gate!
 - **English Gloss:** jo (that) din (day) aavahi (they arrive) so (that/the same) din (day) jaahee (whom/whose)  
 
 **चरण 2:** `करना कूचु रहनु थिरु नाही`  
-- **हिन्दी शब्दार्थ:** करना (करना है) कूचु (प्रस्थान/कूच) रहनु (रहना/आचरण) थिरु (स्थिर/अविचल) नाही (नहीं)  
-- **English Gloss:** karanaa (to do with) koochu (departure/passing away) rahanu (living/abiding) thiru (steadfast/eternal) naahee (not)  
+- **हिन्दी शब्दार्थ:** करना (करने की क्रिया) कूचु (प्रस्थान/कूच) रहनु (रहना/आचरण) थिरु (स्थिर/अविचल) नाही (नहीं)  
+- **English Gloss:** karnaa (to do) koochu (departure/passing away) rahanu (living/abiding) thiru (steadfast/eternal) naahee (not)  
 
 **चरण 3:** `संगु चलत है हम भी चलना`  
 - **हिन्दी शब्दार्थ:** संगु (सत्संग/साथ) चलत (चलते हुए/प्रस्थान करते हुए) है (है कि) हम (हम सब प्राणी) भी (इसके अतिरिक्त/भी) चलना (प्रस्थान करना)  
@@ -2634,8 +2619,8 @@ As it pleaseth Thee, O Lord, redeem my soul and unlock the golden gate!
 - **English Gloss:** kiaa (what) too (Thou) soia (that (in/having done) related) jaagu (awake ye!) iaanaa (ignorant/childish)  
 
 **चरण 6:** `तै जीवनु जगि सचु करि जाना ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** तै (तूने/से) जीवनु (जीना संबंधी) जगि (जगत में/संसार में) सचु (परम सत्य/सच्चा प्रभु) करि (करके/हाथ से) जाना (जाना/प्रस्थान करना) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** tai (by thee/from) jeevanu (life related) jagi (in the mortal world) sachu (The Ultimate Truth) kari (having done/with hands) jaanaa (to depart) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** तै (तूने/से) जीवनु (जीना संबंधी) जगि (जगत में/संसार में) सचु (परम सत्य/सच्चा प्रभु) करि (करके/हाथ से) जाना (जाना/प्रस्थान करना) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** tai (by thee/from) jeevanu (life related) jagi (in the mortal world) sachu (The Ultimate Truth) kari (having done/with hands) jaanaa (to depart)  () rahaau (pause/spiritual refrain)  
 
 **चरण 7:** `जिनि जीउ दीआ सु रिजकु अम्मबरावै`  
 - **हिन्दी शब्दार्थ:** जिनि (मत/जिसने) जीउ (मन/जी) दीआ (दीपक/दिया) सु (वह) रिजकु (आहार/रोजी-रोटी) अम्मबरावै (आकाश में छा जाए)  
@@ -2752,8 +2737,8 @@ Why contemplate not the Imperishable Lord, before mortal banners are furled?
 - **English Gloss:** ihu (this) tanu (mortal body) aisaa (such/like this) jaise (just as) ghaas (grass/straw) kee (of) taatee (thatched reed screen)  
 
 **चरण 4:** `जलि गइओ घासु रलि गइओ माटी ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** जलि (जल में) गइओ (गया) घासु (तृण/घास संबंधी) रलि (मिलकर/लीन होकर) गइओ (गया) माटी (माटी/मृत्तिका) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** jali (in water) gaio (departed) ghaasu (grass/straw related) rali (merging/uniting) gaio (departed) maatee (mortal clay) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** जलि (जल में) गइओ (गया) घासु (तृण/घास संबंधी) रलि (मिलकर/लीन होकर) गइओ (गया) माटी (माटी/मृत्तिका) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** jali (in water) gaio (departed) ghaasu (grass/straw related) rali (merging/uniting) gaio (departed) maatee (mortal clay)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `भाई बंध कुट्मब सहेरा`  
 - **हिन्दी शब्दार्थ:** भाई (हे भाई!/हे मित्र!) बंध (बंधन) कुट्मब (कुटुम्ब/परिवार) सहेरा (साथी/सखा)  
@@ -2852,8 +2837,8 @@ Yet uttering the One Sacred Name of Ram, I have won eternal liberation and grace
 - **English Gloss:** too (Thou) jaanat (life/soul related) mai (I/by me) kichhu (anything/a little) nahee (not) bhav (ocean of mortal existence) khandan (sugar/portion (folk/plural)) raam (The All-Pervading Lord (Ram))  
 
 **चरण 4:** `सगल जीअ सरनागती प्रभ पूरन काम ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** सगल (संपूर्ण/समस्त) जीअ (जीवात्मा/प्राण) सरनागती (शरण में आए हुए) प्रभ (परमेश्वर/प्रभु) पूरन (परिपूर्ण परमात्मा) काम (कामना/वासना) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** sagal (all/entire) jee-a (living soul/breath) sarnaagatee (under refuge) prabh (Supreme Lord) pooran (All-Pervading Lord) kaam (lust/desire) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** सगल (संपूर्ण/समस्त) जीअ (जीवात्मा/प्राण) सरनागती (शरण में आए हुए) प्रभ (परमेश्वर/प्रभु) पूरन (परिपूर्ण परमात्मा) काम (कामना/वासना) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** sagal (all/entire) jee-a (living soul/breath) sarnaagatee (under refuge) prabh (Supreme Lord) pooran (All-Pervading Lord) kaam (lust/desire)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `जो तेरी सरनागता तिन नाही भारु`  
 - **हिन्दी शब्दार्थ:** जो (जिससे) तेरी (तेरी/आपकी) सरनागता (शरण में आया हुआ) तिन (उन्होंने/उनका) नाही (नहीं) भारु (बोझ संबंधी)  
@@ -2868,8 +2853,8 @@ Yet uttering the One Sacred Name of Ram, I have won eternal liberation and grace
 - **English Gloss:** kahi (from (unto/in)) ravidaas (Sant Ravidas) akath (ineffable/unutterable) kathaa (divine discourse) bahu (many) kaai (from (in/having done)) kareejai (should be done)  
 
 **चरण 8:** `जैसा तू तैसा तुही किआ उपमा दीजै ॥3॥1॥`  
-- **हिन्दी शब्दार्थ:** जैसा (जिस प्रकार का) तू (तू/परमात्मा) तैसा (वैसा) तुही (तू ही) किआ (क्या) उपमा (समानता/उपमा) दीजै (प्रदान कीजिए) ॥ ॥ ॥  
-- **English Gloss:** jaisaa (just as/like) too (Thou) taisaa (such/like that) tuhee (Thou alone) kiaa (what) upmaa (comparison/praise) deejai (please grant) . . .  
+- **हिन्दी शब्दार्थ:** जैसा (जिस प्रकार का) तू (तू/परमात्मा) तैसा (वैसा) तुही (तू ही) किआ (क्या) उपमा (समानता/उपमा) दीजै (प्रदान कीजिए) ॥॥॥ ()  
+- **English Gloss:** jaisaa (just as/like) too (Thou) taisaa (such/like that) tuhee (Thou alone) kiaa (what) upmaa (comparison/praise) deejai (please grant)  ()  
 
 ### ✍️ पद्यानुवाद (Poetic Translations)
 
@@ -2932,8 +2917,8 @@ As Thou art, Thou alone art Thyself; no earthly simile can match Thy celestial m
 - **English Gloss:** jih (which) kul (all/entire) saadhu (holy saint/noble ascetic) baisnau (Vaishnava devotee) hoi (having become)  
 
 **चरण 2:** `बरन अबरन रंकु नही ईसुरु बिमल बासु जानीऐ जगि सोइ ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** बरन (वर्ण/जाति) अबरन (बादल/आकाश (लोग/समूह)) रंकु (दीन/कंगाल/निर्धन) नही (नहीं) ईसुरु (परमेश्वर) बिमल (निर्मल/स्वच्छ) बासु (सुगंध संबंधी) जानीऐ (प्राण/जीवन संबंधी) जगि (जगत में/संसार में) सोइ (वह (में/करके)) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** baran (caste/complexion) abaran (cloud/sky (folk/plural)) ranku (pauper/destitute) nahee (not) eesuru (Supreme Lord) bimal (pure/unblemished) baasu (fragrance related) jaaneeai (life/soul related) jagi (in the mortal world) soi (that (in/having done)) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** बरन (वर्ण/जाति) अबरन (बादल/आकाश (लोग/समूह)) रंकु (दीन/कंगाल/निर्धन) नही (नहीं) ईसुरु (परमेश्वर) बिमल (निर्मल/स्वच्छ) बासु (सुगंध संबंधी) जानीऐ (प्राण/जीवन संबंधी) जगि (जगत में/संसार में) सोइ (वह (में/करके)) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** baran (caste/complexion) abaran (cloud/sky (folk/plural)) ranku (pauper/destitute) nahee (not) eesuru (Supreme Lord) bimal (pure/unblemished) baasu (fragrance related) jaaneeai (life/soul related) jagi (in the mortal world) soi (that (in/having done))  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `ब्रह्मन बैस सूद अरु ख्यत्री डोम चंडार मलेछ मन सोइ`  
 - **हिन्दी शब्दार्थ:** ब्रह्मन (ब्राह्मण) बैस (आयु/अवस्था) सूद (शूद्र वर्ण) अरु (और) ख्यत्री (क्षत्रिय) डोम (गायक जाति/डोम) चंडार (चांडाल/अधर्मी) मलेछ (म्लेच्छ समझे जाने वाले) मन (मन/चित्त) सोइ (वह (में/करके))  
@@ -2975,16 +2960,14 @@ As Thou art, Thou alone art Thyself; no earthly simile can match Thy celestial m
 
 #### 🇬🇧 Poetic English Translation
 ```text
-In whichever family a true saint and devoted servant of the Lord is born,
-Be he of high caste or out-caste, a penniless beggar or monarch adorned—the fragrance of his sanctity fills the universe from night till morn!
-Be he Brahmin, Vaishya, Shudra, Kshatriya, Dom, Chandal, or deemed of barbarian breed;
-Through sincere adoration of the Divine, he sanctifies himself and redeems both maternal and paternal lineage indeed!
-Blessed is that village, blessed is that sacred spot, blessed is that holy household in every place,
-Who drank the Quintessential Nectar of Truth, renouncing sensory poisons to merge in ecstatic grace!
-Scholars, mighty warriors, emperors with royal umbrellas, and kings of earthly land,
-Can never equal the exalted spiritual stature where the humble devotee doth stand!
-As the lotus leaf floats upon the water, completely untouched by the surrounding wave,
-Proclaims Ravidas: Such holy souls walk through this transient world, immaculate, free, and brave!
+In whichever family a true saint and devoted servant of the Lord is born, Be he of high caste or out-caste,
+a penniless beggar or monarch adorned—the fragrance of his sanctity fills the universe from night till morn! Be he Brahmin,
+Vaishya, Shudra, Kshatriya, Dom, Chandal, or deemed of barbarian breed; Through sincere adoration of the Divine,
+he sanctifies himself and redeems both maternal and paternal lineage indeed! Blessed is that village,
+blessed is that sacred spot, blessed is that holy household in every place, Who drank the Quintessential Nectar of Truth,
+renouncing sensory poisons to merge in ecstatic grace! Scholars, mighty warriors, emperors with royal umbrellas, and kings of earthly land,
+Can never equal the exalted spiritual stature where the humble devotee doth stand! As the lotus leaf floats upon the water,
+completely untouched by the surrounding wave, Proclaims Ravidas: Such holy souls walk through this transient world, immaculate, free, and brave!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -3048,8 +3031,8 @@ Proclaims Ravidas: Such holy souls walk through this transient world, immaculate
 - **English Gloss:** jeevat (while living) mukande (Lord Mukunda) marat (while dying) mukande (Lord Mukunda)  
 
 **चरण 6:** `ता के सेवक कउ सदा अनंदे ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** ता (उस पर/उसका) के (के/संबंध-सूचक) सेवक (अनन्य सेवक/दास) कउ (को) सदा (सर्वदा/सदा) अनंदे (परमानंद में) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** taa (upon that/his) ke (of) sevak (devoted servant) kau (unto) sadaa (always/eternally) anande (in supreme bliss) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** ता (उस पर/उसका) के (के/संबंध-सूचक) सेवक (अनन्य सेवक/दास) कउ (को) सदा (सर्वदा/सदा) अनंदे (परमानंद में) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** taa (upon that/his) ke (of) sevak (devoted servant) kau (unto) sadaa (always/eternally) anande (in supreme bliss)  () rahaau (pause/spiritual refrain)  
 
 **चरण 7:** `मुकंद मुकंद हमारे प्रानं`  
 - **हिन्दी शब्दार्थ:** मुकंद (मुकुंद/मुक्तिदाता प्रभु) मुकंद (मुकुंद/मुक्तिदाता प्रभु) हमारे (हम सेवकों के) प्रानं (प्राण/जीवन संबंधी)  
@@ -3206,8 +3189,8 @@ Contemplating Mukunda, I abide in His sacred service both night and day!
 - **English Gloss:** saadh (saint) kaa (of) nindaku (scoffer/slanderer) kaise (how) tarai (crosses over/redeemed)  
 
 **चरण 6:** `सरपर जानहु नरक ही परै ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** सरपर (निश्चय ही/अवश्य) जानहु (प्राण/जीवन (से/द्वारा)) नरक (दोज़ख़) ही (केवल/मात्र) परै (किन्तु/परन्तु (करता है/ने)) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** sarpar (certainly/inevitably) jaanahu (life/soul (from/by)) narak (hell) hee (alone/only) parai (but/upon (does/by)) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** सरपर (निश्चय ही/अवश्य) जानहु (प्राण/जीवन (से/द्वारा)) नरक (दोज़ख़) ही (केवल/मात्र) परै (किन्तु/परन्तु (करता है/ने)) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** sarpar (certainly/inevitably) jaanahu (life/soul (from/by)) narak (hell) hee (alone/only) parai (but/upon (does/by))  () rahaau (pause/spiritual refrain)  
 
 **चरण 7:** `जे ओहु ग्रहन करै कुलखेति`  
 - **हिन्दी शब्दार्थ:** जे (यदि) ओहु (वह परमात्मा/जीव) ग्रहन (ग्रहण/स्वीकार) करै (करके (करता है/ने)) कुलखेति (समस्त संबंधी)  
@@ -3254,8 +3237,8 @@ Contemplating Mukunda, I abide in His sacred service both night and day!
 - **English Gloss:** nindaku (scoffer/slanderer) sodhi (having purified/scrutinized) saadhi (saint related) beechaaria (four related)  
 
 **चरण 18:** `कहु रविदास पापी नरकि सिधारिआ ॥`  
-- **हिन्दी शब्दार्थ:** कहु (बताओ) रविदास (संत रविदास जी) पापी (पापी/दोषी) नरकि (दोज़ख़ संबंधी) सिधारिआ (चला गया/कूच कर गया) ॥  
-- **English Gloss:** kahu (tell) ravidaas (Sant Ravidas) paapee (sinner/transgressor) naraki (hell related) sidhaariaa (departed/passed away) .  
+- **हिन्दी शब्दार्थ:** कहु (बताओ) रविदास (संत रविदास जी) पापी (पापी/दोषी) नरकि (दोज़ख़ संबंधी) सिधारिआ (चला गया/कूच कर गया) ॥ ()  
+- **English Gloss:** kahu (tell) ravidaas (Sant Ravidas) paapee (sinner/transgressor) naraki (hell related) sidhaariaa (departed/passed away)  ()  
 
 ### ✍️ पद्यानुवाद (Poetic Translations)
 
@@ -3346,8 +3329,8 @@ The slanderer of the holy saint departs into hell, stripped of dignity and pride
 - **English Gloss:** dev (Divine Lord) sansai (in doubt) gaanthi (knot/tie) na (not) chhootai (is liberated/released)  
 
 **चरण 4:** `काम क्रोध माइआ मद मतसर इन पंचहु मिलि लूटे ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** काम (कामना/वासना) क्रोध (क्रोध/गुस्सा) माइआ (माया/भ्रम) मद (मदिरा) मतसर (ईर्ष्या/मत्सर) इन (इन सब को) पंचहु (पांचों से) मिलि (मिलो संबंधी) लूटे (लूट लिए गए) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** kaam (lust/desire) krodh (wrath/anger) maaiaa (cosmic illusion) mad (wine) matsar (envy/jealousy) in (unto all these) panchahu (from the five passions) mili (meet related) loote (were plundered) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** काम (कामना/वासना) क्रोध (क्रोध/गुस्सा) माइआ (माया/भ्रम) मद (मदिरा) मतसर (ईर्ष्या/मत्सर) इन (इन सब को) पंचहु (पांचों से) मिलि (मिलो संबंधी) लूटे (लूट लिए गए) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** kaam (lust/desire) krodh (wrath/anger) maaiaa (cosmic illusion) mad (wine) matsar (envy/jealousy) in (unto all these) panchahu (from the five passions) mili (meet related) loote (were plundered)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `हम बड कबि कुलीन हम पंडित हम जोगी संनिआसी`  
 - **हिन्दी शब्दार्थ:** हम (हम सब प्राणी) बड (महान/विशाल) कबि (कवि) कुलीन (समस्त संबंधी) हम (हम सब प्राणी) पंडित (पंडित/शास्त्रज्ञ) हम (हम सब प्राणी) जोगी (योगी) संनिआसी (सन्यासी/त्यागी)  
@@ -3383,12 +3366,10 @@ The slanderer of the holy saint departs into hell, stripped of dignity and pride
 ```text
 Mortals read the scriptures, contemplate doctrine, and hear the Sacred Name proclaimed abroad,
 Yet without direct inner realization and divine love, they behold not the living Lord!
-How can base iron ever be transmuted into pure and radiant gold,
-Unless it touches the philosopher's stone with a surrender bold?
-O Divine Lord! The stubborn knot of doubt within my heart remains unsevered still;
-Lust, wrath, delusion, pride, and envy have combined to plunder my soul at will!
-Mortals boast in vanity: 'We are renowned poets, we are noble-born, we are scholars wise;
-We are yogis, ascetics, warriors, and patrons beneath the skies!'—Alas, this haughty ego never dies!
+How can base iron ever be transmuted into pure and radiant gold, Unless it touches the philosopher's stone with a surrender bold?
+O Divine Lord! The stubborn knot of doubt within my heart remains unsevered still; Lust, wrath, delusion, pride,
+and envy have combined to plunder my soul at will! Mortals boast in vanity: 'We are renowned poets, we are noble-born,
+we are scholars wise; We are yogis, ascetics, warriors, and patrons beneath the skies!'—Alas, this haughty ego never dies!
 Proclaims Ravidas: These foolish mortals comprehend not the truth, wandering like madmen in the maze;
 The Sacred Name of Narayana alone is my life, my breath, and my eternal wealth through all my days!
 ```
@@ -3426,8 +3407,8 @@ The Sacred Name of Narayana alone is my life, my breath, and my eternal wealth t
 - **English Gloss:** aisi (such) laal (ruby/beloved) tujh (thee) binu (without/devoid of) kaunu (who) karai (doing (does/by))  
 
 **चरण 2:** `गरीब निवाजु गुसईआ मेरा माथै छत्रु धरै ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** गरीब (दीन-हीन/निर्धन) निवाजु (दीनों पर कृपा करने वाला) गुसईआ (जगत्-स्वामी/गोसाईं) मेरा (मेरा/अधीन) माथै (मस्तक पर) छत्रु (राज-छत्र/मुकुट) धरै (रखकर (करता है/ने)) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** gareeb (lowly/destitute) nivaaju (cherisher of the humble) gusaeeaa (Lord of Universe) meraa (my/mine) maathai (upon the forehead) chhatru (royal canopy/crown) dharai (placing (does/by)) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** गरीब (दीन-हीन/निर्धन) निवाजु (दीनों पर कृपा करने वाला) गुसईआ (जगत्-स्वामी/गोसाईं) मेरा (मेरा/अधीन) माथै (मस्तक पर) छत्रु (राज-छत्र/मुकुट) धरै (रखकर (करता है/ने)) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** gareeb (lowly/destitute) nivaaju (cherisher of the humble) gusaeeaa (Lord of Universe) meraa (my/mine) maathai (upon the forehead) chhatru (royal canopy/crown) dharai (placing (does/by))  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `जा की छोति जगत कउ लागै ता पर तुहीं ढरै`  
 - **हिन्दी शब्दार्थ:** जा (जिसका/जब) की (की/संबंध-सूचक) छोति (छुआछूत/अस्पृश्यता) जगत (संसार) कउ (को) लागै (प्रेम-संबंध/लगन (करता है/ने)) ता (उस पर/उसका) पर (किन्तु/परन्तु) तुहीं (तू ही एकमात्र) ढरै (द्रवित होता है/रीझता है)  
@@ -3451,8 +3432,7 @@ The Sacred Name of Narayana alone is my life, my breath, and my eternal wealth t
 ```text
 हे मेरे प्रियतम परमात्मा (लाल)! आपके सिवा ऐसा अगाध और अलौकिक कार्य संसार में भला दूसरा कौन कर सकता है?
 मेरा स्वामी तो दीन-दुखियों पर दया करने वाला 'गरीब-निवाजु' है, जिसने मुझ जैसे अछूत के मस्तक पर भी राजाओं जैसा छत्र धारण करा दिया!
-जिस दीन अछूत के स्पर्श मात्र से सारा संसार छुआछूत मानकर दूर भागता था,
-हे प्रभु! आपने उसी दीन सेवक पर अपनी कृपा की वर्षा कर दी।
+जिस दीन अछूत के स्पर्श मात्र से सारा संसार छुआछूत मानकर दूर भागता था, हे प्रभु! आपने उसी दीन सेवक पर अपनी कृपा की वर्षा कर दी।
 मेरा गोविंद नीचों को भी उच्च पद पर प्रतिष्ठित कर देता है, और वह संसार के किसी भी दंभी या अत्याचारी से रंचमात्र भी नहीं डरता!
 आपके पावन नाम की महिमा से नामदेव, कबीर, त्रिलोचन, सधना कसाई और सैन नाई जैसे उपेक्षित जन भवसागर से पार उतर गए;
 कहते हैं रविदास—हे संतजनो! ध्यानपूर्वक सुनो, कृपालु हरि के अनुग्रह से संसार के समस्त असम्भव कार्य भी सहज ही सिद्ध हो जाते हैं!
@@ -3460,17 +3440,12 @@ The Sacred Name of Narayana alone is my life, my breath, and my eternal wealth t
 
 #### 🇬🇧 Poetic English Translation
 ```text
-Such wondrous grace, O Beloved Lord, who else in this universe could ever bestow?
-My Sovereign Master is the 'Cherisher of the Poor', raising the humble from depths below,
-Placing the royal canopy of spiritual majesty upon my outcast brow!
-He whose very touch defiled the haughty world in their arrogant pride—
-Upon that very servant, O Lord, Thy boundless compassion poured like a tide!
-My Govind elevates the lowly to the highest pinnacle of grace;
-He fears no mortal tyrant, no king, no priest in any time or place!
-By Thy Name were Namdev, Kabir, Trilochan, Sadhna, and Sain redeemed;
-Through divine love alone, their radiant glory across the world has gleamed!
-Proclaims Ravidas: Listen, O holy saints! Through the grace of the Beloved Lord,
-Every impossible longing of the soul is fulfilled in divine accord!
+Such wondrous grace, O Beloved Lord, who else in this universe could ever bestow? My Sovereign Master is the 'Cherisher of the Poor',
+raising the humble from depths below, Placing the royal canopy of spiritual majesty upon my outcast brow!
+He whose very touch defiled the haughty world in their arrogant pride— Upon that very servant, O Lord, Thy boundless compassion poured like a tide!
+My Govind elevates the lowly to the highest pinnacle of grace; He fears no mortal tyrant, no king, no priest in any time or place!
+By Thy Name were Namdev, Kabir, Trilochan, Sadhna, and Sain redeemed; Through divine love alone, their radiant glory across the world has gleamed!
+Proclaims Ravidas: Listen, O holy saints! Through the grace of the Beloved Lord, Every impossible longing of the soul is fulfilled in divine accord!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -3516,8 +3491,8 @@ Every impossible longing of the soul is fulfilled in divine accord!
 - **English Gloss:** hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) hari (The Lord who dispels grief (Hari)) na (not) japsi (chants/meditates) rasana (nectar (folk/plural) related)  
 
 **चरण 4:** `अवर सभ छाडि बचन रचना ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** अवर (अन्य/दूसरा) सभ (सब) छाडि (छोड़कर) बचन (वाणी) रचना (सृष्टि/रचना) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** avar (other/another) sabh (all) chhaadi (having left) bachan (word) rachnaa (creation/cosmic design) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** अवर (अन्य/दूसरा) सभ (सब) छाडि (छोड़कर) बचन (वाणी) रचना (सृष्टि/रचना) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** avar (other/another) sabh (all) chhaadi (having left) bachan (word) rachnaa (creation/cosmic design)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `नाना खिआन पुरान बेद बिधि चउतीस अछर माही`  
 - **हिन्दी शब्दार्थ:** नाना (अनेक प्रकार के) खिआन (आख्यान/कथा) पुरान (अमर नगर/धाम (लोग/समूह)) बेद (वेदों) बिधि (विधि/रीति) चउतीस (चौंतीस अक्षर) अछर (अविनाशी अक्षर) माही (प्रियतम (रांझा))  
@@ -3600,12 +3575,12 @@ Proclaims Ravidas: Divine radiance dawns within the heart of Thy humble servant,
 - **English Gloss:** charnaarbind (lotus-like feet) na (not) kathaa (divine discourse) bhaavai (as pleases the heart) supach (outcaste/dog-cooker) tuli (equal to) samaani (equal/identical)  
 
 **चरण 3:** `रे चित चेति चेत अचेत ॥काहे न बालमीकहि देख`  
-- **हिन्दी शब्दार्थ:** रे (रा (रज़ा व समर्पण)) चित (चित्त/ध्यान) चेति (चेतकर/स्मरण करके) चेत (चेतना/स्मरण) अचेत (अचेत/बेखबर) ॥ काहे (किसलिए/क्यों) न (नहीं) बालमीकहि (जलाकर/प्रज्वलित कर संबंधी) देख (देखकर)  
-- **English Gloss:** re (Re (Divine Will)) chit (consciousness/attention) cheti (having remembered) chet (awareness/mindfulness) achet (unconscious/heedless) . kaahe (wherefore/why) na (not) baalameekahi (igniting/burning related) dekh (beholding)  
+- **हिन्दी शब्दार्थ:** रे (रा (रज़ा व समर्पण)) चित (चित्त/ध्यान) चेति (चेतकर/स्मरण करके) चेत (चेतना/स्मरण) अचेत (अचेत/बेखबर) ॥ () काहे (किसलिए/क्यों) न (नहीं) बालमीकहि (जलाकर/प्रज्वलित कर संबंधी) देख (देखकर)  
+- **English Gloss:** re (Re (Divine Will)) chit (consciousness/attention) cheti (having remembered) chet (awareness/mindfulness) achet (unconscious/heedless)  () kaahe (wherefore/why) na (not) baalameekahi (igniting/burning related) dekh (beholding)  
 
 **चरण 4:** `किसु जाति ते किह पदहि अमरिओ राम भगति बिसेख ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** किसु (किसको/किसे) जाति (जन्मना जाति/वर्ण) ते (से/द्वारा) किह (क्या) पदहि (स्वरूप को (को/में)) अमरिओ (अविनाशी/अमर संबंधी) राम (सर्वव्यापी परमात्मा) भगति (प्रेम-भक्ति) बिसेख (विशेष/विशिष्ट) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** kisu (unto whom) jaati (caste/social division) te (from/by) kih (what) padahi (true spiritual state (unto/in)) amario (immortal/deathless related) raam (The All-Pervading Lord (Ram)) bhagati (loving devotion) bisekh (special/distinct) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** किसु (किसको/किसे) जाति (जन्मना जाति/वर्ण) ते (से/द्वारा) किह (क्या) पदहि (स्वरूप को (को/में)) अमरिओ (अविनाशी/अमर संबंधी) राम (सर्वव्यापी परमात्मा) भगति (प्रेम-भक्ति) बिसेख (विशेष/विशिष्ट) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** kisu (unto whom) jaati (caste/social division) te (from/by) kih (what) padahi (true spiritual state (unto/in)) amario (immortal/deathless related) raam (The All-Pervading Lord (Ram)) bhagati (loving devotion) bisekh (special/distinct)  () rahaau (pause/spiritual refrain)  
 
 **चरण 5:** `सुआन सत्रु अजातु सभ ते क्रिस्न लावै हेतु`  
 - **हिन्दी शब्दार्थ:** सुआन (श्वान/कुत्ता) सत्रु (शत्रु/अरि) अजातु (जाती नहीं/दूर नहीं होती संबंधी) सभ (सब) ते (से/द्वारा) क्रिस्न (भगवान कृष्ण) लावै (लगाता है) हेतु (स्नेह/प्रीति संबंधी)  
@@ -3639,18 +3614,14 @@ Proclaims Ravidas: Divine radiance dawns within the heart of Thy humble servant,
 
 #### 🇬🇧 Poetic English Translation
 ```text
-Though one be born of high lineage and strictly observe all six orthodox priestly rites,
-Yet if loving devotion to Hari abides not within his heart, he dwells in spiritual nights!
-If he cherishes not the Lord's lotus feet nor loves divine discourse so dear,
-He is equal to the lowest outcast, whatever haughty titles he may wear!
-Reflect and awaken, O heedless and slumbering mind! Look upon Sage Valmiki of ancient days;
-From what lowly origins did he spring, yet ascended to supreme immortality through Ram's praise?
-Even a despised dog-keeper, outcast from society, if he binds his heart to Krishna in pure love,
-What can feeble mortals praise of him? His renown echoes through the three worlds above!
-Ajamila the sinner, Pingala the fallen courtezan, the callous hunter, and the elephant in the lake—
-All were redeemed and entered Hari's presence for the Sacred Name's sake!
-Proclaims Ravidas: When such hardened sinners were lifted into grace through Thy compassion deep,
-Why shouldst thou doubt, O Ravidas, that the Lord shall awaken thee from mortal sleep?
+Though one be born of high lineage and strictly observe all six orthodox priestly rites, Yet if loving devotion to Hari abides not within his heart,
+he dwells in spiritual nights! If he cherishes not the Lord's lotus feet nor loves divine discourse so dear,
+He is equal to the lowest outcast, whatever haughty titles he may wear! Reflect and awaken, O heedless and slumbering mind!
+Look upon Sage Valmiki of ancient days; From what lowly origins did he spring, yet ascended to supreme immortality through Ram's praise?
+Even a despised dog-keeper, outcast from society, if he binds his heart to Krishna in pure love, What can feeble mortals praise of him?
+His renown echoes through the three worlds above! Ajamila the sinner, Pingala the fallen courtezan, the callous hunter,
+and the elephant in the lake— All were redeemed and entered Hari's presence for the Sacred Name's sake! Proclaims Ravidas:
+When such hardened sinners were lifted into grace through Thy compassion deep, Why shouldst thou doubt, O Ravidas, that the Lord shall awaken thee from mortal sleep?
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -3714,8 +3685,8 @@ Why shouldst thou doubt, O Ravidas, that the Lord shall awaken thee from mortal 
 - **English Gloss:** parchai (realization/recognition) raamu (Lord Rama's related) ravai (abides/chants) jau (if/when) koee (anyone)  
 
 **चरण 6:** `पारसु परसै दुबिधा न होई ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** पारसु (भवसागर पार संबंधी) परसै (स्पर्श करता है) दुबिधा (तो सारा द्वैत और संशय) न (नहीं) होई (तय हुआ) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** paarasu (across shore related) parsai (touches) dubidhaa (duality) na (not) hoyi (transpired) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** पारसु (भवसागर पार संबंधी) परसै (स्पर्श करता है) दुबिधा (तो सारा द्वैत और संशय) न (नहीं) होई (तय हुआ) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** paarasu (across shore related) parsai (touches) dubidhaa (duality) na (not) hoyi (transpired)  () rahaau (pause/spiritual refrain)  
 
 **चरण 7:** `सो मुनि मन की दुबिधा खाइ`  
 - **हिन्दी शब्दार्थ:** सो (वह/वही) मुनि (मुनि जन/तपस्वी) मन (मन/चित्त) की (की/संबंध-सूचक) दुबिधा (तो सारा द्वैत और संशय) खाइ (खाओ/भोग करो (में/करके))  
@@ -3872,8 +3843,8 @@ O unfortunate soul! Why chantest thou not the Name of Ram who is the breath of l
 - **English Gloss:** too (Thou) kaani (why/what) garbahi (they boast in pride) baavlee (frenzied/crazed with love)  
 
 **चरण 6:** `जैसे भादउ खूमबराजु तू तिस ते खरी उतावली ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** जैसे (जिस प्रकार) भादउ (भाद्रपद मास) खूमबराजु (आदर्श शासन/राज संबंधी) तू (तू/परमात्मा) तिस (उसका/उसको) ते (से/द्वारा) खरी (सच्ची/शुद्ध) उतावली (जल्दी से/अधीर) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** jaise (just as) bhaadau (Bhadrapada month) khoomabaraaju (realm/kingdom related) too (Thou) tis (that one/his) te (from/by) kharee (true/genuine) utaavalee (hasty/impatient) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** जैसे (जिस प्रकार) भादउ (भाद्रपद मास) खूमबराजु (आदर्श शासन/राज संबंधी) तू (तू/परमात्मा) तिस (उसका/उसको) ते (से/द्वारा) खरी (सच्ची/शुद्ध) उतावली (जल्दी से/अधीर) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** jaise (just as) bhaadau (Bhadrapada month) khoomabaraaju (realm/kingdom related) too (Thou) tis (that one/his) te (from/by) kharee (true/genuine) utaavalee (hasty/impatient)  () rahaau (pause/spiritual refrain)  
 
 **चरण 7:** `जैसे कुरंक नही पाइओ भेदु`  
 - **हिन्दी शब्दार्थ:** जैसे (जिस प्रकार) कुरंक (मृग/हिरन) नही (नहीं) पाइओ (प्राप्त किया) भेदु (भेद/अंतर)  
@@ -4004,8 +3975,8 @@ Neither caste, nor birth, nor fear of reincarnation can ever bind that soul!
 - **English Gloss:** naagar (esteemed townspeople/citizens) janaan (O citizens/noble folk!) meri (my life's) jaati (caste/social division) bikhiyaat (proclaimed/renowned) chamaaran (leather-worker/saint)  
 
 **चरण 2:** `रिदै राम गोबिंद गुन सारं ॥1॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** रिदै (हृदय में) राम (सर्वव्यापी परमात्मा) गोबिंद (गोविंद/परमात्मा) गुन (गुण/पुण्य) सारं (सुध/संभाल संबंधी) ॥ ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** ridai (in the heart) raam (The All-Pervading Lord (Ram)) gobind (Lord Govind) gun (virtues/merits) saaran (care/tidings related) . . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** रिदै (हृदय में) राम (सर्वव्यापी परमात्मा) गोबिंद (गोविंद/परमात्मा) गुन (गुण/पुण्य) सारं (सुध/संभाल संबंधी) ॥॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** ridai (in the heart) raam (The All-Pervading Lord (Ram)) gobind (Lord Govind) gun (virtues/merits) saaran (care/tidings related)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `सुरसरी सलल क्रित बारुनी रे संत जन करत नही पानं`  
 - **हिन्दी शब्दार्थ:** सुरसरी (पवित्र देवनदी गंगा) सलल (जल/नीर) क्रित (कर्म/कृत्य) बारुनी (द्वार संबंधी) रे (रा (रज़ा व समर्पण)) संत (संत/महात्मा) जन (भक्त/सेवक) करत (करते) नही (नहीं) पानं (बड़ा भारी (लोग/समूह) संबंधी)  
@@ -4047,18 +4018,14 @@ Neither caste, nor birth, nor fear of reincarnation can ever bind that soul!
 
 #### 🇬🇧 Poetic English Translation
 ```text
-O citizens of the town! My caste is famously known across the land as a cobbler, a worker of hide;
-Yet within my purified heart, the sublime virtues of Ram and Govind ceaselessly abide!
-Even if intoxicating wine be brewed from the sacred waters of the holy Ganges river,
-The enlightened saints of God will never touch it, turning away with a shiver!
-Yet when that very wine or any foul stream pours into the Ganges' boundless flow,
-It becomes the sacred Ganges water itself; no separate foulness can it show!
-The palmyra tree is deemed impure, and paper made from its fibers considered mean;
-Yet when the sacred praises of the Divine and verses of the Bhagavata are inscribed upon that screen,
+O citizens of the town! My caste is famously known across the land as a cobbler, a worker of hide; Yet within my purified heart,
+the sublime virtues of Ram and Govind ceaselessly abide! Even if intoxicating wine be brewed from the sacred waters of the holy Ganges river,
+The enlightened saints of God will never touch it, turning away with a shiver! Yet when that very wine or any foul stream pours into the Ganges' boundless flow,
+It becomes the sacred Ganges water itself; no separate foulness can it show! The palmyra tree is deemed impure,
+and paper made from its fibers considered mean; Yet when the sacred praises of the Divine and verses of the Bhagavata are inscribed upon that screen,
 Mankind bows down in reverence, worshipping that very paper with devout adoration keen!
-The folk of my community daily haul dead cattle around the outskirts of Banaras town;
-Yet behold, O Lord! Seeking the sanctuary of Thy Holy Name, Ravidas has won renown—
-Even the proudest, foremost Brahmins now prostrate in humble reverence before Thy servant, bowing down!
+The folk of my community daily haul dead cattle around the outskirts of Banaras town; Yet behold, O Lord! Seeking the sanctuary of Thy Holy Name,
+Ravidas has won renown— Even the proudest, foremost Brahmins now prostrate in humble reverence before Thy servant, bowing down!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -4096,8 +4063,8 @@ Even the proudest, foremost Brahmins now prostrate in humble reverence before Th
 - **English Gloss:** hari (The Lord who dispels grief (Hari)) japat (while chanting) te-oo (they too) janaa (people/persons) padam (lotus flower) kavlaas (Mount Kailash/divine abode) pati (Lord) taas (whose/of that) sam (with equal dignity) tuli (equal to) nahee (not) aan (coming) ko-oo (anyone)  
 
 **चरण 2:** `एक ही एक अनेक होइ बिसथरिओ आन रे आन भरपूरि सोऊ ॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** एक (समान/एक जैसे) ही (केवल/मात्र) एक (समान/एक जैसे) अनेक (बहुत सारे/अनेक) होइ (होकर) बिसथरिओ (विस्तार पा गया) आन (आकर) रे (रा (रज़ा व समर्पण)) आन (आकर) भरपूरि (सर्वत्र परिपूर्ण) सोऊ (वही) ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** ek (equal and one) hee (alone/only) ek (equal and one) anek (many/various) hoi (having become) bisthario (spread far and wide) aan (coming) re (Re (Divine Will)) aan (coming) bharpoori (pervading in fullness) so-oo (that very) . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** एक (समान/एक जैसे) ही (केवल/मात्र) एक (समान/एक जैसे) अनेक (बहुत सारे/अनेक) होइ (होकर) बिसथरिओ (विस्तार पा गया) आन (आकर) रे (रा (रज़ा व समर्पण)) आन (आकर) भरपूरि (सर्वत्र परिपूर्ण) सोऊ (वही) ॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** ek (equal and one) hee (alone/only) ek (equal and one) anek (many/various) hoi (having become) bisthario (spread far and wide) aan (coming) re (Re (Divine Will)) aan (coming) bharpoori (pervading in fullness) so-oo (that very)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `जा कै भागवतु लेखीऐ अवरु नही पेखीऐ तास की जाति आछोप छीपा`  
 - **हिन्दी शब्दार्थ:** जा (जिसका/जब) कै (के/का) भागवतु (किस्मत संबंधी) लेखीऐ (गिनती की जाए/लेखा हो) अवरु (कोई दूसरा/अन्य) नही (नहीं) पेखीऐ (देखना चाहिए) तास (उसका/उसकी) की (की/संबंध-सूचक) जाति (जन्मना जाति/वर्ण) आछोप (अछूता/पवित्र) छीपा (छीपा/वस्त्र-रंजक (नामदेव))  
@@ -4139,19 +4106,14 @@ Even the proudest, foremost Brahmins now prostrate in humble reverence before Th
 
 #### 🇬🇧 Poetic English Translation
 ```text
-Those humble souls who contemplate Hari become equal to the Supreme Lord of Lakshmi divine;
-None in all the universe can rival their glory, none can surpass their shrine!
-The Single Supreme Reality has expanded in myriad forms, filling all space with grace;
-Behold the tailor Namdev, whose caste was deemed untouchable in the market-place—
-Yet in his home the divine word of God was written, seeing only the Beloved around!
-In the sacred works of Vyasa and Sanaka his praise is sung, through all seven continents his fame doth resound!
-In whose lineage cows were slain on Eid and Bakrid according to ancestral creed,
-Where ancestral elders followed pirs and sheikhs in outward religious deed—
-Though the father lived such life, such a radiant son was born in that weaver's frame,
-That through all three cosmic worlds shines the glorious, immortal light of Kabir's name!
-And in whose family the humble kinsmen still haul dead cattle around Banaras day by day;
-Even the strict and ritualistic Brahmins now prostrate in the dust where his feet make their way—
-Unto that very lineage belongs Ravidas, the humble servant of Thy servants, walking the holy way!
+Those humble souls who contemplate Hari become equal to the Supreme Lord of Lakshmi divine; None in all the universe can rival their glory,
+none can surpass their shrine! The Single Supreme Reality has expanded in myriad forms, filling all space with grace;
+Behold the tailor Namdev, whose caste was deemed untouchable in the market-place— Yet in his home the divine word of God was written,
+seeing only the Beloved around! In the sacred works of Vyasa and Sanaka his praise is sung, through all seven continents his fame doth resound!
+In whose lineage cows were slain on Eid and Bakrid according to ancestral creed, Where ancestral elders followed pirs and sheikhs in outward religious deed—
+Though the father lived such life, such a radiant son was born in that weaver's frame, That through all three cosmic worlds shines the glorious,
+immortal light of Kabir's name! And in whose family the humble kinsmen still haul dead cattle around Banaras day by day;
+Even the strict and ritualistic Brahmins now prostrate in the dust where his feet make their way— Unto that very lineage belongs Ravidas, the humble servant of Thy servants, walking the holy way!
 ```
 
 ### दार्शनिक विश्लेषण (Philosophical Commentary)
@@ -4189,8 +4151,8 @@ Unto that very lineage belongs Ravidas, the humble servant of Thy servants, walk
 - **English Gloss:** milat (meet related) piaaro (beloved Lord) praan (life-breath/soul) naathu (Master/Sovereign) kavan (who/what) bhagati (loving devotion) te (from/by)  
 
 **चरण 2:** `साधसंगति पाई परम गते ॥ रहाउ`  
-- **हिन्दी शब्दार्थ:** साधसंगति (सत्संगति संबंधी) पाई (प्राप्त कर लिया) परम (सर्वोच्च/परम) गते (गति/मुक्ति) ॥ रहाउ (विश्राम/स्थायी टेक)  
-- **English Gloss:** saadhasangati (holy communion related) paaee (have found/attained) param (supreme/highest) gate (spiritual liberation) . rahaau (pause/spiritual refrain)  
+- **हिन्दी शब्दार्थ:** साधसंगति (सत्संगति संबंधी) पाई (प्राप्त कर लिया) परम (सर्वोच्च/परम) गते (गति/मुक्ति) ॥ () रहाउ (विश्राम/स्थायी टेक)  
+- **English Gloss:** saadhasangati (holy communion related) paaee (have found/attained) param (supreme/highest) gate (spiritual liberation)  () rahaau (pause/spiritual refrain)  
 
 **चरण 3:** `मैले कपरे कहा लउ धोवउ`  
 - **हिन्दी शब्दार्थ:** मैले (अपवित्र/मलिन) कपरे (दूर संबंधी) कहा (क्या/कहाँ) लउ (तक/लौ) धोवउ (धोता हूँ)  
@@ -4236,9 +4198,8 @@ By what manner of loving devotion is the Beloved Lord of Life attained within?
 Through the holy fellowship of saints alone is supreme liberation won over sin!
 How long shall I wash these soiled garments of mortal flesh and transient clay?
 And how long shall I slumber in this heavy sleep of ignorance, drifting away?
-Whatever false earthly attachments I stitched and bound together in illusion's pride,
-Tore asunder like worn-out rags, leaving nothing to abide!
-Trading in the false marketplace of worldly greed, the entire shop has closed and fled;
+Whatever false earthly attachments I stitched and bound together in illusion's pride, Tore asunder like worn-out rags,
+leaving nothing to abide! Trading in the false marketplace of worldly greed, the entire shop has closed and fled;
 Proclaims Ravidas: When the final reckoning was made before the Sovereign Lord instead,
 Whatever deeds a mortal performed on earth, stood revealed before him, living or dead!
 ```

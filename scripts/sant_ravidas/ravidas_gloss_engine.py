@@ -69,7 +69,7 @@ def romanize(text):
     return out if out else text
 
 def clean_token(token):
-    return re.sub(r'[\s।॥,\.\?\!\:\-\(\)\"\'०-९0-9]+', '', token).strip()
+    return re.sub(r'[\s\d।॥,\.\?\!\:\-\(\)\"\'|;–—…]+', '', token).strip()
 
 def lookup_token(word):
     cw = clean_token(word)
@@ -81,29 +81,27 @@ def lookup_token(word):
         hi = item.get("hi") or cw
         en = item.get("en") or rom
         return rom, hi, en
-    # Fallback
-    rom = romanize(cw)
-    return rom, f"{cw} रूप", rom
+    raise KeyError(f"Unresolved Ravidas lexicon token: {cw}")
 
 def generate_ravidas_gloss(line):
-    tokens = re.split(r'(\s+|[।॥,\.\?\!\:\-\(\)\"\']+)', line)
     hi_parts = []
     en_parts = []
-    
-    for t in tokens:
-        if not t or re.match(r'^\s+$', t):
-            continue
-        if re.match(r'^[।॥,\.\?\!\:\-\(\)\"\']+$', t):
-            hi_parts.append(t)
-            en_parts.append(t.replace('।', '.').replace('॥', '.'))
-            continue
-        cw = clean_token(t)
-        if not cw:
-            continue
-        rom, hi, en = lookup_token(cw)
-        hi_parts.append(f"{cw} ({hi})")
-        en_parts.append(f"{rom} ({en})")
-        
+    word_re = re.compile(r'[\u0900-\u0963\u0966-\u097F]+|[^\u0900-\u0963\u0966-\u097F]+')
+    for match in word_re.finditer(line):
+        chunk = match.group(0)
+        if re.search(r'[\u0900-\u097F]', chunk):
+            cw = re.sub(r'[\d\u0966-\u096F]+', '', chunk).strip()
+            if not cw:
+                continue
+            rom, hi, en = lookup_token(cw)
+            hi_parts.append(f"{cw} ({hi})")
+            en_parts.append(f"{rom} ({en})")
+        else:
+            p = re.sub(r'[0-9~\u2212]+', '', chunk).strip()
+            if not p:
+                continue
+            hi_parts.append(p)
+            en_parts.append(p.replace('।', '.').replace('॥', '.'))
     return " ".join(hi_parts), " ".join(en_parts)
 
 if __name__ == "__main__":

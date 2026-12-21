@@ -25,6 +25,7 @@ OUTPUT_MD = os.path.join(BASE_DIR, "content", "sant_ravidas", "Sant_Ravidas_Shab
 sys.path.append(os.path.join(BASE_DIR, "scripts", "sant_ravidas"))
 from ravidas_gloss_engine import generate_ravidas_gloss
 from shabad_translations_data import SHABAD_DATA
+from translation_alignment import align_translation
 
 shabads = json.load(open(RAW_PATH, encoding='utf-8'))
 print(f"Loaded {len(shabads)} Shabad compositions.")
@@ -82,8 +83,8 @@ for item in shabads:
         md_out.append(f"- **English Gloss:** {en_gloss}  \n\n")
     
     # 3. Poetic translations & Commentary
-    hi_verse = data.get("hi_v", "")
-    en_verse = data.get("en_v", "")
+    hi_verse = align_translation(data.get("hi_v", ""), len(lines))
+    en_verse = align_translation(data.get("en_v", ""), len(lines))
     comm = data.get("comm", "")
     
     md_out.append("### ✍️ पद्यानुवाद (Poetic Translations)\n\n")

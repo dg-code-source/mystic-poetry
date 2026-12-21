@@ -10,9 +10,11 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 SD_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "shabad_dohe_lexicon.json")
 PADA_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "padaavali_lexicon.json")
 OUTPUT_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "ravidas_lexicon.json")
+REPAIR_PATH = os.path.join(BASE_DIR, "data", "sant_ravidas", "gloss_repair_map.json")
 
 sd = json.load(open(SD_PATH, encoding='utf-8'))
 pada = json.load(open(PADA_PATH, encoding='utf-8'))
+repair = json.load(open(REPAIR_PATH, encoding='utf-8'))
 
 unified = {}
 # Padaavali first, then override with hand-tuned Shabad-Dohe
@@ -31,6 +33,13 @@ FIXES = {
 }
 for k, v in FIXES.items():
     unified[k] = v
+
+for k, v in repair.items():
+    unified[k] = {
+        "roman": unified.get(k, {}).get("roman") or k,
+        "hi": v["hi"],
+        "en": v["en"],
+    }
 
 print(f"Unified Ravidas Lexicon total tokens: {len(unified)}")
 

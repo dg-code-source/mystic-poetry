@@ -137,7 +137,7 @@ VOCAB_SLICE1 = {
     "कवलास": ("kavlaas", "कैलास पर्वत/शिव-धाम", "Mount Kailash/divine abode"),
     "कसहि": ("kasahi", "कसौटी पर कसते हैं", "test on touchstone"),
     "कसुमभ": ("kasumbh", "कुसुंभ का क्षणभंगुर रंग", "transient safflower dye"),
-    "कहते": ("kahte", "कहते हैं", "they say"),
+    "कहते": ("kahte", "बोलते/कहा करते", "say/speak"),
     "कहनु": ("kahanu", "कहना/कथन", "saying/utterance"),
     "कहीअत": ("kahee-at", "कहा जाता है", "it is said"),
     "कहीऐ": ("kahee-ai", "कहिए", "one should speak"),
