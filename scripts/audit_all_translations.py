@@ -112,6 +112,11 @@ TRANSLATION_KEYS = {
     "en": ("english_translation", "translation_english", "verse_en"),
 }
 
+LINE_TRANSLATION_KEYS = {
+    "hi": "hindi_line_translations",
+    "en": "english_line_translations",
+}
+
 STANZA_TRANSLATION_KEYS = {
     "hi": "poetic_hindi",
     "en": "poetic_english",
@@ -419,27 +424,39 @@ def work_translation_text(work, lang, is_bulleh):
     return ""
 
 
-def alignment_info(work, line_count, is_bulleh):
+def explicit_line_translations(work, lang, line_count, rows=None):
+    raw = work.get(LINE_TRANSLATION_KEYS[lang])
+    if not isinstance(raw, list) or len(raw) != line_count:
+        return None
+    values = ["" if value is None else str(value) for value in raw]
+    if rows is not None:
+        for row, value in zip(rows, values):
+            if not row.get("structural") and not value.strip():
+                return None
+    return values
+
+
+def alignment_info(work, line_count, is_bulleh, rows=None):
     hi_trans = work_translation_text(work, "hi", is_bulleh)
     en_trans = work_translation_text(work, "en", is_bulleh)
     hi_split = split_translation_lines(hi_trans)
     en_split = split_translation_lines(en_trans)
     can_pair = isinstance(work.get("lines"), list) and len(work.get("lines")) == line_count
 
-    hi_lines = None
-    en_lines = None
+    hi_lines = explicit_line_translations(work, "hi", line_count, rows)
+    en_lines = explicit_line_translations(work, "en", line_count, rows)
     hi_paired = False
     en_paired = False
 
-    if len(hi_split) == line_count and line_count >= 0:
+    if hi_lines is None and len(hi_split) == line_count and line_count >= 0:
         hi_lines = hi_split[:]
-    elif can_pair and len(hi_split) == line_count * 2:
+    elif hi_lines is None and can_pair and len(hi_split) == line_count * 2:
         hi_lines = pair_translation_lines(hi_split)
         hi_paired = True
 
-    if len(en_split) == line_count and line_count >= 0:
+    if en_lines is None and len(en_split) == line_count and line_count >= 0:
         en_lines = en_split[:]
-    elif can_pair and len(en_split) == line_count * 2:
+    elif en_lines is None and can_pair and len(en_split) == line_count * 2:
         en_lines = pair_translation_lines(en_split)
         en_paired = True
 
@@ -754,6 +771,53 @@ def audit_work(uid, work, poet_key, is_bulleh, fs):
 
     for lang in ("hi", "en"):
         validate_translation_types(uid, work, lang, fs)
+        explicit_key = LINE_TRANSLATION_KEYS[lang]
+        if explicit_key in work:
+            explicit = work.get(explicit_key)
+            label = "hindi" if lang == "hi" else "english"
+            if not isinstance(explicit, list):
+                fs.add(
+                    f"line_translation_length_mismatch_{label}_works",
+                    uid,
+                    sample=f"{explicit_key} is not a list",
+                )
+            elif len(explicit) != line_count:
+                fs.add(
+                    f"line_translation_length_mismatch_{label}_works",
+                    uid,
+                    sample=f"{explicit_key} has {len(explicit)} entries for {line_count} lines",
+                )
+            else:
+                pattern = GLOSS_PLACEHOLDER_EN if lang == "en" else GLOSS_PLACEHOLDER_HI
+                for row, value in zip(rows, explicit):
+                    text = "" if value is None else str(value)
+                    if row["structural"]:
+                        continue
+                    if not text.strip():
+                        fs.add(
+                            f"empty_line_translation_{label}_lines",
+                            uid,
+                            sample={"uid": uid, "loc": row["loc"], "text": ""},
+                        )
+                        continue
+                    matches = pattern.findall(text)
+                    if matches:
+                        accepted = fs.add(
+                            f"line_translation_placeholder_{label}_lines",
+                            uid,
+                            sample={"uid": uid, "loc": row["loc"], "text": preview(text)},
+                        )
+                        if accepted:
+                            fs.info(
+                                f"line_translation_placeholder_{label}_tokens",
+                                len(matches),
+                            )
+                    if lang == "en" and DEVANAGARI_RE.search(text):
+                        fs.add(
+                            "english_line_translation_devanagari_lines",
+                            uid,
+                            sample={"uid": uid, "loc": row["loc"], "text": preview(text)},
+                        )
 
     hi_text = work_translation_text(work, "hi", is_bulleh)
     en_text = work_translation_text(work, "en", is_bulleh)
@@ -798,7 +862,7 @@ def audit_work(uid, work, poet_key, is_bulleh, fs):
                     len(template_matches),
                 )
 
-    alignment = alignment_info(work, line_count, is_bulleh)
+    alignment = alignment_info(work, line_count, is_bulleh, rows=rows)
     if alignment["hi_fallback"]:
         fs.add(
             "translation_fallback_hindi_works",

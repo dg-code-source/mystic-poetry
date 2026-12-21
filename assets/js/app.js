@@ -673,12 +673,22 @@
     let hiTransLines = splitTranslationLines(hiTrans);
     let enTransLines = splitTranslationLines(enTrans);
     const canPairLines = Array.isArray(data.lines) && data.lines.length === lines.length;
-    let hiLines = hiTransLines.length === lines.length
-      ? hiTransLines.slice()
-      : (canPairLines && hiTransLines.length === lines.length * 2 ? pairTranslationLines(hiTransLines) : null);
-    let enLines = enTransLines.length === lines.length
-      ? enTransLines.slice()
-      : (canPairLines && enTransLines.length === lines.length * 2 ? pairTranslationLines(enTransLines) : null);
+    const explicitHi = Array.isArray(data.hindi_line_translations) && data.hindi_line_translations.length === lines.length
+      ? data.hindi_line_translations.map(s => String(s || '').trim())
+      : null;
+    const explicitEn = Array.isArray(data.english_line_translations) && data.english_line_translations.length === lines.length
+      ? data.english_line_translations.map(s => String(s || '').trim())
+      : null;
+    let hiLines = explicitHi
+      ? explicitHi.slice()
+      : (hiTransLines.length === lines.length
+        ? hiTransLines.slice()
+        : (canPairLines && hiTransLines.length === lines.length * 2 ? pairTranslationLines(hiTransLines) : null));
+    let enLines = explicitEn
+      ? explicitEn.slice()
+      : (enTransLines.length === lines.length
+        ? enTransLines.slice()
+        : (canPairLines && enTransLines.length === lines.length * 2 ? pairTranslationLines(enTransLines) : null));
 
     if ((!hiLines || !enLines) && Array.isArray(data.stanzas) && data.stanzas.length > 0) {
       const hiAll = [];
