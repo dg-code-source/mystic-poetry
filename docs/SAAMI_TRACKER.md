@@ -8,16 +8,16 @@
 
 ## Current Status
 
-- **Overall state:** Phase 5 **IN PROGRESS** (`5.1` & `5.2` **COMPLETE**, `5.3` active) — **315 authenticated slokas live** across **7/21 chapters** (`maya` **107/107**, `avidya` **80/80**, `murkha` 93 [`Alif` **69/69 complete**, `Be` #1–24 live], `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9) & strict 6-poet gate PASS (`1,680/1,680`)
+- **Overall state:** Phase 5 **IN PROGRESS** (`5.1`, `5.2` & `5.3` **COMPLETE**, `5.4` ready) — **342 authenticated slokas live** across **7/21 chapters** (`maya` **107/107**, `avidya` **80/80**, `murkha` **120/120**, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9) & strict 6-poet gate PASS (`1,680/1,680`)
 - **Current phase:** Phase 5 — Incremental full-corpus expansion (`100–200` visually proofed slokas per batch)
-- **Current step:** `5.3` Part 1 — `murkha` (`Murkha (Alif)` **69/69 complete**; `Murkha (Be)` #1–24 live, #25–51 remaining, `san_0570.pdf` pp.111–119)
-- **Step status:** `[~]` in progress
-- **Next action:** Complete `Murkha (Be)` #25–51 (`san_0570.pdf` pp.111–119, 27 slokas incl. p.111 duplicate printed `(25)`), closing `murkha` at `120` slokas.
-- **Canonical slokas ingested / verified:** `315 / ~2,100–2,400` (`7` live chapters: `maya` **107 complete**, `avidya` **80 complete**, `murkha` 93 [`Alif` complete, `Be` #1–24], `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
-- **Thematic chapters (*angs*) built:** `7 / 21` (`maya` & `avidya` 100% complete; `murkha` `Alif` 100% complete + `Be` #1–24; all 7 passing strict audit with `0` failures, `0` warnings, `0` Arabic)
+- **Current step:** `5.4` Part 1 — `agyani` (`Alif` #1–55 on PDF pp.120–138 + `Be` #1–158 on PDF pp.139–191; ~213 slokas, `Visasi` starts PDF p.192)
+- **Step status:** `[ ]` pending (boundaries scouted at low res)
+- **Next action:** Launch Chapter 8 `saami_ang_08_agyani` (`id: 8`, bump `EXPECTED_TOTAL_WORKS = 1681` & `saami.expected_works = 8`) starting with `Agyani (Alif)` #1–21 (PDF pp.120–126, book pp.105–111).
+- **Canonical slokas ingested / verified:** `342 / ~2,100–2,400` (`7` live chapters: `maya` **107 complete**, `avidya` **80 complete**, `murkha` **120 complete**, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
+- **Thematic chapters (*angs*) built:** `7 / 21` (`maya`, `avidya` & `murkha` 100% complete; all 7 passing strict audit with `0` failures, `0` warnings, `0` Arabic)
 - **Blockers:** none (`Avidya (Alif)` `#31` p.62 & `#40` p.65 remain explicitly deferred for secondary witness check rather than guessed)
 - **Last updated:** 2026-12-23
-- **Working tree note:** Batch `5.3d` (`Murkha (Be)` #1–24) verified and committed cleanly (`315` slokas, `2,248` lexicon entries).
+- **Working tree note:** Batch `5.3e` (`Murkha (Be)` #25–51, closing `murkha` at `120/120`) verified and committed cleanly (`342` slokas, `2,419` lexicon entries).
 
 ### Pause / Resume Protocol
 
@@ -97,7 +97,7 @@ Every batch must visually proof `san_0570.pdf` scans (never blind noisy OCR), ex
 
 - [x] **5.1** Part 1 — Finish `maya` (**COMPLETE 107/107**: `Maya (Alif)` #1–36 + `Maya (Be)` #1–71, `san_0570.pdf` pp.16–51)
 - [x] **5.2** Part 1 — `avidya` (**COMPLETE 80 slokas**: `Avidya (Alif)` #1–57 excl. faded `#31/#40` + `Avidya (Be)` #1–25, `san_0570.pdf` pp.52–79)
-- [~] **5.3** Part 1 — `murkha` (`Alif` #1–69 **DONE**; `Be` #1–24 **DONE**, #25–51 pending, `san_0570.pdf` pp.111–119)
+- [x] **5.3** Part 1 — `murkha` (**COMPLETE 120/120**: `Murkha (Alif)` #1–69 + `Murkha (Be)` #1–51 incl. p.111 dup `(25)`, `san_0570.pdf` pp.80–119)
 - [ ] **5.4** Part 1 — `agyani` (Alif / Be)
 - [ ] **5.5** Part 1 — Finish `visasi` (Alif / Be) & `bhavna` (Alif / Be)
 - [ ] **5.6** Part 1 — `sadh_mahima` & `satsang_mahima` (Alif / Be)
@@ -171,3 +171,4 @@ Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and b
 | 2026-12-23 | `5.3b` (`Murkha (Alif)` #22–45) | `scripts/saami/batches/{__init__,murkha_22_45}.py`, `data/saami/lexicon_additions/murkha_22_45.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `content/saami/Saami_Murkha_Trilingual.md`, `data/hub_manifest.js`, `index.html`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.87–94 at high res (`Murkha (Alif)` #22–45, 24 slokas); added 124 vetted Sindhi lexicon entries (1,988 total, 100% coverage); `verify_saami.py` + full 6-poet strict audit PASS (`1,680/1,680`, 0 failures, 0 warnings, 0 Arabic); `git diff --check` clean | `267` slokas live (`murkha` 45); advancing to `Murkha (Alif)` #46–69 |
 | 2026-12-23 | `5.3c` (`Murkha (Alif)` #46–69 — `Alif` complete!) | `scripts/saami/batches/{__init__,murkha_46_69}.py`, `data/saami/lexicon_additions/murkha_46_69.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `content/saami/Saami_Murkha_Trilingual.md`, `data/hub_manifest.js`, `index.html`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.95–102 at high res (`Murkha (Alif)` #46–69, 24 slokas); added 149 vetted Sindhi lexicon entries (2,137 total, 100% coverage); `verify_saami.py` + full 6-poet strict audit PASS (`1,680/1,680`, 0 failures, 0 warnings, 0 Arabic); `git diff --check` clean | **`Murkha (Alif)` 69/69 COMPLETE (`291` slokas live, 2,137 lexicon entries!)**; `Murkha (Be)` #1–24 ready next |
 | 2026-12-23 | `5.3d` (`Murkha (Be)` #1–24) | `scripts/saami/batches/{__init__,murkha_be_01_24}.py`, `data/saami/lexicon_additions/murkha_be_01_24.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `content/saami/Saami_Murkha_Trilingual.md`, `data/hub_manifest.js`, `index.html`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.103–110 at high res (`Murkha (Be)` #1–24, 24 slokas incl. Begampura echo `#18`); added 111 vetted Sindhi lexicon entries (`2,248` total, 100% coverage); `saami_data.js` `2,141,160 B`; `verify_saami.py` PASS (`597` NFC implosives, `0` Arabic) + full 6-poet strict audit PASS (`1,680/1,680`, 0 failures, 0 warnings); `git diff --check` clean | **`315` slokas live (`murkha` 93)**; completing `Murkha (Be)` #25–51 next |
+| 2026-12-23 | `5.3e` (`Murkha (Be)` #25–51 — `5.3` DONE!) | `scripts/saami/batches/{__init__,murkha_be_25_51}.py`, `data/saami/lexicon_additions/murkha_be_25_51.json`, `data/saami/{saami_taxonomy,saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `content/saami/Saami_Murkha_Trilingual.md`, `data/hub_manifest.js`, `index.html`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.111–119 at high res (`Murkha (Be)` #25a/25b/26/28–51, 27 slokas incl. rope-snake & Turiya; handled p.111 dup `(25)` explicitly); added 171 vetted Sindhi lexicon entries (`2,419` total, 100% coverage); `saami_data.js` `2,320,793 B`; `verify_saami.py` PASS (`637` NFC implosives, `0` Arabic) + full 6-poet strict audit PASS (`1,680/1,680`, 0 failures, 0 warnings); fixed stale `og:description` count in `index.html`; scouted `Agyani` boundaries (`pp.120–191`, `Visasi` begins p.192); `git diff --check` clean | **`murkha` 120/120 COMPLETE (`5.3` DONE, `342` slokas live!)**; advancing to `5.4` `agyani` |

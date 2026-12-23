@@ -130,10 +130,10 @@ window.SAAMI_MANIFEST = [
     "genre_label": "मूरख (अलिफ़/बे)",
     "id": 7,
     "title": "मूरख प्रकरण 1: अमोलकु आहे, माणकु देही दीप रतनु",
-    "theme": "मूढ़ मन की चेतावनी, मानव-जन्म का मूल्य और विवेक (भाग 1, अलिफ़ 1–69 व बे 1–24)",
-    "theme_en": "Warnings to the Deluded Mind and Value of Human Birth (Part 1, Alif #1–69 & Be #1–24)",
+    "theme": "मूढ़ मन की चेतावनी, मानव-जन्म का मूल्य और विवेक (सम्पूर्ण: अलिफ़ 1–69 व बे 1–51)",
+    "theme_en": "Warnings to the Deluded Mind and Value of Human Birth (Complete: Alif #1–69 & Be #1–51)",
     "first_line": "अमोलकु आहे, माणकु देही दीप रतनु,",
-    "sloka_count": 93,
+    "sloka_count": 120,
     "tags": [
       "murkha",
       "chetavni",
