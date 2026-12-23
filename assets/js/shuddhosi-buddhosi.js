@@ -1,0 +1,386 @@
+/**
+ * Shuddhosi Buddhosi (Madalasa Upadesha) — Standalone Reader Interactions
+ * Reuses the Mystic Poetry Archive theme key ('mystic_theme').
+ */
+
+(function () {
+  'use strict';
+
+  const mainEl = document.getElementById('bg-main');
+  const themeBtn = document.getElementById('theme-toggle-btn');
+  const themeIcon = document.getElementById('theme-icon');
+  const themeColorMeta = document.getElementById('theme-color-meta');
+  const fontDecBtn = document.getElementById('font-decrease');
+  const fontIncBtn = document.getElementById('font-increase');
+  const copyAllBtn = document.getElementById('copy-all-btn');
+  const printBtn = document.getElementById('print-page-btn');
+  const searchInput = document.getElementById('bg-search-input');
+  const searchStatus = document.getElementById('bg-search-status');
+  const emptyState = document.getElementById('bg-empty-state');
+  const backToTopBtn = document.getElementById('back-to-top-btn');
+  const toastEl = document.getElementById('toast-notification');
+  const toastMsg = document.getElementById('toast-message');
+  const wordPopover = document.getElementById('word-popover');
+  const wpDev = document.getElementById('wp-dev');
+  const wpClose = document.getElementById('wp-close');
+  const wpRoman = document.getElementById('wp-roman');
+  const wpSplit = document.getElementById('wp-split');
+  const wpHiRow = document.getElementById('wp-hi-row');
+  const wpHi = document.getElementById('wp-hi');
+  const wpEnRow = document.getElementById('wp-en-row');
+  const wpEn = document.getElementById('wp-en');
+  const wpFreq = document.getElementById('wp-freq');
+
+  const glossary = window.SHUDDHOSI_BUDDHOSI_GLOSSARY || {};
+  const PUNCT_EDGE_RE = /^([।॥,.;:!?"'“”‘’()[\]{}–—\-]*)(.*?)([।॥,.;:!?"'“”‘’()[\]{}–—\-]*)$/;
+  const PUNCT_TRIM_RE = /^[।॥,.;:!?"'“”‘’()[\]{}–—\-]+|[।॥,.;:!?"'“”‘’()[\]{}–—\-]+$/g;
+  const HAS_DEVA_RE = /[\u0900-\u097F]/;
+  const DIGITS_ONLY_RE = /^[०-९0-9]+$/;
+
+  const viewTabs = Array.from(document.querySelectorAll('.view-tab[data-view]'));
+  const verseCards = Array.from(document.querySelectorAll('.bg-verse-card'));
+  const copyVerseBtns = Array.from(document.querySelectorAll('.bg-copy-verse-btn'));
+
+  let currentTheme = localStorage.getItem('mystic_theme') || 'dark';
+  let fontScale = 1.0;
+  let toastTimer = null;
+  let activeWordEl = null;
+  const tokenCounts = new Map();
+
+  function applyTheme(theme) {
+    currentTheme = theme;
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('mystic_theme', theme);
+
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute('content', theme === 'dark' ? '#070a12' : '#faf7ef');
+    }
+
+    if (themeIcon) {
+      themeIcon.innerHTML = theme === 'dark'
+        ? '<path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'
+        : '<path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" fill="currentColor"/>';
+    }
+  }
+
+  function showToast(message) {
+    if (!toastEl || !toastMsg) return;
+    toastMsg.textContent = message;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toastEl.classList.remove('show');
+    }, 2600);
+  }
+
+  function escapeHTML(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+
+  function cleanToken(tok) {
+    return String(tok || '').replace(PUNCT_TRIM_RE, '').trim();
+  }
+
+  function getText(parent, selector) {
+    const node = parent.querySelector(selector);
+    return node ? node.textContent.replace(/\s+/g, ' ').trim() : '';
+  }
+
+  function getMultilineText(parent, selector) {
+    const node = parent.querySelector(selector);
+    if (!node) return '';
+    return node.innerHTML
+      .replace(/<br\s*\/?>/gi, '\n')
+      .replace(/<[^>]+>/g, '')
+      .replace(/\r/g, '')
+      .split('\n')
+      .map(line => line.trim())
+      .filter(Boolean)
+      .join('\n');
+  }
+
+  function formatVerseForCopy(card) {
+    const num = card.dataset.verse;
+    const theme = getText(card, '.bg-verse-theme');
+    const sanskrit = getMultilineText(card, '.bg-sanskrit');
+    const iast = getMultilineText(card, '.bg-iast');
+    const hi = getText(card, '.bg-meaning-hi p');
+    const en = getText(card, '.bg-meaning-en p');
+    return [
+      `श्लोक ${num}${theme ? ` — ${theme}` : ''}`,
+      sanskrit,
+      iast,
+      hi ? `हिन्दी अर्थ: ${hi}` : '',
+      en ? `English: ${en}` : ''
+    ].filter(Boolean).join('\n');
+  }
+
+  function copyText(text, successMsg) {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) {
+      showToast('क्लिपबोर्ड उपलब्ध नहीं है');
+      return;
+    }
+    navigator.clipboard.writeText(text).then(() => {
+      showToast(successMsg);
+    }).catch(() => {
+      showToast('कॉपी करने में त्रुटि हुई');
+    });
+  }
+
+  function applyFilters() {
+    const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    let visibleCount = 0;
+
+    verseCards.forEach(card => {
+      const show = !query || card.textContent.toLowerCase().includes(query);
+      card.classList.toggle('is-hidden', !show);
+      if (show) visibleCount += 1;
+    });
+
+    if (searchStatus) {
+      searchStatus.textContent = query
+        ? `${visibleCount} / ${verseCards.length} श्लोक प्रदर्शित`
+        : `सम्पूर्ण ${verseCards.length} श्लोक`;
+    }
+
+    if (emptyState) {
+      emptyState.classList.toggle('show', visibleCount === 0);
+    }
+  }
+
+  function makeInteractiveSanskrit(container, countWords) {
+    const rawHtml = container.innerHTML;
+    const lines = rawHtml.split(/<br\s*\/?>/i);
+    const wrappedLines = lines.map(line => {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = line;
+      const text = tmp.textContent || '';
+      return text.split(/(\s+)/).map(part => {
+        if (!part || /^\s+$/.test(part)) return part;
+        const m = part.match(PUNCT_EDGE_RE);
+        const lead = m ? m[1] : '';
+        const core = m ? m[2] : part;
+        const trail = m ? m[3] : '';
+        if (!core || DIGITS_ONLY_RE.test(core) || !HAS_DEVA_RE.test(core)) {
+          return escapeHTML(part);
+        }
+        const key = cleanToken(core);
+        if (countWords && key) {
+          tokenCounts.set(key, (tokenCounts.get(key) || 0) + 1);
+        }
+        if (!glossary[key]) {
+          return escapeHTML(part);
+        }
+        return `${escapeHTML(lead)}<span class="g-word" role="button" tabindex="0" data-word="${escapeHTML(key)}">${escapeHTML(core)}</span>${escapeHTML(trail)}`;
+      }).join('');
+    });
+    container.innerHTML = wrappedLines.join('<br>');
+  }
+
+  function hideWordPopover() {
+    if (wordPopover) wordPopover.hidden = true;
+    if (activeWordEl) {
+      activeWordEl.classList.remove('active-word');
+      activeWordEl = null;
+    }
+  }
+
+  function showWordPopover(anchorEl) {
+    if (!wordPopover || !anchorEl) return;
+    if (activeWordEl === anchorEl && !wordPopover.hidden) {
+      hideWordPopover();
+      return;
+    }
+    const word = anchorEl.dataset.word || cleanToken(anchorEl.textContent);
+    const row = glossary[word];
+    if (!row) return;
+
+    if (activeWordEl) activeWordEl.classList.remove('active-word');
+    activeWordEl = anchorEl;
+    anchorEl.classList.add('active-word');
+
+    wpDev.textContent = word;
+    if (row[0]) {
+      wpRoman.textContent = row[0];
+      wpRoman.hidden = false;
+    } else {
+      wpRoman.hidden = true;
+    }
+    if (row[3]) {
+      wpSplit.textContent = `संधि / पदच्छेद: ${row[3]}`;
+      wpSplit.hidden = false;
+    } else {
+      wpSplit.hidden = true;
+    }
+    wpHiRow.hidden = !row[2];
+    wpHi.textContent = row[2] || '';
+    wpEnRow.hidden = !row[1];
+    wpEn.textContent = row[1] || '';
+
+    const count = tokenCounts.get(word) || 0;
+    if (count > 0) {
+      wpFreq.textContent = `मदालसोपदेश के ${verseCards.length} श्लोकों में ${count} बार प्रयुक्त`;
+      wpFreq.hidden = false;
+    } else {
+      wpFreq.hidden = true;
+    }
+
+    wordPopover.hidden = false;
+    const r = anchorEl.getBoundingClientRect();
+    const pw = Math.min(340, window.innerWidth - 24);
+    const left = Math.max(12, Math.min(r.left, window.innerWidth - pw - 12));
+    const below = r.bottom + 8;
+    const ph = wordPopover.offsetHeight || 160;
+    const top = below + ph > window.innerHeight - 12 ? Math.max(12, r.top - ph - 8) : below;
+    wordPopover.style.left = `${left}px`;
+    wordPopover.style.top = `${top}px`;
+  }
+
+  applyTheme(currentTheme);
+
+  document.querySelectorAll('.bg-sanskrit').forEach(node => makeInteractiveSanskrit(node, true));
+  document.querySelectorAll('.bg-refrain-text').forEach(node => makeInteractiveSanskrit(node, false));
+
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+    });
+  }
+
+  viewTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      viewTabs.forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-pressed', 'false');
+      });
+      tab.classList.add('active');
+      tab.setAttribute('aria-pressed', 'true');
+      if (mainEl) {
+        mainEl.setAttribute('data-view', tab.dataset.view);
+      }
+      hideWordPopover();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      hideWordPopover();
+      applyFilters();
+    });
+    window.addEventListener('keydown', (e) => {
+      if (e.key === '/' && document.activeElement !== searchInput) {
+        e.preventDefault();
+        searchInput.focus();
+      }
+    });
+  }
+
+  if (fontIncBtn) {
+    fontIncBtn.addEventListener('click', () => {
+      if (fontScale < 1.35) {
+        fontScale = Math.round((fontScale + 0.08) * 100) / 100;
+        document.documentElement.style.setProperty('--reader-font-scale', fontScale);
+      }
+    });
+  }
+
+  if (fontDecBtn) {
+    fontDecBtn.addEventListener('click', () => {
+      if (fontScale > 0.8) {
+        fontScale = Math.round((fontScale - 0.08) * 100) / 100;
+        document.documentElement.style.setProperty('--reader-font-scale', fontScale);
+      }
+    });
+  }
+
+  copyVerseBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.closest('.bg-verse-card');
+      if (!card) return;
+      copyText(
+        `${formatVerseForCopy(card)}\n\nस्रोत: रहस्यवादी काव्य महाकोश (शुद्धोऽसि बुद्धोऽसि — मदालसोपदेशः)`,
+        `श्लोक ${card.dataset.verse} कॉपी हो गया!`
+      );
+    });
+  });
+
+  if (copyAllBtn) {
+    copyAllBtn.addEventListener('click', () => {
+      const body = verseCards.map(formatVerseForCopy).join('\n\n---\n\n');
+      const fullText = [
+        '【शुद्धोऽसि बुद्धोऽसि (मदालसोपदेशः)】',
+        'स्रोत ग्रन्थ: श्रीमार्कण्डेयपुराणम् (अध्याय 25) — सम्पूर्ण 8 श्लोक',
+        '',
+        body,
+        '',
+        '॥ इति श्रीमार्कण्डेयपुराणे मदालसोपदेशः सम्पूर्णम् ॥',
+        'स्रोत: रहस्यवादी काव्य महाकोश (https://dg-code-source.github.io/mystic-poetry/shuddhosi-buddhosi.html)'
+      ].join('\n');
+      copyText(fullText, 'सम्पूर्ण 8 श्लोक कॉपी हो गए!');
+    });
+  }
+
+  if (printBtn) {
+    printBtn.addEventListener('click', () => {
+      window.print();
+    });
+  }
+
+  if (mainEl) {
+    mainEl.addEventListener('click', (e) => {
+      const wordEl = e.target.closest('.g-word');
+      if (wordEl && mainEl.contains(wordEl)) {
+        e.stopPropagation();
+        showWordPopover(wordEl);
+      }
+    });
+    mainEl.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const wordEl = e.target.closest('.g-word');
+      if (wordEl && mainEl.contains(wordEl)) {
+        e.preventDefault();
+        showWordPopover(wordEl);
+      }
+    });
+  }
+
+  if (wpClose) {
+    wpClose.addEventListener('click', (e) => {
+      e.stopPropagation();
+      hideWordPopover();
+    });
+  }
+
+  document.addEventListener('click', (e) => {
+    if (!wordPopover || wordPopover.hidden) return;
+    if (!wordPopover.contains(e.target) && !e.target.closest('.g-word')) {
+      hideWordPopover();
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && wordPopover && !wordPopover.hidden) {
+      hideWordPopover();
+    }
+  });
+
+  window.addEventListener('resize', hideWordPopover);
+
+  if (backToTopBtn) {
+    const updateBackToTop = () => {
+      backToTopBtn.classList.toggle('show', window.scrollY > 400);
+    };
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  applyFilters();
+})();

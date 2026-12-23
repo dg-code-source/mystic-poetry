@@ -570,7 +570,14 @@
   text-decoration: none;
 }
 
-/* Sacred Hymn Highlight Card on Hub (index.html) */
+/* Sacred Hymn Highlight Cards on Hub (index.html) */
+.sacred-stotrams-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
 .sacred-stotram-section {
   width: 100%;
   padding: 2rem;
