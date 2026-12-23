@@ -8,6 +8,32 @@
 
 ### मूल रचना एवं त्रिभाषी शब्दार्थ (Original Text & Word-by-Word Gloss)
 
+#### श्लोक 1 (san_0570 book p.1 (PDF p.510), bhakti #1)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति पदु पारिया, सामी अथेई सभु खों,
+> छॾी पुछ तन्हिं खों, ममता जनि मारी,
+> पाई गियानि गुरूअ जी, थिया दोसत दरबारी,
+> ख़ुदी ख़ुवारी, कढी ॾनाऊं पाणखे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सामी! भक्ति का परम पद सबसे ऊँचा और महान है,
+जिसने ममता-अहं को मारा, उस पर कृपा सुजान है;
+गुरु-ज्ञान पाकर वे प्रभु-दरबार के प्रिय सखा बने,
+ख़ुदी और दीनता की मैल धो निर्मल-अमल प्रमाण है।
+
+**Full English Meaning:**
+Above all heights stands pure devotion, Saami sings it clear;
+Where selfish pride is laid to rest, no doubt can linger near.
+Lit by the Guru's living word, they join the royal grace,
+Having swept ego from the heart and left no bitter trace.
+
+**व्याख्या (Hindi Explanation):** सामी के अनुसार भक्ति सर्वोच्च अवस्था है क्योंकि वह अहंकार ('ख़ुदी') और मेरापन ('ममता') को जड़ से नष्ट करती है। गुरु-ज्ञान से समृद्ध भक्त मानो प्रभु-दरबार का अंतरंग मित्र बन जाता है।
+
+**Explanation (English):** Devotion ranks highest because it uproots possessiveness ('mamata') and ego ('khudi'). Guided by the Guru's insight, the devotee enters the royal court of the Divine as an intimate friend.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > भगति पदु पारिया, सामी अथेई सभु खों,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) पदु (स्थान, आध्यात्मिक अवस्था) पारिया (सर्वोच्च, पार लगाने वाला), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) अथेई (है ही, विद्यमान है) सभु (सब कुछ, संपूर्ण) खों (से (सिंधी अपादान)),
 **English Gloss:** bhagati (devotion, bhakti) padu (state, station) pāriyā (supreme, transcendent), sāmī (poet-signature honoring his guru) atheī (indeed is, truly exists) sabhu (everything, wholly) khoṁ (from, away from),
@@ -33,6 +59,32 @@
 **English Line Meaning:** Having swept ego and wretchedness utterly out of themselves.
 
 — [श्लोक 1]
+
+#### श्लोक 2 (san_0570 book p.1 (PDF p.510), bhakti #2)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति पदु पारिया, पातो जंहिं परतीति सां,
+> मिटी तंहिं जी मन मों, ख़ुदी ख़ुवारी,
+> सामी करे सभ खे, निहुरे निज़ारी,
+> ॼाणी विसु सारी, चमतकारु चेतन जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सच्चे विश्वास से जिसने भक्ति का पावन पद पाया,
+उसने मन से ख़ुदी और क्लेश का सारा बोझ हटाया;
+सामी कहते हैं—वह सबसे झुककर विनम्रता से मिलता,
+सकल जगत को एक चैतन्य का अद्भुत चमत्कार बताया।
+
+**Full English Meaning:**
+The heart that claims devotion's prize with quiet trust within,
+Beholds the fog of ego lift, leaving the soul akin.
+Bowing before each breathing form, it walks in lowliness,
+And sees the cosmos sparkle bright as pure Consciousness.
+
+**व्याख्या (Hindi Explanation):** सच्ची प्रतीति से प्राप्त भक्ति मनुष्य को विनम्र बनाती है—वह सबके आगे झुकता है और संपूर्ण विश्व को उसी एक चेतन परमात्मा की जीवंत लीला ('चमतकारु') के रूप में देखता है।
+
+**Explanation (English):** Trust-born devotion dissolves self-conceit into humility. Bowing gently before all beings, the devotee perceives the entire universe as the radiant expression of one pure Consciousness.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > भगति पदु पारिया, पातो जंहिं परतीति सां,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) पदु (स्थान, आध्यात्मिक अवस्था) पारिया (सर्वोच्च, पार लगाने वाला), पातो (पाया, प्राप्त किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) परतीति (प्रतीति, सच्चा विश्वास) सां (साथ, द्वारा (करण परसर्ग)),
@@ -60,6 +112,32 @@
 
 — [श्लोक 2]
 
+#### श्लोक 3 (san_0570 book p.1 (PDF p.510), bhakti #3)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति पदु पारो, पातो जंहिं परतीति सां,
+> मिटियो तंहिंजे मन मों, अविदिया अंधारो,
+> लहे ॾनाईं लख में, सामी जगु सारो,
+> नभ जान नियारो, रहे बिदेही देह में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रतीति से जिसने भक्ति का अद्वितीय पद हासिल किया,
+अज्ञान का घोर अंधेरा उसके अंतस से मिट गया;
+सामी! पल भर में उसने समग्र विश्व को जान लिया—
+देह में रहते हुए भी गगन-सा अलिप्त विदेही रहा।
+
+**Full English Meaning:**
+Through steady faith the lofty seat of bhakti is attained;
+The ancient night of ignorance dissolves, no shadow drained.
+One radiant glimpse reveals the world, says Saami, clear and whole—
+Yet like the wide untainted sky, untouched abides the soul.
+
+**व्याख्या (Hindi Explanation):** भक्ति से अज्ञान का अंधकार मिटते ही जीव 'विदेही' दशा में पहुँचता है—अर्थात् शरीर में रहते हुए भी आकाश की तरह अलिप्त, निर्लिप्त और शांत।
+
+**Explanation (English):** When devotion clears the darkness of ignorance, the seeker enters the 'bodiless' state—still walking in a physical frame, yet as untouched and spacious as the open sky.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > भगति पदु पारो, पातो जंहिं परतीति सां,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) पदु (स्थान, आध्यात्मिक अवस्था) पारो (ऊँचा, पार का), पातो (पाया, प्राप्त किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) परतीति (प्रतीति, सच्चा विश्वास) सां (साथ, द्वारा (करण परसर्ग)),
 **English Gloss:** bhagati (devotion, bhakti) padu (state, station) pāro (lofty, beyond), pāto (obtained, reached) jaṁhiṁ (who, which (oblique)) paratīti (trust, deep conviction) sāṁ (with, by means of),
@@ -85,6 +163,32 @@
 **English Line Meaning:** Abiding inside the body yet untouched and bodiless like the sky.
 
 — [श्लोक 3]
+
+#### श्लोक 4 (san_0570 book p.2 (PDF p.511), bhakti #4)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> वॾी वॾाई, सामी ॼाणु भगति जी,
+> नीच ऊच थिया केतरा, करे कमाई,
+> धना चमार जुलाहा, पींजारा नाई,
+> जंहिनि लियो लाई, से सभेई सुधिरिया।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सामी! भक्ति की महिमा अपार है, यह सच हृदय में धर,
+सच्ची साधना की कमाई से छोटे माने जन पहुँचे शिखर;
+चमार, जुलाहा, पिंजारा, नाई—संतों ने प्रेम-लगन लगाई,
+जाति-पाँति सब पीछे छूटी, सभी तर गए भव-सागर पर।
+
+**Full English Meaning:**
+How vast devotion's power shines! Oh mark it deep inside:
+Through honest work and humble love, the lowly rose in pride.
+Cobbler, weaver, carder, barber—all whom the world passed by—
+Set steadfast love upon the One and climbed beyond the sky.
+
+**व्याख्या (Hindi Explanation):** ऐतिहासिक दृष्टि से यह अत्यंत प्रेरक श्लोक है: सामी रविदास (चमार), कबीर (जुलाहा), दादू दयाल (पिंजारा) और सैण (नाई) जैसे निर्गुण संतों का उदाहरण देकर घोषित करते हैं कि भक्ति जाति-पाँति से परे सबको तारती है।
+
+**Explanation (English):** A landmark egalitarian verse: citing Sant Ravidas (cobbler), Sant Kabir (weaver), Sant Dadu (cotton-carder), and Sant Sain (barber), Saami affirms that sincere devotion redeems regardless of caste or social rank.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > वॾी वॾाई, सामी ॼाणु भगति जी,
 **हिन्दी शब्दार्थ:** वॾी (बड़ी, महान (स्त्री.)) वॾाई (महिमा, बड़ाई, गौरव), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॼाणु (जान लो, समझो) भगति (निष्काम ईश्वर-प्रेम, साधना) जी (की (स्त्रीलिंग संबंध)),
@@ -112,6 +216,32 @@
 
 — [श्लोक 4]
 
+#### श्लोक 5 (san_0570 book p.2 (PDF p.511), bhakti #5)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> बिना भगति भगवंत, ॻालहियूं सभ कूड़ियूं अथेई,
+> वेद पुराण सिध देवता, पुछी ॾिसु गुर संत,
+> नारी बालक न छुटे, बिना क्रिया कंत,
+> सामी सदा अचिंत, परचे थियो प्रिनि सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भगवान की भक्ति बिना सब चर्चा कोरी और झूठी है,
+वेद-पुराण, सिद्ध, देव, गुरु-संतों की यही साखी सच्ची है;
+जैसे पति के साथ बिना गृहस्थी का कल्याण अधूरा—
+सामी! प्रियतम में लीन हृदय की दशा सदा निश्चिंत अच्छी है।
+
+**Full English Meaning:**
+Without devotion's living flame, all speech is hollow wind;
+Ask Vedas, sages, gods, and saints—one truth alone you'll find.
+As grace alone completes the home, so love completes the soul;
+Absorbed inside the Beloved's peace, the heart stays calm and whole.
+
+**व्याख्या (Hindi Explanation):** बिना हृदय की भक्ति के शास्त्र-चर्चा केवल खोखला वाग्विलास है। जैसे परिवार में प्रेम-सहयोग के बिना पूर्णता नहीं, वैसे ही प्रियतम की कृपा-भक्ति के बिना आत्मा को सच्ची निश्चिंतता नहीं मिलती।
+
+**Explanation (English):** Learning without heartfelt devotion rings empty. Just as household life stays incomplete without loving partnership, the soul reaches carefree peace only through intimate union with the Beloved.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > बिना भगति भगवंत, ॻालहियूं सभ कूड़ियूं अथेई,
 **हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) भगति (निष्काम ईश्वर-प्रेम, साधना) भगवंत (भगवान, ईश्वर), ॻालहियूं (बातें, चर्चाएँ (बहुवचन)) सभ (सब, समस्त) कूड़ियूं (झूठी, खोखली (स्त्री. बहु.)) अथेई (है ही, विद्यमान है),
 **English Gloss:** binā (without, other than) bhagati (devotion, bhakti) bhagavaṁta (the Lord), ɠālahiyūṁ (words, chatter) sabha (all, every) kūṛiyūṁ (false, hollow (fem. pl.)) atheī (indeed is, truly exists),
@@ -137,6 +267,32 @@
 **English Line Meaning:** Says Saami, one absorbed in the Beloved abides forever carefree.
 
 — [श्लोक 5]
+
+#### श्लोक 6 (san_0570 book p.3 (PDF p.512), bhakti #6)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति रे भगवानु, कंहिं पातो कीनकी,
+> तोड़े वेद पुराण पढ़े करे, किनि गीता जो गियानु,
+> समझी ॾिसु सामी चई, तूं कढी ग़ैर गुमानु,
+> विसासी विदमानु, परचे लग़ा वञे पिरीअ जी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भक्ति बिना किसी ने भी आज तक प्रभु को पाया नहीं,
+चाहे वेद-पुराण पढ़े या गीता पाठ कराया सही;
+सामी कहते हैं—पराएपन का गुमान दिल से निकाल दे,
+विश्वासी ही प्रत्यक्ष प्रियतम के प्रेम में रमता वही।
+
+**Full English Meaning:**
+No scholar wins the Lord by words where quiet love is gone,
+Though Vedas, myths, and Gita lines keep echoing on and on.
+Cast out the pride of otherness, says Saami—look within;
+The trusting heart walks hand in hand where only One has been.
+
+**व्याख्या (Hindi Explanation):** वेद, पुराण या गीता का केवल बाह्य पाठ तब तक अधूरा है जब तक 'ग़ैर गुमानु' (दूसरों से श्रेष्ठता और द्वैत का घमंड) दूर न हो। अहंकार मिटते ही प्रियतम प्रत्यक्ष अनुभव में आ जाते हैं।
+
+**Explanation (English):** Reciting the Vedas, Puranas, or Gita cannot substitute for love if the pride of 'otherness' remains. Drop that conceit, and the ever-present Beloved is known directly.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > भगति रे भगवानु, कंहिं पातो कीनकी,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) रे (बिना, रहित (सिंधी)) भगवानु (परमेश्वर, प्रभु), कंहिं (किसी ने (तिर्यक)) पातो (पाया, प्राप्त किया) कीनकी (कुछ भी नहीं, बिल्कुल नहीं),
@@ -164,6 +320,31 @@
 
 — [श्लोक 6]
 
+#### श्लोक 7 (san_0570 book p.3 (PDF p.512), bhakti #7)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति रे भगवंतु, कंहिं पातो कीनकी,
+> साती नारि सुलखणी, जंहिं रिझायो कंतु,
+> सामी संतु महंतु, परचे ऐं परचो रहे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भक्ति के बिना भगवान का साक्षात्कार संभव कहाँ?
+धन्य है वह सुलक्षणी नारी, रिझा लिया स्वामी जहाँ;
+सामी कहते हैं—वही सच्चा संत, वही महान महंत है,
+जो सदा प्रभु के प्रेम में एकरस व संतुष्ट रहा।
+
+**Full English Meaning:**
+Without devotion none can claim the presence of the Lord;
+Blessed is the faithful bride who wakes His glad accord.
+True saint and master, Saami says, needs neither throne nor art—
+Content forever with the One, at peace inside the heart.
+
+**व्याख्या (Hindi Explanation):** यहाँ समर्पित भक्त की उपमा सुलक्षणी वधू से दी गई है जो अपने आचरण और प्रेम से पति (ईश्वर) को रिझाती है—ऐसी प्रसन्न और एकरस आत्मा ही सच्चे संत और महंत की पदवी पाती है।
+
+**Explanation (English):** The devoted seeker is likened to a virtuous bride who delights her Lord through pure love. That serene harmony, not outward rank, marks a true saint or master.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > भगति रे भगवंतु, कंहिं पातो कीनकी,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) रे (बिना, रहित (सिंधी)) भगवंतु (परमात्मा, ईश्वर (पुल्लिंग)), कंहिं (किसी ने (तिर्यक)) पातो (पाया, प्राप्त किया) कीनकी (कुछ भी नहीं, बिल्कुल नहीं),
 **English Gloss:** bhagati (devotion, bhakti) re (without) bhagavaṁtu (the Supreme Lord), kaṁhiṁ (anyone, by any) pāto (obtained, reached) kīnakī (nothing at all),
@@ -183,6 +364,32 @@
 **English Line Meaning:** Says Saami, true saint and master is one ever reconciled in Him.
 
 — [श्लोक 7]
+
+#### श्लोक 8 (san_0570 book p.3 (PDF p.512), bhakti #8)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति बिना भगवानु, कंहिं पातो कीनकी,
+> साख ॾेई सोधी सची, साधूजनु सुॼाणु,
+> जाॻी ॾिनो जंहिं जोति में, सामी सभु जहानु,
+> सदा निर अभिमानु, विरले वेद विचार सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भक्ति बिना न प्रभु मिलें, यही संतों की परखी साखी है,
+ज्ञानी साधुजन देते यही सच्ची और निर्मल गवाही है;
+जिसने जागकर एक ज्योति में पूरा जहान देख लिया—
+वेद-विचार के सार से वह सदा निरभिमानी राही है।
+
+**Full English Meaning:**
+Without devotion none arrives—so tested sages swear,
+Giving clear witness from a life stripped clean of pride and care.
+Who wakes to see the cosmos glow inside a single Light,
+Walks humbly in the truth of Veda, serene in open sight.
+
+**व्याख्या (Hindi Explanation):** सच्चे साधुजन अपनी अनुभूति की साखी देते हैं कि जिसने एक ही दिव्य ज्योति में पूरे संसार को देख लिया, वेद-विचार उसे अहंकारी नहीं बल्कि और अधिक विनम्र तथा शांत बना देता है।
+
+**Explanation (English):** Experienced sages testify that seeing the whole cosmos shine inside one Light produces deep humility—not intellectual pride—grounded in lived Vedic contemplation.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > भगति बिना भगवानु, कंहिं पातो कीनकी,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) बिना (रहित, सिवाय) भगवानु (परमेश्वर, प्रभु), कंहिं (किसी ने (तिर्यक)) पातो (पाया, प्राप्त किया) कीनकी (कुछ भी नहीं, बिल्कुल नहीं),
@@ -210,6 +417,32 @@
 
 — [श्लोक 8]
 
+#### श्लोक 9 (san_0570 book p.3 (PDF p.512), bhakti #9)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति बिना भगवानु, कंहिं पातो कीनकी,
+> समझे को सामी चई, निहे निर अभिमानु,
+> जंहिंखे ॾिनो सतिगुरूअ, दिखिया दरसनु दानु,
+> करे अमरतु पानु, अस्थित थियो आकास जान।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भक्ति बिना भगवान नहीं मिलते—यह गूढ़ मर्म अनमोल है,
+कोई विनम्र और निरभिमानी ही इसे भीतर से खोल है;
+जिसे सतगुरु ने दीक्षा व दर्शन का पावन दान दिया—
+अमृत पीकर वह आकाश-सा अचल, निश्छल, अडोल है।
+
+**Full English Meaning:**
+Without devotion none finds God—a secret softly kept,
+Unfolded only in the soul where humble faith has stepped.
+Given the Guru's sacred glance, they sip the deathless wine,
+And rest unshaken like the sky, serene in calm divine.
+
+**व्याख्या (Hindi Explanation):** अभिमान-रहित हृदय ही सतगुरु से दीक्षा और दिव्य दर्शन का अधिकारी बनता है। वह ज्ञान-अमृत पीकर आकाश के समान विशाल, निर्मल और अडोल हो जाता है।
+
+**Explanation (English):** Only an egoless heart receives the Guru's living initiation and vision. Drinking that nectar of immortality, it grows as calm, vast, and unshaken as the sky.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > भगति बिना भगवानु, कंहिं पातो कीनकी,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) बिना (रहित, सिवाय) भगवानु (परमेश्वर, प्रभु), कंहिं (किसी ने (तिर्यक)) पातो (पाया, प्राप्त किया) कीनकी (कुछ भी नहीं, बिल्कुल नहीं),
 **English Gloss:** bhagati (devotion, bhakti) binā (without, other than) bhagavānu (God, the Lord), kaṁhiṁ (anyone, by any) pāto (obtained, reached) kīnakī (nothing at all),
@@ -235,6 +468,32 @@
 **English Line Meaning:** Drinks the nectar of immortality and grows vast and still like the sky.
 
 — [श्लोक 9]
+
+#### श्लोक 10 (san_0570 book p.4 (PDF p.513), bhakti #10)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भगति जो कड़को, पातो जनि परतीति सां,
+> वधी तन जो वणु थियो, जीअं बटु बीजु न को,
+> अलथी पहर अंदरि में, लायो लनि लको,
+> मोटे जम झटको, से सामी काइनि कीन की।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भक्ति का नन्हा-सा बीज भी जिसने विश्वास से पाया,
+बिन दिखे बीज के वट-वृक्ष-सा वह भीतर छितराया;
+अंतस्तल में प्रेम की ऐसी अखंड ज्योति जल उठी—
+सामी! यमराज का झटका फिर उसके पास न आया।
+
+**Full English Meaning:**
+Even a speck of bhakti sown inside a trusting breast
+Spreads like a mighty banyan tree, unseen in root yet blessed.
+A ceaseless lamp of longing lights the chambers deep within,
+Where Death's dark sudden blow can strike no more, nor enter in.
+
+**व्याख्या (Hindi Explanation):** सामी अद्भुत उपमा देते हैं—जैसे बिना किसी दिखते बीज से विशाल वट-वृक्ष उग आता है, वैसे ही भक्ति का नन्हा-सा कण भीतर बढ़ते-बढ़ते संपूर्ण चेतना को छा लेता है और साधक मृत्यु-भय से मुक्त हो जाता है।
+
+**Explanation (English):** Like a great banyan expanding seemingly without a visible seed, even a tiny spark of devotion fills the inner life with fearless awareness where the shock of Death loses its hold.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > भगति जो कड़को, पातो जनि परतीति सां,
 **हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) जो (का (पुल्लिंग संबंध) / वह जो) कड़को (कण, बीज-दाना (साक्षी टिप्पणी)), पातो (पाया, प्राप्त किया) जनि (जिन्होंने (सापेक्ष बहु.)) परतीति (प्रतीति, सच्चा विश्वास) सां (साथ, द्वारा (करण परसर्ग)),

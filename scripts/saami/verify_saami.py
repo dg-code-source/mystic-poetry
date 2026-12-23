@@ -88,10 +88,36 @@ def check_saami_invariants() -> None:
             poetic_count += 1
     assert poetic_count == total_slokas == 50
 
+    # Verify sloka_cards cover every verse line once with complete full meanings + bilingual explanations
+    card_count = 0
+    covered_lines = 0
+    seen_ex_hi, seen_ex_en = set(), set()
+    for uid, rec in obj_json.items():
+        cards = rec.get("sloka_cards")
+        assert isinstance(cards, list) and len(cards) == rec["sloka_count"], f"Missing/bad sloka_cards in {uid}"
+        seen_idx = []
+        for c in cards:
+            assert c["line_indices"], f"Empty line_indices in {uid}"
+            seen_idx.extend(c["line_indices"])
+            for k in ("full_hi", "full_en", "explanation_hi", "explanation_en"):
+                val = str(c.get(k, "")).strip()
+                assert val, f"Empty {k} in {uid} #{c['sloka_num']}"
+                assert not ARABIC_RE.search(val), f"Arabic in {uid} #{c['sloka_num']} {k}"
+            assert not DEVA_RE.search(c["full_en"]) and not DEVA_RE.search(c["explanation_en"])
+            assert c["explanation_hi"] not in seen_ex_hi and c["explanation_en"] not in seen_ex_en
+            seen_ex_hi.add(c["explanation_hi"])
+            seen_ex_en.add(c["explanation_en"])
+            card_count += 1
+        expected_idx = [i for i, l in enumerate(rec["lines"]) if not STRUCTURAL_RE.match(l.strip())]
+        assert seen_idx == expected_idx, f"sloka_cards line_indices mismatch in {uid}"
+        covered_lines += len(seen_idx)
+    assert card_count == 50 and covered_lines == verse_lines
+
     # Confirm search folding works on real implosives
     assert tr.fold_implosives_for_search("ॻालह ॼाणु ॾिसु ॿिओ") == "गालह जाणु डिसु बिओ"
     print(
         f"SAAMI INVARIANTS OK: {len(obj_json)} chapters, {total_slokas} slokas, "
+        f"{card_count} full sloka study cards w/ HI/EN explanations, "
         f"{poetic_count} distinct poetic HI/EN stanzas, "
         f"{verse_lines} verse lines, {implosive_count} NFC Sindhi implosives, 0 Arabic"
     )

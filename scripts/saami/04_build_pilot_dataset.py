@@ -69,6 +69,7 @@ def _pack_chapter(meta: dict, slokas: list[dict], section_id: str) -> dict:
 
 def main() -> int:
     poetic_mod = importlib.import_module("04b_pilot_poetic_translations").POETIC_TRANSLATIONS
+    expl_mod = importlib.import_module("04c_pilot_explanations").SLOKA_EXPLANATIONS
     p1 = importlib.import_module("04_pilot_chapters_part1")
     p2 = importlib.import_module("04_pilot_chapters_part2")
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
@@ -100,6 +101,8 @@ def main() -> int:
     total_slokas = 0
     seen_poetic_hi: set[str] = set()
     seen_poetic_en: set[str] = set()
+    seen_expl_hi: set[str] = set()
+    seen_expl_en: set[str] = set()
     for ch in chapters:
         for sl in ch["slokas"]:
             uid = sl["uid"]
@@ -118,6 +121,20 @@ def main() -> int:
             seen_poetic_en.add(pen)
             sl["poetic_hi"] = phi
             sl["poetic_en"] = pen
+
+            ex = expl_mod.get(uid)
+            assert ex, f"Missing explanation for {uid}"
+            ehi = ex["hi"].strip()
+            een = ex["en"].strip()
+            assert ehi and een, f"Empty explanation for {uid}"
+            assert not ARABIC_RE.search(ehi) and not ARABIC_RE.search(een), f"Arabic in explanation {uid}"
+            assert not DEVA_RE.search(een), f"Devanagari in explanation_en {uid}"
+            assert ehi not in seen_expl_hi, f"Duplicate explanation_hi at {uid}"
+            assert een not in seen_expl_en, f"Duplicate explanation_en at {uid}"
+            seen_expl_hi.add(ehi)
+            seen_expl_en.add(een)
+            sl["explanation_hi"] = ehi
+            sl["explanation_en"] = een
             total_slokas += 1
     assert total_slokas == 50, f"Expected 50 pilot slokas, got {total_slokas}"
 

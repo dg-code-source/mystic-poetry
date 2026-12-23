@@ -8,6 +8,31 @@
 
 ### मूल रचना एवं त्रिभाषी शब्दार्थ (Original Text & Word-by-Word Gloss)
 
+#### श्लोक 7 (san_0570 book p.141 (PDF p.650), mahabbat #7)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> महब्बति मजलिस, परचे कई पाण में,
+> बोलिनि वाक विसाह जा, सामी साणु रहस,
+> माणे दर दरस, अस्थित थिया आकास जान।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेम की पावन मजलिस में वे अपने आप से मिल गए,
+विश्वास और आनंद के मधुर बोल हृदय से खिल गए;
+प्रभु-द्वार के दर्शन रस में डूबते हुए, सामी,
+गगन-मण्डल की भाँति अचल, शांत, निश्चल रह गए।
+
+**Full English Meaning:**
+Within the fellowship of Love, they met their own true core,
+And spoke warm words of quiet trust and joy for evermore.
+Tasting the vision at the gate, says Saami, calm and free,
+They grew as steady as the sky, unmoved eternally.
+
+**व्याख्या (Hindi Explanation):** सच्ची 'महब्बत की मजलिस' (प्रेमियों का सत्संग) बाह्य भीड़ नहीं, बल्कि अपने निज स्वरूप से मिलन की सभा है। वहाँ विश्वास और आनंद के वचन गूँजते हैं और मन आकाश-सा स्थिर हो जाता है।
+
+**Explanation (English):** The true 'assembly of Love' is inward reconciliation with the Self. Filled with words of trust and joy, those who gather at the threshold grow as poised as the open sky.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > महब्बति मजलिस, परचे कई पाण में,
 **हिन्दी शब्दार्थ:** महब्बति (प्रेम, अनुराग (तिर्यक)) मजलिस (सभा, सत्संग मंडली), परचे (जुड़कर, परिचित होकर) कई (की, साध ली (स्त्रीलिंग)) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** mahabbati (Love (oblique)) majalisa (assembly, gathering), parace (reconciled, united) kaī (performed, realized) pāṇa (self, the true Self) meṁ (in, within),
@@ -27,6 +52,32 @@
 **English Line Meaning:** Relishing the vision at the threshold, they grew steady as the sky.
 
 — [श्लोक 7]
+
+#### श्लोक 8 (san_0570 book p.141 (PDF p.650), mahabbat #8)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> महब्बती मस्तानु, लथड़ा सहज सरूप में,
+> बिना सिक सॼण जी, ॿी सुधि रखिनि कान,
+> अरपिया अजीब खे, तनु मनु धनु पति परान,
+> सदा रहनि ग़लतान, सामी सुमरिनि सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेम-मतवाले साधक सहज निज स्वरूप में समा गए,
+प्रियतम की तड़प के सिवा सारे संसार भुला गए;
+उस अद्भुत स्वामी पर तन, मन, धन, मान, प्राण वारे—
+सामी! वे आठों पहर प्रेम-स्मरण में ग़लतान रह गए।
+
+**Full English Meaning:**
+Drunk with pure Love, they settle down inside their natural state,
+Holding no memory on earth save longing for the Great.
+Body and mind, wealth, name, and breath—all laid before the One;
+Forever lost in remembrance, where night and day are one.
+
+**व्याख्या (Hindi Explanation):** सूफी मस्ती और सहज-वेदांत यहाँ एक रूप हैं—सच्चा प्रेमी तन, मन, धन, मान और प्राण सब कुछ उस अद्भुत स्वामी पर न्योछावर कर सदा उसके स्मरण में डूबा ('ग़लतान') रहता है।
+
+**Explanation (English):** Sufi intoxication meets natural Vedanta: offering body, mind, wealth, honor, and breath to the Wonder, lovers remain wholly immersed in joyful remembrance.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > महब्बती मस्तानु, लथड़ा सहज सरूप में,
 **हिन्दी शब्दार्थ:** महब्बती (प्रेमी, अनुरागी साधक) मस्तानु (प्रेम-मत्त साधक), लथड़ा (उतरे, समा गए) सहज (स्वाभाविक, सहज अवस्था) सरूप (निज स्वरूप, असली तत्त्व) में (भीतर, स्थान-वाचक परसर्ग),
@@ -54,6 +105,32 @@
 
 — [श्लोक 8]
 
+#### श्लोक 9 (san_0570 book p.141 (PDF p.650), mahabbat #9)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> महब्बती मस्ताना, परचा रहनि पाण में,
+> बिना सिक सॼण जी, ॿी सुधि रखिनि कान,
+> अथेई पहर अर्श में, जंहिं रे ज़बान,
+> जगु ॼाणी नादान, सामी साखी सभु जा।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेम में मस्त वे साधक अपने ही भीतर रमे रहते,
+सजन की लगन छोड़ किसी अन्य की सुध न धरते;
+उस मौन परम आकाश में आठों पहर निवास उनका—
+सकल जगत को अबोध देख सामी साक्षी बने रहते।
+
+**Full English Meaning:**
+Steeped in affection, lovers dwell serene inside the Self;
+Beyond the Beloved's gentle pull, all else lies on the shelf.
+They keep their watch inside the sky where tongue and word fall mute,
+Witnessing the hurried world, rooted in stillness absolute.
+
+**व्याख्या (Hindi Explanation):** 'अर्श' (परम आकाश) उस मौन अनुभूति का स्थान है जहाँ वाणी समाप्त हो जाती है। वहाँ निवास करते हुए प्रेमी संसार की बालवत् भाग-दौड़ को साक्षी भाव से देखते हैं।
+
+**Explanation (English):** The wordless 'highest heaven' stands for silent realization beyond speech. Anchored there at every watch, lovers observe the busy world compassionately like a silent witness.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > महब्बती मस्ताना, परचा रहनि पाण में,
 **हिन्दी शब्दार्थ:** महब्बती (प्रेमी, अनुरागी साधक) मस्ताना (प्रेम में मस्त (बहुवचन)), परचा (परिचित, प्रसन्न, मिले हुए) रहनि (रहते हैं (बहुवचन)) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** mahabbatī (lover of the Divine) mastānā (intoxicated lovers), paracā (reconciled, content) rahani (they abide, remain) pāṇa (self, the true Self) meṁ (in, within),
@@ -79,6 +156,32 @@
 **English Line Meaning:** Seeing the restless world as naive, Saami stands witness to all.
 
 — [श्लोक 9]
+
+#### श्लोक 10 (san_0570 book p.142 (PDF p.651), mahabbat #10)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> महब्बतिनि मारड़ी, लधी लख अगम जी,
+> तिंहिं लाई लालु लिया, तमा रे तारी,
+> ॻालह न करिनि गुझ जी, सामी उघारी,
+> ॾिसनि ॾिहाड़ी, पंहिंजी अखिनि पाण खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेमियों ने अगम्य तत्त्व का अमूल्य खज़ाना खोज लिया,
+लोभ-लालच छोड़कर अनोखा लाल-रत्न पा लिया;
+उस गहरे गुप्त रहस्य को वे जग में उघड़ते नहीं, सामी—
+नित्य अपनी ही आँखों से निज स्वरूप निहार लिया।
+
+**Full English Meaning:**
+True lovers found the hidden wealth no mortal hand can weigh,
+Claiming the ruby free of greed, beyond the market's sway.
+They never hawk that secret pearl out loud along the street;
+Day after day their quiet eyes behold the Self complete.
+
+**व्याख्या (Hindi Explanation):** सच्चा प्रेमी बिना किसी लालच ('तमा') के अगम्य आत्म-रत्न पा लेता है, पर वह उसका प्रचार या दिखावा नहीं करता—वह मौन रहकर प्रतिदिन अपनी ही अंतर्दृष्टि से निज स्वरूप निहारता है।
+
+**Explanation (English):** Free from greed, true lovers uncover the priceless ruby of the Self, yet never boast of it in public—quietly beholding it with their own inner eyes every day.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > महब्बतिनि मारड़ी, लधी लख अगम जी,
 **हिन्दी शब्दार्थ:** महब्बतिनि (प्रेमी जनों ने) मारड़ी (पूंजी, संपदा, प्रेम-निधि), लधी (पा ली, प्राप्त की (स्त्री.)) लख (दृष्टि, पहचान / लाखों) अगम (अगम्य, जहाँ मन-वाणी न पहुँचे) जी (की (स्त्रीलिंग संबंध)),
@@ -106,6 +209,32 @@
 
 — [श्लोक 10]
 
+#### श्लोक 11 (san_0570 book p.142 (PDF p.651), mahabbat #11)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> बिना पाकीअ पाक, कंहिं पातो कीनकी,
+> समझे को सामी चई, महब्बती मुश्ताक़ु,
+> चढ़े जंहिं अर्श ते, ॿुधो वहदत वाकु,
+> छॾे संसो साकु, जुदा थियो जहान खों।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+हृदय की पवित्रता बिना परम पवित्र को कौन पा सका?
+कोई प्रेमी-अनुरागी ही इस गूढ़ मर्म को गा सका;
+ऊँचे अर्श पर चढ़ जिसने वहदत का एक शब्द सुना—
+सारे संशय व नाते छोड़ जगत के पार जा सका।
+
+**Full English Meaning:**
+Without a heart washed pure and clean, none greets the Stainless One;
+An ardent lover knows the path beneath the rising sun.
+Ascending high to hear the sole command of Oneness ring,
+They shed all doubt and worldly ties to soar on steady wing.
+
+**व्याख्या (Hindi Explanation):** अंतःकरण की शुद्धता ('पाकी') के बिना परम पवित्र से मिलन संभव नहीं। जो प्रेमी उच्चतम चेतना में पहुँचकर 'वहदत' (अद्वैत एकता) की वाणी सुन लेता है, उसके सारे संशय और बंधन कट जाते हैं।
+
+**Explanation (English):** Purity of heart is the doorway to the Pure One. Rising to hear the solitary call of Oneness ('wahdat'), the ardent seeker drops every doubt and worldly entanglement.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > बिना पाकीअ पाक, कंहिं पातो कीनकी,
 **हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) पाकीअ (पवित्रता के (तिर्यक)) पाक (पवित्र, निर्मल), कंहिं (किसी ने (तिर्यक)) पातो (पाया, प्राप्त किया) कीनकी (कुछ भी नहीं, बिल्कुल नहीं),
 **English Gloss:** binā (without, other than) pākīa (purity (oblique)) pāka (pure, spotless), kaṁhiṁ (anyone, by any) pāto (obtained, reached) kīnakī (nothing at all),
@@ -131,6 +260,32 @@
 **English Line Meaning:** Casting off doubt and ties, standing apart from the fleeting world.
 
 — [श्लोक 11]
+
+#### श्लोक 12 (san_0570 book p.142 (PDF p.651), mahabbat #12)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> बानियूं जंहिं ॿुधा, विही वाक वेदांत जा,
+> परचे कई तंहिं पांहिंजी, महब्बती मुद्दा,
+> पीती पियारी पुरी करे, सभ खे सम सदा,
+> जानीअ खों जुदा, कंहिंखे ॼाणी कीनकी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जिसने बैठकर ध्यान से वेदांत की वाणियाँ सुनीं,
+उसने अपने ही भीतर प्रेम की परम सिद्धि गुनी;
+प्रेम का प्याला पीकर वह सबके प्रति समदर्शी बना—
+प्रियतम से अलग फिर उसे कोई वस्तु न दिखी सुनी।
+
+**Full English Meaning:**
+Who sits in quietness to hear Vedanta's sacred word,
+Discovers Love's own highest aim inside the breast is stirred.
+Drinking the cup, they look on all with equal, gentle eye—
+Seeing no soul apart from Him beneath the turning sky.
+
+**व्याख्या (Hindi Explanation):** वेदांत-श्रवण का फल कोरा तर्क नहीं बल्कि प्रेम की सिद्धि और समदर्शिता है। प्रेम-रस पीने वाला व्यक्ति संसार में किसी को भी प्रियतम से भिन्न नहीं मानता।
+
+**Explanation (English):** True listening to Vedanta culminates not in dry debate but in fulfilled Love and equal vision—recognizing no creature anywhere as separate from the Beloved.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > बानियूं जंहिं ॿुधा, विही वाक वेदांत जा,
 **हिन्दी शब्दार्थ:** बानियूं (वाणियाँ, उपदेश-वचन) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) ॿुधा (सुने हुए (सिंधी: ॿुधणु)), विही (बैठकर) वाक (वचन, उपदेश (बहुवचन)) वेदांत (उपनिषद्-अद्वैत दर्शन) जा (के (बहुवचन संबंध)),
@@ -158,6 +313,32 @@
 
 — [श्लोक 12]
 
+#### श्लोक 13 (san_0570 book p.143 (PDF p.652), mahabbat #13)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> वेदांती सभि वाक, बोलिनि बेहद बोध जा,
+> समझे थिया सामी चई, महब्बती मुश्ताक़,
+> चढ़िया चिंत चित ते, ख़ियालु करे सभ ख़ाक,
+> परचा रहनि पाक, पाण वराई पाण सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सच्चे वेदांती असीम बोध के वचन उच्चारते हैं,
+सामी! गहराई से समझकर वे प्रेमी बन संवारते हैं;
+सारी व्यर्थ कल्पनाओं को राख बना चेतन में चढ़े—
+अपने ही साथ मन मिलाकर निर्मल जीवन गुजारते हैं।
+
+**Full English Meaning:**
+Knowers of Vedanta speak of wisdom without bound,
+And through deep insight, Saami says, are ardent lovers found.
+Burning each fleeting thought to ash, they rise to cloudless grace,
+Turning the Self back to the Self in pure and calm embrace.
+
+**व्याख्या (Hindi Explanation):** वेदांत और प्रेम-भक्ति परस्पर विरोधी नहीं हैं: जब साधक व्यर्थ कल्पनाओं को राख कर देता है, तब वही ज्ञानी सच्चा प्रेमी बनकर अपने ही निज स्वरूप में रमा रहता है।
+
+**Explanation (English):** Vedanta and ardent love are not rivals: once fleeting thoughts are burned to ash, the knower becomes the purest lover, resting reconciled within the Self.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > वेदांती सभि वाक, बोलिनि बेहद बोध जा,
 **हिन्दी शब्दार्थ:** वेदांती (अद्वैत-वेदांत का ज्ञाता) सभि (सभी (बहुवचन)) वाक (वचन, उपदेश (बहुवचन)), बोलिनि (बोलते हैं (बहुवचन)) बेहद (असीम, सीमा-रहित) बोध (आत्मबोध, गहरा ज्ञान) जा (के (बहुवचन संबंध)),
 **English Gloss:** vedāṁtī (knower of Vedanta) sabhi (all (pl.)) vāka (words, utterances), bolini (speak, utter) behada (boundless, limitless) bodha (awakening, insight) jā (of (masc. pl.)),
@@ -183,6 +364,32 @@
 **English Line Meaning:** Abiding spotless and reconciled, turning the Self back to the Self.
 
 — [श्लोक 13]
+
+#### श्लोक 14 (san_0570 book p.143 (PDF p.652), mahabbat #14)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> जाॻी जंहिं ॿुधा, विध सां वाक गुरूअ जा,
+> समझे तंहिं सामी चई, की महब्बतीअ मुद्दा,
+> कढी लथी कीनकी, जानीअ खों जुदा,
+> बिया रसनि मंझि रुधा, दूरि रहिया दीदार खों।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जिसने जागकर और विधि से गुरु के वचन सुने,
+सामी! उसने प्रेम के सच्चे रहस्य मन में बुने;
+प्रियतम से फिर वह पल भर को भी जुदा न हुआ—
+बाक़ी विषय-रसों में फँसकर दीदार से दूर रहे गुने।
+
+**Full English Meaning:**
+Who wakes and listens carefully to what the Guru speaks,
+Grasps the true intent of Love and finds the One he seeks.
+Never again he stands apart from that beloved grace,
+While others lost in fleeting sweets stay far from the embrace.
+
+**व्याख्या (Hindi Explanation):** जो जागकर और पूर्ण ध्यान ('विध') से गुरु-वचन सुनता है, वह कभी प्रियतम से विमुख नहीं होता; जबकि विषय-वासनाओं में उलझे लोग दीदार (साक्षात्कार) से वंचित रह जाते हैं।
+
+**Explanation (English):** Attentive listening to the awakened Guru anchors the heart permanently in Love, whereas chasing scattered sensory pleasures keeps one distant from direct vision.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > जाॻी जंहिं ॿुधा, विध सां वाक गुरूअ जा,
 **हिन्दी शब्दार्थ:** जाॻी (जागकर, चेत कर) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) ॿुधा (सुने हुए (सिंधी: ॿुधणु)), विध (विधि, ध्यान-पूर्वक ढंग) सां (साथ, द्वारा (करण परसर्ग)) वाक (वचन, उपदेश (बहुवचन)) गुरूअ (गुरु के / गुरु ने (तिर्यक)) जा (के (बहुवचन संबंध)),
@@ -210,6 +417,32 @@
 
 — [श्लोक 14]
 
+#### श्लोक 15 (san_0570 book p.143 (PDF p.652), mahabbat #15)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> जाॻी ॾिनो जनि, दरसनु दिब अजीब जो,
+> से महब्बती मुश्ताक़ जन, पलक न पासो कनि,
+> ॼाणु विञाई पांहिंजी, तनु तनु सिक सिकनि,
+> रता रंगि रहनि, सामी सुप्रिनि जी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जिन्होंने जागकर उस अद्भुत दिव्य झलक को देख लिया,
+पलक झपकने भर को भी वे मुख न फेर सके, प्रिय;
+सारी चतुराई छोड़ रोम-रोम से तड़पते रहते—
+सामी! सदा प्रियतम के गाढ़े रंग में रँग लिया।
+
+**Full English Meaning:**
+Those who awaken to behold the wondrous sacred light,
+Cannot divert a single blink from that entrancing sight.
+Shedding all cleverness of self, they ache in every vein,
+Steeped deeply in the Beloved's hue, where only Love will reign.
+
+**व्याख्या (Hindi Explanation):** अद्वैत दिव्य झलक मिलने पर अहं की चतुराई ('ॼाणु') स्वयं गिर जाती है। प्रेमी पल भर को भी मुख नहीं फेरते और रोम-रोम से प्रियतम के रंग में रँगे रहते हैं।
+
+**Explanation (English):** Once the radiant vision is glimpsed, calculating cleverness drops away. Lovers cannot avert their gaze for even a blink, remaining deeply dyed in the hue of the Beloved.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > जाॻी ॾिनो जनि, दरसनु दिब अजीब जो,
 **हिन्दी शब्दार्थ:** जाॻी (जागकर, चेत कर) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) जनि (जिन्होंने (सापेक्ष बहु.)), दरसनु (प्रत्यक्ष दर्शन) दिब (दिव्य, अलौकिक) अजीब (अद्भुत, विचित्र स्वामी) जो (का (पुल्लिंग संबंध) / वह जो),
 **English Gloss:** jāɠī (having awakened) ɗino (recognized, gave) jani (those who (ergative)), darasanu (vision, direct beholding) diba (divine, radiant) ajība (the Wonder, Beloved One) jo (of (masc.) / who),
@@ -235,6 +468,32 @@
 **English Line Meaning:** They stay steeped, says Saami, in the color of the Beloved.
 
 — [श्लोक 15]
+
+#### श्लोक 16 (san_0570 book p.144 (PDF p.653), mahabbat #16)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> महब्बति मठाई, मिली मुलह अपार सां,
+> वञी पुछो तनि खों, ॾिनी जनि खाई,
+> चढ़िया अनित अच ते, विञाई वाई,
+> सामी सदाई, सन्मुख ॾिसनि सुप्रिनि।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेम की यह मिठास अनमोल मोल चुकाए मिलती है,
+जाकर उनसे पूछो जिन्हें यह भीतर से चख मिलती है;
+कोरी वाणी त्यागकर वे अनंत शिखर पर चढ़ गए—
+सामी! अब नित्य प्रियतम की सन्मुख छवि खिलती है।
+
+**Full English Meaning:**
+The sweetness of true Love is bought with price beyond all gold;
+Ask those who tasted it within—no rumor leaves it told.
+Leaving all chatter far behind, they climb the endless height,
+And gaze forever face to face upon the Beloved's light.
+
+**व्याख्या (Hindi Explanation):** दिव्य प्रेम का अनुभव चर्चा या किताबों से नहीं, बल्कि पूर्ण समर्पण का अनमोल मूल्य चुकाने से मिलता है। जब व्यर्थ की वाणी मौन हो जाती है, तब प्रियतम नित्य सन्मुख दिखाई देते हैं।
+
+**Explanation (English):** Love's sweetness is known only by direct tasting at a priceless cost of surrender. When restless chatter yields to silence, the Beloved stands ever face to face.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > महब्बति मठाई, मिली मुलह अपार सां,
 **हिन्दी शब्दार्थ:** महब्बति (प्रेम, अनुराग (तिर्यक)) मठाई (मिठास, मधुरता), मिली (मिलकर, प्राप्त होकर) मुलह (मूल्य, क़ीमत) अपार (असीम, जिसका पार न हो) सां (साथ, द्वारा (करण परसर्ग)),

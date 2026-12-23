@@ -44,6 +44,7 @@ def main() -> int:
 
         hi_poetic_blocks: list[str] = []
         en_poetic_blocks: list[str] = []
+        sloka_cards: list[dict] = []
 
         for s_idx, sl in enumerate(ch["slokas"]):
             hi_poetic_blocks.append(f"श्लोक {sl['sloka_num']}:\n{sl['poetic_hi'].strip()}")
@@ -56,6 +57,7 @@ def main() -> int:
                 en_line_tr.append("")
                 total_structural += 1
 
+            line_indices: list[int] = []
             for l_idx, dl in enumerate(sl["lines_dev"]):
                 dl_nfc = unicodedata.normalize("NFC", dl.strip())
                 hg, eg = ge.build_gloss_line_pair(
@@ -69,6 +71,7 @@ def main() -> int:
                 en_t = sl["en"][l_idx].strip()
                 assert not ARABIC_RE.search(hi_t) and not ARABIC_RE.search(en_t)
                 assert not DEVA_RE.search(en_t), f"Deva in English translation: {en_t}"
+                line_indices.append(len(lines))
                 lines.append(dl_nfc)
                 hi_gloss.append(hg)
                 en_gloss.append(eg)
@@ -76,6 +79,15 @@ def main() -> int:
                 en_line_tr.append(en_t)
                 total_verse_lines += 1
 
+            sloka_cards.append({
+                "sloka_num": sl["sloka_num"],
+                "line_indices": line_indices,
+                "source_ref": sl["source_ref"],
+                "full_hi": sl["poetic_hi"].strip(),
+                "full_en": sl["poetic_en"].strip(),
+                "explanation_hi": sl["explanation_hi"].strip(),
+                "explanation_en": sl["explanation_en"].strip(),
+            })
             total_slokas += 1
 
         # Trailing delimiter matching Kabir Sakhi Ang convention
@@ -112,6 +124,7 @@ def main() -> int:
             "english_translation": en_full,
             "translation_hindi": hi_full,
             "translation_english": en_full,
+            "sloka_cards": sloka_cards,
             "commentary": ch["commentary"],
             "tags": ch["tags"],
         }

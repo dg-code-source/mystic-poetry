@@ -920,46 +920,139 @@
     }
 
     // 2. Original verses with word-by-word Hindi & English gloss and line translations
-    el.poemVersesContainer.innerHTML = lines.map((line, idx) => {
-      const hi = hiGlosses[idx] || '';
-      const en = enGlosses[idx] || '';
-      const hiLineTrans = (lineTranslations[idx] && lineTranslations[idx].hi) || '';
-      const enLineTrans = (lineTranslations[idx] && lineTranslations[idx].en) || '';
+    // When a record provides sloka_cards (e.g., Sant Saami thematic chapters), render each
+    // complete sloka with full Hindi & English meanings, bilingual explanation, and word glosses.
+    if (Array.isArray(data.sloka_cards) && data.sloka_cards.length > 0) {
+      el.poemVersesContainer.innerHTML = data.sloka_cards.map(card => {
+        const idxs = Array.isArray(card.line_indices) ? card.line_indices : [];
+        const fullSlokaHtml = idxs.map(idx => {
+          const rendered = renderClickableLine(lines[idx] || '', idx);
+          return rendered.trim() ? `<div class="sloka-full-line">${rendered}</div>` : '';
+        }).join('');
+        const fullHi = String(card.full_hi || '').replace(/\n/g, '<br>');
+        const fullEn = String(card.full_en || '').replace(/\n/g, '<br>');
+        const expHi = String(card.explanation_hi || '').trim();
+        const expEn = String(card.explanation_en || '').trim();
+        const wordCardsHtml = idxs.map(idx => {
+          const hi = hiGlosses[idx] || '';
+          const en = enGlosses[idx] || '';
+          const hiLineTrans = (lineTranslations[idx] && lineTranslations[idx].hi) || '';
+          const enLineTrans = (lineTranslations[idx] && lineTranslations[idx].en) || '';
+          return `
+            <div class="verse-group-card sloka-line-gloss-card">
+              <div class="verse-devanagari">${renderClickableLine(lines[idx] || '', idx)}</div>
+              ${hi ? `
+                <div class="gloss-block hindi-gloss">
+                  <span class="gloss-lang-badge">🇮🇳 हिन्दी पदच्छेद</span>
+                  <div class="gloss-text">${escapeHTML(hi)}</div>
+                </div>
+              ` : ''}
+              ${en ? `
+                <div class="gloss-block english-gloss">
+                  <span class="gloss-lang-badge">🇬🇧 English Gloss</span>
+                  <div class="gloss-text">${escapeHTML(en)}</div>
+                </div>
+              ` : ''}
+              ${(hiLineTrans || enLineTrans) ? `
+                <div class="line-translation-block">
+                  ${hiLineTrans ? `
+                    <div class="line-translation-row hindi-line-translation">
+                      <span class="line-translation-label">🇮🇳 हिन्दी पंक्ति अनुवाद</span>
+                      <div class="line-translation-text" lang="hi">${escapeHTML(hiLineTrans)}</div>
+                    </div>
+                  ` : ''}
+                  ${enLineTrans ? `
+                    <div class="line-translation-row english-line-translation">
+                      <span class="line-translation-label">🇬🇧 English Line Translation</span>
+                      <div class="line-translation-text" lang="en">${escapeHTML(enLineTrans)}</div>
+                    </div>
+                  ` : ''}
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
 
-      return `
-        <div class="verse-group-card">
-          <div class="verse-devanagari">${renderClickableLine(line || '', idx)}</div>
-          ${hi ? `
-            <div class="gloss-block hindi-gloss">
-              <span class="gloss-lang-badge">🇮🇳 हिन्दी पदच्छेद</span>
-              <div class="gloss-text">${escapeHTML(hi)}</div>
+        return `
+          <article class="sloka-study-card" id="sloka-${card.sloka_num}">
+            <div class="sloka-study-header">
+              <span class="sloka-num-badge">श्लोक ${card.sloka_num}</span>
+              ${card.source_ref ? `<span class="sloka-source-ref">${escapeHTML(card.source_ref)}</span>` : ''}
             </div>
-          ` : ''}
-          ${en ? `
-            <div class="gloss-block english-gloss">
-              <span class="gloss-lang-badge">🇬🇧 English Gloss</span>
-              <div class="gloss-text">${escapeHTML(en)}</div>
+
+            <div class="sloka-full-block">
+              <div class="sloka-block-label">📜 सम्पूर्ण श्लोक (Full Sloka)</div>
+              <div class="sloka-full-text">${fullSlokaHtml}</div>
             </div>
-          ` : ''}
-          ${(hiLineTrans || enLineTrans) ? `
-            <div class="line-translation-block">
-              ${hiLineTrans ? `
-                <div class="line-translation-row hindi-line-translation">
-                  <span class="line-translation-label">🇮🇳 हिन्दी पंक्ति अनुवाद</span>
-                  <div class="line-translation-text" lang="hi">${escapeHTML(hiLineTrans)}</div>
-                </div>
-              ` : ''}
-              ${enLineTrans ? `
-                <div class="line-translation-row english-line-translation">
-                  <span class="line-translation-label">🇬🇧 English Line Translation</span>
-                  <div class="line-translation-text" lang="en">${escapeHTML(enLineTrans)}</div>
-                </div>
-              ` : ''}
+
+            <div class="sloka-full-meaning-grid">
+              <div class="sloka-meaning-card sloka-meaning-hi">
+                <div class="sloka-block-label">🇮🇳 सम्पूर्ण हिन्दी भावार्थ (Full Hindi Meaning)</div>
+                <div class="sloka-meaning-body" lang="hi">${fullHi}</div>
+              </div>
+              <div class="sloka-meaning-card sloka-meaning-en">
+                <div class="sloka-block-label">🇬🇧 Full English Meaning</div>
+                <div class="sloka-meaning-body" lang="en">${fullEn}</div>
+              </div>
             </div>
-          ` : ''}
-        </div>
-      `;
-    }).join('');
+
+            ${(expHi || expEn) ? `
+              <div class="sloka-explanation-box">
+                <div class="sloka-block-label">💡 व्याख्या एवं तात्पर्य (Explanation)</div>
+                ${expHi ? `<p class="sloka-exp-hi" lang="hi">${escapeHTML(expHi)}</p>` : ''}
+                ${expEn ? `<p class="sloka-exp-en" lang="en">${escapeHTML(expEn)}</p>` : ''}
+              </div>
+            ` : ''}
+
+            <details class="sloka-word-details" open>
+              <summary>🔍 पंक्ति-वार शब्दार्थ एवं पदच्छेद (Word-by-Word Gloss)</summary>
+              <div class="sloka-word-list">${wordCardsHtml}</div>
+            </details>
+          </article>
+        `;
+      }).join('');
+    } else {
+      el.poemVersesContainer.innerHTML = lines.map((line, idx) => {
+        const hi = hiGlosses[idx] || '';
+        const en = enGlosses[idx] || '';
+        const hiLineTrans = (lineTranslations[idx] && lineTranslations[idx].hi) || '';
+        const enLineTrans = (lineTranslations[idx] && lineTranslations[idx].en) || '';
+
+        return `
+          <div class="verse-group-card">
+            <div class="verse-devanagari">${renderClickableLine(line || '', idx)}</div>
+            ${hi ? `
+              <div class="gloss-block hindi-gloss">
+                <span class="gloss-lang-badge">🇮🇳 हिन्दी पदच्छेद</span>
+                <div class="gloss-text">${escapeHTML(hi)}</div>
+              </div>
+            ` : ''}
+            ${en ? `
+              <div class="gloss-block english-gloss">
+                <span class="gloss-lang-badge">🇬🇧 English Gloss</span>
+                <div class="gloss-text">${escapeHTML(en)}</div>
+              </div>
+            ` : ''}
+            ${(hiLineTrans || enLineTrans) ? `
+              <div class="line-translation-block">
+                ${hiLineTrans ? `
+                  <div class="line-translation-row hindi-line-translation">
+                    <span class="line-translation-label">🇮🇳 हिन्दी पंक्ति अनुवाद</span>
+                    <div class="line-translation-text" lang="hi">${escapeHTML(hiLineTrans)}</div>
+                  </div>
+                ` : ''}
+                ${enLineTrans ? `
+                  <div class="line-translation-row english-line-translation">
+                    <span class="line-translation-label">🇬🇧 English Line Translation</span>
+                    <div class="line-translation-text" lang="en">${escapeHTML(enLineTrans)}</div>
+                  </div>
+                ` : ''}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
 
     el.poemTransHindi.innerHTML = (hiTrans || 'काव्यानुवाद उपलब्ध नहीं है।').replace(/\n/g, '<br>');
     el.poemTransEnglish.innerHTML = (enTrans || 'English verse translation unavailable.').replace(/\n/g, '<br>');

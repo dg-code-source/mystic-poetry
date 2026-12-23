@@ -3146,6 +3146,128 @@ body[data-poet="saami"] #poet-switcher-btn {
   border-color: var(--saami-pill-border);
 }
 
+/* Unified Sloka Study Card (Full Sloka + Full HI/EN Meaning + Explanation + Word Glosses) */
+.sloka-study-card {
+  background: var(--bg-card);
+  border: 1px solid var(--saami-pill-border);
+  border-left: 4px solid var(--saami-primary);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.4rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+.sloka-study-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+.sloka-num-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  background: var(--saami-pill-bg);
+  border: 1px solid var(--saami-pill-border);
+  color: var(--saami-text);
+  font-family: var(--font-serif-dev);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.sloka-source-ref {
+  font-size: 0.74rem;
+  color: var(--text-faint);
+}
+.sloka-block-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--saami-text);
+  margin-bottom: 0.45rem;
+}
+.sloka-full-block {
+  background: rgba(139, 92, 246, 0.07);
+  border: 1px solid var(--saami-pill-border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+}
+.sloka-full-text {
+  font-family: var(--font-serif-dev);
+  font-size: calc(1.22rem * var(--reader-font-scale, 1));
+  line-height: 1.9;
+  color: var(--text-main);
+}
+.sloka-full-meaning-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+.sloka-meaning-card {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.2));
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1rem;
+}
+[data-theme="light"] .sloka-meaning-card {
+  background: rgba(15, 23, 42, 0.025);
+  border-color: rgba(100, 116, 139, 0.25);
+}
+.sloka-meaning-hi .sloka-meaning-body {
+  font-family: var(--font-serif-dev);
+  font-size: calc(1rem * var(--reader-font-scale, 1));
+  line-height: 1.8;
+  color: var(--text-main);
+}
+.sloka-meaning-en .sloka-meaning-body {
+  font-size: calc(0.95rem * var(--reader-font-scale, 1));
+  line-height: 1.7;
+  color: var(--text-muted);
+  font-style: italic;
+}
+.sloka-explanation-box {
+  background: rgba(20, 184, 166, 0.07);
+  border: 1px solid rgba(20, 184, 166, 0.28);
+  border-left: 3px solid var(--accent-teal);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.05rem;
+  margin-bottom: 1rem;
+}
+.sloka-explanation-box .sloka-block-label {
+  color: var(--accent-teal);
+}
+.sloka-exp-hi {
+  font-family: var(--font-serif-dev);
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: var(--text-main);
+  margin-bottom: 0.45rem;
+}
+.sloka-exp-en {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+.sloka-word-details {
+  border-top: 1px dashed var(--saami-pill-border);
+  padding-top: 0.75rem;
+}
+.sloka-word-details > summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--saami-text);
+  margin-bottom: 0.85rem;
+  user-select: none;
+}
+.sloka-line-gloss-card {
+  margin-bottom: 0.85rem;
+}
+
 /* Poet Switcher Button Dynamic Theming */
 body[data-poet="sant-ravidas"] #poet-switcher-btn {
   border-color: var(--ravidas-pill-border);

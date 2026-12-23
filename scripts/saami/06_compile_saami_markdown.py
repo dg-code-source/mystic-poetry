@@ -36,17 +36,48 @@ def render_chapter_md(rec: dict) -> str:
     lines = rec["lines"]
     hi_gloss = rec["hindi_gloss"]
     en_gloss = rec["english_gloss"]
-    for idx, line in enumerate(lines):
-        if STRUCTURAL_RE.match(line.strip()):
-            parts.append(line)
+    sloka_cards = rec.get("sloka_cards") or []
+    if sloka_cards:
+        for card in sloka_cards:
+            parts.append(f"#### श्लोक {card['sloka_num']} ({card['source_ref']})")
             parts.append("")
-            continue
-        parts.append(f"> {line}")
-        parts.append(f"**हिन्दी शब्दार्थ:** {hi_gloss[idx]}")
-        parts.append(f"**English Gloss:** {en_gloss[idx]}")
-        parts.append(f"**हिन्दी पंक्ति-अर्थ:** {rec['hindi_line_translations'][idx]}")
-        parts.append(f"**English Line Meaning:** {rec['english_line_translations'][idx]}")
-        parts.append("")
+            parts.append("**मूल सम्पूर्ण श्लोक (Full Sloka):**")
+            for idx in card["line_indices"]:
+                parts.append(f"> {lines[idx]}")
+            parts.append("")
+            parts.append("**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**")
+            parts.append(card["full_hi"])
+            parts.append("")
+            parts.append("**Full English Meaning:**")
+            parts.append(card["full_en"])
+            parts.append("")
+            parts.append(f"**व्याख्या (Hindi Explanation):** {card['explanation_hi']}")
+            parts.append("")
+            parts.append(f"**Explanation (English):** {card['explanation_en']}")
+            parts.append("")
+            parts.append("**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**")
+            parts.append("")
+            for idx in card["line_indices"]:
+                parts.append(f"> {lines[idx]}")
+                parts.append(f"**हिन्दी शब्दार्थ:** {hi_gloss[idx]}")
+                parts.append(f"**English Gloss:** {en_gloss[idx]}")
+                parts.append(f"**हिन्दी पंक्ति-अर्थ:** {rec['hindi_line_translations'][idx]}")
+                parts.append(f"**English Line Meaning:** {rec['english_line_translations'][idx]}")
+                parts.append("")
+            parts.append(f"— [श्लोक {card['sloka_num']}]")
+            parts.append("")
+    else:
+        for idx, line in enumerate(lines):
+            if STRUCTURAL_RE.match(line.strip()):
+                parts.append(line)
+                parts.append("")
+                continue
+            parts.append(f"> {line}")
+            parts.append(f"**हिन्दी शब्दार्थ:** {hi_gloss[idx]}")
+            parts.append(f"**English Gloss:** {en_gloss[idx]}")
+            parts.append(f"**हिन्दी पंक्ति-अर्थ:** {rec['hindi_line_translations'][idx]}")
+            parts.append(f"**English Line Meaning:** {rec['english_line_translations'][idx]}")
+            parts.append("")
 
     parts.extend([
         "### छंदोबद्ध हिन्दी काव्यानुवाद (Poetic Hindi Translation)",

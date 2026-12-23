@@ -8,6 +8,31 @@
 
 ### मूल रचना एवं त्रिभाषी शब्दार्थ (Original Text & Word-by-Word Gloss)
 
+#### श्लोक 25 (san_0570 book p.185 (PDF p.200), visasi #25)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विसासीअ वरतु, सामी रखियो सच जो,
+> ॾिसी पिद भरम री, नाराइण खे नितु,
+> चरण कंवल खों चितु, पासे करे न हिकु पलु।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सच्चे विश्वासी ने, सामी, सत्य का कठोर व्रत निभाया,
+भ्रम-रहित परम पद देख नित्य नारायण को ध्याया;
+उनके चरण-कमलों से एक क्षण भी चित्त डिगा न पाया—
+इसी अविचल निष्ठा से साधक ने अमृत धाम पाया।
+
+**Full English Meaning:**
+The faithful seeker keeps the vow of Truth, untouched by fear;
+Gazing beyond illusion's mist, the Lord shines ever near.
+Not for a single passing breath does the devoted heart
+Turn from the quiet lotus feet or drift from them apart.
+
+**व्याख्या (Hindi Explanation):** 'विसासी' (अटूट विश्वास वाला साधक) के लिए सत्य का व्रत केवल कर्मकांड नहीं, बल्कि मन को भ्रम से मुक्त रखकर हर क्षण नारायण के चरण-कमलों में अविचल टिकाना है।
+
+**Explanation (English):** For the faithful seeker ('visasi'), the vow of Truth means more than ritual—it is keeping the mind free from illusion and continuously anchored in Narayana's lotus feet.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > विसासीअ वरतु, सामी रखियो सच जो,
 **हिन्दी शब्दार्थ:** विसासीअ (विश्वासी ने (तिर्यक)) वरतु (व्रत, दृढ़ संकल्प), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रखियो (रखा, धारण किया) सच (सत्य, परम सत्य) जो (का (पुल्लिंग संबंध) / वह जो),
 **English Gloss:** visāsīa (by the faithful seeker) varatu (vow, sacred pledge), sāmī (poet-signature honoring his guru) rakhiyo (kept, observed) saca (Truth, reality) jo (of (masc.) / who),
@@ -27,6 +52,32 @@
 **English Line Meaning:** Not for a single instant turning the mind away from His lotus feet.
 
 — [श्लोक 25]
+
+#### श्लोक 26 (san_0570 book p.185 (PDF p.200), visasi #26)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विसासी विद्यमानु, सुठो ॾिसे सुप्रिनि,
+> जंहिंखे ॾिनो सतिगुरूअ, अनित आतम गियानु,
+> सामी चई सुपिधी जो, ॼाणी सभु जहानु,
+> पाए पदु निरबाणु, मुशकी खुश्की कीनकी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विश्वासी हर घड़ी प्रियतम को प्रत्यक्ष सामने देखता है,
+सतगुरु की कृपा से वह अनंत आत्मज्ञान समेटता है;
+सारे जगत को स्वप्नवत् जान निर्वाण पद को पाता—
+सामी! उसकी सच्ची साधना कभी सूखी नहीं जाती है।
+
+**Full English Meaning:**
+To trusting eyes the Beloved stands forever clear in view,
+Lit by the Guru's boundless lamp of wisdom pure and true.
+Knowing the passing world a dream, they reach nirvana's shore,
+Where yearning never withers dry, fulfilled for evermore.
+
+**व्याख्या (Hindi Explanation):** सतगुरु के आत्मज्ञान से विश्वासी को प्रियतम दूर नहीं, बल्कि सर्वत्र प्रत्यक्ष ('विद्यमानु') दिखाई देते हैं। जगत को स्वप्नवत् समझकर वह निर्वाण पाता है और उसका श्रम कभी निष्फल नहीं होता।
+
+**Explanation (English):** Through the Guru's Self-knowledge, the Beloved is not distant but unmistakably present everywhere. Recognizing the world as dream-like, the faithful soul attains nirvana with zero wasted effort.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > विसासी विद्यमानु, सुठो ॾिसे सुप्रिनि,
 **हिन्दी शब्दार्थ:** विसासी (विश्वासी, श्रद्धावान साधक) विद्यमानु (उपस्थित, प्रत्यक्ष), सुठो (सुंदर, भली-भाँति) ॾिसे (देखता है) सुप्रिनि (प्रियतम, प्रभु (सिंधी आदरार्थक)),
@@ -54,6 +105,32 @@
 
 — [श्लोक 26]
 
+#### श्लोक 27 (san_0570 book p.185 (PDF p.200), visasi #27)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विसासी वेरी, ॼाणे कोन जगत में,
+> खाधी जंहिं गुर गियानि सां, क़ुरनी खों फ़ेरी,
+> मारी कियाईं मन खे, प्रेम जी ढेरी,
+> मेटे मेण मेही, सामी वीठो सम ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सच्चा विश्वासी इस जग में किसी को बैरी नहीं जानता,
+गुरु-ज्ञान पाकर भटकाव से मुँह मोड़ लेता पहचानता;
+प्रेम की अखंड धारा से मन के अहंकार को मारकर—
+सामी! सारे दोष मिटा समभाव पर आसन तानता।
+
+**Full English Meaning:**
+The trusting heart sees not a foe across the widest earth;
+Taught by the Guru, it turns back from wandering and rebirth.
+Subduing the restless mind beneath a flood of tender love,
+It wipes out grudge and sits serene, calm as the skies above.
+
+**व्याख्या (Hindi Explanation):** जिसने गुरु-ज्ञान से भटकाव त्यागकर प्रेम से मन को जीत लिया हो, उसके लिए जगत में कोई शत्रु शेष नहीं रहता। सारे दोष और शिकायतें मिटने पर वह पूर्ण समभाव में स्थिर बैठता है।
+
+**Explanation (English):** Once love conquers the restless mind and turns it from distraction, enmity vanishes entirely. With faults and grudges erased, the seeker abides calmly in equanimity toward all.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > विसासी वेरी, ॼाणे कोन जगत में,
 **हिन्दी शब्दार्थ:** विसासी (विश्वासी, श्रद्धावान साधक) वेरी (शत्रु, विरोधी), ॼाणे (जानता है) कोन (नहीं (निषेध)) जगत (संसार, विश्व) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** visāsī (faithful seeker) verī (enemy, foe), ʄāṇe (knows) kona (not, no) jagata (cosmos, world) meṁ (in, within),
@@ -79,6 +156,32 @@
 **English Line Meaning:** Erasing faults and grievances, Saami sits poised in equanimity.
 
 — [श्लोक 27]
+
+#### श्लोक 28 (san_0570 book p.186 (PDF p.201), visasi #28)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> बूटियूं ऐं पना, विसासिनि विरही रखिया,
+> समझाऊं सामी चई, सारी ऐं कुना,
+> चढ़िया अनित अप ते, पली पंज रना,
+> विधा जन पसाह, अॻियों आतम राम जी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+संयम की जड़ी-बूटियाँ विश्वासियों ने सहेजकर रखीं,
+सार-तत्त्व और गूढ़ मर्म की सच्ची समझ परखीं;
+पाँचों विषयों को वश में कर अनंत शिखर पर जा पहुँचे,
+आत्म-राम के सम्मुख सारे बाह्य शृंगार त्याग रखे।
+
+**Full English Meaning:**
+Herbs of restraint the faithful gather, keeping inner calm;
+They know the essence and the root, the subtle healing balm.
+Curbing the five unruly drives, they climb the boundless peak,
+And cast off pride before the Self—the only One they seek.
+
+**व्याख्या (Hindi Explanation):** जड़ी-बूटियों और पत्तों के रूपक से संयम व साधना को दर्शाया गया है—पाँचों इन्द्रियों ('पंज रना') को वश में कर और आडंबर छोड़कर साधक अंतर्मन के आतम-राम के सम्मुख स्थित होता है।
+
+**Explanation (English):** Herbs and leaves symbolize inner remedies of self-discipline. Restraining the five senses and discarding outward show, the faithful ascend to rest before the indwelling Self, Rama.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > बूटियूं ऐं पना, विसासिनि विरही रखिया,
 **हिन्दी शब्दार्थ:** बूटियूं (जड़ी-बूटियाँ, औषधियाँ) ऐं (और, तथा) पना (पत्ते (औषधीय पत्र)), विसासिनि (विश्वासी साधकों ने) विरही (विरह-भाव रखने वाला प्रेमी) रखिया (रखे, संभाल लिए),
@@ -106,6 +209,31 @@
 
 — [श्लोक 28]
 
+#### श्लोक 29 (san_0570 book p.186 (PDF p.201), visasi #29)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सामी जंहिं ॿुधी, मुरली मन मोहन जी,
+> सुरति तंहिं सांईअ जी, रातियूं ॾींहं रुधी,
+> ॻॻनी डिनु ॾधी, विजे वंगु विसाह जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सामी! जिसने मनमोहन की मधुर मुरली भीतर सुन ली,
+रात-दिन उसकी सुरति उसी एक स्वामी में रम ली;
+गगन-मण्डल में अटल विश्वास का खूँटा गाड़कर—
+फिर उसे संसार के किसी झंझावात की चिंता न रही।
+
+**Full English Meaning:**
+Once you have heard the Enchanter's flute, says Saami, softly play,
+Your mind clings only to the Lord through every night and day.
+Within the spacious inner sky your tether holds so tight,
+Anchored by quiet certainty, beyond all fear or flight.
+
+**व्याख्या (Hindi Explanation):** मनमोहन की मुरली सुनने का अर्थ है भीतर की दिव्य अनहद-ध्वनि और प्रेम-चेतना में लीन होना। तब सुरति रात-दिन प्रभु में बँधी रहती है और विश्वास का खूँटा अंतराकाश ('गगन') में अडिग गड़ जाता है।
+
+**Explanation (English):** Hearing the Enchanter's flute evokes absorption in inner divine melody. Day and night, awareness stays tethered inside the quiet sky of consciousness by unshakable faith.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > सामी जंहिं ॿुधी, मुरली मन मोहन जी,
 **हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) ॿुधी (सुनकर, सुनी (स्त्री.)), मुरली (बाँसुरी (कृष्ण-धुन)) मन (हृदय, अंतःकरण) मोहन (मन को मोहने वाले प्रभु (कृष्ण)) जी (की (स्त्रीलिंग संबंध)),
 **English Gloss:** sāmī (poet-signature honoring his guru) jaṁhiṁ (who, which (oblique)) ɓudhī (heard, listened (fem.)), muralī (flute) mana (mind, heart) mohana (the Enchanter, Krishna) jī (of (fem.)),
@@ -125,6 +253,31 @@
 **English Line Meaning:** And anchors steadfastly in the inner sky with the tether of faith.
 
 — [श्लोक 29]
+
+#### श्लोक 30 (san_0570 book p.186 (PDF p.201), visasi #30)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> बानियुं जंहिं बधो, तवकुल तरहो तार में,
+> सहजे सुप्रिनि खे, लोड़ी तंहिं लधो,
+> कोसो ऐं गधो, ॿुॾंदड़ थकी पिया।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गहरे भव-जल में जिसने तवक्कुल का बेड़ा बाँध लिया,
+सहज भाव से खोजते हुए प्रियतम को भीतर पा लिया;
+कच्चे और अधूरे सहारों के भरोसे जो चले मुसाफ़िर—
+बीच धार में थक-हारकर वे अपना अवसर गँवा दिया।
+
+**Full English Meaning:**
+Bind on the flood the raft of trust, steadfast and cleanly tied,
+And effortlessly you find the One who waits right there inside.
+While travelers trusting shaky floats, half-lashed in hurried fear,
+Grow weary in the swirling stream and vanish far from near.
+
+**व्याख्या (Hindi Explanation):** 'तवक्कुल' (ईश्वर पर पूर्ण भरोसा) को सामी मज़बूत बेड़े की उपमा देते हैं—सच्चे भरोसे से सहज ही प्रियतम मिल जाते हैं, जबकि कच्चे व अधूरे सांसारिक सहारों वाले यात्री बीच धारा में थककर डूब जाते हैं।
+
+**Explanation (English):** Total trust in the Divine ('tawakkul') is compared to a well-lashed raft crossing deep waters effortlessly, whereas flimsy, half-bound worldly supports tire travelers out and sink.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > बानियुं जंहिं बधो, तवकुल तरहो तार में,
 **हिन्दी शब्दार्थ:** बानियुं (बँधन, रस्सियाँ (बेड़े की)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) बधो (बाँधा), तवकुल (ईश्वर पर पूर्ण भरोसा) तरहो (बेड़ा, पार उतारने वाली नाव) तार (गहरा जल, धारा) में (भीतर, स्थान-वाचक परसर्ग),

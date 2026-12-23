@@ -8,6 +8,31 @@
 
 ### मूल रचना एवं त्रिभाषी शब्दार्थ (Original Text & Word-by-Word Gloss)
 
+#### श्लोक 10 (san_0570 book p.271 (PDF p.780), suhagani #10)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सुहागणि साई, कांधु जंहिंजी कंझ में,
+> ममता मैल अंदरि में, रखी न राई,
+> सामी सदाई, पाणी मंझि बिनी रही।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सच्ची सुहागणि वही है जिसके उर में कांधु बसा रहे,
+जिसने ममता की राई-भर भी मैल न भीतर धरी रहे;
+सामी कहते हैं—वह आठों पहर प्रेम-रस के जल में,
+निर्मल, शांत, प्रफुल्लित और संपूर्ण भीगी रहे।
+
+**Full English Meaning:**
+She alone is the blessed bride whose Lord rests in her heart,
+Keeping no mustard-seed of self or selfish stain apart.
+Forever steeped in waters pure of union calm and deep,
+She rests, says Saami, safely held where quiet blessings keep.
+
+**व्याख्या (Hindi Explanation):** सुहागणि का रूपक भक्त आत्मा को दर्शाता है—बाह्य प्रतीकों से नहीं, बल्कि मन के भीतर 'ममता' की राई-भर भी मैल न रहने से ही आत्मा को प्रभु-मिलन का सदा-भीगा आनंद मिलता है।
+
+**Explanation (English):** In the bride-soul metaphor, true wedded blessing does not lie in outward signs; only clearing even a speck of possessiveness keeps the heart soaked in lasting union.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > सुहागणि साई, कांधु जंहिंजी कंझ में,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), कांधु (प्रियतम पति, प्रभु (सिंधी)) जंहिंजी (जिसकी (स्त्री.)) कंझ (आलिंगन, हृदय-गोद) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** suhāgaṇi (blessed bride-soul) sāī (she alone, that very one), kāṁdhu (husband, Beloved Lord) jaṁhiṁjī (whose (fem.)) kaṁjha (embrace, intimate lap) meṁ (in, within),
@@ -27,6 +52,32 @@
 **English Line Meaning:** Forever, says Saami, remaining steeped in the waters of union.
 
 — [श्लोक 10]
+
+#### श्लोक 11 (san_0570 book p.271 (PDF p.780), suhagani #11)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साई सुहागणि, कांधु जंहिंजी कंझ में,
+> सोघे रखे साह खों, सामी महब्बत मां,
+> उरे और अंहिंअ जी, अचे नितु आंति,
+> जेहड़ी सम सावण, तेहड़ी मांग्ह मंघर में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+धन्य सुहागणि वही, जिसके संग प्रियतम सदा रहते,
+प्रेम से हर श्वास को संजोकर ध्यान-डोर में पिरोते;
+उठती उमंग की धार उसके मन से कभी न थमती—
+जैसे सावन के उफ़ान में, वैसे ही माघ-अगहन शांत बहते।
+
+**Full English Meaning:**
+Blessed is the bride who guards each breath in love's soft care,
+Holding the Beloved close within her inner prayer.
+The tide of longing swells unchanged through every shifting sky—
+Full as the monsoon Sawan floods, calm as the winter's sigh.
+
+**व्याख्या (Hindi Explanation):** सिंधी लोक-ऋतुओं (सावन का उफ़ान, मांग्ह और मंघर का शांत जल) की सुंदर उपमा से सामी बताते हैं कि सच्चे प्रेमी की लगन परिस्थिति या मौसम की भाँति घटती-बढ़ती नहीं, बल्कि हर श्वास में एक-सी बनी रहती है।
+
+**Explanation (English):** Drawing on Sindhi seasons—flooding monsoon Sawan versus calm winter Mangh and Manghar—Saami shows that sincere longing stays steady in every breath and circumstance.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > साई सुहागणि, कांधु जंहिंजी कंझ में,
 **हिन्दी शब्दार्थ:** साई (वही (स्त्रीलिंग निश्चयवाचक)) सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)), कांधु (प्रियतम पति, प्रभु (सिंधी)) जंहिंजी (जिसकी (स्त्री.)) कंझ (आलिंगन, हृदय-गोद) में (भीतर, स्थान-वाचक परसर्ग),
@@ -54,6 +105,32 @@
 
 — [श्लोक 11]
 
+#### श्लोक 12 (san_0570 book p.271 (PDF p.780), suhagani #12)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सुहागणि साई, जा पर पुचे खे पांहिंजी,
+> बिना हार सींगार जी, कसम खे पाई,
+> केहड़ी कढियां मुख सां, तंहिंजी वॾाई?
+> सामी सदाई, मिली रहे महबूब सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+वही सुहागणि धन्य है जो अपने घर-मन में पहुँच गई,
+बिना हार-शृंगार के ही जिसने स्वामी की कृपा लई;
+भला मुख से उसकी महिमा मैं कैसे बखान करूँ, सामी—
+वह सदा महबूब से मिली अखंड एकरूप हो गई।
+
+**Full English Meaning:**
+Fortunate she who finds the way back to her inner home,
+Winning her Lord without a gem or gilded golden comb.
+How could these lips recount her praise or measure out her grace?
+Forever bound to the Beloved in quiet, close embrace.
+
+**व्याख्या (Hindi Explanation):** सच्ची सुहागणि को बाहर से हार-शृंगार जुटाने की आवश्यकता नहीं होती; अपने ही अंतर्मन के घर में पहुँचते ही उसे स्वामी सहज ही प्राप्त हो जाते हैं और उसकी महिमा अवर्णनीय हो जाती है।
+
+**Explanation (English):** Outward jewels and cosmetics cannot buy the Lord. Stepping quietly into her own inner sanctuary, the bride-soul wins the Beloved effortlessly—a glory beyond words.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > सुहागणि साई, जा पर पुचे खे पांहिंजी,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), जा (के (बहुवचन संबंध)) पर (परम धाम, घर / पार) पुचे (पहुँचती है) खे (को (कर्म/संप्रदान परसर्ग)) पांहिंजी (अपनी (स्त्रीलिंग)),
 **English Gloss:** suhāgaṇi (blessed bride-soul) sāī (she alone, that very one), jā (of (masc. pl.)) para (inner home, beyond) puce (reaches, arrives) khe (to, toward) pāṁhiṁjī (one's own (fem.)),
@@ -79,6 +156,32 @@
 **English Line Meaning:** Forever, says Saami, she abides united with the Beloved.
 
 — [श्लोक 12]
+
+#### श्लोक 13 (san_0570 book p.272 (PDF p.781), suhagani #13)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> जेका कांधु कनी, परचे पांहिंजी कंझ में,
+> सा माणे सुखु सुहाग जो, सदा मति मनी,
+> कंहिंखे सले कीनकी, मुंहं सां ॻालह भनी,
+> तारे कुल बणी, सोंहिनि सहेलिनि विच में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जो सखी अपने अंतःकरण में प्रियतम को मना लेती है,
+अचल चित्त से सुहाग का अनुपम सुख पा लेती है;
+मुँह से किसी के आगे वह गूढ़ रहस्य न कहती—
+सखियों में शोभा पाकर अपना समग्र कुल तरा देती है।
+
+**Full English Meaning:**
+She who invites her Lord inside and finds her peace within,
+Rejoices in true wedded bliss, untroubled by the din.
+Never she boasts the hidden truth to ears along the street,
+Yet shines among her friends and lifts her lineage complete.
+
+**व्याख्या (Hindi Explanation):** जो आत्मा भीतर ही स्वामी से जुड़कर संतुष्ट होती है, वह अपने आध्यात्मिक अनुभव का शोर नहीं मचाती। उसकी शांत गरिमा स्वयं ही उसे सब सखियों के बीच सुशोभित करती है और कुल को तार देती है।
+
+**Explanation (English):** Quiet fulfillment guards its secret instead of boasting. Such steady humility radiates naturally among companions and uplifts everyone connected to her path.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > जेका कांधु कनी, परचे पांहिंजी कंझ में,
 **हिन्दी शब्दार्थ:** जेका (जो कोई (स्त्री.)) कांधु (प्रियतम पति, प्रभु (सिंधी)) कनी (सेवा/ध्यान करती है), परचे (जुड़कर, परिचित होकर) पांहिंजी (अपनी (स्त्रीलिंग)) कंझ (आलिंगन, हृदय-गोद) में (भीतर, स्थान-वाचक परसर्ग),
@@ -106,6 +209,32 @@
 
 — [श्लोक 13]
 
+#### श्लोक 14 (san_0570 book p.272 (PDF p.781), suhagani #14)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सुहागणि साई, जंहिंखे पिर पांहिंजो कियो,
+> संसो भरमु छॾी करे, अदब में आई,
+> काई कराई सभ खे, महब्बति मनाई,
+> सामी सदाई, सन्मुख ॾिसे सुप्रिनि।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+धन्य सुहागणि वही जिसे प्रियतम ने स्वयं चुन लिया,
+संशय-भ्रम सब छोड़कर विनय और अदब में मन बुन लिया;
+सारी चतुराई त्याग उसने केवल प्रेम को ही स्वीकारा—
+सामी! सदा सन्मुख प्रियतम का पावन दर्शन सुन लिया।
+
+**Full English Meaning:**
+Blessed is the bride the Lord Himself has softly claimed as own;
+Doubt and illusion slip away where quiet trust has grown.
+Letting all clever wiles fall off, she honors Love alone,
+And looks forever face to face upon the Beloved's throne.
+
+**व्याख्या (Hindi Explanation):** जब संशय और भ्रम समाप्त हो जाते हैं और साधक 'अदब' (सच्चे आदर व विनम्रता) में ठहरता है, तब मानो प्रियतम स्वयं उसे चुनकर अपने सन्मुख दर्शन देते हैं।
+
+**Explanation (English):** When doubt dissolves into quiet reverence ('adab'), all clever games cease—it feels as though the Beloved Himself has chosen the soul to gaze upon Him face to face.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > सुहागणि साई, जंहिंखे पिर पांहिंजो कियो,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), जंहिंखे (जिसको) पिर (प्रियतम, स्वामी) पांहिंजो (अपना (निजवाचक)) कियो (किया, अपनाया),
 **English Gloss:** suhāgaṇi (blessed bride-soul) sāī (she alone, that very one), jaṁhiṁkhe (to whom) pira (Beloved, Lord) pāṁhiṁjo (one's own) kiyo (made, claimed),
@@ -131,6 +260,32 @@
 **English Line Meaning:** And forever, says Saami, gazes straight upon the Beloved.
 
 — [श्लोक 14]
+
+#### श्लोक 15 (san_0570 book p.272 (PDF p.781), suhagani #15)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सुहागणि साई, जंहिंखे सिक अंदर में,
+> जाॻी करे जग सां, जीअंदे जुदाई,
+> मारी कढी मन मों, ॿी सभ बियाई,
+> सामी सदाई, मिली रहे महबूब सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+वही सुहागणि धन्य है जिसके भीतर सच्ची तड़प रहे,
+जीते-जी जागकर जो संसार-मोह से अलग रहे;
+मन से द्वैत और पराएपन की सारी जड़ काटकर—
+सामी! वह सदा महबूब से मिलकर अद्वैत में रहे।
+
+**Full English Meaning:**
+Fortunate the heart that holds a deep, unquenched desire,
+Awakening in this very life above the worldly mire.
+Casting out every root of two from thought and memory,
+Forever joined with the Beloved, she lives in unity.
+
+**व्याख्या (Hindi Explanation):** 'जीते-जी जुदाई' अर्थात् जीवन्मुक्ति का भाव: शरीर रहते हुए ही सांसारिक मोह और द्वैत ('बियाई') की जड़ काट देने से साधक सदैव महबूब के साथ एकरस रहता है।
+
+**Explanation (English):** Rising above the world 'while still alive' describes liberation in this very life: uprooting every sense of duality ('biyai') leaves the heart continuously one with the Beloved.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > सुहागणि साई, जंहिंखे सिक अंदर में,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), जंहिंखे (जिसको) सिक (विरह-लगन, तीव्र तड़प) अंदर (भीतर, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग),
@@ -158,6 +313,32 @@
 
 — [श्लोक 15]
 
+#### श्लोक 16 (san_0570 book p.273 (PDF p.782), suhagani #16)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सुहागणि का हिक, ॿियूं सहसिनि कनि सींगारु थियूं,
+> सामी सुप्रिनि जी, जंहिंखे सची सिक,
+> पाताईं पुछी करे, आतम सुखु अधिक,
+> ॿियूं सभि चईं चिक, थियूं भरम वराई मन मुखियूं।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+हजारों सखियाँ बाहरी शृंगार करतीं, सुहागणि विरली एक,
+सामी! जिसके हृदय में प्रियतम की सच्ची लगन अनेक;
+भीतर खोजकर उसी ने असीम आत्मसुख को पाया—
+बाक़ी सब दिखावे के बोलों में भ्रमित रहीं बेसुध देख।
+
+**Full English Meaning:**
+A thousand deck themselves in silk; the true bride is but one—
+She whose deep yearning seeks the Lord until the goal is won.
+Asking within, she tastes the bliss of the unbounded Self,
+While vain companions chatter on, bound back on maya's shelf.
+
+**व्याख्या (Hindi Explanation):** बाह्य आडंबर और दिखावे की भीड़ ('सहसिनि') के बीच सच्ची सुहागणि कोई विरली एक होती है, जिसने भीतर खोजकर असीम आत्मसुख पा लिया है—जबकि बाकी केवल बातों के भ्रम में भटक जाती हैं।
+
+**Explanation (English):** Amid a crowd obsessed with outward display, the genuine seeker is as rare as one in a thousand: looking inward brings bliss of the Self, while empty boasting loops back into illusion.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > सुहागणि का हिक, ॿियूं सहसिनि कनि सींगारु थियूं,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) का (कोई (स्त्रीलिंग)) हिक (एक, अद्वितीय), ॿियूं (दूसरी, अन्य (स्त्री. बहु.)) सहसिनि (हजारों (बहुवचन)) कनि (करते हैं (बहुवचन वर्तमान)) सींगारु (सजावट, बाह्य आभूषण) थियूं (हुईं, बनीं (स्त्री. बहु.)),
 **English Gloss:** suhāgaṇi (blessed bride-soul) kā (any, some (fem.)) hika (one, single), ɓiyūṁ (others (fem. pl.)) sahasini (thousands) kani (do, perform (pl.)) sīṁgāru (ornament, dressing up) thiyūṁ (became, are (fem. pl.)),
@@ -184,6 +365,32 @@
 
 — [श्लोक 16]
 
+#### श्लोक 17 (san_0570 book p.273 (PDF p.782), suhagani #17)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सहसिनि कनि सींगारु, सुहागणि का हिकड़ी,
+> पातो जंहिं परतीति सां, हलीमीअ जो हारु,
+> चढ़े सुकिति सेज ते, पीती नितु भरतारु,
+> ॿियूं सभि थियिनि ख़ुवारु, सिक वराई सखियूं।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+हजारों साज-सज्जा करें, पर सच्ची सुहागणि एक अकेली,
+जिसने विश्वास संग विनम्रता की पावन माला पहन ले ली;
+सुख-शय्या पर नित्य स्वामी संग प्रेम-मिलन करती वह—
+अन्य सखियाँ लगन गँवाकर व्यर्थ ही भटक रहीं अकेली।
+
+**Full English Meaning:**
+Though thousands dress in outward pride, one rare bride wears the sign—
+A garland of humility strung strong on faith divine.
+Upon the couch of quiet peace she greets her Lord each day,
+While others drift distressed and lost, having turned their love away.
+
+**व्याख्या (Hindi Explanation):** 'हलीमी' (विनम्रता और कोमलता) का हार ही सबसे मूल्यवान आभूषण है। इसी को पहनकर साधक आत्मा शांति की शय्या पर प्रभु से नित्य मिलन करती है, जबकि अभिमानिनी सखियाँ भटकती रह जाती हैं।
+
+**Explanation (English):** Humility ('halimi') is the true garland that adorns the blessed bride. Wearing it leads to daily communion in quiet peace, while proud outward longing wanders lost.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
 > सहसिनि कनि सींगारु, सुहागणि का हिकड़ी,
 **हिन्दी शब्दार्थ:** सहसिनि (हजारों (बहुवचन)) कनि (करते हैं (बहुवचन वर्तमान)) सींगारु (सजावट, बाह्य आभूषण), सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) का (कोई (स्त्रीलिंग)) हिकड़ी (एक अकेली (स्त्री.)),
 **English Gloss:** sahasini (thousands) kani (do, perform (pl.)) sīṁgāru (ornament, dressing up), suhāgaṇi (blessed bride-soul) kā (any, some (fem.)) hikaṛī (a single one (fem.)),
@@ -209,6 +416,32 @@
 **English Line Meaning:** While the others wander distressed, having turned back from longing.
 
 — [श्लोक 17]
+
+#### श्लोक 18 (san_0570 book p.273 (PDF p.782), suhagani #18)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भरतार खे पाई, सा राणिनि जी राणी थी,
+> सामी मिली तंहिं खे, वॾी वॾाई,
+> रिधियूं सिधियूं बांहियूं, सभ करिनि कमाई,
+> सॼणु सदाई, निहारे निंढ भरी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+अपने स्वामी को पाकर वह रानियों की भी महारानी बनी,
+सामी! उसके सिर पर अपार महिमा की छत्र-छानी तनी;
+समस्त ऋद्धियाँ और सिद्धियाँ दासी बनकर सेवा करतीं—
+प्रियतम स्वयं करुणा-भरी दृष्टि से निहारते प्रेम-धनी।
+
+**Full English Meaning:**
+Winning her Lord, she stands supreme—the queen above all queens;
+Splendor and honor crown her path in quiet, boundless scenes.
+Powers and treasures attend her steps like handmaids in her hall,
+And the Beloved's tender gaze rests on her over all.
+
+**व्याख्या (Hindi Explanation):** जो आत्मा केवल स्वामी को पा लेती है, उसे किसी छोटी सिद्धि या शक्ति की याचना नहीं करनी पड़ती—सारी ऋद्धियाँ और सिद्धियाँ स्वयं दासी बनकर उसके पीछे चलती हैं और प्रियतम कृपा-दृष्टि से उसे निहारते हैं।
+
+**Explanation (English):** When the soul attains the Lord alone, nothing lesser needs chasing: spiritual powers and treasures attend like handmaids, while the Beloved watches over her with tender grace.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
 
 > भरतार खे पाई, सा राणिनि जी राणी थी,
 **हिन्दी शब्दार्थ:** भरतार (भर्तार, स्वामी पति) खे (को (कर्म/संप्रदान परसर्ग)) पाई (डालकर, पहनकर, प्राप्त करके), सा (वह (स्त्रीलिंग)) राणिनि (रानियों की) जी (की (स्त्रीलिंग संबंध)) राणी (महारानी) थी (हुई / होकर),
