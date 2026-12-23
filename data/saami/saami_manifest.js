@@ -102,5 +102,25 @@ window.SAAMI_MANIFEST = [
       "union",
       "part-2"
     ]
+  },
+  {
+    "uid": "saami_ang_06_avidya",
+    "poet": "saami",
+    "genre": "avidya",
+    "genre_label": "अविदिया (अलिफ़/बे)",
+    "id": 6,
+    "title": "अविदिया प्रकरण 1: हीअ कंहिं लाई आहे, अविदिया ॾाइणि जीअ खे",
+    "theme": "अविद्या, अज्ञान-भ्रम और विवेक-जागृति (भाग 1, अलिफ़ श्लोक 1–24)",
+    "theme_en": "Avidya, Nescience and Awakening of Discernment (Part 1, Alif Slokas 1–24)",
+    "first_line": "हीअ कंहिं लाई आहे, अविदिया ॾाइणि जीअ खे,",
+    "sloka_count": 24,
+    "tags": [
+      "avidya",
+      "ignorance",
+      "advaita",
+      "vedanta",
+      "satguru",
+      "part-1"
+    ]
   }
 ];

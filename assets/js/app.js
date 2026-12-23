@@ -7,7 +7,7 @@
  * - Sant Mirabai (418 Masterpieces)
  * - Sant Kabir Das (562 Masterpieces)
  * - Sant Saami (5 pilot chapters / 50 verified slokas; lazy-loaded)
- * Total: 1,678 Canonical Entries
+ * Total: Dynamic Canonical Archive (1,673 legacy + Saami chapters)
  */
 
 (function () {
@@ -456,7 +456,7 @@
     // Header adjustments
     el.headerEmblem.textContent = '✨';
     el.headerMainTitle.textContent = 'रहस्यवादी काव्य महाकोश';
-    el.headerSubTitle.textContent = 'Mystic Poetry Archive • 1,678 Masterpieces';
+    el.headerSubTitle.textContent = `Mystic Poetry Archive • ${(window.MYSTIC_POETS_HUB?.total_compositions || 1679).toLocaleString('en-US')} Masterpieces`;
     el.navHubBtn.style.display = 'none';
     el.poetSwitcherBtn.style.display = 'none';
     el.sidebarToggleBtn.style.display = 'none';
@@ -533,7 +533,10 @@
     } else if (state.currentPoet === 'sant-kabir') {
       descEl.innerHTML = `15वीं सदी के महानतम निर्गुण संत और समाज-सुधारक <strong>संत कबीर दास (1398–1518)</strong> की समस्त 562 कालजयी रचनाओं का प्रामाणिक त्रिभाषी शोध संस्करण। इसमें श्री गुरु ग्रंथ साहिब जी के 149 शब्द व 245 सलोक, 84 अमर दोहे, 8 रमैणी, ग्रंथावली के 59 साखी अंग (935 साखियाँ) और 17 पद राग (407 पद) सम्मिलित हैं।`;
     } else if (state.currentPoet === 'saami') {
-      descEl.innerHTML = `सिंध के अमर त्रिमूर्ति वेदांती कवि <strong>संत सामी (भाई चैनराई, 1743–1850)</strong> के प्रमाणिक <em>सामी जा श्लोक</em> (मूल स्रोत: <em>san_0570</em>) का पायलट त्रिभाषी शोध संकलन। इसमें 5 अध्यायों के अंतर्गत 50 सत्यापित श्लोक (माया 15, विसासी 6, भगती 10, महब्बत 10, सुहागणि 9) शब्द-दर-शब्द अर्थ, क्लिक-शब्दार्थ पॉपअप व दार्शनिक विश्लेषण सहित संकलित हैं। डेटा आवश्यकता पड़ने पर ही लोड (lazy-load) किया जाता है।`;
+      const sm = window.SAAMI_MANIFEST || [];
+      const totalSlokas = sm.reduce((acc, c) => acc + (c.sloka_count || 0), 0);
+      const breakdown = sm.map(c => `${(c.genre_label || c.genre).split(' (')[0]} ${c.sloka_count || 0}`).join(', ');
+      descEl.innerHTML = `सिंध के अमर त्रिमूर्ति वेदांती कवि <strong>संत सामी (भाई चैनराई, 1743–1850)</strong> के प्रमाणिक <em>सामी जा श्लोक</em> (मूल स्रोत: <em>san_0570</em>) का त्रिभाषी शोध संकलन। इसमें ${sm.length} अध्यायों के अंतर्गत ${totalSlokas} सत्यापित श्लोक (${breakdown}) शब्द-दर-शब्द अर्थ, क्लिक-शब्दार्थ पॉपअप, काव्यानुवाद व द्विभाषी व्याख्या सहित संकलित हैं। डेटा आवश्यकता पड़ने पर ही लोड (lazy-load) किया जाता है।`;
     }
 
     // Render genre highlights
@@ -1147,7 +1150,7 @@
     if (totalMatches === 0) {
       el.hubSearchResults.innerHTML = `
         <div style="text-align: center; color: var(--text-faint); padding: 1.5rem;">
-          '${escapeHTML(query)}' के लिए 1,678 रचनाओं में कोई परिणाम नहीं मिला।
+          '${escapeHTML(query)}' के लिए समस्त रचनाओं में कोई परिणाम नहीं मिला।
         </div>
       `;
       el.hubSearchResults.style.display = 'block';

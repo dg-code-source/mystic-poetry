@@ -62,8 +62,8 @@
       "label_hi": "माया (अलिफ़/बे)",
       "label_en": "Maya (Illusion)",
       "pdf_start": 16,
-      "pdf_end": null,
-      "status": "pilot_active"
+      "pdf_end": 51,
+      "status": "complete"
     },
     {
       "order": 2,
@@ -71,9 +71,9 @@
       "part": 1,
       "label_hi": "अविदिया (अलिफ़/बे)",
       "label_en": "Avidya (Ignorance)",
-      "pdf_start": null,
+      "pdf_start": 52,
       "pdf_end": null,
-      "status": "planned"
+      "status": "in_progress"
     },
     {
       "order": 3,

@@ -93,7 +93,7 @@ POETS = {
     },
     "saami": {
         "label": "Sant Saami",
-        "expected_works": 5,
+        "expected_works": 6,
         "manifest": "data/saami/saami_manifest.js",
         "manifest_global": "SAAMI_MANIFEST",
         "data_js": "data/saami/saami_data.js",
