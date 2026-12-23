@@ -18,7 +18,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import saami_gloss_engine as ge
 
-SRC_JSON = ROOT / "data" / "saami" / "pilot_50_source.json"
+CORPUS_JSON = ROOT / "data" / "saami" / "saami_corpus_source.json"
+SRC_JSON = CORPUS_JSON if CORPUS_JSON.exists() else (ROOT / "data" / "saami" / "pilot_50_source.json")
 OUT_JSON = ROOT / "data" / "saami" / "saami_data.json"
 OUT_JS = ROOT / "data" / "saami" / "saami_data.js"
 ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")

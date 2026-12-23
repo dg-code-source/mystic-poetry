@@ -24,7 +24,9 @@ from typing import Dict
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+CORPUS_SRC_PATH = ROOT / "data" / "saami" / "saami_corpus_source.json"
 PILOT_SRC_PATH = ROOT / "data" / "saami" / "pilot_50_source.json"
+LEXICON_ADDITIONS_DIR = ROOT / "data" / "saami" / "lexicon_additions"
 RAW_PATH = ROOT / "data" / "saami" / "raw" / "verified_slokas_raw.json"
 OUT_FREQ = ROOT / "data" / "saami" / "raw" / "word_frequency.json"
 OUT_LEXICON = ROOT / "data" / "saami" / "saami_lexicon.json"
@@ -249,12 +251,20 @@ def main() -> int:
     from importlib import import_module
     additions = import_module("03b_pilot_lexicon_entries").PILOT_LEXICON_ADDITIONS
     merged_lex: Dict[str, Dict[str, str]] = {**SEED_LEXICON, **additions}
+    if LEXICON_ADDITIONS_DIR.exists():
+        for extra_file in sorted(LEXICON_ADDITIONS_DIR.glob("*.json")):
+            extra = json.loads(extra_file.read_text(encoding="utf-8"))
+            extra_entries = extra.get("entries", extra)
+            for k, v in extra_entries.items():
+                k_nfc = unicodedata.normalize("NFC", k.strip())
+                merged_lex[k_nfc] = v
 
     all_lines = []
     source_slokas = 0
-    if PILOT_SRC_PATH.exists():
-        pilot = json.loads(PILOT_SRC_PATH.read_text(encoding="utf-8"))
-        for ch in pilot["chapters"]:
+    src_path = CORPUS_SRC_PATH if CORPUS_SRC_PATH.exists() else PILOT_SRC_PATH
+    if src_path.exists():
+        src_data = json.loads(src_path.read_text(encoding="utf-8"))
+        for ch in src_data["chapters"]:
             for sloka in ch["slokas"]:
                 source_slokas += 1
                 all_lines.extend(sloka["lines_dev"])

@@ -1,0 +1,13 @@
+"""Modular Phase 5 batch registry for Saami Ja Sloka.
+
+Each batch module exposes:
+  - CHAPTER_ID: str (matches saami_taxonomy.json chapter id, e.g. 'maya')
+  - CHAPTER_UID: str (e.g. 'saami_ang_01_maya')
+  - SLOKAS: list[dict] (pure NFC Devanagari, Roman, literal hi/en, poetic hi/en, explanations)
+  - Optional CHAPTER_META_OVERRIDE: dict (updated title/theme/source_ref/commentary)
+"""
+from __future__ import annotations
+
+BATCH_MODULES: list[str] = [
+    "maya_alif_16_36",
+]

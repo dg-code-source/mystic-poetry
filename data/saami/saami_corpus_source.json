@@ -1,0 +1,2810 @@
+{
+  "schema_version": "1.1",
+  "primary_source_id": "san_0570",
+  "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+  "total_chapters": 5,
+  "total_slokas": 71,
+  "chapters": [
+    {
+      "uid": "saami_ang_01_maya",
+      "genre": "maya",
+      "genre_label": "माया (अलिफ़/बे)",
+      "id": 1,
+      "title": "माया प्रकरण 1: अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी",
+      "theme": "माया, भ्रम और अद्वैत बोध (भाग 1, अलिफ़ श्लोक 1–36)",
+      "theme_en": "Maya, Illusion and Non-Dual Awakening (Part 1, Alif Slokas 1–36)",
+      "tags": [
+        "maya",
+        "advaita",
+        "avidya",
+        "vedanta",
+        "satguru",
+        "part-1"
+      ],
+      "source_ref": "san_0570 Part 1, book pp. 1–12 (PDF pp. 16–27), Maya (Alif) #1–36",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (माया अलिफ़, श्लोक 1–36)\n1. **अण हूंदी बाज़ी और अद्वैत दृष्टांत (1–15)**: ग्रंथ का आरंभ अविद्यमान जगत की कल्पना-जनित सत्ता से होता है। रस्सी-सर्प, सीप-चाँदी, मृगतृष्णा, स्वप्न-पुत्र और करघे के ताने-बाने के रूपकों से सामी स्पष्ट करते हैं कि जीव अज्ञानवश स्वयं पर ही पर्दा डालता है।\n2. **माया का सर्वव्यापी जाल (16–25)**: युवा, वृद्ध और बालक—कोई भी माया के भ्रम-जाल से मुक्त नहीं। सामी इसे 'डाइन', 'अंधी खाई', 'बिना ढंग की छलना' और 'मृगतृष्णा का प्रवाह' कहते हैं, जो पाँचों विकारों से जीव को बांधती है; परंतु अचाह संत और सतगुरु के शरणार्थी अचल रहते हैं।\n3. **विरले गुरमुख और अवाच पद (26–36)**: करोड़ों में कोई एक ही वैरागी या प्रेमी साधु-संगत के द्वारा अवाच (अकथनीय) पद को पाता है, कल्पना के जंग-लगे चाकू को त्याग देता है, और अद्वैत की अखंड ज्योति में सूर्य की तरह साक्षी होकर टिकता है।",
+      "slokas": [
+        {
+          "uid": "saami_maya_alif_001",
+          "sloka_num": 1,
+          "book_page": 1,
+          "pdf_page": 16,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.1 (PDF p.16), maya #1",
+          "variants_note": "san_0570 fn: v1 kalapa (Ko); v2 kadhi (Gr, Giya, Ko); v3 rama thani (Ko); v4 jo (Giya, Ko)",
+          "lines_dev": [
+            "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी,",
+            "कलिपत जी कलंक सां, सामी तो साजी,",
+            "कढीन पांहिंजी पाणही, थो मिनथ मोताजी,",
+            "रिड़ही थिईं राज़ी, पटु ॾेई तूं पाण खे।"
+          ],
+          "lines_roman": [
+            "aṇa hūṁdī bāzī, tuṁhiṁjī kare sidhi thī,",
+            "kalipata jī kalaṁka sāṁ, sāmī to sājī,",
+            "kaḍhīn pāṁhiṁjī pāṇahī, tho minatha motājī,",
+            "riṛhī thiīṁ rāzī, paṭu ɗeī tūṁ pāṇa khe."
+          ],
+          "hi": [
+            "जो वास्तव में अस्तित्व में नहीं, वह खेल तेरे कारण ही सिद्ध (सच्चा-सा) हो गया,",
+            "ओ सामी! कल्पना के कलंक (दोष) से तूने इसे सजाया है,",
+            "स्वयं अपने हाथों से तू लाचारी की विनती निकालता फिरता है,",
+            "तू अपने ही ऊपर पर्दा डालकर रेंगते हुए भी राज़ी हो जाता है।"
+          ],
+          "en": [
+            "An un-existent play has been rendered real by your own doing,",
+            "O Saami, with the blemish of imagination you have fashioned it,",
+            "By yourself you draw forth cries of helpless pleading,",
+            "And crawling low, you stay content, throwing a veil over your own Self."
+          ],
+          "poetic_hi": "जो था ही नहीं कभी, तेरी कल्पना से वही खेल सच हो गया,\nसामी! अज्ञान के दाग़ से तूने खुद ही यह जाल सजाया है;\nअपना आश्रय भूलकर खुद से ही लाचारी की भीख माँगता है,\nखुद पर पर्दा डालकर रेंगते रहने में ही संतोष पाया है।",
+          "poetic_en": "A play that never truly was has turned real at your own hand;\nWith fancy's blemish, Saami, you dressed the shifting sand.\nYou beg for mercy from yourself in self-made poverty,\nAnd crawl beneath your own drawn veil, content with captivity.",
+          "explanation_hi": "यह 'सामी जा श्लोक' का आरंभिक श्लोक है। अद्वैत वेदांत के अनुसार जगत का कोई स्वतंत्र अस्तित्व नहीं ('अण हूंदी बाज़ी')—जीव अपनी ही कल्पना ('कलंक') से इसे सत्य मान लेता है और फिर स्वयं के ऊपर अज्ञान का पर्दा ('पटु') डालकर असहाय याचक जैसा दुख उठाता है।",
+          "explanation_en": "This opening sloka establishes Saami's non-dual thesis: the world is an 'un-existent play' that seems real only through our own imagination. Having thrown a veil over its true Self, the soul begs for help in a helplessness of its own making."
+        },
+        {
+          "uid": "saami_maya_alif_002",
+          "sloka_num": 2,
+          "book_page": 1,
+          "pdf_page": 16,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.1 (PDF p.16), maya #2",
+          "variants_note": "san_0570 fn: v5 darya (Ko)",
+          "lines_dev": [
+            "धरीन कोहु पियारु, सामी माया मोह सां?",
+            "अथेई सभु अविदिया संदो, अण हूंदो इसरारु,",
+            "जीअं नांगु नोड़ीअ में, सिपी में संसारु,",
+            "करि न जीउ ख़ुवारु, मिरग तिरिशना जी जल में।"
+          ],
+          "lines_roman": [
+            "dharīn kohu piyāru, sāmī māyā moha sāṁ?",
+            "atheī sabhu avidiyā sando, aṇa hūṁdo isarāru,",
+            "jīaṁ nāṁgu noṛīa meṁ, sipī meṁ saṁsāru,",
+            "kari na jīu ḵhuvāru, miraga tiriśanā jī jala meṁ."
+          ],
+          "hi": [
+            "ओ सामी! तू माया के मोह से इतना प्रेम क्यों रखता है?",
+            "यह सब अज्ञान का ही रचा हुआ है, अस्तित्वहीन रहस्यमय जाल है,",
+            "जैसे रस्सी में साँप और सीप में (चाँदी-सा) संसार दिखता है,",
+            "मृगतृष्णा के मिथ्या जल में तू अपनी आत्मा को यूँ व्याकुल मत कर।"
+          ],
+          "en": [
+            "Why do you harbor love, O Saami, for the snare of Maya?",
+            "All of it belongs to ignorance—a phantom mystery without real being,",
+            "Like a snake imagined in a rope, or the world like silver in a shell,",
+            "Do not distress your soul chasing the waters of a desert mirage."
+          ],
+          "poetic_hi": "हे सामी! माया के मोह से भला तूने क्यों नेह लगाया है?\nअज्ञान से उपजा यह रहस्य असल में कभी अस्तित्व में नहीं आया है;\nजैसे रस्सी में सर्प भासे और सीप में चाँदी का संसार दिखे—\nमृगतृष्णा के झूठे जल में मत भटक, सब भ्रम की छाया है।",
+          "poetic_en": "O Saami, why bind your heart to Maya's fleeting lure?\nBorn of sheer nescience, its secret web can never long endure.\nA snake within the twisted rope, a silver sheen inside the shell—\nDistress no more your weary soul chasing a mirage in the dell.",
+          "explanation_hi": "यहाँ तीन प्रसिद्ध वेदांत दृष्टांत एक साथ आए हैं—अँधेरे में रस्सी को साँप समझना, सीप की चमक को चाँदी समझना और रेगिस्तान में मृगतृष्णा के झूठे जल के पीछे भागना। संसार का आकर्षण भी इसी अज्ञानजनित भ्रम ('अविदिया') का खेल है।",
+          "explanation_en": "Three classic Vedantic similes appear together: mistaking a rope for a snake, a gleaming shell for silver, and desert shimmer for water. Attachment to Maya is chasing an illusion that dissolves the instant it is seen clearly."
+        },
+        {
+          "uid": "saami_maya_alif_003",
+          "sloka_num": 3,
+          "book_page": 1,
+          "pdf_page": 16,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.1 (PDF p.16), maya #3",
+          "variants_note": "san_0570 fn: v6 guru (Gr)",
+          "lines_dev": [
+            "माया भुलाई, विधो जीउ भरम में,",
+            "अण हूंदी दरियाह में, ग़ोता नितु खाई,",
+            "सामी ॾिसी कीनकी, मुंहं मड़हीअ पाई,",
+            "सतिगुरु जाॻाई, त जाॻी जुड़े पाण सां।"
+          ],
+          "lines_roman": [
+            "māyā bhulāī, vidho jīu bharama meṁ,",
+            "aṇa hūṁdī dariyāha meṁ, ġhotā nitu khāī,",
+            "sāmī ɗisī kīnakī, muṁhaṁ maṛhīa pāī,",
+            "satiguru jāɠāī, ta jāɠī juṛe pāṇa sāṁ."
+          ],
+          "hi": [
+            "माया ने भटकाकर जीव को भ्रम में डाल दिया है,",
+            "अस्तित्वहीन दरिया में वह नित्य डुबकियाँ खाता रहता है,",
+            "मिट्टी की झोपड़ी (देहाभिमान) में मुँह ढककर सामी को कुछ भी नहीं सूझता,",
+            "जब सतगुरु जगाते हैं, तभी जागकर वह अपने निज स्वरूप से जुड़ता है।"
+          ],
+          "en": [
+            "Maya has misled the soul and cast it into delusion,",
+            "In a river that does not exist, it keeps plunging day after day,",
+            "Face buried inside a narrow earthen shell, Saami sees nothing at all,",
+            "Only when the true Guru awakens it does it wake and unite with the Self."
+          ],
+          "poetic_hi": "माया ने भटकाकर जीवात्मा को गहरे भ्रम में डाल दिया,\nजिस सागर का वजूद नहीं, उसी में नित गोते खिलवा दिया;\nमिट्टी की मड़ही में मुँह छिपाए सामी को कुछ सूझता नहीं—\nसतगुरु जगाएँ जब भीतर से, तभी निज स्वरूप मिलवा दिया।",
+          "poetic_en": "Maya has lured the wandering soul deep into illusion's sway,\nWhere it dives inside a phantom sea, drowning day by day.\nHiding its face in a hut of clay, it sees no truth around—\nTill the true Guru wakes it up, and in the Self it's found.",
+          "explanation_hi": "'मड़ही' (मिट्टी की झोपड़ी) देहाभिमान और सीमित अहंकार का प्रतीक है। जीव उसमें मुँह छिपाकर एक अस्तित्वहीन दरिया में डूबता-उतराता है; केवल सतगुरु का ज्ञान उसे जगाकर उसके निज स्वरूप से फिर एक कर देता है।",
+          "explanation_en": "The narrow 'earthen hut' symbolizes body-identification and ego. Hiding inside it, the soul plunges into an unreal river of anxiety until the true Guru awakens it and reunites it with its own true Self."
+        },
+        {
+          "uid": "saami_maya_alif_004",
+          "sloka_num": 4,
+          "book_page": 2,
+          "pdf_page": 17,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.2 (PDF p.17), maya #4",
+          "variants_note": "san_0570 fn: v1 sami (Gr), sakhi (Ko)",
+          "lines_dev": [
+            "माया भुलाई, विधो जीउ भरम में,",
+            "पाण पंहिंजो पाण में, वीठो विञाई,",
+            "सुपने में सामी चई, कोटा जनम पाई,",
+            "अविदिया पटु लाही, जाॻी ॾिसी कीनकी।"
+          ],
+          "lines_roman": [
+            "māyā bhulāī, vidho jīu bharama meṁ,",
+            "pāṇa paṁhiṁjo pāṇa meṁ, vīṭho viñāī,",
+            "supne meṁ sāmī caī, koṭā janama pāī,",
+            "avidiyā paṭu lāhī, jāɠī ɗisī kīnakī."
+          ],
+          "hi": [
+            "माया ने भटकाकर जीव को भ्रम में डाल दिया है,",
+            "वह अपने ही भीतर अपने आप को खो बैठा है,",
+            "स्वप्न में सामी कहते हैं कि वह करोड़ों जन्म धारण कर लेता है,",
+            "पर जब अज्ञान का पर्दा उतारकर जागता है, तब उसे कुछ भी (संसार) नहीं दिखता।"
+          ],
+          "en": [
+            "Maya has misled the soul and cast it into delusion,",
+            "Within itself it sits losing its very own Self,",
+            "In a dream, says Saami, it passes through millions of births,",
+            "Yet stripping off the veil of ignorance, it wakes and sees none of it."
+          ],
+          "poetic_hi": "माया की भूल-भुलैया में पड़कर जीव स्वयं को खो बैठा,\nअपने ही भीतर छिपे खज़ाने को बेख़बर हो रो बैठा;\nसपने में ही करोड़ों जन्मों का मेला वह भरता रहा,\nपर अज्ञान का पर्दा हटते ही जागकर सब सूना हो बैठा।",
+          "poetic_en": "Trapped by Maya's subtle spell, the soul forgets its name,\nLosing itself inside itself, it plays a shadowed game.\nAcross a dream, says Saami, it counts a million births go by;\nYet strip the veil of ignorance—nothing stays beneath the sky.",
+          "explanation_hi": "जैसे स्वप्न में व्यक्ति अनेक जन्मों और घटनाओं का अनुभव करता है पर आँख खुलते ही कुछ भी शेष नहीं रहता, वैसे ही अज्ञान का पर्दा हटने पर संसार का संपूर्ण जन्म-मरण चक्र मिट जाता है।",
+          "explanation_en": "In a dream, countless lifetimes seem vivid and urgent, yet waking erases them without a trace. Stripping off the veil of ignorance reveals that the whole cycle of imagined births never touched the Self."
+        },
+        {
+          "uid": "saami_maya_alif_005",
+          "sloka_num": 5,
+          "book_page": 2,
+          "pdf_page": 17,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.2 (PDF p.17), maya #5",
+          "variants_note": "san_0570 fn: v2 darya (Ko)",
+          "lines_dev": [
+            "माया भुलाई, विधो जीउ भरम में,",
+            "पाण पांहिंजो पाण में, वीठो विञाई,",
+            "अण हूंदी दरियाह में, ग़ोता नितु खाई,",
+            "मुंहं मड़हीअ पाई, सामी ॾिसी कीनकी।"
+          ],
+          "lines_roman": [
+            "māyā bhulāī, vidho jīu bharama meṁ,",
+            "pāṇa pāṁhiṁjo pāṇa meṁ, vīṭho viñāī,",
+            "aṇa hūṁdī dariyāha meṁ, ġhotā nitu khāī,",
+            "muṁhaṁ maṛhīa pāī, sāmī ɗisī kīnakī."
+          ],
+          "hi": [
+            "माया ने भटकाकर जीव को भ्रम में डाल दिया है,",
+            "वह अपने ही भीतर अपने असली स्वरूप को गँवा बैठा है,",
+            "अस्तित्वहीन दरिया में वह निरंतर गोते खाता रहता है,",
+            "अज्ञानी घेरे में मुँह छिपाए सामी को कुछ भी दिखाई नहीं देता।"
+          ],
+          "en": [
+            "Maya has misled the soul and cast it into delusion,",
+            "Seated within itself, it forfeits its own true Self,",
+            "In a non-existent ocean it keeps swallowing wave after wave,",
+            "Face buried in the earthen hut, Saami beholds nothing beyond."
+          ],
+          "poetic_hi": "माया के भरम में फँसकर जीव अपना आपा भुला बैठा,\nभीतर की दौलत अनदेखी कर बाहर आँख बिछा बैठा;\nअस्तित्वहीन इस दरिया में हर पल गोते खाता रहा,\nतन की झोपड़ी में सिमटकर सामी सत्य को गँवा बैठा।",
+          "poetic_en": "Caught inside the net of dream, the soul mislays its grace,\nSeated within its own abode, it flees its true embrace.\nSwallowing wave on phantom wave of an unreal tide,\nTucked in a narrow earthen hut, truth slips out of sight.",
+          "explanation_hi": "मनुष्य अपने भीतर ही स्थित पूर्ण सुख और सत्य को खोजे बिना बाहर की माया-लहरों में डूबता रहता है। सामी चेतावनी देते हैं कि संकीर्ण देह-दृष्टि छोड़े बिना वास्तविक बोध संभव नहीं।",
+          "explanation_en": "Although complete fulfillment rests inside, the soul sits forfeiting itself while chasing wave after unreal wave outside. Narrow body-bound vision blocks realization until inward awakening occurs."
+        },
+        {
+          "uid": "saami_maya_alif_006",
+          "sloka_num": 6,
+          "book_page": 2,
+          "pdf_page": 17,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.2 (PDF p.17), maya #6",
+          "variants_note": "san_0570 fn: v3 man (Gr); v4 vihi vinjai so (Giya)",
+          "lines_dev": [
+            "माया भुलाई, विधा जीउ भरम में,",
+            "सामी ॾिसे कोनको, मुंहं मड़हीअ पाई,",
+            "जंहिंके अविदिया निंद मों, सतिगुरु जाॻाई,",
+            "सो विही विञाई नगारो निरबाण जो।"
+          ],
+          "lines_roman": [
+            "māyā bhulāī, vidhā jīu bharama meṁ,",
+            "sāmī ɗise konako, muṁhaṁ maṛhīa pāī,",
+            "jaṁhiṁke avidiyā ninda moṁ, satiguru jāɠāī,",
+            "so vihī viñāī nagāro nirbāṇa jo."
+          ],
+          "hi": [
+            "माया ने भटकाकर जीवों को भ्रम में डाल दिया है,",
+            "देहाभिमान की झोपड़ी में मुँह ढाँपकर सामी को कोई (सत्य) नहीं दिखता,",
+            "जिसको सतगुरु अज्ञान की नींद से जगा देते हैं,",
+            "वही स्थिर होकर निर्वाण की विजय-दुंदुभी (नगाड़ा) बजाता है।"
+          ],
+          "en": [
+            "Maya has misled souls and thrown them into illusion,",
+            "Face hidden in the earthen shell, Saami sees no one at all,",
+            "The one whom the true Guru rouses from the sleep of ignorance,",
+            "Takes a steadfast seat and sounds the victory drum of liberation."
+          ],
+          "poetic_hi": "माया के जादू ने जीवों को गहरे संशय में घेर लिया,\nदेह की कुटिया में मुँह ढककर सत्य से मुख फेर लिया;\nपर जिस भाग्यशाली को सतगुरु ने अज्ञान-निद्रा से जगा दिया—\nउसने अचल आसन धरकर निर्वाण का डंका बजा दिया।",
+          "poetic_en": "Maya binds the multitude in clouds of false belief;\nCaged in the clay hut of the self, none sees beyond their grief.\nYet whom the Guru rouses from that heavy sleep of night,\nSits steady on the throne of peace and sounds liberation's might.",
+          "explanation_hi": "अज्ञान की गहरी नींद से सतगुरु जिसे जगा देते हैं, वह निर्वाण (परम मुक्ति) का विजय-नगाड़ा ('नगारो') बजाता है—अर्थात् मोह और जन्म-भय पर स्थिर आत्म-विजय प्राप्त कर लेता है।",
+          "explanation_en": "The seeker awakened by the Guru from ignorance's heavy sleep beats the victory drum of nirvana, signifying unshaken triumph over delusion and the dread of rebirth."
+        },
+        {
+          "uid": "saami_maya_alif_007",
+          "sloka_num": 7,
+          "book_page": 3,
+          "pdf_page": 18,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.3 (PDF p.18), maya #7",
+          "variants_note": "san_0570 p.3 clean witness text",
+          "lines_dev": [
+            "माया भुलाई, विधा जीअ जहान जा,",
+            "नाना रूप रची करे, बिना तंतु नाही,",
+            "पाणो वाणो मति खे, सुखो वधाई,",
+            "मुंहं मड़हीअ पाई, सामी ॾिसबी कोनको।"
+          ],
+          "lines_roman": [
+            "māyā bhulāī, vidhā jīa jahāna jā,",
+            "nānā rūpa racī kare, binā tantu nāhī,",
+            "pāṇo vāṇo mati khe, sukho vadhāī,",
+            "muṁhaṁ maṛhīa pāī, sāmī ɗisabī konako."
+          ],
+          "hi": [
+            "माया ने भटकाकर जगत के समस्त जीवों को भरमा दिया है,",
+            "अनेक रूप रचती है, पर असल में बिना ताने-बाने के कोई वस्त्र नहीं,",
+            "बुद्धि के सामने खाली सूत के ताने-बाने (और मिथ्या सुख) को बढ़ाकर,",
+            "अज्ञानी आवरण में मुँह ढककर सामी को कुछ भी सत्य नहीं दिखेगा।"
+          ],
+          "en": [
+            "Maya has deluded all living beings across the world,",
+            "Fashioning countless forms, though without a real thread nothing exists,",
+            "Spinning out warp and weft of empty comfort before the mind,",
+            "With face tucked inside the hut of ego, nothing true will be seen."
+          ],
+          "poetic_hi": "माया ने जग के सारे जीवों को नाना रूपों में उलझाया,\nबिना किसी असली सूत के ही कल्पना का वस्त्र सजाया;\nखाली ताने-बाने में बुद्धि को झूठे सुख की आस बँधाई,\nअज्ञानी घेरे में फँसे मन को सामी ने सार न दिख पाया।",
+          "poetic_en": "Across the world Maya weaves her forms without a thread,\nUnwinding warp and weft of dreams inside a restless head.\nShe puffs the mind with empty ease, multiplying show—\nYet trapped inside the narrow hut, truth remains below.",
+          "explanation_hi": "करघे के रूपक ('पाणो-वाणो' = ताना-बाना) से सामी दिखाते हैं कि बिना किसी वास्तविक धागे ('तंतु') के ही माया नाना रूप बुन देती है। जब बुद्धि इन झूठे सुखों के विस्तार में उलझी रहती है, तब परम सत्य दिखाई नहीं देता।",
+          "explanation_en": "Using a loom metaphor of warp and weft, Saami points out that Maya weaves countless worldly shapes without any real underlying thread. Caught in that phantom fabric of comfort, the intellect misses reality."
+        },
+        {
+          "uid": "saami_maya_alif_008",
+          "sloka_num": 8,
+          "book_page": 3,
+          "pdf_page": 18,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.3 (PDF p.18), maya #8",
+          "variants_note": "san_0570 fn: v1 kon (Ko); v2 gunatia lekhe dil me (Ko); v3 tadhan (Giya, Ko), tadi (Gr)",
+          "lines_dev": [
+            "माया भुलायो, सामी जोड़ी जीअ खे,",
+            "नांगु ॾिसे नोड़ीअ में, डोड़ूं ॾहकायो,",
+            "ॻुणतीअ लेखे दुख जी, संसे मंझि आयो,",
+            "सतिगुर समझायो, तॾे सुमझी सुरझियो पाण में।"
+          ],
+          "lines_roman": [
+            "māyā bhulāyo, sāmī joṛī jīa khe,",
+            "nāṁgu ɗise noṛīa meṁ, ḍoṛūṁ ɗahakāyo,",
+            "ɠuṇatīa lekhe dukha jī, saṁse maṁjhi āyo,",
+            "satigura samajhāyo, taɗe sumajhī surajhiyo pāṇa meṁ."
+          ],
+          "hi": [
+            "माया ने जीव को गढ़कर (बँधकर) सामी भटका दिया है,",
+            "रस्सी में साँप देखकर उसने घबराहट व दौड़-धूप से डरा दिया,",
+            "दुखों की चिंता और हिसाब-किताब में वह संशय में पड़ गया,",
+            "जब सतगुरु ने समझाया, तब समझकर वह अपने भीतर ही सुलझ गया।"
+          ],
+          "en": [
+            "Maya has misled the soul, binding it with fancied ties,",
+            "Seeing a snake in a rope, panic terrified it into flight,",
+            "Through anxious reckoning of sorrow it fell into doubt,",
+            "When the true Guru explained, it understood and grew untangled within."
+          ],
+          "poetic_hi": "माया ने जीव को गढ़कर अजब भुलावे में डाल दिया,\nरस्सी को ही साँप समझकर डर का बवाल बना लिया;\nदुख की चिंता और हिसाबों में संशय घना बढ़ता गया,\nसतगुरु के एक इशारे से सब गाँठें भीतर सुलझ गया।",
+          "poetic_en": "Bound in Maya's tangled snare, the soul took fright and ran,\nMistaking a quiet rope for snake, as anxious thoughts began.\nIn fevered reckoning of loss, doubt deepened in the chest—\nOne word from the true Guru spoke, and all lay still at rest.",
+          "explanation_hi": "जैसे रस्सी को साँप मानकर मन घबराकर भागता है और दुख की गिनती करता रहता है, वैसे ही जीव व्यर्थ के भय और संशय में फँसता है। सतगुरु केवल इतना दिखाते हैं कि वहाँ साँप नहीं, रस्सी है—और मन तुरंत शांत हो जाता है।",
+          "explanation_en": "Panic arises only because the rope is misread as a snake, breeding endless calculation of sorrow. The Guru does not fight the snake—only shows what is truly there, untangling every knot inside."
+        },
+        {
+          "uid": "saami_maya_alif_009",
+          "sloka_num": 9,
+          "book_page": 3,
+          "pdf_page": 18,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.3 (PDF p.18), maya #9",
+          "variants_note": "san_0570 fn: v4 san (Ko); v5 vihi (Ko); v6 tadhin (Ko, Giya); v7 rahi (Gr)",
+          "lines_dev": [
+            "माया भुलायो, सामी जीउ सरूप खों,",
+            "दबही मनी पाण खे, संसे मंझि आयो,",
+            "जीअं नारीअ निंद में, बालकु विञायो,",
+            "जाॻी जाॻायो, तॾे कठो कलिपत न रहियो।"
+          ],
+          "lines_roman": [
+            "māyā bhulāyo, sāmī jīu sarūpa khoṁ,",
+            "dabahī manī pāṇa khe, saṁse maṁjhi āyo,",
+            "jīaṁ nārīa ninda meṁ, bālaku viñāyo,",
+            "jāɠī jāɠāyo, taɗe kaṭho kalipata na rahiyo."
+          ],
+          "hi": [
+            "माया ने सामी जीव को उसके निज स्वरूप से भुला दिया,",
+            "स्वयं को सहमा-दीन मानकर वह संशय में पड़ गया,",
+            "जैसे कोई माँ नींद में (स्वप्न देखकर) अपना बालक खो बैठी हो,",
+            "पर जागकर जब चेती, तब उसकी कल्पना का दुःख वहीं कट गया।"
+          ],
+          "en": [
+            "Maya made the soul forget its own true nature, O Saami,",
+            "Believing itself cowed and small, it sank into doubt,",
+            "Like a mother dreaming in sleep that she had lost her child,",
+            "Upon waking to awareness, that imagined grief was cut away at once."
+          ],
+          "poetic_hi": "माया ने जीव को अपने अमर स्वरूप से दूर भुला दिया,\nदीन-हीन सहमा मानकर उसे संशय के वन में सुला दिया;\nजैसे कोई माँ सोते-सोते अपना लाल खोया जान रोए—\nआँख खुलते ही वह कल्पना का दुख पल भर में कट गया।",
+          "poetic_en": "Maya clouds the living soul until it feels so small,\nShrinking in imagined dread, forgetting it is all.\nJust as a mother dreams in sleep her cherished child is gone,\nThen wakes to find the fancied grief erased at break of dawn.",
+          "explanation_hi": "एक माँ स्वप्न में अपना बालक खो जाने के दुख से तड़पती है, पर जागते ही वह शोक तुरंत समाप्त हो जाता है क्योंकि बच्चा सुरक्षित पास ही है। इसी प्रकार जीव की हीनता और वियोग की पीड़ा केवल आत्म-विस्मृति का सपना है।",
+          "explanation_en": "Like a mother weeping in a dream over a lost child who is actually safe beside her, the soul's sense of poverty and loss vanishes the moment awakening breaks the spell of forgetfulness."
+        },
+        {
+          "uid": "saami_maya_alif_010",
+          "sloka_num": 10,
+          "book_page": 4,
+          "pdf_page": 19,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.4 (PDF p.19), maya #10",
+          "variants_note": "san_0570 fn: v1 man (Ko); v2 ki (Ko)",
+          "lines_dev": [
+            "माया महान परबलु, जीती वञी न जीअ खों,",
+            "विधो जंहिं जहान में, अण हूंदो ख़ौफ़ु ख़ललु,",
+            "उथंदे विहंदे निंद में, सामी छॾे न चलु,",
+            "को गुरमुखु रहे अचलु, जंहिं जाॻी ॾिनो पाण खे।"
+          ],
+          "lines_roman": [
+            "māyā mahāna parabalu, jītī vañī na jīa khoṁ,",
+            "vidho jaṁhiṁ jahāna meṁ, aṇa hūṁdo ḵhaufu ḵhalalu,",
+            "uthaṁde vihaṁde ninda meṁ, sāmī chaɗe na calu,",
+            "ko gurumukhu rahe acalu, jaṁhiṁ jāɠī ɗino pāṇa khe."
+          ],
+          "hi": [
+            "माया अत्यंत प्रबल है; इसे जीव अपने बल से जीत नहीं सकता,",
+            "जिसने इस जगत में अस्तित्वहीन भय और अशांति फैला दी है,",
+            "उठते-बैठते और नींद में भी, सामी, वह अपना छल नहीं छोड़ती,",
+            "कोई गुरमुख ही अडिग रहता है, जिसने जागकर स्वयं को पहचान लिया हो।"
+          ],
+          "en": [
+            "Maya is fiercely powerful; no soul easily conquers her alone,",
+            "In this world she has sown groundless fear and turmoil,",
+            "Rising, sitting, even sleeping, O Saami, she never drops her wile,",
+            "Only a rare Guru-centered seeker stands unshaken, waking to the Self."
+          ],
+          "poetic_hi": "बड़ी बलवती माया है, अपने बल कोई जीत न पाता,\nअस्तित्वहीन भय फैलाकर सबको अशांत बना जाता;\nउठते-बैठते, सोते-जागते भी इसका छल कभी न छूटे—\nबस जागृत गुरमुख अचल रहे, जो निज स्वरूप को पहचाने।",
+          "poetic_en": "Fierce is Maya's sovereign sway; none conquers her by might;\nShe scatters groundless dread and storms by day and through the night.\nRising, sitting, even asleep, she never drops her snare—\nOnly the Guru-anchored soul wakes free and unshaken there.",
+          "explanation_hi": "माया का प्रभाव केवल जागृत अवस्था तक नहीं, बल्कि उठते-बैठते और नींद तक में व्याप्त रहता है। इसलिए केवल आत्म-ज्ञान में स्थित 'गुरमुख' ही अचल रह पाता है, जो अपनी पहचान देह से नहीं बल्कि चेतना से करता है।",
+          "explanation_en": "Maya operates relentlessly—rising, sitting, even asleep. Only a 'Gurmukh' (one anchored in the Guru's teaching and awake to the Self) stands unshaken amid her constant restlessness."
+        },
+        {
+          "uid": "saami_maya_alif_011",
+          "sloka_num": 11,
+          "book_page": 4,
+          "pdf_page": 19,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.4 (PDF p.19), maya #11",
+          "variants_note": "san_0570 fn: v3 hundi (Ko); v4 ki (Ko); absent in Kauromal printed edition",
+          "lines_dev": [
+            "महान चलु परबलु, माया महबूबनि जी,",
+            "विधो जंहिं जहान में, नाना भाउ ख़ललु,",
+            "सामी चढ़ियो सभु खे, अण हूंदो अमलु,",
+            "पांहिंजो पाण पतलु, ॾेई बिना पाण खे।"
+          ],
+          "lines_roman": [
+            "mahāna calu parabalu, māyā mahabūbani jī,",
+            "vidho jaṁhiṁ jahāna meṁ, nānā bhāu ḵhalalu,",
+            "sāmī caṛhiyo sabhu khe, aṇa hūṁdo amalu,",
+            "pāṁhiṁjo pāṇa patalu, ɗeī binā pāṇa khe."
+          ],
+          "hi": [
+            "प्रियतम प्रभु की यह माया बड़ी प्रबल और छलमयी है,",
+            "जिसने जगत में भाँति-भाँति के विकार और अशांति डाल दी है,",
+            "सामी कहते हैं कि सबको एक अस्तित्वहीन नशा-सा चढ़ा है,",
+            "अपने आप को छोड़कर ही जीव ने अपनी पहचान मान रखी है।"
+          ],
+          "en": [
+            "Mighty and full of wiles is the Maya of the Beloved Lord,",
+            "She has cast manifold moods of unrest across the world,",
+            "Says Saami, an un-existent intoxication has mounted over all,",
+            "Making each one claim a guise far apart from the true Self."
+          ],
+          "poetic_hi": "प्रियतम प्रभु की यह माया कैसी छलभरी और प्रचंड है,\nजिसने जग में नाना रंगों का उत्पात रचा अखंड है;\nसामी कहते हैं सबको एक अद्भुत नशा चढ़ा हुआ है—\nनिज आत्मा को छोड़कर ही झूठी पहचान गढ़े हुए है।",
+          "poetic_en": "Mighty and wily is the play the Beloved's Maya stages;\nShe stirs a hundred restless moods across the turning ages.\nAn unreal stupor mounts the mind of everyone alive,\nForgetting what they truly are while chasing shades that thrive.",
+          "explanation_hi": "यहाँ माया को प्रियतम प्रभु की ही शक्ति ('माया महबूबनि जी') कहकर सामी सूफी-वेदांत दृष्टि जोड़ते हैं—जिसने सारे जगत पर एक ऐसा नशा चढ़ा दिया है जिससे जीव अपने असली स्वरूप के अतिरिक्त अन्य रूप मान बैठता है।",
+          "explanation_en": "Calling Maya the power of the Beloved Lord unites Sufi and Vedantic thought: her intoxicating spell makes every being assume a borrowed identity apart from the real Self."
+        },
+        {
+          "uid": "saami_maya_alif_012",
+          "sloka_num": 12,
+          "book_page": 4,
+          "pdf_page": 19,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.4 (PDF p.19), maya #12",
+          "variants_note": "san_0570 fn: absent in Kauromal printed edition",
+          "lines_dev": [
+            "आहे चलु परबलु, माया महबूबनि जी,",
+            "जंहिं अण हूंदो जोड़ी विधो, नाना भाउ ख़ललु,",
+            "सामी चढ़ियो सभु खे, अविदिया जो अमलु,",
+            "को विरलो जनु अचलु, जो रहे गुर गियान सां।"
+          ],
+          "lines_roman": [
+            "āhe calu parabalu, māyā mahabūbani jī,",
+            "jaṁhiṁ aṇa hūṁdo joṛī vidho, nānā bhāu ḵhalalu,",
+            "sāmī caṛhiyo sabhu khe, avidiyā jo amalu,",
+            "ko viralo janu acalu, jo rahe gur giyāna sāṁ."
+          ],
+          "hi": [
+            "प्रियतम प्रभु की माया बड़ी छलपूर्ण और बलवती है,",
+            "जिसने अस्तित्वहीन जग रचकर नाना प्रकार के उपद्रव खड़े किए हैं,",
+            "सामी कहते हैं कि सभी पर अज्ञान का नशा चढ़ा हुआ है,",
+            "कोई विरला ही जन अडिग रहता है, जो गुरु-ज्ञान के संग टिका हो।"
+          ],
+          "en": [
+            "Formidable and deceptive is the Maya of the Beloved Lord,",
+            "Conjuring unreal forms, she has stirred manifold unrest,",
+            "Says Saami, the spell of ignorance has seized everyone,",
+            "Only a rare soul stays unshaken, abiding in the Guru's wisdom."
+          ],
+          "poetic_hi": "प्रभु की यह माया अजेय है, छल इसका बड़ा विशाल है,\nअसत्य दृश्य रचकर फैलाती नाना भ्रम का जाल है;\nअज्ञान के इस नशे से जग भर का मन डगमगा गया—\nगुरु-ज्ञान में टिका विरला ही अडिग रहा बेमिसाल है।",
+          "poetic_en": "Formidable the Beloved's veil, conjuring worlds from air,\nSowing turmoil everywhere within her shifting glare.\nDrunk upon nescience, every heart sways blindly to and fro;\nRare is the soul who stands unmoved in wisdom's quiet glow.",
+          "explanation_hi": "संसार के नाना प्रकार के उपद्रव और विकार उसी अज्ञान के नशे की उपज हैं। बाह्य साधनों से नहीं, केवल गुरु-ज्ञान के साथ टिकने वाला विरला साधक ही इस प्रचंड आवेग में स्थिर रह पाता है।",
+          "explanation_en": "All worldly turmoil flows from the intoxication of nescience. Neither willpower nor noise quiets it; only the rare seeker steadied in the Guru's wisdom stays unmoved."
+        },
+        {
+          "uid": "saami_maya_alif_013",
+          "sloka_num": 13,
+          "book_page": 5,
+          "pdf_page": 20,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.5 (PDF p.20), maya #13",
+          "variants_note": "san_0570 p.5; resolved fn.3: yumi (glossed in witness as 'kama-jita' / conqueror of desire, cognate with Skt. yamin/yama)",
+          "lines_dev": [
+            "माया महान परबलु, तरी सघे कोन को,",
+            "जंहिं सदा, साधक जोॻी, जती, यूमि भुलाया,",
+            "मनी बिना पाण खे, कलिपत जी काया,",
+            "सतिगुर छॾाया, से सामी छुटा दुख खों।"
+          ],
+          "lines_roman": [
+            "māyā mahāna parabalu, tarī saghe kona ko,",
+            "jaṁhiṁ sadā, sādhaka joɠī, jatī, yūmi bhulāyā,",
+            "manī binā pāṇa khe, kalipata jī kāyā,",
+            "satigura chaɗāyā, se sāmī chuṭā dukha khoṁ."
+          ],
+          "hi": [
+            "माया अत्यंत प्रबल है; इसे कोई अपने बल से पार नहीं कर सकता,",
+            "जिसने सदा साधकों, योगियों, ब्रह्मचारियों और कामजित तपस्वियों को भी भुला दिया,",
+            "अपने वास्तविक स्वरूप को छोड़कर इस काल्पनिक काया को अपना मान बैठी,",
+            "सामी कहते हैं—जिन्हें सतगुरु ने छुड़ाया, वे ही दुख से मुक्त हुए।"
+          ],
+          "en": [
+            "Maya is fiercely strong; no one can cross over by sheer force,",
+            "She has ever led astray seekers, yogis, celibates, and conquerors of desire,",
+            "Making them take an imagined body for reality beyond the Self,",
+            "Only those freed by the true Guru escape sorrow, says Saami."
+          ],
+          "poetic_hi": "माया अति प्रबल है, इसे कोई सरलता से तर नहीं सकता,\nसाधक, योगी, ब्रह्मचारी, कामजित भी इससे बच नहीं सकता;\nसच्चा स्वरूप भूल सब काल्पनिक देह को अपना मान बैठे—\nसामी! सतगुरु जिसे छुड़ाएँ, वही दुख-सागर से पार उतर सकता।",
+          "poetic_en": "No strength of arm can ford the stream of Maya's heavy tide;\nSages, yogis, vowed ascetics have wandered far and wide.\nTaking a fancied mortal frame for all they truly are—\nWhom the true Guru frees alone escapes grief's bitter scar.",
+          "explanation_hi": "साधक, योगी, ब्रह्मचारी और कामजित ('यूमि') तपस्वी तक अपनी अहं-बुद्धि के कारण माया से भ्रमित हो सकते हैं। सामी ज़ोर देते हैं कि अहंकार को देह न मानकर केवल सतगुरु की कृपा से ही दुखों से वास्तविक मुक्ति मिलती है।",
+          "explanation_en": "Even practiced yogis, celibates, and self-disciplined ascetics ('yumi') can fall into identifying with the imagined body. True liberation from suffering comes not through austere pride, but through the Guru's grace."
+        },
+        {
+          "uid": "saami_maya_alif_014",
+          "sloka_num": 14,
+          "book_page": 5,
+          "pdf_page": 20,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.5 (PDF p.20), maya #14",
+          "variants_note": "san_0570 p.5 3-line sloka",
+          "lines_dev": [
+            "महान परबलु ॼाणु, माया महबूबनि जी,",
+            "सामी सभकंहिं जो, जंहिं भुलायो पाण,",
+            "साखी रहे साणु, सो नज़र अचे कीन खे।"
+          ],
+          "lines_roman": [
+            "mahāna parabalu ʄāṇu, māyā mahabūbani jī,",
+            "sāmī sabhakaṁhiṁ jo, jaṁhiṁ bhulāyo pāṇa,",
+            "sākhī rahe sāṇu, so nazari ace kīna khe."
+          ],
+          "hi": [
+            "प्रियतम प्रभु की माया को अत्यंत प्रबल समझो,",
+            "ओ सामी! जिसने हर एक को अपने निज स्वरूप से भुला दिया है,",
+            "जो साक्षी (चेतन द्रष्टा) सबके संग रहता है, वह किसी को दिखता नहीं।"
+          ],
+          "en": [
+            "Know well how mighty is the Maya of the Beloved Lord,",
+            "O Saami, she has made every being forget its true Self,",
+            "Though the silent Witness abides with all, no eye beholds It."
+          ],
+          "poetic_hi": "प्रियतम प्रभु की माया की शक्ति को बहुत प्रबल जान,\nसामी! जिसने हर प्राणी को भुला दी अपनी पहचान;\nजो चेतन साक्षी सदा साथ है, वह आँख को दिखता नहीं—\nभ्रम-आवरण के पार वही एक अखंड सत्ता पहचान।",
+          "poetic_en": "Measure well how potent stands the Maya of the Lord,\nWho dims the memory of Self in every heart abroad.\nThough the silent Witness dwells forever close beside,\nNo restless eye beholds the One whom swirling shadows hide.",
+          "explanation_hi": "प्रत्येक प्राणी के भीतर 'साक्षी' (चैतन्य द्रष्टा) सदा उपस्थित रहता है, परंतु माया की शक्ति से लोग स्वयं को ही भूल जाते हैं और उस निकटतम दृष्टा को देख नहीं पाते।",
+          "explanation_en": "The silent Witness ('sakhi') abides eternally with every being, yet Maya makes the mind forget its own nature so completely that it overlooks what is closest of all."
+        },
+        {
+          "uid": "saami_maya_alif_015",
+          "sloka_num": 15,
+          "book_page": 5,
+          "pdf_page": 20,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.5 (PDF p.20), maya #15",
+          "variants_note": "san_0570 p.5 clean witness text",
+          "lines_dev": [
+            "चलु परबलु आहे, माया महबूबनि जी,",
+            "ॾिठा ॿुधा कीनकी, से वहण वहाई,",
+            "विझी ॼारु भरम जो, भला भुलाई,",
+            "पांहिंजा कीऊं काई, कंहिंजी चले कान का।"
+          ],
+          "lines_roman": [
+            "calu parabalu āhe, māyā mahabūbani jī,",
+            "ɗiṭhā ɓudhā kīnakī, se vahaṇa vahāī,",
+            "vijhī ʄāru bharama jo, bhalā bhulāī,",
+            "pāṁhiṁjā kīūṁ kāī, kaṁhiṁjī cale kāna kā."
+          ],
+          "hi": [
+            "प्रियतम प्रभु की माया बड़ी छलपूर्ण और प्रबल है,",
+            "न देखी, न सुनी—ऐसी विचित्र धाराएँ वह बहा देती है,",
+            "भ्रम का जाल बिछाकर भले-भले साधकों को भटका देती है,",
+            "अपनी चतुर चालों के आगे किसी की कोई युक्ति नहीं चलती।"
+          ],
+          "en": [
+            "Wily and overpowering is the Maya of the Beloved Lord,",
+            "Unseen, unheard currents she sweeps swiftly across the world,",
+            "Casting the net of illusion, she leads even the noble astray,",
+            "Against her schemes, no device of anyone can prevail."
+          ],
+          "poetic_hi": "बड़ी छलमयी और प्रबल है प्रभु की माया की धार,\nअनदेखे-अनसुने प्रवाहों में बहा लेती सारा संसार;\nभ्रम का जाल बिछाकर भले-भले साधकों को भटकाती—\nउसकी अद्भुत चाल के आगे चल न सके किसी का वार।",
+          "poetic_en": "Unseen, unheard the currents sweep where Maya's wiles prevail,\nCasting the net of fantasy till noble seekers fail.\nAgainst the schemes she quietly spins throughout the shifting night,\nNo mortal craft can hold its ground or stand against her might.",
+          "explanation_hi": "माया ऐसी अनदेखी-अनसुनी धाराएँ बहाती है जिनसे भले-भले विवेकशील लोग भी भ्रमित हो जाते हैं। मानवीय चतुराई से उसे जीतना संभव नहीं; केवल आत्म-बोध और विनम्र समर्पण ही सुरक्षित मार्ग है।",
+          "explanation_en": "Maya drives subtle, unseen currents capable of sweeping away even noble minds. Cleverness cannot outmaneuver her; only awakening and humble surrender carry a seeker past her net."
+        },
+        {
+          "uid": "saami_maya_alif_016",
+          "sloka_num": 16,
+          "orig_sloka_num": 16,
+          "sub_section": "Maya (Alif)",
+          "book_page": 6,
+          "pdf_page": 21,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.6 (PDF p.21), Maya (Alif) #16",
+          "variants_note": "var. वर्ध (को); चतो (को, गिया), चती (गर) for छुटे",
+          "lines_dev": [
+            "सभोई संसारु, माया कियो वसि पांहिंजी,",
+            "खाली छॾियाईं कोन को, जुवानु बिरुधा ऐं ॿारु,",
+            "विझी ॼारु भरम जो, कियाईं खलक़ ख़ुआरु,",
+            "को सामी पुरिखु सचारु, जाॻी छुटे जिन कोन।"
+          ],
+          "lines_roman": [
+            "sabhoī saṁsāru, māyā kiyo vasi pāṁhiṁjī,",
+            "khālī chaɗiyāīṁ kona ko, juvānu birudhā aiṁ ɓāru,",
+            "vijhī ɉāru bharama jo, kiyāīṁ khalaqa khuāru,",
+            "ko sāmī purikhu sacāru, jāɠī chuṭe jina kona."
+          ],
+          "hi": [
+            "संपूर्ण संसार को माया ने अपने वश में कर लिया है,",
+            "युवा, वृद्ध और बालक—किसी को भी उसने खाली (मुक्त) नहीं छोड़ा,",
+            "भ्रम का जाल फैलाकर उसने सारी सृष्टि को भटकाकर दुखी किया,",
+            "ओ सामी! कोई विरला सत्यनिष्ठ पुरुष ही जागकर इन (फंदों) से छूट पाता है।"
+          ],
+          "en": [
+            "Maya has brought the entire world under her sway,",
+            "She has spared no one—neither youth, nor aged, nor child,",
+            "Casting the net of illusion, she has driven creation to ruin,",
+            "Only some rare truthful sage, O Saami, wakes and slips free of these snares."
+          ],
+          "poetic_hi": "सारा का सारा जग माया ने अपने ही वश में कर डाला,\nबच्चा, बूढ़ा या हो नौजवान—बचा न कोई एक भी मतवाला;\nभ्रम का गहरा जाल बिछाकर दुनिया को इसने यूँ बेकल किया,\nकोई सच्चा साधक ही जाग उठा, सामी! तब टूटा इसका ताला।",
+          "poetic_en": "All of the wide world Maya holds fast beneath her hand;\nNeither youth nor elder nor child goes free across the land.\nCasting the net of error, she leaves creation worn and frayed—\nTill some rare truthful soul awakes and breaks the snare she laid.",
+          "explanation_hi": "सामी दिखाते हैं कि माया आयु या अवस्था का भेद नहीं करती—बचपन से वृद्धावस्था तक हर मन भ्रम-जाल में उलझता है। मुक्ति केवल जागृति और सत्यनिष्ठ विवेक से मिलती है।",
+          "explanation_en": "Maya spares no stage of life, trapping child, youth, and elder alike inside illusion's net. Only awakening and unwavering devotion to truth undo her hold."
+        },
+        {
+          "uid": "saami_maya_alif_017",
+          "sloka_num": 17,
+          "orig_sloka_num": 17,
+          "sub_section": "Maya (Alif)",
+          "book_page": 6,
+          "pdf_page": 21,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.6 (PDF p.21), Maya (Alif) #17",
+          "variants_note": "var. वरध (को); चतो (को, गिया), चती (गर); वॾा ॿली (गर, गिया); ॾंडवत ॾूरों करे (गर, गिया)",
+          "lines_dev": [
+            "सभु संसारु छली, माया कियो वसि पांहिंजी,",
+            "सामी सुपीरिन जी, विठी राह मली,",
+            "ॿली ॿलु हारी रहिया, कंहिंजी कान चली,",
+            "जंहिंके सचु पली, तंहिंके ॾूरों ॾंडवत करे।"
+          ],
+          "lines_roman": [
+            "sabhu saṁsāru chalī, māyā kiyo vasi pāṁhiṁjī,",
+            "sāmī supīrina jī, viṭhī rāha malī,",
+            "ɓalī ɓalu hārī rahiyā, kaṁhiṁjī kāna calī,",
+            "jaṁhiṁke sacu palī, taṁhiṁke ɗūroṁ ɗaṁḍavata kare."
+          ],
+          "hi": [
+            "समस्त संसार को मोहित व छलकर माया ने अपने वश में कर लिया,",
+            "ओ सामी! उसने परम प्रियतम (प्रभु) का मार्ग तक घेरकर रोक लिया,",
+            "बड़े-बड़े बलशाली अपना बल हार बैठे, किसी की एक न चली,",
+            "परंतु जिसके पास सत्य की पूँजी (पल्ले) है, उसे वह दूर से ही दंडवत करती है।"
+          ],
+          "en": [
+            "Deceiving the whole world, Maya brought it under her control,",
+            "O Saami, she even occupied and blocked the Beloved's path,",
+            "The mightiest champions lost their strength—none prevailed against her,",
+            "Yet to the one who holds Truth in hand, she bows prostrate from afar."
+          ],
+          "poetic_hi": "जग भर को छल-मोह में बाँधे, माया ने अपना राज चलाया,\nसामी! प्रियतम तक जाने वाला सीधा रास्ता भी उसने छेंक दिखाया;\nबड़े-बड़े सूरमा बल हार बैठे, किसी की चाल न आगे चली—\nपर जिसने सत्य पल्ले बाँधा, उसे वह दूर से ही शीश झुकाया।",
+          "poetic_en": "Beguiling all the world, Maya has claimed it for her own;\nShe stands across the Beloved's road where seekers walk alone.\nGreat champions spend their vaunted might, yet none can win the fight—\nStill, from afar she bows her head to one who walks in Truth's clear light.",
+          "explanation_hi": "बल और हठ से माया को नहीं जीता जा सकता; वह प्रभु-मार्ग की सबसे बड़ी अड़चन है। पर सत्य-निष्ठ साधक के आगे वही प्रबल माया स्वयं नतमस्तक हो जाती है।",
+          "explanation_en": "Brute willpower fails before Maya, who even blocks the road toward the Beloved. Yet the moment a seeker truly possesses Truth, Maya bows down from afar."
+        },
+        {
+          "uid": "saami_maya_alif_018",
+          "sloka_num": 18,
+          "orig_sloka_num": 18,
+          "sub_section": "Maya (Alif)",
+          "book_page": 6,
+          "pdf_page": 21,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.6 (PDF p.21), Maya (Alif) #18",
+          "variants_note": "gl. संधो = हद/सीमा; अच = निर्मलता, अथाह इकाई/वदहत",
+          "lines_dev": [
+            "सारो जॻु अंधो, थियो माया जी मोह में,",
+            "विझी वेठा पाण खे, बिना सुमझ संधो,",
+            "को आशिक़ु चढ़ियो अच ते, जाणी दौड़ दंधो,",
+            "वारी कपितु कंधो, सामी मिलियो सरूप सां।"
+          ],
+          "lines_roman": [
+            "sāro jaɠu aṁdho, thiyo māyā jī moha meṁ,",
+            "vijhī veṭhā pāṇa khe, binā sumajha saṁdho,",
+            "ko āśiqu caṛhiyo aca te, jāṇī dauṛa daṁdho,",
+            "vārī kapitu kaṁdho, sāmī miliyo sarūpa sāṁ."
+          ],
+          "hi": [
+            "सारा जगत माया के मोह में अंधा हो गया है,",
+            "बिना समझ के ही जीव अपने ऊपर संकीर्ण सीमा (परदा) डालकर बैठ गया,",
+            "कोई विरला प्रेमी (आशिक़) सांसारिक दौड़-धंधा जानकर उस अचल निर्मल एकता पर चढ़ गया,",
+            "कपट का बोझ उतारकर, सामी कहते हैं, वह अपने निज स्वरूप से मिल गया।"
+          ],
+          "en": [
+            "The entire world has gone blind in attachment to Maya,",
+            "Unwittingly souls have fenced themselves inside a narrow limit,",
+            "Some rare lover, seeing the worldly race as mere toil, climbed to pure Oneness,",
+            "Casting off the burden of deceit, says Saami, he met his own true Form."
+          ],
+          "poetic_hi": "माया के मोह में सारा जग आँख मूँदकर अंधा बैठा,\nबिन समझे ही अपने चारों ओर हद की दीवार उठा बैठा;\nकोई आशिक़ सांसारिक दौड़ को व्यर्थ समझ अखंड पर जा चढ़ा,\nछल-कपट का बोझ उतार सामी अपने ही रूप से मिल बैठा।",
+          "poetic_en": "Blinded by attachment's mist, the world goes stumbling by,\nShutting itself inside tight walls without once asking why.\nOne lover sees the frantic chase as empty toil and strain—\nThrows off deceit and climbs to Oneness, finding Self again.",
+          "explanation_hi": "'अच' का अर्थ निर्मल, अखंड एकता (अद्वैत स्थिति) है। अधिकांश लोग अज्ञान से अपनी ही सीमाएँ रचकर अंधे हो जाते हैं; सच्चा प्रेमी दौड़-धूप छोड़कर कपट उतार देता है और स्वरूप में लीन हो जाता है।",
+          "explanation_en": "'Aca' denotes stainless, undivided Oneness. Blinded souls build imaginary walls around themselves, while the rare lover dismisses worldly bustle, drops deceit, and merges into the true Self."
+        },
+        {
+          "uid": "saami_maya_alif_019",
+          "sloka_num": 19,
+          "orig_sloka_num": 19,
+          "sub_section": "Maya (Alif)",
+          "book_page": 7,
+          "pdf_page": 22,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.7 (PDF p.22), Maya (Alif) #19",
+          "variants_note": "var. जेका (गिया), कान (गिया), करे (को); gl. सम = एक जैसा/समदर्शी",
+          "lines_dev": [
+            "सारो जॻु झुरे, तो माया कारणु मन में,",
+            "जंहिंके ॾाइणि ॾींहं में, फकल सां फिरे,",
+            "को नेही नाराइण कों, दरसन दानु घुरे,",
+            "परची प्रेम पुरी, सामी वेठो सम थी।"
+          ],
+          "lines_roman": [
+            "sāro jaɠu jhure, to māyā kāraṇu mana meṁ,",
+            "jaṁhiṁke ɗāiṇi ɗīṁhaṁ meṁ, phakala sāṁ phire,",
+            "ko nehī nārāiṇa koṁ, darasana dānu ghure,",
+            "paracī prema purī, sāmī veṭho sama thī."
+          ],
+          "hi": [
+            "सारा जगत अपने मन में माया के कारण घुल-घुलकर दुखी हो रहा है,",
+            "जिसकी यह डाइन दिन-दहाड़े छल-फ़रेब के साथ घेरे घूमती है,",
+            "कोई विरला प्रेमी नारायण से केवल दर्शन के दान की याचना करता है,",
+            "प्रेम में परिचित व लीन होकर, सामी कहते हैं, वह समदर्शी होकर स्थिर बैठ गया।"
+          ],
+          "en": [
+            "The whole world pines in sorrow inside the mind on account of Maya,",
+            "Whom that witch stalks in broad daylight with tricks and deceit,",
+            "Some rare devoted lover begs Narayana for the gift of His vision alone,",
+            "Attuned to love, says Saami, he abides seated in unbroken equipoise."
+          ],
+          "poetic_hi": "माया के पीछे सारा संसार मन ही मन में घुलता है,\nयह डाइन दिन के उजाले में छल-जाल बिछाती फिरती है;\nकोई सच्चा प्रेमी नारायण से बस दर्शन का वर माँगे—\nप्रेम की राह पर चलकर सामी समभाव में अटल टिकता है।",
+          "poetic_en": "Through Maya's pull the grieving world wastes quietly inside,\nAs she—a witch in open day—stalks past with snares to hide.\nOne faithful lover asks of God no boon except His sight,\nAnd steeped in love, says Saami, sits in poised and even light.",
+          "explanation_hi": "संसार के अधिकतर दुख बाह्य नहीं बल्कि मन में बैठी माया की कामना से उपजते हैं। प्रेमी साधक न धन माँगता है न यश—केवल प्रभु-दर्शन से उसे स्थायी समत्व मिल जाता है।",
+          "explanation_en": "Most grief is bred inside the mind by Maya's day-long deceptions. Asking Narayana for nothing other than His vision brings the lover steadfast equanimity."
+        },
+        {
+          "uid": "saami_maya_alif_020",
+          "sloka_num": 20,
+          "orig_sloka_num": 20,
+          "sub_section": "Maya (Alif)",
+          "book_page": 7,
+          "pdf_page": 22,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.7 (PDF p.22), Maya (Alif) #20",
+          "variants_note": "gl. दंगह = नमूना/ढंग; ॾथी = चोर जैसी चालबाज़; कथी = कथ्या/काट डाली",
+          "lines_dev": [
+            "सारी वसि लथी, माया मोह ममत सां,",
+            "कंहिंके छॾे कीनकी, बिना दंगह ॾथी,",
+            "को नेही वेस निकिरी, कीरी कलप कथी,",
+            "सामी पियो छुटे, जनम मरण जे ॾुख कों।"
+          ],
+          "lines_roman": [
+            "sārī vasi lathī, māyā moha mamata sāṁ,",
+            "kaṁhiṁke chaɗe kīnakī, binā daṁgaha ɗathī,",
+            "ko nehī vesa nikirī, kīrī kalapa kathī,",
+            "sāmī piyo chuṭe, janama maraṇa je ɗukha koṁ."
+          ],
+          "hi": [
+            "समूची सृष्टि माया की मोह-ममता के वश में आ गई,",
+            "चोर की तरह बिना किसी बंधे ढंग के वह किसी को भी नहीं छोड़ती,",
+            "कोई प्रेमी इस वेष (भ्रम) से बाहर निकलकर कल्पित विचारों को काट देता है,",
+            "ओ सामी! वही जन्म-मरण के दुख से मुक्त हो जाता है।"
+          ],
+          "en": [
+            "All has fallen under the spell of Maya's infatuation and mineness,",
+            "Cunning as a thief without fixed form, she leaves no one untouched,",
+            "Some rare lover steps outside her guise and cuts through fancied schemes,",
+            "And, says Saami, breaks free from the anguish of birth and death."
+          ],
+          "poetic_hi": "मोह और ममता के जाल में दुनिया सारी बंधी पड़ी,\nचोर सी बेढंगी माया किसी को न छोड़े एक घड़ी;\nकोई प्रेमी इस वेश से निकलकर झूठे विकल्प काट डाले,\nसामी! जन्म-मरण की पीड़ा से वही मुक्त हो जाए खड़ी।",
+          "poetic_en": "All fall beneath the heavy spell of fondness and 'my own';\nLike a shape-shifting thief, Maya lets no living soul alone.\nOne lover walks outside her mask and cuts her fancies thin—\nThen frees himself from birth and death, and all the grief therein.",
+          "explanation_hi": "माया किसी एक निश्चित रूप में नहीं आती—वह हर व्यक्ति की कमज़ोरी के अनुसार नया वेश धरती है। कल्पित विचारों ('कलप') का त्याग ही आवागमन के दुख को काटता है।",
+          "explanation_en": "Maya wears no single disguise; like a cunning thief she matches every heart's weakness. Stepping clear of imagined constructs ends the sorrow of rebirth."
+        },
+        {
+          "uid": "saami_maya_alif_021",
+          "sloka_num": 21,
+          "orig_sloka_num": 21,
+          "sub_section": "Maya (Alif)",
+          "book_page": 7,
+          "pdf_page": 22,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.7 (PDF p.22), Maya (Alif) #21",
+          "variants_note": "gl. पंज = काम, क्रोध, लोभ, मोह, अहंकार",
+          "lines_dev": [
+            "कुठी खलक़ अंधी, माया मोह ममत सां,",
+            "मिरग तिरसना जे जल में, वञी सभ वहंदी,",
+            "विरले कंहिं गुरमुख लधी, करिपा साधु संदी,",
+            "ॿानिआं जंहिं ॿधी, पंजई किया वसि पांहिंजी।"
+          ],
+          "lines_roman": [
+            "kuṭhī khalaqa aṁdhī, māyā moha mamata sāṁ,",
+            "miraga tirasanā je jala meṁ, vañī sabha vahaṁdī,",
+            "virale kaṁhiṁ guramukha ladhī, karipā sādhu saṁdī,",
+            "ɓāniāṁ jaṁhiṁ ɓadhī, paṁjaī kiyā vasi pāṁhiṁjī."
+          ],
+          "hi": [
+            "माया की मोह-ममता से अंधी सृष्टि मारी जा रही है,",
+            "मृगतृष्णा के झूठे जल में सब बही जा रही है,",
+            "किसी विरले गुरमुख ने साधु की कृपा पा ली,",
+            "जिसने काम-क्रोधादि पाँचों विकारों को बंदी बनाकर अपने वश में कर लिया।"
+          ],
+          "en": [
+            "Struck down and blinded by Maya's clinging attachment, humanity suffers,",
+            "All drift away swept inside the mirage-water of craving,",
+            "Only some rare Gurmukh receives the grace of a true saint,",
+            "And binding them like captives, brings all five inner foes under control."
+          ],
+          "poetic_hi": "मोह-ममता में अंधी दुनिया रोज़ छली और मारी जाती है,\nमृगतृष्णा की झूठी धार में सबकी नाव बहाई जाती है;\nकिसी विरले गुरमुख को संत की कृपा ऐसी मिल गई—\nपाँचों विकार बंदी बनाकर अपने वश में रख लेता है।",
+          "poetic_en": "Blinded by clinging fondness, the crowd is struck and slain,\nSwept off inside the shimmer of a desert's phantom rain.\nOne rare disciple wins the grace a saintly soul imparts,\nAnd chains all five old enemies inside the captive heart.",
+          "explanation_hi": "संत-कृपा से मिला गुरमुख पाँचों आंतरिक शत्रुओं—काम, क्रोध, लोभ, मोह और अहंकार—को हराकर अपना दास बना लेता है, जिससे तृष्णा की बाढ़ उसे बहा नहीं पाती।",
+          "explanation_en": "Through a saint's grace, the rare Gurmukh ceases drifting in mirage-desires and binds the five classic adversaries—lust, anger, greed, delusion, and pride—under disciplined mastery."
+        },
+        {
+          "uid": "saami_maya_alif_022",
+          "sloka_num": 22,
+          "orig_sloka_num": 22,
+          "sub_section": "Maya (Alif)",
+          "book_page": 8,
+          "pdf_page": 23,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.8 (PDF p.23), Maya (Alif) #22",
+          "variants_note": "gl. क़रारु = आराम/शांति",
+          "lines_dev": [
+            "सारी खलक़ ख़ुआरु, रहे माया मोह में,",
+            "उथंदी वहंदी निंड में, करे कीन क़रारु,",
+            "विरलो को गुरमुखु बचियो, सामी चए सचारु,",
+            "ॾिठो जंहिं दीदारु, पांहिंजी अखियन पांहिंजो।"
+          ],
+          "lines_roman": [
+            "sārī khalaqa khuāru, rahe māyā moha meṁ,",
+            "uthaṁdī vahaṁdī niṁḍa meṁ, kare kīna qarāru,",
+            "viralo ko guramukhu baciyo, sāmī cae sacāru,",
+            "ɗiṭho jaṁhiṁ dīdāru, pāṁhiṁjī akhiyana pāṁhiṁjo."
+          ],
+          "hi": [
+            "सारी सृष्टि माया के मोह में पड़कर दुखी व व्यथित रहती है,",
+            "उठते-बैठते अज्ञान की नींद में उसे ज़रा भी चैन नहीं मिलता,",
+            "सामी कहते हैं, कोई विरला सच्चा गुरमुख ही बच निकला,",
+            "जिसने अपनी ही आँखों से अपना निज दर्शन (आत्म-साक्षात्कार) कर लिया।"
+          ],
+          "en": [
+            "All creation remains distressed inside attachment to Maya,",
+            "Rising and sitting in the sleep of ignorance, it finds no peace at all,",
+            "Only some rare truthful Gurmukh escaped, says Saami,",
+            "The one who beheld with his own eyes the vision of his own Self."
+          ],
+          "poetic_hi": "माया के मोह में पड़कर सारा जग बेचैन फिरे,\nउठते-बैठते बेसुधी नींद में पल भर सुख न मिले;\nकोई विरला सच्चा गुरमुख सामी इस बंधन से बचा—\nजिसने अपनी ही आँखों से अपना दीदार किया रे।",
+          "poetic_en": "Torn by attachment's fever, creation knows no ease;\nRising or resting in its sleep, the restless heart can't cease.\nSome rare and truthful Gurmukh alone escaped the night—\nThe one who saw his very Self before his own clear sight.",
+          "explanation_hi": "सच्ची शांति बाहर की चीज़ों में नहीं है; अज्ञान की नींद में दौड़ने वाला मन कभी चैन नहीं पाता। आत्म-दर्शन ('दीदारु पांहिंजो') ही परम विश्रांति का द्वार है।",
+          "explanation_en": "Restlessness accompanies the sleep of ignorance everywhere we sit or stand. Real peace arrives only in the rare Gurmukh's direct, firsthand vision of the Self."
+        },
+        {
+          "uid": "saami_maya_alif_023",
+          "sloka_num": 23,
+          "orig_sloka_num": 23,
+          "sub_section": "Maya (Alif)",
+          "book_page": 8,
+          "pdf_page": 23,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.8 (PDF p.23), Maya (Alif) #23",
+          "variants_note": "gl. टोई = गड्ढा/खाई; कसिन = गँवाना/विञाई; var. न (गिया, गर), पीर (गर)",
+          "lines_dev": [
+            "माया सभु मोही, जीअ किया वसि पांहिंजी,",
+            "विधाइं वल छल सां, अंधा ॿधी टोई,",
+            "पनी ॾिए पाण खे, कसिन होई होई,",
+            "आतमु धनु खोई, मूरखु बिना मति री।"
+          ],
+          "lines_roman": [
+            "māyā sabhu mohī, jīa kiyā vasi pāṁhiṁjī,",
+            "vidhāiṁ vala chala sāṁ, aṁdhā ɓadhī ṭoī,",
+            "panī ɗie pāṇa khe, kasina hoī hoī,",
+            "ātamu dhanu khoī, mūrakhu binā mati rī."
+          ],
+          "hi": [
+            "माया ने सभी जीवों को मोहकर अपने वश में कर लिया,",
+            "छल-कपट और पेचों से उसने उन्हें अंधी गहरी खाई में बाँधकर डाल दिया,",
+            "जीव स्वयं को दोष देते हुए 'हाय-हाय' कहकर अपना समय व पूँजी गँवाते हैं,",
+            "बिना बुद्धि का मूर्ख अपने आत्म-धन को खो बैठता है।"
+          ],
+          "en": [
+            "Maya has charmed all beings and placed them under her rule,",
+            "With twists and guile she bound them down inside a blind pit,",
+            "Blaming themselves they cry 'alas, alas' and waste all away,",
+            "Losing the wealth of the Self, like a fool bereft of wisdom."
+          ],
+          "poetic_hi": "सारे जीव मोहकर माया ने अपने ही बंधन में बाँधे,\nछल-पेचों के बल से उन्हें अंधी गहरी खाई में साधे;\nखुद को ही कोसते हाय-हाय कर सब कुछ लुटा देते,\nबिन मति का मूर्ख आत्म-धन खो बैठा रे भागे।",
+          "poetic_en": "Bewitching all, Maya reduces every soul to thrall,\nAnd ties them with deceitful knots inside a sightless pit to fall.\nReproaching self with 'woe is me,' they squander every hour,\nAnd foolish, bereft of wit, lose the Self's immortal dower.",
+          "explanation_hi": "व्यर्थ का पश्चाताप ('होई-होई') और आत्म-दोष अज्ञान की खाई से नहीं निकालता। असली हानि धन-दौलत की नहीं बल्कि अपने भीतर के आत्म-धन के विस्मरण की है।",
+          "explanation_en": "Helpless self-blame never lifts a soul out of delusion's dark pit. The real loss is not worldly misfortune, but squandering the priceless wealth of the Self."
+        },
+        {
+          "uid": "saami_maya_alif_024",
+          "sloka_num": 24,
+          "orig_sloka_num": 24,
+          "sub_section": "Maya (Alif)",
+          "book_page": 8,
+          "pdf_page": 23,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.8 (PDF p.23), Maya (Alif) #24",
+          "variants_note": "gl. अचाह = चाहना-रहित; जोही = गिराना/हानि पहुँचाना; var. पर (गर)",
+          "lines_dev": [
+            "माया सभु मोही, जीअ किया वसि पांहिंजी,",
+            "सामी संत अचाह खे, सघे कोन जोही,",
+            "विधा जंहिं खोही, पंजेई पर पखीअ जा।"
+          ],
+          "lines_roman": [
+            "māyā sabhu mohī, jīa kiyā vasi pāṁhiṁjī,",
+            "sāmī saṁta acāha khe, saghe kona johī,",
+            "vidhā jaṁhiṁ khohī, paṁjeī para pakhīa jā."
+          ],
+          "hi": [
+            "माया ने सभी जीवों को मोहित कर अपने वश में कर लिया,",
+            "पर ओ सामी! निष्काम (अचाह) संत को वह कदापि हानि नहीं पहुँचा सकती,",
+            "क्योंकि उसने तो मन रूपी पक्षी के पाँचों पंख (पाँच विकार) पहले ही उखाड़ डाले हैं।"
+          ],
+          "en": [
+            "Maya has enchanted all beings and brought them under her sway,",
+            "Yet, O Saami, she cannot harm or topple the desireless saint,",
+            "Who has already plucked away all five wings of the restless bird."
+          ],
+          "poetic_hi": "सब जीवों को माया ने मोह के बंधन में जकड़ लिया,\nपर निष्काम संत को सामी वह कभी न गिरा सकी—\nउसने तो मन-पक्षी के पाँचों विकार-पंख पहले ही नोच लिए।",
+          "poetic_en": "Maya has charmed all living folk and brought them to her heel,\nYet the desireless saint, says Saami, she cannot bend or steal—\nAll five wings of the restless bird are plucked beyond appeal.",
+          "explanation_hi": "मन-पक्षी वासनाओं के पाँच पंखों (पाँच विकार या पाँच इंद्रिय-भोग) के सहारे संसार की ओर उड़ता है। जिस संत के भीतर कोई चाह ('अचाह') ही नहीं रही, माया उस पर वार नहीं कर सकती।",
+          "explanation_en": "Desire is Maya's only handle. The bird of the restless mind flies away on five wings of craving and vice; once a saint strips them off, Maya loses all reach."
+        },
+        {
+          "uid": "saami_maya_alif_025",
+          "sloka_num": 25,
+          "orig_sloka_num": 25,
+          "sub_section": "Maya (Alif)",
+          "book_page": 9,
+          "pdf_page": 24,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.9 (PDF p.24), Maya (Alif) #25",
+          "variants_note": "gl. ओॻा = बेवकूफ़; तरक चलाइनि = बहस करना",
+          "lines_dev": [
+            "माया किया मोॻा, सामी जीअ जहान जा,",
+            "हणनि वात विचार री, उनिन जान ओॻा,",
+            "जिनिन न जोॻा, तरक चलाइनि तिन ते।"
+          ],
+          "lines_roman": [
+            "māyā kiyā moɠā, sāmī jīa jahāna jā,",
+            "haṇani vāta vicāra rī, unina jāna oɠā,",
+            "jinina na joɠā, taraka calāini tina te."
+          ],
+          "hi": [
+            "ओ सामी! माया ने जगत के जीवों को मूढ़ और अचेत बना दिया,",
+            "वे नासमझों की भाँति बिना विचार के व्यर्थ की बातें हाँकते हैं,",
+            "और जिनमें योग/पात्रता नहीं होती, उन्हीं संतों-ज्ञानियों पर वे कोरा तर्क चलाते हैं।"
+          ],
+          "en": [
+            "Maya has dulled the minds of worldly beings, O Saami,",
+            "Like fools they strike up empty talk devoid of reflection,",
+            "And on matters where they hold no yogic grasp, they wage dry arguments."
+          ],
+          "poetic_hi": "माया ने जगत के जीवों की सारी बुद्धि मूढ़ बनाई,\nबिन सोचे-समझे बेवकूफ़ों सी गप्पें खूब उड़ाईं;\nयोग-विवेक तो पास नहीं, पर कोरे तर्क चलाते फिरते हैं!",
+          "poetic_en": "Maya has numbed the minds of folk throughout the world, O friend;\nLike witless chatterers they talk without thought or quiet end,\nAnd spin sharp logic on high truths they have no grace to mend.",
+          "explanation_hi": "आध्यात्मिक अनुभव से शून्य अहंकारी मन अक्सर व्यर्थ के वाद-विवाद ('तरक') में उलझ जाता है। सामी चेतावनी देते हैं कि बिना आंतरिक योग और विवेक के केवल बहस से सत्य नहीं मिलता।",
+          "explanation_en": "Devoid of lived spiritual insight, the Maya-dulled intellect takes refuge in sterile debate ('taraka'). Dry argument never substitutes for inward discipline and reflection."
+        },
+        {
+          "uid": "saami_maya_alif_026",
+          "sloka_num": 26,
+          "orig_sloka_num": 26,
+          "sub_section": "Maya (Alif)",
+          "book_page": 9,
+          "pdf_page": 24,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.9 (PDF p.24), Maya (Alif) #26",
+          "variants_note": "gl. कोड़िन = करोड़ों; अती पद अवाच = अनिर्वचनीय अवस्था; सरॿॻु = सर्वज्ञ",
+          "lines_dev": [
+            "माया मोही जॻु, विधो सभु वहण में,",
+            "कोड़िन में को हिकड़ो, बचियो पुरिखु अलॻु,",
+            "जंहिं अती पद अवाच जो, लिव सां लधो दॻु,",
+            "सामी थियो सरॿॻु, चाह मिटाई चित जी।"
+          ],
+          "lines_roman": [
+            "māyā mohī jaɠu, vidho sabhu vahaṇa meṁ,",
+            "koṛina meṁ ko hikaṛo, baciyo purikhu alaɠu,",
+            "jaṁhiṁ atī pada avāca jo, liva sāṁ ladho daɠu,",
+            "sāmī thiyo saraɓaɠu, cāha miṭāī cita jī."
+          ],
+          "hi": [
+            "माया ने जगत को मोहकर सबको (भव-)प्रवाह में डाल दिया,",
+            "करोड़ों में कोई एक ही निर्लिप्त पुरुष बच पाया,",
+            "जिसने तल्लीनता (लिव) से उस अकथनीय परम पद का मार्ग पा लिया,",
+            "सामी कहते हैं, चित्त की सभी चाहनाएँ मिटाकर वह सर्वज्ञ हो गया।"
+          ],
+          "en": [
+            "Maya charmed the world and threw all into the sweeping current,",
+            "Among tens of millions one rare detached soul stayed safe,",
+            "Who through absorbed devotion found the path to the unspeakable state,",
+            "And erasing craving from the mind, says Saami, became all-knowing."
+          ],
+          "poetic_hi": "संसार को मोह माया ने भव की तेज धारा में डाल दिया,\nकरोड़ों में कोई एक अलिप्त पुरुष अपने को बचा पाया;\nगहरी लिव से उस अकथनीय पद का सीधा मार्ग उसने खोजा—\nसामी! चित्त की चाह मिटाकर वही सर्वज्ञ कहलाया।",
+          "poetic_en": "Maya swept all the charmed world down her rushing tide,\nYet one detached in millions stood safe upon the side;\nThrough steady love he found the path past every word we speak—\nAnd wiping longing from the heart, knew all there is to seek.",
+          "explanation_hi": "'अती पद अवाच' वह आत्म-अवस्था है जिसे शब्दों में बाँधा नहीं जा सकता। जब चित्त की अंतिम कामना भी शांत हो जाती है, तब साधक द्वैत-अज्ञान से ऊपर उठकर सर्वज्ञ भाव को प्राप्त होता है।",
+          "explanation_en": "The 'unspeakable transcendent state' lies beyond verbal concepts. When craving disappears from the mind, the rare detached soul discovers direct knowing."
+        },
+        {
+          "uid": "saami_maya_alif_027",
+          "sloka_num": 27,
+          "orig_sloka_num": 27,
+          "sub_section": "Maya (Alif)",
+          "book_page": 9,
+          "pdf_page": 24,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.9 (PDF p.24), Maya (Alif) #27",
+          "variants_note": "var. मान (गर); वल छल (को), चल वल (गिया, गर)",
+          "lines_dev": [
+            "विधा सभ खपे, माया जीअ महल मों,",
+            "छॾियाईं छल वल सां, हिरस मंझि हिपे,",
+            "वेठा मुंहं फेरी, सामी चए सरूप कों।"
+          ],
+          "lines_roman": [
+            "vidhā sabha khape, māyā jīa mahala moṁ,",
+            "chaɗiyāīṁ chala vala sāṁ, hirasa maṁjhi hipe,",
+            "veṭhā muṁhaṁ pherī, sāmī cae sarūpa koṁ."
+          ],
+          "hi": [
+            "माया ने सभी जीवों को (सुख के) महल से बाहर गिराकर खपा डाला,",
+            "छल-कपट और पेचों से उसने उन्हें लोभ-लालच में डुबो दिया,",
+            "सामी कहते हैं, इस तरह वे अपने असली स्वरूप से मुँह फेरकर बैठ गए।"
+          ],
+          "en": [
+            "Maya cast all souls down from the inner palace to waste away,",
+            "With craft and guile she left them steeped in grasping greed,",
+            "So they sit, says Saami, with faces turned away from their own true Self."
+          ],
+          "poetic_hi": "भीतर के सच्चे महल से गिराकर माया ने जीव खपा डाले,\nछल-पेचों के बल से उन्हें लालच के दलदल में डाले;\nसामी कहते हैं—यूँ ही ये अपने स्वरूप से मुँह मोड़े बैठे रहे।",
+          "poetic_en": "Maya cast all beings out from the palace of the soul,\nAnd steeped them deep in clever greed to lose their rightful goal;\nThus, says Saami, they sit turned back from their own shining whole.",
+          "explanation_hi": "लोभ ('हिरस') के कारण मनुष्य अपने वास्तविक आत्म-महल से भटककर बाहरी वस्तुओं के पीछे दुख झेलता है और स्वयं के मूल स्वरूप से विमुख हो जाता है।",
+          "explanation_en": "Greed exiles the soul from its inner royal residence, turning its gaze away from the luminous Self toward external chasing."
+        },
+        {
+          "uid": "saami_maya_alif_028",
+          "sloka_num": 28,
+          "orig_sloka_num": 28,
+          "sub_section": "Maya (Alif)",
+          "book_page": 10,
+          "pdf_page": 25,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.10 (PDF p.25), Maya (Alif) #28",
+          "variants_note": "var. भ्रम (गर), मरम (गिया, को); सूटनि (को), सुलनि (गिया), सूळनि (गर); जिनखे (गर)",
+          "lines_dev": [
+            "विधा जीअ लथी, माया सभ मरम री,",
+            "ॿधाईं ॿिआईअ जी, नूड़ीअ साणु गुथी,",
+            "संसे जे सूळनि सां, रातियूं ॾींहं कुथी,",
+            "को विरलो जनु छुटी, जंहिंके सामी मिले सतिगुरू।"
+          ],
+          "lines_roman": [
+            "vidhā jīa lathī, māyā sabha marama rī,",
+            "ɓadhāīṁ ɓiāīa jī, nūṛīa sāṇu guthī,",
+            "saṁse je sūḷani sāṁ, rātiyūṁ ɗīṁhaṁ kuthī,",
+            "ko viralo janu chuṭī, jaṁhiṁke sāmī mile satigurū."
+          ],
+          "hi": [
+            "विवेक-रहित माया ने सभी जीवों को पछाड़कर गिरा दिया,",
+            "द्वैत (दूसरेपन) की गाँठदार रस्सी से उसने सबको बाँध दिया,",
+            "संशय के काँटों से दिन-रात वे बिंधते-तड़पते रहे,",
+            "सामी कहते हैं, कोई विरला जन ही बचा जिसे सच्चे सतगुरु मिल गए।"
+          ],
+          "en": [
+            "Devoid of discernment, Maya threw down all living souls,",
+            "She bound them fast with the knotted cord of duality,",
+            "Pierced day and night by the thorns of gnawing doubt,",
+            "Only some rare soul escaped, O Saami, whom the true Guru met."
+          ],
+          "poetic_hi": "बिन मर्म की माया ने सारे जीव पछाड़ गिराए,\nद्वैत की गाँठदार रस्सी में जकड़-जकड़ कर बाँधे;\nसंशय के नुकीले काँटे दिन-रात उन्हें चुभते रहे—\nसामी! कोई विरला ही छूटा जिसे सतगुरु मिले सच्चे।",
+          "poetic_en": "Blind Maya threw all living souls beneath her heavy weight,\nAnd bound them with duality's tight rope from gate to gate.\nThorns of anxiety pierced their days and nights without relief—\nTill some rare soul met the true Guru and walked out free of grief.",
+          "explanation_hi": "'ॿिआई' (द्वैत-बुद्धि) ही सबसे बड़ी रस्सी है जो जीव को संशय के काँटों में दिन-रात छेदती है। सतगुरु का संग ही उस द्वैत की गाँठ को खोलता है।",
+          "explanation_en": "The knotted rope of duality ('ɓiāī') exposes the mind to endless thorns of doubt. Only meeting the true Guru unties that knot and liberates the seeker."
+        },
+        {
+          "uid": "saami_maya_alif_029",
+          "sloka_num": 29,
+          "orig_sloka_num": 29,
+          "sub_section": "Maya (Alif)",
+          "book_page": 10,
+          "pdf_page": 25,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.10 (PDF p.25), Maya (Alif) #29",
+          "variants_note": "var. विधा जीअ वंगी माया सभ ममत सां (को); gl. संगी = लज्जा करना/हिचकिचाना",
+          "lines_dev": [
+            "विधा सभ वंगी, माया जीअ ममत सां,",
+            "ॾाढी ॾाइणि ॾंदरी, कंहिं कों कीन संगी,",
+            "को नेही वेस निकिरी, अटकल साणु अॻी,",
+            "ॿिई लोक लंघी, सामी वेठो सम थी।"
+          ],
+          "lines_roman": [
+            "vidhā sabha vaṁgī, māyā jīa mamata sāṁ,",
+            "ɗāḍhī ɗāiṇi ɗaṁdarī, kaṁhiṁ koṁ kīna saṁgī,",
+            "ko nehī vesa nikirī, aṭakala sāṇu aɠī,",
+            "ɓiī loka laṁghī, sāmī veṭho sama thī."
+          ],
+          "hi": [
+            "माया ने मोह-ममता से सभी जीवों को झुकाकर (बंदियों सा) बाँध लिया,",
+            "यह दाँतों वाली प्रचंड डाइन किसी से भी तनिक लज्जा या संकोच नहीं करती,",
+            "कोई प्रेमी इसके वेष से निकलकर विवेक-अटकल से आगे बढ़ गया,",
+            "दोनों लोकों (इहलोक-परलोक) को लाँघकर, सामी कहते हैं, वह समदर्शी होकर बैठ गया।"
+          ],
+          "en": [
+            "Through clinging mineness, Maya bent and enslaved all beings,",
+            "This fierce, fanged witch hesitates or blushes before no one,",
+            "Some rare lover stepped out of her guise and moved ahead with discernment,",
+            "Crossing beyond both worlds, says Saami, he sat in serene equipoise."
+          ],
+          "poetic_hi": "ममता के बल से माया ने सारे जीव झुका डाले,\nयह प्रचंड डाइन किसी का भी मान-लिहाज़ न पाले;\nकोई प्रेमी विवेक से इसके जाल से आगे निकल गया—\nदोनों लोक लाँघ सामी समभाव के आसन पर जा बैठा।",
+          "poetic_en": "With fierce possession Maya bowed all creatures to her feet—\nA fanged and shameless sorceress sparing no soul she'd meet.\nOne lover stepped beyond her mask with wisdom clear and true,\nCrossed over both the worlds, and sat in poise the whole way through.",
+          "explanation_hi": "संसार और परलोक—दोनों की आकांक्षाएँ माया के ही रूप हैं। जो विवेकशील प्रेमी दोनों लोकों के पार चला जाता है, वही अखंड समत्व में स्थिर होता है।",
+          "explanation_en": "Attachment to both this world and the next belongs to Maya's realm. True poise arrives when the discerning lover steps past both shores."
+        },
+        {
+          "uid": "saami_maya_alif_030",
+          "sloka_num": 30,
+          "orig_sloka_num": 30,
+          "sub_section": "Maya (Alif)",
+          "book_page": 10,
+          "pdf_page": 25,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.10 (PDF p.25), Maya (Alif) #30",
+          "variants_note": "var. कान (गर); gl. गुरमुखु = गुरु के वचन पर चलने वाला",
+          "lines_dev": [
+            "तियाॻी वैराॻी, माया सभ मस्तान किया,",
+            "सामी को विरलो बचियो, गुरमुखु वॾभाॻी,",
+            "ॾिठो जंहिं जाॻी, पंहिंजी अखियन पाण खे।"
+          ],
+          "lines_roman": [
+            "tiyāɠī vairāɠī, māyā sabha mastāna kiyā,",
+            "sāmī ko viralo baciyo, guramukhu vaɗabhāɠī,",
+            "ɗiṭho jaṁhiṁ jāɠī, paṁhiṁjī akhiyana pāṇa khe."
+          ],
+          "hi": [
+            "बड़े-बड़े त्यागी और वैरागियों तक को माया ने अपने नशे में मदमस्त कर दिया,",
+            "ओ सामी! कोई विरला बड़भागी गुरमुख ही इससे बच सका,",
+            "जिसने अज्ञान से जागकर अपनी ही आँखों से स्वयं (आत्मस्वरूप) को देख लिया।"
+          ],
+          "en": [
+            "Maya intoxicated even great renunciates and ascetics alike,",
+            "Only some rare, greatly blessed Gurmukh escaped, O Saami,",
+            "The one who woke and beheld his own Self with his very own eyes."
+          ],
+          "poetic_hi": "त्यागी हों या वैरागी—सबको माया ने मदहोश किया,\nसामी! कोई विरला बड़भागी गुरमुख ही इससे बच सका—\nजिसने जागकर अपनी आँखों से अपना आपा देख लिया।",
+          "poetic_en": "Even the bold renunciates drunk Maya's heavy wine;\nOne blessed Gurmukh, rare indeed, escaped the snare benign—\nHe woke and saw with his own eyes the Self within him shine.",
+          "explanation_hi": "बाहरी त्याग या वैराग्य भी यदि अहंकार बन जाए तो माया उसे अपने वश में कर लेती है। सच्ची रक्षा केवल गुरु-वचन से प्राप्त अपरोक्ष आत्म-साक्षात्कार में है।",
+          "explanation_en": "Even outward renunciation can fall prey to Maya if tinged with ego. Safety lies solely in waking firsthand to the Self through the Guru's word."
+        },
+        {
+          "uid": "saami_maya_alif_031",
+          "sloka_num": 31,
+          "orig_sloka_num": 31,
+          "sub_section": "Maya (Alif)",
+          "book_page": 11,
+          "pdf_page": 26,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.11 (PDF p.26), Maya (Alif) #31",
+          "variants_note": "gl. मातो = ख़ुमार में डूबा; रातो = रंग में रंगा",
+          "lines_dev": [
+            "माया मद मातो, सामी सभु संसारु थी,",
+            "कोड़िन में को हिकड़ो, आतम रंगि रातो,",
+            "मिली साधु संगत सां, जंहिं साहिबु सुञातो,",
+            "वारी कतु कातो, कढियाईं कलपित जो।"
+          ],
+          "lines_roman": [
+            "māyā mada māto, sāmī sabhu saṁsāru thī,",
+            "koṛina meṁ ko hikaṛo, ātama raṁgi rāto,",
+            "milī sādhu saṁgata sāṁ, jaṁhiṁ sāhibu suñāto,",
+            "vārī katu kāto, kaḍhiyāīṁ kalapita jo."
+          ],
+          "hi": [
+            "ओ सामी! सारा संसार माया की मदिरा के नशे में मतवाला हो गया,",
+            "करोड़ों में कोई एक ही आत्मा के रंग में रंगा मिला,",
+            "साधु-संगत पाकर जिसने सर्वव्यापी साहब को पहचान लिया,",
+            "और कल्पना का जंग-लगा चाकू (धोखे की धार) मोड़कर बाहर फेंक दिया।"
+          ],
+          "en": [
+            "The whole world stands drunk on Maya's wine, O Saami,",
+            "One rare soul among millions is dyed in the hue of the Self,",
+            "Who, joining saintly company, recognized the Sovereign Lord,",
+            "And turning aside the rusted knife of fancy, cast it away."
+          ],
+          "poetic_hi": "माया की मदिरा पीकर सारा जग मदहोश हुआ,\nकरोड़ों में कोई एक ही आतम-रंग में रंगा हुआ;\nसाधु-संगत से साहब को उसने साफ़ पहचान लिया—\nकल्पना का जंग-खाया चाकू मोड़कर दूर फेंक दिया।",
+          "poetic_en": "The whole wide world is drunken on Maya's heady wine;\nOne soul in millions wears the dye where pure awareness shines.\nIn saintly company he knew the Lord who dwells within—\nAnd tossed away the rusted blade of fancies he had been.",
+          "explanation_hi": "'कतु कातो' (ज़ंग लगा चाकू) द्वैत-कल्पना का प्रतीक है जो निरंतर आत्मा की अनुभूति को काटता है। सत्संग से परमात्मा को पहचानते ही वह झूठा हथियार त्याग दिया जाता है।",
+          "explanation_en": "Imagination is compared to a rusted knife that wounds peace of mind. Recognition of the true Lord in holy company lets the seeker discard it completely."
+        },
+        {
+          "uid": "saami_maya_alif_032",
+          "sloka_num": 32,
+          "orig_sloka_num": 32,
+          "sub_section": "Maya (Alif)",
+          "book_page": 11,
+          "pdf_page": 26,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.11 (PDF p.26), Maya (Alif) #32",
+          "variants_note": "var. वधी (को); कोड़िन (गर, को); gl. अपरति = त्यागी; लति = लिव/लगन",
+          "lines_dev": [
+            "माया कसी मति, सामी वरती सभ जी,",
+            "सुपने जे संसार खे, मूरख जाणनि सति,",
+            "कोड़िन में को हिकड़ो, आशिक़ु थियो अपरति,",
+            "जाॻी जुड़ियो लति, जिते तूं मां नांहि का।"
+          ],
+          "lines_roman": [
+            "māyā kasī mati, sāmī varatī sabha jī,",
+            "supane je saṁsāra khe, mūrakha jāṇani sati,",
+            "koṛina meṁ ko hikaṛo, āśiqu thiyo aparati,",
+            "jāɠī juṛiyo lati, jite tūṁ māṁ nāṁhi kā."
+          ],
+          "hi": [
+            "ओ सामी! माया ने सबकी बुद्धि हरकर अपनी चाल चला ली,",
+            "स्वप्न जैसे झूठे संसार को मूर्ख लोग सत्य मान बैठे,",
+            "करोड़ों में कोई एक प्रेमी पूर्णतया विरक्त (अपरति) हुआ,",
+            "जो जागकर उस परम लगन (लिव) में जुड़ गया जहाँ 'तू' और 'मैं' का कोई भेद नहीं।"
+          ],
+          "en": [
+            "Maya has seized and dulled everyone's mind, O Saami,",
+            "Fools take this dream-like world to be solid truth,",
+            "Among millions, one rare lover turned completely detached,",
+            "And waking, joined that deep absorption where no 'you' or 'I' remains."
+          ],
+          "poetic_hi": "माया ने सबकी बुद्धि हरकर अपना ही रंग जमाया,\nसपने जैसे इस जग को मूर्खों ने सच कर मान लिया;\nकरोड़ों में कोई एक प्रेमी पूर्ण विरक्त हो जागा—\nजहाँ न 'तू' है और न 'मैं', उस लय में जा समाया।",
+          "poetic_en": "Maya has pulled each intellect beneath her subtle sway,\nAnd fools mistake a passing dream for stone that lasts alway.\nYet one true lover in a host grows wholly free of tie—\nAnd wakes into that silent love without a 'you' or 'I'.",
+          "explanation_hi": "अद्वैत का चरम अनुभव वहीं है जहाँ कर्ता-भोक्ता का 'मैं' और 'तू' का द्वैत मिट जाए। जाग्रत प्रेमी संसार को स्वप्नवत् देखकर उसी अद्वैत लय में जुड़ जाता है।",
+          "explanation_en": "Non-duality culminates where even the boundary of 'you' and 'I' dissolves. Seeing the world as a dream frees the rare lover to merge into undivided awareness."
+        },
+        {
+          "uid": "saami_maya_alif_033",
+          "sloka_num": 33,
+          "orig_sloka_num": 33,
+          "sub_section": "Maya (Alif)",
+          "book_page": 11,
+          "pdf_page": 26,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.11 (PDF p.26), Maya (Alif) #33",
+          "variants_note": "gl. भौनन = दिलों/अंतःकरण; var. पंहिंजी (गर)",
+          "lines_dev": [
+            "माया भुलाया, भौनन जे भरम में,",
+            "मनी वेठा पाण खे, कलपित जी काया,",
+            "उलटी पांहिंजे घर में, के आशिक़ आया,",
+            "जेके जाॻाया, सामी पूरे सतिगुरू।"
+          ],
+          "lines_roman": [
+            "māyā bhulāyā, bhaunana je bharama meṁ,",
+            "manī veṭhā pāṇa khe, kalapita jī kāyā,",
+            "ulaṭī pāṁhiṁje ghara meṁ, ke āśiqa āyā,",
+            "jeke jāɠāyā, sāmī pūre satigurū."
+          ],
+          "hi": [
+            "माया ने जीवों को मन-मंदिरों (दिलों) के भ्रम में भटका दिया,",
+            "वे अपने आप को कल्पना से रची हुई इस देह मात्र मान बैठे,",
+            "पर कुछ विरले प्रेमी उलटकर अपने असली निज घर लौट आए,",
+            "जिन्हें, सामी कहते हैं, पूरे सतगुरु ने स्वयं जगा दिया।"
+          ],
+          "en": [
+            "Maya has led souls astray inside the illusions of their minds,",
+            "They sit believing themselves to be a merely imagined body,",
+            "Yet some true lovers turned back inward to their own rightful home—",
+            "Those whom, says Saami, the perfect Satguru has awakened."
+          ],
+          "poetic_hi": "दिल के भरम-भुलैये में माया ने सबको खूब भुलाया,\nकल्पित इस तन को ही जीवों ने अपना आप मान लिया;\nपर कुछ प्रेमी उलटे पाँव निज घर को लौट आए—\nसामी! जिन्हें पूरे सतगुरु ने भीतर से जगा दिया।",
+          "poetic_en": "Through shifting mazes of the heart Maya misled the crowd,\nTill souls took fancied frames of clay for all they were endowed.\nYet certain lovers turned around and came back to their home—\nThe ones the perfect Guru woke so they no more would roam.",
+          "explanation_hi": "'उलटी पांहिंजे घर में' हठयोग और संत काव्य का प्रसिद्ध अंतर्मुखी संकेत है—बाह्य देह-अभिमान से लौटकर अपने चैतन्य स्वरूप में स्थित होना, जो पूर्ण सतगुरु की जागृति से संभव होता है।",
+          "explanation_en": "'Turning back into one's own home' marks the inward reversal taught across Sant poetry: withdrawing identification from the imagined body to rest in awakened awareness."
+        },
+        {
+          "uid": "saami_maya_alif_034",
+          "sloka_num": 34,
+          "orig_sloka_num": 34,
+          "sub_section": "Maya (Alif)",
+          "book_page": 12,
+          "pdf_page": 27,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.12 (PDF p.27), Maya (Alif) #34",
+          "variants_note": "gl. निरविकलप = संशय रहित; निहकामु = निष्काम; अतीअ = आत्मिक; आदीअ = मूल; धामु = निवास; var. आदी अतीअ नामु (को)",
+          "lines_dev": [
+            "माया करे ग़ुलामु, सामी विधो सभ खे,",
+            "को नेही वेस निकिरी, निरविकलप निहकामु,",
+            "लधो जंहिं गुर गियान सां, अतीअ आदीअ धामु,",
+            "जंहिं में रमता रामु, सूरज जान साखी रहे।"
+          ],
+          "lines_roman": [
+            "māyā kare ġulāmu, sāmī vidho sabha khe,",
+            "ko nehī vesa nikirī, niravikalapa nihakāmu,",
+            "ladho jaṁhiṁ gura giyāna sāṁ, atīa ādīa dhāmu,",
+            "jaṁhiṁ meṁ ramatā rāmu, sūraja jāna sākhī rahe."
+          ],
+          "hi": [
+            "ओ सामी! माया ने सबको ग़ुलाम बनाकर अपने बंधन में डाल दिया,",
+            "कोई प्रेमी इस वेष से निकलकर निर्विकल्प और निष्काम बन गया,",
+            "जिसने गुरु के ज्ञान से उस आदि और आत्मिक परम धाम को पा लिया,",
+            "जहाँ सर्वव्यापी राम सूर्य की तरह निर्लिप्त साक्षी होकर सदा प्रकाशित रहता है।"
+          ],
+          "en": [
+            "Maya has enslaved everyone inside her grip, O Saami,",
+            "Some rare lover stepped outside her guise, free of thought-knots and desire,",
+            "And by the Guru's wisdom found the primordial abode of the Self,",
+            "Where all-pervading Ram abides like the sun, a silent witness."
+          ],
+          "poetic_hi": "माया ने सबको ग़ुलाम बना अपने घेरे में रखा,\nकोई प्रेमी निर्विकल्प और निष्काम बन बाहर निकला;\nगुरु-ज्ञान से उस आदि-धाम को उसने भीतर खोज लिया—\nजहाँ रमता राम सूरज सा अचल साक्षी बन चमका।",
+          "poetic_en": "Maya made captives of us all beneath her shifting skies;\nOne lover rose desireless and spotless past her guise.\nThrough Guru's light he reached the first immortal home of grace,\nWhere Ram shines like the quiet sun, unmoved in time and place.",
+          "explanation_hi": "जैसे सूर्य सबको प्रकाशित करता है पर किसी से लिप्त नहीं होता, वैसे ही निर्विकल्प-निष्काम धाम में परमात्मा (रमता राम) नित्य साक्षी भाव से स्थित है।",
+          "explanation_en": "Just as the sun illuminates every deed without being stained by any, all-pervading Ram shines as untouched witness inside the desireless, thought-free abode of the Self."
+        },
+        {
+          "uid": "saami_maya_alif_035",
+          "sloka_num": 35,
+          "orig_sloka_num": 35,
+          "sub_section": "Maya (Alif)",
+          "book_page": 12,
+          "pdf_page": 27,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.12 (PDF p.27), Maya (Alif) #35",
+          "variants_note": "var. वधी (गिया, को); पांहिंजी (गिया, को); printed आहिरु = प्रकट/सर्वत्र स्थित",
+          "lines_dev": [
+            "कल सां मति कसी, माया वरती जीअ जी,",
+            "दौड़ी पंहिंजो पाणही, फाहीअ मंझि फसी,",
+            "तंहिंके ॾिसे कीनकी, जो आहिरु हर वसी,",
+            "जे सतिगुरु राह ॾसी, त सुखी थिए सामी चए।"
+          ],
+          "lines_roman": [
+            "kala sāṁ mati kasī, māyā varatī jīa jī,",
+            "dauṛī paṁhiṁjo pāṇahī, phāhīa maṁjhi phasī,",
+            "taṁhiṁke ɗise kīnakī, jo āhiru hara vasī,",
+            "je satiguru rāha ɗasī, ta sukhī thie sāmī cae."
+          ],
+          "hi": [
+            "अपनी चालाकी से माया ने जीव की बुद्धि हरकर उसे वश में कर लिया,",
+            "जीव स्वयं दौड़कर अपने ही हाथों फंदे में जा फँसा,",
+            "उसे वह प्रत्यक्ष प्रभु बिल्कुल दिखाई नहीं देता जो हर घट में बसता है,",
+            "सामी कहते हैं, यदि सतगुरु राह दिखा दें तो वही जीव सुखी हो जाए।"
+          ],
+          "en": [
+            "With cunning artifice Maya pulled and clouded the soul's mind,",
+            "Running eagerly by itself, the soul walked straight into the noose,",
+            "It cannot see at all the manifest Lord who dwells in every heart,",
+            "Yet if the true Guru shows the path, says Saami, it becomes joyful."
+          ],
+          "poetic_hi": "चालाकी से माया ने जीव की मति फेर दी,\nदौड़कर अपने आप ही वह फंदे में फँस गई;\nजो प्रभु हर घट प्रकट बसे, वह कुछ न दिखे उसे—\nसतगुरु राह दिखा दें सामी, तब सुखी हो जी उठे।",
+          "poetic_en": "With clever craft Maya confused the wandering creature's wit,\nAnd running of its own accord, it walked into the pit.\nIt overlooks the manifest Lord who fills each living frame—\nTill the true Guru points the way and joy returns again.",
+          "explanation_hi": "जीव किसी बाहरी बल से नहीं, बल्कि अपनी ही कामनाओं के पीछे दौड़ते हुए फंदे में फँसता है। सतगुरु केवल उस प्रत्यक्ष परमात्मा की ओर संकेत करते हैं जो पहले से हर हृदय में विद्यमान है।",
+          "explanation_en": "Chasing its own impulses, the soul steps willingly into delusion's snare and overlooks the ever-present Lord within. The Guru's grace simply points out the path already open."
+        },
+        {
+          "uid": "saami_maya_alif_036",
+          "sloka_num": 36,
+          "orig_sloka_num": 36,
+          "sub_section": "Maya (Alif)",
+          "book_page": 12,
+          "pdf_page": 27,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.12 (PDF p.27), Maya (Alif) #36",
+          "variants_note": "var. पाॻेही (को) for यार; बहर = सागर/प्रवाह/गौरव",
+          "lines_dev": [
+            "माया जगतु ठगी, सामी सारो वसि कियो,",
+            "जिते सायो संत जो, तिनखे कीन लगी,",
+            "हो लंघी वर सराप कों, पहुता यार अॻी,",
+            "जिते जोति जॻे, अण ॿुझी बहर अतीअ जी।"
+          ],
+          "lines_roman": [
+            "māyā jagatu ṭhagī, sāmī sāro vasi kiyo,",
+            "jite sāyo saṁta jo, tinakhe kīna lagī,",
+            "ho laṁghī vara sarāpa koṁ, pahutā yāra aɠī,",
+            "jite joti jaɠe, aṇa ɓujhī bahara atīa jī."
+          ],
+          "hi": [
+            "ओ सामी! माया ने सारे जगत को ठगकर अपने वश में कर लिया,",
+            "पर जहाँ संत की छाया (कृपा) है, वहाँ उसे तनिक भी असर नहीं लगा,",
+            "वे मित्र वरदान और शाप—दोनों के पार लाँघकर आगे परम स्थान पर जा पहुँचे,",
+            "जहाँ आत्मा के अनंत सागर की न बुझने वाली ज्योति सदा प्रज्वलित रहती है।"
+          ],
+          "en": [
+            "Deceiving the entire world, Maya subdued it all, O Saami,",
+            "Yet where a saint's sheltering shade rests, she cannot even touch,",
+            "Stepping beyond both blessing and curse, those friends arrived ahead,",
+            "Where the unextinguished light of the Self's boundless ocean blazes."
+          ],
+          "poetic_hi": "सारे जग को ठगकर माया ने अपने वश में कर लिया,\nपर जहाँ संत की शीतल छाया, वहाँ न छू सकी ज़रा;\nवर और शाप दोनों से पार वे मित्र वहाँ जा पहुँचे—\nजहाँ अखंड ज्योति जले सामी, न बुझे कभी आत्मा का दीया।",
+          "poetic_en": "Deceiving all the world, Maya holds it bound and fast,\nYet where a saint casts cooling shade, her spell can never last.\nPast praise and curse those friends have stepped to reach the farther shore,\nWhere the Self's undying ocean-flame burns brightly evermore.",
+          "explanation_hi": "संत की संगत का आश्रय वरदान और शाप—अर्थात् पुण्य-पाप और सुख-दुख के द्वंद्व—से पार ले जाता है, जहाँ आत्म-चेतना की अखंड ज्योति कभी नहीं बुझती।",
+          "explanation_en": "Sheltered by a saint, seekers pass beyond the dualities of blessing and curse, praise and blame, arriving where the unextinguished lamp of Self-awareness forever shines."
+        }
+      ]
+    },
+    {
+      "uid": "saami_ang_02_visasi",
+      "genre": "visasi",
+      "genre_label": "विसासी (अलिफ़/बे)",
+      "id": 2,
+      "title": "विसासी प्रकरण 1: विसासीअ वरतु, सामी रखियो सच जो",
+      "theme": "अविचल विश्वास, आत्म-ज्ञान और समर्पण (भाग 1, श्लोक 25–30)",
+      "theme_en": "Steadfast Faith, Self-Knowledge and Trust (Part 1, Slokas 25–30)",
+      "tags": [
+        "visasi",
+        "faith",
+        "satguru",
+        "advaita",
+        "surrender",
+        "part-1"
+      ],
+      "source_ref": "san_0570 Part 1, book pp. 185–186 (PDF pp. 200–201), Visasi (Alif) #25–30",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (विसासी प्रकरण, श्लोक 25–30)\n1. **विसास (सच्चा विश्वास) का व्रत**: श्लोक 25 में सामी बताते हैं कि सच्चा विश्वासी सत्य का व्रत धारण करता है और अपने चित्त को नारायण के चरण-कमलों से एक पल भी अलग नहीं होने देता।\n2. **अंतर्दृष्टि और निर्वाण**: श्लोक 26–27 में वे दिखाते हैं कि सतगुरु के आत्मज्ञान से विश्वासी को सर्वत्र प्रियतम विद्यमान दिखता है; वह मन को मारकर समता में स्थित रहता है।\n3. **आंतरिक अनुभव की अनुभूति**: श्लोक 28–30 में जड़ी-बूटी/औषधि, मोहन की मुरली और विश्वास (तवक्कुल) के बेड़े के सुंदर रूपक आते हैं—संसार के कच्चे सहारों पर टिके लोग डूब जाते हैं, पर विश्वास और सहज से साधक प्रियतम को पा लेता है।",
+      "slokas": [
+        {
+          "uid": "saami_visasi_alif_025",
+          "sloka_num": 25,
+          "book_page": 185,
+          "pdf_page": 200,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.185 (PDF p.200), visasi #25",
+          "variants_note": "san_0570 fn*: Giya & Gr read line 2 as 'parchi disi prem san narain khe nitu'",
+          "lines_dev": [
+            "विसासीअ वरतु, सामी रखियो सच जो,",
+            "ॾिसी पिद भरम री, नाराइण खे नितु,",
+            "चरण कंवल खों चितु, पासे करे न हिकु पलु।"
+          ],
+          "lines_roman": [
+            "visāsīa varatu, sāmī rakhiyo saca jo,",
+            "ɗisī pida bharama rī, nārāiṇa khe nitu,",
+            "caraṇa kaṁvala khoṁ citu, pāse kare na hiku palu."
+          ],
+          "hi": [
+            "विश्वासी साधक ने, ओ सामी, सत्य का व्रत धारण किया है,",
+            "भ्रम से रहित पद को देखते हुए, वह नित्य नारायण का ध्यान करता है,",
+            "और उनके चरण-कमलों से अपने चित्त को एक पल भी दूर नहीं करता।"
+          ],
+          "en": [
+            "The faithful seeker, O Saami, keeps the vow of Truth,",
+            "Beholding the state free from delusion, remembering Narayana continually,",
+            "Not for a single instant turning the mind away from His lotus feet."
+          ],
+          "poetic_hi": "सच्चे विश्वासी ने, सामी, सत्य का कठोर व्रत निभाया,\nभ्रम-रहित परम पद देख नित्य नारायण को ध्याया;\nउनके चरण-कमलों से एक क्षण भी चित्त डिगा न पाया—\nइसी अविचल निष्ठा से साधक ने अमृत धाम पाया।",
+          "poetic_en": "The faithful seeker keeps the vow of Truth, untouched by fear;\nGazing beyond illusion's mist, the Lord shines ever near.\nNot for a single passing breath does the devoted heart\nTurn from the quiet lotus feet or drift from them apart.",
+          "explanation_hi": "'विसासी' (अटूट विश्वास वाला साधक) के लिए सत्य का व्रत केवल कर्मकांड नहीं, बल्कि मन को भ्रम से मुक्त रखकर हर क्षण नारायण के चरण-कमलों में अविचल टिकाना है।",
+          "explanation_en": "For the faithful seeker ('visasi'), the vow of Truth means more than ritual—it is keeping the mind free from illusion and continuously anchored in Narayana's lotus feet."
+        },
+        {
+          "uid": "saami_visasi_alif_026",
+          "sloka_num": 26,
+          "book_page": 185,
+          "pdf_page": 200,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.185 (PDF p.200), visasi #26",
+          "variants_note": "san_0570 p.185 fn.1 glosses 'vidamanu' as present/ever-near; line 2 token provisionally read 'anita'",
+          "lines_dev": [
+            "विसासी विद्यमानु, सुठो ॾिसे सुप्रिनि,",
+            "जंहिंखे ॾिनो सतिगुरूअ, अनित आतम गियानु,",
+            "सामी चई सुपिधी जो, ॼाणी सभु जहानु,",
+            "पाए पदु निरबाणु, मुशकी खुश्की कीनकी।"
+          ],
+          "lines_roman": [
+            "visāsī vidyamānu, suṭho ɗise suprini,",
+            "jaṁhiṁkhe ɗino satigurūa, anita ātama giyānu,",
+            "sāmī caī supidhī jo, ʄāṇī sabhu jahānu,",
+            "pāe padu nirbāṇu, muśakī khuśakī kīnakī."
+          ],
+          "hi": [
+            "विश्वासी साधक प्रियतम को सर्वत्र विद्यमान और भली-भाँति प्रत्यक्ष देखता है,",
+            "जिसे सतगुरु ने अनंत (अविनाशी) आत्मज्ञान प्रदान किया है,",
+            "सामी कहते हैं कि वह संपूर्ण जगत को स्वप्नवत् जानकर,",
+            "निर्वाण पद प्राप्त करता है और उसकी कोई भी साधना सूखी या निष्फल नहीं जाती।"
+          ],
+          "en": [
+            "The faithful seeker beholds the Beloved ever-present and clear,",
+            "To whom the true Guru has granted infinite Self-knowledge,",
+            "Says Saami, knowing the entire world to be like a dream,",
+            "They attain nirvana, and no part of their longing goes barren."
+          ],
+          "poetic_hi": "विश्वासी हर घड़ी प्रियतम को प्रत्यक्ष सामने देखता है,\nसतगुरु की कृपा से वह अनंत आत्मज्ञान समेटता है;\nसारे जगत को स्वप्नवत् जान निर्वाण पद को पाता—\nसामी! उसकी सच्ची साधना कभी सूखी नहीं जाती है।",
+          "poetic_en": "To trusting eyes the Beloved stands forever clear in view,\nLit by the Guru's boundless lamp of wisdom pure and true.\nKnowing the passing world a dream, they reach nirvana's shore,\nWhere yearning never withers dry, fulfilled for evermore.",
+          "explanation_hi": "सतगुरु के आत्मज्ञान से विश्वासी को प्रियतम दूर नहीं, बल्कि सर्वत्र प्रत्यक्ष ('विद्यमानु') दिखाई देते हैं। जगत को स्वप्नवत् समझकर वह निर्वाण पाता है और उसका श्रम कभी निष्फल नहीं होता।",
+          "explanation_en": "Through the Guru's Self-knowledge, the Beloved is not distant but unmistakably present everywhere. Recognizing the world as dream-like, the faithful soul attains nirvana with zero wasted effort."
+        },
+        {
+          "uid": "saami_visasi_alif_027",
+          "sloka_num": 27,
+          "book_page": 185,
+          "pdf_page": 200,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.185 (PDF p.200), visasi #27",
+          "variants_note": "san_0570 p.185 clean witness text",
+          "lines_dev": [
+            "विसासी वेरी, ॼाणे कोन जगत में,",
+            "खाधी जंहिं गुर गियानि सां, क़ुरनी खों फ़ेरी,",
+            "मारी कियाईं मन खे, प्रेम जी ढेरी,",
+            "मेटे मेण मेही, सामी वीठो सम ते।"
+          ],
+          "lines_roman": [
+            "visāsī verī, ʄāṇe kona jagata meṁ,",
+            "khādhī jaṁhiṁ gura giyāni sāṁ, quranī khoṁ pherī,",
+            "mārī kiyāīṁ mana khe, prema jī ḍherī,",
+            "meṭe meṇa mehī, sāmī vīṭho sama te."
+          ],
+          "hi": [
+            "विश्वासी साधक इस जगत में किसी को भी शत्रु नहीं समझता,",
+            "जिसने गुरु-ज्ञान के साथ संपूर्ण भटकाव से मुँह फेर लिया है,",
+            "उसने प्रेम की अखंड धारा से अपने मन (अहंकार) को जीत लिया है,",
+            "और सारे दोष व भेद मिटाकर, सामी, समभाव पर आसन जमा लिया है।"
+          ],
+          "en": [
+            "The faithful seeker knows no enemy anywhere in the world,",
+            "Having turned back from wandering through the Guru's wisdom,",
+            "Conquering the restless mind with an abundance of love,",
+            "Erasing faults and grievances, Saami sits poised in equanimity."
+          ],
+          "poetic_hi": "सच्चा विश्वासी इस जग में किसी को बैरी नहीं जानता,\nगुरु-ज्ञान पाकर भटकाव से मुँह मोड़ लेता पहचानता;\nप्रेम की अखंड धारा से मन के अहंकार को मारकर—\nसामी! सारे दोष मिटा समभाव पर आसन तानता।",
+          "poetic_en": "The trusting heart sees not a foe across the widest earth;\nTaught by the Guru, it turns back from wandering and rebirth.\nSubduing the restless mind beneath a flood of tender love,\nIt wipes out grudge and sits serene, calm as the skies above.",
+          "explanation_hi": "जिसने गुरु-ज्ञान से भटकाव त्यागकर प्रेम से मन को जीत लिया हो, उसके लिए जगत में कोई शत्रु शेष नहीं रहता। सारे दोष और शिकायतें मिटने पर वह पूर्ण समभाव में स्थिर बैठता है।",
+          "explanation_en": "Once love conquers the restless mind and turns it from distraction, enmity vanishes entirely. With faults and grudges erased, the seeker abides calmly in equanimity toward all."
+        },
+        {
+          "uid": "saami_visasi_alif_028",
+          "sloka_num": 28,
+          "book_page": 186,
+          "pdf_page": 201,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.186 (PDF p.201), visasi #28",
+          "variants_note": "san_0570 p.186 clean witness text; line 3 'anita' cross-checked with #26",
+          "lines_dev": [
+            "बूटियूं ऐं पना, विसासिनि विरही रखिया,",
+            "समझाऊं सामी चई, सारी ऐं कुना,",
+            "चढ़िया अनित अप ते, पली पंज रना,",
+            "विधा जन पसाह, अॻियों आतम राम जी।"
+          ],
+          "lines_roman": [
+            "būṭiyūṁ aiṁ panā, visāsini virahī rakhiyā,",
+            "samajhāūṁ sāmī caī, sārī aiṁ kunā,",
+            "caṛhiyā anita apa te, palī paṁja ranā,",
+            "vidhā jana pasāha, aɠiyoṁ ātama rāma jī."
+          ],
+          "hi": [
+            "औषधीय जड़ी-बूटियाँ और पत्ते (अर्थात् संयम के साधन) विश्वासियों ने संभाल कर रखे,",
+            "सामी कहते हैं कि वे सार-तत्त्व और गूढ़ भेद भली-भाँति समझते हैं,",
+            "पाँचों विषयों (रसना आदि) को वश में कर वे अनंत पद पर चढ़ गए,",
+            "और आत्मा-राम के सम्मुख अपने समस्त अहंकार का त्याग कर दिया।"
+          ],
+          "en": [
+            "Herbs and healing leaves of restraint the faithful kept close,",
+            "Understanding, says Saami, both the essence and subtle vow,",
+            "Taming the five senses, they rose to the boundless state,",
+            "Casting off their adornments before the indwelling Self, Rama."
+          ],
+          "poetic_hi": "संयम की जड़ी-बूटियाँ विश्वासियों ने सहेजकर रखीं,\nसार-तत्त्व और गूढ़ मर्म की सच्ची समझ परखीं;\nपाँचों विषयों को वश में कर अनंत शिखर पर जा पहुँचे,\nआत्म-राम के सम्मुख सारे बाह्य शृंगार त्याग रखे।",
+          "poetic_en": "Herbs of restraint the faithful gather, keeping inner calm;\nThey know the essence and the root, the subtle healing balm.\nCurbing the five unruly drives, they climb the boundless peak,\nAnd cast off pride before the Self—the only One they seek.",
+          "explanation_hi": "जड़ी-बूटियों और पत्तों के रूपक से संयम व साधना को दर्शाया गया है—पाँचों इन्द्रियों ('पंज रना') को वश में कर और आडंबर छोड़कर साधक अंतर्मन के आतम-राम के सम्मुख स्थित होता है।",
+          "explanation_en": "Herbs and leaves symbolize inner remedies of self-discipline. Restraining the five senses and discarding outward show, the faithful ascend to rest before the indwelling Self, Rama."
+        },
+        {
+          "uid": "saami_visasi_alif_029",
+          "sloka_num": 29,
+          "book_page": 186,
+          "pdf_page": 201,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.186 (PDF p.201), visasi #29",
+          "variants_note": "san_0570 fn.1: 'janhin' (Ko); fn.2: 'vanga' (Gr, Giya)",
+          "lines_dev": [
+            "सामी जंहिं ॿुधी, मुरली मन मोहन जी,",
+            "सुरति तंहिं सांईअ जी, रातियूं ॾींहं रुधी,",
+            "ॻॻनी डिनु ॾधी, विजे वंगु विसाह जो।"
+          ],
+          "lines_roman": [
+            "sāmī jaṁhiṁ ɓudhī, muralī mana mohana jī,",
+            "surati taṁhiṁ sāṁīa jī, rātiyūṁ ɗīṁhaṁ rudhī,",
+            "ɠaɠanī ḍinu ɗadhī, vije vaṁgu visāha jo."
+          ],
+          "hi": [
+            "ओ सामी! जिसने मनमोहन की दिव्य मुरली सुन ली है,",
+            "उसकी सुरति रात-दिन उस एक स्वामी में ही रमी रहती है,",
+            "गगन-मण्डल में अचल विश्वास का अंकुश (आसरा) बाँधकर वह स्थिर हो जाता है।"
+          ],
+          "en": [
+            "O Saami, the one who has heard the flute of the Enchanter,",
+            "Has consciousness absorbed in that Lord through night and day,",
+            "And anchors steadfastly in the inner sky with the tether of faith."
+          ],
+          "poetic_hi": "सामी! जिसने मनमोहन की मधुर मुरली भीतर सुन ली,\nरात-दिन उसकी सुरति उसी एक स्वामी में रम ली;\nगगन-मण्डल में अटल विश्वास का खूँटा गाड़कर—\nफिर उसे संसार के किसी झंझावात की चिंता न रही।",
+          "poetic_en": "Once you have heard the Enchanter's flute, says Saami, softly play,\nYour mind clings only to the Lord through every night and day.\nWithin the spacious inner sky your tether holds so tight,\nAnchored by quiet certainty, beyond all fear or flight.",
+          "explanation_hi": "मनमोहन की मुरली सुनने का अर्थ है भीतर की दिव्य अनहद-ध्वनि और प्रेम-चेतना में लीन होना। तब सुरति रात-दिन प्रभु में बँधी रहती है और विश्वास का खूँटा अंतराकाश ('गगन') में अडिग गड़ जाता है।",
+          "explanation_en": "Hearing the Enchanter's flute evokes absorption in inner divine melody. Day and night, awareness stays tethered inside the quiet sky of consciousness by unshakable faith."
+        },
+        {
+          "uid": "saami_visasi_alif_030",
+          "sloka_num": 30,
+          "book_page": 186,
+          "pdf_page": 201,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.186 (PDF p.201), visasi #30",
+          "variants_note": "san_0570 p.186 clean witness text",
+          "lines_dev": [
+            "बानियुं जंहिं बधो, तवकुल तरहो तार में,",
+            "सहजे सुप्रिनि खे, लोड़ी तंहिं लधो,",
+            "कोसो ऐं गधो, ॿुॾंदड़ थकी पिया।"
+          ],
+          "lines_roman": [
+            "bāniyuṁ jaṁhiṁ badho, tavakula taraho tāra meṁ,",
+            "sahaje suprini khe, loṛī taṁhiṁ ladho,",
+            "koso aiṁ gadho, ɓuɗaṁdaṛa thakī piyā."
+          ],
+          "hi": [
+            "जिसने गहरे जल में ईश्वर पर भरोसे (तवक्कुल) का बेड़ा बाँध लिया,",
+            "उसने सहज ही खोजकर अपने प्रियतम को पा लिया,",
+            "जबकि कच्चे व अधूरे सहारों वाले यात्री थक-हार कर डूब गए।"
+          ],
+          "en": [
+            "Whoever lashed the raft of total trust upon the deep waters,",
+            "Sought and effortlessly found the Beloved right within,",
+            "While those clinging to faulty, half-bound floats grew weary and sank."
+          ],
+          "poetic_hi": "गहरे भव-जल में जिसने तवक्कुल का बेड़ा बाँध लिया,\nसहज भाव से खोजते हुए प्रियतम को भीतर पा लिया;\nकच्चे और अधूरे सहारों के भरोसे जो चले मुसाफ़िर—\nबीच धार में थक-हारकर वे अपना अवसर गँवा दिया।",
+          "poetic_en": "Bind on the flood the raft of trust, steadfast and cleanly tied,\nAnd effortlessly you find the One who waits right there inside.\nWhile travelers trusting shaky floats, half-lashed in hurried fear,\nGrow weary in the swirling stream and vanish far from near.",
+          "explanation_hi": "'तवक्कुल' (ईश्वर पर पूर्ण भरोसा) को सामी मज़बूत बेड़े की उपमा देते हैं—सच्चे भरोसे से सहज ही प्रियतम मिल जाते हैं, जबकि कच्चे व अधूरे सांसारिक सहारों वाले यात्री बीच धारा में थककर डूब जाते हैं।",
+          "explanation_en": "Total trust in the Divine ('tawakkul') is compared to a well-lashed raft crossing deep waters effortlessly, whereas flimsy, half-bound worldly supports tire travelers out and sink."
+        }
+      ]
+    },
+    {
+      "uid": "saami_ang_03_bhakti",
+      "genre": "bhakti",
+      "genre_label": "भगती",
+      "id": 3,
+      "title": "भगती प्रकरण 1: भगति पदु पारिया, सामी अथेई सभु खों",
+      "theme": "निष्काम भक्ति, समता और आत्म-समर्पण (भाग 2, श्लोक 1–10)",
+      "theme_en": "Selfless Devotion, Equality and Surrender (Part 2, Slokas 1–10)",
+      "tags": [
+        "bhakti",
+        "devotion",
+        "equality",
+        "surrender",
+        "satguru",
+        "part-2"
+      ],
+      "source_ref": "san_0570 Part 2, book pp. 1–4 (PDF pp. 510–513), Bhakti #1–10",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (भगती प्रकरण, श्लोक 1–10)\n1. **अहं-नाश और भक्ति की श्रेष्ठता**: श्लोक 1–3 स्पष्ट करते हैं कि भक्ति सबसे ऊँचा पद है, क्योंकि इसमें 'ममता' और 'ख़ुदी' (अहंकार) मिटकर अज्ञान का अंधेरा दूर होता है और जीव संसार में रहकर भी कमल के पत्ते की भाँति निर्लिप्त रहता है।\n2. **जाति-निरपेक्ष संत-परंपरा**: श्लोक 4 ऐतिहासिक दृष्टि से अत्यंत महत्त्वपूर्ण है—सामी ने रविदास (चमार), कबीर (जुलाहा), दादू (पिंजारा) और सैण (नाई) का सम्मानपूर्वक स्मरण कर सिद्ध किया है कि सच्ची भक्ति से ऊँच-नीच सभी तर गए।\n3. **शास्त्र-ज्ञान बनाम अनुभव-भक्ति**: श्लोक 5–9 वेदों, पुराणों और गीता के शुष्क पाठ की अपेक्षा हृदय की प्रेममयी भक्ति को सर्वोच्च मानते हैं। श्लोक 10 में भक्ति को बिना बीज उगने वाले वट-वृक्ष (कड़वक/वट) की तरह अखंड बताया गया है।",
+      "slokas": [
+        {
+          "uid": "saami_bhakti_001",
+          "sloka_num": 1,
+          "book_page": 1,
+          "pdf_page": 510,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.1 (PDF p.510), bhakti #1",
+          "variants_note": "san_0570 Part 2 p.1 fn.1 glosses 'pariya' as supreme/great; fn.2 'vado' (great)",
+          "lines_dev": [
+            "भगति पदु पारिया, सामी अथेई सभु खों,",
+            "छॾी पुछ तन्हिं खों, ममता जनि मारी,",
+            "पाई गियानि गुरूअ जी, थिया दोसत दरबारी,",
+            "ख़ुदी ख़ुवारी, कढी ॾनाऊं पाणखे।"
+          ],
+          "lines_roman": [
+            "bhagati padu pāriyā, sāmī atheī sabhu khoṁ,",
+            "chaɗī pucha tanhiṁ khoṁ, mamatā jani mārī,",
+            "pāī giyāni gurūa jī, thiyā dosata darabārī,",
+            "ḵhudī ḵhuvārī, kaḍhī ɗanāūṁ pāṇakhe."
+          ],
+          "hi": [
+            "ओ सामी! भक्ति का पद सबसे ऊँचा और महान है,",
+            "जिन्होंने ममता (अहं-भाव) को मार डाला, उन पर यह कृपा बरसी,",
+            "गुरु का ज्ञान पाकर वे प्रभु-दरबार के प्रिय मित्र बन गए,",
+            "और उन्होंने अपने भीतर से ख़ुदी और दीनता की मैल निकाल फेंकी।"
+          ],
+          "en": [
+            "Supreme above all is the station of devotion, O Saami,",
+            "All inquiry drops away for those who have slain possessiveness,",
+            "Receiving the Guru's wisdom, they become friends in the royal court,",
+            "Having swept ego and wretchedness utterly out of themselves."
+          ],
+          "poetic_hi": "सामी! भक्ति का परम पद सबसे ऊँचा और महान है,\nजिसने ममता-अहं को मारा, उस पर कृपा सुजान है;\nगुरु-ज्ञान पाकर वे प्रभु-दरबार के प्रिय सखा बने,\nख़ुदी और दीनता की मैल धो निर्मल-अमल प्रमाण है।",
+          "poetic_en": "Above all heights stands pure devotion, Saami sings it clear;\nWhere selfish pride is laid to rest, no doubt can linger near.\nLit by the Guru's living word, they join the royal grace,\nHaving swept ego from the heart and left no bitter trace.",
+          "explanation_hi": "सामी के अनुसार भक्ति सर्वोच्च अवस्था है क्योंकि वह अहंकार ('ख़ुदी') और मेरापन ('ममता') को जड़ से नष्ट करती है। गुरु-ज्ञान से समृद्ध भक्त मानो प्रभु-दरबार का अंतरंग मित्र बन जाता है।",
+          "explanation_en": "Devotion ranks highest because it uproots possessiveness ('mamata') and ego ('khudi'). Guided by the Guru's insight, the devotee enters the royal court of the Divine as an intimate friend."
+        },
+        {
+          "uid": "saami_bhakti_002",
+          "sloka_num": 2,
+          "book_page": 1,
+          "pdf_page": 510,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.1 (PDF p.510), bhakti #2",
+          "variants_note": "san_0570 fn.3 'visaha' (faith), fn.4 'vishva/jahan' (world)",
+          "lines_dev": [
+            "भगति पदु पारिया, पातो जंहिं परतीति सां,",
+            "मिटी तंहिं जी मन मों, ख़ुदी ख़ुवारी,",
+            "सामी करे सभ खे, निहुरे निज़ारी,",
+            "ॼाणी विसु सारी, चमतकारु चेतन जो।"
+          ],
+          "lines_roman": [
+            "bhagati padu pāriyā, pāto jaṁhiṁ paratīti sāṁ,",
+            "miṭī taṁhiṁ jī mana moṁ, ḵhudī ḵhuvārī,",
+            "sāmī kare sabha khe, nihure nizārī,",
+            "ʄāṇī visu sārī, camatakāru cetana jo."
+          ],
+          "hi": [
+            "जिसने सच्चे विश्वास से भक्ति का यह परम पद पा लिया,",
+            "उसके मन से अहंकार और क्लेश पूरी तरह मिट गए,",
+            "सामी कहते हैं कि वह विनम्रता से सबके आगे झुककर सबको देखता है,",
+            "और संपूर्ण विश्व को एक चेतन सत्ता का चमत्कार जान लेता है।"
+          ],
+          "en": [
+            "Whoever attained the lofty state of devotion with true trust,",
+            "Saw ego and distress vanish completely from the mind,",
+            "Says Saami, bowing in humility before all creation,",
+            "They recognize the entire cosmos as the wonder of pure Consciousness."
+          ],
+          "poetic_hi": "सच्चे विश्वास से जिसने भक्ति का पावन पद पाया,\nउसने मन से ख़ुदी और क्लेश का सारा बोझ हटाया;\nसामी कहते हैं—वह सबसे झुककर विनम्रता से मिलता,\nसकल जगत को एक चैतन्य का अद्भुत चमत्कार बताया।",
+          "poetic_en": "The heart that claims devotion's prize with quiet trust within,\nBeholds the fog of ego lift, leaving the soul akin.\nBowing before each breathing form, it walks in lowliness,\nAnd sees the cosmos sparkle bright as pure Consciousness.",
+          "explanation_hi": "सच्ची प्रतीति से प्राप्त भक्ति मनुष्य को विनम्र बनाती है—वह सबके आगे झुकता है और संपूर्ण विश्व को उसी एक चेतन परमात्मा की जीवंत लीला ('चमतकारु') के रूप में देखता है।",
+          "explanation_en": "Trust-born devotion dissolves self-conceit into humility. Bowing gently before all beings, the devotee perceives the entire universe as the radiant expression of one pure Consciousness."
+        },
+        {
+          "uid": "saami_bhakti_003",
+          "sloka_num": 3,
+          "book_page": 1,
+          "pdf_page": 510,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.1 (PDF p.510), bhakti #3",
+          "variants_note": "san_0570 fn.5 'akas' (sky), fn.6 'deha kansiva' (apart from body)",
+          "lines_dev": [
+            "भगति पदु पारो, पातो जंहिं परतीति सां,",
+            "मिटियो तंहिंजे मन मों, अविदिया अंधारो,",
+            "लहे ॾनाईं लख में, सामी जगु सारो,",
+            "नभ जान नियारो, रहे बिदेही देह में।"
+          ],
+          "lines_roman": [
+            "bhagati padu pāro, pāto jaṁhiṁ paratīti sāṁ,",
+            "miṭiyo taṁhiṁje mana moṁ, avidiyā aṁdhāro,",
+            "lahe ɗanāīṁ lakha meṁ, sāmī jagu sāro,",
+            "nabha jāna niyāro, rahe bidehī deha meṁ."
+          ],
+          "hi": [
+            "जिसने विश्वास से भक्ति का ऊँचा पद प्राप्त किया,",
+            "उसके मन से अज्ञान का घोर अंधकार मिट गया,",
+            "सामी कहते हैं कि उसने आकाश की भाँति सारे जगत को देख लिया,",
+            "और देह में रहते हुए भी वह आकाश की तरह निर्लिप्त और विदेही रहता है।"
+          ],
+          "en": [
+            "Whoever gained the transcendent state of devotion through trust,",
+            "Had the darkness of ignorance erased from the heart,",
+            "Says Saami, in a single flash they beheld the entire world,",
+            "Abiding inside the body yet untouched and bodiless like the sky."
+          ],
+          "poetic_hi": "प्रतीति से जिसने भक्ति का अद्वितीय पद हासिल किया,\nअज्ञान का घोर अंधेरा उसके अंतस से मिट गया;\nसामी! पल भर में उसने समग्र विश्व को जान लिया—\nदेह में रहते हुए भी गगन-सा अलिप्त विदेही रहा।",
+          "poetic_en": "Through steady faith the lofty seat of bhakti is attained;\nThe ancient night of ignorance dissolves, no shadow drained.\nOne radiant glimpse reveals the world, says Saami, clear and whole—\nYet like the wide untainted sky, untouched abides the soul.",
+          "explanation_hi": "भक्ति से अज्ञान का अंधकार मिटते ही जीव 'विदेही' दशा में पहुँचता है—अर्थात् शरीर में रहते हुए भी आकाश की तरह अलिप्त, निर्लिप्त और शांत।",
+          "explanation_en": "When devotion clears the darkness of ignorance, the seeker enters the 'bodiless' state—still walking in a physical frame, yet as untouched and spacious as the open sky."
+        },
+        {
+          "uid": "saami_bhakti_004",
+          "sloka_num": 4,
+          "book_page": 2,
+          "pdf_page": 511,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.2 (PDF p.511), bhakti #4",
+          "variants_note": "san_0570 p.2 fn.1-5: identifies Ravidas (chamar), Kabir (julaha), Dadu (pinjara), Sain (nai)",
+          "lines_dev": [
+            "वॾी वॾाई, सामी ॼाणु भगति जी,",
+            "नीच ऊच थिया केतरा, करे कमाई,",
+            "धना चमार जुलाहा, पींजारा नाई,",
+            "जंहिनि लियो लाई, से सभेई सुधिरिया।"
+          ],
+          "lines_roman": [
+            "vaɗī vaɗāī, sāmī ʄāṇu bhagati jī,",
+            "nīca ūca thiyā ketarā, kare kamāī,",
+            "dhanā camāra julāhā, pīṁjārā nāī,",
+            "jaṁhini liyo lāī, se sabheī sudhiriyā."
+          ],
+          "hi": [
+            "ओ सामी! भक्ति की महिमा को बहुत बड़ी जानो,",
+            "सच्ची साधना की कमाई से कितने ही (समाज में) छोटे माने गए जन ऊँचे हो गए,",
+            "चमार (रविदास), जुलाहा (कबीर), पिंजारा (दादू), और नाई (सैण) आदि,",
+            "जिन्होंने सच्ची लगन लगाई, वे सभी उद्धार को प्राप्त हो गए।"
+          ],
+          "en": [
+            "Know how vast is the glory of devotion, O Saami,",
+            "Through sincere inner practice, how many deemed lowly rose supreme,",
+            "Cobbler, weaver, cotton-carder, barber, and blessed seekers,",
+            "All who fixed true longing on the Divine were wholly redeemed."
+          ],
+          "poetic_hi": "सामी! भक्ति की महिमा अपार है, यह सच हृदय में धर,\nसच्ची साधना की कमाई से छोटे माने जन पहुँचे शिखर;\nचमार, जुलाहा, पिंजारा, नाई—संतों ने प्रेम-लगन लगाई,\nजाति-पाँति सब पीछे छूटी, सभी तर गए भव-सागर पर।",
+          "poetic_en": "How vast devotion's power shines! Oh mark it deep inside:\nThrough honest work and humble love, the lowly rose in pride.\nCobbler, weaver, carder, barber—all whom the world passed by—\nSet steadfast love upon the One and climbed beyond the sky.",
+          "explanation_hi": "ऐतिहासिक दृष्टि से यह अत्यंत प्रेरक श्लोक है: सामी रविदास (चमार), कबीर (जुलाहा), दादू दयाल (पिंजारा) और सैण (नाई) जैसे निर्गुण संतों का उदाहरण देकर घोषित करते हैं कि भक्ति जाति-पाँति से परे सबको तारती है।",
+          "explanation_en": "A landmark egalitarian verse: citing Sant Ravidas (cobbler), Sant Kabir (weaver), Sant Dadu (cotton-carder), and Sant Sain (barber), Saami affirms that sincere devotion redeems regardless of caste or social rank."
+        },
+        {
+          "uid": "saami_bhakti_005",
+          "sloka_num": 5,
+          "book_page": 2,
+          "pdf_page": 511,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.2 (PDF p.511), bhakti #5",
+          "variants_note": "san_0570 p.2 fn.6-10: 4 Vedas, 18 Puranas, Siddhas, bhartar (husband), niścint (carefree)",
+          "lines_dev": [
+            "बिना भगति भगवंत, ॻालहियूं सभ कूड़ियूं अथेई,",
+            "वेद पुराण सिध देवता, पुछी ॾिसु गुर संत,",
+            "नारी बालक न छुटे, बिना क्रिया कंत,",
+            "सामी सदा अचिंत, परचे थियो प्रिनि सां।"
+          ],
+          "lines_roman": [
+            "binā bhagati bhagavaṁta, ɠālahiyūṁ sabha kūṛiyūṁ atheī,",
+            "veda purāṇa sidha devatā, puchī ɗisu gura saṁta,",
+            "nārī bālaka na chuṭe, binā kriyā kaṁta,",
+            "sāmī sadā aciṁta, parace thiyo prini sāṁ."
+          ],
+          "hi": [
+            "भगवान की भक्ति के बिना सारी बातें झूठी और खोखली हैं,",
+            "वेद, पुराण, सिद्ध और देवताओं—चाहे गुरु-संतों से पूछ देख लो,",
+            "जैसे पति की कृपा बिना नारी का कल्याण अधूरा है,",
+            "वैसे ही सामी कहते हैं कि प्रियतम में लीन साधक सदा निश्चिंत रहता है।"
+          ],
+          "en": [
+            "Without devotion to the Lord, all talk rings hollow and false,",
+            "Ask the Vedas, Puranas, sages, gods, gurus, and saints alike,",
+            "As a household finds no fulfillment without the Lord's own grace,",
+            "Says Saami, one absorbed in the Beloved abides forever carefree."
+          ],
+          "poetic_hi": "भगवान की भक्ति बिना सब चर्चा कोरी और झूठी है,\nवेद-पुराण, सिद्ध, देव, गुरु-संतों की यही साखी सच्ची है;\nजैसे पति के साथ बिना गृहस्थी का कल्याण अधूरा—\nसामी! प्रियतम में लीन हृदय की दशा सदा निश्चिंत अच्छी है।",
+          "poetic_en": "Without devotion's living flame, all speech is hollow wind;\nAsk Vedas, sages, gods, and saints—one truth alone you'll find.\nAs grace alone completes the home, so love completes the soul;\nAbsorbed inside the Beloved's peace, the heart stays calm and whole.",
+          "explanation_hi": "बिना हृदय की भक्ति के शास्त्र-चर्चा केवल खोखला वाग्विलास है। जैसे परिवार में प्रेम-सहयोग के बिना पूर्णता नहीं, वैसे ही प्रियतम की कृपा-भक्ति के बिना आत्मा को सच्ची निश्चिंतता नहीं मिलती।",
+          "explanation_en": "Learning without heartfelt devotion rings empty. Just as household life stays incomplete without loving partnership, the soul reaches carefree peace only through intimate union with the Beloved."
+        },
+        {
+          "uid": "saami_bhakti_006",
+          "sloka_num": 6,
+          "book_page": 3,
+          "pdf_page": 512,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.3 (PDF p.512), bhakti #6",
+          "variants_note": "san_0570 p.3 fn.1-2: 'visahi' (faithful), 'hazir samhu' (present before)",
+          "lines_dev": [
+            "भगति रे भगवानु, कंहिं पातो कीनकी,",
+            "तोड़े वेद पुराण पढ़े करे, किनि गीता जो गियानु,",
+            "समझी ॾिसु सामी चई, तूं कढी ग़ैर गुमानु,",
+            "विसासी विदमानु, परचे लग़ा वञे पिरीअ जी।"
+          ],
+          "lines_roman": [
+            "bhagati re bhagavānu, kaṁhiṁ pāto kīnakī,",
+            "toṛe veda purāṇa paṛhe kare, kini gītā jo giyānu,",
+            "samajhī ɗisu sāmī caī, tūṁ kaḍhī ġhaira gumānu,",
+            "visāsī vidamānu, parace laġā vañe pirīa jī."
+          ],
+          "hi": [
+            "भक्ति के बिना किसी ने भी भगवान को नहीं पाया,",
+            "भले ही कोई वेद-पुराण पढ़े या गीता का ज्ञान बखानता रहे,",
+            "सामी कहते हैं—पर-भाव का घमंड निकालकर समझ देख,",
+            "विश्वासी ही प्रत्यक्ष प्रियतम के साथ प्रेम में रमता जाता है।"
+          ],
+          "en": [
+            "Without devotion, no one has ever attained the Lord,",
+            "Though one recite Vedas, Puranas, or discourse on the Gita,",
+            "Understand this, says Saami: cast out the pride of otherness,",
+            "Only the trusting seeker walks intimately with the ever-present Beloved."
+          ],
+          "poetic_hi": "भक्ति बिना किसी ने भी आज तक प्रभु को पाया नहीं,\nचाहे वेद-पुराण पढ़े या गीता पाठ कराया सही;\nसामी कहते हैं—पराएपन का गुमान दिल से निकाल दे,\nविश्वासी ही प्रत्यक्ष प्रियतम के प्रेम में रमता वही।",
+          "poetic_en": "No scholar wins the Lord by words where quiet love is gone,\nThough Vedas, myths, and Gita lines keep echoing on and on.\nCast out the pride of otherness, says Saami—look within;\nThe trusting heart walks hand in hand where only One has been.",
+          "explanation_hi": "वेद, पुराण या गीता का केवल बाह्य पाठ तब तक अधूरा है जब तक 'ग़ैर गुमानु' (दूसरों से श्रेष्ठता और द्वैत का घमंड) दूर न हो। अहंकार मिटते ही प्रियतम प्रत्यक्ष अनुभव में आ जाते हैं।",
+          "explanation_en": "Reciting the Vedas, Puranas, or Gita cannot substitute for love if the pride of 'otherness' remains. Drop that conceit, and the ever-present Beloved is known directly."
+        },
+        {
+          "uid": "saami_bhakti_007",
+          "sloka_num": 7,
+          "book_page": 3,
+          "pdf_page": 512,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.3 (PDF p.512), bhakti #7",
+          "variants_note": "san_0570 p.3 fn.3 'bhartar' (husband); 3-line sloka",
+          "lines_dev": [
+            "भगति रे भगवंतु, कंहिं पातो कीनकी,",
+            "साती नारि सुलखणी, जंहिं रिझायो कंतु,",
+            "सामी संतु महंतु, परचे ऐं परचो रहे।"
+          ],
+          "lines_roman": [
+            "bhagati re bhagavaṁtu, kaṁhiṁ pāto kīnakī,",
+            "sātī nāri sulakhaṇī, jaṁhiṁ rijhāyo kaṁtu,",
+            "sāmī saṁtu mahaṁtu, parace aiṁ paraco rahe."
+          ],
+          "hi": [
+            "भक्ति के बिना किसी ने भी भगवान को नहीं पाया,",
+            "धन्य है वह सुलक्षणी सती नारी जिसने अपने पति को रिझा लिया,",
+            "सामी कहते हैं—वही संत और महंत है जो सदा प्रभु से परिचित और प्रसन्न रहता है।"
+          ],
+          "en": [
+            "Without devotion, no one has ever reached the Supreme Lord,",
+            "Blessed is the virtuous bride-soul who wins her Beloved's delight,",
+            "Says Saami, true saint and master is one ever reconciled in Him."
+          ],
+          "poetic_hi": "भक्ति के बिना भगवान का साक्षात्कार संभव कहाँ?\nधन्य है वह सुलक्षणी नारी, रिझा लिया स्वामी जहाँ;\nसामी कहते हैं—वही सच्चा संत, वही महान महंत है,\nजो सदा प्रभु के प्रेम में एकरस व संतुष्ट रहा।",
+          "poetic_en": "Without devotion none can claim the presence of the Lord;\nBlessed is the faithful bride who wakes His glad accord.\nTrue saint and master, Saami says, needs neither throne nor art—\nContent forever with the One, at peace inside the heart.",
+          "explanation_hi": "यहाँ समर्पित भक्त की उपमा सुलक्षणी वधू से दी गई है जो अपने आचरण और प्रेम से पति (ईश्वर) को रिझाती है—ऐसी प्रसन्न और एकरस आत्मा ही सच्चे संत और महंत की पदवी पाती है।",
+          "explanation_en": "The devoted seeker is likened to a virtuous bride who delights her Lord through pure love. That serene harmony, not outward rank, marks a true saint or master."
+        },
+        {
+          "uid": "saami_bhakti_008",
+          "sloka_num": 8,
+          "book_page": 3,
+          "pdf_page": 512,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.3 (PDF p.512), bhakti #8",
+          "variants_note": "san_0570 p.3 clean witness text",
+          "lines_dev": [
+            "भगति बिना भगवानु, कंहिं पातो कीनकी,",
+            "साख ॾेई सोधी सची, साधूजनु सुॼाणु,",
+            "जाॻी ॾिनो जंहिं जोति में, सामी सभु जहानु,",
+            "सदा निर अभिमानु, विरले वेद विचार सां।"
+          ],
+          "lines_roman": [
+            "bhagati binā bhagavānu, kaṁhiṁ pāto kīnakī,",
+            "sākha ɗeī sodhī sacī, sādhūjanu suʄāṇu,",
+            "jāɠī ɗino jaṁhiṁ joti meṁ, sāmī sabhu jahānu,",
+            "sadā nira abhimānu, virale veda vicāra sāṁ."
+          ],
+          "hi": [
+            "भक्ति के बिना किसी ने भगवान को नहीं पाया,",
+            "सच्चे ज्ञानी साधुजन यह प्रमाण और गवाही देते हैं,",
+            "कि जिसने जागकर उस एक ज्योति में संपूर्ण जगत को देख लिया,",
+            "वह सामी वेदों के सार-विचार से सदा निरभिमानी बना रहता है।"
+          ],
+          "en": [
+            "Without devotion, no one has ever found the Lord,",
+            "So testify the wise saints with pure, tested witness,",
+            "One who awakens to behold the whole world in that single Light,",
+            "Remains ever humble, says Saami, grounded in rare Vedic contemplation."
+          ],
+          "poetic_hi": "भक्ति बिना न प्रभु मिलें, यही संतों की परखी साखी है,\nज्ञानी साधुजन देते यही सच्ची और निर्मल गवाही है;\nजिसने जागकर एक ज्योति में पूरा जहान देख लिया—\nवेद-विचार के सार से वह सदा निरभिमानी राही है।",
+          "poetic_en": "Without devotion none arrives—so tested sages swear,\nGiving clear witness from a life stripped clean of pride and care.\nWho wakes to see the cosmos glow inside a single Light,\nWalks humbly in the truth of Veda, serene in open sight.",
+          "explanation_hi": "सच्चे साधुजन अपनी अनुभूति की साखी देते हैं कि जिसने एक ही दिव्य ज्योति में पूरे संसार को देख लिया, वेद-विचार उसे अहंकारी नहीं बल्कि और अधिक विनम्र तथा शांत बना देता है।",
+          "explanation_en": "Experienced sages testify that seeing the whole cosmos shine inside one Light produces deep humility—not intellectual pride—grounded in lived Vedic contemplation."
+        },
+        {
+          "uid": "saami_bhakti_009",
+          "sloka_num": 9,
+          "book_page": 3,
+          "pdf_page": 512,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.3 (PDF p.512), bhakti #9",
+          "variants_note": "san_0570 p.3 clean witness text",
+          "lines_dev": [
+            "भगति बिना भगवानु, कंहिं पातो कीनकी,",
+            "समझे को सामी चई, निहे निर अभिमानु,",
+            "जंहिंखे ॾिनो सतिगुरूअ, दिखिया दरसनु दानु,",
+            "करे अमरतु पानु, अस्थित थियो आकास जान।"
+          ],
+          "lines_roman": [
+            "bhagati binā bhagavānu, kaṁhiṁ pāto kīnakī,",
+            "samajhe ko sāmī caī, nihe nira abhimānu,",
+            "jaṁhiṁkhe ɗino satigurūa, dikhiyā darasanu dānu,",
+            "kare amaratu pānu, asthita thiyo ākāsa jāna."
+          ],
+          "hi": [
+            "भक्ति के बिना किसी ने भगवान को नहीं पाया,",
+            "सामी कहते हैं कि यह भेद कोई निरभिमानी साधक ही समझता है,",
+            "जिसे सतगुरु ने दीक्षा और दर्शन का दान दिया है,",
+            "वह अमृतपान कर आकाश की भाँति अचल और स्थिर हो जाता है।"
+          ],
+          "en": [
+            "Without devotion, no one has ever found the Lord,",
+            "Only a humble heart understands this, says Saami,",
+            "The one bestowed initiation and vision by the true Guru,",
+            "Drinks the nectar of immortality and grows vast and still like the sky."
+          ],
+          "poetic_hi": "भक्ति बिना भगवान नहीं मिलते—यह गूढ़ मर्म अनमोल है,\nकोई विनम्र और निरभिमानी ही इसे भीतर से खोल है;\nजिसे सतगुरु ने दीक्षा व दर्शन का पावन दान दिया—\nअमृत पीकर वह आकाश-सा अचल, निश्छल, अडोल है।",
+          "poetic_en": "Without devotion none finds God—a secret softly kept,\nUnfolded only in the soul where humble faith has stepped.\nGiven the Guru's sacred glance, they sip the deathless wine,\nAnd rest unshaken like the sky, serene in calm divine.",
+          "explanation_hi": "अभिमान-रहित हृदय ही सतगुरु से दीक्षा और दिव्य दर्शन का अधिकारी बनता है। वह ज्ञान-अमृत पीकर आकाश के समान विशाल, निर्मल और अडोल हो जाता है।",
+          "explanation_en": "Only an egoless heart receives the Guru's living initiation and vision. Drinking that nectar of immortality, it grows as calm, vast, and unshaken as the sky."
+        },
+        {
+          "uid": "saami_bhakti_010",
+          "sloka_num": 10,
+          "book_page": 4,
+          "pdf_page": 513,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.4 (PDF p.513), bhakti #10",
+          "variants_note": "san_0570 p.4 fn.1-2: 'bad jo vanu' (banyan growing without visible seed); 'janhin' (Ko); 'dhako' (Ko)",
+          "lines_dev": [
+            "भगति जो कड़को, पातो जनि परतीति सां,",
+            "वधी तन जो वणु थियो, जीअं बटु बीजु न को,",
+            "अलथी पहर अंदरि में, लायो लनि लको,",
+            "मोटे जम झटको, से सामी काइनि कीन की।"
+          ],
+          "lines_roman": [
+            "bhagati jo kaṛako, pāto jani paratīti sāṁ,",
+            "vadhī tana jo vaṇu thiyo, jīaṁ baṭu bīju na ko,",
+            "alathī pahara aṁdari meṁ, lāyo lani lako,",
+            "moṭe jama jhaṭako, se sāmī kāini kīna kī."
+          ],
+          "hi": [
+            "जिन्होंने विश्वास से भक्ति का छोटा-सा कण भी पा लिया,",
+            "वह बढ़कर वट-वृक्ष बन गया—मानो बिना किसी दिखते बीज के विशाल वृक्ष उगा हो,",
+            "अंतःकरण के भीतर ही प्रेम का अखंड ध्यान लग गया,",
+            "सामी कहते हैं—उनके निकट फिर काल (यमराज) का झटका कभी नहीं आता।"
+          ],
+          "en": [
+            "Those who received even a tiny seed of devotion in faith,",
+            "Saw it grow vast like a banyan needing no visible seed,",
+            "Within the inner sanctum a ceaseless flame of longing caught hold,",
+            "Says Saami, the sudden strike of Death can touch them no more."
+          ],
+          "poetic_hi": "भक्ति का नन्हा-सा बीज भी जिसने विश्वास से पाया,\nबिन दिखे बीज के वट-वृक्ष-सा वह भीतर छितराया;\nअंतस्तल में प्रेम की ऐसी अखंड ज्योति जल उठी—\nसामी! यमराज का झटका फिर उसके पास न आया।",
+          "poetic_en": "Even a speck of bhakti sown inside a trusting breast\nSpreads like a mighty banyan tree, unseen in root yet blessed.\nA ceaseless lamp of longing lights the chambers deep within,\nWhere Death's dark sudden blow can strike no more, nor enter in.",
+          "explanation_hi": "सामी अद्भुत उपमा देते हैं—जैसे बिना किसी दिखते बीज से विशाल वट-वृक्ष उग आता है, वैसे ही भक्ति का नन्हा-सा कण भीतर बढ़ते-बढ़ते संपूर्ण चेतना को छा लेता है और साधक मृत्यु-भय से मुक्त हो जाता है।",
+          "explanation_en": "Like a great banyan expanding seemingly without a visible seed, even a tiny spark of devotion fills the inner life with fearless awareness where the shock of Death loses its hold."
+        }
+      ]
+    },
+    {
+      "uid": "saami_ang_04_mahabbat",
+      "genre": "mahabbat",
+      "genre_label": "महब्बत",
+      "id": 4,
+      "title": "महब्बत प्रकरण 1: महब्बति मजलिस, परचे कई पाण में",
+      "theme": "दिव्य प्रेम, सहज समाधि और वेदांत-सूफी समन्वय (भाग 2, श्लोक 7–16)",
+      "theme_en": "Divine Love, Spontaneous Union and Sufi-Vedanta Synthesis (Part 2, Slokas 7–16)",
+      "tags": [
+        "mahabbat",
+        "love",
+        "sufi",
+        "vedanta",
+        "sahaj",
+        "part-2"
+      ],
+      "source_ref": "san_0570 Part 2, book pp. 141–144 (PDF pp. 650–653), Mahabbat #7–16",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (महब्बत प्रकरण, श्लोक 7–16)\n1. **प्रेम की मजलिस और सहज स्वरूप**: श्लोक 7–9 में सामी सूफी और वेदांत शब्दावली का अद्भुत संगम करते हैं—'अद्वैत', 'सहज सरूप', 'अर्श', 'ग़लतान' और 'साखी' एक साथ प्रवाहित हैं।\n2. **लोभ-रहित अंतर्दर्शन**: श्लोक 10–11 में बताया गया है कि प्रेम के गोताखोर बिना किसी लालच के अगम्य रत्न पाते हैं और वहदत (अद्वैत) की पुकार सुनकर संसार के संशय छोड़ देते हैं।\n3. **वेदांत वचन और अद्वैत दर्शन**: श्लोक 12–16 में गुरु से वेदांत-वचन सुनकर साधक स्वयं को संसार से अलग नहीं बल्कि सर्वत्र प्रियतम के सम्मुख (सन्मुख) देखता है।",
+      "slokas": [
+        {
+          "uid": "saami_mahabbat_007",
+          "sloka_num": 7,
+          "book_page": 141,
+          "pdf_page": 650,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.141 (PDF p.650), mahabbat #7",
+          "variants_note": "san_0570 p.141 clean witness text; 3-line sloka",
+          "lines_dev": [
+            "महब्बति मजलिस, परचे कई पाण में,",
+            "बोलिनि वाक विसाह जा, सामी साणु रहस,",
+            "माणे दर दरस, अस्थित थिया आकास जान।"
+          ],
+          "lines_roman": [
+            "mahabbati majalisa, parace kaī pāṇa meṁ,",
+            "bolini vāka visāha jā, sāmī sāṇu rahasa,",
+            "māṇe dara darasa, asthita thiyā ākāsa jāna."
+          ],
+          "hi": [
+            "दिव्य प्रेम की सभा में वे अपने निज स्वरूप से परिचित होकर जुड़ गए,",
+            "सामी कहते हैं—वे विश्वास और आनंद के वचन बोलते हैं,",
+            "द्वार-दर्शन का रस भोगते हुए वे आकाश की भाँति अचल हो गए।"
+          ],
+          "en": [
+            "In the assembly of divine Love, they grew reconciled within the Self,",
+            "Speaking words of trust and joy, says Saami,",
+            "Relishing the vision at the threshold, they grew steady as the sky."
+          ],
+          "poetic_hi": "प्रेम की पावन मजलिस में वे अपने आप से मिल गए,\nविश्वास और आनंद के मधुर बोल हृदय से खिल गए;\nप्रभु-द्वार के दर्शन रस में डूबते हुए, सामी,\nगगन-मण्डल की भाँति अचल, शांत, निश्चल रह गए।",
+          "poetic_en": "Within the fellowship of Love, they met their own true core,\nAnd spoke warm words of quiet trust and joy for evermore.\nTasting the vision at the gate, says Saami, calm and free,\nThey grew as steady as the sky, unmoved eternally.",
+          "explanation_hi": "सच्ची 'महब्बत की मजलिस' (प्रेमियों का सत्संग) बाह्य भीड़ नहीं, बल्कि अपने निज स्वरूप से मिलन की सभा है। वहाँ विश्वास और आनंद के वचन गूँजते हैं और मन आकाश-सा स्थिर हो जाता है।",
+          "explanation_en": "The true 'assembly of Love' is inward reconciliation with the Self. Filled with words of trust and joy, those who gather at the threshold grow as poised as the open sky."
+        },
+        {
+          "uid": "saami_mahabbat_008",
+          "sloka_num": 8,
+          "book_page": 141,
+          "pdf_page": 650,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.141 (PDF p.650), mahabbat #8",
+          "variants_note": "san_0570 p.141 fn.1 'mauji/bujha', fn.2 'svabhavika', fn.3 'izzat'; alt line 3 in Ko",
+          "lines_dev": [
+            "महब्बती मस्तानु, लथड़ा सहज सरूप में,",
+            "बिना सिक सॼण जी, ॿी सुधि रखिनि कान,",
+            "अरपिया अजीब खे, तनु मनु धनु पति परान,",
+            "सदा रहनि ग़लतान, सामी सुमरिनि सां।"
+          ],
+          "lines_roman": [
+            "mahabbatī mastānu, lathaṛā sahaja sarūpa meṁ,",
+            "binā sika saʄaṇa jī, ɓī sudhi rakhini kāna,",
+            "arapiyā ajība khe, tanu manu dhanu pati parāna,",
+            "sadā rahani ġalatāna, sāmī sumarini sāṁ."
+          ],
+          "hi": [
+            "प्रेम में मतवाले साधक अपने सहज स्वरूप में उतर चुके हैं,",
+            "प्रियतम की तड़प के बिना उन्हें किसी अन्य की सुध नहीं रहती,",
+            "उन्होंने उस अद्भुत स्वामी को तन, मन, धन, मान और प्राण अर्पित कर दिए,",
+            "और सामी कहते हैं—सदा प्रेम-स्मरण में डूबे रहते हैं।"
+          ],
+          "en": [
+            "Intoxicated with Love, they descend into their natural Self,",
+            "Beyond longing for the Beloved, they keep no other thought,",
+            "To the Wonder they offered body, mind, wealth, honor, and breath,",
+            "Forever immersed, says Saami, in tender remembrance."
+          ],
+          "poetic_hi": "प्रेम-मतवाले साधक सहज निज स्वरूप में समा गए,\nप्रियतम की तड़प के सिवा सारे संसार भुला गए;\nउस अद्भुत स्वामी पर तन, मन, धन, मान, प्राण वारे—\nसामी! वे आठों पहर प्रेम-स्मरण में ग़लतान रह गए।",
+          "poetic_en": "Drunk with pure Love, they settle down inside their natural state,\nHolding no memory on earth save longing for the Great.\nBody and mind, wealth, name, and breath—all laid before the One;\nForever lost in remembrance, where night and day are one.",
+          "explanation_hi": "सूफी मस्ती और सहज-वेदांत यहाँ एक रूप हैं—सच्चा प्रेमी तन, मन, धन, मान और प्राण सब कुछ उस अद्भुत स्वामी पर न्योछावर कर सदा उसके स्मरण में डूबा ('ग़लतान') रहता है।",
+          "explanation_en": "Sufi intoxication meets natural Vedanta: offering body, mind, wealth, honor, and breath to the Wonder, lovers remain wholly immersed in joyful remembrance."
+        },
+        {
+          "uid": "saami_mahabbat_009",
+          "sloka_num": 9,
+          "book_page": 141,
+          "pdf_page": 650,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.141 (PDF p.650), mahabbat #9",
+          "variants_note": "san_0570 p.141 clean witness text",
+          "lines_dev": [
+            "महब्बती मस्ताना, परचा रहनि पाण में,",
+            "बिना सिक सॼण जी, ॿी सुधि रखिनि कान,",
+            "अथेई पहर अर्श में, जंहिं रे ज़बान,",
+            "जगु ॼाणी नादान, सामी साखी सभु जा।"
+          ],
+          "lines_roman": [
+            "mahabbatī mastānā, paracā rahani pāṇa meṁ,",
+            "binā sika saʄaṇa jī, ɓī sudhi rakhini kāna,",
+            "atheī pahara arśa meṁ, jaṁhiṁ re zabāna,",
+            "jagu ʄāṇī nādāna, sāmī sākhī sabhu jā."
+          ],
+          "hi": [
+            "प्रेम के मतवाले अपने निज स्वरूप में ही रमे रहते हैं,",
+            "प्रियतम की लगन के सिवा वे और किसी की सुध नहीं रखते,",
+            "वे आठों पहर उस परम आकाश (अर्श) में बसते हैं जहाँ वाणी मौन है,",
+            "और सारे जगत को नादान समझकर, सामी, सबके साक्षी बने रहते हैं।"
+          ],
+          "en": [
+            "The lovers of the Divine abide content within the Self,",
+            "Holding no awareness apart from yearning for the Beloved,",
+            "Every watch of the day they dwell in the wordless highest heaven,",
+            "Seeing the restless world as naive, Saami stands witness to all."
+          ],
+          "poetic_hi": "प्रेम में मस्त वे साधक अपने ही भीतर रमे रहते,\nसजन की लगन छोड़ किसी अन्य की सुध न धरते;\nउस मौन परम आकाश में आठों पहर निवास उनका—\nसकल जगत को अबोध देख सामी साक्षी बने रहते।",
+          "poetic_en": "Steeped in affection, lovers dwell serene inside the Self;\nBeyond the Beloved's gentle pull, all else lies on the shelf.\nThey keep their watch inside the sky where tongue and word fall mute,\nWitnessing the hurried world, rooted in stillness absolute.",
+          "explanation_hi": "'अर्श' (परम आकाश) उस मौन अनुभूति का स्थान है जहाँ वाणी समाप्त हो जाती है। वहाँ निवास करते हुए प्रेमी संसार की बालवत् भाग-दौड़ को साक्षी भाव से देखते हैं।",
+          "explanation_en": "The wordless 'highest heaven' stands for silent realization beyond speech. Anchored there at every watch, lovers observe the busy world compassionately like a silent witness."
+        },
+        {
+          "uid": "saami_mahabbat_010",
+          "sloka_num": 10,
+          "book_page": 142,
+          "pdf_page": 651,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.142 (PDF p.651), mahabbat #10",
+          "variants_note": "san_0570 p.142 fn.1 'muṛi' (again/bundle)",
+          "lines_dev": [
+            "महब्बतिनि मारड़ी, लधी लख अगम जी,",
+            "तिंहिं लाई लालु लिया, तमा रे तारी,",
+            "ॻालह न करिनि गुझ जी, सामी उघारी,",
+            "ॾिसनि ॾिहाड़ी, पंहिंजी अखिनि पाण खे।"
+          ],
+          "lines_roman": [
+            "mahabbatini māraṛī, ladhī lakha agama jī,",
+            "tiṁhiṁ lāī lālu liyā, tamā re tārī,",
+            "ɠālaha na karini gujha jī, sāmī ughārī,",
+            "ɗisani ɗihāṛī, paṁhiṁjī akhini pāṇa khe."
+          ],
+          "hi": [
+            "प्रेमियों ने अगम्य तत्त्व की अनमोल संपदा पा ली है,",
+            "बिना किसी लालच के वे भीतर से मानो लाल-रत्न पा लेते हैं,",
+            "सामी कहते हैं—वे उस गहरे रहस्य की बात खोलकर नहीं कहते,",
+            "बस अपनी ही आँखों से प्रतिदिन निज स्वरूप को निहारते हैं।"
+          ],
+          "en": [
+            "The true lovers found the priceless secret of the Unfathomable,",
+            "Claiming the ruby of Love wholly free of greed,",
+            "They never flaunt that hidden mystery openly, says Saami,",
+            "Simply beholding the Self with their own eyes day by day."
+          ],
+          "poetic_hi": "प्रेमियों ने अगम्य तत्त्व का अमूल्य खज़ाना खोज लिया,\nलोभ-लालच छोड़कर अनोखा लाल-रत्न पा लिया;\nउस गहरे गुप्त रहस्य को वे जग में उघड़ते नहीं, सामी—\nनित्य अपनी ही आँखों से निज स्वरूप निहार लिया।",
+          "poetic_en": "True lovers found the hidden wealth no mortal hand can weigh,\nClaiming the ruby free of greed, beyond the market's sway.\nThey never hawk that secret pearl out loud along the street;\nDay after day their quiet eyes behold the Self complete.",
+          "explanation_hi": "सच्चा प्रेमी बिना किसी लालच ('तमा') के अगम्य आत्म-रत्न पा लेता है, पर वह उसका प्रचार या दिखावा नहीं करता—वह मौन रहकर प्रतिदिन अपनी ही अंतर्दृष्टि से निज स्वरूप निहारता है।",
+          "explanation_en": "Free from greed, true lovers uncover the priceless ruby of the Self, yet never boast of it in public—quietly beholding it with their own inner eyes every day."
+        },
+        {
+          "uid": "saami_mahabbat_011",
+          "sloka_num": 11,
+          "book_page": 142,
+          "pdf_page": 651,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.142 (PDF p.651), mahabbat #11",
+          "variants_note": "san_0570 p.142 fn.1-3: 'pavitra' (pure), 'ishwar' (God)",
+          "lines_dev": [
+            "बिना पाकीअ पाक, कंहिं पातो कीनकी,",
+            "समझे को सामी चई, महब्बती मुश्ताक़ु,",
+            "चढ़े जंहिं अर्श ते, ॿुधो वहदत वाकु,",
+            "छॾे संसो साकु, जुदा थियो जहान खों।"
+          ],
+          "lines_roman": [
+            "binā pākīa pāka, kaṁhiṁ pāto kīnakī,",
+            "samajhe ko sāmī caī, mahabbatī muśtāqu,",
+            "caṛhe jaṁhiṁ arśa te, ɓudho vahadata vāku,",
+            "chaɗe saṁso sāku, judā thiyo jahāna khoṁ."
+          ],
+          "hi": [
+            "अंतःकरण की पवित्रता बिना किसी ने भी परम पवित्र को नहीं पाया,",
+            "सामी कहते हैं—इसे कोई प्रेमी-अनुरागी साधक ही समझता है,",
+            "जो उच्चतम स्तर पर चढ़कर अद्वैत (वहदत) का वचन सुन लेता है,",
+            "वह सारे संशय और सांसारिक संबंध छोड़कर जगत से अलग हो जाता है।"
+          ],
+          "en": [
+            "Without purity of heart, none has reached the Pure One,",
+            "Only an ardent lover understands this, says Saami,",
+            "Rising to the height to hear the single word of Oneness,",
+            "Casting off doubt and ties, standing apart from the fleeting world."
+          ],
+          "poetic_hi": "हृदय की पवित्रता बिना परम पवित्र को कौन पा सका?\nकोई प्रेमी-अनुरागी ही इस गूढ़ मर्म को गा सका;\nऊँचे अर्श पर चढ़ जिसने वहदत का एक शब्द सुना—\nसारे संशय व नाते छोड़ जगत के पार जा सका।",
+          "poetic_en": "Without a heart washed pure and clean, none greets the Stainless One;\nAn ardent lover knows the path beneath the rising sun.\nAscending high to hear the sole command of Oneness ring,\nThey shed all doubt and worldly ties to soar on steady wing.",
+          "explanation_hi": "अंतःकरण की शुद्धता ('पाकी') के बिना परम पवित्र से मिलन संभव नहीं। जो प्रेमी उच्चतम चेतना में पहुँचकर 'वहदत' (अद्वैत एकता) की वाणी सुन लेता है, उसके सारे संशय और बंधन कट जाते हैं।",
+          "explanation_en": "Purity of heart is the doorway to the Pure One. Rising to hear the solitary call of Oneness ('wahdat'), the ardent seeker drops every doubt and worldly entanglement."
+        },
+        {
+          "uid": "saami_mahabbat_012",
+          "sloka_num": 12,
+          "book_page": 142,
+          "pdf_page": 651,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.142 (PDF p.651), mahabbat #12",
+          "variants_note": "san_0570 p.142 fn.4 'mudda' (aim/desire), fn.5 'suddha giyan'",
+          "lines_dev": [
+            "बानियूं जंहिं ॿुधा, विही वाक वेदांत जा,",
+            "परचे कई तंहिं पांहिंजी, महब्बती मुद्दा,",
+            "पीती पियारी पुरी करे, सभ खे सम सदा,",
+            "जानीअ खों जुदा, कंहिंखे ॼाणी कीनकी।"
+          ],
+          "lines_roman": [
+            "bāniyūṁ jaṁhiṁ ɓudhā, vihī vāka vedāṁta jā,",
+            "parace kaī taṁhiṁ pāṁhiṁjī, mahabbatī muddā,",
+            "pītī piyārī purī kare, sabha khe sama sadā,",
+            "jānīa khoṁ judā, kaṁhiṁkhe ʄāṇī kīnakī."
+          ],
+          "hi": [
+            "जिसने बैठकर वेदांत की पावन वाणियाँ सुनीं,",
+            "उसने अपने भीतर ही प्रेम का परम लक्ष्य साध लिया,",
+            "प्रेम-प्याला पीकर वह सदा सबके प्रति समदर्शी बना रहता है,",
+            "और अपने प्रियतम से अलग किसी को भी नहीं जानता।"
+          ],
+          "en": [
+            "Whoever sat and heard the sacred words of Vedanta,",
+            "Fulfilled their very heart's aim in love within,",
+            "Drinking the cup, they remain forever equal toward all,",
+            "Knowing no one at all as separate from the Beloved."
+          ],
+          "poetic_hi": "जिसने बैठकर ध्यान से वेदांत की वाणियाँ सुनीं,\nउसने अपने ही भीतर प्रेम की परम सिद्धि गुनी;\nप्रेम का प्याला पीकर वह सबके प्रति समदर्शी बना—\nप्रियतम से अलग फिर उसे कोई वस्तु न दिखी सुनी।",
+          "poetic_en": "Who sits in quietness to hear Vedanta's sacred word,\nDiscovers Love's own highest aim inside the breast is stirred.\nDrinking the cup, they look on all with equal, gentle eye—\nSeeing no soul apart from Him beneath the turning sky.",
+          "explanation_hi": "वेदांत-श्रवण का फल कोरा तर्क नहीं बल्कि प्रेम की सिद्धि और समदर्शिता है। प्रेम-रस पीने वाला व्यक्ति संसार में किसी को भी प्रियतम से भिन्न नहीं मानता।",
+          "explanation_en": "True listening to Vedanta culminates not in dry debate but in fulfilled Love and equal vision—recognizing no creature anywhere as separate from the Beloved."
+        },
+        {
+          "uid": "saami_mahabbat_013",
+          "sloka_num": 13,
+          "book_page": 143,
+          "pdf_page": 652,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.143 (PDF p.652), mahabbat #13",
+          "variants_note": "san_0570 p.143 clean witness text",
+          "lines_dev": [
+            "वेदांती सभि वाक, बोलिनि बेहद बोध जा,",
+            "समझे थिया सामी चई, महब्बती मुश्ताक़,",
+            "चढ़िया चिंत चित ते, ख़ियालु करे सभ ख़ाक,",
+            "परचा रहनि पाक, पाण वराई पाण सां।"
+          ],
+          "lines_roman": [
+            "vedāṁtī sabhi vāka, bolini behada bodha jā,",
+            "samajhe thiyā sāmī caī, mahabbatī muśtāqa,",
+            "caṛhiyā ciṁta cita te, ḵhiyālu kare sabha ḵhāka,",
+            "paracā rahani pāka, pāṇa varāī pāṇa sāṁ."
+          ],
+          "hi": [
+            "सभी वेदांती असीम बोध के वचन बोलते हैं,",
+            "सामी कहते हैं—वे समझकर सच्चे प्रेमी अनुरागी बन गए,",
+            "सभी व्यर्थ कल्पनाओं को राख करके वे परम चेतन अवस्था पर चढ़ गए,",
+            "और अपने ही साथ अपना मन मिलाकर पवित्र तथा प्रसन्न रहते हैं।"
+          ],
+          "en": [
+            "All knowers of Vedanta speak words of boundless awakening,",
+            "Understanding deeply, says Saami, they become ardent lovers,",
+            "Reducing every fleeting fancy to dust, they rise in pure thought,",
+            "Abiding spotless and reconciled, turning the Self back to the Self."
+          ],
+          "poetic_hi": "सच्चे वेदांती असीम बोध के वचन उच्चारते हैं,\nसामी! गहराई से समझकर वे प्रेमी बन संवारते हैं;\nसारी व्यर्थ कल्पनाओं को राख बना चेतन में चढ़े—\nअपने ही साथ मन मिलाकर निर्मल जीवन गुजारते हैं।",
+          "poetic_en": "Knowers of Vedanta speak of wisdom without bound,\nAnd through deep insight, Saami says, are ardent lovers found.\nBurning each fleeting thought to ash, they rise to cloudless grace,\nTurning the Self back to the Self in pure and calm embrace.",
+          "explanation_hi": "वेदांत और प्रेम-भक्ति परस्पर विरोधी नहीं हैं: जब साधक व्यर्थ कल्पनाओं को राख कर देता है, तब वही ज्ञानी सच्चा प्रेमी बनकर अपने ही निज स्वरूप में रमा रहता है।",
+          "explanation_en": "Vedanta and ardent love are not rivals: once fleeting thoughts are burned to ash, the knower becomes the purest lover, resting reconciled within the Self."
+        },
+        {
+          "uid": "saami_mahabbat_014",
+          "sloka_num": 14,
+          "book_page": 143,
+          "pdf_page": 652,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.143 (PDF p.652), mahabbat #14",
+          "variants_note": "san_0570 p.143 fn.1 'matlab/ma'na' (meaning)",
+          "lines_dev": [
+            "जाॻी जंहिं ॿुधा, विध सां वाक गुरूअ जा,",
+            "समझे तंहिं सामी चई, की महब्बतीअ मुद्दा,",
+            "कढी लथी कीनकी, जानीअ खों जुदा,",
+            "बिया रसनि मंझि रुधा, दूरि रहिया दीदार खों।"
+          ],
+          "lines_roman": [
+            "jāɠī jaṁhiṁ ɓudhā, vidha sāṁ vāka gurūa jā,",
+            "samajhe taṁhiṁ sāmī caī, kī mahabbatīa muddā,",
+            "kaḍhī lathī kīnakī, jānīa khoṁ judā,",
+            "biyā rasani maṁjhi rudhā, dūri rahiyā dīdāra khoṁ."
+          ],
+          "hi": [
+            "जिसने जागकर और विधिपूर्वक गुरु के वचन सुने,",
+            "सामी कहते हैं—उसने प्रेम के असली अभिप्राय को समझ लिया,",
+            "वह फिर कभी प्रियतम से अलग नहीं ठहरता,",
+            "जबकि अन्य लोग विषयों के रसों में उलझकर दर्शन से दूर रह जाते हैं।"
+          ],
+          "en": [
+            "Whoever awakened and listened closely to the Guru's words,",
+            "Grasped, says Saami, the true meaning of divine Love,",
+            "Never again standing apart from the Beloved,",
+            "While others, caught in lesser pleasures, stay far from the vision."
+          ],
+          "poetic_hi": "जिसने जागकर और विधि से गुरु के वचन सुने,\nसामी! उसने प्रेम के सच्चे रहस्य मन में बुने;\nप्रियतम से फिर वह पल भर को भी जुदा न हुआ—\nबाक़ी विषय-रसों में फँसकर दीदार से दूर रहे गुने।",
+          "poetic_en": "Who wakes and listens carefully to what the Guru speaks,\nGrasps the true intent of Love and finds the One he seeks.\nNever again he stands apart from that beloved grace,\nWhile others lost in fleeting sweets stay far from the embrace.",
+          "explanation_hi": "जो जागकर और पूर्ण ध्यान ('विध') से गुरु-वचन सुनता है, वह कभी प्रियतम से विमुख नहीं होता; जबकि विषय-वासनाओं में उलझे लोग दीदार (साक्षात्कार) से वंचित रह जाते हैं।",
+          "explanation_en": "Attentive listening to the awakened Guru anchors the heart permanently in Love, whereas chasing scattered sensory pleasures keeps one distant from direct vision."
+        },
+        {
+          "uid": "saami_mahabbat_015",
+          "sloka_num": 15,
+          "book_page": 143,
+          "pdf_page": 652,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.143 (PDF p.652), mahabbat #15",
+          "variants_note": "san_0570 p.143 clean witness text",
+          "lines_dev": [
+            "जाॻी ॾिनो जनि, दरसनु दिब अजीब जो,",
+            "से महब्बती मुश्ताक़ जन, पलक न पासो कनि,",
+            "ॼाणु विञाई पांहिंजी, तनु तनु सिक सिकनि,",
+            "रता रंगि रहनि, सामी सुप्रिनि जी।"
+          ],
+          "lines_roman": [
+            "jāɠī ɗino jani, darasanu diba ajība jo,",
+            "se mahabbatī muśtāqa jana, palaka na pāso kani,",
+            "ʄāṇu viñāī pāṁhiṁjī, tanu tanu sika sikani,",
+            "ratā raṁgi rahani, sāmī suprini jī."
+          ],
+          "hi": [
+            "जिन्होंने जागकर उस अद्भुत दिव्य सत्ता का दर्शन पा लिया,",
+            "वे अनुरागी प्रेमी पलक झपकते भर को भी मुँह नहीं मोड़ते,",
+            "अपनी चतुरई व अहं गँवाकर रोम-रोम से तड़पते रहते हैं,",
+            "और सामी कहते हैं—सदा प्रियतम के रंग में रँगे रहते हैं।"
+          ],
+          "en": [
+            "Those who awakened to behold that wondrous divine Vision,",
+            "As ardent lovers do not turn away for a single blink,",
+            "Losing all cleverness of self, longing through every fiber,",
+            "They stay steeped, says Saami, in the color of the Beloved."
+          ],
+          "poetic_hi": "जिन्होंने जागकर उस अद्भुत दिव्य झलक को देख लिया,\nपलक झपकने भर को भी वे मुख न फेर सके, प्रिय;\nसारी चतुराई छोड़ रोम-रोम से तड़पते रहते—\nसामी! सदा प्रियतम के गाढ़े रंग में रँग लिया।",
+          "poetic_en": "Those who awaken to behold the wondrous sacred light,\nCannot divert a single blink from that entrancing sight.\nShedding all cleverness of self, they ache in every vein,\nSteeped deeply in the Beloved's hue, where only Love will reign.",
+          "explanation_hi": "अद्वैत दिव्य झलक मिलने पर अहं की चतुराई ('ॼाणु') स्वयं गिर जाती है। प्रेमी पल भर को भी मुख नहीं फेरते और रोम-रोम से प्रियतम के रंग में रँगे रहते हैं।",
+          "explanation_en": "Once the radiant vision is glimpsed, calculating cleverness drops away. Lovers cannot avert their gaze for even a blink, remaining deeply dyed in the hue of the Beloved."
+        },
+        {
+          "uid": "saami_mahabbat_016",
+          "sloka_num": 16,
+          "book_page": 144,
+          "pdf_page": 653,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.144 (PDF p.653), mahabbat #16",
+          "variants_note": "san_0570 p.144 clean witness text",
+          "lines_dev": [
+            "महब्बति मठाई, मिली मुलह अपार सां,",
+            "वञी पुछो तनि खों, ॾिनी जनि खाई,",
+            "चढ़िया अनित अच ते, विञाई वाई,",
+            "सामी सदाई, सन्मुख ॾिसनि सुप्रिनि।"
+          ],
+          "lines_roman": [
+            "mahabbati maṭhāī, milī mulaha apāra sāṁ,",
+            "vañī pucho tani khoṁ, ɗinī jani khāī,",
+            "caṛhiyā anita aca te, viñāī vāī,",
+            "sāmī sadāī, sanmukha ɗisani suprini."
+          ],
+          "hi": [
+            "प्रेम की यह मिठास अनमोल मूल्य चुकाने पर ही मिली है,",
+            "जाकर उनसे पूछो जिन्होंने इसे भीतर से चखा है,",
+            "वाणी को मौन कर वे असीम अवस्था पर चढ़ गए हैं,",
+            "और सामी कहते हैं—वे सदैव प्रियतम को अपने सन्मुख देखते हैं।"
+          ],
+          "en": [
+            "The sweetness of Love is won only at a boundless price,",
+            "Go ask those who have tasted it within,",
+            "Leaving chatter behind, they rose to the infinite state,",
+            "And forever, says Saami, behold the Beloved face to face."
+          ],
+          "poetic_hi": "प्रेम की यह मिठास अनमोल मोल चुकाए मिलती है,\nजाकर उनसे पूछो जिन्हें यह भीतर से चख मिलती है;\nकोरी वाणी त्यागकर वे अनंत शिखर पर चढ़ गए—\nसामी! अब नित्य प्रियतम की सन्मुख छवि खिलती है।",
+          "poetic_en": "The sweetness of true Love is bought with price beyond all gold;\nAsk those who tasted it within—no rumor leaves it told.\nLeaving all chatter far behind, they climb the endless height,\nAnd gaze forever face to face upon the Beloved's light.",
+          "explanation_hi": "दिव्य प्रेम का अनुभव चर्चा या किताबों से नहीं, बल्कि पूर्ण समर्पण का अनमोल मूल्य चुकाने से मिलता है। जब व्यर्थ की वाणी मौन हो जाती है, तब प्रियतम नित्य सन्मुख दिखाई देते हैं।",
+          "explanation_en": "Love's sweetness is known only by direct tasting at a priceless cost of surrender. When restless chatter yields to silence, the Beloved stands ever face to face."
+        }
+      ]
+    },
+    {
+      "uid": "saami_ang_05_suhagani",
+      "genre": "suhagani",
+      "genre_label": "सुहागणि",
+      "id": 5,
+      "title": "सुहागणि प्रकरण 1: सुहागणि साई, कांधु जंहिंजी कंझ में",
+      "theme": "सुहागणि जीवात्मा, विनम्रता और प्रभु-मिलन (भाग 2, श्लोक 10–18)",
+      "theme_en": "The Blessed Bride-Soul, Humility and Divine Union (Part 2, Slokas 10–18)",
+      "tags": [
+        "suhagani",
+        "bride-soul",
+        "viraha",
+        "humility",
+        "union",
+        "part-2"
+      ],
+      "source_ref": "san_0570 Part 2, book pp. 271–273 (PDF pp. 780–782), Suhagani #10–18",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (सुहागणि प्रकरण, श्लोक 10–18)\n1. **अंतःकरण का सुहाग**: सामी जीवात्मा को 'सुहागणि' (सौभाग्यवती वधू) और परमात्मा को 'कांधु / कंतु / भरतार' (पति) के मधुर रूपक में चित्रित करते हैं। बाह्य शृंगार नहीं, बल्कि 'ममता की मैल' धोकर अंतर्मुखी नम्रता ही सच्चा शृंगार है।\n2. **सिंधी ऋतु-बिंब (सावण, मांग्ह, मंघर)**: श्लोक 11 में सिंध के ऋतु-चक्र (जल चढ़ने और उतरने के मास) का लोक-काव्य सौंदर्य आध्यात्मिक प्रेम की निरंतरता को व्यक्त करने के लिए पिरोया गया है।\n3. **हलीमी (विनम्रता) का हार**: श्लोक 16–18 में हजारों स्त्रियों के बाह्य शृंगार के विपरीत उस एक सुहागणि की महिमा है जिसने नम्रता का हार पहना—उसकी सेवा में ऋद्धियाँ-सिद्धियाँ दासियाँ बनकर खड़ी रहती हैं।",
+      "slokas": [
+        {
+          "uid": "saami_suhagani_010",
+          "sloka_num": 10,
+          "book_page": 271,
+          "pdf_page": 780,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.271 (PDF p.780), suhagani #10",
+          "variants_note": "san_0570 p.271 clean witness text; 3-line sloka",
+          "lines_dev": [
+            "सुहागणि साई, कांधु जंहिंजी कंझ में,",
+            "ममता मैल अंदरि में, रखी न राई,",
+            "सामी सदाई, पाणी मंझि बिनी रही।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sāī, kāṁdhu jaṁhiṁjī kaṁjha meṁ,",
+            "mamatā maila aṁdari meṁ, rakhī na rāī,",
+            "sāmī sadāī, pāṇī maṁjhi binī rahī."
+          ],
+          "hi": [
+            "सच्ची सुहागणि वही है जिसके हृदय-आँगन में प्रियतम पति वास करते हैं,",
+            "जिसने अपने भीतर ममता और अहंकार की राई-भर भी मैल नहीं रखी,",
+            "सामी कहते हैं—वह सदैव प्रेम-रस में भीगी और लीन रहती है।"
+          ],
+          "en": [
+            "She alone is the blessed bride whose Lord dwells in her embrace,",
+            "Who kept not even a mustard-seed's stain of possessiveness within,",
+            "Forever, says Saami, remaining steeped in the waters of union."
+          ],
+          "poetic_hi": "सच्ची सुहागणि वही है जिसके उर में कांधु बसा रहे,\nजिसने ममता की राई-भर भी मैल न भीतर धरी रहे;\nसामी कहते हैं—वह आठों पहर प्रेम-रस के जल में,\nनिर्मल, शांत, प्रफुल्लित और संपूर्ण भीगी रहे।",
+          "poetic_en": "She alone is the blessed bride whose Lord rests in her heart,\nKeeping no mustard-seed of self or selfish stain apart.\nForever steeped in waters pure of union calm and deep,\nShe rests, says Saami, safely held where quiet blessings keep.",
+          "explanation_hi": "सुहागणि का रूपक भक्त आत्मा को दर्शाता है—बाह्य प्रतीकों से नहीं, बल्कि मन के भीतर 'ममता' की राई-भर भी मैल न रहने से ही आत्मा को प्रभु-मिलन का सदा-भीगा आनंद मिलता है।",
+          "explanation_en": "In the bride-soul metaphor, true wedded blessing does not lie in outward signs; only clearing even a speck of possessiveness keeps the heart soaked in lasting union."
+        },
+        {
+          "uid": "saami_suhagani_011",
+          "sloka_num": 11,
+          "book_page": 271,
+          "pdf_page": 780,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.271 (PDF p.780), suhagani #11",
+          "variants_note": "san_0570 p.271 fn.1-3: Sindhi lunar months Sawan (5th), Mangh (11th), Manghar (9th)",
+          "lines_dev": [
+            "साई सुहागणि, कांधु जंहिंजी कंझ में,",
+            "सोघे रखे साह खों, सामी महब्बत मां,",
+            "उरे और अंहिंअ जी, अचे नितु आंति,",
+            "जेहड़ी सम सावण, तेहड़ी मांग्ह मंघर में।"
+          ],
+          "lines_roman": [
+            "sāī suhāgaṇi, kāṁdhu jaṁhiṁjī kaṁjha meṁ,",
+            "soghe rakhe sāha khoṁ, sāmī mahabbata māṁ,",
+            "ure aura aṁhiṁa jī, ace nitu āṁti,",
+            "jehaṛī sama sāvaṇa, tehaṛī māṁgha maṁghara meṁ."
+          ],
+          "hi": [
+            "सच्ची सुहागणि वही है जिसके साथ प्रियतम सर्वदा बसते हैं,",
+            "वह प्रेमपूर्वक अपने हर श्वास को संभाल कर (स्मरण में) रखती है,",
+            "उसकी अंतरंग लगन का वेग सदा एक-सा उमड़ता रहता है,",
+            "जैसा सावन के उफान में, वैसा ही माघ और अगहन के शांत जल में।"
+          ],
+          "en": [
+            "Truly blessed is the bride whose Beloved stays inside her arms,",
+            "Guarding every breath with tender devotion, says Saami,",
+            "The tide of her longing rises constantly from within,",
+            "Unchanging through flood-time Sawan and the calm of winter months."
+          ],
+          "poetic_hi": "धन्य सुहागणि वही, जिसके संग प्रियतम सदा रहते,\nप्रेम से हर श्वास को संजोकर ध्यान-डोर में पिरोते;\nउठती उमंग की धार उसके मन से कभी न थमती—\nजैसे सावन के उफ़ान में, वैसे ही माघ-अगहन शांत बहते।",
+          "poetic_en": "Blessed is the bride who guards each breath in love's soft care,\nHolding the Beloved close within her inner prayer.\nThe tide of longing swells unchanged through every shifting sky—\nFull as the monsoon Sawan floods, calm as the winter's sigh.",
+          "explanation_hi": "सिंधी लोक-ऋतुओं (सावन का उफ़ान, मांग्ह और मंघर का शांत जल) की सुंदर उपमा से सामी बताते हैं कि सच्चे प्रेमी की लगन परिस्थिति या मौसम की भाँति घटती-बढ़ती नहीं, बल्कि हर श्वास में एक-सी बनी रहती है।",
+          "explanation_en": "Drawing on Sindhi seasons—flooding monsoon Sawan versus calm winter Mangh and Manghar—Saami shows that sincere longing stays steady in every breath and circumstance."
+        },
+        {
+          "uid": "saami_suhagani_012",
+          "sloka_num": 12,
+          "book_page": 271,
+          "pdf_page": 780,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.271 (PDF p.780), suhagani #12",
+          "variants_note": "san_0570 p.271 fn.4 'pati' (husband)",
+          "lines_dev": [
+            "सुहागणि साई, जा पर पुचे खे पांहिंजी,",
+            "बिना हार सींगार जी, कसम खे पाई,",
+            "केहड़ी कढियां मुख सां, तंहिंजी वॾाई?",
+            "सामी सदाई, मिली रहे महबूब सां।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sāī, jā para puce khe pāṁhiṁjī,",
+            "binā hāra sīṁgāra jī, kasama khe pāī,",
+            "kehaṛī kaḍhiyāṁ mukha sāṁ, taṁhiṁjī vaɗāī?",
+            "sāmī sadāī, milī rahe mahabūba sāṁ."
+          ],
+          "hi": [
+            "वही सुहागणि धन्य है जो अपने घर (अंतर्मन) में ही प्रियतम को पा लेती है,",
+            "बिना किसी बाह्य हार और शृंगार के ही वह अपने स्वामी को प्राप्त करती है,",
+            "उसकी महिमा मैं मुख से भला क्या बखान करूँ?",
+            "सामी कहते हैं—वह सदैव प्रियतम से मिली रहती है।"
+          ],
+          "en": [
+            "Blessed is the bride who reaches her own inner sanctuary,",
+            "Winning her Lord without necklace or outward ornament,",
+            "How could my lips ever tell the measure of her greatness?",
+            "Forever, says Saami, she abides united with the Beloved."
+          ],
+          "poetic_hi": "वही सुहागणि धन्य है जो अपने घर-मन में पहुँच गई,\nबिना हार-शृंगार के ही जिसने स्वामी की कृपा लई;\nभला मुख से उसकी महिमा मैं कैसे बखान करूँ, सामी—\nवह सदा महबूब से मिली अखंड एकरूप हो गई।",
+          "poetic_en": "Fortunate she who finds the way back to her inner home,\nWinning her Lord without a gem or gilded golden comb.\nHow could these lips recount her praise or measure out her grace?\nForever bound to the Beloved in quiet, close embrace.",
+          "explanation_hi": "सच्ची सुहागणि को बाहर से हार-शृंगार जुटाने की आवश्यकता नहीं होती; अपने ही अंतर्मन के घर में पहुँचते ही उसे स्वामी सहज ही प्राप्त हो जाते हैं और उसकी महिमा अवर्णनीय हो जाती है।",
+          "explanation_en": "Outward jewels and cosmetics cannot buy the Lord. Stepping quietly into her own inner sanctuary, the bride-soul wins the Beloved effortlessly—a glory beyond words."
+        },
+        {
+          "uid": "saami_suhagani_013",
+          "sloka_num": 13,
+          "book_page": 272,
+          "pdf_page": 781,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.272 (PDF p.781), suhagani #13",
+          "variants_note": "san_0570 p.272 clean witness text",
+          "lines_dev": [
+            "जेका कांधु कनी, परचे पांहिंजी कंझ में,",
+            "सा माणे सुखु सुहाग जो, सदा मति मनी,",
+            "कंहिंखे सले कीनकी, मुंहं सां ॻालह भनी,",
+            "तारे कुल बणी, सोंहिनि सहेलिनि विच में।"
+          ],
+          "lines_roman": [
+            "jekā kāṁdhu kanī, parace pāṁhiṁjī kaṁjha meṁ,",
+            "sā māṇe sukhu suhāga jo, sadā mati manī,",
+            "kaṁhiṁkhe sale kīnakī, muṁhaṁ sāṁ ɠālaha bhanī,",
+            "tāre kula baṇī, soṁhini sahelini vica meṁ."
+          ],
+          "hi": [
+            "जो सखी अपने भीतर ही प्रियतम का ध्यान कर उनसे जुड़ जाती है,",
+            "वह सदा स्थिर मन से सुहाग का परम सुख भोगती है,",
+            "वह अपने मुख से किसी के आगे उस रहस्य का दिखावा नहीं करती,",
+            "और सब सखियों के बीच सुशोभित होकर अपने कुल को तार देती है।"
+          ],
+          "en": [
+            "The bride who welcomes her Lord and finds peace in His embrace,",
+            "Enjoys the bliss of true union with a steadfast mind,",
+            "She tells that secret to no one with bragging lips,",
+            "And shines among her companions, redeeming her entire lineage."
+          ],
+          "poetic_hi": "जो सखी अपने अंतःकरण में प्रियतम को मना लेती है,\nअचल चित्त से सुहाग का अनुपम सुख पा लेती है;\nमुँह से किसी के आगे वह गूढ़ रहस्य न कहती—\nसखियों में शोभा पाकर अपना समग्र कुल तरा देती है।",
+          "poetic_en": "She who invites her Lord inside and finds her peace within,\nRejoices in true wedded bliss, untroubled by the din.\nNever she boasts the hidden truth to ears along the street,\nYet shines among her friends and lifts her lineage complete.",
+          "explanation_hi": "जो आत्मा भीतर ही स्वामी से जुड़कर संतुष्ट होती है, वह अपने आध्यात्मिक अनुभव का शोर नहीं मचाती। उसकी शांत गरिमा स्वयं ही उसे सब सखियों के बीच सुशोभित करती है और कुल को तार देती है।",
+          "explanation_en": "Quiet fulfillment guards its secret instead of boasting. Such steady humility radiates naturally among companions and uplifts everyone connected to her path."
+        },
+        {
+          "uid": "saami_suhagani_014",
+          "sloka_num": 14,
+          "book_page": 272,
+          "pdf_page": 781,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.272 (PDF p.781), suhagani #14",
+          "variants_note": "san_0570 p.272 clean witness text",
+          "lines_dev": [
+            "सुहागणि साई, जंहिंखे पिर पांहिंजो कियो,",
+            "संसो भरमु छॾी करे, अदब में आई,",
+            "काई कराई सभ खे, महब्बति मनाई,",
+            "सामी सदाई, सन्मुख ॾिसे सुप्रिनि।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sāī, jaṁhiṁkhe pira pāṁhiṁjo kiyo,",
+            "saṁso bharamu chaɗī kare, adaba meṁ āī,",
+            "kāī karāī sabha khe, mahabbati manāī,",
+            "sāmī sadāī, sanmukha ɗise suprini."
+          ],
+          "hi": [
+            "वही सुहागणि धन्य है जिसे प्रियतम ने स्वयं अपना बना लिया,",
+            "वह संशय और भ्रम त्यागकर सच्चे आदर (अदब) में स्थित हो गई,",
+            "सब बाह्य चतुराई छोड़कर उसने केवल प्रेम को स्वीकार किया,",
+            "सामी कहते हैं—वह सदैव प्रियतम को अपने सम्मुख देखती है।"
+          ],
+          "en": [
+            "Blessed is the bride whom the Beloved has claimed as His own,",
+            "Casting aside doubt and illusion, she stands in quiet reverence,",
+            "Letting go of all cleverness, she honors only Love,",
+            "And forever, says Saami, gazes straight upon the Beloved."
+          ],
+          "poetic_hi": "धन्य सुहागणि वही जिसे प्रियतम ने स्वयं चुन लिया,\nसंशय-भ्रम सब छोड़कर विनय और अदब में मन बुन लिया;\nसारी चतुराई त्याग उसने केवल प्रेम को ही स्वीकारा—\nसामी! सदा सन्मुख प्रियतम का पावन दर्शन सुन लिया।",
+          "poetic_en": "Blessed is the bride the Lord Himself has softly claimed as own;\nDoubt and illusion slip away where quiet trust has grown.\nLetting all clever wiles fall off, she honors Love alone,\nAnd looks forever face to face upon the Beloved's throne.",
+          "explanation_hi": "जब संशय और भ्रम समाप्त हो जाते हैं और साधक 'अदब' (सच्चे आदर व विनम्रता) में ठहरता है, तब मानो प्रियतम स्वयं उसे चुनकर अपने सन्मुख दर्शन देते हैं।",
+          "explanation_en": "When doubt dissolves into quiet reverence ('adab'), all clever games cease—it feels as though the Beloved Himself has chosen the soul to gaze upon Him face to face."
+        },
+        {
+          "uid": "saami_suhagani_015",
+          "sloka_num": 15,
+          "book_page": 272,
+          "pdf_page": 781,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.272 (PDF p.781), suhagani #15",
+          "variants_note": "san_0570 p.272 clean witness text",
+          "lines_dev": [
+            "सुहागणि साई, जंहिंखे सिक अंदर में,",
+            "जाॻी करे जग सां, जीअंदे जुदाई,",
+            "मारी कढी मन मों, ॿी सभ बियाई,",
+            "सामी सदाई, मिली रहे महबूब सां।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sāī, jaṁhiṁkhe sika aṁdara meṁ,",
+            "jāɠī kare jaga sāṁ, jīaṁde judāī,",
+            "mārī kaḍhī mana moṁ, ɓī sabha biyāī,",
+            "sāmī sadāī, milī rahe mahabūba sāṁ."
+          ],
+          "hi": [
+            "वही सुहागणि धन्य है जिसके भीतर सच्ची तड़प और लगन है,",
+            "वह जीते-जी ही जागकर सांसारिक मोह से अलग हो गई,",
+            "उसने मन से द्वैत और पर-भाव की सारी भावना निकाल फेंकी,",
+            "सामी कहते हैं—वह सदैव प्रियतम से मिलकर एक रहती है।"
+          ],
+          "en": [
+            "Blessed is the bride who bears deep longing within her heart,",
+            "Awakening in this very life to stand free from the world,",
+            "Slaying and casting out every trace of duality from the mind,",
+            "Forever, says Saami, she stays united with the Beloved."
+          ],
+          "poetic_hi": "वही सुहागणि धन्य है जिसके भीतर सच्ची तड़प रहे,\nजीते-जी जागकर जो संसार-मोह से अलग रहे;\nमन से द्वैत और पराएपन की सारी जड़ काटकर—\nसामी! वह सदा महबूब से मिलकर अद्वैत में रहे।",
+          "poetic_en": "Fortunate the heart that holds a deep, unquenched desire,\nAwakening in this very life above the worldly mire.\nCasting out every root of two from thought and memory,\nForever joined with the Beloved, she lives in unity.",
+          "explanation_hi": "'जीते-जी जुदाई' अर्थात् जीवन्मुक्ति का भाव: शरीर रहते हुए ही सांसारिक मोह और द्वैत ('बियाई') की जड़ काट देने से साधक सदैव महबूब के साथ एकरस रहता है।",
+          "explanation_en": "Rising above the world 'while still alive' describes liberation in this very life: uprooting every sense of duality ('biyai') leaves the heart continuously one with the Beloved."
+        },
+        {
+          "uid": "saami_suhagani_016",
+          "sloka_num": 16,
+          "book_page": 273,
+          "pdf_page": 782,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.273 (PDF p.782), suhagani #16",
+          "variants_note": "san_0570 p.273 clean witness text",
+          "lines_dev": [
+            "सुहागणि का हिक, ॿियूं सहसिनि कनि सींगारु थियूं,",
+            "सामी सुप्रिनि जी, जंहिंखे सची सिक,",
+            "पाताईं पुछी करे, आतम सुखु अधिक,",
+            "ॿियूं सभि चईं चिक, थियूं भरम वराई मन मुखियूं।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi kā hika, ɓiyūṁ sahasini kani sīṁgāru thiyūṁ,",
+            "sāmī suprini jī, jaṁhiṁkhe sacī sika,",
+            "pātāīṁ puchī kare, ātama sukhu adhika,",
+            "ɓiyūṁ sabhi caīṁ cika, thiyūṁ bharama varāī mana mukhiyūṁ."
+          ],
+          "hi": [
+            "हजारों सखियाँ बाहरी शृंगार करती हैं, पर सच्ची सुहागणि कोई एक ही होती है,",
+            "ओ सामी! जिसके हृदय में प्रियतम के प्रति सच्ची लगन है,",
+            "उसी ने भीतर पूछ-खोजकर असीम आत्मसुख पाया,",
+            "शेष सब तो केवल दिखावा करती हुई भ्रम में ही मुँह मोड़े रह गईं।"
+          ],
+          "en": [
+            "Thousands deck themselves out, yet true brides are rare as one,",
+            "O Saami, the one who holds sincere yearning for the Beloved,",
+            "Discovered within herself the highest bliss of the Self,",
+            "While the rest merely talk in vanity, lost back in illusion."
+          ],
+          "poetic_hi": "हजारों सखियाँ बाहरी शृंगार करतीं, सुहागणि विरली एक,\nसामी! जिसके हृदय में प्रियतम की सच्ची लगन अनेक;\nभीतर खोजकर उसी ने असीम आत्मसुख को पाया—\nबाक़ी सब दिखावे के बोलों में भ्रमित रहीं बेसुध देख।",
+          "poetic_en": "A thousand deck themselves in silk; the true bride is but one—\nShe whose deep yearning seeks the Lord until the goal is won.\nAsking within, she tastes the bliss of the unbounded Self,\nWhile vain companions chatter on, bound back on maya's shelf.",
+          "explanation_hi": "बाह्य आडंबर और दिखावे की भीड़ ('सहसिनि') के बीच सच्ची सुहागणि कोई विरली एक होती है, जिसने भीतर खोजकर असीम आत्मसुख पा लिया है—जबकि बाकी केवल बातों के भ्रम में भटक जाती हैं।",
+          "explanation_en": "Amid a crowd obsessed with outward display, the genuine seeker is as rare as one in a thousand: looking inward brings bliss of the Self, while empty boasting loops back into illusion."
+        },
+        {
+          "uid": "saami_suhagani_017",
+          "sloka_num": 17,
+          "book_page": 273,
+          "pdf_page": 782,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.273 (PDF p.782), suhagani #17",
+          "variants_note": "san_0570 p.273 clean witness text",
+          "lines_dev": [
+            "सहसिनि कनि सींगारु, सुहागणि का हिकड़ी,",
+            "पातो जंहिं परतीति सां, हलीमीअ जो हारु,",
+            "चढ़े सुकिति सेज ते, पीती नितु भरतारु,",
+            "ॿियूं सभि थियिनि ख़ुवारु, सिक वराई सखियूं।"
+          ],
+          "lines_roman": [
+            "sahasini kani sīṁgāru, suhāgaṇi kā hikaṛī,",
+            "pāto jaṁhiṁ paratīti sāṁ, halīmīa jo hāru,",
+            "caṛhe sukita seja te, pītī nitu bharatāru,",
+            "ɓiyūṁ sabhi thiyini ḵhuvāru, sika varāī sakhiyūṁ."
+          ],
+          "hi": [
+            "हजारों सखियाँ साज-शृंगार करती हैं, पर सच्ची सुहागणि विरली एक है,",
+            "जिसने विश्वास के साथ विनम्रता (हलीमी) का हार पहन लिया,",
+            "सुख-शय्या पर चढ़कर वह नित्य अपने स्वामी से प्रेम-मिलन करती है,",
+            "बाक़ी सखियाँ सच्ची लगन गँवाकर व्यर्थ व्याकुल भटकती हैं।"
+          ],
+          "en": [
+            "Thousands dress in finery, yet the true bride is a rare one,",
+            "Who put on the necklace of humility in trusting faith,",
+            "Ascending the couch of peace, she rejoices daily with her Lord,",
+            "While the others wander distressed, having turned back from longing."
+          ],
+          "poetic_hi": "हजारों साज-सज्जा करें, पर सच्ची सुहागणि एक अकेली,\nजिसने विश्वास संग विनम्रता की पावन माला पहन ले ली;\nसुख-शय्या पर नित्य स्वामी संग प्रेम-मिलन करती वह—\nअन्य सखियाँ लगन गँवाकर व्यर्थ ही भटक रहीं अकेली।",
+          "poetic_en": "Though thousands dress in outward pride, one rare bride wears the sign—\nA garland of humility strung strong on faith divine.\nUpon the couch of quiet peace she greets her Lord each day,\nWhile others drift distressed and lost, having turned their love away.",
+          "explanation_hi": "'हलीमी' (विनम्रता और कोमलता) का हार ही सबसे मूल्यवान आभूषण है। इसी को पहनकर साधक आत्मा शांति की शय्या पर प्रभु से नित्य मिलन करती है, जबकि अभिमानिनी सखियाँ भटकती रह जाती हैं।",
+          "explanation_en": "Humility ('halimi') is the true garland that adorns the blessed bride. Wearing it leads to daily communion in quiet peace, while proud outward longing wanders lost."
+        },
+        {
+          "uid": "saami_suhagani_018",
+          "sloka_num": 18,
+          "book_page": 273,
+          "pdf_page": 782,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.273 (PDF p.782), suhagani #18",
+          "variants_note": "san_0570 p.273 clean witness text",
+          "lines_dev": [
+            "भरतार खे पाई, सा राणिनि जी राणी थी,",
+            "सामी मिली तंहिं खे, वॾी वॾाई,",
+            "रिधियूं सिधियूं बांहियूं, सभ करिनि कमाई,",
+            "सॼणु सदाई, निहारे निंढ भरी।"
+          ],
+          "lines_roman": [
+            "bharatāra khe pāī, sā rāṇini jī rāṇī thī,",
+            "sāmī milī taṁhiṁ khe, vaɗī vaɗāī,",
+            "ridhiyūṁ sidhiyūṁ bāṁhiyūṁ, sabha karini kamāī,",
+            "saʄaṇu sadāī, nihāre niṁḍha bharī."
+          ],
+          "hi": [
+            "स्वामी को पाकर वह रानियों की भी महारानी बन गई,",
+            "ओ सामी! उसे अत्यंत महान प्रतिष्ठा और गौरव मिला,",
+            "समस्त ऋद्धियाँ और सिद्धियाँ दासियाँ बनकर उसकी सेवा करती हैं,",
+            "और प्रियतम स्वयं सदैव करुणा-भरी दृष्टि से उसे निहारते हैं।"
+          ],
+          "en": [
+            "Attaining her Lord, she became the queen of all queens,",
+            "Great honor and splendor, says Saami, were bestowed upon her,",
+            "Powers and spiritual treasures serve like handmaidens at her side,",
+            "And the Beloved gazes upon her forever with tender grace."
+          ],
+          "poetic_hi": "अपने स्वामी को पाकर वह रानियों की भी महारानी बनी,\nसामी! उसके सिर पर अपार महिमा की छत्र-छानी तनी;\nसमस्त ऋद्धियाँ और सिद्धियाँ दासी बनकर सेवा करतीं—\nप्रियतम स्वयं करुणा-भरी दृष्टि से निहारते प्रेम-धनी।",
+          "poetic_en": "Winning her Lord, she stands supreme—the queen above all queens;\nSplendor and honor crown her path in quiet, boundless scenes.\nPowers and treasures attend her steps like handmaids in her hall,\nAnd the Beloved's tender gaze rests on her over all.",
+          "explanation_hi": "जो आत्मा केवल स्वामी को पा लेती है, उसे किसी छोटी सिद्धि या शक्ति की याचना नहीं करनी पड़ती—सारी ऋद्धियाँ और सिद्धियाँ स्वयं दासी बनकर उसके पीछे चलती हैं और प्रियतम कृपा-दृष्टि से उसे निहारते हैं।",
+          "explanation_en": "When the soul attains the Lord alone, nothing lesser needs chasing: spiritual powers and treasures attend like handmaids, while the Beloved watches over her with tender grace."
+        }
+      ]
+    }
+  ]
+}

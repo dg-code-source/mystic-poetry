@@ -66,11 +66,14 @@ def check_saami_invariants() -> None:
             implosive_count += sum(dl.count(ch) for ch in ("ॻ", "ॼ", "ॾ", "ॿ"))
             verse_lines += 1
 
-    # Verify Phase 4.6-4.8 Kabir-style poetic layer in pilot_50_source.json & saami_data.json
-    pilot = json.loads((ROOT / "data" / "saami" / "pilot_50_source.json").read_text(encoding="utf-8"))
+    # Verify Kabir-style poetic layer in saami_corpus_source.json (or pilot_50_source.json fallback)
+    corpus_path = ROOT / "data" / "saami" / "saami_corpus_source.json"
+    src_path = corpus_path if corpus_path.exists() else (ROOT / "data" / "saami" / "pilot_50_source.json")
+    corpus = json.loads(src_path.read_text(encoding="utf-8"))
+    expected_slokas = corpus["total_slokas"]
     seen_phi, seen_pen = set(), set()
     poetic_count = 0
-    for ch in pilot["chapters"]:
+    for ch in corpus["chapters"]:
         rec = obj_json[ch["uid"]]
         for sl in ch["slokas"]:
             phi = sl.get("poetic_hi", "").strip()
@@ -86,7 +89,7 @@ def check_saami_invariants() -> None:
             seen_phi.add(phi)
             seen_pen.add(pen)
             poetic_count += 1
-    assert poetic_count == total_slokas == 50
+    assert poetic_count == total_slokas == expected_slokas
 
     # Verify sloka_cards cover every verse line once with complete full meanings + bilingual explanations
     card_count = 0
@@ -111,7 +114,7 @@ def check_saami_invariants() -> None:
         expected_idx = [i for i, l in enumerate(rec["lines"]) if not STRUCTURAL_RE.match(l.strip())]
         assert seen_idx == expected_idx, f"sloka_cards line_indices mismatch in {uid}"
         covered_lines += len(seen_idx)
-    assert card_count == 50 and covered_lines == verse_lines
+    assert card_count == expected_slokas and covered_lines == verse_lines
 
     # Confirm search folding works on real implosives
     assert tr.fold_implosives_for_search("ॻालह ॼाणु ॾिसु ॿिओ") == "गालह जाणु डिसु बिओ"
