@@ -68,6 +68,7 @@ def _pack_chapter(meta: dict, slokas: list[dict], section_id: str) -> dict:
 
 
 def main() -> int:
+    poetic_mod = importlib.import_module("04b_pilot_poetic_translations").POETIC_TRANSLATIONS
     p1 = importlib.import_module("04_pilot_chapters_part1")
     p2 = importlib.import_module("04_pilot_chapters_part2")
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
@@ -96,7 +97,28 @@ def main() -> int:
         _pack_chapter(p2.SUHAGANI_CHAPTER_META, p2.SUHAGANI_SLOKAS, "suhagani"),
     ]
 
-    total_slokas = sum(len(c["slokas"]) for c in chapters)
+    total_slokas = 0
+    seen_poetic_hi: set[str] = set()
+    seen_poetic_en: set[str] = set()
+    for ch in chapters:
+        for sl in ch["slokas"]:
+            uid = sl["uid"]
+            pt = poetic_mod.get(uid)
+            assert pt, f"Missing poetic translation for {uid}"
+            phi = pt["poetic_hi"].strip()
+            pen = pt["poetic_en"].strip()
+            assert phi and pen, f"Empty poetic translation for {uid}"
+            assert not ARABIC_RE.search(phi) and not ARABIC_RE.search(pen), f"Arabic in poetic translation {uid}"
+            assert not DEVA_RE.search(pen), f"Devanagari in poetic_en {uid}"
+            assert phi != "\n".join(sl["hi"]).strip(), f"poetic_hi duplicates literal hi for {uid}"
+            assert pen != "\n".join(sl["en"]).strip(), f"poetic_en duplicates literal en for {uid}"
+            assert phi not in seen_poetic_hi, f"Duplicate poetic_hi at {uid}"
+            assert pen not in seen_poetic_en, f"Duplicate poetic_en at {uid}"
+            seen_poetic_hi.add(phi)
+            seen_poetic_en.add(pen)
+            sl["poetic_hi"] = phi
+            sl["poetic_en"] = pen
+            total_slokas += 1
     assert total_slokas == 50, f"Expected 50 pilot slokas, got {total_slokas}"
 
     payload = {

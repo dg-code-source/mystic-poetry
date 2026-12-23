@@ -44,14 +44,16 @@ def render_chapter_md(rec: dict) -> str:
         parts.append(f"> {line}")
         parts.append(f"**हिन्दी शब्दार्थ:** {hi_gloss[idx]}")
         parts.append(f"**English Gloss:** {en_gloss[idx]}")
+        parts.append(f"**हिन्दी पंक्ति-अर्थ:** {rec['hindi_line_translations'][idx]}")
+        parts.append(f"**English Line Meaning:** {rec['english_line_translations'][idx]}")
         parts.append("")
 
     parts.extend([
-        "### हिन्दी काव्यानुवाद (Hindi Translation)",
+        "### छंदोबद्ध हिन्दी काव्यानुवाद (Poetic Hindi Translation)",
         "",
         rec["hindi_translation"],
         "",
-        "### English Translation",
+        "### Poetic English Verse Translation",
         "",
         rec["english_translation"],
         "",

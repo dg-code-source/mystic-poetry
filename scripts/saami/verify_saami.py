@@ -66,10 +66,33 @@ def check_saami_invariants() -> None:
             implosive_count += sum(dl.count(ch) for ch in ("ॻ", "ॼ", "ॾ", "ॿ"))
             verse_lines += 1
 
+    # Verify Phase 4.6-4.8 Kabir-style poetic layer in pilot_50_source.json & saami_data.json
+    pilot = json.loads((ROOT / "data" / "saami" / "pilot_50_source.json").read_text(encoding="utf-8"))
+    seen_phi, seen_pen = set(), set()
+    poetic_count = 0
+    for ch in pilot["chapters"]:
+        rec = obj_json[ch["uid"]]
+        for sl in ch["slokas"]:
+            phi = sl.get("poetic_hi", "").strip()
+            pen = sl.get("poetic_en", "").strip()
+            assert phi and pen, f"Missing poetic layer in {sl['uid']}"
+            assert not ARABIC_RE.search(phi) and not ARABIC_RE.search(pen)
+            assert not DEVA_RE.search(pen)
+            assert phi != "\n".join(sl["hi"]).strip(), f"poetic_hi matches literal in {sl['uid']}"
+            assert pen != "\n".join(sl["en"]).strip(), f"poetic_en matches literal in {sl['uid']}"
+            assert phi not in seen_phi and pen not in seen_pen, f"Duplicate poetic stanza in {sl['uid']}"
+            assert phi in rec["hindi_translation"], f"poetic_hi missing in chapter hindi_translation: {sl['uid']}"
+            assert pen in rec["english_translation"], f"poetic_en missing in chapter english_translation: {sl['uid']}"
+            seen_phi.add(phi)
+            seen_pen.add(pen)
+            poetic_count += 1
+    assert poetic_count == total_slokas == 50
+
     # Confirm search folding works on real implosives
     assert tr.fold_implosives_for_search("ॻालह ॼाणु ॾिसु ॿिओ") == "गालह जाणु डिसु बिओ"
     print(
         f"SAAMI INVARIANTS OK: {len(obj_json)} chapters, {total_slokas} slokas, "
+        f"{poetic_count} distinct poetic HI/EN stanzas, "
         f"{verse_lines} verse lines, {implosive_count} NFC Sindhi implosives, 0 Arabic"
     )
 

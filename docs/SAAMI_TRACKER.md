@@ -8,16 +8,16 @@
 
 ## Current Status
 
-- **Overall state:** Phase `4.1–4.5` LIVE (`22/29` pre-Phase 5) — additional Phase `4.6–4.8` Kabir-style Hindi/English verse-translation sub-plan added; ready to run `4.6` (or `5.1` afterward)
-- **Current phase:** Phase 4 — Kabir-style Hindi & English verse translations (`4.6–4.8`)
-- **Current step:** `4.6` Define Kabir-parity poetic Hindi & English translation spec, schema (`poetic_hi` / `poetic_en`), and stanza formatting rules
+- **Overall state:** Phase 4 **COMPLETE** (`8/8`; `25/29` pre-Phase 5) — **50 authenticated slokas live with dual-layer literal + Kabir-style poetic HI/EN verse translations & strict 6-poet gate PASS (`1,678/1,678`)**
+- **Current phase:** Phase 5 — Incremental full-corpus expansion (`100–200` visually proofed slokas per batch)
+- **Current step:** `5.1` Part 1 — Finish `maya` (`Maya (Alif)` remainder + `Maya (Be)`, `san_0570.pdf` pp.21+)
 - **Step status:** `[ ]` pending
-- **Next action:** Execute `4.6–4.8` to add numbered, lyrical, Kabir-style Hindi (*गेय भावार्थ*) and English verse translations to all 50 pilot slokas (keeping literal `hindi_line_translations` / `english_line_translations` exact for gloss cards & popover), regenerate JS/JSON/MD, pass strict audit, and then proceed to Phase 5 Batch `5.1`.
+- **Next action:** Execute Phase 5 Batch `5.1` using the same dual-layer standard (visual PDF proofing + vetted lexicon + literal line meanings + Kabir-style poetic HI/EN stanzas + strict audit).
 - **Canonical slokas ingested / verified:** `50 / ~2,100–2,400` (`5` live chapters: `maya` 15, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
 - **Thematic chapters (*angs*) built:** `5 / 21` (all 5 passing strict whole-site audit with `0` failures, `0` warnings, `0` Arabic)
 - **Blockers:** none (Phase 5 requires sequential high-res PDF proofing of remaining ~890 pages of `san_0570.pdf`; never ingest unproofed noisy OCR)
 - **Last updated:** 2026-12-23
-- **Working tree note:** Adding Phase `4.6–4.8` translation plan to `docs/SAAMI_PLAN.md` and `docs/SAAMI_TRACKER.md`, then committing & pushing to `origin/main`.
+- **Working tree note:** Phase `4.6–4.8` commit follows immediately and is pushed to `origin/main`.
 
 ### Pause / Resume Protocol
 
@@ -37,10 +37,10 @@
 | Phase 1 — Transliterator & raw extraction | 4 | 4 | Complete |
 | Phase 2 — Census, dedup & chapter taxonomy | 3 | 3 | Complete |
 | Phase 3 — Sindhi lexicon & gloss pipeline | 4 | 4 | Complete |
-| Phase 4 — 50-sloka pilot, lazy Hub integration & Kabir-style translations | 5 | 8 | In progress (`4.6–4.8` planned) |
+| Phase 4 — 50-sloka pilot, lazy Hub integration & Kabir-style translations | 8 | 8 | Complete |
 | Phase 5 — Full-corpus batches (100–200 each) | 0 | 12 | Pending (queue defined) |
 | Phase 6 — Final verification & release | 0 | 4 | Pending |
-| **Total (pre-Phase 5)** | **22** | **29** | **Phase 4 Extension Planned** |
+| **Total (pre-Phase 5)** | **25** | **29** | **Phase 4 Complete** |
 
 ---
 
@@ -87,9 +87,9 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - [x] **4.3** Integrate `saami` as 6th poet into `data/hub_manifest.js`, `index.html`, and `assets/js/app.js` (lazy-loading `saami_data.js` on `#/saami/`, loading/error states, implosive folding in search/loose matching).
 - [x] **4.4** Add `saami` to `scripts/audit_all_translations.py` (with `— [श्लोक N]` structural marker exclusion + 0 Arabic leakage check), add `scripts/saami/verify_saami.py`, run strict gate, simulate `buildLineTranslations` & `showWordPopover`, check `git diff --check`.
 - [x] **4.5** Phase 4 checkpoint — live 50-sloka pilot verified, committed & pushed in autopilot mode (`dd12e82`).
-- [ ] **4.6** Define Kabir-parity poetic Hindi & English translation spec and schema (`poetic_hi` / `poetic_en` + `श्लोक N` / `Sloka N` stanza headers; keep literal `hindi_line_translations` / `english_line_translations` exact for gloss cards & popover; strict authorship/no-template/no-duplication rules).
-- [ ] **4.7** Author original Kabir-style poetic Hindi (*गेय भावार्थ*) and English verse translations for all 50 pilot slokas (`scripts/saami/04b_pilot_poetic_translations.py`), update `04_build_pilot_dataset.py`, `06_compile_saami_markdown.py`, and `07_format_saami_web_data.py`, and regenerate JS/JSON/MD cleanly from source.
-- [ ] **4.8** Extend `scripts/saami/verify_saami.py` for poetic-layer completeness/uniqueness checks, run strict 6-poet gate + UI `buildLineTranslations`/popover simulation + spot-compare against Kabir (`kabir_doha_1` / `kabir_sakhi_1`), check `git diff --check`, and commit/push.
+- [x] **4.6** Define Kabir-parity poetic Hindi & English translation spec and schema (`poetic_hi` / `poetic_en` + `श्लोक N` / `Sloka N` stanza headers; keep literal `hindi_line_translations` / `english_line_translations` exact for gloss cards & popover; strict authorship/no-template/no-duplication rules).
+- [x] **4.7** Author original Kabir-style poetic Hindi (*गेय भावार्थ*) and English verse translations for all 50 pilot slokas (`scripts/saami/04b_pilot_poetic_translations.py`), update `04_build_pilot_dataset.py`, `06_compile_saami_markdown.py`, and `07_format_saami_web_data.py`, and regenerate JS/JSON/MD cleanly from source.
+- [x] **4.8** Extend `scripts/saami/verify_saami.py` for poetic-layer completeness/uniqueness checks, run strict 6-poet gate + UI `buildLineTranslations`/popover simulation + spot-compare against Kabir (`kabir_doha_1` / `kabir_sakhi_1`), check `git diff --check`, and commit/push.
 
 ### Phase 5 — Full-corpus batches (100–200 slokas per milestone)
 
@@ -158,3 +158,4 @@ Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and b
 | 2026-12-23 | 3.1–3.4 | `scripts/saami/03_build_saami_lexicon.py`, `scripts/saami/saami_gloss_engine.py`, `data/saami/gloss_repair_map.json`, `data/saami/saami_lexicon.json`, `data/saami/raw/word_frequency.json`, `docs/SAAMI_TRACKER.md` | Built frequency inventory (`398` tokens, `189` unique words), `200`-entry vetted Sindhi lexicon (`100%` coverage), context override map, and gloss engine matching `app.js` nested-paren `buildLineWordMap` with 1-to-1 HI/EN pair parity; self-test passed (`15` slokas, `59` lines, `0` errors, `0` Arabic, `0` Deva-in-EN) | Phase 3 **COMPLETE** (`4/4`); committing & pushing in autopilot before Phase 4 |
 | 2026-12-23 | 4.1–4.5 | `scripts/saami/{03_build_saami_lexicon,03b_pilot_lexicon_entries,04_pilot_chapters_part1,04_pilot_chapters_part2,04_build_pilot_dataset,05_build_saami_manifest,06_compile_saami_markdown,07_format_saami_web_data,verify_saami}.py`, `data/saami/{pilot_50_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_manifest,saami_data}.js`, `data/saami/raw/word_frequency.json`, `content/saami/*.md`, `data/hub_manifest.js`, `index.html`, `assets/css/style.css`, `assets/js/app.js`, `scripts/audit_all_translations.py`, `docs/SAAMI_TRACKER.md` | Visually proofed 35 additional `san_0570.pdf` slokas (`visasi` pp.200–201, `bhakti` pp.510–513, `mahabbat` pp.650–653, `suhagani` pp.780–782) + 15 `maya` = **50 authentic slokas, 193 verse lines, 50 structural markers, 614 lexicon entries (100% coverage), 5 Markdown editions**; wired lazy-loaded `saami` (`saami_manifest.js` `4 KB` eager, `saami_data.js` `287 KB` lazy) + implosive search folding (`ॻ→ग ॼ→ज ॾ→ड ॿ→ब`); `verify_saami.py` PASS (`86` NFC implosives, `0` Arabic); `audit_all_translations.py --strict --summary` PASS (`6/6` poets, **`1678/1678`** works, `0` failures, `0` warnings); `test_translit.py` `9/9` OK; HTML check (`81` unique IDs, `saami_data.js` NOT eager) & popover sim (`1298/1298` clickable words resolved, `0` misses) OK; `git diff --check` clean | Phase 4 **COMPLETE & LIVE** (`5/5`); Phase 5 batch queue (`5.1–5.12`) defined for remaining ~2,050–2,350 slokas |
 | 2026-12-23 | Plan (`4.6–4.8`) | `docs/SAAMI_PLAN.md`, `docs/SAAMI_TRACKER.md` | Compared `kabir_sakhi_1` vs `saami_ang_01_maya` schemas; added explicit Phase `4.6–4.8` sub-plan for Kabir-style dual-layer poetic Hindi (*गेय भावार्थ*) & English verse translations alongside literal per-line translations; updated counters (`22/29` pre-Phase 5) | Plan updated and committed/pushed; ready for `4.6` |
+| 2026-12-23 | 4.6–4.8 | `scripts/saami/{04b_pilot_poetic_translations,04_build_pilot_dataset,06_compile_saami_markdown,07_format_saami_web_data,verify_saami}.py`, `data/saami/{pilot_50_source,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `content/saami/*.md`, `docs/SAAMI_PLAN.md`, `docs/SAAMI_TRACKER.md` | Authored 50 distinct original poetic HI (*गेय भावार्थ*) & cadenced EN verse stanzas with `श्लोक N:` / `Sloka N:` headers while retaining exact literal per-line arrays; regenerated JS/JSON/MD; polished 5 Hindi lines (`गढ़े हुए`, `वार`, `अडोल`, `पा लिया`, `अकेली`); `verify_saami.py` PASS (`50/50` distinct poetic stanzas, `86` NFC implosives, `0` Arabic); `audit_all_translations.py --strict --summary` PASS (`6/6` poets, `1678/1678` works, `0` warnings); popover/precedence sim `1298/1298` OK; side-by-side compared vs `kabir_doha_1` | Phase 4 **COMPLETE** (`8/8`); committed & pushed to `origin/main`; ready for Phase 5 Batch `5.1` |

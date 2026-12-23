@@ -1,6 +1,6 @@
 # Plan: Full Authenticated *Saami Ja Sloka* Corpus (6th Canonical Poet)
 
-**Status:** Phase 0–4.5 live (`22/29` pre-Phase 5) — Phase `4.6–4.8` Kabir-style Hindi/English verse-translation plan added; Phase 5 batch queue ready at `5.1`
+**Status:** Phase `0–4.8` **COMPLETE & LIVE** (`25/29` pre-Phase 5) — 50 pilot slokas carry dual-layer literal + Kabir-style poetic HI/EN translations; Phase 5 batch queue ready at `5.1`
 **Tracker:** [`docs/SAAMI_TRACKER.md`](SAAMI_TRACKER.md)
 **Subject:** Saami / Swami — **Bhai Chainrai Bachomal Lund** (1743–1850, Shikarpur, Sindh), disciple of Swami Meghraj
 **Corpus target:** Full authenticated canon (~2,100 traditional Vedantic slokas), delivered in audit-gated batches starting with a **50-sloka pilot**

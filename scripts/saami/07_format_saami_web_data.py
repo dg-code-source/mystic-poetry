@@ -42,7 +42,12 @@ def main() -> int:
         hi_line_tr: list[str] = []
         en_line_tr: list[str] = []
 
+        hi_poetic_blocks: list[str] = []
+        en_poetic_blocks: list[str] = []
+
         for s_idx, sl in enumerate(ch["slokas"]):
+            hi_poetic_blocks.append(f"श्लोक {sl['sloka_num']}:\n{sl['poetic_hi'].strip()}")
+            en_poetic_blocks.append(f"Sloka {sl['sloka_num']}:\n{sl['poetic_en'].strip()}")
             if s_idx > 0:
                 lines.append(f"— [श्लोक {ch['slokas'][s_idx - 1]['sloka_num']}]")
                 hi_gloss.append("")
@@ -82,8 +87,8 @@ def main() -> int:
         en_line_tr.append("")
         total_structural += 1
 
-        hi_full = "\n".join(hi_line_tr)
-        en_full = "\n".join(en_line_tr)
+        hi_full = "\n\n".join(hi_poetic_blocks)
+        en_full = "\n\n".join(en_poetic_blocks)
 
         rec = {
             "uid": ch["uid"],

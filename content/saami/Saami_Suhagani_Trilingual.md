@@ -11,254 +11,342 @@
 > सुहागणि साई, कांधु जंहिंजी कंझ में,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), कांधु (प्रियतम पति, प्रभु (सिंधी)) जंहिंजी (जिसकी (स्त्री.)) कंझ (आलिंगन, हृदय-गोद) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** suhāgaṇi (blessed bride-soul) sāī (she alone, that very one), kāṁdhu (husband, Beloved Lord) jaṁhiṁjī (whose (fem.)) kaṁjha (embrace, intimate lap) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सच्ची सुहागणि वही है जिसके हृदय-आँगन में प्रियतम पति वास करते हैं,
+**English Line Meaning:** She alone is the blessed bride whose Lord dwells in her embrace,
 
 > ममता मैल अंदरि में, रखी न राई,
 **हिन्दी शब्दार्थ:** ममता (मेरापन, आसक्ति, अहं-भाव) मैल (मलिनता, कलुष) अंदरि (भीतर में (अधिकरण)) में (भीतर, स्थान-वाचक परसर्ग), रखी (रखी (स्त्री.)) न (नहीं, मत) राई (सरसों-कण बराबर, ज़रा-सी),
 **English Gloss:** mamatā (possessiveness, attachment) maila (stain, impurity) aṁdari (inside, within the heart) meṁ (in, within), rakhī (kept (fem.)) na (not, do not) rāī (mustard-seed's speck),
+**हिन्दी पंक्ति-अर्थ:** जिसने अपने भीतर ममता और अहंकार की राई-भर भी मैल नहीं रखी,
+**English Line Meaning:** Who kept not even a mustard-seed's stain of possessiveness within,
 
 > सामी सदाई, पाणी मंझि बिनी रही।
 **हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाई (सदैव, निरंतर), पाणी (जल, पानी) मंझि (भीतर, के बीच में) बिनी (भीगी हुई, तर-बतर (या मग्न)) रही (रही (स्त्री.))।
 **English Gloss:** sāmī (poet-signature honoring his guru) sadāī (forever, always), pāṇī (water) maṁjhi (within, inside) binī (steeped, drenched) rahī (remained (fem.)).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं—वह सदैव प्रेम-रस में भीगी और लीन रहती है।
+**English Line Meaning:** Forever, says Saami, remaining steeped in the waters of union.
 
 — [श्लोक 10]
 
 > साई सुहागणि, कांधु जंहिंजी कंझ में,
 **हिन्दी शब्दार्थ:** साई (वही (स्त्रीलिंग निश्चयवाचक)) सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)), कांधु (प्रियतम पति, प्रभु (सिंधी)) जंहिंजी (जिसकी (स्त्री.)) कंझ (आलिंगन, हृदय-गोद) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** sāī (she alone, that very one) suhāgaṇi (blessed bride-soul), kāṁdhu (husband, Beloved Lord) jaṁhiṁjī (whose (fem.)) kaṁjha (embrace, intimate lap) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सच्ची सुहागणि वही है जिसके साथ प्रियतम सर्वदा बसते हैं,
+**English Line Meaning:** Truly blessed is the bride whose Beloved stays inside her arms,
 
 > सोघे रखे साह खों, सामी महब्बत मां,
 **हिन्दी शब्दार्थ:** सोघे (सुरक्षित, सँभालकर) रखे (रखती है / रखता है) साह (श्वास, प्राण-वायु) खों (से (सिंधी अपादान)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) महब्बत (दिव्य प्रेम, अनुराग) मां (से, भीतर से (सिंधी परसर्ग)),
 **English Gloss:** soghe (carefully guarded) rakhe (keeps, guards) sāha (breath) khoṁ (from, away from), sāmī (poet-signature honoring his guru) mahabbata (divine Love) māṁ (from, out of),
+**हिन्दी पंक्ति-अर्थ:** वह प्रेमपूर्वक अपने हर श्वास को संभाल कर (स्मरण में) रखती है,
+**English Line Meaning:** Guarding every breath with tender devotion, says Saami,
 
 > उरे और अंहिंअ जी, अचे नितु आंति,
 **हिन्दी शब्दार्थ:** उरे (भीतर से उमड़ना, उछलना) और (मन की गहरी लगन, प्रवाह) अंहिंअ (अंदरूनी उमंग, प्रेम-ज्वार) जी (की (स्त्रीलिंग संबंध)), अचे (आता है, दिखाई पड़ता है) नितु (नित्य, प्रतिदिन, लगातार) आंति (सीमा, उफ़ान, चरम लहर),
 **English Gloss:** ure (rising, welling up) aura (inner current, ardent flow) aṁhiṁa (inner longing, tender tide) jī (of (fem.)), ace (comes, appears) nitu (constantly, daily) āṁti (crest, surging tide),
+**हिन्दी पंक्ति-अर्थ:** उसकी अंतरंग लगन का वेग सदा एक-सा उमड़ता रहता है,
+**English Line Meaning:** The tide of her longing rises constantly from within,
 
 > जेहड़ी सम सावण, तेहड़ी मांग्ह मंघर में।
 **हिन्दी शब्दार्थ:** जेहड़ी (जैसी (स्त्री.)) सम (समभाव, समान) सावण (श्रावण मास (नदी-उफ़ान काल)), तेहड़ी (वैसी ही (स्त्री.)) मांग्ह (माघ मास (सिंधी ग्यारहवाँ माह)) मंघर (अगहन मास (सिंधी नौवाँ माह)) में (भीतर, स्थान-वाचक परसर्ग)।
 **English Gloss:** jehaṛī (just as, such as (fem.)) sama (equanimity, equal) sāvaṇa (Sawan lunar month (monsoon)), tehaṛī (just the same (fem.)) māṁgha (Mangh lunar month (Jan–Feb)) maṁghara (Manghar lunar month (Nov–Dec)) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** जैसा सावन के उफान में, वैसा ही माघ और अगहन के शांत जल में।
+**English Line Meaning:** Unchanging through flood-time Sawan and the calm of winter months.
 
 — [श्लोक 11]
 
 > सुहागणि साई, जा पर पुचे खे पांहिंजी,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), जा (के (बहुवचन संबंध)) पर (परम धाम, घर / पार) पुचे (पहुँचती है) खे (को (कर्म/संप्रदान परसर्ग)) पांहिंजी (अपनी (स्त्रीलिंग)),
 **English Gloss:** suhāgaṇi (blessed bride-soul) sāī (she alone, that very one), jā (of (masc. pl.)) para (inner home, beyond) puce (reaches, arrives) khe (to, toward) pāṁhiṁjī (one's own (fem.)),
+**हिन्दी पंक्ति-अर्थ:** वही सुहागणि धन्य है जो अपने घर (अंतर्मन) में ही प्रियतम को पा लेती है,
+**English Line Meaning:** Blessed is the bride who reaches her own inner sanctuary,
 
 > बिना हार सींगार जी, कसम खे पाई,
 **हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) हार (माला, कंठहार) सींगार (शृंगार, साज-सज्जा) जी (की (स्त्रीलिंग संबंध)), कसम (स्वामी, भरतार (ख़सम)) खे (को (कर्म/संप्रदान परसर्ग)) पाई (डालकर, पहनकर, प्राप्त करके),
 **English Gloss:** binā (without, other than) hāra (necklace, garland) sīṁgāra (adornment, finery) jī (of (fem.)), kasama (spouse, Lord (khazam)) khe (to, toward) pāī (having placed/put, attaining),
+**हिन्दी पंक्ति-अर्थ:** बिना किसी बाह्य हार और शृंगार के ही वह अपने स्वामी को प्राप्त करती है,
+**English Line Meaning:** Winning her Lord without necklace or outward ornament,
 
 > केहड़ी कढियां मुख सां, तंहिंजी वॾाई?
 **हिन्दी शब्दार्थ:** केहड़ी (कैसी, कितनी (स्त्री.)) कढियां (निकालूँ, बखान करूँ) मुख (वाणी, होंठ, मुँह) सां (साथ, द्वारा (करण परसर्ग)), तंहिंजी (उसकी (स्त्री.)) वॾाई (महिमा, बड़ाई, गौरव)?
 **English Gloss:** kehaṛī (what kind of, how much) kaḍhiyāṁ (may I utter, draw forth) mukha (lips, mouth) sāṁ (with, by means of), taṁhiṁjī (whose/his/her (fem.)) vaɗāī (greatness, glory)?
+**हिन्दी पंक्ति-अर्थ:** उसकी महिमा मैं मुख से भला क्या बखान करूँ?
+**English Line Meaning:** How could my lips ever tell the measure of her greatness?
 
 > सामी सदाई, मिली रहे महबूब सां।
 **हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाई (सदैव, निरंतर), मिली (मिलकर, प्राप्त होकर) रहे (रहता है, टिका रहता है) महबूब (प्रियतम प्रभु) सां (साथ, द्वारा (करण परसर्ग))।
 **English Gloss:** sāmī (poet-signature honoring his guru) sadāī (forever, always), milī (united, received) rahe (remains, abides) mahabūba (the Beloved) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं—वह सदैव प्रियतम से मिली रहती है।
+**English Line Meaning:** Forever, says Saami, she abides united with the Beloved.
 
 — [श्लोक 12]
 
 > जेका कांधु कनी, परचे पांहिंजी कंझ में,
 **हिन्दी शब्दार्थ:** जेका (जो कोई (स्त्री.)) कांधु (प्रियतम पति, प्रभु (सिंधी)) कनी (सेवा/ध्यान करती है), परचे (जुड़कर, परिचित होकर) पांहिंजी (अपनी (स्त्रीलिंग)) कंझ (आलिंगन, हृदय-गोद) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** jekā (whichever woman, she who) kāṁdhu (husband, Beloved Lord) kanī (welcomes, attends to), parace (reconciled, united) pāṁhiṁjī (one's own (fem.)) kaṁjha (embrace, intimate lap) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** जो सखी अपने भीतर ही प्रियतम का ध्यान कर उनसे जुड़ जाती है,
+**English Line Meaning:** The bride who welcomes her Lord and finds peace in His embrace,
 
 > सा माणे सुखु सुहाग जो, सदा मति मनी,
 **हिन्दी शब्दार्थ:** सा (वह (स्त्रीलिंग)) माणे (भोगता है, रसास्वादन करता है) सुखु (आनंद, सुख (पुल्लिंग)) सुहाग (सौभाग्य, प्रभु-मिलन का आनंद) जो (का (पुल्लिंग संबंध) / वह जो), सदा (हमेशा, सदैव) मति (बुद्धि, समझ) मनी (मानकर, स्वीकार करके),
 **English Gloss:** sā (she, that one (fem.)) māṇe (relishes, enjoys) sukhu (bliss, peace) suhāga (wedded bliss, divine union) jo (of (masc.) / who), sadā (always, eternally) mati (mind, intellect) manī (assuming, taking to be),
+**हिन्दी पंक्ति-अर्थ:** वह सदा स्थिर मन से सुहाग का परम सुख भोगती है,
+**English Line Meaning:** Enjoys the bliss of true union with a steadfast mind,
 
 > कंहिंखे सले कीनकी, मुंहं सां ॻालह भनी,
 **हिन्दी शब्दार्थ:** कंहिंखे (किसी को) सले (प्रकट करती है, बताती है) कीनकी (कुछ भी नहीं, बिल्कुल नहीं), मुंहं (मुख, चेहरा) सां (साथ, द्वारा (करण परसर्ग)) ॻालह (बात, कथा, रहस्य-वचन) भनी (खोलकर, कहकर),
 **English Gloss:** kaṁhiṁkhe (to anyone) sale (reveals, tells) kīnakī (nothing at all), muṁhaṁ (face) sāṁ (with, by means of) ɠālaha (word, talk, matter) bhanī (uttering, speaking),
+**हिन्दी पंक्ति-अर्थ:** वह अपने मुख से किसी के आगे उस रहस्य का दिखावा नहीं करती,
+**English Line Meaning:** She tells that secret to no one with bragging lips,
 
 > तारे कुल बणी, सोंहिनि सहेलिनि विच में।
 **हिन्दी शब्दार्थ:** तारे (उद्धार करती है, पार उतारती है) कुल (वंश, परिवार, गोत्र) बणी (बनकर, सँवरकर), सोंहिनि (शोभा पाती है) सहेलिनि (सखियों के) विच (बीच में, मध्य) में (भीतर, स्थान-वाचक परसर्ग)।
 **English Gloss:** tāre (redeems, ferries across) kula (lineage, family) baṇī (shining, adorned), soṁhini (shines, graces) sahelini (of companions) vica (among, amidst) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और सब सखियों के बीच सुशोभित होकर अपने कुल को तार देती है।
+**English Line Meaning:** And shines among her companions, redeeming her entire lineage.
 
 — [श्लोक 13]
 
 > सुहागणि साई, जंहिंखे पिर पांहिंजो कियो,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), जंहिंखे (जिसको) पिर (प्रियतम, स्वामी) पांहिंजो (अपना (निजवाचक)) कियो (किया, अपनाया),
 **English Gloss:** suhāgaṇi (blessed bride-soul) sāī (she alone, that very one), jaṁhiṁkhe (to whom) pira (Beloved, Lord) pāṁhiṁjo (one's own) kiyo (made, claimed),
+**हिन्दी पंक्ति-अर्थ:** वही सुहागणि धन्य है जिसे प्रियतम ने स्वयं अपना बना लिया,
+**English Line Meaning:** Blessed is the bride whom the Beloved has claimed as His own,
 
 > संसो भरमु छॾी करे, अदब में आई,
 **हिन्दी शब्दार्थ:** संसो (संशय, दुविधा) भरमु (भ्रम, संदेह (पुल्लिंग)) छॾी (छोड़ गई, हट गई) करे (करके / करता है), अदब (आदर, विनय, श्रद्धा) में (भीतर, स्थान-वाचक परसर्ग) आई (आ गई, स्थित हुई (स्त्रीलिंग)),
 **English Gloss:** saṁso (doubt, hesitation) bharmu (illusion, delusion) chaɗī (dropped away, ceased) kare (having done / makes), adaba (reverence, humble respect) meṁ (in, within) āī (came, entered (fem.)),
+**हिन्दी पंक्ति-अर्थ:** वह संशय और भ्रम त्यागकर सच्चे आदर (अदब) में स्थित हो गई,
+**English Line Meaning:** Casting aside doubt and illusion, she stands in quiet reverence,
 
 > काई कराई सभ खे, महब्बति मनाई,
 **हिन्दी शब्दार्थ:** काई (कोई युक्ति/चातुर्य या कुछ) कराई (छोड़ दी, कराई (संदर्भ)) सभ (सब, समस्त) खे (को (कर्म/संप्रदान परसर्ग)), महब्बति (प्रेम, अनुराग (तिर्यक)) मनाई (मनाई, स्वीकार की),
 **English Gloss:** kāī (any device, anything) karāī (set aside, made yield) sabha (all, every) khe (to, toward), mahabbati (Love (oblique)) manāī (honored, embraced),
+**हिन्दी पंक्ति-अर्थ:** सब बाह्य चतुराई छोड़कर उसने केवल प्रेम को स्वीकार किया,
+**English Line Meaning:** Letting go of all cleverness, she honors only Love,
 
 > सामी सदाई, सन्मुख ॾिसे सुप्रिनि।
 **हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाई (सदैव, निरंतर), सन्मुख (सामने, आमने-सामने) ॾिसे (देखता है) सुप्रिनि (प्रियतम, प्रभु (सिंधी आदरार्थक))।
 **English Gloss:** sāmī (poet-signature honoring his guru) sadāī (forever, always), sanmukha (face to face) ɗise (sees, beholds) suprini (the Beloved).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं—वह सदैव प्रियतम को अपने सम्मुख देखती है।
+**English Line Meaning:** And forever, says Saami, gazes straight upon the Beloved.
 
 — [श्लोक 14]
 
 > सुहागणि साई, जंहिंखे सिक अंदर में,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) साई (वही (स्त्रीलिंग निश्चयवाचक)), जंहिंखे (जिसको) सिक (विरह-लगन, तीव्र तड़प) अंदर (भीतर, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग),
 **English Gloss:** suhāgaṇi (blessed bride-soul) sāī (she alone, that very one), jaṁhiṁkhe (to whom) sika (yearning, deep longing) aṁdara (inside, within) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** वही सुहागणि धन्य है जिसके भीतर सच्ची तड़प और लगन है,
+**English Line Meaning:** Blessed is the bride who bears deep longing within her heart,
 
 > जाॻी करे जग सां, जीअंदे जुदाई,
 **हिन्दी शब्दार्थ:** जाॻी (जागकर, चेत कर) करे (करके / करता है) जग (संसार, जगत) सां (साथ, द्वारा (करण परसर्ग)), जीअंदे (जीते-जी, जीवित रहते) जुदाई (विरह, अलगाव),
 **English Gloss:** jāɠī (having awakened) kare (having done / makes) jaga (world) sāṁ (with, by means of), jīaṁde (while living) judāī (separation, detachment),
+**हिन्दी पंक्ति-अर्थ:** वह जीते-जी ही जागकर सांसारिक मोह से अलग हो गई,
+**English Line Meaning:** Awakening in this very life to stand free from the world,
 
 > मारी कढी मन मों, ॿी सभ बियाई,
 **हिन्दी शब्दार्थ:** मारी (नष्ट करके, वश में करके) कढी (निकालकर, हटाकर) मन (हृदय, अंतःकरण) मों (में से, अंदर से), ॿी (दूसरी, अन्य (स्त्री.)) सभ (सब, समस्त) बियाई (द्वैत-भाव, दूसरापन),
 **English Gloss:** mārī (slaying, subduing) kaḍhī (driving out, removing) mana (mind, heart) moṁ (from out of, from within), ɓī (other, another (fem.)) sabha (all, every) biyāī (duality, otherness),
+**हिन्दी पंक्ति-अर्थ:** उसने मन से द्वैत और पर-भाव की सारी भावना निकाल फेंकी,
+**English Line Meaning:** Slaying and casting out every trace of duality from the mind,
 
 > सामी सदाई, मिली रहे महबूब सां।
 **हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाई (सदैव, निरंतर), मिली (मिलकर, प्राप्त होकर) रहे (रहता है, टिका रहता है) महबूब (प्रियतम प्रभु) सां (साथ, द्वारा (करण परसर्ग))।
 **English Gloss:** sāmī (poet-signature honoring his guru) sadāī (forever, always), milī (united, received) rahe (remains, abides) mahabūba (the Beloved) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं—वह सदैव प्रियतम से मिलकर एक रहती है।
+**English Line Meaning:** Forever, says Saami, she stays united with the Beloved.
 
 — [श्लोक 15]
 
 > सुहागणि का हिक, ॿियूं सहसिनि कनि सींगारु थियूं,
 **हिन्दी शब्दार्थ:** सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) का (कोई (स्त्रीलिंग)) हिक (एक, अद्वितीय), ॿियूं (दूसरी, अन्य (स्त्री. बहु.)) सहसिनि (हजारों (बहुवचन)) कनि (करते हैं (बहुवचन वर्तमान)) सींगारु (सजावट, बाह्य आभूषण) थियूं (हुईं, बनीं (स्त्री. बहु.)),
 **English Gloss:** suhāgaṇi (blessed bride-soul) kā (any, some (fem.)) hika (one, single), ɓiyūṁ (others (fem. pl.)) sahasini (thousands) kani (do, perform (pl.)) sīṁgāru (ornament, dressing up) thiyūṁ (became, are (fem. pl.)),
+**हिन्दी पंक्ति-अर्थ:** हजारों सखियाँ बाहरी शृंगार करती हैं, पर सच्ची सुहागणि कोई एक ही होती है,
+**English Line Meaning:** Thousands deck themselves out, yet true brides are rare as one,
 
 > सामी सुप्रिनि जी, जंहिंखे सची सिक,
 **हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुप्रिनि (प्रियतम, प्रभु (सिंधी आदरार्थक)) जी (की (स्त्रीलिंग संबंध)), जंहिंखे (जिसको) सची (सच्ची, प्रामाणिक (स्त्री.)) सिक (विरह-लगन, तीव्र तड़प),
 **English Gloss:** sāmī (poet-signature honoring his guru) suprini (the Beloved) jī (of (fem.)), jaṁhiṁkhe (to whom) sacī (true, sincere (fem.)) sika (yearning, deep longing),
+**हिन्दी पंक्ति-अर्थ:** ओ सामी! जिसके हृदय में प्रियतम के प्रति सच्ची लगन है,
+**English Line Meaning:** O Saami, the one who holds sincere yearning for the Beloved,
 
 > पाताईं पुछी करे, आतम सुखु अधिक,
 **हिन्दी शब्दार्थ:** पाताईं (उसने पाया (सिंधी भूतकाल)) पुछी (पूछकर, खोजकर) करे (करके / करता है), आतम (आत्म-तत्त्व, निज स्वरूप) सुखु (आनंद, सुख (पुल्लिंग)) अधिक (असीम, अत्यधिक, सर्वोच्च),
 **English Gloss:** pātāīṁ (attained, won) puchī (having asked, inquiring) kare (having done / makes), ātama (the inner Self, soul) sukhu (bliss, peace) adhika (abundant, supreme),
+**हिन्दी पंक्ति-अर्थ:** उसी ने भीतर पूछ-खोजकर असीम आत्मसुख पाया,
+**English Line Meaning:** Discovered within herself the highest bliss of the Self,
 
 > ॿियूं सभि चईं चिक, थियूं भरम वराई मन मुखियूं।
 **हिन्दी शब्दार्थ:** ॿियूं (दूसरी, अन्य (स्त्री. बहु.)) सभि (सभी (बहुवचन)) चईं (कहती हैं, बकती हैं) चिक (दिखावा, शेखी, बाह्य बोल), थियूं (हुईं, बनीं (स्त्री. बहु.)) भरम (भ्रांति, संदेह, अज्ञान-भ्रम) वराई (मिलाकर / लौटाकर) मन (हृदय, अंतःकरण) मुखियूं (मुँह मोड़ी हुईं / स्वाभिमानिनी)।
 **English Gloss:** ɓiyūṁ (others (fem. pl.)) sabhi (all (pl.)) caīṁ (chatter, boast) cika (boast, empty show), thiyūṁ (became, are (fem. pl.)) bharama (delusion, false belief) varāī (turning back, uniting) mana (mind, heart) mukhiyūṁ (turned away, self-willed).
+**हिन्दी पंक्ति-अर्थ:** शेष सब तो केवल दिखावा करती हुई भ्रम में ही मुँह मोड़े रह गईं।
+**English Line Meaning:** While the rest merely talk in vanity, lost back in illusion.
 
 — [श्लोक 16]
 
 > सहसिनि कनि सींगारु, सुहागणि का हिकड़ी,
 **हिन्दी शब्दार्थ:** सहसिनि (हजारों (बहुवचन)) कनि (करते हैं (बहुवचन वर्तमान)) सींगारु (सजावट, बाह्य आभूषण), सुहागणि (सौभाग्यवती वधू (भक्त आत्मा)) का (कोई (स्त्रीलिंग)) हिकड़ी (एक अकेली (स्त्री.)),
 **English Gloss:** sahasini (thousands) kani (do, perform (pl.)) sīṁgāru (ornament, dressing up), suhāgaṇi (blessed bride-soul) kā (any, some (fem.)) hikaṛī (a single one (fem.)),
+**हिन्दी पंक्ति-अर्थ:** हजारों सखियाँ साज-शृंगार करती हैं, पर सच्ची सुहागणि विरली एक है,
+**English Line Meaning:** Thousands dress in finery, yet the true bride is a rare one,
 
 > पातो जंहिं परतीति सां, हलीमीअ जो हारु,
 **हिन्दी शब्दार्थ:** पातो (पाया, प्राप्त किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) परतीति (प्रतीति, सच्चा विश्वास) सां (साथ, द्वारा (करण परसर्ग)), हलीमीअ (विनम्रता, कोमलता (हलीमी)) जो (का (पुल्लिंग संबंध) / वह जो) हारु (गले का हार),
 **English Gloss:** pāto (obtained, reached) jaṁhiṁ (who, which (oblique)) paratīti (trust, deep conviction) sāṁ (with, by means of), halīmīa (humility, gentleness) jo (of (masc.) / who) hāru (garland, necklace),
+**हिन्दी पंक्ति-अर्थ:** जिसने विश्वास के साथ विनम्रता (हलीमी) का हार पहन लिया,
+**English Line Meaning:** Who put on the necklace of humility in trusting faith,
 
 > चढ़े सुकिति सेज ते, पीती नितु भरतारु,
 **हिन्दी शब्दार्थ:** चढ़े (चढ़ती है / चढ़कर) सुकिति (सुकृत, पुण्य-शांति) सेज (शय्या, विश्राम-आसन) ते (पर, के ऊपर (परसर्ग)), पीती (पीकर / प्रेम करके) नितु (नित्य, प्रतिदिन, लगातार) भरतारु (प्रियतम स्वामी (पुल्लिंग)),
 **English Gloss:** caṛhe (ascends, climbs) sukita (peace, auspicious virtue) seja (couch, resting bed) te (upon, on), pītī (having drunk / beloved) nitu (constantly, daily) bharatāru (husband, Beloved Lord),
+**हिन्दी पंक्ति-अर्थ:** सुख-शय्या पर चढ़कर वह नित्य अपने स्वामी से प्रेम-मिलन करती है,
+**English Line Meaning:** Ascending the couch of peace, she rejoices daily with her Lord,
 
 > ॿियूं सभि थियिनि ख़ुवारु, सिक वराई सखियूं।
 **हिन्दी शब्दार्थ:** ॿियूं (दूसरी, अन्य (स्त्री. बहु.)) सभि (सभी (बहुवचन)) थियिनि (होते हैं, बन जाते हैं) ख़ुवारु (व्याकुल, दीन, बेज़ार), सिक (विरह-लगन, तीव्र तड़प) वराई (मिलाकर / लौटाकर) सखियूं (सहेलियाँ, सह-साधिकाएँ)।
 **English Gloss:** ɓiyūṁ (others (fem. pl.)) sabhi (all (pl.)) thiyini (become (pl.)) ḵhuvāru (wretched, distressed, ruined), sika (yearning, deep longing) varāī (turning back, uniting) sakhiyūṁ (companions, friends).
+**हिन्दी पंक्ति-अर्थ:** बाक़ी सखियाँ सच्ची लगन गँवाकर व्यर्थ व्याकुल भटकती हैं।
+**English Line Meaning:** While the others wander distressed, having turned back from longing.
 
 — [श्लोक 17]
 
 > भरतार खे पाई, सा राणिनि जी राणी थी,
 **हिन्दी शब्दार्थ:** भरतार (भर्तार, स्वामी पति) खे (को (कर्म/संप्रदान परसर्ग)) पाई (डालकर, पहनकर, प्राप्त करके), सा (वह (स्त्रीलिंग)) राणिनि (रानियों की) जी (की (स्त्रीलिंग संबंध)) राणी (महारानी) थी (हुई / होकर),
 **English Gloss:** bharatāra (Lord, spouse) khe (to, toward) pāī (having placed/put, attaining), sā (she, that one (fem.)) rāṇini (of queens) jī (of (fem.)) rāṇī (queen) thī (became, was (fem.)),
+**हिन्दी पंक्ति-अर्थ:** स्वामी को पाकर वह रानियों की भी महारानी बन गई,
+**English Line Meaning:** Attaining her Lord, she became the queen of all queens,
 
 > सामी मिली तंहिं खे, वॾी वॾाई,
 **हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) मिली (मिलकर, प्राप्त होकर) तंहिं (उसने, उस (तिर्यक)) खे (को (कर्म/संप्रदान परसर्ग)), वॾी (बड़ी, महान (स्त्री.)) वॾाई (महिमा, बड़ाई, गौरव),
 **English Gloss:** sāmī (poet-signature honoring his guru) milī (united, received) taṁhiṁ (that one, he/she) khe (to, toward), vaɗī (great, vast (fem.)) vaɗāī (greatness, glory),
+**हिन्दी पंक्ति-अर्थ:** ओ सामी! उसे अत्यंत महान प्रतिष्ठा और गौरव मिला,
+**English Line Meaning:** Great honor and splendor, says Saami, were bestowed upon her,
 
 > रिधियूं सिधियूं बांहियूं, सभ करिनि कमाई,
 **हिन्दी शब्दार्थ:** रिधियूं (ऋद्धियाँ, आध्यात्मिक समृद्धि) सिधियूं (सिद्धियाँ, अलौकिक शक्तियाँ) बांहियूं (दासियाँ, सेविकाएँ), सभ (सब, समस्त) करिनि (करते हैं (सिंधी बहुवचन)) कमाई (साधना-अर्जन, सच्ची सेवा),
 **English Gloss:** ridhiyūṁ (prosperities, blessings) sidhiyūṁ (spiritual powers) bāṁhiyūṁ (handmaidens, servants), sabha (all, every) karini (they do, perform) kamāī (spiritual earning, practice),
+**हिन्दी पंक्ति-अर्थ:** समस्त ऋद्धियाँ और सिद्धियाँ दासियाँ बनकर उसकी सेवा करती हैं,
+**English Line Meaning:** Powers and spiritual treasures serve like handmaidens at her side,
 
 > सॼणु सदाई, निहारे निंढ भरी।
 **हिन्दी शब्दार्थ:** सॼणु (प्रियतम स्वामी (पुल्लिंग)) सदाई (सदैव, निरंतर), निहारे (निहारते हैं, कृपा से देखते हैं) निंढ (करुणा, दया-भरी निगाह (या निद्रा)) भरी (भरी हुई, पूर्ण)।
 **English Gloss:** saʄaṇu (the Beloved Lord) sadāī (forever, always), nihāre (gazes upon, beholds) niṁḍha (tender grace, gentle gaze) bharī (full, brimming).
+**हिन्दी पंक्ति-अर्थ:** और प्रियतम स्वयं सदैव करुणा-भरी दृष्टि से उसे निहारते हैं।
+**English Line Meaning:** And the Beloved gazes upon her forever with tender grace.
 
 — [श्लोक 18]
 
-### हिन्दी काव्यानुवाद (Hindi Translation)
+### छंदोबद्ध हिन्दी काव्यानुवाद (Poetic Hindi Translation)
 
-सच्ची सुहागणि वही है जिसके हृदय-आँगन में प्रियतम पति वास करते हैं,
-जिसने अपने भीतर ममता और अहंकार की राई-भर भी मैल नहीं रखी,
-सामी कहते हैं—वह सदैव प्रेम-रस में भीगी और लीन रहती है।
+श्लोक 10:
+सच्ची सुहागणि वही है जिसके उर में कांधु बसा रहे,
+जिसने ममता की राई-भर भी मैल न भीतर धरी रहे;
+सामी कहते हैं—वह आठों पहर प्रेम-रस के जल में,
+निर्मल, शांत, प्रफुल्लित और संपूर्ण भीगी रहे।
 
-सच्ची सुहागणि वही है जिसके साथ प्रियतम सर्वदा बसते हैं,
-वह प्रेमपूर्वक अपने हर श्वास को संभाल कर (स्मरण में) रखती है,
-उसकी अंतरंग लगन का वेग सदा एक-सा उमड़ता रहता है,
-जैसा सावन के उफान में, वैसा ही माघ और अगहन के शांत जल में।
+श्लोक 11:
+धन्य सुहागणि वही, जिसके संग प्रियतम सदा रहते,
+प्रेम से हर श्वास को संजोकर ध्यान-डोर में पिरोते;
+उठती उमंग की धार उसके मन से कभी न थमती—
+जैसे सावन के उफ़ान में, वैसे ही माघ-अगहन शांत बहते।
 
-वही सुहागणि धन्य है जो अपने घर (अंतर्मन) में ही प्रियतम को पा लेती है,
-बिना किसी बाह्य हार और शृंगार के ही वह अपने स्वामी को प्राप्त करती है,
-उसकी महिमा मैं मुख से भला क्या बखान करूँ?
-सामी कहते हैं—वह सदैव प्रियतम से मिली रहती है।
+श्लोक 12:
+वही सुहागणि धन्य है जो अपने घर-मन में पहुँच गई,
+बिना हार-शृंगार के ही जिसने स्वामी की कृपा लई;
+भला मुख से उसकी महिमा मैं कैसे बखान करूँ, सामी—
+वह सदा महबूब से मिली अखंड एकरूप हो गई।
 
-जो सखी अपने भीतर ही प्रियतम का ध्यान कर उनसे जुड़ जाती है,
-वह सदा स्थिर मन से सुहाग का परम सुख भोगती है,
-वह अपने मुख से किसी के आगे उस रहस्य का दिखावा नहीं करती,
-और सब सखियों के बीच सुशोभित होकर अपने कुल को तार देती है।
+श्लोक 13:
+जो सखी अपने अंतःकरण में प्रियतम को मना लेती है,
+अचल चित्त से सुहाग का अनुपम सुख पा लेती है;
+मुँह से किसी के आगे वह गूढ़ रहस्य न कहती—
+सखियों में शोभा पाकर अपना समग्र कुल तरा देती है।
 
-वही सुहागणि धन्य है जिसे प्रियतम ने स्वयं अपना बना लिया,
-वह संशय और भ्रम त्यागकर सच्चे आदर (अदब) में स्थित हो गई,
-सब बाह्य चतुराई छोड़कर उसने केवल प्रेम को स्वीकार किया,
-सामी कहते हैं—वह सदैव प्रियतम को अपने सम्मुख देखती है।
+श्लोक 14:
+धन्य सुहागणि वही जिसे प्रियतम ने स्वयं चुन लिया,
+संशय-भ्रम सब छोड़कर विनय और अदब में मन बुन लिया;
+सारी चतुराई त्याग उसने केवल प्रेम को ही स्वीकारा—
+सामी! सदा सन्मुख प्रियतम का पावन दर्शन सुन लिया।
 
-वही सुहागणि धन्य है जिसके भीतर सच्ची तड़प और लगन है,
-वह जीते-जी ही जागकर सांसारिक मोह से अलग हो गई,
-उसने मन से द्वैत और पर-भाव की सारी भावना निकाल फेंकी,
-सामी कहते हैं—वह सदैव प्रियतम से मिलकर एक रहती है।
+श्लोक 15:
+वही सुहागणि धन्य है जिसके भीतर सच्ची तड़प रहे,
+जीते-जी जागकर जो संसार-मोह से अलग रहे;
+मन से द्वैत और पराएपन की सारी जड़ काटकर—
+सामी! वह सदा महबूब से मिलकर अद्वैत में रहे।
 
-हजारों सखियाँ बाहरी शृंगार करती हैं, पर सच्ची सुहागणि कोई एक ही होती है,
-ओ सामी! जिसके हृदय में प्रियतम के प्रति सच्ची लगन है,
-उसी ने भीतर पूछ-खोजकर असीम आत्मसुख पाया,
-शेष सब तो केवल दिखावा करती हुई भ्रम में ही मुँह मोड़े रह गईं।
+श्लोक 16:
+हजारों सखियाँ बाहरी शृंगार करतीं, सुहागणि विरली एक,
+सामी! जिसके हृदय में प्रियतम की सच्ची लगन अनेक;
+भीतर खोजकर उसी ने असीम आत्मसुख को पाया—
+बाक़ी सब दिखावे के बोलों में भ्रमित रहीं बेसुध देख।
 
-हजारों सखियाँ साज-शृंगार करती हैं, पर सच्ची सुहागणि विरली एक है,
-जिसने विश्वास के साथ विनम्रता (हलीमी) का हार पहन लिया,
-सुख-शय्या पर चढ़कर वह नित्य अपने स्वामी से प्रेम-मिलन करती है,
-बाक़ी सखियाँ सच्ची लगन गँवाकर व्यर्थ व्याकुल भटकती हैं।
+श्लोक 17:
+हजारों साज-सज्जा करें, पर सच्ची सुहागणि एक अकेली,
+जिसने विश्वास संग विनम्रता की पावन माला पहन ले ली;
+सुख-शय्या पर नित्य स्वामी संग प्रेम-मिलन करती वह—
+अन्य सखियाँ लगन गँवाकर व्यर्थ ही भटक रहीं अकेली।
 
-स्वामी को पाकर वह रानियों की भी महारानी बन गई,
-ओ सामी! उसे अत्यंत महान प्रतिष्ठा और गौरव मिला,
-समस्त ऋद्धियाँ और सिद्धियाँ दासियाँ बनकर उसकी सेवा करती हैं,
-और प्रियतम स्वयं सदैव करुणा-भरी दृष्टि से उसे निहारते हैं।
+श्लोक 18:
+अपने स्वामी को पाकर वह रानियों की भी महारानी बनी,
+सामी! उसके सिर पर अपार महिमा की छत्र-छानी तनी;
+समस्त ऋद्धियाँ और सिद्धियाँ दासी बनकर सेवा करतीं—
+प्रियतम स्वयं करुणा-भरी दृष्टि से निहारते प्रेम-धनी।
 
+### Poetic English Verse Translation
 
-### English Translation
+Sloka 10:
+She alone is the blessed bride whose Lord rests in her heart,
+Keeping no mustard-seed of self or selfish stain apart.
+Forever steeped in waters pure of union calm and deep,
+She rests, says Saami, safely held where quiet blessings keep.
 
-She alone is the blessed bride whose Lord dwells in her embrace,
-Who kept not even a mustard-seed's stain of possessiveness within,
-Forever, says Saami, remaining steeped in the waters of union.
+Sloka 11:
+Blessed is the bride who guards each breath in love's soft care,
+Holding the Beloved close within her inner prayer.
+The tide of longing swells unchanged through every shifting sky—
+Full as the monsoon Sawan floods, calm as the winter's sigh.
 
-Truly blessed is the bride whose Beloved stays inside her arms,
-Guarding every breath with tender devotion, says Saami,
-The tide of her longing rises constantly from within,
-Unchanging through flood-time Sawan and the calm of winter months.
+Sloka 12:
+Fortunate she who finds the way back to her inner home,
+Winning her Lord without a gem or gilded golden comb.
+How could these lips recount her praise or measure out her grace?
+Forever bound to the Beloved in quiet, close embrace.
 
-Blessed is the bride who reaches her own inner sanctuary,
-Winning her Lord without necklace or outward ornament,
-How could my lips ever tell the measure of her greatness?
-Forever, says Saami, she abides united with the Beloved.
+Sloka 13:
+She who invites her Lord inside and finds her peace within,
+Rejoices in true wedded bliss, untroubled by the din.
+Never she boasts the hidden truth to ears along the street,
+Yet shines among her friends and lifts her lineage complete.
 
-The bride who welcomes her Lord and finds peace in His embrace,
-Enjoys the bliss of true union with a steadfast mind,
-She tells that secret to no one with bragging lips,
-And shines among her companions, redeeming her entire lineage.
+Sloka 14:
+Blessed is the bride the Lord Himself has softly claimed as own;
+Doubt and illusion slip away where quiet trust has grown.
+Letting all clever wiles fall off, she honors Love alone,
+And looks forever face to face upon the Beloved's throne.
 
-Blessed is the bride whom the Beloved has claimed as His own,
-Casting aside doubt and illusion, she stands in quiet reverence,
-Letting go of all cleverness, she honors only Love,
-And forever, says Saami, gazes straight upon the Beloved.
+Sloka 15:
+Fortunate the heart that holds a deep, unquenched desire,
+Awakening in this very life above the worldly mire.
+Casting out every root of two from thought and memory,
+Forever joined with the Beloved, she lives in unity.
 
-Blessed is the bride who bears deep longing within her heart,
-Awakening in this very life to stand free from the world,
-Slaying and casting out every trace of duality from the mind,
-Forever, says Saami, she stays united with the Beloved.
+Sloka 16:
+A thousand deck themselves in silk; the true bride is but one—
+She whose deep yearning seeks the Lord until the goal is won.
+Asking within, she tastes the bliss of the unbounded Self,
+While vain companions chatter on, bound back on maya's shelf.
 
-Thousands deck themselves out, yet true brides are rare as one,
-O Saami, the one who holds sincere yearning for the Beloved,
-Discovered within herself the highest bliss of the Self,
-While the rest merely talk in vanity, lost back in illusion.
+Sloka 17:
+Though thousands dress in outward pride, one rare bride wears the sign—
+A garland of humility strung strong on faith divine.
+Upon the couch of quiet peace she greets her Lord each day,
+While others drift distressed and lost, having turned their love away.
 
-Thousands dress in finery, yet the true bride is a rare one,
-Who put on the necklace of humility in trusting faith,
-Ascending the couch of peace, she rejoices daily with her Lord,
-While the others wander distressed, having turned back from longing.
-
-Attaining her Lord, she became the queen of all queens,
-Great honor and splendor, says Saami, were bestowed upon her,
-Powers and spiritual treasures serve like handmaidens at her side,
-And the Beloved gazes upon her forever with tender grace.
-
+Sloka 18:
+Winning her Lord, she stands supreme—the queen above all queens;
+Splendor and honor crown her path in quiet, boundless scenes.
+Powers and treasures attend her steps like handmaids in her hall,
+And the Beloved's tender gaze rests on her over all.
 
 ### दार्शनिक एवं आध्यात्मिक विश्लेषण (सुहागणि प्रकरण, श्लोक 10–18)
 1. **अंतःकरण का सुहाग**: सामी जीवात्मा को 'सुहागणि' (सौभाग्यवती वधू) और परमात्मा को 'कांधु / कंतु / भरतार' (पति) के मधुर रूपक में चित्रित करते हैं। बाह्य शृंगार नहीं, बल्कि 'ममता की मैल' धोकर अंतर्मुखी नम्रता ही सच्चा शृंगार है।
