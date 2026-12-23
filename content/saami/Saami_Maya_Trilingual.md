@@ -2,9 +2,9 @@
 
 ## माया प्रकरण 1: अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी
 
-- **Theme:** माया, भ्रम और अद्वैत बोध (भाग 1, अलिफ़ श्लोक 1–36) / Maya, Illusion and Non-Dual Awakening (Part 1, Alif Slokas 1–36)
-- **Source:** san_0570 Part 1, book pp. 1–12 (PDF pp. 16–27), Maya (Alif) #1–36
-- **Slokas:** 36
+- **Theme:** माया, भ्रम और अद्वैत बोध (भाग 1, अलिफ़ 1–36 व बे 1–24) / Maya, Illusion and Non-Dual Awakening (Part 1, Alif 1–36 & Be 1–24)
+- **Source:** san_0570 Part 1, book pp. 1–20 (PDF pp. 16–35), Maya (Alif #1–36, Be #1–24)
+- **Slokas:** 60
 
 ### मूल रचना एवं त्रिभाषी शब्दार्थ (Original Text & Word-by-Word Gloss)
 
@@ -1837,6 +1837,1254 @@ Where the Self's undying ocean-flame burns brightly evermore.
 
 — [श्लोक 36]
 
+#### श्लोक 37 (san_0570 book p.13 (PDF p.28), Maya (Be) #1)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> परे कों परे, माया महबूबनि जी,
+> कंहिं पातो कीनकी, अंतु उतानु करे,
+> कइसु गुमु गियान सां, कंहिं गियानवान गहिरे,
+> सामी ॾिसी तरे, पांहिंजी अखियन पाण खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+परे से भी परे फैली यह माया महबूब की है,
+खूब कोशिश करके भी किसी ने न इसका पार पाया;
+किसी गहरे ज्ञानी ने ज्ञान से इसको लीन कर दिया—
+सामी! निज आँखों से अपना आपा देख पार उतर गया।
+
+**Full English Meaning:**
+Beyond the farthest reach extends the Beloved's Maya vast;
+No striving ever found her edge from first horizon to last.
+One fathom-deep knower dissolved her spell through wisdom clear and true,
+Saw his own Self with open eyes, and safely crossed right through.
+
+**व्याख्या (Hindi Explanation):** केवल बौद्धिक प्रयत्न से माया की थाह नहीं मिलती। वह प्रियतम की अनंत शक्ति है, जो गंभीर आत्म-ज्ञान से ही विलीन होती है और साधक को भवसागर पार कराती है।
+
+**Explanation (English):** Effort alone cannot chart the borders of Maya, the Beloved's unfathomable power. Only deep self-knowledge dissolves her spell and reveals the Self directly.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> परे कों परे, माया महबूबनि जी,
+**हिन्दी शब्दार्थ:** परे (दूर, अगम, परे) कों (से, के प्रति, को (परसर्ग)) परे (दूर, अगम, परे), माया (भ्रम-शक्ति, सांसारिक प्रपंच) महबूबनि (प्रियतम प्रभु, प्रेमी जनों) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** pare (far, beyond) koṁ (from, toward, to) pare (far, beyond), māyā (cosmic illusion, worldly snare) mahabūbani (the Beloved Divine) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** प्रियतम प्रभु की माया दूर से भी कहीं अधिक दूर (अगम) है,
+**English Line Meaning:** Far beyond the farthest reaches lies the Maya of the Beloved,
+
+> कंहिं पातो कीनकी, अंतु उतानु करे,
+**हिन्दी शब्दार्थ:** कंहिं (किसी ने (तिर्यक)) पातो (पाया, प्राप्त किया) कीनकी (कुछ भी नहीं, बिल्कुल नहीं), अंतु (अंत, सीमा, पार) उतानु (प्रयत्न, कोशिश, उद्यम) करे (करके / करता है),
+**English Gloss:** kaṁhiṁ (anyone, by any) pāto (obtained, reached) kīnakī (nothing at all), aṁtu (end, limit, farthest bound) utānu (effort, striving) kare (having done / makes),
+**हिन्दी पंक्ति-अर्थ:** अनेक प्रयास करके भी कोई उसका अंत नहीं पा सका,
+**English Line Meaning:** No one has ever found her end, strive however hard they may,
+
+> कइसु गुमु गियान सां, कंहिं गियानवान गहिरे,
+**हिन्दी शब्दार्थ:** कइसु (किया उसे (सिंधी: कयसु)) गुमु (लुप्त, समाप्त, विलीन) गियान (आत्मज्ञान, बोध) सां (साथ, द्वारा (करण परसर्ग)), कंहिं (किसी ने (तिर्यक)) गियानवान (ज्ञानवान, प्रबुद्ध साधक) गहिरे (गंभीर, गहरे ज्ञानी),
+**English Gloss:** kaisu (rendered her/it) gumu (dissolved, erased, vanished) giyāna (self-knowledge, wisdom) sāṁ (with, by means of), kaṁhiṁ (anyone, by any) giyānavāna (wise knower, sage) gahire (profound, fathom-deep),
+**हिन्दी पंक्ति-अर्थ:** किसी गंभीर ज्ञानवान ने ज्ञान से उसे मिटा दिया,
+**English Line Meaning:** Only some deep sage dissolved her through direct wisdom,
+
+> सामी ॾिसी तरे, पांहिंजी अखियन पाण खे।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिसी (देखता है, देखकर) तरे (तर जाता है, पार उतरता है), पांहिंजी (अपनी (स्त्रीलिंग)) अखियन (आँखों से) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** sāmī (poet-signature honoring his guru) ɗisī (sees, perceives) tare (crosses over, is saved), pāṁhiṁjī (one's own (fem.)) akhiyana (with the eyes) pāṇa (self, the true Self) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, अपनी ही आँखों से स्वयं को देखकर वह तर गया।
+**English Line Meaning:** Beholding the Self with his own eyes, says Saami, he crossed over.
+
+— [श्लोक 37]
+
+#### श्लोक 38 (san_0570 book p.13 (PDF p.28), Maya (Be) #2)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> छलु परबलु आहे, माया महबूबनि जी,
+> सामी छॾियो जंहिं सभ खे, फाहीअ मंझि फाही,
+> को आशिक़ु चढ़ियो अच ते, दुइआ गंवाई,
+> नकी की नाही, नकी बचे भेद भरम सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रबल बड़ा छल है इसका—माया उस प्रियतम की,
+जिसने सबको फंदे के भीतर फंदे में बांध दिया;
+कोई आशिक़ द्वैत गंवाकर अखंड पद पर जा चढ़ा—
+जहाँ न कुछ सूना बचा, न कोई भेद-भ्रम रह गया।
+
+**Full English Meaning:**
+Formidable is Maya's craft, veiled power of the Dear,
+Leaving all souls inside a snare within a snare right here.
+One lover shed duality and climbed the spotless height,
+Where neither emptiness nor doubt survives before the light.
+
+**व्याख्या (Hindi Explanation):** सच्ची अद्वैत स्थिति कोरा शून्य ('नाही') नहीं है, बल्कि ऐसी पूर्णता है जहाँ द्वैत और भेद-भ्रम दोनों मिट जाते हैं।
+
+**Explanation (English):** Real non-duality is neither sheer nothingness nor divided existence; when duality falls away, neither emptiness nor error remains.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> छलु परबलु आहे, माया महबूबनि जी,
+**हिन्दी शब्दार्थ:** छलु (छल, धोखा, माया-कपट) परबलु (प्रबल, अत्यंत बलवती) आहे (है (होना क्रिया)), माया (भ्रम-शक्ति, सांसारिक प्रपंच) महबूबनि (प्रियतम प्रभु, प्रेमी जनों) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** chalu (craft, guile, deception) parabalu (mighty, overpowering) āhe (is, exists), māyā (cosmic illusion, worldly snare) mahabūbani (the Beloved Divine) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** प्रियतम की माया का छल अत्यंत प्रबल है,
+**English Line Meaning:** Mighty is the craft of Maya, the Beloved's wondrous veil,
+
+> सामी छॾियो जंहिं सभ खे, फाहीअ मंझि फाही,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) छॾियो (छोड़ दिया, डाल रखा) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) सभ (सब, समस्त) खे (को (कर्म/संप्रदान परसर्ग)), फाहीअ (फंदे में, पाश में) मंझि (भीतर, के बीच में) फाही (फंदा, जाल),
+**English Gloss:** sāmī (poet-signature honoring his guru) chaɗiyo (left, abandoned) jaṁhiṁ (who, which (oblique)) sabha (all, every) khe (to, toward), phāhīa (in the noose, snare) maṁjhi (within, inside) phāhī (noose, trap),
+**हिन्दी पंक्ति-अर्थ:** ओ सामी! जिसने सबको एक के बाद एक फंदे में डाल छोड़ा है,
+**English Line Meaning:** O Saami, she has left every soul snared inside snare on snare,
+
+> को आशिक़ु चढ़ियो अच ते, दुइआ गंवाई,
+**हिन्दी शब्दार्थ:** को (कोई (पुल्लिंग)) आशिक़ु (सच्चा प्रेमी, ईश्वर-अनुरागी) चढ़ियो (सवार हुआ, हावी हुआ) अच (उच्च, परम स्थान (या अचल पद)) ते (पर, के ऊपर (परसर्ग)), दुइआ (द्वैत, दूसरापन) गंवाई (खोकर, मिटाकर),
+**English Gloss:** ko (someone, any) āśiqu (true lover, ardent devotee) caṛhiyo (mounted, overcame, seized) aca (exalted height, lofty state) te (upon, on), duiā (duality, otherness) gaṁvāī (casting off, losing),
+**हिन्दी पंक्ति-अर्थ:** कोई प्रेमी द्वैत को मिटाकर उस अचल एकता पर चढ़ गया,
+**English Line Meaning:** Some rare lover shed duality and climbed to pure Oneness,
+
+> नकी की नाही, नकी बचे भेद भरम सां।
+**हिन्दी शब्दार्थ:** नकी (न तो ... न ही) की (की / कुछ (संबंध या सर्वनाम)) नाही (नहीं है), नकी (न तो ... न ही) बचे (बचता है, शेष रहता है) भेद (अंतर, भेद, द्वैत-भाव) भरम (भ्रांति, संदेह, अज्ञान-भ्रम) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** nakī (neither ... nor) kī (some / of (fem.)) nāhī (does not exist, is not), nakī (neither ... nor) bace (remains, lingers, stays) bheda (difference, division) bharama (delusion, false belief) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** फिर न वहाँ कुछ 'नहीं' रहता है और न कोई भेद-भ्रम शेष बचता है।
+**English Line Meaning:** Where neither void remains, nor any trace of division or doubt.
+
+— [श्लोक 38]
+
+#### श्लोक 39 (san_0570 book p.13 (PDF p.28), Maya (Be) #3)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> यारी भव सागरु, लहरूं मारे लोभ जूं,
+> लोड़े ॿोड़े लोकनि खे, विझी कुन कपड़ु,
+> को परेमी लंघी पारि पियो, छॾी मोह मकरु,
+> पूरनु परमेसरु, सामी ॾिसी सीतलु थियो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+ओ मित्र! इस भवसागर में लोभ की लहरें उठती हैं,
+गहरे भँवर-कगारों में जगत के जीव डूबते हैं;
+कोई प्रेमी मोह-कपट छोड़ पार किनारे जा उतरा—
+पूर्ण परमेश्वर देख सामी भीतर तक शीतल हो गया।
+
+**Full English Meaning:**
+O friend, this ocean of the world throws towering waves of greed,
+Dragging the crowd through whirlpools deep where steep cliffs bend and bleed.
+One lover shed attachment's fraud and reached the farther shore—
+And seeing God complete, grew cool and quiet evermore.
+
+**व्याख्या (Hindi Explanation):** लोभ की लहरें और मोह का भँवर अंतःकरण को संतप्त रखते हैं। पूर्ण परमेश्वर का दर्शन मिलते ही वह सारा ताप शीतल शांति में बदल जाता है।
+
+**Explanation (English):** Greed and infatuation keep the heart fevered inside whirlpools. One glimpse of the complete Supreme cools every storm into lasting calm.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> यारी भव सागरु, लहरूं मारे लोभ जूं,
+**हिन्दी शब्दार्थ:** यारी (हे मित्र! अरे यार!) भव (भव, संसार-चक्र) सागरु (सागर, महासमुद्र), लहरूं (लहरें, तरंगें) मारे (मारती है, उछालती है) लोभ (लोभ, लालच) जूं (की (स्त्रीलिंग बहुवचन संबंध)),
+**English Gloss:** yārī (O friend!) bhava (worldly becoming) sāgaru (ocean (nom.)), laharūṁ (waves, billows) māre (strikes, kills, lashes) lobha (greed, avarice) jūṁ (of (fem. pl.)),
+**हिन्दी पंक्ति-अर्थ:** हे मित्र! यह भवसागर लोभ की प्रचंड लहरें मारता है,
+**English Line Meaning:** O friend, this ocean of becoming lashes with waves of greed,
+
+> लोड़े ॿोड़े लोकनि खे, विझी कुन कपड़ु,
+**हिन्दी शब्दार्थ:** लोड़े (उछालकर बहाता है, गिराता है) ॿोड़े (डुबोता है) लोकनि (लोगों को) खे (को (कर्म/संप्रदान परसर्ग)), विझी (डालकर, फेंककर) कुन (भँवर, जलावर्त) कपड़ु (ऊँचा कगार, भँवर-तट),
+**English Gloss:** loṛe (drags, tumbles, sweeps) ɓoṛe (drowns, drags under) lokani (people, folk) khe (to, toward), vijhī (casting, throwing) kuna (whirlpool, eddy) kapaṛu (steep bank, jagged cliff),
+**हिन्दी पंक्ति-अर्थ:** भँवर और ऊँचे कगारों में डालकर यह लोगों को डुबोता रहता है,
+**English Line Meaning:** Hurling people into whirlpools and steep banks, it drags them under,
+
+> को परेमी लंघी पारि पियो, छॾी मोह मकरु,
+**हिन्दी शब्दार्थ:** को (कोई (पुल्लिंग)) परेमी (प्रेमी, अनुरागी भक्त) लंघी (लाँघकर, पार करके) पारि (पार, उस किनारे) पियो (हो गया, पड़ा, लगा), छॾी (छोड़ गई, हट गई) मोह (आसक्ति, लगाव, अज्ञान-बंधन) मकरु (कपट, छल, मकर),
+**English Gloss:** ko (someone, any) paremī (devoted lover) laṁghī (crossing over, passing beyond) pāri (across, farther shore) piyo (became, fell into), chaɗī (dropped away, ceased) moha (attachment, infatuation) makaru (guile, deceit, fraud),
+**हिन्दी पंक्ति-अर्थ:** कोई प्रेमी मोह और कपट को त्यागकर इसके पार उतर गया,
+**English Line Meaning:** Some rare lover abandoned infatuation and guile and crossed over,
+
+> पूरनु परमेसरु, सामी ॾिसी सीतलु थियो।
+**हिन्दी शब्दार्थ:** पूरनु (पूर्ण, परिपूर्ण) परमेसरु (परमेश्वर, पूर्ण प्रभु), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिसी (देखता है, देखकर) सीतलु (शीतल, परम शांत) थियो (हुआ (होना का भूतकाल))।
+**English Gloss:** pūranu (complete, whole, perfect) paramesaru (Supreme Lord, God), sāmī (poet-signature honoring his guru) ɗisī (sees, perceives) sītalu (cool, deeply serene) thiyo (became, came to be).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, पूर्ण परमेश्वर को देखकर वह परम शीतल (शांत) हो गया।
+**English Line Meaning:** Beholding the complete Lord, says Saami, he grew deeply cool and serene.
+
+— [श्लोक 39]
+
+#### श्लोक 40 (san_0570 book p.14 (PDF p.29), Maya (Be) #4)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> कई अण हूंदी हरकत, माया ख़ुआब ख़ियाल जी,
+> जंहिं में मुआ कीतरा, मूरख करे ममत,
+> जनमनि मरनि मति रे, पवनि इती कोन अत,
+> सामी सहनि दिक़त, जाॻी ॾिसनि न जोति खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+ख़्वाब-ख़याल की माया ने झूठी हलचल खूब मचाई,
+मेरा-मेरा करते मूर्खों की पीढ़ी की पीढ़ी मर आई;
+बिन मति जनम-मरण में यूँ ही इधर-उधर गिरते रहते—
+कष्ट सहे सामी पर जागकर न वह अखंड ज्योति पाई।
+
+**Full English Meaning:**
+A Maya spun of dream and thought whips up a phantom stir,
+Where countless fools die clinging tight to things that never were.
+Witless, they tumble back and forth through birth and dying's pain,
+Refusing still to wake and see the steady Light remain.
+
+**व्याख्या (Hindi Explanation):** जो हलचल वास्तव में है ही नहीं, उसमें 'मेरापन' जोड़कर ही जीव जन्म-मरण की पीड़ा भोगता है। जागकर आत्म-ज्योति को देख लेना ही इस व्यर्थ कष्ट का अंत है।
+
+**Explanation (English):** Misplaced possessiveness gives unreal motion the power to wound us across countless cycles. Awakening to the inner Light ends the needless hardship.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> कई अण हूंदी हरकत, माया ख़ुआब ख़ियाल जी,
+**हिन्दी शब्दार्थ:** कई (की, साध ली (स्त्रीलिंग)) अण (न होने वाला, अविद्यमान (निषेध उपसर्ग)) हूंदी (होने वाली, विद्यमान) हरकत (हलचल, उपद्रव, हरकत), माया (भ्रम-शक्ति, सांसारिक प्रपंच) ख़ुआब (स्वप्न, ख़्वाब) ख़ियाल (विचार, कल्पना, ख़याल) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** kaī (performed, realized) aṇa (non-existent, un- (negating prefix)) hūṁdī (existent, real) harakata (commotion, stir, fuss), māyā (cosmic illusion, worldly snare) khuāba (dream) khiyāla (thought, fancy, notion) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** स्वप्न और कल्पना की इस माया ने एक अस्तित्वहीन हलचल मचा रखी है,
+**English Line Meaning:** This Maya of dream and fancy stirs up an un-existent commotion,
+
+> जंहिं में मुआ कीतरा, मूरख करे ममत,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) में (भीतर, स्थान-वाचक परसर्ग) मुआ (मर गए, नष्ट हो गए) कीतरा (कितने ही, असंख्य), मूरख (मूर्ख, अज्ञानी (बहुवचन)) करे (करके / करता है) ममत (ममता, 'मेरापन', आसक्ति),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) meṁ (in, within) muā (died, perished) kītarā (how many, countless), mūrakha (fools, ignorant ones) kare (having done / makes) mamata (mineness, clinging attachment),
+**हिन्दी पंक्ति-अर्थ:** जिसमें ममता करते हुए न जाने कितने मूर्ख मर-खप गए,
+**English Line Meaning:** In which countless fools perish clinging to 'my own',
+
+> जनमनि मरनि मति रे, पवनि इती कोन अत,
+**हिन्दी शब्दार्थ:** जनमनि (जन्मों में) मरनि (मरते हैं) मति (बुद्धि, समझ) रे (बिना, रहित (सिंधी)), पवनि (पड़ते हैं, गिरते हैं) इती (यहाँ, इस ओर) कोन (नहीं (निषेध)) अत (वहाँ, उस ओर ('इत-अत' = इधर-उधर)),
+**English Gloss:** janamani (in births) marani (die) mati (mind, intellect) re (without), pavani (fall, tumble) itī (here, hither) kona (not, no) ata (there (hither and thither)),
+**हिन्दी पंक्ति-अर्थ:** मतिहीन होकर वे जन्म-मरण में यहाँ से वहाँ गिरते रहते हैं,
+**English Line Meaning:** Bereft of wisdom, they tumble hither and thither through birth and death,
+
+> सामी सहनि दिक़त, जाॻी ॾिसनि न जोति खे।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सहनि (सहते हैं, झेलते हैं) दिक़त (कष्ट, तकलीफ़, कठिनाई), जाॻी (जागकर, चेत कर) ॾिसनि (देखते हैं (बहुवचन)) न (नहीं, मत) जोति (दिव्य प्रकाश, ज्योति) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** sāmī (poet-signature honoring his guru) sahani (endure, suffer) diqata (hardship, distress, trouble), jāɠī (having awakened) ɗisani (they behold, see) na (not, do not) joti (divine Light) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वे कष्ट सहते हैं क्योंकि जागकर परम ज्योति को नहीं देखते।
+**English Line Meaning:** Enduring anguish, says Saami, because they do not wake and see the Light.
+
+— [श्लोक 40]
+
+#### श्लोक 41 (san_0570 book p.14 (PDF p.29), Maya (Be) #5)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> रोलो विधो रन, जुदाईअ जो जॻ में,
+> मारे मुंझाइ सभु खे, धारी नाना वन,
+> सोतो हणीसु सम जो, कंहिं जाॻी साधू जन,
+> समुझी वेद वचन, सामी चढ़ियो चत ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+इस माया ने जगत भर में जुदाई का झगड़ा छेड़ दिया,
+तरह-तरह के वेश धरकर सबको उलझा मार दिया;
+किसी जागे साधु ने समता का सोटा कसकर जमाया—
+वेद-वचन समझ सामी शुद्ध चेतन पद पर जा चढ़ा।
+
+**Full English Meaning:**
+This sorceress threw the clamor of division round the earth,
+Shifting through myriad shapes to strike and tangle every birth.
+One waking saint swung down the staff of equipoise and might—
+And reading Vedant's word aright, soared to pure awareness bright.
+
+**व्याख्या (Hindi Explanation):** 'जुदाई का रोलो' अर्थात् परमात्मा से अलगाव का भ्रम ही सबसे बड़ा उपद्रव है। समता का डंडा ('सोतो सम जो') और वेद-विवेक उस द्वैत को तुरंत शांत कर देता है।
+
+**Explanation (English):** Maya's loudest riot is the illusion of separation from the Divine. One stroke of equanimity guided by Vedantic insight restores pure awareness.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> रोलो विधो रन, जुदाईअ जो जॻ में,
+**हिन्दी शब्दार्थ:** रोलो (उपद्रव, हलचल, झगड़ा) विधो (डाल दिया (सिंधी: विझणु)) रन (छद्म स्त्री (यहाँ माया)), जुदाईअ (वियोग, अलगाव, द्वैत) जो (का (पुल्लिंग संबंध) / वह जो) जॻ (जगत, संसार) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** rolo (uproar, commotion, riot) vidho (cast, thrust) rana (woman, temptress), judāīa (separation, estrangement) jo (of (masc.) / who) jaɠa (the world) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** इस छद्म स्त्री (माया) ने जगत में वियोग (द्वैत) का भारी उपद्रव मचा दिया,
+**English Line Meaning:** This temptress stirred a vast uproar of separation in the world,
+
+> मारे मुंझाइ सभु खे, धारी नाना वन,
+**हिन्दी शब्दार्थ:** मारे (मारती है, उछालती है) मुंझाइ (उलझाती, भ्रमित करती है) सभु (सब कुछ, संपूर्ण) खे (को (कर्म/संप्रदान परसर्ग)), धारी (धारण करके) नाना (अनेक, विविध प्रकार के) वन (वेश, रूप, नमूने),
+**English Gloss:** māre (strikes, kills, lashes) muṁjhāi (bewilders, confounds) sabhu (everything, wholly) khe (to, toward), dhārī (assuming, putting on) nānā (manifold, varied) vana (guises, hues, forms),
+**हिन्दी पंक्ति-अर्थ:** नाना रूप धरकर वह सबको भटकाती और मारती रहती है,
+**English Line Meaning:** Wearing countless guises, she strikes and bewilders every soul,
+
+> सोतो हणीसु सम जो, कंहिं जाॻी साधू जन,
+**हिन्दी शब्दार्थ:** सोतो (सोटा, डंडे का प्रहार) हणीसु (मारा उसे (सिंधी)) सम (समभाव, समान) जो (का (पुल्लिंग संबंध) / वह जो), कंहिं (किसी ने (तिर्यक)) जाॻी (जागकर, चेत कर) साधू (साधु, आत्मज्ञानी संत) जन (लोग, भक्त जन),
+**English Gloss:** soto (blow of the staff, rod) haṇīsu (struck her) sama (equanimity, equal) jo (of (masc.) / who), kaṁhiṁ (anyone, by any) jāɠī (having awakened) sādhū (saint, realized soul) jana (people, devotees),
+**हिन्दी पंक्ति-अर्थ:** किसी जाग्रत साधु-जन ने समता का सोटा मारकर उसे पछाड़ दिया,
+**English Line Meaning:** Some awakened saint dealt her a blow with the staff of equanimity,
+
+> समुझी वेद वचन, सामी चढ़ियो चत ते।
+**हिन्दी शब्दार्थ:** समुझी (समझकर, मर्म जानकर) वेद (चार वेद ग्रंथ) वचन (वचन, उपदेश, वाक्य), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चढ़ियो (सवार हुआ, हावी हुआ) चत (शुद्ध चित्त, चेतना) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** samujhī (understanding, grasping) veda (the Vedas) vacana (words, utterances), sāmī (poet-signature honoring his guru) caṛhiyo (mounted, overcame, seized) cata (pure consciousness, awareness) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** वेद-वचनों का मर्म समझकर, सामी कहते हैं, वह शुद्ध चित्त पर जा चढ़ा।
+**English Line Meaning:** And grasping the Vedic truth, says Saami, ascended into pure consciousness.
+
+— [श्लोक 41]
+
+#### श्लोक 42 (san_0570 book p.14 (PDF p.29), Maya (Be) #6)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मिड़ियई रचिया, नाट ठॻीअ जा,
+> मारे मूरखनि खे, ॾाइणि ॾुख ॾई,
+> विरले कंहिं गुरमुख खे, सामी सुधि पई,
+> लोक परलोक ॿिई, लंघी चढ़ियो लख ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+ठगी के सारे नाटक माया ने ही तो रचाए हैं,
+दुख दे-देकर यह डाइन मूर्खों को खूब नचाए है;
+कोई विरला गुरमुख ही इस चाल की सुध पा गया—
+दोनों लोक लाँघ सामी परम ज्ञान-शिखर पर जा गया।
+
+**Full English Meaning:**
+Maya staged this whole parade of cunning masquerade;
+A witch who feeds the fool on grief beneath the shows she made.
+Some rare Gurmukh alone caught on and saw the hidden art,
+Stepped past both worlds, and climbed to know the Lord within the heart.
+
+**व्याख्या (Hindi Explanation):** माया का पूरा संसार-प्रपंच एक नाटक ('नाट') मात्र है। जिस क्षण गुरमुख इसे पहचान लेता है, वह लौकिक व पारलौकिक कामनाओं के पार परम बोध तक पहुँच जाता है।
+
+**Explanation (English):** Once a Gurmukh sees through the theater of Maya's fraud, neither earthly lures nor hopes of paradise can hold him below supreme knowing.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मिड़ियई रचिया, नाट ठॻीअ जा,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मिड़ियई (सारे के सारे, समग्र) रचिया (रचे, बनाए (बहुवचन)), नाट (नाटक, स्वाँग, प्रपंच) ठॻीअ (ठगी का, छल का) जा (के (बहुवचन संबंध)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) miṛiyaī (all of them, altogether) raciyā (staged, fashioned (pl.)), nāṭa (dramas, shows, plays) ṭhaɠīa (of deceit, of fraud) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** माया ने ठगी के ये सारे नाटक ही रचे हैं,
+**English Line Meaning:** All these dramas of deceit are staged by Maya alone,
+
+> मारे मूरखनि खे, ॾाइणि ॾुख ॾई,
+**हिन्दी शब्दार्थ:** मारे (मारती है, उछालती है) मूरखनि (मूर्खों को) खे (को (कर्म/संप्रदान परसर्ग)), ॾाइणि (डाइन, भक्षिणी माया) ॾुख (दुख, पीड़ा, क्लेश) ॾई (देकर),
+**English Gloss:** māre (strikes, kills, lashes) mūrakhani (to fools) khe (to, toward), ɗāiṇi (witch, devouring sorceress) ɗukha (suffering, anguish, sorrow) ɗaī (giving, inflicting),
+**हिन्दी पंक्ति-अर्थ:** यह डाइन दुख दे-देकर मूर्खों को मार डालती है,
+**English Line Meaning:** Like a witch she inflicts sorrow and destroys the foolish,
+
+> विरले कंहिं गुरमुख खे, सामी सुधि पई,
+**हिन्दी शब्दार्थ:** विरले (विरले ही, कोई एक) कंहिं (किसी ने (तिर्यक)) गुरमुख (गुरु-वचन पर चलने वाला साधक) खे (को (कर्म/संप्रदान परसर्ग)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुधि (सुध, स्मरण, चेतना) पई (पड़ी, प्राप्त हुई (सुध)),
+**English Gloss:** virale (rare ones) kaṁhiṁ (anyone, by any) guramukha (Guru-centered disciple) khe (to, toward), sāmī (poet-signature honoring his guru) sudhi (awareness, mindfulness) paī (dawned, fell (awareness)),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, किसी विरले गुरमुख को ही इसकी सुध (पहचान) पड़ी,
+**English Line Meaning:** Only some rare Gurmukh, says Saami, caught sight of her game,
+
+> लोक परलोक ॿिई, लंघी चढ़ियो लख ते।
+**हिन्दी शब्दार्थ:** लोक (लोक (इहलोक-परलोक)) परलोक (परलोक, अगला लोक) ॿिई (दोनों (इहलोक-परलोक)), लंघी (लाँघकर, पार करके) चढ़ियो (सवार हुआ, हावी हुआ) लख (दृष्टि, पहचान / लाखों) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** loka (worlds, realms) paraloka (the next world, hereafter) ɓiī (both (two)), laṁghī (crossing over, passing beyond) caṛhiyo (mounted, overcame, seized) lakha (glimpse, vision / myriad) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** जो इहलोक और परलोक दोनों को लाँघकर परम ईश्वरीय ज्ञान पर जा चढ़ा।
+**English Line Meaning:** And crossing both this world and the next, rose to divine realization.
+
+— [श्लोक 42]
+
+#### श्लोक 43 (san_0570 book p.15 (PDF p.30), Maya (Be) #7)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मुंहं कारी, कंहिं सां नीभहु कीनकी,
+> सभु खे मारे मूचड़ा, ॾीई ॾीखारी,
+> सामी बचियो बला कों, को भाॻुवानु भारी,
+> जंहिंके पियारी, सतिगुरु सुरुकी सच जी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+कलंकित माया भला किसके संग सदा निभी है?
+दिखावे में रिझाकर सबको इसने मार सही है;
+सामी! इस बला से कोई बड़ा बड़भागी ही बचा—
+जिसे सतगुरु ने सत्य की एक पावन चुस्की दी है।
+
+**Full English Meaning:**
+Shamed Maya never stayed faithful to a single soul alive;
+She dazzles bright, then strikes them low wherever they arrive.
+One greatly blessed soul alone escaped that bitter scourge—
+The one the true Guru gave a sip where Truth's sweet waters surge.
+
+**व्याख्या (Hindi Explanation):** सांसारिक सुख और संबंध किसी के साथ स्थायी नहीं रहते; माया पहले लोभ दिखाती है फिर ठोकर देती है। सतगुरु से मिला सत्य-रस का एक घूँट ही अमर रक्षा देता है।
+
+**Explanation (English):** Maya's glamour always betrays those who trust it. A single sip of Truth administered by the true Guru delivers lasting freedom from her blows.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मुंहं कारी, कंहिं सां नीभहु कीनकी,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मुंहं (मुख, चेहरा) कारी (काली, कलंकित), कंहिं (किसी ने (तिर्यक)) सां (साथ, द्वारा (करण परसर्ग)) नीभहु (निभाह, स्थायित्व, वफ़ा) कीनकी (कुछ भी नहीं, बिल्कुल नहीं),
+**English Gloss:** māyā (cosmic illusion, worldly snare) muṁhaṁ (face) kārī (blackened, disgraced), kaṁhiṁ (anyone, by any) sāṁ (with, by means of) nībhahu (lasting loyalty, fidelity) kīnakī (nothing at all),
+**हिन्दी पंक्ति-अर्थ:** मुँहकाली (कलंकित) माया किसी के भी साथ अंत तक नहीं निभती,
+**English Line Meaning:** Disgraced Maya keeps lasting faith with no one at all,
+
+> सभु खे मारे मूचड़ा, ॾीई ॾीखारी,
+**हिन्दी शब्दार्थ:** सभु (सब कुछ, संपूर्ण) खे (को (कर्म/संप्रदान परसर्ग)) मारे (मारती है, उछालती है) मूचड़ा (जूते की मार, ठोकरें), ॾीई (देकर, दिखाकर) ॾीखारी (दिखावा, प्रलोभन),
+**English Gloss:** sabhu (everything, wholly) khe (to, toward) māre (strikes, kills, lashes) mūcaṛā (shoe-blows, thrashings), ɗīī (showing, giving) ɗīkhārī (show, dazzle, lure),
+**हिन्दी पंक्ति-अर्थ:** लुभावना दिखावा कर-करके यह सबको जूते मारती रहती है,
+**English Line Meaning:** Flaunting her glamour, she beats everyone down with blows,
+
+> सामी बचियो बला कों, को भाॻुवानु भारी,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) बचियो (बच गया, सुरक्षित रहा) बला (बला, संकट, विपदा) कों (से, के प्रति, को (परसर्ग)), को (कोई (पुल्लिंग)) भाॻुवानु (भाग्यशाली, सौभाग्यवान) भारी (बड़ा, महान),
+**English Gloss:** sāmī (poet-signature honoring his guru) baciyo (escaped, stayed safe) balā (plague, calamity, bane) koṁ (from, toward, to), ko (someone, any) bhāɠuvānu (fortunate, blessed) bhārī (great, mighty, blessed),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, इस बला से कोई बड़ा भाग्यशाली ही बच पाया,
+**English Line Meaning:** Only some deeply fortunate soul escaped this plague, says Saami—
+
+> जंहिंके पियारी, सतिगुरु सुरुकी सच जी।
+**हिन्दी शब्दार्थ:** जंहिंके (जिसको) पियारी (प्याला, प्रेम का पात्र), सतिगुरु (सच्चा गुरु, आत्मज्ञानी मार्गदर्शक) सुरुकी (चुस्की, घूँट) सच (सत्य, परम सत्य) जी (की (स्त्रीलिंग संबंध))।
+**English Gloss:** jaṁhiṁke (whom, to whom) piyārī (cup, loving draught), satiguru (true guru, spiritual master) surukī (sip, draught) saca (Truth, reality) jī (of (fem.)).
+**हिन्दी पंक्ति-अर्थ:** जिसे सतगुरु ने स्वयं सत्य की एक अमृत-चुस्की पिला दी।
+**English Line Meaning:** The one to whom the true Guru offered a sip of Truth.
+
+— [श्लोक 43]
+
+#### श्लोक 44 (san_0570 book p.15 (PDF p.30), Maya (Be) #8)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> आंदनि ॾी आई, माया बणी मोहणी,
+> करे कियाईं फोक सभ, ॾीई वधाई,
+> सामी सुजाॻनि कों, भॻी भउ खाई,
+> कनि शादी सदाई, मातामी गुर गियान सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+अँधेरा साथ लिए माया मोहिनी बनकर आई,
+खोखली शान बढ़ाकर उसने सबकी पूँजी लुटाई;
+पर जागे हुए संतों से डरकर वह खुद ही भाग गई—
+गुरु-ज्ञान मिलते ही शोक मिटा, सदा आनंद की शहनाई।
+
+**Full English Meaning:**
+Bringing blindness in her wake, Maya came dressed to charm,
+Inflating hollow dreams until each soul fell void of calm.
+Yet terrified before the awake, she turned her heels and ran—
+While sorrow turned to endless feast through wisdom's open plan.
+
+**व्याख्या (Hindi Explanation):** जहाँ विवेक की जागृति होती है, वहाँ माया ठहर नहीं पाती। गुरु-ज्ञान शोक ('मातम') को सदा के आध्यात्मिक आनंद ('शादी') में बदल देता है।
+
+**Explanation (English):** Before awake discernment, Maya herself takes fright and flees. The Guru's wisdom turns chronic mourning into perpetual inner celebration.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> आंदनि ॾी आई, माया बणी मोहणी,
+**हिन्दी शब्दार्थ:** आंदनि (अंधेरा, भ्रम-आवरण) ॾी (देकर, लेकर) आई (आ गई, स्थित हुई (स्त्रीलिंग)), माया (भ्रम-शक्ति, सांसारिक प्रपंच) बणी (बनकर, सँवरकर) मोहणी (मोहिनी, मन को रिझाने वाली),
+**English Gloss:** āṁdani (blindness, blinding veil) ɗī (giving, bringing) āī (came, entered (fem.)), māyā (cosmic illusion, worldly snare) baṇī (shining, adorned) mohaṇī (enchantress, charmer),
+**हिन्दी पंक्ति-अर्थ:** अज्ञान का अंधेरा लेकर माया मोहिनी बनकर आई,
+**English Line Meaning:** Bringing blindness, Maya arrived disguised as an enchantress,
+
+> करे कियाईं फोक सभ, ॾीई वधाई,
+**हिन्दी शब्दार्थ:** करे (करके / करता है) कियाईं (कर दिया, उसने किया) फोक (खोखला, सारहीन) सभ (सब, समस्त), ॾीई (देकर, दिखाकर) वधाई (बढ़ाकर, फैलाकर),
+**English Gloss:** kare (having done / makes) kiyāīṁ (did, brought about) phoka (hollow, empty, vain) sabha (all, every), ɗīī (showing, giving) vadhāī (expanding, multiplying),
+**हिन्दी पंक्ति-अर्थ:** खोखला बढ़ा-चढ़ाकर उसने सबको निस्सार बना डाला,
+**English Line Meaning:** Puffing up illusions, she turned everyone hollow within,
+
+> सामी सुजाॻनि कों, भॻी भउ खाई,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुजाॻनि (जाग्रत ज्ञानियों से) कों (से, के प्रति, को (परसर्ग)), भॻी (भाग गई, पलायन कर गई) भउ (भय, डर) खाई (खाता है, डुबकियाँ लेता है),
+**English Gloss:** sāmī (poet-signature honoring his guru) sujāɠani (from the awakened ones) koṁ (from, toward, to), bhaɠī (fled, ran away) bhau (fear, dread) khāī (suffers, swallows, plunges),
+**हिन्दी पंक्ति-अर्थ:** पर ओ सामी! जागे हुए ज्ञानियों के डर से वह स्वयं भाग खड़ी हुई,
+**English Line Meaning:** Yet struck with dread before the awakened, says Saami, she fled away,
+
+> कनि शादी सदाई, मातामी गुर गियान सां।
+**हिन्दी शब्दार्थ:** कनि (करते हैं (बहुवचन वर्तमान)) शादी (आनंद, उत्सव, हर्ष) सदाई (सदैव, निरंतर), मातामी (शोकातुर, दुखी) गुर (गुरु, मार्गदर्शक) गियान (आत्मज्ञान, बोध) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** kani (do, perform (pl.)) śādī (joy, celebration, festivity) sadāī (forever, always), mātāmī (grieving, mourning) gura (teacher, spiritual master) giyāna (self-knowledge, wisdom) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** तब दुखी जीव भी गुरु-ज्ञान पाकर सदा आनंद-उत्सव मनाने लगे।
+**English Line Meaning:** And even grieving hearts celebrate eternal joy through Guru-wisdom.
+
+— [श्लोक 44]
+
+#### श्लोक 45 (san_0570 book p.15 (PDF p.30), Maya (Be) #9)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सभ सां साणु लगी, रहे माया मोहणी,
+> सामी सदाई करे, बधी नाह ठॻी,
+> सोती हणीसु सम जो, कंहिं जोगीसर जुॻी,
+> पंध कों उथी भॻी, कान कान कंदी कुती जान।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+हर किसी के पीछे-पीछे माया मोहिनी डोलती है,
+सामी! बेवजह ही ठगी के बंधन सदा खोलती है;
+किसी योगीश्वर ने जो समता का डंडा जड़ दिया—
+कुतिया सी 'काँ-काँ' करती वह राह छोड़ भाग गई रे।
+
+**Full English Meaning:**
+Maya the charmer tags along at every mortal's heel,
+Spinning her endless binding tricks with no true ground or seal.
+One master yogi met her glare with poise's sturdy rod—
+And yelping like a chased hound, she fled the road of God.
+
+**व्याख्या (Hindi Explanation):** सामी का यह निर्भीक लोक-रूपक बताता है कि जब तक साधक डरता है, माया पीछे पड़ी रहती है; पर समत्व का दृढ़ बोध होते ही वह भयभीत होकर रास्ता छोड़ देती है।
+
+**Explanation (English):** Fear keeps Maya clinging close. The bold village simile assures seekers that once steady equanimity strikes, illusion flees noisily off the road.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सभ सां साणु लगी, रहे माया मोहणी,
+**हिन्दी शब्दार्थ:** सभ (सब, समस्त) सां (साथ, द्वारा (करण परसर्ग)) साणु (साथ-साथ, संग) लगी (लगी, छुई, असर डाला), रहे (रहता है, टिका रहता है) माया (भ्रम-शक्ति, सांसारिक प्रपंच) मोहणी (मोहिनी, मन को रिझाने वाली),
+**English Gloss:** sabha (all, every) sāṁ (with, by means of) sāṇu (together with, alongside) lagī (touched, clung, took effect), rahe (remains, abides) māyā (cosmic illusion, worldly snare) mohaṇī (enchantress, charmer),
+**हिन्दी पंक्ति-अर्थ:** मोहिनी माया हमेशा हर किसी के साथ ही चिपकी रहती है,
+**English Line Meaning:** Enchanting Maya keeps clinging close beside every living being,
+
+> सामी सदाई करे, बधी नाह ठॻी,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाई (सदैव, निरंतर) करे (करके / करता है), बधी (लगातार, नित्य, बाँधकर) नाह (अकारण, व्यर्थ, नहीं) ठॻी (ठगी, धोखाधड़ी),
+**English Gloss:** sāmī (poet-signature honoring his guru) sadāī (forever, always) kare (having done / makes), badhī (ceaselessly, fixed, bound) nāha (unfounded, ceaseless, naught) ṭhaɠī (deceit, swindling),
+**हिन्दी पंक्ति-अर्थ:** ओ सामी! वह अकारण ही निरंतर बंधन-ठगी करती रहती है,
+**English Line Meaning:** O Saami, she ceaselessly weaves binding deceit without cause,
+
+> सोती हणीसु सम जो, कंहिं जोगीसर जुॻी,
+**हिन्दी शब्दार्थ:** सोती (डंडा, सोटा (विवेक-प्रहार)) हणीसु (मारा उसे (सिंधी)) सम (समभाव, समान) जो (का (पुल्लिंग संबंध) / वह जो), कंहिं (किसी ने (तिर्यक)) जोगीसर (योगीश्वर, महायोगी) जुॻी (योगी, साधु),
+**English Gloss:** sotī (staff, rod (of insight)) haṇīsu (struck her) sama (equanimity, equal) jo (of (masc.) / who), kaṁhiṁ (anyone, by any) jogīsara (master yogi) juɠī (yogi, disciplined ascetic),
+**हिन्दी पंक्ति-अर्थ:** किसी योगीश्वर ने उस पर समता का सोटा जड़ दिया,
+**English Line Meaning:** Yet some master yogi struck her with the rod of equanimity,
+
+> पंध कों उथी भॻी, कान कान कंदी कुती जान।
+**हिन्दी शब्दार्थ:** पंध (मार्ग, राह, यात्रा) कों (से, के प्रति, को (परसर्ग)) उथी (उठकर, छलांग लगाकर) भॻी (भाग गई, पलायन कर गई), कान (नहीं (निषेध, स्त्रीलिंग)) कान (नहीं (निषेध, स्त्रीलिंग)) कंदी (करती हुई (स्त्रीलिंग कृदंत)) कुती (कुतिया) जान (समान, जैसा (उपमा))।
+**English Gloss:** paṁdha (path, road, way) koṁ (from, toward, to) uthī (rising up, starting up) bhaɠī (fled, ran away), kāna (not, none (fem.)) kāna (not, none (fem.)) kaṁdī (making, doing (fem. ptcp.)) kutī (female dog, hound) jāna (like, just as).
+**हिन्दी पंक्ति-अर्थ:** तो वह कुतिया की तरह 'काँ-काँ' करती रास्ता छोड़कर भाग खड़ी हुई।
+**English Line Meaning:** And yelping like a frightened hound, she bolted from the path.
+
+— [श्लोक 45]
+
+#### श्लोक 46 (san_0570 book p.16 (PDF p.31), Maya (Be) #10)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मचायो कूड़ो खेलु कलप जो,
+> तंहिं में करि तदरूपु थी, मूरख मन पायो,
+> विरले कंहिं गुरमुख खे, अलख में आयो,
+> सामी समायो, जल पपोटो जल में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+कल्पना का झूठा खेल माया ने यह रचाया,
+उसी के रंग में रंगकर मूर्ख मन भरमाया;
+पर किसी विरले गुरमुख ने अलख को पहचान लिया—
+सामी! पानी का बुलबुला फिर पानी में जा समाया।
+
+**Full English Meaning:**
+Maya set up a hollow stage of shifting fancy's play;
+Mistaking it for solid truth, the foolish mind gave way.
+One rare Gurmukh turned inward to the Unseen mystery—
+And merged like a bubble on the water back into the sea.
+
+**व्याख्या (Hindi Explanation):** बुलबुला कभी जल से अलग नहीं होता, केवल ऊपर से अलग दिखता है। वैसे ही गुरमुख जान लेता है कि उसका पृथक अहंकार केवल आभास है और वह परम चैतन्य में विलीन हो जाता है।
+
+**Explanation (English):** A bubble never truly leaves the water it rose from. Recognizing the Unseen, the rare Gurmukh watches the illusion of separate ego dissolve cleanly back into its source.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मचायो कूड़ो खेलु कलप जो,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मचायो (मचाया, रचाया (पुल्लिंग)) कूड़ो (झूठा, मिथ्या (पुल्लिंग)) खेलु (खेल, लीला, प्रपंच) कलप (कल्पना, मानसिक विकल्प) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** māyā (cosmic illusion, worldly snare) macāyo (staged, stirred up (masc.)) kūṛo (false, sham (masc.)) khelu (play, drama, sport) kalapa (fancies, mental constructs) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** माया ने कल्पना का एक झूठा खेल रचाया है,
+**English Line Meaning:** Maya staged a false drama of mental fancies,
+
+> तंहिं में करि तदरूपु थी, मूरख मन पायो,
+**हिन्दी शब्दार्थ:** तंहिं (उसने, उस (तिर्यक)) में (भीतर, स्थान-वाचक परसर्ग) करि (करो (आज्ञार्थक)) तदरूपु (तद्रूप, एकरूप, एकाकार) थी (हुई / होकर), मूरख (मूर्ख, अज्ञानी (बहुवचन)) मन (हृदय, अंतःकरण) पायो (पाया, लगाया, रमा),
+**English Gloss:** taṁhiṁ (that one, he/she) meṁ (in, within) kari (do, make (imperative)) tadarūpu (identical with, one-with-it) thī (became, was (fem.)), mūrakha (fools, ignorant ones) mana (mind, heart) pāyo (placed, set, invested),
+**हिन्दी पंक्ति-अर्थ:** उसी में एकरूप होकर मूर्ख मन रम गया,
+**English Line Meaning:** Identifying completely with it, the foolish mind settled in,
+
+> विरले कंहिं गुरमुख खे, अलख में आयो,
+**हिन्दी शब्दार्थ:** विरले (विरले ही, कोई एक) कंहिं (किसी ने (तिर्यक)) गुरमुख (गुरु-वचन पर चलने वाला साधक) खे (को (कर्म/संप्रदान परसर्ग)), अलख (अगोचर, अदृश्य परम तत्त्व) में (भीतर, स्थान-वाचक परसर्ग) आयो (आया, पड़ गया),
+**English Gloss:** virale (rare ones) kaṁhiṁ (anyone, by any) guramukha (Guru-centered disciple) khe (to, toward), alakha (the Imperceptible, Unseen) meṁ (in, within) āyo (came, fell into),
+**हिन्दी पंक्ति-अर्थ:** पर किसी विरले गुरमुख को अलख (अगोचर) का अनुभव हुआ,
+**English Line Meaning:** Yet some rare Gurmukh entered awareness of the Imperceptible,
+
+> सामी समायो, जल पपोटो जल में।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) समायो (समा गया, विलीन हुआ), जल (पानी (यहाँ मृगतृष्णा का मिथ्या जल)) पपोटो (पानी का बुलबुला) जल (पानी (यहाँ मृगतृष्णा का मिथ्या जल)) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sāmī (poet-signature honoring his guru) samāyo (merged, dissolved into), jala (water (mirage water)) papoṭo (water-bubble) jala (water (mirage water)) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और सामी कहते हैं, जैसे पानी का बुलबुला पानी में समा जाता है, वह उसी में लीन हो गया।
+**English Line Meaning:** And, says Saami, dissolved like a water-bubble back into water.
+
+— [श्लोक 46]
+
+#### श्लोक 47 (san_0570 book p.16 (PDF p.31), Maya (Be) #11)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मचाई, कूड़ी रांदि कलप जी,
+> सची ॼाणी सभु को, चाटी नितु चाई,
+> विरले कंहिं गुरमुख खे, अलख में आई,
+> सामी सदाई, इसथिति रहे आकास जान।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+कल्पना की झूठी बाज़ी माया ने सजाई है,
+सच समझकर दुनिया इसे चाव से चख आई है;
+किसी विरले गुरमुख को अलख की सुध जब मिल गई—
+सामी! वह आकाश सा सदा अटल, निर्लिप्त रहा भाई रे।
+
+**Full English Meaning:**
+Maya devised a make-believe of shapes that drift and gleam;
+Each day the world tastes hungrily what's nothing but a dream.
+One rare Gurmukh awoke into the Unseen without a sigh—
+And stays untouched and steadfast like the wide unclouded sky.
+
+**व्याख्या (Hindi Explanation):** आकाश में बादल बनते-बिगड़ते हैं पर आकाश अछूता रहता है। अलख में स्थित गुरमुख भी संसार के सुख-दुख के बीच पूर्णतः निर्लिप्त रहता है।
+
+**Explanation (English):** Clouds drift and storm without ever staining the sky. Grounded in the Imperceptible, the Gurmukh watches worldly games pass with sky-like stillness.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मचाई, कूड़ी रांदि कलप जी,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मचाई (मचाई, खड़ी की (स्त्रीलिंग)), कूड़ी (झूठी, मिथ्या (स्त्रीलिंग)) रांदि (खेल, बाज़ी, क्रीड़ा) कलप (कल्पना, मानसिक विकल्प) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) macāī (set up, staged (fem.)), kūṛī (false, unreal (fem.)) rāṁdi (game, sport, pastime) kalapa (fancies, mental constructs) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** माया ने कल्पना का झूठा खेल सजाया है,
+**English Line Meaning:** Maya has set up a false sport of imagined forms,
+
+> सची ॼाणी सभु को, चाटी नितु चाई,
+**हिन्दी शब्दार्थ:** सची (सच्ची, प्रामाणिक (स्त्री.)) ॼाणी (जानकर, समझता है) सभु (सब कुछ, संपूर्ण) को (कोई (पुल्लिंग)), चाटी (चखते हैं, चाटते हैं) नितु (नित्य, प्रतिदिन, लगातार) चाई (चाव से, उत्साहपूर्वक),
+**English Gloss:** sacī (true, sincere (fem.)) ʄāṇī (knowing, recognizes) sabhu (everything, wholly) ko (someone, any), cāṭī (lick, savor, indulge in) nitu (constantly, daily) cāī (eagerly, with relish),
+**हिन्दी पंक्ति-अर्थ:** हर कोई उसे सच्चा जानकर रोज़ बड़े चाव से चखता है,
+**English Line Meaning:** Thinking it real, everyone eagerly savors it day after day,
+
+> विरले कंहिं गुरमुख खे, अलख में आई,
+**हिन्दी शब्दार्थ:** विरले (विरले ही, कोई एक) कंहिं (किसी ने (तिर्यक)) गुरमुख (गुरु-वचन पर चलने वाला साधक) खे (को (कर्म/संप्रदान परसर्ग)), अलख (अगोचर, अदृश्य परम तत्त्व) में (भीतर, स्थान-वाचक परसर्ग) आई (आ गई, स्थित हुई (स्त्रीलिंग)),
+**English Gloss:** virale (rare ones) kaṁhiṁ (anyone, by any) guramukha (Guru-centered disciple) khe (to, toward), alakha (the Imperceptible, Unseen) meṁ (in, within) āī (came, entered (fem.)),
+**हिन्दी पंक्ति-अर्थ:** पर किसी विरले गुरमुख को अलख (सत्य) का बोध आया,
+**English Line Meaning:** Only to some rare Gurmukh came insight into the Imperceptible,
+
+> सामी सदाई, इसथिति रहे आकास जान।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाई (सदैव, निरंतर), इसथिति (स्थिर, अडिग, स्थितप्रज्ञ) रहे (रहता है, टिका रहता है) आकास (गगन, निर्लिप्त आकाश) जान (समान, जैसा (उपमा))।
+**English Gloss:** sāmī (poet-signature honoring his guru) sadāī (forever, always), isathiti (steadfast, unshaken) rahe (remains, abides) ākāsa (sky, boundless space) jāna (like, just as).
+**हिन्दी पंक्ति-अर्थ:** जो, सामी कहते हैं, आकाश की तरह सदा अडिग और निर्लिप्त रहता है।
+**English Line Meaning:** Who, says Saami, abides forever unshaken like the open sky.
+
+— [श्लोक 47]
+
+#### श्लोक 48 (san_0570 book p.16 (PDF p.31), Maya (Be) #12)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मवासी, कुठा जीअ जहान जा,
+> भुली पवनि पाणही, चित में चौरासी,
+> सामी कठी कंहिं सूरमे, फिरणी जी फासी,
+> अलख अबिनासी, जाॻी ॾिठो जंहिं जोति में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+मदमस्त माया ने जगत के सारे जीव सताए,
+खुद ही भूले, मन में चौरासी के फेरे खाए;
+किसी शूरवीर ने आवागमन का फंदा काट गिराया—
+सामी! जागकर ज्योति में अलख अविनाशी को पाया।
+
+**Full English Meaning:**
+Wild, haughty Maya struck the souls across the mortal plain,
+And wandering blind, they fell inside the mind's long turning chain.
+One valiant hero snapped the noose of drifting birth and flight—
+And woke to see the Undying One blaze cleanly in the Light.
+
+**व्याख्या (Hindi Explanation):** चौरासी का चक्र बाहर से थोपा नहीं गया—मन की विस्मृति ('चित में चौरासी') से उपजता है। अविनाशी ज्योति का साक्षात्कार होते ही वह फंदा कट जाता है।
+
+**Explanation (English):** The wheel of rebirth takes root right inside forgetfulness of mind. Waking to the imperishable inner Light cuts the noose of wandering at its root.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मवासी, कुठा जीअ जहान जा,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मवासी (उद्धत, अहंकारी, मत्त), कुठा (मारे गए, काटे गए (बहुवचन)) जीअ (जीव, प्राण (तिर्यक रूप)) जहान (संसार, जगत) जा (के (बहुवचन संबंध)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) mavāsī (rebellious, arrogant, wild), kuṭhā (slain, struck down (pl.)) jīa (soul, living being) jahāna (world, cosmos) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** नशे में मदमस्त और उद्धत माया ने जगत के जीवों को मार डाला,
+**English Line Meaning:** Arrogant, intoxicating Maya has slain the souls of the world,
+
+> भुली पवनि पाणही, चित में चौरासी,
+**हिन्दी शब्दार्थ:** भुली (भूलकर, भटककर) पवनि (पड़ते हैं, गिरते हैं) पाणही (स्वयं ही, अपने आप), चित (अंतःकरण, मन-चित्त) में (भीतर, स्थान-वाचक परसर्ग) चौरासी (चौरासी लाख योनियाँ),
+**English Gloss:** bhulī (forgetting, losing way) pavani (fall, tumble) pāṇahī (by oneself, spontaneously), cita (heart, consciousness) meṁ (in, within) caurāsī (eighty-four lakh birth-cycles),
+**हिन्दी पंक्ति-अर्थ:** वे अपने आप ही भटककर मन में चौरासी लाख योनियों के चक्कर में पड़ गए,
+**English Line Meaning:** Forgetting themselves, they fall by choice into eighty-four lakh rounds in mind,
+
+> सामी कठी कंहिं सूरमे, फिरणी जी फासी,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) कठी (काट डाली, तोड़ दी) कंहिं (किसी ने (तिर्यक)) सूरमे (शूरवीर ने (तिर्यक)), फिरणी (भ्रमण, आवागमन का चक्कर) जी (की (स्त्रीलिंग संबंध)) फासी (फंदा, पाश),
+**English Gloss:** sāmī (poet-signature honoring his guru) kaṭhī (cut through, severed) kaṁhiṁ (anyone, by any) sūrame (by some hero), phiraṇī (roaming, turning round) jī (of (fem.)) phāsī (noose, snare),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, किसी शूरवीर ने आवागमन का वह फंदा काट दिया,
+**English Line Meaning:** Yet some brave hero cut through the noose of endless wandering, says Saami—
+
+> अलख अबिनासी, जाॻी ॾिठो जंहिं जोति में।
+**हिन्दी शब्दार्थ:** अलख (अगोचर, अदृश्य परम तत्त्व) अबिनासी (अविनाशी, नश्वरता-रहित), जाॻी (जागकर, चेत कर) ॾिठो (देखा, साक्षात्कार किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) जोति (दिव्य प्रकाश, ज्योति) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** alakha (the Imperceptible, Unseen) abināsī (imperishable, undying), jāɠī (having awakened) ɗiṭho (saw, beheld) jaṁhiṁ (who, which (oblique)) joti (divine Light) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** जिसने जागकर अपनी ज्योति में उस अलख अविनाशी को देख लिया।
+**English Line Meaning:** Waking to behold the Imperceptible, Imperishable One inside the Light.
+
+— [श्लोक 48]
+
+#### श्लोक 49 (san_0570 book p.17 (PDF p.32), Maya (Be) #13)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मवासी, किया सभु जीअ जहान जा,
+> ॿाई पवनि पाणही, फिरणी जी फासी,
+> विरलो को गुरमुखु बचियो, आतमु अभियासी,
+> अलख अबिनासी, सामी ॾिठो जंहिं सम थी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+उद्धत माया ने सब जीवों को अपना दास बनाया,
+आप ही बँधकर वे भटकाव के फंदे में आए;
+कोई आत्म-अभ्यासी गुरमुख विरला ही पार हुआ—
+समभाव में बैठ सामी अविनाशी को देख पाया।
+
+**Full English Meaning:**
+Headstrong Maya mastered every soul upon the earth,
+So captive hearts drop on their own inside the snare of birth.
+One rare Gurmukh trained in the Self stood wholly unafraid—
+And saw the Undying Unseen One with calm and even gaze.
+
+**व्याख्या (Hindi Explanation):** निरंतर आत्म-अभ्यास ('आतमु अभियासी') और समभाव साधक को भटकाव के फंदे से ऊपर उठा देते हैं, जहाँ अविनाशी सत्य सहज प्रत्यक्ष हो जाता है।
+
+**Explanation (English):** Steady inward practice ('ātamu abhiyāsī') paired with equipoise rescues the Gurmukh from self-made snares and opens clear sight of the Imperishable.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मवासी, किया सभु जीअ जहान जा,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मवासी (उद्धत, अहंकारी, मत्त), किया (किए, बना दिए) सभु (सब कुछ, संपूर्ण) जीअ (जीव, प्राण (तिर्यक रूप)) जहान (संसार, जगत) जा (के (बहुवचन संबंध)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) mavāsī (rebellious, arrogant, wild), kiyā (made, rendered) sabhu (everything, wholly) jīa (soul, living being) jahāna (world, cosmos) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** उद्धत माया ने जगत के समस्त जीवों को अपने रंग में कर लिया,
+**English Line Meaning:** Rebellious Maya subdued all creatures of the world,
+
+> ॿाई पवनि पाणही, फिरणी जी फासी,
+**हिन्दी शब्दार्थ:** ॿाई (बँधकर, उलझकर) पवनि (पड़ते हैं, गिरते हैं) पाणही (स्वयं ही, अपने आप), फिरणी (भ्रमण, आवागमन का चक्कर) जी (की (स्त्रीलिंग संबंध)) फासी (फंदा, पाश),
+**English Gloss:** ɓāī (snared, entangled) pavani (fall, tumble) pāṇahī (by oneself, spontaneously), phiraṇī (roaming, turning round) jī (of (fem.)) phāsī (noose, snare),
+**हिन्दी पंक्ति-अर्थ:** वे बँधकर स्वयं ही भ्रमण के फंदे में आ गिरते हैं,
+**English Line Meaning:** Caught fast, they drop of themselves into the snare of roaming,
+
+> विरलो को गुरमुखु बचियो, आतमु अभियासी,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) बचियो (बच गया, सुरक्षित रहा), आतमु (आत्मा का, आत्मिक) अभियासी (निरंतर अभ्यास करने वाला),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) gurumukhu (guru-centered awakened seeker) baciyo (escaped, stayed safe), ātamu (of the Self, spiritual) abhiyāsī (dedicated practitioner),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला आत्म-अभ्यासी गुरमुख ही बच सका,
+**English Line Meaning:** Only some rare Gurmukh practiced in the Self stayed safe,
+
+> अलख अबिनासी, सामी ॾिठो जंहिं सम थी।
+**हिन्दी शब्दार्थ:** अलख (अगोचर, अदृश्य परम तत्त्व) अबिनासी (अविनाशी, नश्वरता-रहित), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिठो (देखा, साक्षात्कार किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) सम (समभाव, समान) थी (हुई / होकर)।
+**English Gloss:** alakha (the Imperceptible, Unseen) abināsī (imperishable, undying), sāmī (poet-signature honoring his guru) ɗiṭho (saw, beheld) jaṁhiṁ (who, which (oblique)) sama (equanimity, equal) thī (became, was (fem.)).
+**हिन्दी पंक्ति-अर्थ:** जिसने, सामी कहते हैं, समभाव में स्थित होकर अलख अविनाशी के दर्शन किए।
+**English Line Meaning:** And, says Saami, beheld the Imperishable One in unruffled equanimity.
+
+— [श्लोक 49]
+
+#### श्लोक 50 (san_0570 book p.17 (PDF p.32), Maya (Be) #14)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मंझि मस्तानु, मूरख रहनि कीतरा,
+> कालु न ॾिसनि कंध ते, कशियो वेठो कानु,
+> वरतनि वेद विचार सां, नेही निर ईमान,
+> भगति ॾिनी भॻवान, जिनखे परची पांहिंजी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+माया के मद में कितने मूर्ख बेसुध डोलते हैं,
+कंधे पर बाण ताने बैठे काल को नहीं देखते हैं;
+पर निर्मल विश्वास वाले प्रेमी वेद-विवेक से चलते—
+भगवान ने रीझकर उन्हीं को अपनी भक्ति सौंपी है।
+
+**Full English Meaning:**
+How many fools stay drunk inside illusions of the hour,
+Unseeing Death sits on their shoulder with arrow drawn in power!
+Yet faithful lovers walk with Vedant's steady inward view—
+And pleased with them, the Lord bestows His own devotion true.
+
+**व्याख्या (Hindi Explanation):** मृत्यु कहीं दूर नहीं—सदा कंधे पर धनुष-बाण लिए तैयार बैठी है। इस नश्वरता की समझ से जो विवेकशील प्रेमी भक्ति में लगते हैं, उन पर भगवत्कृपा स्वयं बरसती है।
+
+**Explanation (English):** Forgetfulness hides how near mortality waits—literally perched on the shoulder with bow drawn. Wise devotees live alertly and receive devotion as God's own gift.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मंझि मस्तानु, मूरख रहनि कीतरा,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मंझि (भीतर, के बीच में) मस्तानु (प्रेम-मत्त साधक), मूरख (मूर्ख, अज्ञानी (बहुवचन)) रहनि (रहते हैं (बहुवचन)) कीतरा (कितने ही, असंख्य),
+**English Gloss:** māyā (cosmic illusion, worldly snare) maṁjhi (within, inside) mastānu (ecstatic, God-intoxicated), mūrakha (fools, ignorant ones) rahani (they abide, remain) kītarā (how many, countless),
+**हिन्दी पंक्ति-अर्थ:** माया के नशे में कितने ही मूर्ख मतवाले बने पड़े हैं,
+**English Line Meaning:** How many fools remain drunk in the spell of Maya,
+
+> कालु न ॾिसनि कंध ते, कशियो वेठो कानु,
+**हिन्दी शब्दार्थ:** कालु (काल, मृत्यु) न (नहीं, मत) ॾिसनि (देखते हैं (बहुवचन)) कंध (कंधा) ते (पर, के ऊपर (परसर्ग)), कशियो (खींचकर, तानकर) वेठो (बैठ गया, स्थिर हुआ) कानु (बाण, तीर (काल का बाण)),
+**English Gloss:** kālu (Death, Time) na (not, do not) ɗisani (they behold, see) kaṁdha (shoulder) te (upon, on), kaśiyo (drawn taut, pulled back) veṭho (sat, abided steadfastly) kānu (arrow),
+**हिन्दी पंक्ति-अर्थ:** वे यह नहीं देखते कि काल उनके कंधे पर ही बाण ताने बैठा है,
+**English Line Meaning:** Blind to Death perched on their very shoulder with arrow drawn!
+
+> वरतनि वेद विचार सां, नेही निर ईमान,
+**हिन्दी शब्दार्थ:** वरतनि (आचरण करते हैं, बरतते हैं) वेद (चार वेद ग्रंथ) विचार (चिंतन, मनन) सां (साथ, द्वारा (करण परसर्ग)), नेही (प्रेमी, स्नेही भक्त) निर (रहित, बिना (उपसर्ग)) ईमान (सच्चा विश्वास, निष्ठा),
+**English Gloss:** varatani (conduct themselves, live) veda (the Vedas) vicāra (contemplation, reflection) sāṁ (with, by means of), nehī (devoted lover) nira (free from, without) īmāna (faith, upright trust),
+**हिन्दी पंक्ति-अर्थ:** सच्चे निष्कपट प्रेमी तो वेद-विचार के अनुसार आचरण करते हैं,
+**English Line Meaning:** True lovers of pure faith conduct themselves by Vedic reflection,
+
+> भगति ॾिनी भॻवान, जिनखे परची पांहिंजी।
+**हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) ॾिनी (दी, अर्पित की) भॻवान (भगवान, परमेश्वर), जिनखे (जिन्हें, जिनको) परची (परिचित होकर, रच-बसकर) पांहिंजी (अपनी (स्त्रीलिंग))।
+**English Gloss:** bhagati (devotion, bhakti) ɗinī (gave, tasted) bhaɠavāna (God, the Divine Lord), jinakhe (to whom, for whom) paracī (attuned, intimately familiar) pāṁhiṁjī (one's own (fem.)).
+**हिन्दी पंक्ति-अर्थ:** भगवान ने प्रसन्न होकर उन्हीं को अपनी सच्ची भक्ति प्रदान की है।
+**English Line Meaning:** And God, pleased with them, has bestowed His very own devotion.
+
+— [श्लोक 50]
+
+#### श्लोक 51 (san_0570 book p.17 (PDF p.32), Maya (Be) #15)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया सभु ग़ुलामु, किया जीअ जहान जा,
+> पतन कारणु पेत जी, वॾा वीर वरियाम,
+> सामी बचिया के सूरमा, निरविकलप निहकाम,
+> जिनखे रमता रामु, ॾिनो दरसनु देह में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+माया ने जगत के सभी जीवों को दास बना डाला,
+बड़े-बड़े वीर भी उदर और मान की राह जा डाला;
+कोई निष्काम, निर्विकल्प शूरवीर ही बचे सामी—
+रमते राम ने इसी तन में जिन्हें निज दर्शन दिया निराला।
+
+**Full English Meaning:**
+Maya brought all the living world to serve her under chains;
+Even bold heroes rush around for belly, name, and gains.
+A few brave hearts stayed free of doubt and craving's every tie—
+And inside this very body, Ram stood plain before their eye.
+
+**व्याख्या (Hindi Explanation):** परमात्मा को देखने के लिए शरीर छोड़ने की प्रतीक्षा नहीं करनी पड़ती—निर्विकल्प और निष्काम साधक को 'रमता राम' इसी देह के भीतर प्रत्यक्ष हो जाते हैं।
+
+**Explanation (English):** God-realization is not postponed to the afterlife. To the rare warrior free of thought-knots and selfish desire, all-pervading Ram appears within this very body.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया सभु ग़ुलामु, किया जीअ जहान जा,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) सभु (सब कुछ, संपूर्ण) ग़ुलामु (दास, बंदी, परवश), किया (किए, बना दिए) जीअ (जीव, प्राण (तिर्यक रूप)) जहान (संसार, जगत) जा (के (बहुवचन संबंध)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) sabhu (everything, wholly) ġulāmu (captive, slave, servant), kiyā (made, rendered) jīa (soul, living being) jahāna (world, cosmos) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** माया ने जगत के सभी जीवों को ग़ुलाम बना लिया,
+**English Line Meaning:** Maya made slaves of all living beings across the world,
+
+> पतन कारणु पेत जी, वॾा वीर वरियाम,
+**हिन्दी शब्दार्थ:** पतन (भटकना, गिरना, दौड़-धूप) कारणु (कारण, वास्ते, निमित्त) पेत (पेट, उदर-पूर्ति) जी (की (स्त्रीलिंग संबंध)), वॾा (बड़े, महान (बहुवचन)) वीर (वीर, बलवान योद्धा) वरियाम (शूरवीर, बुद्धिमान योद्धा),
+**English Gloss:** patana (wandering, hustling, falling) kāraṇu (on account of, because of) peta (belly, livelihood) jī (of (fem.)), vaɗā (great, mighty (pl.)) vīra (brave warriors) variyāma (heroes, valiant ones),
+**हिन्दी पंक्ति-अर्थ:** बड़े-बड़े वीर और बुद्धिमान भी पेट व प्रतिष्ठा के पीछे भटकते रहे,
+**English Line Meaning:** Even great warriors and wise folk hustle for belly and pride,
+
+> सामी बचिया के सूरमा, निरविकलप निहकाम,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) बचिया (बच पाए, सुरक्षित रहे) के (कोई, कुछ (बहुवचन/अनेक)) सूरमा (शूरवीर (बहुवचन)), निरविकलप (निर्विकल्प, संशय-रहित) निहकाम (निष्काम, कामना-रहित),
+**English Gloss:** sāmī (poet-signature honoring his guru) baciyā (escaped, stayed safe (pl.)) ke (some, any (plural)) sūramā (heroes, brave ones), niravikalapa (free of thought-knots, pure) nihakāma (desireless, selfless),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, कुछ ही निर्विकल्प और निष्काम शूरवीर बच पाए,
+**English Line Meaning:** Only a few heroes escaped, free of doubt and desire, says Saami—
+
+> जिनखे रमता रामु, ॾिनो दरसनु देह में।
+**हिन्दी शब्दार्थ:** जिनखे (जिन्हें, जिनको) रमता (सर्वत्र रमण करने वाला) रामु (परमेश्वर, सर्वव्यापी राम), ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) दरसनु (प्रत्यक्ष दर्शन) देह (शरीर, पंचतत्त्व-काया) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** jinakhe (to whom, for whom) ramatā (all-pervading, sporting within all) rāmu (Ram, the all-pervading Divine), ɗino (recognized, gave) darasanu (vision, direct beholding) deha (body) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** जिन्हें सर्वव्यापी राम ने इसी देह के भीतर अपना दर्शन दिया।
+**English Line Meaning:** To whom all-pervading Ram granted His sight right within this body.
+
+— [श्लोक 51]
+
+#### श्लोक 52 (san_0570 book p.18 (PDF p.33), Maya (Be) #16)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> चौॾहनि लोक चॿी, माया खाधा मोह सां,
+> ज़ोरु तंहिं ते जीव जो, फाती कीन फॿी,
+> मारियो तंहिं मनहूस खे, कंहिं दरदवंद दॿी,
+> सामी सची कॿी, पूरनु ॾिसी पीअ खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+चौदहों लोक चबा डाले इस माया ने मोह से,
+किसी जीव का बल न चला, न कोई युक्ति फबी;
+पर किसी दर्दवंद आशिक़ ने उसे कसकर पछाड़ दिया—
+सामी! पूर्ण प्रियतम के दर्शन से सच्ची बाज़ी जीती।
+
+**Full English Meaning:**
+Chewing through fourteen cosmic worlds, Maya swallowed them whole;
+No clever scheme or mortal force could hold her in control.
+One yearning heart pressed down the curse and broke her ancient spell,
+To look on the Beloved complete—and know that all is well.
+
+**व्याख्या (Hindi Explanation):** जहाँ सांसारिक शक्ति और बुद्धि हार जाती है, वहाँ ईश्वरीय विरह का सच्चा दर्द ('दरदवंद') चौदह लोकों को निगलने वाली माया को भी पछाड़ देता है।
+
+**Explanation (English):** Where pride and power collapse before cosmic illusion, sincere spiritual longing ('daradavaṁda') conquers Maya and opens sight of the complete Beloved.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> चौॾहनि लोक चॿी, माया खाधा मोह सां,
+**हिन्दी शब्दार्थ:** चौॾहनि (चौदहों (चौदह लोक)) लोक (लोक (इहलोक-परलोक)) चॿी (चबाकर), माया (भ्रम-शक्ति, सांसारिक प्रपंच) खाधा (खा गए, निगल गए) मोह (आसक्ति, लगाव, अज्ञान-बंधन) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** cauɗahani (all fourteen (worlds)) loka (worlds, realms) caɓī (chewing up), māyā (cosmic illusion, worldly snare) khādhā (ate, devoured) moha (attachment, infatuation) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** माया ने मोह से चौदहों लोक चबाकर निगल लिए,
+**English Line Meaning:** Chewing up all fourteen worlds, Maya devoured them with desire,
+
+> ज़ोरु तंहिं ते जीव जो, फाती कीन फॿी,
+**हिन्दी शब्दार्थ:** ज़ोरु (बल, शक्ति, प्रभाव) तंहिं (उसने, उस (तिर्यक)) ते (पर, के ऊपर (परसर्ग)) जीव (जीवात्मा, प्राणी) जो (का (पुल्लिंग संबंध) / वह जो), फाती (युक्ति, चाल, उपाय) कीन (नहीं, किसी को भी नहीं) फॿी (फबी, सार्थक हुई, चली),
+**English Gloss:** zoru (force, strength, power) taṁhiṁ (that one, he/she) te (upon, on) jīva (living soul, creature) jo (of (masc.) / who), phātī (trick, hold, leverage) kīna (not, nothing) phaɓī (availed, worked, fit),
+**हिन्दी पंक्ति-अर्थ:** उस पर किसी जीव का कोई ज़ोर या युक्ति नहीं चली,
+**English Line Meaning:** No living creature's force or scheme ever availed against her,
+
+> मारियो तंहिं मनहूस खे, कंहिं दरदवंद दॿी,
+**हिन्दी शब्दार्थ:** मारियो (मार डाला, हरा दिया) तंहिं (उसने, उस (तिर्यक)) मनहूस (अभागी, मनहूस, कलुषित) खे (को (कर्म/संप्रदान परसर्ग)), कंहिं (किसी ने (तिर्यक)) दरदवंद (विरही, प्रेम-पीड़ित साधक) दॿी (दबाकर, पछाड़कर),
+**English Gloss:** māriyo (struck down, defeated) taṁhiṁ (that one, he/she) manahūsa (wretched, ill-omened one) khe (to, toward), kaṁhiṁ (anyone, by any) daradavaṁda (yearning, heart-stricken lover) daɓī (pressing down, pinning),
+**हिन्दी पंक्ति-अर्थ:** पर किसी प्रेम-पीड़ित (दर्दवंद) साधक ने उस अभागी को दबाकर मार डाला,
+**English Line Meaning:** Yet some heart-stricken lover pinned and defeated that wretched foe,
+
+> सामी सची कॿी, पूरनु ॾिसी पीअ खे।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सची (सच्ची, प्रामाणिक (स्त्री.)) कॿी (पकड़ी, जीती, अपनाई), पूरनु (पूर्ण, परिपूर्ण) ॾिसी (देखता है, देखकर) पीअ (प्रियतम, प्रभु) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** sāmī (poet-signature honoring his guru) sacī (true, sincere (fem.)) kaɓī (claimed, won, gripped), pūranu (complete, whole, perfect) ɗisī (sees, perceives) pīa (Beloved, Lord) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसने पूर्ण प्रियतम का दर्शन पाकर सच्चा सौभाग्य प्राप्त किया।
+**English Line Meaning:** And beholding the complete Beloved, says Saami, won the true prize.
+
+— [श्लोक 52]
+
+#### श्लोक 53 (san_0570 book p.18 (PDF p.33), Maya (Be) #17)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मोही मनु, मोॻो कियो माड़हुनि खे,
+> सदा कनि सामी चए, बिना गियान गउं,
+> परची लधो पांहिंजो, कंहिं वीसासीअ वतनु,
+> मेटी जनमु मरणु, इसथितु थियो आकास जान।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+माया ने मन मोहकर लोगों को नासमझ कर दिया,
+बिन ज्ञान वे सदा ही व्यर्थ के चक्कर काटते रहे;
+पर किसी विश्वासी ने पहचानकर अपना वतन पाया—
+जनम-मरण मिटा सामी गगन सा अडिग टिक रहा रे।
+
+**Full English Meaning:**
+Enchanting minds, Maya left people dull and wandering wide,
+Turning forever round the wheel without a lamp to guide.
+One trusting seeker recognized his true ancestral shore,
+Erased both birth and death, and stands like sky forevermore.
+
+**व्याख्या (Hindi Explanation):** आत्मा का असली 'वतन' (घर) जन्म-मरण के परे है। जब विश्वासी साधक ज्ञान द्वारा वहाँ पहुँचता है, तो वह आकाशवत् निर्विकार और स्थिर हो जाता है।
+
+**Explanation (English):** Without insight, life turns into endless circling. Trust and awakening lead the faithful seeker back to the soul's native sky-like homeland beyond rebirth.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मोही मनु, मोॻो कियो माड़हुनि खे,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मोही (मोहकर, मोहित करके) मनु (चित्त, मन (पुल्लिंग)), मोॻो (मूढ़, अचेत, सुध-बुध खोया) कियो (किया, अपनाया) माड़हुनि (लोगों को, मनुष्यों को) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) mohī (enchanting, bewitching) manu (mind (masc.)), moɠo (dull-witted, stunned) kiyo (made, claimed) māṛahuni (people, folk) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** माया ने मन को मोहकर लोगों को अचेत-मूढ़ बना दिया,
+**English Line Meaning:** Maya charmed the mind and dulled the wits of humankind,
+
+> सदा कनि सामी चए, बिना गियान गउं,
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) कनि (करते हैं (बहुवचन वर्तमान)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), बिना (रहित, सिवाय) गियान (आत्मज्ञान, बोध) गउं (चक्कर, फेरे, भटकाव),
+**English Gloss:** sadā (always, eternally) kani (do, perform (pl.)) sāmī (poet-signature honoring his guru) cae (says, declares), binā (without, other than) giyāna (self-knowledge, wisdom) gauṁ (wandering rounds, circles),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, बिना ज्ञान के वे सदा व्यर्थ के चक्कर काटते रहते हैं,
+**English Line Meaning:** Without wisdom, says Saami, they forever walk in aimless circles,
+
+> परची लधो पांहिंजो, कंहिं वीसासीअ वतनु,
+**हिन्दी शब्दार्थ:** परची (परिचित होकर, रच-बसकर) लधो (पा लिया, खोज निकाला) पांहिंजो (अपना (निजवाचक)), कंहिं (किसी ने (तिर्यक)) वीसासीअ (विश्वासी साधक ने) वतनु (वतन, निज देश, मूल निवास),
+**English Gloss:** paracī (attuned, intimately familiar) ladho (found, attained) pāṁhiṁjo (one's own), kaṁhiṁ (anyone, by any) vīsāsīa (by the faithful seeker) vatanu (homeland, native realm),
+**हिन्दी पंक्ति-अर्थ:** पर किसी विश्वासी साधक ने परिचय पाकर अपना असली वतन (निज धाम) पा लिया,
+**English Line Meaning:** Yet some trusting seeker came home and found his native country,
+
+> मेटी जनमु मरणु, इसथितु थियो आकास जान।
+**हिन्दी शब्दार्थ:** मेटी (मिटाकर, समाप्त करके) जनमु (जन्म) मरणु (मृत्यु, मरण), इसथितु (स्थिर, अचल (पुल्लिंग)) थियो (हुआ (होना का भूतकाल)) आकास (गगन, निर्लिप्त आकाश) जान (समान, जैसा (उपमा))।
+**English Gloss:** meṭī (erasing, wiping away) janamu (birth) maraṇu (death, dying), isathitu (steadfast, unmoved (masc.)) thiyo (became, came to be) ākāsa (sky, boundless space) jāna (like, just as).
+**हिन्दी पंक्ति-अर्थ:** जन्म-मरण मिटाकर वह आकाश की तरह अचल और शांत हो गया।
+**English Line Meaning:** Erasing birth and death to stay unmoved like boundless ether.
+
+— [श्लोक 53]
+
+#### श्लोक 54 (san_0570 book p.18 (PDF p.33), Maya (Be) #18)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया सभ मोही, खलक़ पांहिंजी ख़ियाल सां,
+> भुलाई भगवंत कों, दोहु करे दोही,
+> सामी बचियो को साध संगि, आशिक़ु अॾोही,
+> ॿोधु रूपु बोही, खपती जंहिं ख़ामोश मौन।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+अपने ख़यालों से माया ने सारी सृष्टि मोह ली,
+भगवान भुलाकर दोषी मन से अनर्थ कराती गई;
+साधु-संग से कोई निर्दोष आशिक़ ही बचा सामी—
+ज्ञान-रूप बूझकर गहरे मौन में अहं गँवा गई।
+
+**Full English Meaning:**
+With nets of thought Maya bewitched each creature on the earth,
+Turning the straying heart from God to fault and shadowed worth.
+One spotless lover in saintly grace escaped the restless din—
+Awake to wisdom's quiet form, dissolved in peace within.
+
+**व्याख्या (Hindi Explanation):** सबसे बड़ा 'दोष' ईश्वर को भूल जाना है। संत-संगत में मिला निष्कलंक प्रेमी वाद-विवाद के बजाय 'ख़ामोश मौन' में आत्म-बोध का अनुभव करता है।
+
+**Explanation (English):** Forgetfulness of the Divine is the root error. In holy company, the guileless lover discovers living awareness inside deep, unshaken silence.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया सभ मोही, खलक़ पांहिंजी ख़ियाल सां,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) सभ (सब, समस्त) मोही (मोहकर, मोहित करके), खलक़ (सृष्टि, लोक, संसार के प्राणी) पांहिंजी (अपनी (स्त्रीलिंग)) ख़ियाल (विचार, कल्पना, ख़याल) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) sabha (all, every) mohī (enchanting, bewitching), khalaqa (creation, humankind, people) pāṁhiṁjī (one's own (fem.)) khiyāla (thought, fancy, notion) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** माया ने अपने कल्पना-जाल से सारी सृष्टि को मोहित कर लिया,
+**English Line Meaning:** With her imagined web Maya bewitched all of creation,
+
+> भुलाई भगवंत कों, दोहु करे दोही,
+**हिन्दी शब्दार्थ:** भुलाई (भटकाकर, भुलावे में डालकर) भगवंत (भगवान, ईश्वर) कों (से, के प्रति, को (परसर्ग)), दोहु (दोष, अपराध, पाप) करे (करके / करता है) दोही (दोषी, अपराधी, भूल करने वाला),
+**English Gloss:** bhulāī (having deluded, led astray) bhagavaṁta (the Lord) koṁ (from, toward, to), dohu (fault, offense, blame) kare (having done / makes) dohī (erring one, wrongdoer),
+**हिन्दी पंक्ति-अर्थ:** भगवान से भुलाकर वह दोषयुक्त जीवों से अनर्थ कराती है,
+**English Line Meaning:** Diverting souls from God, she leads the erring into blame,
+
+> सामी बचियो को साध संगि, आशिक़ु अॾोही,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) बचियो (बच गया, सुरक्षित रहा) को (कोई (पुल्लिंग)) साध (संत, साधु) संगि (संगत में, साथ में), आशिक़ु (सच्चा प्रेमी, ईश्वर-अनुरागी) अॾोही (निष्पाप, निर्दोष, शुद्ध),
+**English Gloss:** sāmī (poet-signature honoring his guru) baciyo (escaped, stayed safe) ko (someone, any) sādha (saint, holy one) saṁgi (in the company of), āśiqu (true lover, ardent devotee) aɗohī (guiltless, blameless, pure),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, साधु-संग से कोई निर्दोष प्रेमी ही बच पाया,
+**English Line Meaning:** Only some blameless lover in saintly company escaped, says Saami,
+
+> ॿोधु रूपु बोही, खपती जंहिं ख़ामोश मौन।
+**हिन्दी शब्दार्थ:** ॿोधु (बोध, सच्चा ज्ञान) रूपु (स्वरूप, वास्तविक रूप) बोही (समझकर, चेतकर, पूजकर), खपती (खप गई, मिट गई, लीन हुई) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) ख़ामोश (शांत, नीरव, ख़ामोश) मौन (मौन, परम निस्तब्धता)।
+**English Gloss:** ɓodhu (knowledge, awakening) rūpu (form, true nature) bohī (comprehending, honoring), khapatī (spent, dissolved, absorbed) jaṁhiṁ (who, which (oblique)) khāmośa (silent, hushed) mauna (silence, deep stillness).
+**हिन्दी पंक्ति-अर्थ:** जिसने ज्ञान-स्वरूप को पहचानकर ख़ामोश मौन में अहंकार को मिटा दिया।
+**English Line Meaning:** Awakening to pure Wisdom where clamor melts in silent stillness.
+
+— [श्लोक 54]
+
+#### श्लोक 55 (san_0570 book p.19 (PDF p.34), Maya (Be) #19)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मुंझाई, विधा जीअ वहण में,
+> सामी सभु खे ग़ैब जा, गोता खाराई,
+> को परेमी लंघी पारि पियो, मन खे मनाई,
+> ॾिनो जाॻाई, ॾिठो जंहिं अनेती।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जीवों को उलझाकर माया ने धारा में बहा दिया,
+सामी! अँधेरे भँवरों के गोते सबको खिलवा दिया;
+पर किसी प्रेमी ने मन को मनाकर पार छलांग लगाई—
+जाग उठा वह और उस अखंड अनंत का दर्शन पाया।
+
+**Full English Meaning:**
+Tangling the crowd, Maya hurled them into the roaring tide,
+Where unseen currents pull them down with nothing clear beside.
+One lover tamed his willful mind and reached the distant bank—
+Roused from the dark to see the Eternal where no shadow sank.
+
+**व्याख्या (Hindi Explanation):** मन से लड़ाई नहीं, बल्कि विवेक से उसे 'मनाना' और शांत करना ही पार उतरने की कला है। जाग्रत दृष्टि में जीवन की अस्थिरता के भीतर ही सनातन सत्य दिखता है।
+
+**Explanation (English):** Mastery comes less from fighting the mind than winning it over to truth. Awakened gently, the seeker beholds the Eternal behind life's unpredictable plunges.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मुंझाई, विधा जीअ वहण में,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मुंझाई (उलझाकर, भ्रमित करके), विधा (डाल दिए (बहुवचन)) जीअ (जीव, प्राण (तिर्यक रूप)) वहण (धार, प्रवाह, लहर-बहाव) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** māyā (cosmic illusion, worldly snare) muṁjhāī (bewildering, tangling), vidhā (cast, placed (pl.)) jīa (soul, living being) vahaṇa (currents, streams) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** माया ने जीवों को उलझाकर भव-प्रवाह में डाल दिया,
+**English Line Meaning:** Bewildering souls, Maya cast them into the rushing stream,
+
+> सामी सभु खे ग़ैब जा, गोता खाराई,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभु (सब कुछ, संपूर्ण) खे (को (कर्म/संप्रदान परसर्ग)) ग़ैब (अदृश्य, अगोचर, अनजाना) जा (के (बहुवचन संबंध)), गोता (डुबकी, गोते) खाराई (खिलाती है, पिलाती है),
+**English Gloss:** sāmī (poet-signature honoring his guru) sabhu (everything, wholly) khe (to, toward) ġaiba (the unseen, hidden) jā (of (masc. pl.)), gotā (plunges, duckings) khārāī (makes swallow, forces down),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वह सबको अदृश्य अनिश्चितताओं के गोते खिलाती है,
+**English Line Meaning:** Making everyone swallow sudden plunges into the unseen, says Saami,
+
+> को परेमी लंघी पारि पियो, मन खे मनाई,
+**हिन्दी शब्दार्थ:** को (कोई (पुल्लिंग)) परेमी (प्रेमी, अनुरागी भक्त) लंघी (लाँघकर, पार करके) पारि (पार, उस किनारे) पियो (हो गया, पड़ा, लगा), मन (हृदय, अंतःकरण) खे (को (कर्म/संप्रदान परसर्ग)) मनाई (मनाई, स्वीकार की),
+**English Gloss:** ko (someone, any) paremī (devoted lover) laṁghī (crossing over, passing beyond) pāri (across, farther shore) piyo (became, fell into), mana (mind, heart) khe (to, toward) manāī (honored, embraced),
+**हिन्दी पंक्ति-अर्थ:** कोई प्रेमी अपने मन को समझा-मनाकर पार उतर गया,
+**English Line Meaning:** Yet some lover coaxed his own mind across to the farther shore,
+
+> ॾिनो जाॻाई, ॾिठो जंहिं अनेती।
+**हिन्दी शब्दार्थ:** ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) जाॻाई (जगाता है, चेतन करता है), ॾिठो (देखा, साक्षात्कार किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) अनेती (अनंत, अभेद, द्वैत-रहित सत्य)।
+**English Gloss:** ɗino (recognized, gave) jāɠāī (awakens, rouses), ɗiṭho (saw, beheld) jaṁhiṁ (who, which (oblique)) anetī (eternal, undivided truth).
+**हिन्दी पंक्ति-अर्थ:** सतगुरु ने उसे जगा दिया और उसने उस अविनाशी अनंत को देख लिया।
+**English Line Meaning:** Awakened by grace to gaze upon the Eternal One.
+
+— [श्लोक 55]
+
+#### श्लोक 56 (san_0570 book p.19 (PDF p.34), Maya (Be) #20)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मुंझाई, मोॻो कियो माड़हुनि खे,
+> पाणु पांहिंजो पाण में, वेठा विञाई,
+> सामी लधो कंहिं सूरमे, साधूअ जी साई,
+> वतो सो पाई, जो असलु हो आदि जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+माया ने लोगों की बुद्धि उलझा मूढ़ बनाई,
+अपने ही भीतर आपा खोकर दुनिया बैठी अघाई;
+किसी शूरवीर ने साधु का पावन साया पा लिया—
+आदि से जो अपना असल था, वही पुनः पा लिया भाई।
+
+**Full English Meaning:**
+Maya tangled people's wits and turned them dull and blind,
+Losing themselves inside themselves, leaving their truth behind.
+One valiant hero found the shade a true saint gladly lends—
+And claimed again his primal home where wandering always ends.
+
+**व्याख्या (Hindi Explanation):** आत्म-ज्ञान किसी नई वस्तु का निर्माण नहीं है, बल्कि जो 'आदि से असल' अपना स्वभाव है, संत की कृपा से उसे पुनः प्राप्त कर लेना है।
+
+**Explanation (English):** Realization does not create something foreign—it recovers the original heritage that belonged to the soul from the very beginning.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मुंझाई, मोॻो कियो माड़हुनि खे,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मुंझाई (उलझाकर, भ्रमित करके), मोॻो (मूढ़, अचेत, सुध-बुध खोया) कियो (किया, अपनाया) माड़हुनि (लोगों को, मनुष्यों को) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) muṁjhāī (bewildering, tangling), moɠo (dull-witted, stunned) kiyo (made, claimed) māṛahuni (people, folk) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** माया ने लोगों को उलझाकर मूढ़ और बेसुध बना दिया,
+**English Line Meaning:** Confusing them, Maya dulled the minds of folk everywhere,
+
+> पाणु पांहिंजो पाण में, वेठा विञाई,
+**हिन्दी शब्दार्थ:** पाणु (स्वयं, अपना आपा) पांहिंजो (अपना (निजवाचक)) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग), वेठा (बैठे रहे (बहुवचन)) विञाई (खोता है / बजाता है (संदर्भ-अनुसार)),
+**English Gloss:** pāṇu (self, one's own Self) pāṁhiṁjo (one's own) pāṇa (self, the true Self) meṁ (in, within), veṭhā (sat, remained seated (pl.)) viñāī (loses, wastes / plays (drum)),
+**हिन्दी पंक्ति-अर्थ:** वे अपने ही भीतर अपने आप को खोए बैठे हैं,
+**English Line Meaning:** Seated inside themselves, they lose their very own Self,
+
+> सामी लधो कंहिं सूरमे, साधूअ जी साई,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) लधो (पा लिया, खोज निकाला) कंहिं (किसी ने (तिर्यक)) सूरमे (शूरवीर ने (तिर्यक)), साधूअ (साधु का/की) जी (की (स्त्रीलिंग संबंध)) साई (वही (स्त्रीलिंग निश्चयवाचक)),
+**English Gloss:** sāmī (poet-signature honoring his guru) ladho (found, attained) kaṁhiṁ (anyone, by any) sūrame (by some hero), sādhūa (of a saint) jī (of (fem.)) sāī (she alone, that very one),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, किसी शूरवीर ने साधु की छत्रछाया (कृपा) पा ली,
+**English Line Meaning:** Yet some brave hero found the shelter of a saint, says Saami,
+
+> वतो सो पाई, जो असलु हो आदि जो।
+**हिन्दी शब्दार्थ:** वतो (लौटकर पाया, फिर हासिल किया) सो (वह, वही) पाई (डालकर, पहनकर, प्राप्त करके), जो (का (पुल्लिंग संबंध) / वह जो) असलु (वास्तविक, मूल, सनातन) हो (वे (बहुवचन सर्वनाम)) आदि (आदि, आरंभ, मूल स्रोत) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** vato (regained, turned back to) so (that one, he) pāī (having placed/put, attaining), jo (of (masc.) / who) asalu (original, true, real) ho (they (those seekers)) ādi (primordial, beginning) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और फिर से वही प्राप्त कर लिया जो आदि से उसका वास्तविक स्वरूप था।
+**English Line Meaning:** And regained what had always been his true primordial nature.
+
+— [श्लोक 56]
+
+#### श्लोक 57 (san_0570 book p.19 (PDF p.34), Maya (Be) #21)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मुंझाई, मोॻो कियो माड़हुनि खे,
+> पाणु पांहिंजो पाण में, वेठा विञाई,
+> सामी लधो कंहिं सूरमे, साधूअ जी साई,
+> अंदरु उजलाई, माणी सुखु सरूप जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+माया के फेर में लोग हुए बेसुध और अचेत,
+भीतर का आपा भूलकर सूना छोड़ दिया खेत;
+किसी शूरवीर को साधु की जो छांव मिली—
+अंतर उजला कर सामी स्वरूप-सुख से जुड़ा नेह।
+
+**Full English Meaning:**
+Bewitched by illusion's maze, folk lose their inner spark,
+Forfeiting their rightful Self while dwelling in the dark.
+One hero gained a saint's retreat and polished clean his heart—
+To savor joy of the true Self that never can depart.
+
+**व्याख्या (Hindi Explanation):** ज्यों-ज्यों संत-संग में अंतःकरण का मैल साफ होता है ('अंदरु उजलाई'), त्यों-त्यों बाहरी सुखों की निर्भरता समाप्त होती है और सहज आत्म-सुख प्रकट होता है।
+
+**Explanation (English):** As saintly grace polishes the inner mirror clean, borrowed pleasures lose their pull and the quiet bliss of one's true nature shines freely.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मुंझाई, मोॻो कियो माड़हुनि खे,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मुंझाई (उलझाकर, भ्रमित करके), मोॻो (मूढ़, अचेत, सुध-बुध खोया) कियो (किया, अपनाया) माड़हुनि (लोगों को, मनुष्यों को) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) muṁjhāī (bewildering, tangling), moɠo (dull-witted, stunned) kiyo (made, claimed) māṛahuni (people, folk) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** माया ने लोगों को उलझाकर मूढ़ बना दिया,
+**English Line Meaning:** Bewildering them, Maya dulled the minds of folk everywhere,
+
+> पाणु पांहिंजो पाण में, वेठा विञाई,
+**हिन्दी शब्दार्थ:** पाणु (स्वयं, अपना आपा) पांहिंजो (अपना (निजवाचक)) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग), वेठा (बैठे रहे (बहुवचन)) विञाई (खोता है / बजाता है (संदर्भ-अनुसार)),
+**English Gloss:** pāṇu (self, one's own Self) pāṁhiṁjo (one's own) pāṇa (self, the true Self) meṁ (in, within), veṭhā (sat, remained seated (pl.)) viñāī (loses, wastes / plays (drum)),
+**हिन्दी पंक्ति-अर्थ:** वे अपने ही भीतर स्वयं को गँवाए बैठे हैं,
+**English Line Meaning:** Seated inside themselves, they forfeit their own true Self,
+
+> सामी लधो कंहिं सूरमे, साधूअ जी साई,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) लधो (पा लिया, खोज निकाला) कंहिं (किसी ने (तिर्यक)) सूरमे (शूरवीर ने (तिर्यक)), साधूअ (साधु का/की) जी (की (स्त्रीलिंग संबंध)) साई (वही (स्त्रीलिंग निश्चयवाचक)),
+**English Gloss:** sāmī (poet-signature honoring his guru) ladho (found, attained) kaṁhiṁ (anyone, by any) sūrame (by some hero), sādhūa (of a saint) jī (of (fem.)) sāī (she alone, that very one),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, किसी शूरवीर ने साधु की शरण पा ली,
+**English Line Meaning:** Yet some brave hero found a saint's protection, says Saami,
+
+> अंदरु उजलाई, माणी सुखु सरूप जो।
+**हिन्दी शब्दार्थ:** अंदरु (भीतर, अंतःकरण) उजलाई (चमकाकर, स्वच्छ करके), माणी (भोगता है, आनंद लेता है) सुखु (आनंद, सुख (पुल्लिंग)) सरूप (निज स्वरूप, असली तत्त्व) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** aṁdaru (inner heart, interior) ujalāī (brightening, polishing clean), māṇī (enjoys, savors) sukhu (bliss, peace) sarūpa (true nature, essential Self) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और अपना अंतःकरण चमकाकर निज स्वरूप का सच्चा सुख भोगा।
+**English Line Meaning:** And brightening his inner heart, tasted the bliss of true Being.
+
+— [श्लोक 57]
+
+#### श्लोक 58 (san_0570 book p.20 (PDF p.35), Maya (Be) #22)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मनाली, काई जीअ ख़ुआरु थिया,
+> पवनि भव सागर में, सामी सदाई,
+> विरले कंहिं गुरमुख खे, अलख में आई,
+> पांहिंजी पराई, ताप मेटी तदरूपु थियो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+मन लुभाती माया में पड़कर जीव बड़े बेहाल हुए,
+सामी! सदा भवसागर की लहरों में डाल दिए;
+कोई विरला गुरमुख ही अलख में जा ठहरा—
+'अपना-पराया' ताप मिटाकर प्रभु-एकरूप हुआ रे।
+
+**Full English Meaning:**
+Charmed by enticing Maya, souls stumble worn and spent,
+Forever plunged in churning seas where shifting waves are sent.
+One rare Gurmukh came to rest inside the Unseen grace—
+And cooled the fever of 'mine' and 'theirs' in One timeless embrace.
+
+**व्याख्या (Hindi Explanation):** 'अपना' और 'पराया' का भेद ही सबसे बड़ा मानसिक ताप है। अलख का अनुभव होते ही वह द्वंद्व शांत हो जाता है और जीव एकरूपता पाता है।
+
+**Explanation (English):** Dividing the world into 'mine' and 'other' keeps the mind feverish. In awareness of the Imperceptible, that fever cools into undivided union.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मनाली, काई जीअ ख़ुआरु थिया,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मनाली (मन में बसी, लुभाई, रिझाई), काई (कोई युक्ति/चातुर्य या कुछ) जीअ (जीव, प्राण (तिर्यक रूप)) ख़ुआरु (दुखी, भटका हुआ, बेहाल) थिया (हुए, बन गए (पु. बहु.)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) manālī (beguiled, charmed, won over), kāī (any device, anything) jīa (soul, living being) khuāru (wretched, ruined, distressed) thiyā (became (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** मोहिनी-मनभावनी माया के वश में कितने ही जीव दुखी व व्यथित हुए,
+**English Line Meaning:** Seduced by Maya's charm, countless souls came to ruin,
+
+> पवनि भव सागर में, सामी सदाई,
+**हिन्दी शब्दार्थ:** पवनि (पड़ते हैं, गिरते हैं) भव (भव, संसार-चक्र) सागर (सागर, भवसमुद्र) में (भीतर, स्थान-वाचक परसर्ग), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाई (सदैव, निरंतर),
+**English Gloss:** pavani (fall, tumble) bhava (worldly becoming) sāgara (ocean, sea) meṁ (in, within), sāmī (poet-signature honoring his guru) sadāī (forever, always),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वे निरंतर भवसागर में गिरते रहते हैं,
+**English Line Meaning:** Falling forever inside the ocean of becoming, says Saami,
+
+> विरले कंहिं गुरमुख खे, अलख में आई,
+**हिन्दी शब्दार्थ:** विरले (विरले ही, कोई एक) कंहिं (किसी ने (तिर्यक)) गुरमुख (गुरु-वचन पर चलने वाला साधक) खे (को (कर्म/संप्रदान परसर्ग)), अलख (अगोचर, अदृश्य परम तत्त्व) में (भीतर, स्थान-वाचक परसर्ग) आई (आ गई, स्थित हुई (स्त्रीलिंग)),
+**English Gloss:** virale (rare ones) kaṁhiṁ (anyone, by any) guramukha (Guru-centered disciple) khe (to, toward), alakha (the Imperceptible, Unseen) meṁ (in, within) āī (came, entered (fem.)),
+**हिन्दी पंक्ति-अर्थ:** पर किसी विरले गुरमुख को अलख (अगोचर) में स्थिति मिल गई,
+**English Line Meaning:** Yet some rare Gurmukh entered into the Imperceptible,
+
+> पांहिंजी पराई, ताप मेटी तदरूपु थियो।
+**हिन्दी शब्दार्थ:** पांहिंजी (अपनी (स्त्रीलिंग)) पराई (परायापन, अन्यता), ताप (ताप, संताप, जलन) मेटी (मिटाकर, समाप्त करके) तदरूपु (तद्रूप, एकरूप, एकाकार) थियो (हुआ (होना का भूतकाल))।
+**English Gloss:** pāṁhiṁjī (one's own (fem.)) parāī (otherness, what is another's), tāpa (fever, burning torment) meṭī (erasing, wiping away) tadarūpu (identical with, one-with-it) thiyo (became, came to be).
+**हिन्दी पंक्ति-अर्थ:** और 'अपना-पराया' का ताप मिटाकर वह परम के साथ एकरूप हो गया।
+**English Line Meaning:** And erasing the fever of 'mine' and 'other', became One with Truth.
+
+— [श्लोक 58]
+
+#### श्लोक 59 (san_0570 book p.20 (PDF p.35), Maya (Be) #23)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया मित्रु बणी, मोही मारे सभु खे,
+> रोले पांहिंजे राज में, सदा साणु खणी,
+> सामी बचियो को सूरमो, साधूअ जी सरणी,
+> घर में घरु ॾसी, अचलु ॾिठो जंहिं आदि जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+दोस्त का वेश धरकर माया सबको मोह-मारती है,
+अपने राज में साथ लिए दर-दर भटकाती है;
+कोई शूरवीर ही बचा सामी साधु की शरण पाकर—
+इस तन-घर के भीतर ही उसने अचल आदि-धाम पाया।
+
+**Full English Meaning:**
+Wearing the smile of a close friend, Maya strikes all who cling,
+Keeping them wandering round the court where she is crowned as king.
+One hero fled inside the peace a saint's shelter provides—
+And found inside this house of clay where the First Home abides.
+
+**व्याख्या (Hindi Explanation):** माया शत्रु बनकर नहीं बल्कि 'मित्र' के वेश में आती है—इसलिए पहचान पाना कठिन होता है। 'घर में घरु' अर्थात् इसी देह के भीतर अचल आत्म-निवास को देखना ही वास्तविक मुक्ति है।
+
+**Explanation (English):** Maya's sharpest disguise is friendship. Safe in a saint's refuge, the rare hero sees past her charm and finds the unmoving primordial Home inside this very house.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया मित्रु बणी, मोही मारे सभु खे,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मित्रु (मित्र, दोस्त, सखा) बणी (बनकर, सँवरकर), मोही (मोहकर, मोहित करके) मारे (मारती है, उछालती है) सभु (सब कुछ, संपूर्ण) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) mitru (friend, companion) baṇī (shining, adorned), mohī (enchanting, bewitching) māre (strikes, kills, lashes) sabhu (everything, wholly) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** माया मित्र बनकर सबको मोहती और मारती है,
+**English Line Meaning:** Posing as a friend, Maya charms and slays every soul,
+
+> रोले पांहिंजे राज में, सदा साणु खणी,
+**हिन्दी शब्दार्थ:** रोले (भटकाती है, रुलाती है) पांहिंजे (अपने (तिर्यक रूप)) राज (राज्य, शासन, प्रभुत्व) में (भीतर, स्थान-वाचक परसर्ग), सदा (हमेशा, सदैव) साणु (साथ-साथ, संग) खणी (उठाकर, लेकर),
+**English Gloss:** role (leads astray, tumbles) pāṁhiṁje (one's own (oblique)) rāja (realm, kingdom, rule) meṁ (in, within), sadā (always, eternally) sāṇu (together with, alongside) khaṇī (taking, carrying along),
+**हिन्दी पंक्ति-अर्थ:** वह सबको सदा साथ लिए अपने राज में भटकाती रहती है,
+**English Line Meaning:** Leading all with her, she keeps them roaming inside her realm,
+
+> सामी बचियो को सूरमो, साधूअ जी सरणी,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) बचियो (बच गया, सुरक्षित रहा) को (कोई (पुल्लिंग)) सूरमो (शूरवीर, निर्भीक साधक), साधूअ (साधु का/की) जी (की (स्त्रीलिंग संबंध)) सरणी (शरण में, आश्रय में),
+**English Gloss:** sāmī (poet-signature honoring his guru) baciyo (escaped, stayed safe) ko (someone, any) sūramo (hero, valiant seeker), sādhūa (of a saint) jī (of (fem.)) saraṇī (in refuge, shelter),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, कोई शूरवीर ही साधु की शरण में बच पाया,
+**English Line Meaning:** Only some brave hero escaped in a saint's refuge, says Saami—
+
+> घर में घरु ॾसी, अचलु ॾिठो जंहिं आदि जो।
+**हिन्दी शब्दार्थ:** घर (निज धाम, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग) घरु (घर, देह या आत्म-धाम) ॾसी (दिखा दे, बता दे (दिसणु)), अचलु (अडिग, स्थिर) ॾिठो (देखा, साक्षात्कार किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) आदि (आदि, आरंभ, मूल स्रोत) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** ghara (home, inner Self-abode) meṁ (in, within) gharu (house, inner home) ɗasī (shows, points out), acalu (unshaken, steadfast) ɗiṭho (saw, beheld) jaṁhiṁ (who, which (oblique)) ādi (primordial, beginning) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** जिसने इस घर (देह) के भीतर ही उस अचल आदि घर (आत्म-धाम) को देख लिया।
+**English Line Meaning:** Discovering inside this house the unmoving primordial Home.
+
+— [श्लोक 59]
+
+#### श्लोक 60 (san_0570 book p.20 (PDF p.35), Maya (Be) #24)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> माया माउ बणी, मोही मुसाई सभु खे,
+> सामी खसी सारु धनु, खूह में विझी खणी,
+> कइसु गुमु गियान सां, कंहिं हरिजन हठु हणी,
+> घर में घरु ॾसी, ॾिठो जंहिं अनेती।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+माँ का रूप धर माया ने सबको मोह और लूटा,
+सच्चा धन छीन सामी गहरे कुएँ में जा डाला;
+किसी हरिजन ने हठ त्याग ज्ञान से उसे मिटाया—
+घर के भीतर घर देख उसने अभेद सत्य पाया।
+
+**Full English Meaning:**
+Wearing a mother's gentle face, Maya robbed every soul,
+Stole the true wealth and threw them down into a darkened hole.
+One servant of the Lord struck pride and broke her by clear light,
+To find the Home within the house and undivided sight.
+
+**व्याख्या (Hindi Explanation):** पिछले श्लोक में 'मित्र' और यहाँ 'माता'—सामी दिखाते हैं कि ममता कितनी कोमल दिखकर भी सच्चे आत्म-धन को लूट लेती है। निर्मल ज्ञान से ही 'अनेती' (अभेद सत्य) प्रकट होता है।
+
+**Explanation (English):** After posing as a friend, Maya appears as a doting mother—proof that even tender attachment can rob the soul of its real treasure. Wisdom unveils undivided truth inside.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> माया माउ बणी, मोही मुसाई सभु खे,
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) माउ (माता, माँ) बणी (बनकर, सँवरकर), मोही (मोहकर, मोहित करके) मुसाई (ठगकर लूटा, छला) सभु (सब कुछ, संपूर्ण) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** māyā (cosmic illusion, worldly snare) māu (mother) baṇī (shining, adorned), mohī (enchanting, bewitching) musāī (robbed, cheated) sabhu (everything, wholly) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** माता का रूप धरकर माया ने सबको मोहा और ठगकर लूट लिया,
+**English Line Meaning:** Posing as a tender mother, Maya charmed and robbed everyone,
+
+> सामी खसी सारु धनु, खूह में विझी खणी,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) खसी (छीनकर, हरकर) सारु (सच्चा, सारभूत, वास्तविक) धनु (संपत्ति, धन-दौलत), खूह (कुआँ, गहरा गर्त) में (भीतर, स्थान-वाचक परसर्ग) विझी (डालकर, फेंककर) खणी (उठाकर, लेकर),
+**English Gloss:** sāmī (poet-signature honoring his guru) khasī (snatching away, seizing) sāru (true, essential, genuine) dhanu (wealth, riches), khūha (well, deep pit) meṁ (in, within) vijhī (casting, throwing) khaṇī (taking, carrying along),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, सच्चा आत्म-धन छीनकर उसने सबको कुएँ में गिरा दिया,
+**English Line Meaning:** Snatching away the true wealth, says Saami, she threw all down a well,
+
+> कइसु गुमु गियान सां, कंहिं हरिजन हठु हणी,
+**हिन्दी शब्दार्थ:** कइसु (किया उसे (सिंधी: कयसु)) गुमु (लुप्त, समाप्त, विलीन) गियान (आत्मज्ञान, बोध) सां (साथ, द्वारा (करण परसर्ग)), कंहिं (किसी ने (तिर्यक)) हरिजन (प्रभु-भक्त, हरि का सेवक) हठु (हठ, अहंकार, ज़िद) हणी (मारकर, ध्वस्त करके),
+**English Gloss:** kaisu (rendered her/it) gumu (dissolved, erased, vanished) giyāna (self-knowledge, wisdom) sāṁ (with, by means of), kaṁhiṁ (anyone, by any) harijana (servant of the Lord) haṭhu (stubbornness, ego-pride) haṇī (striking down),
+**हिन्दी पंक्ति-अर्थ:** किसी हरिजन ने हठ छोड़कर ज्ञान से उसे मिटा दिया,
+**English Line Meaning:** Yet some servant of Hari struck down ego and dissolved her by wisdom,
+
+> घर में घरु ॾसी, ॾिठो जंहिं अनेती।
+**हिन्दी शब्दार्थ:** घर (निज धाम, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग) घरु (घर, देह या आत्म-धाम) ॾसी (दिखा दे, बता दे (दिसणु)), ॾिठो (देखा, साक्षात्कार किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) अनेती (अनंत, अभेद, द्वैत-रहित सत्य)।
+**English Gloss:** ghara (home, inner Self-abode) meṁ (in, within) gharu (house, inner home) ɗasī (shows, points out), ɗiṭho (saw, beheld) jaṁhiṁ (who, which (oblique)) anetī (eternal, undivided truth).
+**हिन्दी पंक्ति-अर्थ:** और इस घर के भीतर ही घर देखकर उस अभेद अनंत का दर्शन किया।
+**English Line Meaning:** Seeing the Home within the house and beholding undivided Truth.
+
+— [श्लोक 60]
+
 ### छंदोबद्ध हिन्दी काव्यानुवाद (Poetic Hindi Translation)
 
 श्लोक 1:
@@ -2050,6 +3298,150 @@ Where the Self's undying ocean-flame burns brightly evermore.
 पर जहाँ संत की शीतल छाया, वहाँ न छू सकी ज़रा;
 वर और शाप दोनों से पार वे मित्र वहाँ जा पहुँचे—
 जहाँ अखंड ज्योति जले सामी, न बुझे कभी आत्मा का दीया।
+
+श्लोक 37:
+परे से भी परे फैली यह माया महबूब की है,
+खूब कोशिश करके भी किसी ने न इसका पार पाया;
+किसी गहरे ज्ञानी ने ज्ञान से इसको लीन कर दिया—
+सामी! निज आँखों से अपना आपा देख पार उतर गया।
+
+श्लोक 38:
+प्रबल बड़ा छल है इसका—माया उस प्रियतम की,
+जिसने सबको फंदे के भीतर फंदे में बांध दिया;
+कोई आशिक़ द्वैत गंवाकर अखंड पद पर जा चढ़ा—
+जहाँ न कुछ सूना बचा, न कोई भेद-भ्रम रह गया।
+
+श्लोक 39:
+ओ मित्र! इस भवसागर में लोभ की लहरें उठती हैं,
+गहरे भँवर-कगारों में जगत के जीव डूबते हैं;
+कोई प्रेमी मोह-कपट छोड़ पार किनारे जा उतरा—
+पूर्ण परमेश्वर देख सामी भीतर तक शीतल हो गया।
+
+श्लोक 40:
+ख़्वाब-ख़याल की माया ने झूठी हलचल खूब मचाई,
+मेरा-मेरा करते मूर्खों की पीढ़ी की पीढ़ी मर आई;
+बिन मति जनम-मरण में यूँ ही इधर-उधर गिरते रहते—
+कष्ट सहे सामी पर जागकर न वह अखंड ज्योति पाई।
+
+श्लोक 41:
+इस माया ने जगत भर में जुदाई का झगड़ा छेड़ दिया,
+तरह-तरह के वेश धरकर सबको उलझा मार दिया;
+किसी जागे साधु ने समता का सोटा कसकर जमाया—
+वेद-वचन समझ सामी शुद्ध चेतन पद पर जा चढ़ा।
+
+श्लोक 42:
+ठगी के सारे नाटक माया ने ही तो रचाए हैं,
+दुख दे-देकर यह डाइन मूर्खों को खूब नचाए है;
+कोई विरला गुरमुख ही इस चाल की सुध पा गया—
+दोनों लोक लाँघ सामी परम ज्ञान-शिखर पर जा गया।
+
+श्लोक 43:
+कलंकित माया भला किसके संग सदा निभी है?
+दिखावे में रिझाकर सबको इसने मार सही है;
+सामी! इस बला से कोई बड़ा बड़भागी ही बचा—
+जिसे सतगुरु ने सत्य की एक पावन चुस्की दी है।
+
+श्लोक 44:
+अँधेरा साथ लिए माया मोहिनी बनकर आई,
+खोखली शान बढ़ाकर उसने सबकी पूँजी लुटाई;
+पर जागे हुए संतों से डरकर वह खुद ही भाग गई—
+गुरु-ज्ञान मिलते ही शोक मिटा, सदा आनंद की शहनाई।
+
+श्लोक 45:
+हर किसी के पीछे-पीछे माया मोहिनी डोलती है,
+सामी! बेवजह ही ठगी के बंधन सदा खोलती है;
+किसी योगीश्वर ने जो समता का डंडा जड़ दिया—
+कुतिया सी 'काँ-काँ' करती वह राह छोड़ भाग गई रे।
+
+श्लोक 46:
+कल्पना का झूठा खेल माया ने यह रचाया,
+उसी के रंग में रंगकर मूर्ख मन भरमाया;
+पर किसी विरले गुरमुख ने अलख को पहचान लिया—
+सामी! पानी का बुलबुला फिर पानी में जा समाया।
+
+श्लोक 47:
+कल्पना की झूठी बाज़ी माया ने सजाई है,
+सच समझकर दुनिया इसे चाव से चख आई है;
+किसी विरले गुरमुख को अलख की सुध जब मिल गई—
+सामी! वह आकाश सा सदा अटल, निर्लिप्त रहा भाई रे।
+
+श्लोक 48:
+मदमस्त माया ने जगत के सारे जीव सताए,
+खुद ही भूले, मन में चौरासी के फेरे खाए;
+किसी शूरवीर ने आवागमन का फंदा काट गिराया—
+सामी! जागकर ज्योति में अलख अविनाशी को पाया।
+
+श्लोक 49:
+उद्धत माया ने सब जीवों को अपना दास बनाया,
+आप ही बँधकर वे भटकाव के फंदे में आए;
+कोई आत्म-अभ्यासी गुरमुख विरला ही पार हुआ—
+समभाव में बैठ सामी अविनाशी को देख पाया।
+
+श्लोक 50:
+माया के मद में कितने मूर्ख बेसुध डोलते हैं,
+कंधे पर बाण ताने बैठे काल को नहीं देखते हैं;
+पर निर्मल विश्वास वाले प्रेमी वेद-विवेक से चलते—
+भगवान ने रीझकर उन्हीं को अपनी भक्ति सौंपी है।
+
+श्लोक 51:
+माया ने जगत के सभी जीवों को दास बना डाला,
+बड़े-बड़े वीर भी उदर और मान की राह जा डाला;
+कोई निष्काम, निर्विकल्प शूरवीर ही बचे सामी—
+रमते राम ने इसी तन में जिन्हें निज दर्शन दिया निराला।
+
+श्लोक 52:
+चौदहों लोक चबा डाले इस माया ने मोह से,
+किसी जीव का बल न चला, न कोई युक्ति फबी;
+पर किसी दर्दवंद आशिक़ ने उसे कसकर पछाड़ दिया—
+सामी! पूर्ण प्रियतम के दर्शन से सच्ची बाज़ी जीती।
+
+श्लोक 53:
+माया ने मन मोहकर लोगों को नासमझ कर दिया,
+बिन ज्ञान वे सदा ही व्यर्थ के चक्कर काटते रहे;
+पर किसी विश्वासी ने पहचानकर अपना वतन पाया—
+जनम-मरण मिटा सामी गगन सा अडिग टिक रहा रे।
+
+श्लोक 54:
+अपने ख़यालों से माया ने सारी सृष्टि मोह ली,
+भगवान भुलाकर दोषी मन से अनर्थ कराती गई;
+साधु-संग से कोई निर्दोष आशिक़ ही बचा सामी—
+ज्ञान-रूप बूझकर गहरे मौन में अहं गँवा गई।
+
+श्लोक 55:
+जीवों को उलझाकर माया ने धारा में बहा दिया,
+सामी! अँधेरे भँवरों के गोते सबको खिलवा दिया;
+पर किसी प्रेमी ने मन को मनाकर पार छलांग लगाई—
+जाग उठा वह और उस अखंड अनंत का दर्शन पाया।
+
+श्लोक 56:
+माया ने लोगों की बुद्धि उलझा मूढ़ बनाई,
+अपने ही भीतर आपा खोकर दुनिया बैठी अघाई;
+किसी शूरवीर ने साधु का पावन साया पा लिया—
+आदि से जो अपना असल था, वही पुनः पा लिया भाई।
+
+श्लोक 57:
+माया के फेर में लोग हुए बेसुध और अचेत,
+भीतर का आपा भूलकर सूना छोड़ दिया खेत;
+किसी शूरवीर को साधु की जो छांव मिली—
+अंतर उजला कर सामी स्वरूप-सुख से जुड़ा नेह।
+
+श्लोक 58:
+मन लुभाती माया में पड़कर जीव बड़े बेहाल हुए,
+सामी! सदा भवसागर की लहरों में डाल दिए;
+कोई विरला गुरमुख ही अलख में जा ठहरा—
+'अपना-पराया' ताप मिटाकर प्रभु-एकरूप हुआ रे।
+
+श्लोक 59:
+दोस्त का वेश धरकर माया सबको मोह-मारती है,
+अपने राज में साथ लिए दर-दर भटकाती है;
+कोई शूरवीर ही बचा सामी साधु की शरण पाकर—
+इस तन-घर के भीतर ही उसने अचल आदि-धाम पाया।
+
+श्लोक 60:
+माँ का रूप धर माया ने सबको मोह और लूटा,
+सच्चा धन छीन सामी गहरे कुएँ में जा डाला;
+किसी हरिजन ने हठ त्याग ज्ञान से उसे मिटाया—
+घर के भीतर घर देख उसने अभेद सत्य पाया।
 
 ### Poetic English Verse Translation
 
@@ -2265,7 +3657,151 @@ Yet where a saint casts cooling shade, her spell can never last.
 Past praise and curse those friends have stepped to reach the farther shore,
 Where the Self's undying ocean-flame burns brightly evermore.
 
-### दार्शनिक एवं आध्यात्मिक विश्लेषण (माया अलिफ़, श्लोक 1–36)
-1. **अण हूंदी बाज़ी और अद्वैत दृष्टांत (1–15)**: ग्रंथ का आरंभ अविद्यमान जगत की कल्पना-जनित सत्ता से होता है। रस्सी-सर्प, सीप-चाँदी, मृगतृष्णा, स्वप्न-पुत्र और करघे के ताने-बाने के रूपकों से सामी स्पष्ट करते हैं कि जीव अज्ञानवश स्वयं पर ही पर्दा डालता है।
-2. **माया का सर्वव्यापी जाल (16–25)**: युवा, वृद्ध और बालक—कोई भी माया के भ्रम-जाल से मुक्त नहीं। सामी इसे 'डाइन', 'अंधी खाई', 'बिना ढंग की छलना' और 'मृगतृष्णा का प्रवाह' कहते हैं, जो पाँचों विकारों से जीव को बांधती है; परंतु अचाह संत और सतगुरु के शरणार्थी अचल रहते हैं।
-3. **विरले गुरमुख और अवाच पद (26–36)**: करोड़ों में कोई एक ही वैरागी या प्रेमी साधु-संगत के द्वारा अवाच (अकथनीय) पद को पाता है, कल्पना के जंग-लगे चाकू को त्याग देता है, और अद्वैत की अखंड ज्योति में सूर्य की तरह साक्षी होकर टिकता है।
+Sloka 37:
+Beyond the farthest reach extends the Beloved's Maya vast;
+No striving ever found her edge from first horizon to last.
+One fathom-deep knower dissolved her spell through wisdom clear and true,
+Saw his own Self with open eyes, and safely crossed right through.
+
+Sloka 38:
+Formidable is Maya's craft, veiled power of the Dear,
+Leaving all souls inside a snare within a snare right here.
+One lover shed duality and climbed the spotless height,
+Where neither emptiness nor doubt survives before the light.
+
+Sloka 39:
+O friend, this ocean of the world throws towering waves of greed,
+Dragging the crowd through whirlpools deep where steep cliffs bend and bleed.
+One lover shed attachment's fraud and reached the farther shore—
+And seeing God complete, grew cool and quiet evermore.
+
+Sloka 40:
+A Maya spun of dream and thought whips up a phantom stir,
+Where countless fools die clinging tight to things that never were.
+Witless, they tumble back and forth through birth and dying's pain,
+Refusing still to wake and see the steady Light remain.
+
+Sloka 41:
+This sorceress threw the clamor of division round the earth,
+Shifting through myriad shapes to strike and tangle every birth.
+One waking saint swung down the staff of equipoise and might—
+And reading Vedant's word aright, soared to pure awareness bright.
+
+Sloka 42:
+Maya staged this whole parade of cunning masquerade;
+A witch who feeds the fool on grief beneath the shows she made.
+Some rare Gurmukh alone caught on and saw the hidden art,
+Stepped past both worlds, and climbed to know the Lord within the heart.
+
+Sloka 43:
+Shamed Maya never stayed faithful to a single soul alive;
+She dazzles bright, then strikes them low wherever they arrive.
+One greatly blessed soul alone escaped that bitter scourge—
+The one the true Guru gave a sip where Truth's sweet waters surge.
+
+Sloka 44:
+Bringing blindness in her wake, Maya came dressed to charm,
+Inflating hollow dreams until each soul fell void of calm.
+Yet terrified before the awake, she turned her heels and ran—
+While sorrow turned to endless feast through wisdom's open plan.
+
+Sloka 45:
+Maya the charmer tags along at every mortal's heel,
+Spinning her endless binding tricks with no true ground or seal.
+One master yogi met her glare with poise's sturdy rod—
+And yelping like a chased hound, she fled the road of God.
+
+Sloka 46:
+Maya set up a hollow stage of shifting fancy's play;
+Mistaking it for solid truth, the foolish mind gave way.
+One rare Gurmukh turned inward to the Unseen mystery—
+And merged like a bubble on the water back into the sea.
+
+Sloka 47:
+Maya devised a make-believe of shapes that drift and gleam;
+Each day the world tastes hungrily what's nothing but a dream.
+One rare Gurmukh awoke into the Unseen without a sigh—
+And stays untouched and steadfast like the wide unclouded sky.
+
+Sloka 48:
+Wild, haughty Maya struck the souls across the mortal plain,
+And wandering blind, they fell inside the mind's long turning chain.
+One valiant hero snapped the noose of drifting birth and flight—
+And woke to see the Undying One blaze cleanly in the Light.
+
+Sloka 49:
+Headstrong Maya mastered every soul upon the earth,
+So captive hearts drop on their own inside the snare of birth.
+One rare Gurmukh trained in the Self stood wholly unafraid—
+And saw the Undying Unseen One with calm and even gaze.
+
+Sloka 50:
+How many fools stay drunk inside illusions of the hour,
+Unseeing Death sits on their shoulder with arrow drawn in power!
+Yet faithful lovers walk with Vedant's steady inward view—
+And pleased with them, the Lord bestows His own devotion true.
+
+Sloka 51:
+Maya brought all the living world to serve her under chains;
+Even bold heroes rush around for belly, name, and gains.
+A few brave hearts stayed free of doubt and craving's every tie—
+And inside this very body, Ram stood plain before their eye.
+
+Sloka 52:
+Chewing through fourteen cosmic worlds, Maya swallowed them whole;
+No clever scheme or mortal force could hold her in control.
+One yearning heart pressed down the curse and broke her ancient spell,
+To look on the Beloved complete—and know that all is well.
+
+Sloka 53:
+Enchanting minds, Maya left people dull and wandering wide,
+Turning forever round the wheel without a lamp to guide.
+One trusting seeker recognized his true ancestral shore,
+Erased both birth and death, and stands like sky forevermore.
+
+Sloka 54:
+With nets of thought Maya bewitched each creature on the earth,
+Turning the straying heart from God to fault and shadowed worth.
+One spotless lover in saintly grace escaped the restless din—
+Awake to wisdom's quiet form, dissolved in peace within.
+
+Sloka 55:
+Tangling the crowd, Maya hurled them into the roaring tide,
+Where unseen currents pull them down with nothing clear beside.
+One lover tamed his willful mind and reached the distant bank—
+Roused from the dark to see the Eternal where no shadow sank.
+
+Sloka 56:
+Maya tangled people's wits and turned them dull and blind,
+Losing themselves inside themselves, leaving their truth behind.
+One valiant hero found the shade a true saint gladly lends—
+And claimed again his primal home where wandering always ends.
+
+Sloka 57:
+Bewitched by illusion's maze, folk lose their inner spark,
+Forfeiting their rightful Self while dwelling in the dark.
+One hero gained a saint's retreat and polished clean his heart—
+To savor joy of the true Self that never can depart.
+
+Sloka 58:
+Charmed by enticing Maya, souls stumble worn and spent,
+Forever plunged in churning seas where shifting waves are sent.
+One rare Gurmukh came to rest inside the Unseen grace—
+And cooled the fever of 'mine' and 'theirs' in One timeless embrace.
+
+Sloka 59:
+Wearing the smile of a close friend, Maya strikes all who cling,
+Keeping them wandering round the court where she is crowned as king.
+One hero fled inside the peace a saint's shelter provides—
+And found inside this house of clay where the First Home abides.
+
+Sloka 60:
+Wearing a mother's gentle face, Maya robbed every soul,
+Stole the true wealth and threw them down into a darkened hole.
+One servant of the Lord struck pride and broke her by clear light,
+To find the Home within the house and undivided sight.
+
+### दार्शनिक एवं आध्यात्मिक विश्लेषण (माया अलिफ़ 1–36 व बे 1–24)
+1. **अण हूंदी बाज़ी और अद्वैत दृष्टांत (अलिफ़ 1–15)**: ग्रंथ का आरंभ अविद्यमान जगत की कल्पना-जनित सत्ता से होता है—रस्सी-सर्प, सीप-चाँदी, मृगतृष्णा और करघे के रूपकों से सामी दिखाते हैं कि जीव स्वयं पर पर्दा डालकर दुख पाता है।
+2. **माया का सर्वव्यापी जाल (अलिफ़ 16–36)**: कोई आयु या तपस्वी इस छल-जाल से अछूता नहीं; केवल निष्काम संत और सतगुरु के शरणार्थी अवाच पद और अखंड ज्योति तक पहुँचते हैं।
+3. **मित्र व माता के छद्म रूप (बे 1–24)**: 'माया (बे)' के आरंभिक 24 श्लोकों में सामी माया को प्रियतम की शक्ति, भँवर-सागर, चौदह लोक चबाने वाली, मित्र और माता का रूप धरकर लूटने वाली बताते हैं—जिसे केवल गुरु-ज्ञान, जल-बुदबुदे का बोध और 'घर में घर' का दर्शन ही परास्त कर सकता है।

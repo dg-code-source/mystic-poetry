@@ -10,4 +10,5 @@ from __future__ import annotations
 
 BATCH_MODULES: list[str] = [
     "maya_alif_16_36",
+    "maya_be_01_24",
 ]
