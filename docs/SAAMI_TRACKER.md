@@ -8,16 +8,16 @@
 
 ## Current Status
 
-- **Overall state:** Phase 5 **IN PROGRESS** (`5.1` active) — **95 authenticated slokas live** (`maya` 60/107) with unified Full Sloka Study Cards & strict gate PASS
+- **Overall state:** Phase 5 **IN PROGRESS** (`5.1` active) — **119 authenticated slokas live** (`maya` 84/107) with unified Full Sloka Study Cards & strict gate PASS
 - **Current phase:** Phase 5 — Incremental full-corpus expansion (`100–200` visually proofed slokas per batch)
-- **Current step:** `5.1` — Finish `maya` (`Maya (Alif)` 36/36 + `Maya (Be)` #1–24 done; `Maya (Be)` #25–71 remaining, `san_0570.pdf` pp.36–51)
+- **Current step:** `5.1` — Finish `maya` (`Maya (Alif)` 36/36 + `Maya (Be)` #1–48 done; `Maya (Be)` #49–71 remaining, `san_0570.pdf` pp.44–51)
 - **Step status:** `[~]` in progress
-- **Next action:** Visually proof and ingest `Maya (Be)` #25–48 (`san_0570.pdf` pp.36–43), then #49–71 (`san_0570.pdf` pp.44–51) to complete `maya` (107/107).
-- **Canonical slokas ingested / verified:** `95 / ~2,100–2,400` (`5` live chapters: `maya` 60, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
+- **Next action:** Ingest `Maya (Be)` #49–71 (`san_0570.pdf` pp.44–51, already visually proofed) to complete `maya` (107/107) and mark `5.1` DONE.
+- **Canonical slokas ingested / verified:** `119 / ~2,100–2,400` (`5` live chapters: `maya` 84, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
 - **Thematic chapters (*angs*) built:** `5 / 21` (all 5 passing strict whole-site audit with `0` failures, `0` warnings, `0` Arabic)
 - **Blockers:** none (Phase 5 requires sequential high-res PDF proofing of remaining `san_0570.pdf` pages; never ingest unproofed noisy OCR)
 - **Last updated:** 2026-12-23
-- **Working tree note:** Batch `5.1b` (`Maya (Be)` #1–24) verified and committed cleanly.
+- **Working tree note:** Batch `5.1c` (`Maya (Be)` #25–48) verified and committed cleanly.
 
 ### Pause / Resume Protocol
 
@@ -95,7 +95,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 Every batch must visually proof `san_0570.pdf` scans (never blind noisy OCR), expand `saami_lexicon.json`, regenerate JS/JSON/MD from source, run `python3 scripts/saami/verify_saami.py`, pass `audit_all_translations.py --strict`, and check `git diff --check`.
 
-- [~] **5.1** Part 1 — Finish `maya` (`Maya (Alif)` #1–36 + `Maya (Be)` #1–24 DONE; `Maya (Be)` #25–71 pending, `san_0570.pdf` pp.36–51)
+- [~] **5.1** Part 1 — Finish `maya` (`Maya (Alif)` #1–36 + `Maya (Be)` #1–48 DONE; `Maya (Be)` #49–71 pending, `san_0570.pdf` pp.44–51)
 - [ ] **5.2** Part 1 — `avidya` (Alif / Be)
 - [ ] **5.3** Part 1 — `murkha` (Alif / Be)
 - [ ] **5.4** Part 1 — `agyani` (Alif / Be)
@@ -162,3 +162,4 @@ Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and b
 | 2026-12-23 | UI + `sloka_cards` | `scripts/saami/{04c_pilot_explanations,04_build_pilot_dataset,07_format_saami_web_data,06_compile_saami_markdown,verify_saami}.py`, `data/saami/{pilot_50_source,saami_data}.json`, `data/saami/saami_data.js`, `content/saami/*.md`, `assets/js/app.js`, `assets/css/style.css`, `docs/SAAMI_TRACKER.md` | Added 50 distinct bilingual HI/EN sloka explanations (`04c_pilot_explanations.py`) + `sloka_cards` grouping in `saami_data.{json,js}`; rendered unified `.sloka-study-card` in `app.js` (full sloka w/ clickable popover words, full HI meaning, full EN meaning, HI/EN explanation box, collapsible `<details open>` line-by-line word glosses; 5 other poets untouched); verified dark/light CSS tokens (`--reader-font-scale`, `--border-subtle`); `verify_saami.py` PASS (`50` cards, `193` lines, `86` implosives, `0` Arabic); `audit_all_translations.py --strict --summary` PASS (`6/6` poets, `1678/1678` works) | Live & pushed to `origin/main`; ready for Phase 5 Batch `5.1` |
 | 2026-12-23 | `5.1a` (`Maya (Alif)` #16–36) | `scripts/saami/{03_build_saami_lexicon,04_build_corpus,07_format_saami_web_data,verify_saami}.py`, `scripts/saami/batches/{__init__,maya_alif_16_36}.py`, `data/saami/lexicon_additions/maya_alif_16_36.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `data/hub_manifest.js`, `content/saami/*.md`, `docs/SAAMI_TRACKER.md` | Built scalable batch architecture (`pilot_50_source.json` preserved intact); visually proofed `san_0570.pdf` pp.21–27 at high res (`Maya (Alif)` #16–36, 21 slokas); added 211 vetted Sindhi lexicon entries (825 total, 100% coverage); `verify_saami.py` PASS (71 slokas, 71 study cards, 71 distinct poetic HI/EN stanzas, 273 verse lines, 136 NFC implosives, 0 Arabic); `audit_all_translations.py --poet saami --strict --summary` PASS (5 works, 344 lines, 0 failures) | `Maya (Alif)` 36/36 complete (71 slokas live); proceeding to `Maya (Be)` #1–71 |
 | 2026-12-23 | `5.1b` (`Maya (Be)` #1–24) | `scripts/saami/batches/{__init__,maya_be_01_24}.py`, `data/saami/lexicon_additions/maya_be_01_24.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `data/hub_manifest.js`, `content/saami/Saami_Maya_Trilingual.md`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.28–35 at high res (`Maya (Be)` #1–24, 24 slokas); added 201 vetted Sindhi lexicon entries (1,026 total, 100% coverage); `verify_saami.py` PASS (95 slokas, 95 study cards, 95 distinct poetic HI/EN stanzas, 369 verse lines, 188 NFC implosives, 0 Arabic); `audit_all_translations.py --poet saami --strict --summary` PASS (5 works, 464 lines, 0 failures); `git diff --check` clean | `maya` 60/107 live (95 total); proceeding to `Maya (Be)` #25–48 |
+| 2026-12-23 | `5.1c` (`Maya (Be)` #25–48) | `scripts/saami/batches/{__init__,maya_be_25_48}.py`, `data/saami/lexicon_additions/maya_be_25_48.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `data/hub_manifest.js`, `content/saami/Saami_Maya_Trilingual.md`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.36–43 at high res (`Maya (Be)` #25–48, 24 slokas); added 152 vetted Sindhi lexicon entries (1,178 total, 100% coverage); `verify_saami.py` + strict gate PASS (119 slokas, 0 failures, 0 Arabic); `git diff --check` clean | `maya` 84/107 live (119 total); completing `Maya (Be)` #49–71 next |

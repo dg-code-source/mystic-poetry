@@ -10,10 +10,10 @@ window.SAAMI_MANIFEST = [
     "genre_label": "माया (अलिफ़/बे)",
     "id": 1,
     "title": "माया प्रकरण 1: अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी",
-    "theme": "माया, भ्रम और अद्वैत बोध (भाग 1, अलिफ़ 1–36 व बे 1–24)",
-    "theme_en": "Maya, Illusion and Non-Dual Awakening (Part 1, Alif 1–36 & Be 1–24)",
+    "theme": "माया, भ्रम और अद्वैत बोध (भाग 1, अलिफ़ 1–36 व बे 1–48)",
+    "theme_en": "Maya, Illusion and Non-Dual Awakening (Part 1, Alif 1–36 & Be 1–48)",
     "first_line": "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी,",
-    "sloka_count": 60,
+    "sloka_count": 84,
     "tags": [
       "maya",
       "advaita",
