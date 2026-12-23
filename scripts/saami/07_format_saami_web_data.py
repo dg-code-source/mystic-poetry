@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Phase 4.2: Assemble data/saami/saami_data.json and data/saami/saami_data.js.
+
+Reads data/saami/pilot_50_source.json + saami_lexicon.json + gloss_repair_map.json,
+generates Kabir-flat-schema records with exact JS == JSON parity, and enforces
+zero Perso-Arabic leakage and zero Devanagari in English/Roman fields.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import saami_gloss_engine as ge
+
+SRC_JSON = ROOT / "data" / "saami" / "pilot_50_source.json"
+OUT_JSON = ROOT / "data" / "saami" / "saami_data.json"
+OUT_JS = ROOT / "data" / "saami" / "saami_data.js"
+ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")
+DEVA_RE = re.compile(r"[\u0900-\u097F]")
+
+
+def main() -> int:
+    src = json.loads(SRC_JSON.read_text(encoding="utf-8"))
+    lex = ge.load_lexicon()
+    rep = ge.load_repair_map()
+
+    out: dict[str, dict] = {}
+    total_slokas = 0
+    total_verse_lines = 0
+    total_structural = 0
+
+    for ch in src["chapters"]:
+        lines: list[str] = []
+        hi_gloss: list[str] = []
+        en_gloss: list[str] = []
+        hi_line_tr: list[str] = []
+        en_line_tr: list[str] = []
+
+        for s_idx, sl in enumerate(ch["slokas"]):
+            if s_idx > 0:
+                lines.append(f"— [श्लोक {ch['slokas'][s_idx - 1]['sloka_num']}]")
+                hi_gloss.append("")
+                en_gloss.append("")
+                hi_line_tr.append("")
+                en_line_tr.append("")
+                total_structural += 1
+
+            for l_idx, dl in enumerate(sl["lines_dev"]):
+                dl_nfc = unicodedata.normalize("NFC", dl.strip())
+                hg, eg = ge.build_gloss_line_pair(
+                    dl_nfc,
+                    uid=sl["uid"],
+                    line_idx=l_idx,
+                    lexicon=lex,
+                    repair_map=rep,
+                )
+                hi_t = sl["hi"][l_idx].strip()
+                en_t = sl["en"][l_idx].strip()
+                assert not ARABIC_RE.search(hi_t) and not ARABIC_RE.search(en_t)
+                assert not DEVA_RE.search(en_t), f"Deva in English translation: {en_t}"
+                lines.append(dl_nfc)
+                hi_gloss.append(hg)
+                en_gloss.append(eg)
+                hi_line_tr.append(hi_t)
+                en_line_tr.append(en_t)
+                total_verse_lines += 1
+
+            total_slokas += 1
+
+        # Trailing delimiter matching Kabir Sakhi Ang convention
+        last_num = ch["slokas"][-1]["sloka_num"]
+        lines.append(f"— [श्लोक {last_num}]")
+        hi_gloss.append("")
+        en_gloss.append("")
+        hi_line_tr.append("")
+        en_line_tr.append("")
+        total_structural += 1
+
+        hi_full = "\n".join(hi_line_tr)
+        en_full = "\n".join(en_line_tr)
+
+        rec = {
+            "uid": ch["uid"],
+            "poet": "saami",
+            "poet_name": "संत सामी (भाई चैनराई)",
+            "genre": ch["genre"],
+            "genre_label": ch["genre_label"],
+            "id": ch["id"],
+            "title": ch["title"],
+            "theme": ch["theme"],
+            "theme_en": ch["theme_en"],
+            "first_line": lines[0],
+            "sloka_count": len(ch["slokas"]),
+            "source_ref": ch["source_ref"],
+            "lines": lines,
+            "hindi_gloss": hi_gloss,
+            "english_gloss": en_gloss,
+            "hindi_line_translations": hi_line_tr,
+            "english_line_translations": en_line_tr,
+            "hindi_translation": hi_full,
+            "english_translation": en_full,
+            "translation_hindi": hi_full,
+            "translation_english": en_full,
+            "commentary": ch["commentary"],
+            "tags": ch["tags"],
+        }
+        out[ch["uid"]] = rec
+
+    json_text = json.dumps(out, ensure_ascii=False, indent=2)
+    assert not ARABIC_RE.search(json_text), "Arabic codepoint leaked into saami_data.json"
+    OUT_JSON.write_text(json_text + "\n", encoding="utf-8")
+
+    js_text = f"window.SAAMI_DATA = {json_text};\n"
+    OUT_JS.write_text(js_text, encoding="utf-8")
+
+    print(
+        f"Wrote {OUT_JSON.relative_to(ROOT)} & {OUT_JS.relative_to(ROOT)}: "
+        f"{len(out)} chapters, {total_slokas} slokas, "
+        f"{total_verse_lines} verse lines, {total_structural} structural markers "
+        f"({OUT_JS.stat().st_size} bytes)"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

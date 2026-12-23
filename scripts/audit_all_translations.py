@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ALLOWLIST = ROOT / "scripts" / "audit_all_translations_allowlist.json"
 MAX_SAMPLES = 5
-EXPECTED_TOTAL_WORKS = 1673
+EXPECTED_TOTAL_WORKS = 1678
 
 POETS = {
     "bulleh_shah": {
@@ -91,6 +91,18 @@ POETS = {
         "schema": "flat",
         "full_globals": ("hi", "en"),
     },
+    "saami": {
+        "label": "Sant Saami",
+        "expected_works": 5,
+        "manifest": "data/saami/saami_manifest.js",
+        "manifest_global": "SAAMI_MANIFEST",
+        "data_js": "data/saami/saami_data.js",
+        "data_js_global": "SAAMI_DATA",
+        "data_json": "data/saami/saami_data.json",
+        "content_dir": "content/saami",
+        "schema": "flat",
+        "full_globals": ("hi", "en"),
+    },
 }
 
 POET_ALIASES = {
@@ -105,6 +117,9 @@ POET_ALIASES = {
     "mirabai": "meerabai",
     "meerabai": "meerabai",
     "kabir": "kabir",
+    "saami": "saami",
+    "sami": "saami",
+    "sant_saami": "saami",
 }
 
 TRANSLATION_KEYS = {
@@ -123,6 +138,7 @@ STANZA_TRANSLATION_KEYS = {
 }
 
 DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
+ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")
 LATIN_RE = re.compile(r"[A-Za-z]")
 GLOSS_PLACEHOLDER_HI = re.compile(
     r"संदर्भ-अर्थ|अर्थ-बोध|सधुक्कड़ी|का\s+भाव|(?:poetic|spiritual)\s+term|term\s*:",
@@ -763,11 +779,15 @@ def audit_work(uid, work, poet_key, is_bulleh, fs):
     rows = extract_rows(work, is_bulleh, uid, fs)
     line_count = len(rows)
     for row in rows:
-        if poet_key == "kabir":
+        if poet_key in ("kabir", "saami"):
             row["structural"] = is_kabir_structural(row["line"])
         structural = row["structural"]
-        check_gloss_line("hi", row["hi"], uid, row["loc"], structural, fs, poet_key == "kabir")
-        check_gloss_line("en", row["en"], uid, row["loc"], structural, fs, poet_key == "kabir")
+        if poet_key == "saami":
+            for fld, val in (("line", row["line"]), ("hi_gloss", row["hi"]), ("en_gloss", row["en"])):
+                if ARABIC_RE.search(str(val)):
+                    fs.add("arabic_codepoint_leakage", uid, row["loc"], sample=f"{fld}: {preview(val)}")
+        check_gloss_line("hi", row["hi"], uid, row["loc"], structural, fs, poet_key in ("kabir", "saami"))
+        check_gloss_line("en", row["en"], uid, row["loc"], structural, fs, poet_key in ("kabir", "saami"))
 
     for lang in ("hi", "en"):
         validate_translation_types(uid, work, lang, fs)
@@ -912,6 +932,10 @@ def audit_content(poet_key, cfg, manifest_uids, work_results, fs):
     if not raw_texts:
         return
     plain_corpus = markdown_plain("\n".join(text for _, text in raw_texts))
+    if poet_key == "saami":
+        for path, text in raw_texts:
+            if ARABIC_RE.search(text):
+                fs.add("content_arabic_leakage", sample=str(path.name))
 
     for uid in manifest_uids:
         result = work_results.get(uid)

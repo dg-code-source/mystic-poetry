@@ -6,7 +6,7 @@
 window.MYSTIC_POETS_HUB = {
   title: "रहस्यवादी काव्य महाकोश | Mystic Poetry Archive",
   subtitle: "भारतीय उपमहाद्वीप के सूफी, संत एवं रहस्यवादी कवियों का प्रामाणिक त्रिभाषी संकलन",
-  total_compositions: 1673,
+  total_compositions: 1678,
   poets: [
     {
       id: "bulleh-shah",
@@ -114,6 +114,29 @@ window.MYSTIC_POETS_HUB = {
         { id: "ramaini", label: "रमैणी", count: 8, desc: "बावनी, सतपदी, अष्टपदी, दुपदी सहित 8 दार्शनिक रमैणी" },
         { id: "sakhi", label: "ग्रंथावली साखी अंग", count: 59, desc: "श्यामसुंदर दास संपादित ग्रंथावली के 59 साखी अंग (935 साखियाँ)" },
         { id: "pad", label: "ग्रंथावली पद राग", count: 17, desc: "17 रागों में निबद्ध 407 अमर शास्त्रीय पद" }
+      ]
+    },
+    {
+      id: "saami",
+      name: "संत सामी (भाई चैनराई)",
+      name_en: "Sant Saami (Chainrai Bachomal)",
+      era: "1743–1850 ई.",
+      tradition: "सिंधी अद्वैत वेदांत एवं सूफी-भक्ति समन्वय (Sindhi Vedanta)",
+      region: "शिकारपुर, सिंध (Shikarpur, Sindh)",
+      total_works: 5,
+      emblem: "सा",
+      color: "hsl(265, 78%, 65%)",
+      accent: "rgba(139, 92, 246, 0.15)",
+      quote: "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी, कलिपत जी कलंक सां, सामी तो साजी।",
+      quote_en: "An un-existent play has been rendered real by your own doing; O Saami, with the blemish of imagination you have fashioned it.",
+      quote_source: "माया प्रकरण 1, श्लोक 1 (san_0570)",
+      description: "सिंध के कालजयी त्रिमूर्ति कवियों (शाह, सचल, सामी) में से एक—जिन्होंने स्वामी मेघराज की कृपा से अद्वैत वेदांत, माया-निरसन, भक्ति और प्रेम के श्लोक सरल सिंधी वाणी में रचे। वर्तमान में 5 प्रमाणिक अध्यायों (50 श्लोकों का पायलट संकलन; मूल स्रोत san_0570) सहित लाइव।",
+      genres: [
+        { id: "maya", label: "माया", count: 1, desc: "माया (अलिफ़) श्लोक 1–15 — 15 प्रमाणित श्लोक" },
+        { id: "visasi", label: "विसासी", count: 1, desc: "विसासी (अलिफ़) श्लोक 25–30 — 6 प्रमाणित श्लोक" },
+        { id: "bhakti", label: "भगती", count: 1, desc: "भगती श्लोक 1–10 — 10 प्रमाणित श्लोक" },
+        { id: "mahabbat", label: "महब्बत", count: 1, desc: "महब्बत श्लोक 7–16 — 10 प्रमाणित श्लोक" },
+        { id: "suhagani", label: "सुहागणि", count: 1, desc: "सुहागणि श्लोक 10–18 — 9 प्रमाणित श्लोक" }
       ]
     }
   ],

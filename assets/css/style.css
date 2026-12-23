@@ -66,6 +66,15 @@
   --kabir-pill-bg: rgba(59, 130, 246, 0.12);
   --kabir-pill-border: rgba(59, 130, 246, 0.35);
 
+  --saami-primary: #8b5cf6;
+  --saami-glow: #a78bfa;
+  --saami-dark: #6d28d9;
+  --saami-gradient: linear-gradient(135deg, #6d28d9 0%, #8b5cf6 50%, #7c3aed 100%);
+  --saami-shadow: rgba(139, 92, 246, 0.3);
+  --saami-text: #c4b5fd;
+  --saami-pill-bg: rgba(139, 92, 246, 0.14);
+  --saami-pill-border: rgba(139, 92, 246, 0.38);
+
   --accent-teal: #14b8a6;
   --accent-rose: #f43f5e;
   --accent-blue: #38bdf8;
@@ -148,6 +157,13 @@
   --kabir-text: #1e40af;
   --kabir-pill-bg: rgba(29, 78, 216, 0.08);
   --kabir-pill-border: rgba(29, 78, 216, 0.3);
+
+  --saami-dark: #5b21b6;
+  --saami-gradient: linear-gradient(135deg, #6d28d9 0%, #7c3aed 50%, #5b21b6 100%);
+  --saami-shadow: rgba(109, 40, 217, 0.2);
+  --saami-text: #5b21b6;
+  --saami-pill-bg: rgba(109, 40, 217, 0.08);
+  --saami-pill-border: rgba(109, 40, 217, 0.32);
 
   --accent-teal: #0f766e;
   --accent-rose: #be123c;
@@ -1966,6 +1982,10 @@ body.drawer-open {
   border-top: 4px solid hsl(215, 90%, 55%);
 }
 
+.poet-card.saami-theme {
+  border-top: 4px solid hsl(265, 78%, 62%);
+}
+
 .poet-card-header {
   display: flex;
   align-items: flex-start;
@@ -2009,6 +2029,11 @@ body.drawer-open {
 
 .poet-card.kabir-theme .poet-emblem-large {
   background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 50%, #2563eb 100%);
+  color: #fff;
+}
+
+.poet-card.saami-theme .poet-emblem-large {
+  background: linear-gradient(135deg, #6d28d9 0%, #8b5cf6 50%, #7c3aed 100%);
   color: #fff;
 }
 
@@ -2075,6 +2100,13 @@ body.drawer-open {
   font-weight: 700;
 }
 
+.meta-pill.saami-pill {
+  color: var(--saami-text);
+  background: var(--saami-pill-bg);
+  border-color: var(--saami-pill-border);
+  font-weight: 700;
+}
+
 /* Card hover accents per poet */
 .poet-card.bulleh-theme:hover {
   border-color: var(--border-gold);
@@ -2090,6 +2122,9 @@ body.drawer-open {
 }
 .poet-card.kabir-theme:hover {
   border-color: var(--kabir-pill-border);
+}
+.poet-card.saami-theme:hover {
+  border-color: var(--saami-pill-border);
 }
 
 /* Genre chip hover accents per poet card */
@@ -2107,6 +2142,9 @@ body.drawer-open {
 }
 .poet-card.kabir-theme .genre-chip:hover {
   border-color: var(--kabir-primary);
+}
+.poet-card.saami-theme .genre-chip:hover {
+  border-color: var(--saami-primary);
 }
 
 .poet-card-desc {
@@ -2138,6 +2176,9 @@ body.drawer-open {
 
 .poet-card.kabir-theme .poet-quote-box {
   border-left-color: hsl(215, 90%, 55%);
+}
+.poet-card.saami-theme .poet-quote-box {
+  border-left-color: hsl(265, 78%, 62%);
 }
 
 .poet-quote-text {
@@ -2269,6 +2310,14 @@ body.drawer-open {
 .poet-card.kabir-theme .enter-archive-btn:hover {
   background: linear-gradient(135deg, hsl(215, 90%, 62%), hsl(225, 85%, 50%));
   box-shadow: 0 8px 24px rgba(59, 130, 246, 0.4);
+}
+.poet-card.saami-theme .enter-archive-btn {
+  background: linear-gradient(135deg, hsl(265, 78%, 58%), hsl(275, 72%, 46%));
+  color: #fff;
+}
+.poet-card.saami-theme .enter-archive-btn:hover {
+  background: linear-gradient(135deg, hsl(265, 82%, 64%), hsl(275, 76%, 54%));
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.4);
 }
 
 /* Future Poets Section */
@@ -3013,6 +3062,88 @@ body[data-poet="sant-kabir"] .sidebar-hub-btn:hover {
 body[data-poet="sant-kabir"] .sidebar-search-input:focus {
   border-color: var(--kabir-primary);
   box-shadow: 0 0 10px var(--kabir-shadow);
+}
+
+/* 6. Sant Saami (Sindhi Vedanta Royal Violet) */
+body[data-poet="saami"] #sidebar-poet-emblem {
+  color: var(--saami-text) !important;
+}
+body[data-poet="saami"] .tab-btn.active {
+  background: var(--saami-gradient);
+  color: #ffffff !important;
+  box-shadow: 0 0 10px var(--saami-shadow);
+}
+body[data-poet="saami"] .welcome-ornament {
+  color: var(--saami-text);
+}
+body[data-poet="saami"] .welcome-card::after {
+  background: var(--saami-gradient);
+}
+body[data-poet="saami"] .welcome-card .en-sub {
+  color: var(--saami-text);
+}
+body[data-poet="saami"] .genre-highlight-card:hover {
+  border-color: var(--saami-primary);
+}
+body[data-poet="saami"] .genre-highlight-card:hover::before {
+  background: var(--saami-gradient);
+}
+body[data-poet="saami"] .welcome-cta {
+  background: var(--saami-gradient);
+  color: #ffffff;
+  box-shadow: 0 4px 18px var(--saami-shadow);
+}
+body[data-poet="saami"] .welcome-cta:hover {
+  box-shadow: 0 8px 28px var(--saami-shadow);
+}
+body[data-poet="saami"] .poem-title-en {
+  color: var(--saami-text);
+}
+body[data-poet="saami"] .hindi-gloss {
+  border-left-color: var(--saami-primary);
+}
+body[data-poet="saami"] .kafi-item:hover {
+  border-color: var(--saami-pill-border);
+}
+body[data-poet="saami"] .kafi-item.active {
+  border-color: var(--saami-pill-border);
+}
+body[data-poet="saami"] .kafi-item.active::before {
+  background: var(--saami-gradient);
+}
+body[data-poet="saami"] .kafi-item.active .kafi-item-title {
+  color: var(--saami-text);
+}
+body[data-poet="saami"] .kafi-genre-pill,
+body[data-poet="saami"] .genre-badge {
+  color: var(--saami-text);
+  background: var(--saami-pill-bg);
+  border-color: var(--saami-pill-border);
+}
+body[data-poet="saami"] .view-tab.active {
+  background: var(--saami-gradient);
+  color: #ffffff !important;
+  box-shadow: 0 0 10px var(--saami-shadow);
+}
+body[data-poet="saami"] .ctrl-btn:hover {
+  border-color: var(--saami-primary);
+  color: var(--saami-text);
+}
+body[data-poet="saami"] .nav-prev-btn:hover:not(:disabled),
+body[data-poet="saami"] .nav-next-btn:hover:not(:disabled) {
+  border-color: var(--saami-primary);
+  color: var(--saami-text);
+}
+body[data-poet="saami"] .sidebar-hub-btn:hover {
+  border-color: var(--saami-primary);
+  color: var(--saami-text);
+}
+body[data-poet="saami"] .sidebar-search-input:focus {
+  border-color: var(--saami-primary);
+  box-shadow: 0 0 10px var(--saami-shadow);
+}
+body[data-poet="saami"] #poet-switcher-btn {
+  border-color: var(--saami-pill-border);
 }
 
 /* Poet Switcher Button Dynamic Theming */

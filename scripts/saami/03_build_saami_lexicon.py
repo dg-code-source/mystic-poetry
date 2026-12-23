@@ -16,12 +16,15 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import unicodedata
 from collections import Counter
 from pathlib import Path
 from typing import Dict
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+PILOT_SRC_PATH = ROOT / "data" / "saami" / "pilot_50_source.json"
 RAW_PATH = ROOT / "data" / "saami" / "raw" / "verified_slokas_raw.json"
 OUT_FREQ = ROOT / "data" / "saami" / "raw" / "word_frequency.json"
 OUT_LEXICON = ROOT / "data" / "saami" / "saami_lexicon.json"
@@ -243,30 +246,46 @@ def clean_tok(tok: str) -> str:
 
 
 def main() -> int:
-    raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
+    from importlib import import_module
+    additions = import_module("03b_pilot_lexicon_entries").PILOT_LEXICON_ADDITIONS
+    merged_lex: Dict[str, Dict[str, str]] = {**SEED_LEXICON, **additions}
+
+    all_lines = []
+    source_slokas = 0
+    if PILOT_SRC_PATH.exists():
+        pilot = json.loads(PILOT_SRC_PATH.read_text(encoding="utf-8"))
+        for ch in pilot["chapters"]:
+            for sloka in ch["slokas"]:
+                source_slokas += 1
+                all_lines.extend(sloka["lines_dev"])
+    else:
+        raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
+        for sloka in raw["slokas"]:
+            source_slokas += 1
+            all_lines.extend(sloka["lines_dev"])
+
     counts: Counter[str] = Counter()
-    for sloka in raw["slokas"]:
-        for line in sloka["lines_dev"]:
-            for raw_tok in line.split():
-                tok = clean_tok(raw_tok)
-                if tok and DEVA_RE.search(tok):
-                    counts[tok] += 1
+    for line in all_lines:
+        for raw_tok in line.split():
+            tok = clean_tok(raw_tok)
+            if tok and DEVA_RE.search(tok):
+                counts[tok] += 1
 
     freq_items = [{"word": w, "count": c} for w, c in counts.most_common()]
     freq_payload = {
         "schema_version": "1.0",
-        "source_slokas": len(raw["slokas"]),
+        "source_slokas": source_slokas,
         "total_tokens": sum(counts.values()),
         "unique_words": len(counts),
         "frequencies": freq_items,
     }
 
-    missing = sorted(w for w in counts if w not in SEED_LEXICON)
+    missing = sorted(w for w in counts if w not in merged_lex)
     if missing:
         raise AssertionError(f"Missing lexicon entries ({len(missing)}): {missing}")
 
     # Validate zero Arabic, zero Devanagari in EN/Roman, zero circular/empty values
-    for word, entry in SEED_LEXICON.items():
+    for word, entry in merged_lex.items():
         for field in ("roman", "hi", "en"):
             val = entry[field].strip()
             assert val, f"Empty {field} for {word}"
@@ -278,9 +297,9 @@ def main() -> int:
     lex_payload = {
         "schema_version": "1.0",
         "language": "Sindhi (Devanagari NFC, Unicode 5.0 implosives)",
-        "total_entries": len(SEED_LEXICON),
+        "total_entries": len(merged_lex),
         "verified_pool_coverage": f"{len(counts)}/{len(counts)} (100%)",
-        "entries": dict(sorted(SEED_LEXICON.items())),
+        "entries": dict(sorted(merged_lex.items())),
     }
 
     assert not ARABIC_RE.search(json.dumps(freq_payload, ensure_ascii=False))

@@ -6,7 +6,8 @@
  * - Baba Sheikh Farid (134 Masterpieces)
  * - Sant Mirabai (418 Masterpieces)
  * - Sant Kabir Das (562 Masterpieces)
- * Total: 1,673 Classical Masterpieces
+ * - Sant Saami (5 pilot chapters / 50 verified slokas; lazy-loaded)
+ * Total: 1,678 Canonical Entries
  */
 
 (function () {
@@ -115,8 +116,30 @@
           { id: 'pad', label: 'पद राग (17)' },
           { id: 'bookmarks', label: '★ पसंदीदा' }
         ]
+      },
+      'saami': {
+        id: 'saami',
+        name: 'संत सामी (भाई चैनराई)',
+        name_en: 'Sant Saami',
+        emblem: 'सा',
+        total: 5,
+        color: 'hsl(265, 78%, 65%)',
+        manifest: window.SAAMI_MANIFEST || [],
+        data: window.SAAMI_DATA || {},
+        lazyDataUrl: 'data/saami/saami_data.js',
+        dataGlobal: 'SAAMI_DATA',
+        tabs: [
+          { id: 'all', label: 'सभी अध्याय (5)' },
+          { id: 'maya', label: 'माया (15)' },
+          { id: 'visasi', label: 'विसासी (6)' },
+          { id: 'bhakti', label: 'भगती (10)' },
+          { id: 'mahabbat', label: 'महब्बत (10)' },
+          { id: 'suhagani', label: 'सुहागणि (9)' },
+          { id: 'bookmarks', label: '★ पसंदीदा' }
+        ]
       }
-    }
+    },
+    loadingPromises: {}
   };
 
 
@@ -313,6 +336,23 @@
       return;
     }
 
+    if (hash.startsWith('#/saami')) {
+      state.currentPoet = 'saami';
+      const sub = hash.replace('#/saami', '').replace(/^\//, '');
+      showPoetWorkspace('saami');
+      ensurePoetDataLoaded('saami').then(() => {
+        if (state.currentPoet !== 'saami') return;
+        if (!sub) {
+          showPoetWelcome();
+        } else {
+          resolveWorkRoute('saami', sub);
+        }
+      }).catch(() => {
+        if (state.currentPoet === 'saami') renderLazyLoadError('saami', sub);
+      });
+      return;
+    }
+
     // Legacy fallback for old Bulleh Shah hashes like #kafi-21, #dohre-5
     const legacyMatch = hash.match(/^#([a-zA-Z]+)-(\d+)$/);
     if (legacyMatch) {
@@ -377,6 +417,8 @@
       `kabir_ramaini_${id}`,
       `kabir_sakhi_${id}`,
       `kabir_pad_${id}`,
+      `saami_ang_0${id}_${genre}`,
+      `saami_${genre}_${id}`,
       `farid_${genre}_${id}`,
       `farid_salok_${id}`,
       `farid_shabad_${id}`,
@@ -414,7 +456,7 @@
     // Header adjustments
     el.headerEmblem.textContent = '✨';
     el.headerMainTitle.textContent = 'रहस्यवादी काव्य महाकोश';
-    el.headerSubTitle.textContent = 'Mystic Poetry Archive • 1,673 Masterpieces';
+    el.headerSubTitle.textContent = 'Mystic Poetry Archive • 1,678 Masterpieces';
     el.navHubBtn.style.display = 'none';
     el.poetSwitcherBtn.style.display = 'none';
     el.sidebarToggleBtn.style.display = 'none';
@@ -440,7 +482,7 @@
     el.sidebarToggleBtn.style.display = 'inline-flex';
 
     // Switcher button cycles to next poet
-    const poetList = ['bulleh-shah', 'sant-ravidas', 'sheikh-farid', 'meerabai', 'sant-kabir'];
+    const poetList = ['bulleh-shah', 'sant-ravidas', 'sheikh-farid', 'meerabai', 'sant-kabir', 'saami'];
     const currIdx = poetList.indexOf(poetId);
     const nextPoetId = poetList[(currIdx + 1) % poetList.length];
     const nextPoet = state.poets[nextPoetId];
@@ -490,6 +532,8 @@
       descEl.innerHTML = `भक्ति आंदोलन की अमर प्रेमावतार <strong>संत शिरोमणि मीराबाई (1498–1547)</strong> की समस्त 418 कालजयी रचनाओं का प्रामाणिक त्रिभाषी शोध संस्करण। इसमें राजस्थानी, डिंगल और ब्रजभाषा के 418 अमर भक्ति पद सम्मिलित हैं।`;
     } else if (state.currentPoet === 'sant-kabir') {
       descEl.innerHTML = `15वीं सदी के महानतम निर्गुण संत और समाज-सुधारक <strong>संत कबीर दास (1398–1518)</strong> की समस्त 562 कालजयी रचनाओं का प्रामाणिक त्रिभाषी शोध संस्करण। इसमें श्री गुरु ग्रंथ साहिब जी के 149 शब्द व 245 सलोक, 84 अमर दोहे, 8 रमैणी, ग्रंथावली के 59 साखी अंग (935 साखियाँ) और 17 पद राग (407 पद) सम्मिलित हैं।`;
+    } else if (state.currentPoet === 'saami') {
+      descEl.innerHTML = `सिंध के अमर त्रिमूर्ति वेदांती कवि <strong>संत सामी (भाई चैनराई, 1743–1850)</strong> के प्रमाणिक <em>सामी जा श्लोक</em> (मूल स्रोत: <em>san_0570</em>) का पायलट त्रिभाषी शोध संकलन। इसमें 5 अध्यायों के अंतर्गत 50 सत्यापित श्लोक (माया 15, विसासी 6, भगती 10, महब्बत 10, सुहागणि 9) शब्द-दर-शब्द अर्थ, क्लिक-शब्दार्थ पॉपअप व दार्शनिक विश्लेषण सहित संकलित हैं। डेटा आवश्यकता पड़ने पर ही लोड (lazy-load) किया जाता है।`;
     }
 
     // Render genre highlights
@@ -538,14 +582,14 @@
       list = list.filter(item => item.genre === state.currentFilter);
     }
 
-    // Filter by search query
-    const q = state.searchQuery.trim().toLowerCase();
+    // Filter by search query (folds Sindhi implosives so plain Hindi keyboards match)
+    const q = foldSearchText(state.searchQuery.trim());
     if (q) {
       list = list.filter(item => {
-        const titleMatch = (item.title || '').toLowerCase().includes(q);
-        const lineMatch = (item.first_line || '').toLowerCase().includes(q);
+        const titleMatch = foldSearchText(item.title || '').includes(q);
+        const lineMatch = foldSearchText(item.first_line || '').includes(q);
         const idMatch = String(item.id) === q;
-        const themeMatch = (item.theme || '').toLowerCase().includes(q);
+        const themeMatch = foldSearchText(item.theme || '').includes(q);
         return titleMatch || lineMatch || idMatch || themeMatch;
       });
     }
@@ -593,10 +637,78 @@
     });
   }
 
+  function ensurePoetDataLoaded(poetId) {
+    const poetObj = state.poets[poetId];
+    if (!poetObj) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
+    if (poetObj.data && Object.keys(poetObj.data).length > 0) {
+      return Promise.resolve(poetObj.data);
+    }
+    if (!poetObj.lazyDataUrl) {
+      return Promise.resolve(poetObj.data || {});
+    }
+    if (state.loadingPromises[poetId]) {
+      return state.loadingPromises[poetId];
+    }
+
+    el.poemView.style.display = 'none';
+    el.welcomeView.style.display = 'block';
+    const descEl = document.getElementById('poet-welcome-desc');
+    if (descEl) descEl.innerHTML = 'डेटा लोड हो रहा है… कृपया प्रतीक्षा करें।';
+
+    const p = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = poetObj.lazyDataUrl;
+      script.async = true;
+      script.onload = () => {
+        poetObj.data = window[poetObj.dataGlobal] || {};
+        delete state.poetWordIndex[poetId];
+        delete state.loadingPromises[poetId];
+        resolve(poetObj.data);
+      };
+      script.onerror = () => {
+        delete state.loadingPromises[poetId];
+        script.remove();
+        reject(new Error(`Failed to load ${poetObj.lazyDataUrl}`));
+      };
+      document.head.appendChild(script);
+    });
+    state.loadingPromises[poetId] = p;
+    return p;
+  }
+
+  function renderLazyLoadError(poetId, sub) {
+    el.poemView.style.display = 'none';
+    el.welcomeView.style.display = 'block';
+    const descEl = document.getElementById('poet-welcome-desc');
+    if (descEl) {
+      descEl.innerHTML = `रचनाओं का डेटा लोड नहीं हो सका। <button type="button" class="welcome-cta" style="margin-top:0.75rem;padding:0.45rem 1rem;" id="retry-lazy-load-btn">पुनः प्रयास करें</button>`;
+      const retryBtn = document.getElementById('retry-lazy-load-btn');
+      if (retryBtn) {
+        retryBtn.onclick = () => {
+          ensurePoetDataLoaded(poetId).then(() => {
+            if (!sub) showPoetWelcome(); else resolveWorkRoute(poetId, sub);
+          }).catch(() => renderLazyLoadError(poetId, sub));
+        };
+      }
+    }
+  }
+
   // Work Loading & Reading
   function loadWork(uid, updateHash = true) {
     const poetObj = state.poets[state.currentPoet];
     if (!poetObj) return;
+
+    if (poetObj.lazyDataUrl && Object.keys(poetObj.data || {}).length === 0) {
+      const activePoetId = state.currentPoet;
+      ensurePoetDataLoaded(activePoetId)
+        .then(() => {
+          if (state.currentPoet === activePoetId) loadWork(uid, updateHash);
+        })
+        .catch(() => {
+          if (state.currentPoet === activePoetId) renderLazyLoadError(activePoetId, '');
+        });
+      return;
+    }
 
     const data = poetObj.data[uid];
     if (!data) return;
@@ -915,9 +1027,9 @@
     };
   }
 
-  // Global Cross-Poet Search (for Hub)
+  // Global Cross-Poet Search (for Hub; folds Sindhi implosives)
   function handleGlobalSearch(query) {
-    const q = query.trim().toLowerCase();
+    const q = foldSearchText(query.trim());
     if (!q) {
       el.hubSearchResults.style.display = 'none';
       el.hubSearchResults.innerHTML = '';
@@ -929,9 +1041,9 @@
 
     for (const [pId, pObj] of Object.entries(state.poets)) {
       const matches = (pObj.manifest || []).filter(i => {
-        return (i.title || '').toLowerCase().includes(q) ||
-               (i.first_line || '').toLowerCase().includes(q) ||
-               (i.theme || '').toLowerCase().includes(q);
+        return foldSearchText(i.title || '').includes(q) ||
+               foldSearchText(i.first_line || '').includes(q) ||
+               foldSearchText(i.theme || '').includes(q);
       });
       if (matches.length > 0) {
         allMatches[pId] = matches;
@@ -942,7 +1054,7 @@
     if (totalMatches === 0) {
       el.hubSearchResults.innerHTML = `
         <div style="text-align: center; color: var(--text-faint); padding: 1.5rem;">
-          '${escapeHTML(query)}' के लिए 1,673 रचनाओं में कोई परिणाम नहीं मिला।
+          '${escapeHTML(query)}' के लिए 1,678 रचनाओं में कोई परिणाम नहीं मिला।
         </div>
       `;
       el.hubSearchResults.style.display = 'block';
@@ -987,8 +1099,19 @@
     return cleanWordToken(word).toLowerCase();
   }
 
+  function foldSearchText(str) {
+    return String(str || '')
+      .toLowerCase()
+      .replace(/ॻ/g, 'ग')
+      .replace(/ॼ/g, 'ज')
+      .replace(/ॾ/g, 'ड')
+      .replace(/ॿ/g, 'ब')
+      .replace(/ँ/g, 'ं')
+      .replace(/़/g, '');
+  }
+
   function looseWordKey(word) {
-    return exactWordKey(word).replace(/ँ/g, 'ं').replace(/़/g, '');
+    return foldSearchText(exactWordKey(word));
   }
 
   function parseGlossPairs(glossText) {
@@ -1309,7 +1432,7 @@
 
     // Poet Switcher Button
     el.poetSwitcherBtn.addEventListener('click', () => {
-      const poetList = ['bulleh-shah', 'sant-ravidas', 'sheikh-farid', 'meerabai', 'sant-kabir'];
+      const poetList = ['bulleh-shah', 'sant-ravidas', 'sheikh-farid', 'meerabai', 'sant-kabir', 'saami'];
       const currIdx = poetList.indexOf(state.currentPoet);
       const nextPoetId = poetList[(currIdx + 1) % poetList.length];
       window.location.hash = `#/${nextPoetId}/`;
@@ -1441,8 +1564,8 @@
     // Random Work Button
     el.randomBtn.addEventListener('click', () => {
       if (!state.currentPoet) {
-        // Pick random poet across all 5 heritage masters
-        const pIds = ['bulleh-shah', 'sant-ravidas', 'sheikh-farid', 'meerabai', 'sant-kabir'];
+        // Pick random poet across all 6 heritage masters
+        const pIds = ['bulleh-shah', 'sant-ravidas', 'sheikh-farid', 'meerabai', 'sant-kabir', 'saami'];
         const chosenPoet = pIds[Math.floor(Math.random() * pIds.length)];
         const m = state.poets[chosenPoet].manifest;
         const randomItem = m[Math.floor(Math.random() * m.length)];

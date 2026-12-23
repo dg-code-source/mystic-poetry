@@ -8,16 +8,16 @@
 
 ## Current Status
 
-- **Overall state:** Phase 3 **COMPLETE** (`4/4`; `17/26` pre-Phase 5) — autopilot proceeding to Phase 4 (`4.1` 50-sloka pilot & lazy Hub integration)
-- **Current phase:** Phase 4 — 50-sloka pilot & lazy Hub integration
-- **Current step:** `4.1` Author/verify pilot batch 1 (**50 canonical slokas** across 5 chapters)
-- **Step status:** `[~]` in progress (autopilot)
-- **Next action:** Proof remaining 35 pilot slokas from `san_0570.pdf` high-res scans (`visasi` pp.200–201 #25–30, `bhakti` pp.510–513 #1–10, `mahabbat` pp.650–653 #7–16, `suhagani` pp.780–782 #10–18), expand lexicon, author Hindi/English line translations, poetic translations & commentary, build generators, integrate lazy-loaded `saami` into Hub + `audit_all_translations.py`.
-- **Canonical slokas ingested / verified:** `15 / ~2,100–2,400` (Pilot target: `50` across 5 chapters)
-- **Thematic chapters (*angs*) built:** `0 / 21` (21-chapter taxonomy locked from `san_0570.pdf`)
-- **Blockers:** none
+- **Overall state:** Phase 4 **COMPLETE** (`5/5`; `22/26` pre-Phase 5) — **50 authenticated slokas across 5 chapters LIVE in Hub & passing strict 6-poet audit (`1,678/1,678`)**; ready for Phase 5 Batch `5.1`
+- **Current phase:** Phase 5 — Incremental full-corpus expansion (`100–200` visually proofed slokas per batch)
+- **Current step:** `5.1` Expand `maya` (`Maya (Alif)` remaining + `Maya (Be)`) and `avidya` from `san_0570.pdf`
+- **Step status:** `[ ]` pending
+- **Next action:** Continue visual PDF proofing of `san_0570.pdf` batch by batch (`5.1`–`5.12`) until all 21 chapters (~2,100–2,400 slokas) are transcribed, glossed, compiled, and strictly audited. Update `index.html`/`hub_manifest.js` pilot badge & `README.md`/`AGENTS.md` counts in Phase 6 (and periodically after major batches).
+- **Canonical slokas ingested / verified:** `50 / ~2,100–2,400` (`5` live chapters: `maya` 15, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
+- **Thematic chapters (*angs*) built:** `5 / 21` (all 5 passing strict whole-site audit with `0` failures, `0` warnings, `0` Arabic)
+- **Blockers:** none (Phase 5 requires sequential high-res PDF proofing of remaining ~890 pages of `san_0570.pdf`; never ingest unproofed noisy OCR)
 - **Last updated:** 2026-12-23
-- **Working tree note:** Phase 3 commit follows immediately in autopilot mode. Zero existing site/poet files modified yet.
+- **Working tree note:** Phase 4 release commit follows immediately and is pushed to `origin/main`. Large PDF/OCR downloads stay out of git (re-fetchable from Archive.org URLs in `data/saami/raw/provenance_manifest.json`).
 
 ### Pause / Resume Protocol
 
@@ -37,10 +37,10 @@
 | Phase 1 — Transliterator & raw extraction | 4 | 4 | Complete |
 | Phase 2 — Census, dedup & chapter taxonomy | 3 | 3 | Complete |
 | Phase 3 — Sindhi lexicon & gloss pipeline | 4 | 4 | Complete |
-| Phase 4 — 50-sloka pilot & lazy Hub integration | 0 | 5 | In progress |
-| Phase 5 — Full-corpus batches (100–200 each) | 0 | TBD | Pending |
+| Phase 4 — 50-sloka pilot & lazy Hub integration | 5 | 5 | Complete |
+| Phase 5 — Full-corpus batches (100–200 each) | 0 | 12 | Pending (queue defined) |
 | Phase 6 — Final verification & release | 0 | 4 | Pending |
-| **Total (pre-Phase 5)** | **17** | **26** | **Phase 3 Complete** |
+| **Total (pre-Phase 5)** | **22** | **26** | **Phase 4 Live** |
 
 ---
 
@@ -82,15 +82,28 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 4 — 50-sloka pilot & lazy Hub integration
 
-- [ ] **4.1** Author/verify pilot batch 1 (**50 canonical slokas**) across core thematic chapters with full HI/EN glosses, explicit line translations, poetic translations, and commentary.
-- [ ] **4.2** Build generators (`05_build_saami_manifest.py`, `06_compile_saami_markdown.py`, `07_format_saami_web_data.py`) producing `saami_manifest.js`, `saami_data.js`, `saami_data.json`, and `content/saami/*.md`.
-- [ ] **4.3** Integrate `saami` as 6th poet into `data/hub_manifest.js`, `index.html`, and `assets/js/app.js` (lazy-loading `saami_data.js` on `#/saami/`, loading/error states, implosive folding in search/loose matching).
-- [ ] **4.4** Add `saami` to `scripts/audit_all_translations.py` (with `— [श्लोक N]` structural marker exclusion + 0 Arabic leakage check), add `scripts/saami/verify_saami.py`, run strict gate, simulate `buildLineTranslations` & `showWordPopover`, check `git diff --check`.
-- [ ] **4.5** Phase 4 checkpoint — stop for user review of live 50-sloka pilot before scaling.
+- [x] **4.1** Author/verify pilot batch 1 (**50 canonical slokas**) across core thematic chapters with full HI/EN glosses, explicit line translations, poetic translations, and commentary.
+- [x] **4.2** Build generators (`05_build_saami_manifest.py`, `06_compile_saami_markdown.py`, `07_format_saami_web_data.py`) producing `saami_manifest.js`, `saami_data.js`, `saami_data.json`, and `content/saami/*.md`.
+- [x] **4.3** Integrate `saami` as 6th poet into `data/hub_manifest.js`, `index.html`, and `assets/js/app.js` (lazy-loading `saami_data.js` on `#/saami/`, loading/error states, implosive folding in search/loose matching).
+- [x] **4.4** Add `saami` to `scripts/audit_all_translations.py` (with `— [श्लोक N]` structural marker exclusion + 0 Arabic leakage check), add `scripts/saami/verify_saami.py`, run strict gate, simulate `buildLineTranslations` & `showWordPopover`, check `git diff --check`.
+- [x] **4.5** Phase 4 checkpoint — live 50-sloka pilot verified, committed & pushed in autopilot mode.
 
 ### Phase 5 — Full-corpus batches (100–200 slokas per milestone)
 
-*(Batch checklist rows will be populated after Phase 2 locks the exact chapter taxonomy and census.)*
+Every batch must visually proof `san_0570.pdf` scans (never blind noisy OCR), expand `saami_lexicon.json`, regenerate JS/JSON/MD from source, run `python3 scripts/saami/verify_saami.py`, pass `audit_all_translations.py --strict`, and check `git diff --check`.
+
+- [ ] **5.1** Part 1 — Finish `maya` (`Maya (Alif)` remainder + `Maya (Be)`, `san_0570.pdf` pp.21+)
+- [ ] **5.2** Part 1 — `avidya` (Alif / Be)
+- [ ] **5.3** Part 1 — `murkha` (Alif / Be)
+- [ ] **5.4** Part 1 — `agyani` (Alif / Be)
+- [ ] **5.5** Part 1 — Finish `visasi` (Alif / Be) & `bhavna` (Alif / Be)
+- [ ] **5.6** Part 1 — `sadh_mahima` & `satsang_mahima` (Alif / Be)
+- [ ] **5.7** Part 1 — `gurmukh`, `ishwar_mahima`, & `upadesh` (Alif / Be, through PDF p.508)
+- [ ] **5.8** Part 2 — Finish `bhakti` (PDF p.514+) & `sika`
+- [ ] **5.9** Part 2 — `nehu` & finish `mahabbat`
+- [ ] **5.10** Part 2 — `ishq_ashiq` & finish `suhagani`
+- [ ] **5.11** Part 2 — `lakhan` & `dardvand`
+- [ ] **5.12** Part 2 — `avadhut` & `sant` (through PDF p.927, book p.418 #92); monitor `saami_data.js` size for per-chapter lazy chunking if >8 MB.
 
 ### Phase 6 — Whole-site final verification & release
 
@@ -140,3 +153,4 @@ Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and b
 | 2026-12-23 | 1.4 | `docs/SAAMI_TRACKER.md` | Re-ran `test_translit.py` (`9/9` OK), zero-Arabic/NFC/double-matra/Deva-in-Roman assertions on `verified_slokas_raw.json` (15 slokas) & `san0570_toc_estimate.json` (`932` pp.), `git status --short`, `git diff --check` | Phase 1 checkpoint **COMPLETE** (`4/4`); stopped at Phase 1 gate before Phase 2 (`2.1`) |
 | 2026-12-23 | 2.1–2.3 | `scripts/saami/01_ingest_sources.py`, `scripts/saami/02_build_census_and_sections.py`, `data/saami/saami_taxonomy.json`, `data/saami/raw/{verified_slokas_raw,census_dedup_report}.json`, `docs/SAAMI_TRACKER.md` | Mapped all 932 pp. of `san_0570` (`Part 1` pp.16–508 = 493 pp., divider p.509, `Part 2` pp.510–927 = 418 pp. → `~2,100–2,400` slokas); spot-checked PDF pp.20, 200–201, 505–516, 650–651, 780–781, 865–870, 927–932; resolved `Maya (Alif)` #13 `fn.3` (`يُؤمِ` → `यूमि`); locked 21-chapter taxonomy + 50-sloka pilot allocation across 5 chapters; `test_translit.py` `9/9` OK; 0 exact dups, 0 Arabic | Phase 2 **COMPLETE** (`3/3`); committing & pushing in autopilot before Phase 3 |
 | 2026-12-23 | 3.1–3.4 | `scripts/saami/03_build_saami_lexicon.py`, `scripts/saami/saami_gloss_engine.py`, `data/saami/gloss_repair_map.json`, `data/saami/saami_lexicon.json`, `data/saami/raw/word_frequency.json`, `docs/SAAMI_TRACKER.md` | Built frequency inventory (`398` tokens, `189` unique words), `200`-entry vetted Sindhi lexicon (`100%` coverage), context override map, and gloss engine matching `app.js` nested-paren `buildLineWordMap` with 1-to-1 HI/EN pair parity; self-test passed (`15` slokas, `59` lines, `0` errors, `0` Arabic, `0` Deva-in-EN) | Phase 3 **COMPLETE** (`4/4`); committing & pushing in autopilot before Phase 4 |
+| 2026-12-23 | 4.1–4.5 | `scripts/saami/{03_build_saami_lexicon,03b_pilot_lexicon_entries,04_pilot_chapters_part1,04_pilot_chapters_part2,04_build_pilot_dataset,05_build_saami_manifest,06_compile_saami_markdown,07_format_saami_web_data,verify_saami}.py`, `data/saami/{pilot_50_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_manifest,saami_data}.js`, `data/saami/raw/word_frequency.json`, `content/saami/*.md`, `data/hub_manifest.js`, `index.html`, `assets/css/style.css`, `assets/js/app.js`, `scripts/audit_all_translations.py`, `docs/SAAMI_TRACKER.md` | Visually proofed 35 additional `san_0570.pdf` slokas (`visasi` pp.200–201, `bhakti` pp.510–513, `mahabbat` pp.650–653, `suhagani` pp.780–782) + 15 `maya` = **50 authentic slokas, 193 verse lines, 50 structural markers, 614 lexicon entries (100% coverage), 5 Markdown editions**; wired lazy-loaded `saami` (`saami_manifest.js` `4 KB` eager, `saami_data.js` `287 KB` lazy) + implosive search folding (`ॻ→ग ॼ→ज ॾ→ड ॿ→ब`); `verify_saami.py` PASS (`86` NFC implosives, `0` Arabic); `audit_all_translations.py --strict --summary` PASS (`6/6` poets, **`1678/1678`** works, `0` failures, `0` warnings); `test_translit.py` `9/9` OK; HTML check (`81` unique IDs, `saami_data.js` NOT eager) & popover sim (`1298/1298` clickable words resolved, `0` misses) OK; `git diff --check` clean | Phase 4 **COMPLETE & LIVE** (`5/5`); Phase 5 batch queue (`5.1–5.12`) defined for remaining ~2,050–2,350 slokas |
