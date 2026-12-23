@@ -8,16 +8,16 @@
 
 ## Current Status
 
-- **Overall state:** Phase 5 **IN PROGRESS** (`5.1` complete, `5.2` active) — **188 authenticated slokas live** across **6/21 chapters** (`maya` **107/107**, `avidya` 46, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9) & strict 6-poet gate PASS (`1,679/1,679`)
+- **Overall state:** Phase 5 **IN PROGRESS** (`5.1` & `5.2` **COMPLETE**; advancing to `5.3` `murkha`) — **222 authenticated slokas live** across **6/21 chapters** (`maya` **107/107**, `avidya` **80/80** [excl. faded `#31/#40`], `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9) & strict 6-poet gate PASS (`1,679/1,679`)
 - **Current phase:** Phase 5 — Incremental full-corpus expansion (`100–200` visually proofed slokas per batch)
-- **Current step:** `5.2` Part 1 — `avidya` (`Avidya (Alif)` #1–48 done excl. faded `#31/#40`; `#49–57` + `Avidya (Be)` pending, `san_0570.pdf` pp.68+)
-- **Step status:** `[~]` in progress
-- **Next action:** Visually proof & ingest `Avidya (Alif)` #49–57 + `Avidya (Be)` #1–18 (`san_0570.pdf` pp.68–76), then finish `Avidya (Be)`.
-- **Canonical slokas ingested / verified:** `188 / ~2,100–2,400` (`6` live chapters: `maya` **107 complete**, `avidya` 46, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
-- **Thematic chapters (*angs*) built:** `6 / 21` (`maya` 100% complete; all 6 passing strict whole-site audit with `0` failures, `0` warnings, `0` Arabic)
-- **Blockers:** none (`Avidya (Alif)` `#31` p.62 & `#40` p.65 have faded ink in `san_0570` scan and are explicitly deferred for secondary witness check rather than guessed)
+- **Current step:** `5.3` Part 1 — `murkha` (Chapter 7 `saami_ang_07_murkha`, `san_0570.pdf` pp.80+)
+- **Step status:** `[ ]` pending (starting next)
+- **Next action:** Visually proof `Murkha` #1–21+ at high res (`san_0570.pdf` pp.80–86+) and add Chapter 7 (`saami_ang_07_murkha`).
+- **Canonical slokas ingested / verified:** `222 / ~2,100–2,400` (`6` live chapters: `maya` **107 complete**, `avidya` **80 complete**, `visasi` 6, `bhakti` 10, `mahabbat` 10, `suhagani` 9)
+- **Thematic chapters (*angs*) built:** `6 / 21` (`maya` & `avidya` 100% complete; all 6 passing strict whole-site audit with `0` failures, `0` warnings, `0` Arabic)
+- **Blockers:** none (`Avidya (Alif)` `#31` p.62 & `#40` p.65 remain explicitly deferred for secondary witness check rather than guessed)
 - **Last updated:** 2026-12-23
-- **Working tree note:** Batch `5.2b` (`Avidya (Alif)` #25–48) verified and committed cleanly.
+- **Working tree note:** Batch `5.2` (`avidya` 80 complete) verified and committed cleanly.
 
 ### Pause / Resume Protocol
 
@@ -96,7 +96,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 Every batch must visually proof `san_0570.pdf` scans (never blind noisy OCR), expand `saami_lexicon.json`, regenerate JS/JSON/MD from source, run `python3 scripts/saami/verify_saami.py`, pass `audit_all_translations.py --strict`, and check `git diff --check`.
 
 - [x] **5.1** Part 1 — Finish `maya` (**COMPLETE 107/107**: `Maya (Alif)` #1–36 + `Maya (Be)` #1–71, `san_0570.pdf` pp.16–51)
-- [~] **5.2** Part 1 — `avidya` (`Avidya (Alif)` #1–48 DONE excl. deferred `#31/#40`; #49–57 + `Avidya (Be)` pending, `san_0570.pdf` pp.68+)
+- [x] **5.2** Part 1 — `avidya` (**COMPLETE 80 slokas**: `Avidya (Alif)` #1–57 excl. faded `#31/#40` + `Avidya (Be)` #1–25, `san_0570.pdf` pp.52–79)
 - [ ] **5.3** Part 1 — `murkha` (Alif / Be)
 - [ ] **5.4** Part 1 — `agyani` (Alif / Be)
 - [ ] **5.5** Part 1 — Finish `visasi` (Alif / Be) & `bhavna` (Alif / Be)
@@ -166,3 +166,4 @@ Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and b
 | 2026-12-23 | `5.1d` (`Maya (Be)` #49–71 — `5.1` DONE!) | `scripts/saami/batches/{__init__,maya_be_49_71}.py`, `data/saami/lexicon_additions/maya_be_49_71.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `data/hub_manifest.js`, `content/saami/Saami_Maya_Trilingual.md`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.44–51 at high res (`Maya (Be)` #49–71, 23 slokas); added 116 vetted Sindhi lexicon entries (1,294 total, 100% coverage); `verify_saami.py` + full 6-poet `audit_all_translations.py --strict --summary` PASS (`1,678/1,678`, 0 failures, 0 warnings, 0 Arabic); `git diff --check` clean | **`maya` 107/107 COMPLETE (`5.1` DONE, 142 slokas live!)**; advancing to `5.2` `avidya` |
 | 2026-12-23 | `5.2a` (`Avidya (Alif)` #1–24 — Chapter 6 live) | `scripts/saami/batches/{__init__,avidya_alif_01_24}.py`, `data/saami/lexicon_additions/avidya_alif_01_24.json`, `data/saami/{saami_taxonomy,saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `content/saami/Saami_Avidya_Trilingual.md`, `scripts/audit_all_translations.py`, `data/hub_manifest.js`, `index.html`, `assets/js/app.js`, `docs/SAAMI_TRACKER.md` | Added 6th live chapter `saami_ang_06_avidya` (`id: 6`); visually proofed `san_0570.pdf` pp.52–59 at high res (`Avidya (Alif)` #1–24); added 129 vetted Sindhi lexicon entries (1,423 total, 100% coverage); made `app.js` Saami header/description dynamic from `SAAMI_MANIFEST`; updated `index.html` & `hub_manifest.js` (`1,679`); full 6-poet strict audit PASS (`1,679/1,679`, 0 failures, 0 warnings, 0 Arabic); `git diff --check` clean | `6/21` chapters live, `166` slokas verified; advancing to `Avidya (Alif)` #25–57 |
 | 2026-12-23 | `5.2b` (`Avidya (Alif)` #25–48) | `scripts/saami/batches/{__init__,avidya_alif_25_48}.py`, `data/saami/lexicon_additions/avidya_alif_25_48.json`, `data/saami/{saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `content/saami/Saami_Avidya_Trilingual.md`, `scripts/audit_all_translations.py`, `data/hub_manifest.js`, `index.html`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.60–67 at high res (22 clear slokas; deferred faded `#31` p.62 & `#40` p.65 for secondary witness); added 108 vetted Sindhi lexicon entries (1,531 total, 100% coverage); updated `EXPECTED_TOTAL_WORKS = 1679`; full 6-poet strict audit PASS (`1,679/1,679`, 0 failures, 0 warnings, 0 Arabic); `git diff --check` clean | `188` slokas live (`avidya` 46); advancing to `Avidya (Alif)` #49–57 + `Avidya (Be)` |
+| 2026-12-23 | `5.2c–d` (`Avidya` complete — `5.2` DONE!) | `scripts/saami/batches/{__init__,avidya_alif_49_be_18,avidya_be_19_25}.py`, `data/saami/lexicon_additions/avidya_final.json`, `data/saami/{saami_taxonomy,saami_corpus_source,saami_lexicon,saami_data}.json`, `data/saami/{saami_data,saami_manifest}.js`, `data/saami/raw/word_frequency.json`, `content/saami/Saami_Avidya_Trilingual.md`, `data/hub_manifest.js`, `index.html`, `docs/SAAMI_TRACKER.md` | Visually proofed `san_0570.pdf` pp.68–79 at high res (`Avidya (Alif)` #49–57 + `Avidya (Be)` #1–25, 34 slokas); added 207 vetted Sindhi lexicon entries (1,738 total, 100% coverage); `verify_saami.py` + full 6-poet strict audit PASS (`1,679/1,679`, 0 failures, 0 warnings, 0 Arabic); `git diff --check` clean | **`avidya` 80 COMPLETE (`5.2` DONE, 222 slokas live!)**; advancing to `5.3` `murkha` |

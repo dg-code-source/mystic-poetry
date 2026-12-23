@@ -110,10 +110,10 @@ window.SAAMI_MANIFEST = [
     "genre_label": "अविदिया (अलिफ़/बे)",
     "id": 6,
     "title": "अविदिया प्रकरण 1: हीअ कंहिं लाई आहे, अविदिया ॾाइणि जीअ खे",
-    "theme": "अविद्या, अज्ञान-भ्रम और विवेक-जागृति (भाग 1, अलिफ़ 1–48; #31 व #40 द्वितीय साक्ष्य प्रतीक्षित)",
-    "theme_en": "Avidya, Nescience and Awakening of Discernment (Part 1, Alif #1–48; #31 & #40 deferred)",
+    "theme": "अविद्या, अज्ञान-भ्रम और विवेक-जागृति (भाग 1, अलिफ़ 1–57 व बे 1–25 — सम्पूर्ण)",
+    "theme_en": "Avidya, Nescience and Awakening of Discernment (Part 1, Alif #1–57 & Be #1–25 — Complete)",
     "first_line": "हीअ कंहिं लाई आहे, अविदिया ॾाइणि जीअ खे,",
-    "sloka_count": 46,
+    "sloka_count": 80,
     "tags": [
       "avidya",
       "ignorance",

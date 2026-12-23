@@ -72,8 +72,8 @@
       "label_hi": "अविदिया (अलिफ़/बे)",
       "label_en": "Avidya (Ignorance)",
       "pdf_start": 52,
-      "pdf_end": null,
-      "status": "in_progress"
+      "pdf_end": 79,
+      "status": "complete"
     },
     {
       "order": 3,
@@ -81,9 +81,9 @@
       "part": 1,
       "label_hi": "मूरख (अलिफ़/बे)",
       "label_en": "Murkha (The Deluded Mind)",
-      "pdf_start": null,
+      "pdf_start": 80,
       "pdf_end": null,
-      "status": "planned"
+      "status": "in_progress"
     },
     {
       "order": 4,
