@@ -8,16 +8,16 @@
 
 ## Current Status
 
-- **Overall state:** Phase 2 **COMPLETE** (`3/3`; `13/26` pre-Phase 5) — autopilot proceeding to Phase 3 (`3.1`)
-- **Current phase:** Phase 3 — Sindhi lexicon & gloss pipeline
-- **Current step:** `3.1` Build corpus frequency-sorted word inventory
+- **Overall state:** Phase 3 **COMPLETE** (`4/4`; `17/26` pre-Phase 5) — autopilot proceeding to Phase 4 (`4.1` 50-sloka pilot & lazy Hub integration)
+- **Current phase:** Phase 4 — 50-sloka pilot & lazy Hub integration
+- **Current step:** `4.1` Author/verify pilot batch 1 (**50 canonical slokas** across 5 chapters)
 - **Step status:** `[~]` in progress (autopilot)
-- **Next action:** Build `scripts/saami/03_build_saami_lexicon.py` (frequency inventory + vetted Sindhi lexicon seeded from shared repo terms + morphology table) and `scripts/saami/saami_gloss_engine.py` + `gloss_repair_map.json`.
+- **Next action:** Proof remaining 35 pilot slokas from `san_0570.pdf` high-res scans (`visasi` pp.200–201 #25–30, `bhakti` pp.510–513 #1–10, `mahabbat` pp.650–653 #7–16, `suhagani` pp.780–782 #10–18), expand lexicon, author Hindi/English line translations, poetic translations & commentary, build generators, integrate lazy-loaded `saami` into Hub + `audit_all_translations.py`.
 - **Canonical slokas ingested / verified:** `15 / ~2,100–2,400` (Pilot target: `50` across 5 chapters)
 - **Thematic chapters (*angs*) built:** `0 / 21` (21-chapter taxonomy locked from `san_0570.pdf`)
 - **Blockers:** none
 - **Last updated:** 2026-12-23
-- **Working tree note:** Phase 2 commit follows immediately in autopilot mode. Large PDF/OCR downloads stay out of git in conversation `scratch/`. Zero existing site/poet files modified yet.
+- **Working tree note:** Phase 3 commit follows immediately in autopilot mode. Zero existing site/poet files modified yet.
 
 ### Pause / Resume Protocol
 
@@ -36,11 +36,11 @@
 | Phase 0 — Source access & provenance | 4 | 4 | Complete |
 | Phase 1 — Transliterator & raw extraction | 4 | 4 | Complete |
 | Phase 2 — Census, dedup & chapter taxonomy | 3 | 3 | Complete |
-| Phase 3 — Sindhi lexicon & gloss pipeline | 0 | 4 | In progress |
-| Phase 4 — 50-sloka pilot & lazy Hub integration | 0 | 5 | Pending |
+| Phase 3 — Sindhi lexicon & gloss pipeline | 4 | 4 | Complete |
+| Phase 4 — 50-sloka pilot & lazy Hub integration | 0 | 5 | In progress |
 | Phase 5 — Full-corpus batches (100–200 each) | 0 | TBD | Pending |
 | Phase 6 — Final verification & release | 0 | 4 | Pending |
-| **Total (pre-Phase 5)** | **13** | **26** | **Phase 2 Complete** |
+| **Total (pre-Phase 5)** | **17** | **26** | **Phase 3 Complete** |
 
 ---
 
@@ -75,10 +75,10 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 3 — Sindhi lexicon & gloss pipeline
 
-- [ ] **3.1** Build corpus frequency-sorted word inventory.
-- [ ] **3.2** Seed `data/saami/saami_lexicon.json` (*Sami Lughat* meanings freshly written in HI/EN + vetted shared repo terms + Sindhi postposition/verb table).
-- [ ] **3.3** Implement `scripts/saami/saami_gloss_engine.py`, `gloss_repair_map.json`, and gloss validators.
-- [ ] **3.4** Phase 3 checkpoint — stop for user review.
+- [x] **3.1** Build corpus frequency-sorted word inventory.
+- [x] **3.2** Seed `data/saami/saami_lexicon.json` (*Sami Lughat* meanings freshly written in HI/EN + vetted shared repo terms + Sindhi postposition/verb table).
+- [x] **3.3** Implement `scripts/saami/saami_gloss_engine.py`, `gloss_repair_map.json`, and gloss validators.
+- [x] **3.4** Phase 3 checkpoint — stop for user review (autopilot mode authorized; committed & pushed before Phase 4).
 
 ### Phase 4 — 50-sloka pilot & lazy Hub integration
 
@@ -139,3 +139,4 @@ Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and b
 | 2026-12-23 | 1.3 | `scripts/saami/01_ingest_sources.py`, `data/saami/raw/verified_slokas_raw.json`, `data/saami/raw/san0570_toc_estimate.json`, `docs/SAAMI_TRACKER.md` | Fetched `san_0570.pdf` (`11,764,111 B`, sha256 `2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508`, **932 pp.** with full *erab* vowels, critical apparatus `ڪو`/`گر`/`گيا`, and built-in *Sami Lughat*) to `scratch/`; inspected PDF pp. 1–20 at high res; transcribed & proofed `Maya (Alif)` slokas #1–15 (fixed `संसारु`, `जीती`, `कीन`, flagged #13 fn.3 token for Phase 2 secondary check); ran `01_ingest_sources.py` + zero-Arabic assertions + `git diff --check` | Complete: 15 verified pure-Devanagari slokas, `0` Arabic codepoints, `22` flagged ambiguous tokens; ready for `1.4` checkpoint |
 | 2026-12-23 | 1.4 | `docs/SAAMI_TRACKER.md` | Re-ran `test_translit.py` (`9/9` OK), zero-Arabic/NFC/double-matra/Deva-in-Roman assertions on `verified_slokas_raw.json` (15 slokas) & `san0570_toc_estimate.json` (`932` pp.), `git status --short`, `git diff --check` | Phase 1 checkpoint **COMPLETE** (`4/4`); stopped at Phase 1 gate before Phase 2 (`2.1`) |
 | 2026-12-23 | 2.1–2.3 | `scripts/saami/01_ingest_sources.py`, `scripts/saami/02_build_census_and_sections.py`, `data/saami/saami_taxonomy.json`, `data/saami/raw/{verified_slokas_raw,census_dedup_report}.json`, `docs/SAAMI_TRACKER.md` | Mapped all 932 pp. of `san_0570` (`Part 1` pp.16–508 = 493 pp., divider p.509, `Part 2` pp.510–927 = 418 pp. → `~2,100–2,400` slokas); spot-checked PDF pp.20, 200–201, 505–516, 650–651, 780–781, 865–870, 927–932; resolved `Maya (Alif)` #13 `fn.3` (`يُؤمِ` → `यूमि`); locked 21-chapter taxonomy + 50-sloka pilot allocation across 5 chapters; `test_translit.py` `9/9` OK; 0 exact dups, 0 Arabic | Phase 2 **COMPLETE** (`3/3`); committing & pushing in autopilot before Phase 3 |
+| 2026-12-23 | 3.1–3.4 | `scripts/saami/03_build_saami_lexicon.py`, `scripts/saami/saami_gloss_engine.py`, `data/saami/gloss_repair_map.json`, `data/saami/saami_lexicon.json`, `data/saami/raw/word_frequency.json`, `docs/SAAMI_TRACKER.md` | Built frequency inventory (`398` tokens, `189` unique words), `200`-entry vetted Sindhi lexicon (`100%` coverage), context override map, and gloss engine matching `app.js` nested-paren `buildLineWordMap` with 1-to-1 HI/EN pair parity; self-test passed (`15` slokas, `59` lines, `0` errors, `0` Arabic, `0` Deva-in-EN) | Phase 3 **COMPLETE** (`4/4`); committing & pushing in autopilot before Phase 4 |

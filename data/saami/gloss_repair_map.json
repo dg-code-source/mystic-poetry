@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "description": "Context-specific gloss overrides keyed by 'uid|line_idx|word' or 'word' for Sindhi homographs (e.g., viñāī = loses vs plays a drum).",
+  "overrides": {
+    "saami_maya_alif_006|3|विञाई": {
+      "roman": "vajhāī",
+      "hi": "बजाता है (विजय-नगाड़ा बजाना)",
+      "en": "sounds, beats (the victory drum)"
+    },
+    "saami_maya_alif_006|0|विधा": {
+      "roman": "vidhā",
+      "hi": "डाल दिए (बहुवचन)",
+      "en": "cast, thrust (pl.)"
+    },
+    "saami_maya_alif_001|0|करे": {
+      "roman": "kare",
+      "hi": "करके",
+      "en": "making, rendering"
+    },
+    "saami_maya_alif_007|1|करे": {
+      "roman": "kare",
+      "hi": "करके, रचकर",
+      "en": "doing, fashioning"
+    }
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "schema_version": "1.0",
+  "source_slokas": 15,
+  "total_tokens": 398,
+  "unique_words": 189,
+  "frequencies": [
+    {
+      "word": "में",
+      "count": 18
+    },
+    {
+      "word": "सामी",
+      "count": 14
+    },
+    {
+      "word": "माया",
+      "count": 14
+    },
+    {
+      "word": "पाण",
+      "count": 13
+    },
+    {
+      "word": "खे",
+      "count": 10
+    },
+    {
+      "word": "जी",
+      "count": 8
+    },
+    {
+      "word": "अण",
+      "count": 7
+    },
+    {
+      "word": "जीउ",
+      "count": 6
+    },
+    {
+      "word": "भुलाई",
+      "count": 6
+    },
+    {
+      "word": "विधो",
+      "count": 6
+    },
+    {
+      "word": "परबलु",
+      "count": 6
+    },
+    {
+      "word": "जंहिं",
+      "count": 6
+    },
+    {
+      "word": "भरम",
+      "count": 5
+    },
+    {
+      "word": "पाई",
+      "count": 5
+    },
+    {
+      "word": "जो",
+      "count": 5
+    },
+    {
+      "word": "सां",
+      "count": 4
+    },
+    {
+      "word": "अविदिया",
+      "count": 4
+    },
+    {
+      "word": "हूंदो",
+      "count": 4
+    },
+    {
+      "word": "न",
+      "count": 4
+    },
+    {
+      "word": "कीनकी",
+      "count": 4
+    },
+    {
+      "word": "मुंहं",
+      "count": 4
+    },
+    {
+      "word": "मड़हीअ",
+      "count": 4
+    },
+    {
+      "word": "जाॻी",
+      "count": 4
+    },
+    {
+      "word": "महान",
+      "count": 4
+    },
+    {
+      "word": "चलु",
+      "count": 4
+    },
+    {
+      "word": "महबूबनि",
+      "count": 4
+    },
+    {
+      "word": "हूंदी",
+      "count": 3
+    },
+    {
+      "word": "कलिपत",
+      "count": 3
+    },
+    {
+      "word": "सभु",
+      "count": 3
+    },
+    {
+      "word": "ॾिसी",
+      "count": 3
+    },
+    {
+      "word": "विञाई",
+      "count": 3
+    },
+    {
+      "word": "निंद",
+      "count": 3
+    },
+    {
+      "word": "जीअ",
+      "count": 3
+    },
+    {
+      "word": "जहान",
+      "count": 3
+    },
+    {
+      "word": "नाना",
+      "count": 3
+    },
+    {
+      "word": "बिना",
+      "count": 3
+    },
+    {
+      "word": "भुलायो",
+      "count": 3
+    },
+    {
+      "word": "खों",
+      "count": 3
+    },
+    {
+      "word": "ख़ललु",
+      "count": 3
+    },
+    {
+      "word": "को",
+      "count": 3
+    },
+    {
+      "word": "रहे",
+      "count": 3
+    },
+    {
+      "word": "करे",
+      "count": 2
+    },
+    {
+      "word": "पटु",
+      "count": 2
+    },
+    {
+      "word": "ॾेई",
+      "count": 2
+    },
+    {
+      "word": "जीअं",
+      "count": 2
+    },
+    {
+      "word": "नांगु",
+      "count": 2
+    },
+    {
+      "word": "नोड़ीअ",
+      "count": 2
+    },
+    {
+      "word": "दरियाह",
+      "count": 2
+    },
+    {
+      "word": "ग़ोता",
+      "count": 2
+    },
+    {
+      "word": "नितु",
+      "count": 2
+    },
+    {
+      "word": "खाई",
+      "count": 2
+    },
+    {
+      "word": "सतिगुरु",
+      "count": 2
+    },
+    {
+      "word": "जाॻाई",
+      "count": 2
+    },
+    {
+      "word": "वीठो",
+      "count": 2
+    },
+    {
+      "word": "पांहिंजो",
+      "count": 2
+    },
+    {
+      "word": "विधा",
+      "count": 2
+    },
+    {
+      "word": "ॾिसे",
+      "count": 2
+    },
+    {
+      "word": "कोनको",
+      "count": 2
+    },
+    {
+      "word": "सो",
+      "count": 2
+    },
+    {
+      "word": "जोड़ी",
+      "count": 2
+    },
+    {
+      "word": "दुख",
+      "count": 2
+    },
+    {
+      "word": "संसे",
+      "count": 2
+    },
+    {
+      "word": "मंझि",
+      "count": 2
+    },
+    {
+      "word": "आयो",
+      "count": 2
+    },
+    {
+      "word": "सतिगुर",
+      "count": 2
+    },
+    {
+      "word": "तॾे",
+      "count": 2
+    },
+    {
+      "word": "मनी",
+      "count": 2
+    },
+    {
+      "word": "अचलु",
+      "count": 2
+    },
+    {
+      "word": "भाउ",
+      "count": 2
+    },
+    {
+      "word": "चढ़ियो",
+      "count": 2
+    },
+    {
+      "word": "अमलु",
+      "count": 2
+    },
+    {
+      "word": "आहे",
+      "count": 2
+    },
+    {
+      "word": "से",
+      "count": 2
+    },
+    {
+      "word": "बाज़ी",
+      "count": 1
+    },
+    {
+      "word": "तुंहिंजी",
+      "count": 1
+    },
+    {
+      "word": "सिधि",
+      "count": 1
+    },
+    {
+      "word": "थी",
+      "count": 1
+    },
+    {
+      "word": "कलंक",
+      "count": 1
+    },
+    {
+      "word": "तो",
+      "count": 1
+    },
+    {
+      "word": "साजी",
+      "count": 1
+    },
+    {
+      "word": "कढीन",
+      "count": 1
+    },
+    {
+      "word": "पांहिंजी",
+      "count": 1
+    },
+    {
+      "word": "पाणही",
+      "count": 1
+    },
+    {
+      "word": "थो",
+      "count": 1
+    },
+    {
+      "word": "मिनथ",
+      "count": 1
+    },
+    {
+      "word": "मोताजी",
+      "count": 1
+    },
+    {
+      "word": "रिड़ही",
+      "count": 1
+    },
+    {
+      "word": "थिईं",
+      "count": 1
+    },
+    {
+      "word": "राज़ी",
+      "count": 1
+    },
+    {
+      "word": "तूं",
+      "count": 1
+    },
+    {
+      "word": "धरीन",
+      "count": 1
+    },
+    {
+      "word": "कोहु",
+      "count": 1
+    },
+    {
+      "word": "पियारु",
+      "count": 1
+    },
+    {
+      "word": "मोह",
+      "count": 1
+    },
+    {
+      "word": "अथेई",
+      "count": 1
+    },
+    {
+      "word": "संदो",
+      "count": 1
+    },
+    {
+      "word": "इसरारु",
+      "count": 1
+    },
+    {
+      "word": "सिपी",
+      "count": 1
+    },
+    {
+      "word": "संसारु",
+      "count": 1
+    },
+    {
+      "word": "करि",
+      "count": 1
+    },
+    {
+      "word": "ख़ुवारु",
+      "count": 1
+    },
+    {
+      "word": "मिरग",
+      "count": 1
+    },
+    {
+      "word": "तिरिशना",
+      "count": 1
+    },
+    {
+      "word": "जल",
+      "count": 1
+    },
+    {
+      "word": "त",
+      "count": 1
+    },
+    {
+      "word": "जुड़े",
+      "count": 1
+    },
+    {
+      "word": "पंहिंजो",
+      "count": 1
+    },
+    {
+      "word": "सुपने",
+      "count": 1
+    },
+    {
+      "word": "चई",
+      "count": 1
+    },
+    {
+      "word": "कोटा",
+      "count": 1
+    },
+    {
+      "word": "जनम",
+      "count": 1
+    },
+    {
+      "word": "लाही",
+      "count": 1
+    },
+    {
+      "word": "जंहिंके",
+      "count": 1
+    },
+    {
+      "word": "मों",
+      "count": 1
+    },
+    {
+      "word": "विही",
+      "count": 1
+    },
+    {
+      "word": "नगारो",
+      "count": 1
+    },
+    {
+      "word": "निरबाण",
+      "count": 1
+    },
+    {
+      "word": "जा",
+      "count": 1
+    },
+    {
+      "word": "रूप",
+      "count": 1
+    },
+    {
+      "word": "रची",
+      "count": 1
+    },
+    {
+      "word": "तंतु",
+      "count": 1
+    },
+    {
+      "word": "नाही",
+      "count": 1
+    },
+    {
+      "word": "पाणो",
+      "count": 1
+    },
+    {
+      "word": "वाणो",
+      "count": 1
+    },
+    {
+      "word": "मति",
+      "count": 1
+    },
+    {
+      "word": "सुखो",
+      "count": 1
+    },
+    {
+      "word": "वधाई",
+      "count": 1
+    },
+    {
+      "word": "ॾिसबी",
+      "count": 1
+    },
+    {
+      "word": "डोड़ूं",
+      "count": 1
+    },
+    {
+      "word": "ॾहकायो",
+      "count": 1
+    },
+    {
+      "word": "ॻुणतीअ",
+      "count": 1
+    },
+    {
+      "word": "लेखे",
+      "count": 1
+    },
+    {
+      "word": "समझायो",
+      "count": 1
+    },
+    {
+      "word": "सुमझी",
+      "count": 1
+    },
+    {
+      "word": "सुरझियो",
+      "count": 1
+    },
+    {
+      "word": "सरूप",
+      "count": 1
+    },
+    {
+      "word": "दबही",
+      "count": 1
+    },
+    {
+      "word": "नारीअ",
+      "count": 1
+    },
+    {
+      "word": "बालकु",
+      "count": 1
+    },
+    {
+      "word": "विञायो",
+      "count": 1
+    },
+    {
+      "word": "जाॻायो",
+      "count": 1
+    },
+    {
+      "word": "कठो",
+      "count": 1
+    },
+    {
+      "word": "रहियो",
+      "count": 1
+    },
+    {
+      "word": "जीती",
+      "count": 1
+    },
+    {
+      "word": "वञी",
+      "count": 1
+    },
+    {
+      "word": "ख़ौफ़ु",
+      "count": 1
+    },
+    {
+      "word": "उथंदे",
+      "count": 1
+    },
+    {
+      "word": "विहंदे",
+      "count": 1
+    },
+    {
+      "word": "छॾे",
+      "count": 1
+    },
+    {
+      "word": "गुरमुखु",
+      "count": 1
+    },
+    {
+      "word": "ॾिनो",
+      "count": 1
+    },
+    {
+      "word": "पतलु",
+      "count": 1
+    },
+    {
+      "word": "विरलो",
+      "count": 1
+    },
+    {
+      "word": "जनु",
+      "count": 1
+    },
+    {
+      "word": "गुर",
+      "count": 1
+    },
+    {
+      "word": "गियान",
+      "count": 1
+    },
+    {
+      "word": "तरी",
+      "count": 1
+    },
+    {
+      "word": "सघे",
+      "count": 1
+    },
+    {
+      "word": "कोन",
+      "count": 1
+    },
+    {
+      "word": "सदा",
+      "count": 1
+    },
+    {
+      "word": "साधक",
+      "count": 1
+    },
+    {
+      "word": "जोॻी",
+      "count": 1
+    },
+    {
+      "word": "जती",
+      "count": 1
+    },
+    {
+      "word": "यूमि",
+      "count": 1
+    },
+    {
+      "word": "भुलाया",
+      "count": 1
+    },
+    {
+      "word": "काया",
+      "count": 1
+    },
+    {
+      "word": "छॾाया",
+      "count": 1
+    },
+    {
+      "word": "छुटा",
+      "count": 1
+    },
+    {
+      "word": "ॼाणु",
+      "count": 1
+    },
+    {
+      "word": "सभकंहिं",
+      "count": 1
+    },
+    {
+      "word": "साखी",
+      "count": 1
+    },
+    {
+      "word": "साणु",
+      "count": 1
+    },
+    {
+      "word": "नज़र",
+      "count": 1
+    },
+    {
+      "word": "अचे",
+      "count": 1
+    },
+    {
+      "word": "कीन",
+      "count": 1
+    },
+    {
+      "word": "ॾिठा",
+      "count": 1
+    },
+    {
+      "word": "ॿुधा",
+      "count": 1
+    },
+    {
+      "word": "वहण",
+      "count": 1
+    },
+    {
+      "word": "वहाई",
+      "count": 1
+    },
+    {
+      "word": "विझी",
+      "count": 1
+    },
+    {
+      "word": "ॼारु",
+      "count": 1
+    },
+    {
+      "word": "भला",
+      "count": 1
+    },
+    {
+      "word": "पांहिंजा",
+      "count": 1
+    },
+    {
+      "word": "कीऊं",
+      "count": 1
+    },
+    {
+      "word": "काई",
+      "count": 1
+    },
+    {
+      "word": "कंहिंजी",
+      "count": 1
+    },
+    {
+      "word": "चले",
+      "count": 1
+    },
+    {
+      "word": "कान",
+      "count": 1
+    },
+    {
+      "word": "का",
+      "count": 1
+    }
+  ]
+}
