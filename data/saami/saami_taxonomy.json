@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "primary_source_id": "san_0570",
+  "total_chapters": 21,
+  "parts": {
+    "1": {
+      "title_hi": "भाग पहला",
+      "title_en": "Part 1",
+      "pdf_pages": "16-508",
+      "page_count": 493
+    },
+    "2": {
+      "title_hi": "भाग दूसरा",
+      "title_en": "Part 2",
+      "pdf_pages": "510-927",
+      "page_count": 418
+    },
+    "divider": {
+      "pdf_page": 509,
+      "note": "Part 2 title divider"
+    }
+  },
+  "corpus_tradition_reconciliation": {
+    "kauromal_1885_1892_tradition": 2100,
+    "hardwani_dli_foreword_tradition": "4,300+ (oral/expanded manuscripts)",
+    "san_0570_estimated_range": "2,100-2,400 (911 content PDF pages x ~2.5-3 slokas/page)",
+    "note": "Exact canonical count will be finalized only as each san_0570 chapter is visually proofed in Phase 5; never extrapolate unverified OCR rows into published works."
+  },
+  "structural_marker_convention": "— [श्लोक N]",
+  "pilot_50_allocation": [
+    {
+      "chapter_id": "maya",
+      "slokas_target": 15,
+      "pdf_pages": "16-20 (book pp.1-5, #1-15)"
+    },
+    {
+      "chapter_id": "visasi",
+      "slokas_target": 6,
+      "pdf_pages": "200-201 (book pp.185-186, #25-30)"
+    },
+    {
+      "chapter_id": "bhakti",
+      "slokas_target": 10,
+      "pdf_pages": "510-513 (book pp.1-4, #1-10)"
+    },
+    {
+      "chapter_id": "mahabbat",
+      "slokas_target": 10,
+      "pdf_pages": "650-653 (book pp.141-144, #7-16)"
+    },
+    {
+      "chapter_id": "suhagani",
+      "slokas_target": 9,
+      "pdf_pages": "780-782 (book pp.271-273, #10-18)"
+    }
+  ],
+  "chapters": [
+    {
+      "order": 1,
+      "id": "maya",
+      "part": 1,
+      "label_hi": "माया (अलिफ़/बे)",
+      "label_en": "Maya (Illusion)",
+      "pdf_start": 16,
+      "pdf_end": null,
+      "status": "pilot_active"
+    },
+    {
+      "order": 2,
+      "id": "avidya",
+      "part": 1,
+      "label_hi": "अविदिया (अलिफ़/बे)",
+      "label_en": "Avidya (Ignorance)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 3,
+      "id": "murkha",
+      "part": 1,
+      "label_hi": "मूरख (अलिफ़/बे)",
+      "label_en": "Murkha (The Deluded Mind)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 4,
+      "id": "agyani",
+      "part": 1,
+      "label_hi": "अज्ञानी (अलिफ़/बे)",
+      "label_en": "Agyani (The Unawakened)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 5,
+      "id": "visasi",
+      "part": 1,
+      "label_hi": "विसासी (अलिफ़/बे)",
+      "label_en": "Visasi (The Faithful)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "notes": "PDF p.200 (book p.185) confirmed inside Visasi (Alif) #25-30",
+      "status": "pilot_planned"
+    },
+    {
+      "order": 6,
+      "id": "bhavna",
+      "part": 1,
+      "label_hi": "भावना (अलिफ़/बे)",
+      "label_en": "Bhavna (Contemplative Attitude)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 7,
+      "id": "sadh_mahima",
+      "part": 1,
+      "label_hi": "साध महिमा (अलिफ़/बे)",
+      "label_en": "Sadh Mahima (Glory of the Saint)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 8,
+      "id": "satsang_mahima",
+      "part": 1,
+      "label_hi": "सतसंग महिमा (अलिफ़/बे)",
+      "label_en": "Satsang Mahima (Holy Company)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 9,
+      "id": "gurmukh",
+      "part": 1,
+      "label_hi": "गुरमुख (अलिफ़/बे)",
+      "label_en": "Gurmukh (The Guru-Centered Seeker)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 10,
+      "id": "ishwar_mahima",
+      "part": 1,
+      "label_hi": "ईश्वर महिमा (अलिफ़/बे)",
+      "label_en": "Ishwar Mahima (Glory of the Divine)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 11,
+      "id": "upadesh",
+      "part": 1,
+      "label_hi": "उपदेश (अलिफ़/बे)",
+      "label_en": "Upadesh (Spiritual Instruction)",
+      "pdf_start": null,
+      "pdf_end": 508,
+      "status": "planned"
+    },
+    {
+      "order": 12,
+      "id": "bhakti",
+      "part": 2,
+      "label_hi": "भगती",
+      "label_en": "Bhakti (Devotion)",
+      "pdf_start": 510,
+      "pdf_end": null,
+      "status": "pilot_planned"
+    },
+    {
+      "order": 13,
+      "id": "sika",
+      "part": 2,
+      "label_hi": "सिक",
+      "label_en": "Sika (Spiritual Longing)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "notes": "PDF p.561 (book p.52) confirmed inside Sika",
+      "status": "planned"
+    },
+    {
+      "order": 14,
+      "id": "nehu",
+      "part": 2,
+      "label_hi": "नेहु",
+      "label_en": "Nehu (Love and Attachment)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 15,
+      "id": "mahabbat",
+      "part": 2,
+      "label_hi": "महब्बत",
+      "label_en": "Mahabbat (Divine Love)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "notes": "PDF pp.650-651 (book pp.141-142) confirmed inside Mahabbat #7-12",
+      "status": "pilot_planned"
+    },
+    {
+      "order": 16,
+      "id": "ishq_ashiq",
+      "part": 2,
+      "label_hi": "इश्क़ / आशिक़",
+      "label_en": "Ishq and Ashiq (Love and Lover)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 17,
+      "id": "suhagani",
+      "part": 2,
+      "label_hi": "सुहागणि",
+      "label_en": "Suhagani (The Blessed Bride-Soul)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "notes": "PDF pp.780-781 (book pp.271-272) confirmed inside Suhagani #10-15",
+      "status": "pilot_planned"
+    },
+    {
+      "order": 18,
+      "id": "lakhan",
+      "part": 2,
+      "label_hi": "लखण",
+      "label_en": "Lakhan (Marks of the Realized)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 19,
+      "id": "dardvand",
+      "part": 2,
+      "label_hi": "दर्दवंद",
+      "label_en": "Dardvand (The Yearning Hearts)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "notes": "PDF p.865 confirmed inside Dardvand",
+      "status": "planned"
+    },
+    {
+      "order": 20,
+      "id": "avadhut",
+      "part": 2,
+      "label_hi": "अवधूत",
+      "label_en": "Avadhut (The Liberated Wanderer)",
+      "pdf_start": null,
+      "pdf_end": null,
+      "status": "planned"
+    },
+    {
+      "order": 21,
+      "id": "sant",
+      "part": 2,
+      "label_hi": "संत",
+      "label_en": "Sant (The True Saints)",
+      "pdf_start": null,
+      "pdf_end": 927,
+      "notes": "Ends at PDF p.927 (book p.418, sloka #92)",
+      "status": "planned"
+    }
+  ]
+}

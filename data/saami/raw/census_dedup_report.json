@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "verified_slokas_checked": 15,
+  "exact_duplicates": [],
+  "near_duplicate_pairs": [],
+  "dedup_policy": "Exact duplicates collapse into one canonical record with merged witness notes; refrains sharing opening lines (e.g., Maya #3/#4/#5 formulaic opening) are retained as distinct authentic slokas."
+}

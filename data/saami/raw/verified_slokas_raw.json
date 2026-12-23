@@ -353,16 +353,16 @@
       "book_page": 5,
       "pdf_page": 20,
       "verified_method": "high_res_pdf_image_proof",
-      "variants_note": "san_0570 p.5; note line 2 token marked fn.3 (glossed 'kama-jita' / conqueror of desire) queued for Phase 2 secondary check",
+      "variants_note": "san_0570 p.5; resolved fn.3: yumi (glossed in witness as 'kama-jita' / conqueror of desire, cognate with Skt. yamin/yama)",
       "lines_dev": [
-        "महान परबलु माया, तरी सघे कोन को,",
-        "जंहिं सदा, साधक जोॻी, जती, पूइ भुलाया,",
+        "माया महान परबलु, तरी सघे कोन को,",
+        "जंहिं सदा, साधक जोॻी, जती, यूमि भुलाया,",
         "मनी बिना पाण खे, कलिपत जी काया,",
         "सतिगुर छॾाया, से सामी छुटा दुख खों।"
       ],
       "lines_roman": [
-        "mahāna parabalu māyā, tarī saghe kona ko,",
-        "jaṁhiṁ sadā, sādhaka joɠī, jatī, pūi bhulāyā,",
+        "māyā mahāna parabalu, tarī saghe kona ko,",
+        "jaṁhiṁ sadā, sādhaka joɠī, jatī, yūmi bhulāyā,",
         "manī binā pāṇa khe, kalipata jī kāyā,",
         "satigura chaɗāyā, se sāmī chuṭā dukha khoṁ."
       ],

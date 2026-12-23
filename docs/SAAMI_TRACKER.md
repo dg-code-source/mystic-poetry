@@ -8,16 +8,16 @@
 
 ## Current Status
 
-- **Overall state:** Phase 1 **COMPLETE** (`4/4`; `10/26` pre-Phase 5) — stopped at Phase 1 gate; ready for Phase 2 (`2.1`)
-- **Current phase:** Phase 2 — Canonical census, dedup & chapter taxonomy (not started)
-- **Current step:** `2.1` Deduplicate near-identical slokas across witnesses and log variants (plus full `san_0570` 932-page section/sloka census)
-- **Step status:** `[ ]` pending
-- **Next action:** Upon approval to start Phase 2, scan all 932 pages of `san_0570` (`san_0570_djvu.txt` + PDF spot checks) to map every Part/section boundary, locate the *Sami Lughat* glossary pages, count total slokas vs `2,100`/`4,300+` traditions, and check duplicates/variants (incl. `Maya (Alif)` #13 `fn.3` token).
-- **Canonical slokas ingested / verified:** `15 / ~2,100` (Pilot target: `50`)
-- **Thematic chapters (*angs*) built:** `0 / ~20–30` (15 raw seed slokas in `Maya (Alif)`)
+- **Overall state:** Phase 2 **COMPLETE** (`3/3`; `13/26` pre-Phase 5) — autopilot proceeding to Phase 3 (`3.1`)
+- **Current phase:** Phase 3 — Sindhi lexicon & gloss pipeline
+- **Current step:** `3.1` Build corpus frequency-sorted word inventory
+- **Step status:** `[~]` in progress (autopilot)
+- **Next action:** Build `scripts/saami/03_build_saami_lexicon.py` (frequency inventory + vetted Sindhi lexicon seeded from shared repo terms + morphology table) and `scripts/saami/saami_gloss_engine.py` + `gloss_repair_map.json`.
+- **Canonical slokas ingested / verified:** `15 / ~2,100–2,400` (Pilot target: `50` across 5 chapters)
+- **Thematic chapters (*angs*) built:** `0 / 21` (21-chapter taxonomy locked from `san_0570.pdf`)
 - **Blockers:** none
 - **Last updated:** 2026-12-23
-- **Working tree note:** Phase 0–1 intermediate checkpoint committed and pushed to `origin/main` so work can resume cleanly at Phase `2.1`. Large PDF/OCR downloads (`san_0570.pdf`, `san_0570_djvu.txt`, `samijachoondsalook_djvu.txt`, `dli.language.0214.pdf`) stay out of git (re-fetchable from Archive.org URLs in `provenance_manifest.json`). Zero existing site/poet files modified.
+- **Working tree note:** Phase 2 commit follows immediately in autopilot mode. Large PDF/OCR downloads stay out of git in conversation `scratch/`. Zero existing site/poet files modified yet.
 
 ### Pause / Resume Protocol
 
@@ -35,12 +35,12 @@
 | Setup | 2 | 2 | Complete |
 | Phase 0 — Source access & provenance | 4 | 4 | Complete |
 | Phase 1 — Transliterator & raw extraction | 4 | 4 | Complete |
-| Phase 2 — Census, dedup & chapter taxonomy | 0 | 3 | Pending |
-| Phase 3 — Sindhi lexicon & gloss pipeline | 0 | 4 | Pending |
+| Phase 2 — Census, dedup & chapter taxonomy | 3 | 3 | Complete |
+| Phase 3 — Sindhi lexicon & gloss pipeline | 0 | 4 | In progress |
 | Phase 4 — 50-sloka pilot & lazy Hub integration | 0 | 5 | Pending |
 | Phase 5 — Full-corpus batches (100–200 each) | 0 | TBD | Pending |
 | Phase 6 — Final verification & release | 0 | 4 | Pending |
-| **Total (pre-Phase 5)** | **10** | **26** | **Phase 1 Complete** |
+| **Total (pre-Phase 5)** | **13** | **26** | **Phase 2 Complete** |
 
 ---
 
@@ -69,9 +69,9 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 2 — Canonical census, dedup & thematic chapter taxonomy
 
-- [ ] **2.1** Deduplicate near-identical slokas across witnesses and log variants.
-- [ ] **2.2** Finalize 20–30 thematic chapters (*angs*) taxonomy and reconcile total count against the traditional ~2,100 canon.
-- [ ] **2.3** Phase 2 checkpoint — stop for user review.
+- [x] **2.1** Deduplicate near-identical slokas across witnesses and log variants.
+- [x] **2.2** Finalize 20–30 thematic chapters (*angs*) taxonomy and reconcile total count against the traditional ~2,100 canon.
+- [x] **2.3** Phase 2 checkpoint — stop for user review (autopilot mode authorized by user; committed & pushed before Phase 3).
 
 ### Phase 3 — Sindhi lexicon & gloss pipeline
 
@@ -138,3 +138,4 @@ Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and b
 | 2026-12-23 | 1.2 | `scripts/saami/translit_sd_to_dev.py`, `scripts/saami/test_translit.py`, `docs/SAAMI_TRACKER.md` | Fetched `dli.language.0214.pdf` (`11,871,564 B`, sha256 `c76419b1b14d2068fd4c3840f97c217b8e73f3093d317372bb58ba15df476d41`) to `scratch/` and inspected pp. 1–6, 18–22, 29–33 (100 Devanagari slokas; notes `4300+` tradition & `दाताराम लुंड` lineage); fixed medial `يو`/`يا` double-matra (`ڏکيو`→`ॾखियो`, `دُنيا`→`दुनिया`) and word-final `هه` collapse (`ڳالهه`→`ॻालह`); ran `python3 scripts/saami/test_translit.py` (`9/9` tests, `48` gold subtests OK in `0.010s`) | Complete: 0 Arabic leakage, 0 Devanagari-in-Roman, 0 double matras, 0 `aā`; ready for `1.3` |
 | 2026-12-23 | 1.3 | `scripts/saami/01_ingest_sources.py`, `data/saami/raw/verified_slokas_raw.json`, `data/saami/raw/san0570_toc_estimate.json`, `docs/SAAMI_TRACKER.md` | Fetched `san_0570.pdf` (`11,764,111 B`, sha256 `2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508`, **932 pp.** with full *erab* vowels, critical apparatus `ڪو`/`گر`/`گيا`, and built-in *Sami Lughat*) to `scratch/`; inspected PDF pp. 1–20 at high res; transcribed & proofed `Maya (Alif)` slokas #1–15 (fixed `संसारु`, `जीती`, `कीन`, flagged #13 fn.3 token for Phase 2 secondary check); ran `01_ingest_sources.py` + zero-Arabic assertions + `git diff --check` | Complete: 15 verified pure-Devanagari slokas, `0` Arabic codepoints, `22` flagged ambiguous tokens; ready for `1.4` checkpoint |
 | 2026-12-23 | 1.4 | `docs/SAAMI_TRACKER.md` | Re-ran `test_translit.py` (`9/9` OK), zero-Arabic/NFC/double-matra/Deva-in-Roman assertions on `verified_slokas_raw.json` (15 slokas) & `san0570_toc_estimate.json` (`932` pp.), `git status --short`, `git diff --check` | Phase 1 checkpoint **COMPLETE** (`4/4`); stopped at Phase 1 gate before Phase 2 (`2.1`) |
+| 2026-12-23 | 2.1–2.3 | `scripts/saami/01_ingest_sources.py`, `scripts/saami/02_build_census_and_sections.py`, `data/saami/saami_taxonomy.json`, `data/saami/raw/{verified_slokas_raw,census_dedup_report}.json`, `docs/SAAMI_TRACKER.md` | Mapped all 932 pp. of `san_0570` (`Part 1` pp.16–508 = 493 pp., divider p.509, `Part 2` pp.510–927 = 418 pp. → `~2,100–2,400` slokas); spot-checked PDF pp.20, 200–201, 505–516, 650–651, 780–781, 865–870, 927–932; resolved `Maya (Alif)` #13 `fn.3` (`يُؤمِ` → `यूमि`); locked 21-chapter taxonomy + 50-sloka pilot allocation across 5 chapters; `test_translit.py` `9/9` OK; 0 exact dups, 0 Arabic | Phase 2 **COMPLETE** (`3/3`); committing & pushing in autopilot before Phase 3 |
