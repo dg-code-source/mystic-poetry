@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "corpus": "saami_ja_sloka",
+  "poet": {
+    "canonical_name_dev": "संत सामी (भाई चैनराई बचोमल लुंड)",
+    "canonical_name_en": "Saami / Swami (Bhai Chainrai Bachomal Lund)",
+    "lifespan": "1743–1850",
+    "region": "Shikarpur, Sindh",
+    "guru": "Swami Meghraj"
+  },
+  "updated_at": "2026-12-23",
+  "precedence_order": [
+    "san_0570",
+    "samijachoondsalook",
+    "dli.language.0214",
+    "sab_book17"
+  ],
+  "copyright_hygiene_policy": {
+    "public_domain_scope": "Classical Sindhi slokas composed by Saami (1743–1850) and the historical text compilation lineage of Diwan Kauromal Chandanmal Khilnani (1885–1892; compiler d. 1916).",
+    "restricted_or_non_copied_material": [
+      "Do not copy modern editorial introductions, footnotes, or prose commentary from san_0570 (1978, B.H. Nagrani).",
+      "Do not copy modern Sindhi paraphrase notes or explanations from samijachoondsalook (1953, Wadhu Mal Mulchand).",
+      "Do not copy modern Hindi prose, translations, or commentary from dli.language.0214 (2015, Dr. Lakshman Parasram Hardwani, CC BY-NC 4.0)."
+    ],
+    "original_authorship_rule": "All Hindi glosses, English glosses, Roman transliterations, line-level translations, poetic translations, and philosophical commentary in this repository must be newly authored against verified Sindhi verses and scholarly reference checks.",
+    "script_publication_rule": "Published JS, JSON, Markdown, and UI files contain Devanagari + Roman/English/Hindi only; zero Perso-Arabic codepoints (U+0600–U+06FF) may appear in published outputs.",
+    "raw_binary_storage_policy": "Do not commit large downloaded PDF/hOCR/chOCR binaries (11–25 MB each) into git. Store raw downloads in a gitignored cache or scratch directory and record exact filename, byte size, fetched_at UTC timestamp, and SHA-256 digest in downloaded_artifacts below."
+  },
+  "verification_rules": {
+    "ocr_proofing": "Never trust raw Archive.org OCR blindly; proof disputed, noisy, or unvocalized tokens directly against scanned PDF page images and secondary witnesses before marking any sloka verified.",
+    "implosive_codepoints_nfc": [
+      "ॻ",
+      "ॼ",
+      "ॾ",
+      "ॿ"
+    ],
+    "max_arabic_codepoints_in_published_output": 0,
+    "max_devanagari_in_english_or_roman": 0,
+    "dispute_resolution": "Prefer agreement between san_0570 and samijachoondsalook (with Devanagari/vowel disambiguation verified against dli.language.0214). When witnesses diverge substantively, keep the primary san_0570 reading and record the variant witness citation in the sloka's provenance metadata."
+  },
+  "sources": [
+    {
+      "id": "san_0570",
+      "role": "primary_base_witness",
+      "priority": 1,
+      "identifier": "san_0570",
+      "url": "https://archive.org/details/san_0570",
+      "metadata_url": "https://archive.org/metadata/san_0570",
+      "title": "ساميءَ جا سلوڪ (Saamia ja Salook)",
+      "editor_or_creator": "B. H. Nagrani",
+      "publisher": "Sindhi Writers' Co-operative Society, Hyderabad",
+      "year": 1978,
+      "script": "Perso-Arabic Sindhi (Naskh)",
+      "reachable_as_of": "2026-12-23",
+      "access_notes": "HTTP 200 metadata, HTTP 206 Range downloads allowed, private=false; archive.org/robots.txt allows access outside /control/ and /report/.",
+      "license_metadata": {
+        "licenseurl": null,
+        "rights": null,
+        "possible_copyright_status": null
+      },
+      "allowed_use": [
+        "Extract and proof classical Sindhi verse text (1743–1850) and traditional thematic ordering",
+        "Use DjVuTXT OCR only as draft index/search aid paired with PDF page-image verification"
+      ],
+      "prohibited_use": [
+        "Copying 1978 editorial introduction or modern commentary verbatim",
+        "Publishing raw Perso-Arabic text in site data/UI"
+      ],
+      "candidate_files": [
+        {
+          "name": "ساميءَ_جا_سلوڪ-بي_ايڇ_ناگراڻي-1978-صاف.pdf",
+          "format": "Image Container PDF",
+          "size_bytes": 11764111
+        },
+        {
+          "name": "ساميءَ_جا_سلوڪ-بي_ايڇ_ناگراڻي-1978-صاف_text.pdf",
+          "format": "Additional Text PDF",
+          "size_bytes": 16396184
+        },
+        {
+          "name": "ساميءَ_جا_سلوڪ-بي_ايڇ_ناگراڻي-1978-صاف_djvu.txt",
+          "format": "DjVuTXT",
+          "size_bytes": 714020
+        },
+        {
+          "name": "ساميءَ_جا_سلوڪ-بي_ايڇ_ناگراڻي-1978-صاف_chocr.html.gz",
+          "format": "chOCR",
+          "size_bytes": 6999228
+        },
+        {
+          "name": "ساميءَ_جا_سلوڪ-بي_ايڇ_ناگراڻي-1978-صاف_hocr.html",
+          "format": "hOCR",
+          "size_bytes": 18348853
+        }
+      ],
+      "downloaded_artifacts": []
+    },
+    {
+      "id": "samijachoondsalook",
+      "role": "secondary_print_witness",
+      "priority": 2,
+      "identifier": "samijachoondsalook",
+      "url": "https://archive.org/details/samijachoondsalook",
+      "metadata_url": "https://archive.org/metadata/samijachoondsalook",
+      "title": "Sami Ja Choond Salook (سامي جا چونڊ سلوڪ)",
+      "editor_or_creator": "Wadhu Mal Mulchand (orig. comp. Rai Bahadur Kauromal Chandanmal Khilnani)",
+      "publisher": null,
+      "year": 1953,
+      "script": "Perso-Arabic Sindhi",
+      "reachable_as_of": "2026-12-23",
+      "access_notes": "Lowercase identifier required (SamiJaChoondSalook returns empty JSON). HTTP 200/206, private=false. Title-page OCR heavily noisy; use PDF images for proofing.",
+      "license_metadata": {
+        "licenseurl": null,
+        "rights": null,
+        "possible_copyright_status": null
+      },
+      "allowed_use": [
+        "Cross-check classical Sindhi verse wording, Kauromal lineage readings, and variant selections via PDF images",
+        "Consult meanings strictly as secondary verification when authoring original glosses"
+      ],
+      "prohibited_use": [
+        "Copying 1953 Sindhi explanatory notes verbatim",
+        "Trusting raw DjVuTXT OCR without image verification"
+      ],
+      "candidate_files": [
+        {
+          "name": "Sami Ja Choond Salook.pdf",
+          "format": "Image Container PDF",
+          "size_bytes": 11490908
+        },
+        {
+          "name": "Sami Ja Choond Salook_text.pdf",
+          "format": "Additional Text PDF",
+          "size_bytes": 25543607
+        },
+        {
+          "name": "Sami Ja Choond Salook_djvu.txt",
+          "format": "DjVuTXT",
+          "size_bytes": 218357
+        }
+      ],
+      "downloaded_artifacts": []
+    },
+    {
+      "id": "dli.language.0214",
+      "role": "devanagari_orthography_crosscheck",
+      "priority": 3,
+      "identifier": "dli.language.0214",
+      "url": "https://archive.org/details/dli.language.0214",
+      "metadata_url": "https://archive.org/metadata/dli.language.0214",
+      "title": "सिंधी महाकवि सामी के श्लोक (Sindhi Mahakavi Sami ke Shlok)",
+      "editor_or_creator": "Dr. Lakshman Parasram Hardwani",
+      "publisher": "Digital Library of India / JaiGyan collection",
+      "year": 2015,
+      "pages": 131,
+      "script": "Devanagari Sindhi + Hindi",
+      "reachable_as_of": "2026-12-23",
+      "access_notes": "HTTP 200, private=false. Archive.org abbyy.gz (129 B) and djvu.xml (89 B) are empty stubs; inspect PDF embedded text vs scanned images when fetched.",
+      "license_metadata": {
+        "licenseurl": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+        "rights": null,
+        "possible_copyright_status": null
+      },
+      "allowed_use": [
+        "Cross-check Devanagari orthography, short-vowel disambiguation, and implosive spelling conventions",
+        "Record provenance citation when consulted for transliteration test gold pairs"
+      ],
+      "prohibited_use": [
+        "Copying modern Hindi commentary, prose translations, or editorial text verbatim (CC BY-NC 4.0)"
+      ],
+      "candidate_files": [
+        {
+          "name": "dli.language.0214.pdf",
+          "format": "Text PDF",
+          "size_bytes": 11871564
+        }
+      ],
+      "downloaded_artifacts": []
+    },
+    {
+      "id": "sab_book17",
+      "role": "external_fallback_witness",
+      "priority": 4,
+      "identifier": "shaikh_ayaz/Book17",
+      "url": "https://www.sindhiadabiboard.org/catalogue/shaikh_ayaz/Book17/",
+      "metadata_url": null,
+      "title": "ساميءَ جا سلوڪ (3 vols + Sami Lughat)",
+      "editor_or_creator": "Arranged by Gul Muhammad Tunio (intro Shaikh Ayaz)",
+      "publisher": "Sindhi Adabi Board",
+      "year": null,
+      "script": "Perso-Arabic Sindhi",
+      "reachable_as_of": null,
+      "access_notes": "Timed out across 6 probes on 2026-12-23 (robots.txt, Book17/, Book_page1.html, Book_page2.html, no-www HTTPS, HTTP). Keep as optional fallback only if reachable later.",
+      "license_metadata": {
+        "licenseurl": null,
+        "rights": null,
+        "possible_copyright_status": null
+      },
+      "allowed_use": [
+        "Future cross-check of classical Sindhi verses and Sami Lughat vocabulary if host becomes reachable"
+      ],
+      "prohibited_use": [
+        "Copying modern editorial introductions or Shaikh Ayaz commentary verbatim"
+      ],
+      "candidate_files": [],
+      "downloaded_artifacts": []
+    }
+  ],
+  "artifact_entry_schema": {
+    "filename": "string",
+    "format": "string",
+    "local_path": "string (gitignored or scratch path)",
+    "size_bytes": 0,
+    "sha256": "64-char lowercase hex",
+    "fetched_at_utc": "ISO-8601 UTC timestamp",
+    "source_url": "string"
+  }
+}

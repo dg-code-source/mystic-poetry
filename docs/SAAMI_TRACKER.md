@@ -1,0 +1,140 @@
+# Saami Ja Sloka Full-Corpus Tracker
+
+**Plan:** [`docs/SAAMI_PLAN.md`](SAAMI_PLAN.md)
+**Baseline commit:** `f3a6fd2 feat(site): add Hanuman Chalisa standalone page with word popover`
+**Execution mode:** one checklist step per turn; update this tracker before replying; stop at every phase checkpoint for review.
+
+---
+
+## Current Status
+
+- **Overall state:** Phase 1 **COMPLETE** (`4/4`; `10/26` pre-Phase 5) — stopped at Phase 1 gate; ready for Phase 2 (`2.1`)
+- **Current phase:** Phase 2 — Canonical census, dedup & chapter taxonomy (not started)
+- **Current step:** `2.1` Deduplicate near-identical slokas across witnesses and log variants (plus full `san_0570` 932-page section/sloka census)
+- **Step status:** `[ ]` pending
+- **Next action:** Upon approval to start Phase 2, scan all 932 pages of `san_0570` (`san_0570_djvu.txt` + PDF spot checks) to map every Part/section boundary, locate the *Sami Lughat* glossary pages, count total slokas vs `2,100`/`4,300+` traditions, and check duplicates/variants (incl. `Maya (Alif)` #13 `fn.3` token).
+- **Canonical slokas ingested / verified:** `15 / ~2,100` (Pilot target: `50`)
+- **Thematic chapters (*angs*) built:** `0 / ~20–30` (15 raw seed slokas in `Maya (Alif)`)
+- **Blockers:** none
+- **Last updated:** 2026-12-23
+- **Working tree note:** Phase 0–1 intermediate checkpoint committed and pushed to `origin/main` so work can resume cleanly at Phase `2.1`. Large PDF/OCR downloads (`san_0570.pdf`, `san_0570_djvu.txt`, `samijachoondsalook_djvu.txt`, `dli.language.0214.pdf`) stay out of git (re-fetchable from Archive.org URLs in `provenance_manifest.json`). Zero existing site/poet files modified.
+
+### Pause / Resume Protocol
+
+- **On pause:** record exact next action and working-tree state here, mark active step `[~]` (or return to `[ ]` if untouched), append a Session Log row, and stop.
+- **On resume:** read `AGENTS.md`, `docs/SAAMI_PLAN.md`, and this tracker; run `git status --short`; execute only the first `[ ]`/`[~]` step.
+- **After each step:** tick status, update `## Current Status`, progress counters, and append a `## Session Log` row with files/commands/evidence.
+- **Phase gate:** stop at the final step of every phase for user review.
+
+---
+
+## Progress Summary
+
+| Phase | Done | Total | State |
+|---|---:|---:|---|
+| Setup | 2 | 2 | Complete |
+| Phase 0 — Source access & provenance | 4 | 4 | Complete |
+| Phase 1 — Transliterator & raw extraction | 4 | 4 | Complete |
+| Phase 2 — Census, dedup & chapter taxonomy | 0 | 3 | Pending |
+| Phase 3 — Sindhi lexicon & gloss pipeline | 0 | 4 | Pending |
+| Phase 4 — 50-sloka pilot & lazy Hub integration | 0 | 5 | Pending |
+| Phase 5 — Full-corpus batches (100–200 each) | 0 | TBD | Pending |
+| Phase 6 — Final verification & release | 0 | 4 | Pending |
+| **Total (pre-Phase 5)** | **10** | **26** | **Phase 1 Complete** |
+
+---
+
+## Checklist
+
+Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]` cancelled / accepted with documented reason.
+
+### Setup
+
+- [x] **S.1** Audited pasted 4 snippets (found mixed Perso-Arabic glyphs `ٻ ڍ ڏ` in Devanagari and Kabir *Kasturi Kundali* attribution conflict); verified authoritative sources (`Book17`, `samijachoondsalook`, `san_0570`, `dli.language.0214`) and locked all design decisions with user.
+- [x] **S.2** Created `docs/SAAMI_PLAN.md` and `docs/SAAMI_TRACKER.md`.
+
+### Phase 0 — Source access check, precedence & provenance
+
+- [x] **0.1** Probe accessibility, format (HTML/text layer vs scanned images/OCR), and access rules for `sindhiadabiboard.org` (`Book17`), `samijachoondsalook`, `san_0570`, and `dli.language.0214`.
+- [x] **0.2** Lock source-precedence & copyright-hygiene policy; initialize `data/saami/raw/` provenance manifest schema (SHA-256 checksums, edition citations).
+- [x] **0.3** Record formal verification disposition for each of the 4 pasted user snippets in the table below.
+- [x] **0.4** Phase 0 checkpoint — stop for user review before Phase 1.
+
+### Phase 1 — Deterministic transliterator & raw extraction
+
+- [x] **1.1** Implement `scripts/saami/translit_sd_to_dev.py` (52 Sindhi letters → NFC Devanagari with `ॻ ॼ ॾ ॿ` + scholarly Roman transliteration).
+- [x] **1.2** Implement `scripts/saami/test_translit.py` (30+ gold pairs verified against `dli.language.0214` / standard Sindhi orthography; assert 0 `\u0600–\u06FF` leakage).
+- [x] **1.3** Extract/transcribe verified raw pool with `source_ref` citations and short-vowel ambiguity flags.
+- [x] **1.4** Phase 1 checkpoint — stop for user review.
+
+### Phase 2 — Canonical census, dedup & thematic chapter taxonomy
+
+- [ ] **2.1** Deduplicate near-identical slokas across witnesses and log variants.
+- [ ] **2.2** Finalize 20–30 thematic chapters (*angs*) taxonomy and reconcile total count against the traditional ~2,100 canon.
+- [ ] **2.3** Phase 2 checkpoint — stop for user review.
+
+### Phase 3 — Sindhi lexicon & gloss pipeline
+
+- [ ] **3.1** Build corpus frequency-sorted word inventory.
+- [ ] **3.2** Seed `data/saami/saami_lexicon.json` (*Sami Lughat* meanings freshly written in HI/EN + vetted shared repo terms + Sindhi postposition/verb table).
+- [ ] **3.3** Implement `scripts/saami/saami_gloss_engine.py`, `gloss_repair_map.json`, and gloss validators.
+- [ ] **3.4** Phase 3 checkpoint — stop for user review.
+
+### Phase 4 — 50-sloka pilot & lazy Hub integration
+
+- [ ] **4.1** Author/verify pilot batch 1 (**50 canonical slokas**) across core thematic chapters with full HI/EN glosses, explicit line translations, poetic translations, and commentary.
+- [ ] **4.2** Build generators (`05_build_saami_manifest.py`, `06_compile_saami_markdown.py`, `07_format_saami_web_data.py`) producing `saami_manifest.js`, `saami_data.js`, `saami_data.json`, and `content/saami/*.md`.
+- [ ] **4.3** Integrate `saami` as 6th poet into `data/hub_manifest.js`, `index.html`, and `assets/js/app.js` (lazy-loading `saami_data.js` on `#/saami/`, loading/error states, implosive folding in search/loose matching).
+- [ ] **4.4** Add `saami` to `scripts/audit_all_translations.py` (with `— [श्लोक N]` structural marker exclusion + 0 Arabic leakage check), add `scripts/saami/verify_saami.py`, run strict gate, simulate `buildLineTranslations` & `showWordPopover`, check `git diff --check`.
+- [ ] **4.5** Phase 4 checkpoint — stop for user review of live 50-sloka pilot before scaling.
+
+### Phase 5 — Full-corpus batches (100–200 slokas per milestone)
+
+*(Batch checklist rows will be populated after Phase 2 locks the exact chapter taxonomy and census.)*
+
+### Phase 6 — Whole-site final verification & release
+
+- [ ] **6.1** Final cross-witness count, dedup, JS/JSON/MD parity, and script-purity audit.
+- [ ] **6.2** Update `README.md`, `AGENTS.md`, and publish `docs/SAAMI_AUDIT_REPORT.md`.
+- [ ] **6.3** Run `python3 scripts/audit_all_translations.py --strict --summary`, `python3 scripts/verify_entire_archive.py`, and `git diff --check`.
+- [ ] **6.4** Phase 6 final review checkpoint (commit/push only if explicitly requested).
+
+---
+
+## Source Accessibility Matrix (Phase `0.1`)
+
+Probed `2026-12-23` via public Archive.org `/metadata/` API, `robots.txt`, and bounded HTTP `Range` checks (`0–4 KB`). `archive.org/robots.txt` disallows only `/control/` and `/report/`.
+
+| Source | Reachable | Formats (`private=false`) | Text / OCR Quality | License / Rights Metadata |
+|---|---|---|---|---|
+| `san_0570` — *ساميءَ جا سلوڪ*, B.H. Nagrani (1978, Sindhi Writers' Co-op) | **Yes** (HTTP 200/206) | Image PDF `11.76 MB`, Text PDF `16.40 MB`, `DjVuTXT` `714 KB`, `hOCR` `18.35 MB`, `chOCR` `7.00 MB` | Title page noisy; **body Sindhi Naskh OCR readable with minor diacritic/dot errors** (must proof against PDF page images) | `licenseurl: None`, `rights: None` — classical 1743–1850 verses public domain; do not copy 1978 editorial prose verbatim |
+| `samijachoondsalook` — *Sami Ja Choond Salook*, Wadhu Mal Mulchand / comp. Kauromal (1953) *(lowercase ID required; `SamiJaChoondSalook` returns `{}`)* | **Yes** (HTTP 200/206) | Image PDF `11.49 MB`, Text PDF `25.54 MB`, `DjVuTXT` `218 KB`, `hOCR` `6.27 MB`, `chOCR` `2.37 MB` | Title page heavily noisy; `0–4 KB` sample shows OCR artifacts (use PDF images for proofing) | `licenseurl: None`, `rights: None` — Kauromal 1885–1892 compilation public domain (d. 1916); do not copy 1953 notes verbatim |
+| `dli.language.0214` — *सिंधी महाकवि सामी के श्लोक*, Dr. Lakshman Parasram Hardwani (2015, 131 pp.) | **Yes** (HTTP 200) | `Text PDF` `11.87 MB` (131 pp.); `abbyy.gz` `129 B` & `djvu.xml` `89 B` are empty stubs | No Archive.org OCR XML; inspect embedded PDF text/images in `0.2`/Phase 1 | **`CC BY-NC 4.0`** (`creativecommons.org/licenses/by-nc/4.0/legalcode`) — cross-check Devanagari orthography only; do not copy modern Hindi prose |
+| `sindhiadabiboard.org` (`Book17` — 3 vols + *Sami Lughat*) | **No** (`TimeoutError` across 6 probes: `robots.txt`, `Book17/`, `Book_page1/2.html`, no-`www` HTTPS, HTTP) | Unavailable from this environment | Unknown (timeout) | Fallback/external reference only if reachable later |
+
+---
+
+## Pasted User Snippets — Verification Log
+
+| # | Opening Snippet | Script Issue | Witness Evidence (`0.3`) | Final Disposition (`0.3`) |
+|---|---|---|---|---|
+| 1 | `पाणो ई पाणी थिओ, लहिरिनि विच लको...` | Arabic `ٻ` in Devanagari (`ٻिओ`) | 0 matches for `لهر+پاڻ` / `ٻيو+ناه` in `san_0570` & `samijachoondsalook`; `san_0570` holds *different* authentic wave/water slokas (e.g., `جل ۾ ڦوٽو جيئن، لهرن...`, `پاڻيءَ سڀ پاڻي ٿيو`) | **REJECT** — unverified mixed-script text; replace with authentic PDF-proofed *Sami* wave/water slokas |
+| 2 | `कस्तूरी कुंडलि वसे, मृग ڍूंढे वन माहिं...` | Arabic `ڍ`, `ڏ` in Devanagari | Confirmed verbatim as **Sant Kabir** in this repo (`kabir_sakhi_25`: `कस्तूरी कुंडलि बसै, मृग ढूँढै बन माँहि।`); 0 matches for `ڪستور` / `ڪنڊل` / `مرگ` in `san_0570` & `samijachoondsalook` | **REJECT** — Kabir misattribution + mixed script (do not duplicate under Saami) |
+| 3 | `सुपणो आहे संसार सभु, जागि त ڏिसिं न कोइ...` | Arabic `ڏ` in Devanagari (`ڏिसिं`) | 0 exact/pattern matches in `san_0570` & `samijachoondsalook`; `san_0570` holds *different* authentic *supno* slokas (e.g., `سپني جو سنسار`, `جاڳي سڀ سپني جا سامي چئي`) | **REJECT** — unverified mixed-script text; replace with authentic PDF-proofed *Sami* dream/maya slokas |
+| 4 | `प्रेम जो अखर हिकड़ो, सद्गुर दियो सेखारि...` | Clean glyph set, unverified text | 0 matches for `پريم` / `پريم+اکر` / `داغ+اتار` in `san_0570` & `samijachoondsalook`; echoes Kabir's *"ढाई आखर प्रेम का"* | **REJECT** — unverified text; replace with authentic PDF-proofed *Sami* guru/love slokas |
+
+---
+
+## Session Log
+
+| Date | Step | Files Changed | Commands / Evidence | Result |
+|---|---|---|---|---|
+| 2026-12-23 | S.1–S.2 | `docs/SAAMI_PLAN.md`, `docs/SAAMI_TRACKER.md` | Repo schema/git inspection (`app.js`, `kabir_sakhi_1`, `audit_all_translations.py`), primary-source web search, user design Q&A locked | Setup complete; ready for `0.1` |
+| 2026-12-23 | 0.1 | `docs/SAAMI_TRACKER.md` | Archive.org metadata API, `archive.org/robots.txt`, HTTP `Range` OCR samples (`san_0570`, `samijachoondsalook`), `dli.language.0214` metadata, 6 timeout probes on `sindhiadabiboard.org` | Complete: 3/4 sources reachable on Archive.org (`san_0570` strongest OCR + PDF; `dli.language.0214` is `CC BY-NC 4.0` Devanagari PDF); `sindhiadabiboard.org` timed out |
+| 2026-12-23 | 0.2 | `data/saami/raw/provenance_manifest.json`, `docs/SAAMI_PLAN.md`, `docs/SAAMI_TRACKER.md` | Created provenance manifest schema (precedence `san_0570 > samijachoondsalook > dli.language.0214 > sab_book17`, copyright boundaries, raw-binary storage rule, SHA-256 artifact schema); validated JSON + `git diff --check` | Complete: provenance & copyright-hygiene policy locked; ready for `0.3` |
+| 2026-12-23 | 0.3 | `docs/SAAMI_TRACKER.md` | Local Kabir lookup (`kabir_sakhi_25` exact match for #2); fetched `san_0570_djvu.txt` (`714,020 B`, sha256 `597d8e9fdc23bcf4...`) & `samijachoondsalook_djvu.txt` (`218,357 B`, sha256 `73a27f456d5c89a8...`) to conversation `scratch/`; regex + single-stem fuzzy checks across both witnesses | Complete: all 4 pasted snippets formally **REJECTED** (and authentic *Sami* wave/dream/guru stems confirmed present in `san_0570`); ready for `0.4` checkpoint |
+| 2026-12-23 | 0.4 | `docs/SAAMI_TRACKER.md` | Verified `provenance_manifest.json` assertions (4 sources, precedence order, `0` Arabic rule, 4 NFC implosives), `git status --short`, `git diff --check` | Phase 0 checkpoint **COMPLETE** (`4/4`); stopped at Phase 0 gate before Phase 1 (`1.1`) |
+| 2026-12-23 | 1.1 | `scripts/saami/translit_sd_to_dev.py`, `docs/SAAMI_TRACKER.md` | Built 52-letter Sindhi Perso-Arabic → NFC Devanagari (`ॻ ॼ ॾ ॿ`) + Roman transliterator with strict Arabic/Devanagari leakage guards, `ambiguous_tokens` flagging, `fold_implosives_for_search`, and CLI; fixed `aā` lookahead for `C+ا` / `व+ا` / `य+ا`; ran 52-letter + smoke + CLI checks | Complete: 52/52 letters pass with 0 Arabic leakage; noted edge cases for `1.2` (`ڏکيو` medial `يو` double-matra `ेो`, trailing `هه` in `ڳالهه`, unvocalized `ن` clusters) |
+| 2026-12-23 | 1.2 | `scripts/saami/translit_sd_to_dev.py`, `scripts/saami/test_translit.py`, `docs/SAAMI_TRACKER.md` | Fetched `dli.language.0214.pdf` (`11,871,564 B`, sha256 `c76419b1b14d2068fd4c3840f97c217b8e73f3093d317372bb58ba15df476d41`) to `scratch/` and inspected pp. 1–6, 18–22, 29–33 (100 Devanagari slokas; notes `4300+` tradition & `दाताराम लुंड` lineage); fixed medial `يو`/`يا` double-matra (`ڏکيو`→`ॾखियो`, `دُنيا`→`दुनिया`) and word-final `هه` collapse (`ڳالهه`→`ॻालह`); ran `python3 scripts/saami/test_translit.py` (`9/9` tests, `48` gold subtests OK in `0.010s`) | Complete: 0 Arabic leakage, 0 Devanagari-in-Roman, 0 double matras, 0 `aā`; ready for `1.3` |
+| 2026-12-23 | 1.3 | `scripts/saami/01_ingest_sources.py`, `data/saami/raw/verified_slokas_raw.json`, `data/saami/raw/san0570_toc_estimate.json`, `docs/SAAMI_TRACKER.md` | Fetched `san_0570.pdf` (`11,764,111 B`, sha256 `2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508`, **932 pp.** with full *erab* vowels, critical apparatus `ڪو`/`گر`/`گيا`, and built-in *Sami Lughat*) to `scratch/`; inspected PDF pp. 1–20 at high res; transcribed & proofed `Maya (Alif)` slokas #1–15 (fixed `संसारु`, `जीती`, `कीन`, flagged #13 fn.3 token for Phase 2 secondary check); ran `01_ingest_sources.py` + zero-Arabic assertions + `git diff --check` | Complete: 15 verified pure-Devanagari slokas, `0` Arabic codepoints, `22` flagged ambiguous tokens; ready for `1.4` checkpoint |
+| 2026-12-23 | 1.4 | `docs/SAAMI_TRACKER.md` | Re-ran `test_translit.py` (`9/9` OK), zero-Arabic/NFC/double-matra/Deva-in-Roman assertions on `verified_slokas_raw.json` (15 slokas) & `san0570_toc_estimate.json` (`932` pp.), `git status --short`, `git diff --check` | Phase 1 checkpoint **COMPLETE** (`4/4`); stopped at Phase 1 gate before Phase 2 (`2.1`) |

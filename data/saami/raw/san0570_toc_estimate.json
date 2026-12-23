@@ -1,0 +1,33 @@
+{
+  "source_id": "san_0570",
+  "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+  "pdf_total_pages": 932,
+  "djvu_total_lines": 37759,
+  "front_matter_pdf_pages": "1-15 (cover, foreword, Part 1 title)",
+  "first_sloka_pdf_page": 16,
+  "first_sloka_book_page": 1,
+  "slokas_per_page_typical": 3,
+  "verified_section_markers_from_ocr": [
+    {
+      "section_en": "Maya (Alif)",
+      "djvu_line_start": 473,
+      "pdf_page_start": 16
+    },
+    {
+      "section_en": "Maya (Be)",
+      "djvu_line_start": 1266,
+      "pdf_page_start": null
+    },
+    {
+      "section_en": "Satsang Mahima (Alif)",
+      "djvu_line_start": 11803,
+      "pdf_page_start": null
+    },
+    {
+      "section_en": "Satsang Mahima (Be)",
+      "djvu_line_start": 15140,
+      "pdf_page_start": null
+    }
+  ],
+  "notes": "Complete section-boundary mapping across all 932 pages (incl. Sami Lughat glossary pages) will be finalized during Phase 2 census."
+}

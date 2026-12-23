@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0",
+  "primary_source_id": "san_0570",
+  "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+  "script_policy": "Pure NFC Devanagari (Unicode 5.0 Sindhi implosives) + Roman; zero Perso-Arabic codepoints.",
+  "total_verified_slokas": 15,
+  "slokas": [
+    {
+      "uid": "saami_maya_alif_001",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 1,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.1 (PDF p.16), Maya (Alif) #1",
+      "book_page": 1,
+      "pdf_page": 16,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v1 kalapa (Ko); v2 kadhi (Gr, Giya, Ko); v3 rama thani (Ko); v4 jo (Giya, Ko)",
+      "lines_dev": [
+        "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी,",
+        "कलिपत जी कलंक सां, सामी तो साजी,",
+        "कढीन पांहिंजी पाणही, थो मिनथ मोताजी,",
+        "रिड़ही थिईं राज़ी, पटु ॾेई तूं पाण खे।"
+      ],
+      "lines_roman": [
+        "aṇa hūṁdī bāzī, tuṁhiṁjī kare sidhi thī,",
+        "kalipata jī kalaṁka sāṁ, sāmī to sājī,",
+        "kaḍhīn pāṁhiṁjī pāṇahī, tho minatha motājī,",
+        "riṛhī thiīṁ rāzī, paṭu ɗeī tūṁ pāṇa khe."
+      ],
+      "ambiguous_token_count": 2,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_002",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 2,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.1 (PDF p.16), Maya (Alif) #2",
+      "book_page": 1,
+      "pdf_page": 16,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v5 darya (Ko)",
+      "lines_dev": [
+        "धरीन कोहु पियारु, सामी माया मोह सां?",
+        "अथेई सभु अविदिया संदो, अण हूंदो इसरारु,",
+        "जीअं नांगु नोड़ीअ में, सिपी में संसारु,",
+        "करि न जीउ ख़ुवारु, मिरग तिरिशना जी जल में।"
+      ],
+      "lines_roman": [
+        "dharīn kohu piyāru, sāmī māyā moha sāṁ?",
+        "atheī sabhu avidiyā sando, aṇa hūṁdo isarāru,",
+        "jīaṁ nāṁgu noṛīa meṁ, sipī meṁ saṁsāru,",
+        "kari na jīu ḵhuvāru, miraga tiriśanā jī jala meṁ."
+      ],
+      "ambiguous_token_count": 0,
+      "needs_secondary_vowel_check": false
+    },
+    {
+      "uid": "saami_maya_alif_003",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 3,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.1 (PDF p.16), Maya (Alif) #3",
+      "book_page": 1,
+      "pdf_page": 16,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v6 guru (Gr)",
+      "lines_dev": [
+        "माया भुलाई, विधो जीउ भरम में,",
+        "अण हूंदी दरियाह में, ग़ोता नितु खाई,",
+        "सामी ॾिसी कीनकी, मुंहं मड़हीअ पाई,",
+        "सतिगुरु जाॻाई, त जाॻी जुड़े पाण सां।"
+      ],
+      "lines_roman": [
+        "māyā bhulāī, vidho jīu bharama meṁ,",
+        "aṇa hūṁdī dariyāha meṁ, ġhotā nitu khāī,",
+        "sāmī ɗisī kīnakī, muṁhaṁ maṛhīa pāī,",
+        "satiguru jāɠāī, ta jāɠī juṛe pāṇa sāṁ."
+      ],
+      "ambiguous_token_count": 1,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_004",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 4,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.2 (PDF p.17), Maya (Alif) #4",
+      "book_page": 2,
+      "pdf_page": 17,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v1 sami (Gr), sakhi (Ko)",
+      "lines_dev": [
+        "माया भुलाई, विधो जीउ भरम में,",
+        "पाण पंहिंजो पाण में, वीठो विञाई,",
+        "सुपने में सामी चई, कोटा जनम पाई,",
+        "अविदिया पटु लाही, जाॻी ॾिसी कीनकी।"
+      ],
+      "lines_roman": [
+        "māyā bhulāī, vidho jīu bharama meṁ,",
+        "pāṇa paṁhiṁjo pāṇa meṁ, vīṭho viñāī,",
+        "supne meṁ sāmī caī, koṭā janama pāī,",
+        "avidiyā paṭu lāhī, jāɠī ɗisī kīnakī."
+      ],
+      "ambiguous_token_count": 1,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_005",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 5,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.2 (PDF p.17), Maya (Alif) #5",
+      "book_page": 2,
+      "pdf_page": 17,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v2 darya (Ko)",
+      "lines_dev": [
+        "माया भुलाई, विधो जीउ भरम में,",
+        "पाण पांहिंजो पाण में, वीठो विञाई,",
+        "अण हूंदी दरियाह में, ग़ोता नितु खाई,",
+        "मुंहं मड़हीअ पाई, सामी ॾिसी कीनकी।"
+      ],
+      "lines_roman": [
+        "māyā bhulāī, vidho jīu bharama meṁ,",
+        "pāṇa pāṁhiṁjo pāṇa meṁ, vīṭho viñāī,",
+        "aṇa hūṁdī dariyāha meṁ, ġhotā nitu khāī,",
+        "muṁhaṁ maṛhīa pāī, sāmī ɗisī kīnakī."
+      ],
+      "ambiguous_token_count": 1,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_006",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 6,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.2 (PDF p.17), Maya (Alif) #6",
+      "book_page": 2,
+      "pdf_page": 17,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v3 man (Gr); v4 vihi vinjai so (Giya)",
+      "lines_dev": [
+        "माया भुलाई, विधा जीउ भरम में,",
+        "सामी ॾिसे कोनको, मुंहं मड़हीअ पाई,",
+        "जंहिंके अविदिया निंद मों, सतिगुरु जाॻाई,",
+        "सो विही विञाई नगारो निरबाण जो।"
+      ],
+      "lines_roman": [
+        "māyā bhulāī, vidhā jīu bharama meṁ,",
+        "sāmī ɗise konako, muṁhaṁ maṛhīa pāī,",
+        "jaṁhiṁke avidiyā ninda moṁ, satiguru jāɠāī,",
+        "so vihī viñāī nagāro nirbāṇa jo."
+      ],
+      "ambiguous_token_count": 2,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_007",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 7,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.3 (PDF p.18), Maya (Alif) #7",
+      "book_page": 3,
+      "pdf_page": 18,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 p.3 clean witness text",
+      "lines_dev": [
+        "माया भुलाई, विधा जीअ जहान जा,",
+        "नाना रूप रची करे, बिना तंतु नाही,",
+        "पाणो वाणो मति खे, सुखो वधाई,",
+        "मुंहं मड़हीअ पाई, सामी ॾिसबी कोनको।"
+      ],
+      "lines_roman": [
+        "māyā bhulāī, vidhā jīa jahāna jā,",
+        "nānā rūpa racī kare, binā tantu nāhī,",
+        "pāṇo vāṇo mati khe, sukho vadhāī,",
+        "muṁhaṁ maṛhīa pāī, sāmī ɗisabī konako."
+      ],
+      "ambiguous_token_count": 3,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_008",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 8,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.3 (PDF p.18), Maya (Alif) #8",
+      "book_page": 3,
+      "pdf_page": 18,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v1 kon (Ko); v2 gunatia lekhe dil me (Ko); v3 tadhan (Giya, Ko), tadi (Gr)",
+      "lines_dev": [
+        "माया भुलायो, सामी जोड़ी जीअ खे,",
+        "नांगु ॾिसे नोड़ीअ में, डोड़ूं ॾहकायो,",
+        "ॻुणतीअ लेखे दुख जी, संसे मंझि आयो,",
+        "सतिगुर समझायो, तॾे सुमझी सुरझियो पाण में।"
+      ],
+      "lines_roman": [
+        "māyā bhulāyo, sāmī joṛī jīa khe,",
+        "nāṁgu ɗise noṛīa meṁ, ḍoṛūṁ ɗahakāyo,",
+        "ɠuṇatīa lekhe dukha jī, saṁse maṁjhi āyo,",
+        "satigura samajhāyo, taɗe sumajhī surajhiyo pāṇa meṁ."
+      ],
+      "ambiguous_token_count": 2,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_009",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 9,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.3 (PDF p.18), Maya (Alif) #9",
+      "book_page": 3,
+      "pdf_page": 18,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v4 san (Ko); v5 vihi (Ko); v6 tadhin (Ko, Giya); v7 rahi (Gr)",
+      "lines_dev": [
+        "माया भुलायो, सामी जीउ सरूप खों,",
+        "दबही मनी पाण खे, संसे मंझि आयो,",
+        "जीअं नारीअ निंद में, बालकु विञायो,",
+        "जाॻी जाॻायो, तॾे कठो कलिपत न रहियो।"
+      ],
+      "lines_roman": [
+        "māyā bhulāyo, sāmī jīu sarūpa khoṁ,",
+        "dabahī manī pāṇa khe, saṁse maṁjhi āyo,",
+        "jīaṁ nārīa ninda meṁ, bālaku viñāyo,",
+        "jāɠī jāɠāyo, taɗe kaṭho kalipata na rahiyo."
+      ],
+      "ambiguous_token_count": 2,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_010",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 10,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.4 (PDF p.19), Maya (Alif) #10",
+      "book_page": 4,
+      "pdf_page": 19,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v1 man (Ko); v2 ki (Ko)",
+      "lines_dev": [
+        "माया महान परबलु, जीती वञी न जीअ खों,",
+        "विधो जंहिं जहान में, अण हूंदो ख़ौफ़ु ख़ललु,",
+        "उथंदे विहंदे निंद में, सामी छॾे न चलु,",
+        "को गुरमुखु रहे अचलु, जंहिं जाॻी ॾिनो पाण खे।"
+      ],
+      "lines_roman": [
+        "māyā mahāna parabalu, jītī vañī na jīa khoṁ,",
+        "vidho jaṁhiṁ jahāna meṁ, aṇa hūṁdo ḵhaufu ḵhalalu,",
+        "uthaṁde vihaṁde ninda meṁ, sāmī chaɗe na calu,",
+        "ko gurumukhu rahe acalu, jaṁhiṁ jāɠī ɗino pāṇa khe."
+      ],
+      "ambiguous_token_count": 1,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_011",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 11,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.4 (PDF p.19), Maya (Alif) #11",
+      "book_page": 4,
+      "pdf_page": 19,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: v3 hundi (Ko); v4 ki (Ko); absent in Kauromal printed edition",
+      "lines_dev": [
+        "महान चलु परबलु, माया महबूबनि जी,",
+        "विधो जंहिं जहान में, नाना भाउ ख़ललु,",
+        "सामी चढ़ियो सभु खे, अण हूंदो अमलु,",
+        "पांहिंजो पाण पतलु, ॾेई बिना पाण खे।"
+      ],
+      "lines_roman": [
+        "mahāna calu parabalu, māyā mahabūbani jī,",
+        "vidho jaṁhiṁ jahāna meṁ, nānā bhāu ḵhalalu,",
+        "sāmī caṛhiyo sabhu khe, aṇa hūṁdo amalu,",
+        "pāṁhiṁjo pāṇa patalu, ɗeī binā pāṇa khe."
+      ],
+      "ambiguous_token_count": 1,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_012",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 12,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.4 (PDF p.19), Maya (Alif) #12",
+      "book_page": 4,
+      "pdf_page": 19,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 fn: absent in Kauromal printed edition",
+      "lines_dev": [
+        "आहे चलु परबलु, माया महबूबनि जी,",
+        "जंहिं अण हूंदो जोड़ी विधो, नाना भाउ ख़ललु,",
+        "सामी चढ़ियो सभु खे, अविदिया जो अमलु,",
+        "को विरलो जनु अचलु, जो रहे गुर गियान सां।"
+      ],
+      "lines_roman": [
+        "āhe calu parabalu, māyā mahabūbani jī,",
+        "jaṁhiṁ aṇa hūṁdo joṛī vidho, nānā bhāu ḵhalalu,",
+        "sāmī caṛhiyo sabhu khe, avidiyā jo amalu,",
+        "ko viralo janu acalu, jo rahe gur giyāna sāṁ."
+      ],
+      "ambiguous_token_count": 3,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_013",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 13,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.5 (PDF p.20), Maya (Alif) #13",
+      "book_page": 5,
+      "pdf_page": 20,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 p.5; note line 2 token marked fn.3 (glossed 'kama-jita' / conqueror of desire) queued for Phase 2 secondary check",
+      "lines_dev": [
+        "महान परबलु माया, तरी सघे कोन को,",
+        "जंहिं सदा, साधक जोॻी, जती, पूइ भुलाया,",
+        "मनी बिना पाण खे, कलिपत जी काया,",
+        "सतिगुर छॾाया, से सामी छुटा दुख खों।"
+      ],
+      "lines_roman": [
+        "mahāna parabalu māyā, tarī saghe kona ko,",
+        "jaṁhiṁ sadā, sādhaka joɠī, jatī, pūi bhulāyā,",
+        "manī binā pāṇa khe, kalipata jī kāyā,",
+        "satigura chaɗāyā, se sāmī chuṭā dukha khoṁ."
+      ],
+      "ambiguous_token_count": 2,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_014",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 14,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.5 (PDF p.20), Maya (Alif) #14",
+      "book_page": 5,
+      "pdf_page": 20,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 p.5 3-line sloka",
+      "lines_dev": [
+        "महान परबलु ॼाणु, माया महबूबनि जी,",
+        "सामी सभकंहिं जो, जंहिं भुलायो पाण,",
+        "साखी रहे साणु, सो नज़र अचे कीन खे।"
+      ],
+      "lines_roman": [
+        "mahāna parabalu ʄāṇu, māyā mahabūbani jī,",
+        "sāmī sabhakaṁhiṁ jo, jaṁhiṁ bhulāyo pāṇa,",
+        "sākhī rahe sāṇu, so nazari ace kīna khe."
+      ],
+      "ambiguous_token_count": 1,
+      "needs_secondary_vowel_check": true
+    },
+    {
+      "uid": "saami_maya_alif_015",
+      "section": "maya_alif",
+      "section_label_hi": "माया (अलिफ़)",
+      "section_label_en": "Maya (Alif)",
+      "sloka_num": 15,
+      "source_id": "san_0570",
+      "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+      "source_ref": "san_0570 book p.5 (PDF p.20), Maya (Alif) #15",
+      "book_page": 5,
+      "pdf_page": 20,
+      "verified_method": "high_res_pdf_image_proof",
+      "variants_note": "san_0570 p.5 clean witness text",
+      "lines_dev": [
+        "चलु परबलु आहे, माया महबूबनि जी,",
+        "ॾिठा ॿुधा कीनकी, से वहण वहाई,",
+        "विझी ॼारु भरम जो, भला भुलाई,",
+        "पांहिंजा कीऊं काई, कंहिंजी चले कान का।"
+      ],
+      "lines_roman": [
+        "calu parabalu āhe, māyā mahabūbani jī,",
+        "ɗiṭhā ɓudhā kīnakī, se vahaṇa vahāī,",
+        "vijhī ʄāru bharama jo, bhalā bhulāī,",
+        "pāṁhiṁjā kīūṁ kāī, kaṁhiṁjī cale kāna kā."
+      ],
+      "ambiguous_token_count": 0,
+      "needs_secondary_vowel_check": false
+    }
+  ]
+}
