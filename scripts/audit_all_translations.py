@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ALLOWLIST = ROOT / "scripts" / "audit_all_translations_allowlist.json"
 MAX_SAMPLES = 5
-EXPECTED_TOTAL_WORKS = 1678
+EXPECTED_TOTAL_WORKS = 1679
 
 POETS = {
     "bulleh_shah": {
