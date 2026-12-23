@@ -689,6 +689,7 @@
   .bg-page .bg-copy-verse-btn,
   .bg-page .bg-bottom-nav,
   .bg-page .back-to-top-btn,
+  .bg-page .word-popover,
   .bg-page .toast-notice,
   .bg-page .app-footer {
     display: none !important;

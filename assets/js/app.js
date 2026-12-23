@@ -22,6 +22,9 @@
     fontScale: 1.0,
     theme: localStorage.getItem('mystic_theme') || 'dark',
     bookmarks: new Set(JSON.parse(localStorage.getItem('mystic_bookmarks') || '[]')),
+    currentPoemContext: null,
+    poetWordIndex: {},
+    activeWordEl: null,
     
     // Data stores
     poets: {
@@ -177,9 +180,23 @@
     fontDecBtn: document.getElementById('font-decrease'),
     fontIncBtn: document.getElementById('font-increase'),
     
-    // Toast
+    // Toast & Word Popover
     toast: document.getElementById('toast-notification'),
     toastMsg: document.getElementById('toast-message'),
+    wordPopover: document.getElementById('word-popover'),
+    wpDev: document.getElementById('wp-dev'),
+    wpClose: document.getElementById('wp-close'),
+    wpRoman: document.getElementById('wp-roman'),
+    wpSplit: document.getElementById('wp-split'),
+    wpHiRow: document.getElementById('wp-hi-row'),
+    wpHi: document.getElementById('wp-hi'),
+    wpEnRow: document.getElementById('wp-en-row'),
+    wpEn: document.getElementById('wp-en'),
+    wpNote: document.getElementById('wp-note'),
+    wpLine: document.getElementById('wp-line'),
+    wpLineHi: document.getElementById('wp-line-hi'),
+    wpLineEn: document.getElementById('wp-line-en'),
+    wpFreq: document.getElementById('wp-freq'),
     viewModeTabs: document.querySelectorAll('.view-tab')
   };
 
@@ -386,6 +403,8 @@
   function showHubView() {
     state.currentPoet = null;
     state.currentUid = null;
+    state.currentPoemContext = null;
+    hideWordPopover();
     document.body.removeAttribute('data-poet');
     closeMobileSidebar();
     
@@ -444,6 +463,8 @@
 
   function showPoetWelcome() {
     state.currentUid = null;
+    state.currentPoemContext = null;
+    hideWordPopover();
     closeMobileSidebar();
     el.poemView.style.display = 'none';
     el.welcomeView.style.display = 'block';
@@ -763,13 +784,25 @@
     }
 
     const lineTranslations = buildLineTranslations(data, lines, hiGlosses, enGlosses, hiTrans, enTrans);
+    const lineWordMaps = lines.map((_, idx) => buildLineWordMap(hiGlosses[idx] || '', enGlosses[idx] || ''));
 
-    // 1. Complete original text (clean, uninterrupted reading)
+    state.currentPoemContext = {
+      poetId: state.currentPoet,
+      uid: data.uid,
+      lines,
+      hiGlosses,
+      enGlosses,
+      lineTranslations,
+      lineWordMaps
+    };
+    hideWordPopover();
+
+    // 1. Complete original text (clean, uninterrupted reading with clickable words)
     if (el.poemOriginalContainer) {
-      el.poemOriginalContainer.innerHTML = lines.map(line => {
-        const safeLine = escapeHTML(line || '');
-        return safeLine.trim()
-          ? `<div class="original-text-line">${safeLine}</div>`
+      el.poemOriginalContainer.innerHTML = lines.map((line, idx) => {
+        const rendered = renderClickableLine(line || '', idx);
+        return rendered.trim()
+          ? `<div class="original-text-line">${rendered}</div>`
           : '';
       }).join('');
     }
@@ -783,7 +816,7 @@
 
       return `
         <div class="verse-group-card">
-          <div class="verse-devanagari">${escapeHTML(line)}</div>
+          <div class="verse-devanagari">${renderClickableLine(line || '', idx)}</div>
           ${hi ? `
             <div class="gloss-block hindi-gloss">
               <span class="gloss-lang-badge">🇮🇳 हिन्दी पदच्छेद</span>
@@ -835,6 +868,7 @@
 
   function applyViewMode(mode) {
     state.viewMode = mode;
+    hideWordPopover();
 
     const sections = {
       original: document.getElementById('section-original-text'),
@@ -941,6 +975,272 @@
 
 
   // Utilities
+  const WORD_TOKEN_RE = /^([।॥,.;:!?"'“”‘’()[\]{}–—\-]*)(.*?)([।॥,.;:!?"'“”‘’()[\]{}–—\-]*)$/;
+  const WORD_HAS_LETTER_RE = /[A-Za-z\u0900-\u097F]/;
+  const WORD_PUNCT_TRIM_RE = /^[।॥,.;:!?"'“”‘’()[\]{}–—\-]+|[।॥,.;:!?"'“”‘’()[\]{}–—\-]+$/g;
+
+  function cleanWordToken(word) {
+    return String(word || '').replace(WORD_PUNCT_TRIM_RE, '').trim();
+  }
+
+  function exactWordKey(word) {
+    return cleanWordToken(word).toLowerCase();
+  }
+
+  function looseWordKey(word) {
+    return exactWordKey(word).replace(/ँ/g, 'ं').replace(/़/g, '');
+  }
+
+  function parseGlossPairs(glossText) {
+    if (!glossText) return [];
+    const pairs = [];
+    const re = /([^\s()]+)\s*\(((?:[^()]|\([^()]*\))*)\)/g;
+    let m;
+    while ((m = re.exec(String(glossText))) !== null) {
+      const clean = cleanWordToken(m[1]);
+      const meaning = String(m[2] || '').replace(/\s+/g, ' ').trim();
+      if (!clean || !WORD_HAS_LETTER_RE.test(clean) || !meaning) continue;
+      pairs.push({ raw: m[1], clean, key: exactWordKey(clean), loose: looseWordKey(clean), meaning });
+    }
+    return pairs;
+  }
+
+  function buildLineWordMap(hiGloss, enGloss) {
+    const hiPairs = parseGlossPairs(hiGloss);
+    const enPairs = parseGlossPairs(enGloss);
+    const hiMap = new Map();
+    const hiLooseMap = new Map();
+    const alignedMap = new Map();
+    const alignedLooseMap = new Map();
+
+    hiPairs.forEach(p => {
+      if (!hiMap.has(p.key)) hiMap.set(p.key, p);
+      if (!hiLooseMap.has(p.loose)) hiLooseMap.set(p.loose, p);
+    });
+
+    if (hiPairs.length > 0 && hiPairs.length === enPairs.length) {
+      hiPairs.forEach((hp, idx) => {
+        const ep = enPairs[idx];
+        const entry = { dev: hp.clean, roman: ep.clean, hi: hp.meaning, en: ep.meaning };
+        if (!alignedMap.has(hp.key)) alignedMap.set(hp.key, entry);
+        if (!alignedLooseMap.has(hp.loose)) alignedLooseMap.set(hp.loose, entry);
+      });
+    }
+
+    return { hiMap, hiLooseMap, alignedMap, alignedLooseMap };
+  }
+
+  function renderClickableLine(line, lineIdx) {
+    if (!line) return '';
+    return String(line).split(/(\s+)/).map(part => {
+      if (!part || /^\s+$/.test(part)) return part;
+      const m = part.match(WORD_TOKEN_RE);
+      const lead = m ? m[1] : '';
+      const core = m ? m[2] : part;
+      const trail = m ? m[3] : '';
+      if (!core || !WORD_HAS_LETTER_RE.test(core)) {
+        return escapeHTML(part);
+      }
+      return `${escapeHTML(lead)}<span class="g-word" role="button" tabindex="0" data-line-idx="${lineIdx}" data-word="${escapeHTML(core)}">${escapeHTML(core)}</span>${escapeHTML(trail)}`;
+    }).join('');
+  }
+
+  function extractPoetLines(poetId, rec) {
+    if (poetId === 'bulleh-shah' && Array.isArray(rec.stanzas)) {
+      const rows = [];
+      rec.stanzas.forEach(s => {
+        (s.lines || []).forEach(l => {
+          rows.push([l.original || '', l.hindi_gloss || '', l.english_gloss || '']);
+        });
+      });
+      return rows;
+    }
+    const ls = Array.isArray(rec.lines) ? rec.lines : [];
+    const hi = Array.isArray(rec.hindi_gloss) ? rec.hindi_gloss : [];
+    const en = Array.isArray(rec.english_gloss) ? rec.english_gloss : [];
+    return ls.map((orig, i) => [orig || '', hi[i] || '', en[i] || '']);
+  }
+
+  function ensurePoetWordIndex(poetId) {
+    if (state.poetWordIndex[poetId]) return state.poetWordIndex[poetId];
+    const poet = state.poets[poetId];
+    const counts = new Map();
+    const looseCounts = new Map();
+    const glossVotes = new Map();
+    const looseGlossVotes = new Map();
+
+    if (poet && Array.isArray(poet.manifest)) {
+      poet.manifest.forEach(item => {
+        const rec = poet.data && poet.data[item.uid];
+        if (!rec) return;
+        const rows = extractPoetLines(poetId, rec);
+        rows.forEach(([orig, hiG, enG]) => {
+          String(orig || '').split(/\s+/).forEach(tok => {
+            const k = exactWordKey(tok);
+            if (!k || !WORD_HAS_LETTER_RE.test(k)) return;
+            counts.set(k, (counts.get(k) || 0) + 1);
+            const lk = looseWordKey(tok);
+            looseCounts.set(lk, (looseCounts.get(lk) || 0) + 1);
+          });
+
+          const hp = parseGlossPairs(hiG);
+          const ep = parseGlossPairs(enG);
+          if (hp.length > 0 && hp.length === ep.length) {
+            hp.forEach((h, i) => {
+              const e = ep[i];
+              const sig = `${h.meaning}\u0000${e.meaning}\u0000${e.clean}`;
+              let b = glossVotes.get(h.key);
+              if (!b) { b = new Map(); glossVotes.set(h.key, b); }
+              b.set(sig, (b.get(sig) || 0) + 1);
+
+              let lb = looseGlossVotes.get(h.loose);
+              if (!lb) { lb = new Map(); looseGlossVotes.set(h.loose, lb); }
+              lb.set(sig, (lb.get(sig) || 0) + 1);
+            });
+          }
+        });
+      });
+    }
+
+    function pickBest(votesMap) {
+      const out = new Map();
+      votesMap.forEach((bucket, key) => {
+        let bestSig = '';
+        let bestN = 0;
+        bucket.forEach((n, sig) => {
+          if (n > bestN) { bestN = n; bestSig = sig; }
+        });
+        if (bestSig) {
+          const [hi, en, roman] = bestSig.split('\u0000');
+          out.set(key, { hi, en, roman });
+        }
+      });
+      return out;
+    }
+
+    const index = {
+      counts,
+      looseCounts,
+      alignedGloss: pickBest(glossVotes),
+      looseAlignedGloss: pickBest(looseGlossVotes)
+    };
+    state.poetWordIndex[poetId] = index;
+    return index;
+  }
+
+  function positionWordPopover(anchorEl) {
+    const pop = el.wordPopover;
+    if (!pop || !anchorEl) return;
+    const r = anchorEl.getBoundingClientRect();
+    const pw = Math.min(340, window.innerWidth - 24);
+    const left = Math.max(12, Math.min(r.left, window.innerWidth - pw - 12));
+    const below = r.bottom + 8;
+    const ph = pop.offsetHeight || 160;
+    const top = below + ph > window.innerHeight - 12 ? Math.max(12, r.top - ph - 8) : below;
+    pop.style.left = `${left}px`;
+    pop.style.top = `${top}px`;
+  }
+
+  function hideWordPopover() {
+    if (el.wordPopover) el.wordPopover.hidden = true;
+    if (state.activeWordEl) {
+      state.activeWordEl.classList.remove('active-word');
+      state.activeWordEl = null;
+    }
+  }
+
+  function showWordPopover(anchorEl) {
+    const ctx = state.currentPoemContext;
+    if (!ctx || !el.wordPopover || !anchorEl) return;
+
+    if (state.activeWordEl === anchorEl && !el.wordPopover.hidden) {
+      hideWordPopover();
+      return;
+    }
+
+    const word = anchorEl.dataset.word || anchorEl.textContent.trim();
+    const lineIdx = parseInt(anchorEl.dataset.lineIdx || '-1', 10);
+    const key = exactWordKey(word);
+    const lKey = looseWordKey(word);
+    const poet = state.poets[ctx.poetId];
+    const index = ensurePoetWordIndex(ctx.poetId);
+    const lineMap = ctx.lineWordMaps[lineIdx];
+
+    let hi = '';
+    let en = '';
+    let roman = '';
+    let note = '';
+
+    const alignedLineEntry = lineMap && (lineMap.alignedMap.get(key) || lineMap.alignedLooseMap.get(lKey));
+    if (alignedLineEntry) {
+      hi = alignedLineEntry.hi;
+      en = alignedLineEntry.en;
+      roman = alignedLineEntry.roman;
+    } else {
+      const hiEntry = lineMap && (lineMap.hiMap.get(key) || lineMap.hiLooseMap.get(lKey));
+      if (hiEntry) hi = hiEntry.meaning;
+      const poetFallback = index.alignedGloss.get(key) || index.looseAlignedGloss.get(lKey);
+      if (poetFallback) {
+        if (!hi) hi = poetFallback.hi;
+        en = poetFallback.en;
+        roman = poetFallback.roman;
+        note = hiEntry ? 'English & Roman matched from this poet’s aligned glossary.' : 'Matched from this poet’s aligned glossary.';
+      }
+    }
+
+    const lineTr = ctx.lineTranslations[lineIdx] || {};
+    const needLineFallback = !hi || !en;
+
+    if (state.activeWordEl) state.activeWordEl.classList.remove('active-word');
+    state.activeWordEl = anchorEl;
+    anchorEl.classList.add('active-word');
+
+    el.wpDev.textContent = cleanWordToken(word) || word;
+    if (roman) {
+      el.wpRoman.textContent = roman;
+      el.wpRoman.hidden = false;
+    } else {
+      el.wpRoman.hidden = true;
+    }
+    if (el.wpSplit) el.wpSplit.hidden = true;
+
+    el.wpHiRow.hidden = !hi;
+    el.wpHi.textContent = hi;
+    el.wpEnRow.hidden = !en;
+    el.wpEn.textContent = en;
+
+    if (note) {
+      el.wpNote.textContent = note;
+      el.wpNote.hidden = false;
+    } else if (!hi && !en) {
+      el.wpNote.textContent = 'No individual word gloss in this entry; showing line meaning below.';
+      el.wpNote.hidden = false;
+    } else {
+      el.wpNote.hidden = true;
+    }
+
+    if (needLineFallback && (lineTr.hi || lineTr.en)) {
+      el.wpLineHi.textContent = lineTr.hi || '';
+      el.wpLineHi.hidden = !lineTr.hi;
+      el.wpLineEn.textContent = lineTr.en || '';
+      el.wpLineEn.hidden = !lineTr.en;
+      el.wpLine.hidden = false;
+    } else {
+      el.wpLine.hidden = true;
+    }
+
+    const count = index.counts.get(key) || index.looseCounts.get(lKey) || 0;
+    if (count > 0 && poet) {
+      el.wpFreq.textContent = `Appears ${count} time${count === 1 ? '' : 's'} in ${poet.name_en}`;
+      el.wpFreq.hidden = false;
+    } else {
+      el.wpFreq.hidden = true;
+    }
+
+    el.wordPopover.hidden = false;
+    positionWordPopover(anchorEl);
+  }
+
   function escapeHTML(str) {
     if (!str) return '';
     return str
@@ -1040,6 +1340,40 @@
 
     window.addEventListener('resize', () => {
       if (window.innerWidth > 850) closeMobileSidebar();
+      hideWordPopover();
+    });
+
+    // Clickable words inside original text and gloss cards
+    if (el.poemView) {
+      el.poemView.addEventListener('click', (e) => {
+        const wordEl = e.target.closest('.g-word');
+        if (wordEl && el.poemView.contains(wordEl)) {
+          e.stopPropagation();
+          showWordPopover(wordEl);
+        }
+      });
+      el.poemView.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        const wordEl = e.target.closest('.g-word');
+        if (wordEl && el.poemView.contains(wordEl)) {
+          e.preventDefault();
+          showWordPopover(wordEl);
+        }
+      });
+    }
+
+    if (el.wpClose) {
+      el.wpClose.addEventListener('click', (e) => {
+        e.stopPropagation();
+        hideWordPopover();
+      });
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!el.wordPopover || el.wordPopover.hidden) return;
+      if (!el.wordPopover.contains(e.target) && !e.target.closest('.g-word')) {
+        hideWordPopover();
+      }
     });
 
     // Hub Search Input
@@ -1065,9 +1399,13 @@
       renderSidebarList();
     });
 
-    // Keyboard shortcut / for search, Escape closes the mobile drawer
+    // Keyboard shortcut / for search, Escape closes the popover or mobile drawer
     window.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
+        if (el.wordPopover && !el.wordPopover.hidden) {
+          hideWordPopover();
+          return;
+        }
         if (el.sidebar.classList.contains('mobile-open')) {
           closeMobileSidebar();
         }

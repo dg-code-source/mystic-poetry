@@ -70,7 +70,7 @@
       </div>
 
       <div class="bg-refrain-banner">
-        <div class="bg-refrain-label">ध्रुवपद (Refrain)</div>
+        <div class="bg-refrain-label">ध्रुवपद (Refrain) • शब्द पर क्लिक कर अर्थ देखें</div>
         <div class="bg-refrain-text">
           भज गोविन्दं भज गोविन्दं गोविन्दं भज मूढमते ।<br>
           सम्प्राप्ते सन्निहिते काले न हि न हि रक्षति डुकृञ्करणे ॥
@@ -974,6 +974,19 @@
     <span aria-hidden="true">↑</span>
   </button>
 
+  <!-- Word Meaning Popover -->
+  <div id="word-popover" class="word-popover" role="dialog" aria-label="शब्दार्थ" aria-live="polite" hidden>
+    <div class="wp-head">
+      <span id="wp-dev" class="wp-dev"></span>
+      <button type="button" id="wp-close" class="wp-close-btn" aria-label="शब्दार्थ बंद करें">✕</button>
+    </div>
+    <div id="wp-roman" class="wp-roman" hidden></div>
+    <div id="wp-split" class="wp-split" hidden></div>
+    <div class="wp-row" id="wp-hi-row"><span class="wp-lbl">हिन्दी</span><span id="wp-hi" class="wp-val"></span></div>
+    <div class="wp-row" id="wp-en-row"><span class="wp-lbl">English</span><span id="wp-en" class="wp-val"></span></div>
+    <div id="wp-freq" class="wp-freq" hidden></div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast-notice" id="toast-notification" role="status" aria-live="polite">
     <span>✓</span>
@@ -996,6 +1009,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/bhaj-govindam-glossary.js"></script>
   <script src="assets/js/bhaj-govindam.js"></script>
 </body>
 </html>

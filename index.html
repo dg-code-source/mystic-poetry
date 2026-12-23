@@ -531,7 +531,10 @@
 
         <!-- Reader Card: Complete Original Text -->
         <section class="reader-card" id="section-original-text">
-          <div class="section-badge">📜 मूल रचना (सम्पूर्ण पाठ)</div>
+          <div class="section-badge section-badge-split">
+            <span>📜 मूल रचना (सम्पूर्ण पाठ)</span>
+            <span class="word-click-hint">शब्द पर क्लिक कर अर्थ देखें</span>
+          </div>
           <div class="original-text-body" id="poem-original-text-container">
             <!-- Dynamically populated with the complete original composition -->
           </div>
@@ -539,7 +542,10 @@
 
         <!-- Reader Card: Original Verses with Word-by-Word Trilingual Gloss -->
         <section class="reader-card" id="section-gloss-text">
-          <div class="section-badge">🔍 मूल रचना एवं शब्दार्थ (त्रिभाषी पदच्छेद)</div>
+          <div class="section-badge section-badge-split">
+            <span>🔍 मूल रचना एवं शब्दार्थ (त्रिभाषी पदच्छेद)</span>
+            <span class="word-click-hint">शब्द पर क्लिक कर अर्थ देखें</span>
+          </div>
           <div class="verses-container" id="poem-verses-container">
             <!-- Dynamically populated with verses, Hindi gloss & 100% pure English gloss -->
           </div>
@@ -595,6 +601,25 @@
   <button class="back-to-top-btn" id="back-to-top-btn" title="ऊपर जाएं" aria-label="ऊपर जाएं">
     <span aria-hidden="true">↑</span>
   </button>
+
+  <!-- Word Meaning Popover -->
+  <div id="word-popover" class="word-popover" role="dialog" aria-label="शब्दार्थ" aria-live="polite" hidden>
+    <div class="wp-head">
+      <span id="wp-dev" class="wp-dev"></span>
+      <button type="button" id="wp-close" class="wp-close-btn" aria-label="शब्दार्थ बंद करें">✕</button>
+    </div>
+    <div id="wp-roman" class="wp-roman" hidden></div>
+    <div id="wp-split" class="wp-split" hidden></div>
+    <div class="wp-row" id="wp-hi-row"><span class="wp-lbl">हिन्दी</span><span id="wp-hi" class="wp-val"></span></div>
+    <div class="wp-row" id="wp-en-row"><span class="wp-lbl">English</span><span id="wp-en" class="wp-val"></span></div>
+    <div id="wp-note" class="wp-note" hidden></div>
+    <div id="wp-line" class="wp-line" hidden>
+      <div class="wp-line-lbl">पंक्ति भावार्थ (Line Meaning)</div>
+      <div id="wp-line-hi" class="wp-line-hi"></div>
+      <div id="wp-line-en" class="wp-line-en"></div>
+    </div>
+    <div id="wp-freq" class="wp-freq" hidden></div>
+  </div>
 
   <!-- Toast Notification -->
   <div class="toast-notice" id="toast-notification" role="status" aria-live="polite">

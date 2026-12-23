@@ -20,6 +20,25 @@
   const backToTopBtn = document.getElementById('back-to-top-btn');
   const toastEl = document.getElementById('toast-notification');
   const toastMsg = document.getElementById('toast-message');
+  const wordPopover = document.getElementById('word-popover');
+  const wpDev = document.getElementById('wp-dev');
+  const wpClose = document.getElementById('wp-close');
+  const wpRoman = document.getElementById('wp-roman');
+  const wpSplit = document.getElementById('wp-split');
+  const wpHiRow = document.getElementById('wp-hi-row');
+  const wpHi = document.getElementById('wp-hi');
+  const wpEnRow = document.getElementById('wp-en-row');
+  const wpEn = document.getElementById('wp-en');
+  const wpFreq = document.getElementById('wp-freq');
+
+  const glossary = window.BHAJA_GOVINDAM_GLOSSARY || {};
+  const PUNCT_EDGE_RE = /^([।॥,.;:!?"'“”‘’()[\]{}–—\-]*)(.*?)([।॥,.;:!?"'“”‘’()[\]{}–—\-]*)$/;
+  const PUNCT_TRIM_RE = /^[।॥,.;:!?"'“”‘’()[\]{}–—\-]+|[।॥,.;:!?"'“”‘’()[\]{}–—\-]+$/g;
+  const HAS_DEVA_RE = /[\u0900-\u097F]/;
+  const DIGITS_ONLY_RE = /^[०-९0-9]+$/;
+
+  let activeWordEl = null;
+  const tokenCounts = new Map();
 
   const viewTabs = Array.from(document.querySelectorAll('.view-tab[data-view]'));
   const filterBtns = Array.from(document.querySelectorAll('.bg-filter-btn[data-section]'));
@@ -154,6 +173,7 @@
       if (mainEl) {
         mainEl.setAttribute('data-view', tab.dataset.view);
       }
+      hideWordPopover();
     });
   });
 
@@ -166,12 +186,16 @@
       btn.classList.add('active');
       btn.setAttribute('aria-pressed', 'true');
       currentSection = btn.dataset.section;
+      hideWordPopover();
       applyFilters();
     });
   });
 
   if (searchInput) {
-    searchInput.addEventListener('input', applyFilters);
+    searchInput.addEventListener('input', () => {
+      hideWordPopover();
+      applyFilters();
+    });
     window.addEventListener('keydown', (e) => {
       if (e.key === '/' && document.activeElement !== searchInput) {
         e.preventDefault();
@@ -241,6 +265,151 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
+
+  function escapeHTML(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+
+  function cleanToken(tok) {
+    return String(tok || '').replace(PUNCT_TRIM_RE, '').trim();
+  }
+
+  function makeInteractiveSanskrit(container, countWords) {
+    const rawHtml = container.innerHTML;
+    const lines = rawHtml.split(/<br\s*\/?>/i);
+    const wrappedLines = lines.map(line => {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = line;
+      const text = tmp.textContent || '';
+      return text.split(/(\s+)/).map(part => {
+        if (!part || /^\s+$/.test(part)) return part;
+        const m = part.match(PUNCT_EDGE_RE);
+        const lead = m ? m[1] : '';
+        const core = m ? m[2] : part;
+        const trail = m ? m[3] : '';
+        if (!core || DIGITS_ONLY_RE.test(core) || !HAS_DEVA_RE.test(core)) {
+          return escapeHTML(part);
+        }
+        const key = cleanToken(core);
+        if (countWords && key) {
+          tokenCounts.set(key, (tokenCounts.get(key) || 0) + 1);
+        }
+        if (!glossary[key]) {
+          return escapeHTML(part);
+        }
+        return `${escapeHTML(lead)}<span class="g-word" role="button" tabindex="0" data-word="${escapeHTML(key)}">${escapeHTML(core)}</span>${escapeHTML(trail)}`;
+      }).join('');
+    });
+    container.innerHTML = wrappedLines.join('<br>');
+  }
+
+  function hideWordPopover() {
+    if (wordPopover) wordPopover.hidden = true;
+    if (activeWordEl) {
+      activeWordEl.classList.remove('active-word');
+      activeWordEl = null;
+    }
+  }
+
+  function showWordPopover(anchorEl) {
+    if (!wordPopover || !anchorEl) return;
+    if (activeWordEl === anchorEl && !wordPopover.hidden) {
+      hideWordPopover();
+      return;
+    }
+    const word = anchorEl.dataset.word || cleanToken(anchorEl.textContent);
+    const row = glossary[word];
+    if (!row) return;
+
+    if (activeWordEl) activeWordEl.classList.remove('active-word');
+    activeWordEl = anchorEl;
+    anchorEl.classList.add('active-word');
+
+    wpDev.textContent = word;
+    if (row[0]) {
+      wpRoman.textContent = row[0];
+      wpRoman.hidden = false;
+    } else {
+      wpRoman.hidden = true;
+    }
+    if (row[3]) {
+      wpSplit.textContent = `संधि / पदच्छेद: ${row[3]}`;
+      wpSplit.hidden = false;
+    } else {
+      wpSplit.hidden = true;
+    }
+    wpHiRow.hidden = !row[2];
+    wpHi.textContent = row[2] || '';
+    wpEnRow.hidden = !row[1];
+    wpEn.textContent = row[1] || '';
+
+    const count = tokenCounts.get(word) || 0;
+    if (count > 0) {
+      wpFreq.textContent = `भज गोविन्दम् के 33 श्लोकों में ${count} बार प्रयुक्त`;
+      wpFreq.hidden = false;
+    } else {
+      wpFreq.hidden = true;
+    }
+
+    wordPopover.hidden = false;
+    const r = anchorEl.getBoundingClientRect();
+    const pw = Math.min(340, window.innerWidth - 24);
+    const left = Math.max(12, Math.min(r.left, window.innerWidth - pw - 12));
+    const below = r.bottom + 8;
+    const ph = wordPopover.offsetHeight || 160;
+    const top = below + ph > window.innerHeight - 12 ? Math.max(12, r.top - ph - 8) : below;
+    wordPopover.style.left = `${left}px`;
+    wordPopover.style.top = `${top}px`;
+  }
+
+  // Convert verse Sanskrit lines and refrain into clickable words
+  document.querySelectorAll('.bg-sanskrit').forEach(node => makeInteractiveSanskrit(node, true));
+  document.querySelectorAll('.bg-refrain-text').forEach(node => makeInteractiveSanskrit(node, false));
+
+  if (mainEl) {
+    mainEl.addEventListener('click', (e) => {
+      const wordEl = e.target.closest('.g-word');
+      if (wordEl && mainEl.contains(wordEl)) {
+        e.stopPropagation();
+        showWordPopover(wordEl);
+      }
+    });
+    mainEl.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const wordEl = e.target.closest('.g-word');
+      if (wordEl && mainEl.contains(wordEl)) {
+        e.preventDefault();
+        showWordPopover(wordEl);
+      }
+    });
+  }
+
+  if (wpClose) {
+    wpClose.addEventListener('click', (e) => {
+      e.stopPropagation();
+      hideWordPopover();
+    });
+  }
+
+  document.addEventListener('click', (e) => {
+    if (!wordPopover || wordPopover.hidden) return;
+    if (!wordPopover.contains(e.target) && !e.target.closest('.g-word')) {
+      hideWordPopover();
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && wordPopover && !wordPopover.hidden) {
+      hideWordPopover();
+    }
+  });
+
+  window.addEventListener('resize', hideWordPopover);
 
   applyFilters();
 })();
