@@ -1,6 +1,6 @@
 # Plan: Full Authenticated *Saami Ja Sloka* Corpus (6th Canonical Poet)
 
-**Status:** Phase 0–1 complete (`10/26` pre-Phase 5) — stopped at Phase 1 gate before Phase `2.1`
+**Status:** Phase 0–4.5 live (`22/29` pre-Phase 5) — Phase `4.6–4.8` Kabir-style Hindi/English verse-translation plan added; Phase 5 batch queue ready at `5.1`
 **Tracker:** [`docs/SAAMI_TRACKER.md`](SAAMI_TRACKER.md)
 **Subject:** Saami / Swami — **Bhai Chainrai Bachomal Lund** (1743–1850, Shikarpur, Sindh), disciple of Swami Meghraj
 **Corpus target:** Full authenticated canon (~2,100 traditional Vedantic slokas), delivered in audit-gated batches starting with a **50-sloka pilot**
@@ -147,7 +147,30 @@ Matches `data/kabir/kabir_data.js` (`kabir_sakhi_*` flat schema):
 - **4.2** Build manifest, JS/JSON web data, and Markdown generators (`05_build_saami_manifest.py`, `06_compile_saami_markdown.py`, `07_format_saami_web_data.py`).
 - **4.3** Wire `saami` into `hub_manifest.js`, `index.html`, and `assets/js/app.js` with **lazy-loading** of `data/saami/saami_data.js` on route `#/saami/` (loading indicator, error/retry UI, no impact on initial load for the other 5 poets) plus implosive folding (`ॻ→ग`, `ॼ→ज`, `ॾ→ड`, `ॿ→ब`) in search/loose matching.
 - **4.4** Extend `scripts/audit_all_translations.py` for `saami` (including structural `— [श्लोक N]` exclusions + `0` Arabic-leakage rule), verify `verify_saami.py`, run `python3 scripts/audit_all_translations.py --strict --summary`, simulate `buildLineTranslations` & `showWordPopover`, check `git diff --check`, and confirm the 5 existing poets remain 1,673/1,673 green.
-- **4.5** Phase 4 checkpoint — stop for user review of the live 50-sloka pilot before scaling.
+- **4.5** Phase 4 pilot checkpoint — live 50-sloka pilot verified, committed & pushed (`dd12e82`).
+
+#### Additional Phase 4 Sub-Plan — Kabir-Style Hindi & English Verse Translations (`4.6–4.8`)
+
+Currently `saami_data.js` populates `hindi_translation` / `english_translation` by joining the literal per-line translations (`hindi_line_translations` / `english_line_translations`), whereas Kabir's reader view presents **distinct, literary, flowing poetic renderings** (*छंदोबद्ध काव्यानुवाद / गेय भावार्थ* & *Poetic English Verse Translation*) alongside literal line meanings, glosses, and commentary. Sub-steps `4.6–4.8` bring all 50 pilot slokas (and every future Phase 5 batch) up to Kabir's dual-layer translation standard:
+
+- **4.6 Define Kabir-Parity Translation Spec & Schema (`scripts/saami/` + `pilot_50_source.json`):**
+  - Keep `hindi_line_translations` and `english_line_translations` **strictly 1-to-1 literal/faithful per original line** (powers inline gloss cards and word-popover line fallback without losing positional accuracy).
+  - Add dedicated per-sloka poetic fields `poetic_hi` and `poetic_en` (and regenerate `hindi_translation` / `english_translation` + `translation_hindi` / `translation_english` from them) formatted with clear sloka headers (`श्लोक N` / `Sloka N`) matching Kabir's readable stanza separation in the `छंदोबद्ध काव्यानुवाद` reader card.
+  - Lock **style & quality rules** matching Kabir:
+    - **Hindi (*गेय भावार्थ*):** natural, lyrical Hindi couplets/quatrains preserving Sindhi Vedantic/Sufi metaphors (*अण हूंदी बाज़ी*, *रस्सी-सर्प*, *सीप-चाँदी*, *मृगतृष्णा*, *सुहागणि*, *सावण-मांघ*), poet signature (`सामी`), concise explanatory clarity, zero awkward word-for-word calques.
+    - **English (*Poetic Verse*):** cadenced, devotional-philosophical English stanzas (lightly metered/parallelized like Kabir's translations; never archaic filler or forced rhyme that distorts meaning), zero Devanagari (`\u0900–\u097F`), zero Arabic (`\u0600–\u06FF`).
+    - **Authorship & copyright hygiene:** 100% original compositions — never copy modern prose/translations from `san_0570` (1978), `samijachoondsalook` (1953), or `dli.language.0214` (2015 `CC BY-NC 4.0`).
+    - **No duplication or templates:** each sloka receives a distinct rendering honoring its exact refrain variations (e.g. `Maya #3`, `#4`, `#5`, `#6`).
+  - Document the optional UI tab improvement (if needed): keep `buildLineTranslations` precedence unchanged (explicit line arrays always win over joined poetic translations, so gloss-card alignment never regresses!).
+- **4.7 Author Poetic Hindi & English Translations for All 50 Pilot Slokas & Regenerate Outputs:**
+  - Author `poetic_hi` & `poetic_en` for all 5 chapters: `maya` (15), `visasi` (6), `bhakti` (10), `mahabbat` (10), and `suhagani` (9) in a source module (`scripts/saami/04b_pilot_poetic_translations.py`) merged by `04_build_pilot_dataset.py`.
+  - Update `07_format_saami_web_data.py` to emit poetic stanza-numbered `hindi_translation`/`english_translation` (and aliases) while retaining exact `hindi_line_translations`/`english_line_translations`.
+  - Update `06_compile_saami_markdown.py` to render **both** sections clearly inside `content/saami/*.md`: (a) line-by-line literal meanings alongside glosses and (b) full Kabir-style poetic Hindi & English verse translations.
+  - Regenerate `pilot_50_source.json`, `saami_data.json`, `saami_data.js`, `saami_manifest.js`, and `content/saami/*.md` cleanly from source.
+- **4.8 Translation Quality Audit & Strict Gate Verification:**
+  - Extend `scripts/saami/verify_saami.py` to verify every sloka has non-empty, distinct `poetic_hi` and `poetic_en`, zero Arabic, zero Devanagari in English, zero placeholder/template strings, and exact line-translation alignment.
+  - Run `python3 scripts/saami/verify_saami.py`, `python3 scripts/audit_all_translations.py --strict --summary`, line-translation + popover simulation, and `git diff --check`; inspect at least 1 representative sloka per chapter side-by-side against Kabir (`kabir_doha_1` / `kabir_sakhi_1`).
+  - Commit & push Phase `4.6–4.8` before continuing Phase 5 batches (and apply this exact dual-layer standard to every Phase 5 batch `5.1–5.12`).
 
 ### Phase 5 — Incremental Full-Corpus Expansion (100–200 Slokas per Batch)
 - Expand chapter by chapter / volume by volume in **100–200 sloka batches** until the full authenticated ~2,100-sloka corpus is complete.
