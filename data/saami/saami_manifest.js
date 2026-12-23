@@ -122,5 +122,25 @@ window.SAAMI_MANIFEST = [
       "satguru",
       "part-1"
     ]
+  },
+  {
+    "uid": "saami_ang_07_murkha",
+    "poet": "saami",
+    "genre": "murkha",
+    "genre_label": "मूरख (अलिफ़/बे)",
+    "id": 7,
+    "title": "मूरख प्रकरण 1: अमोलकु आहे, माणकु देही दीप रतनु",
+    "theme": "मूढ़ मन की चेतावनी, मानव-जन्म का मूल्य और विवेक (भाग 1, श्लोक 1–21)",
+    "theme_en": "Warnings to the Deluded Mind and Value of Human Birth (Part 1, Slokas 1–21)",
+    "first_line": "अमोलकु आहे, माणकु देही दीप रतनु,",
+    "sloka_count": 21,
+    "tags": [
+      "murkha",
+      "chetavni",
+      "advaita",
+      "human-birth",
+      "satguru",
+      "part-1"
+    ]
   }
 ];
