@@ -20,4 +20,5 @@ BATCH_MODULES: list[str] = [
     "murkha_01_21",
     "murkha_22_45",
     "murkha_46_69",
+    "murkha_be_01_24",
 ]
