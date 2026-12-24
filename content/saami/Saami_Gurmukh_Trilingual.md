@@ -4,7 +4,7 @@
 
 - **Theme:** गुरु-ज्ञान, पांच विकार-विजय, बेगमपुरा, निर्वाण-नगाड़ा व सुई-पाहू अभेद (भाग 1, 24 प्रमाणित श्लोक) / Guru-Wisdom, Victory over the Five Foes, Begampura, Nirvana's Drum & Needle-Eye Oneness (Part 1, 24 verified slokas)
 - **Source:** san_0570 Part 1 (Vol. 2), book pp. 105–112 (PDF pp. 325–332): Gurmukh Alif #1–24
-- **Slokas:** 138
+- **Slokas:** 206
 
 ### मूल रचना एवं त्रिभाषी शब्दार्थ (Original Text & Word-by-Word Gloss)
 
@@ -6813,6 +6813,3353 @@ One True Witness living inside ant and elephant all.
 
 — [श्लोक 144]
 
+#### श्लोक 145 (san_0570 book p.153 (PDF p.373), Gurmukh (Alif) #145)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु सिक रखी, सदा चरण कँवल जी,
+> जाण वञाई पांहिंजी, लिनु लिनु रसु चखी,
+> घट घट मंझि लखी, सामी सुपिरिनि खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+चरण-कमल की सिक रखे, गुरमुख हर पल माँहि,
+अक्ल भुलाकर रस चखे, लिन पर लिन सुख-छाँहि;
+घट-घट के भीतर लखा, सामी प्रियतम रूप—
+सब प्राणियों में एक ही, चमके ज्योति अनूप!
+
+**Full English Meaning:**
+Keeping quiet thirst alive for the lotus feet indoors,
+Forgetting smarts, he tastes love's nectar steadily as it pours.
+Spotting the Beloved glowing bright in every chest—
+One single lamp shines clear, says Saami, east and west.
+
+**व्याख्या (Hindi Explanation):** चरण-कमलों की एकनिष्ठ चाह और अहं-विस्मृति हर प्राणी में प्रियतम का दर्शन करा देती है।
+
+**Explanation (English):** Steady devotion to the lotus feet opens sight of the Beloved inside every heart.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु सिक रखी, सदा चरण कँवल जी,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) सिक (विरह-लगन, तीव्र तड़प) रखी (रखी (स्त्री.)), सदा (हमेशा, सदैव) चरण (पाँव, पावन चरण) कँवल (कमल-पुष्प, सरोज) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) sika (yearning, deep longing) rakhī (kept (fem.)), sadā (always, eternally) caraṇa (feet) kaṁvala (lotus) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख सदा प्रभु के चरण-कमलों की ललक हृदय में संजोए रखता है,
+**English Line Meaning:** The Gurmukh keeps lifelong longing for the lotus feet inside,
+
+> जाण वञाई पांहिंजी, लिनु लिनु रसु चखी,
+**हिन्दी शब्दार्थ:** जाण (भेद-बुद्धि, समझ, अनुमान) वञाई (खो देता है, व्यर्थ बिताता है) पांहिंजी (अपनी (स्त्रीलिंग)), लिनु (एकाग्र ध्यान, अनन्य लौ) लिनु (एकाग्र ध्यान, अनन्य लौ) रसु (रस, आनंद, स्वाद) चखी (आस्वाद लेकर, चखकर),
+**English Gloss:** jāṇa (measure, distinction) vañāī (wastes, loses) pāṁhiṁjī (one's own (fem.)), linu (absorbed love, steady focus) linu (absorbed love, steady focus) rasu (nectar, savor) cakhī (tasting, savoring),
+**हिन्दी पंक्ति-अर्थ:** अपनी छोटी चतुराई भुलाकर वह अखंड लगन से आनंद-रस चखता है—
+**English Line Meaning:** Forgetting cleverness to sip nectar in steady unbroken love—
+
+> घट घट मंझि लखी, सामी सुपिरिनि खे।
+**हिन्दी शब्दार्थ:** घट (हृदय, देह रूपी घड़ा) घट (हृदय, देह रूपी घड़ा) मंझि (भीतर, के बीच में) लखी (पहचानकर, जानकर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुपिरिनि (प्रियतम, प्रभु) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** ghaṭa (heart, vessel) ghaṭa (heart, vessel) maṁjhi (within, inside) lakhī (knowing, recognizing), sāmī (poet-signature honoring his guru) supirini (the Beloved) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, हर घट के भीतर अपने प्रियतम को प्रत्यक्ष देख लेता है!
+**English Line Meaning:** Spotting the Beloved alive inside every single chest, says Saami!
+
+— [श्लोक 145]
+
+#### श्लोक 146 (san_0570 book p.153 (PDF p.373), Gurmukh (Alif) #146)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु सदा समुकु, परुचो रहे पाण में,
+> जंहिंखे ॾिनो सतिगुरुअ, सामी सम संतोखु,
+> कढी अविद्या दोखु, साखी ॾिसी सभ में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सदा मुक्त गुरमुख रहे, परुचो अपने आप,
+सद्गुरु ने संतोष दिया, मिटा सम विषम ताप;
+अविद्या दोष निकाल के, सामी साखी देख—
+सबके भीतर एक ही, सहज अखंडित रेख!
+
+**Full English Meaning:**
+Forever free, the Gurmukh rests at ease inside his wall,
+Handed calm contentment by the Guru once for all.
+Pulling ignorance's blemish out, says Saami, clear and bright—
+He sees one Witness smiling inside every living light.
+
+**व्याख्या (Hindi Explanation):** सद्गुरु से मिला सम-संतोष जीवन को मुक्त कर सबके भीतर एक साक्षी दिखा देता है।
+
+**Explanation (English):** Even contentment from the Guru ends ignorance's flaw and reveals one Witness everywhere.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु सदा समुकु, परुचो रहे पाण में,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) सदा (हमेशा, सदैव) समुकु (मुक्त, स्वतंत्र, स्वाधीन), परुचो (संतुष्ट, राजी, तृप्त) रहे (रहता है, टिका रहता है) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) sadā (always, eternally) samuku (free, untied), paruco (content, fulfilled) rahe (remains, abides) pāṇa (self, the true Self) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख सदा मुक्त-स्वतंत्र होकर अपने आप में संतुष्ट रहता है,
+**English Line Meaning:** Forever free, the true Gurmukh stays contented inside himself;
+
+> जंहिंखे ॾिनो सतिगुरुअ, सामी सम संतोखु,
+**हिन्दी शब्दार्थ:** जंहिंखे (जिसको) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) सतिगुरुअ (सद्गुरु ने), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सम (समभाव, समान) संतोखु (तृप्ति, शांति-भरा संतोष),
+**English Gloss:** jaṁhiṁkhe (to whom) ɗino (recognized, gave) satigurua (by the true Guru), sāmī (poet-signature honoring his guru) sama (equanimity, equal) saṁtokhu (contentment, calm ease),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसे सद्गुरु ने समदर्शी संतोष का वरदान दे दिया—
+**English Line Meaning:** Handed even-eyed contentment by the true Guru, says Saami—
+
+> कढी अविद्या दोखु, साखी ॾिसी सभ में।
+**हिन्दी शब्दार्थ:** कढी (निकालकर, हटाकर) अविद्या (अविद्या, मूल अज्ञान) दोखु (दोष, कलंक, विकार), साखी (साक्षी, द्रष्टा, चेतन गवाह) ॾिसी (देखता है, देखकर) सभ (सब, समस्त) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** kaḍhī (driving out, removing) avidyā (ignorance, nescience) dokhu (blemish, flaw), sākhī (witness, silent observer) ɗisī (sees, perceives) sabha (all, every) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** अविद्या का दोष निकालकर वह सबके भीतर एक ही साक्षी को देखता है!
+**English Line Meaning:** Clearing ignorance's fault, he sees one Witness inside everyone!
+
+— [श्लोक 146]
+
+#### श्लोक 147 (san_0570 book p.153 (PDF p.373), Gurmukh (Alif) #147)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु कीन छपे, सूरज जान संसार में,
+> जंहिंजा छॾिया सतिगुरुअ, बंधन सभि कपे,
+> लिनु लिनु जापु जपे, अखंडु आतम राम जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख कभी न छुप सके, सूरज ज्यों संसार,
+सद्गुरु ने सब बंधन काटे, खुला अखंड द्वार;
+लिन पर लिन जाप जपे, भीतर आतम-राम—
+स्वयं-प्रकाश चमके सदा, निर्मल निज विश्राम!
+
+**Full English Meaning:**
+Hide a real Gurmukh? Try hiding the noon sun in a box!
+The Guru clipped every iron chain and shattered all his locks.
+Absorbed in love he hums unbroken praise of inner Ram—
+Radiating quiet warmth through storm and summer calm.
+
+**व्याख्या (Hindi Explanation):** बंधन कटने के बाद आत्म-राम में लीन गुरमुख सूर्य की तरह बिना प्रचार ही चमकता है।
+
+**Explanation (English):** Freed from shackles and steeped in Self-Ram, a Gurmukh shines effortlessly like the sun.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु कीन छपे, सूरज जान संसार में,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) कीन (नहीं, किसी को भी नहीं) छपे (छिपता है, ओझल होता है), सूरज (सूर्य, दिनकर) जान (समान, जैसा (उपमा)) संसार (संसार, भवजगत) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) kīna (not, nothing) chape (hides out of view), sūraja (the sun) jāna (like, just as) saṁsāra (the world) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख संसार में सूर्य की भाँति कभी छिप नहीं सकता,
+**English Line Meaning:** A true Gurmukh can no more hide in this world than the noonday sun;
+
+> जंहिंजा छॾिया सतिगुरुअ, बंधन सभि कपे,
+**हिन्दी शब्दार्थ:** जंहिंजा (जिसके, जिन लोगों के) छॾिया (छोड़ दिया, त्याग दिए) सतिगुरुअ (सद्गुरु ने), बंधन (बंधन, गाँठें) सभि (सभी (बहुवचन)) कपे (कटता है, नष्ट होता है),
+**English Gloss:** jaṁhiṁjā (whose) chaɗiyā (dropped, renounced) satigurua (by the true Guru), baṁdhana (bonds, fetters) sabhi (all (pl.)) kape (splits, cuts away),
+**हिन्दी पंक्ति-अर्थ:** सद्गुरु ने उसके सारे पुराने बंधन एक ही झटके में काट डाले हैं—
+**English Line Meaning:** The true Guru sliced every old shackle cleanly off him—
+
+> लिनु लिनु जापु जपे, अखंडु आतम राम जो।
+**हिन्दी शब्दार्थ:** लिनु (एकाग्र ध्यान, अनन्य लौ) लिनु (एकाग्र ध्यान, अनन्य लौ) जापु (निरंतर स्मरण, अजपा ध्वनि) जपे (जपता है, गुनगुनाता है), अखंडु (अटूट, अनवरत, अविच्छिन्न) आतम (आत्म-तत्त्व, निज स्वरूप) राम (आत्म-राम, सर्वव्यापी परमात्मा) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** linu (absorbed love, steady focus) linu (absorbed love, steady focus) jāpu (unbroken inner chant) jape (hums, repeats inward), akhaṁḍu (unbroken, ceaseless) ātama (the inner Self, soul) rāma (Rama, the indwelling Divine) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और अब वह निरंतर अखंड लगन से अपने भीतर के आत्म-राम का जाप करता रहता है!
+**English Line Meaning:** As he hums the unbroken inner chant of Self-Ram nonstop!
+
+— [श्लोक 147]
+
+#### श्लोक 148 (san_0570 book p.154 (PDF p.374), Gurmukh (Alif) #148)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु कीन अके, जंहिंखे सिक सल किया,
+> मनु पवनु गुर गियाति सां, बंधो जंहिं चके,
+> कढियाइनि अंदर मूं, कलिपत सभि धके,
+> सामी सदा सुखी, पाई सुखु सरूप जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख कभी न थक पड़े, जिसे सिक ने थामा आज,
+मन और पवन कस बाँध लिया, गुरु-ज्ञान के काज;
+भीतर से धकेल दी, सारी कल्पित बात—
+सरूप-सुख पा सामी सुखी, निशदिन अचल प्रभात!
+
+**Full English Meaning:**
+Never weary walks the Gurmukh pierced by love's sweet dart,
+Cinched tight in mind and steady breath by Guru-craft and art.
+Shoving every fantasy cleanly across the threshold sill—
+Forever glad in Being's joy, says Saami, calm and still.
+
+**व्याख्या (Hindi Explanation):** मन-प्राण साधने और कल्पनाओं को बाहर धकेलने से साधक थकता नहीं, सदा सुखी रहता है।
+
+**Explanation (English):** Steadying mind and breath and shoving fantasy out brings tireless, lasting joy.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु कीन अके, जंहिंखे सिक सल किया,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) कीन (नहीं, किसी को भी नहीं) अके (थकता है, हार मानता है), जंहिंखे (जिसको) सिक (विरह-लगन, तीव्र तड़प) सल (मर्म, गहरा रहस्य) किया (किए, बना दिए),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) kīna (not, nothing) ake (tires out, grows weary), jaṁhiṁkhe (to whom) sika (yearning, deep longing) sala (secret, inner mystery) kiyā (made, rendered),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख कभी थकता-हारता नहीं, क्योंकि प्रेम के मर्म ने उसे सँभाला है,
+**English Line Meaning:** A true Gurmukh never tires out, gripped deep by love's clear clue;
+
+> मनु पवनु गुर गियाति सां, बंधो जंहिं चके,
+**हिन्दी शब्दार्थ:** मनु (चित्त, मन (पुल्लिंग)) पवनु (वायु, श्वास, प्राण-गति) गुर (गुरु, मार्गदर्शक) गियाति (आत्म-ज्ञान, तत्व-बोध) सां (साथ, द्वारा (करण परसर्ग)), बंधो (कसकर स्थिर किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) चके (मजबूती से, अचल रूप से),
+**English Gloss:** manu (mind (masc.)) pavanu (breath, prana, wind) gura (teacher, spiritual master) giyāti (spiritual wisdom, insight) sāṁ (with, by means of), baṁdho (cinched tight, anchored) jaṁhiṁ (who, which (oblique)) cake (tightly, squarely),
+**हिन्दी पंक्ति-अर्थ:** गुरु-ज्ञान के सहारे उसने मन और प्राण को कसकर साध लिया;
+**English Line Meaning:** Tying mind and breath tight through Guru-wisdom—
+
+> कढियाइनि अंदर मूं, कलिपत सभि धके,
+**हिन्दी शब्दार्थ:** कढियाइनि (निकाल फेंका, हटा दिया) अंदर (भीतर, अंतःकरण) मूं (भीतर से, में से), कलिपत (मन से गढ़ा हुआ, काल्पनिक) सभि (सभी (बहुवचन)) धके (धकेलकर, ठेलकर),
+**English Gloss:** kaḍhiyāini (pulled out, evicted) aṁdara (inside, within) mūṁ (from inside, out of), kalipata (imagined, mentally fabricated) sabhi (all (pl.)) dhake (shoving, pushing),
+**हिन्दी पंक्ति-अर्थ:** अपने भीतर से सारी कल्पनाओं को धक्का देकर बाहर निकाल दिया—
+**English Line Meaning:** He shoves every scrap of fantasy cleanly out the door,
+
+> सामी सदा सुखी, पाई सुखु सरूप जो।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदा (हमेशा, सदैव) सुखी (सुखी, आनंदित, शांत), पाई (डालकर, पहनकर, प्राप्त करके) सुखु (आनंद, सुख (पुल्लिंग)) सरूप (निज स्वरूप, असली तत्त्व) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** sāmī (poet-signature honoring his guru) sadā (always, eternally) sukhī (happy, at peace), pāī (having placed/put, attaining) sukhu (bliss, peace) sarūpa (true nature, essential Self) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, आत्म-स्वरूप का सुख पाकर सदा आनंदित रहता है!
+**English Line Meaning:** Abiding forever happy in the joy of Being, says Saami!
+
+— [श्लोक 148]
+
+#### श्लोक 149 (san_0570 book p.154 (PDF p.374), Gurmukh (Alif) #149)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु छपे कीन, जंहिंजो पटु परे थियो,
+> तोड़े दुरबिल बंगलो, कोत गुदड़ी कोपीनु,
+> पंज ई मारी पांहिंजा, तंहिं सामी किया अधीन,
+> सदा रहे लउ लीन, अलिप जी आकाश में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+परदा हटा जिस गुरमुख का, कभी न छुप पाए,
+बँगले रहे या झोपड़ी, गूदड़ी-लँगोटी लाए;
+पाँचों विकार मार के, सामी किए अधीन—
+निर्लेप आकाश के बीच रहे, सदा अखंड लीन!
+
+**Full English Meaning:**
+Once the curtain clears a Gurmukh, nothing hides his light—
+Bungalow or tiny hut, patched quilt or loincloth tight.
+Subduing all five wild foes cleanly underfoot, says Saami—
+He stays soaked inside the spotless sky, soaring eternally.
+
+**व्याख्या (Hindi Explanation):** आत्म-बोध न बँगले का मोहताज है न लँगोटी का—पाँच विकार जीतना ही असली पहचान है।
+
+**Explanation (English):** Awakening cares nothing for bungalow or loincloth; mastering the five foes tells the story.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु छपे कीन, जंहिंजो पटु परे थियो,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) छपे (छिपता है, ओझल होता है) कीन (नहीं, किसी को भी नहीं), जंहिंजो (जिसका (पुल्लिंग)) पटु (पर्दा, रेशमी वस्त्र, आवरण) परे (दूर, अगम, परे) थियो (हुआ (होना का भूतकाल)),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) chape (hides out of view) kīna (not, nothing), jaṁhiṁjo (whose (masc.)) paṭu (veil, cloth, covering) pare (far, beyond) thiyo (became, came to be),
+**हिन्दी पंक्ति-अर्थ:** जिस गुरमुख का परदा दूर हट गया है, वह संसार में छिप नहीं सकता—
+**English Line Meaning:** A Gurmukh whose veil slid clear away cannot stay hidden—
+
+> तोड़े दुरबिल बंगलो, कोत गुदड़ी कोपीनु,
+**हिन्दी शब्दार्थ:** तोड़े (भले ही, चाहे) दुरबिल (साधारण, निर्धन, दरिद्र) बंगलो (भव्य आवास, कोठी, हवेली), कोत (वस्त्र, पहनावा) गुदड़ी (पैबंददार वस्त्र, फक़ीरी कथरी) कोपीनु (लँगोटी, सादा वस्त्र-खंड),
+**English Gloss:** toṛe (even though, albeit) durabila (humble, modest, poor) baṁgalo (bungalow, mansion), kota (garment, covering) gudaṛī (patched quilt, humble rag) kopīnu (plain loincloth),
+**हिन्दी पंक्ति-अर्थ:** चाहे वह किसी निर्धन झोपड़ी या बँगले में रहे, चाहे गूदड़ी और लँगोटी ही पहने;
+**English Line Meaning:** Whether lodged in bungalow or humble hut, clad in rags or plain loincloth;
+
+> पंज ई मारी पांहिंजा, तंहिं सामी किया अधीन,
+**हिन्दी शब्दार्थ:** पंज (पाँच (पाँच इन्द्रियाँ/विकार)) ई (ही, तुरंत, इसी) मारी (नष्ट करके, वश में करके) पांहिंजा (अपने (बहुवचन)), तंहिं (उसने, उस (तिर्यक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) किया (किए, बना दिए) अधीन (वश में, नियंत्रित),
+**English Gloss:** paṁja (five (senses/impulses)) ī (indeed, right here) mārī (slaying, subduing) pāṁhiṁjā (one's own (pl.)), taṁhiṁ (that one, he/she) sāmī (poet-signature honoring his guru) kiyā (made, rendered) adhīna (under rein, subdued),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसने अपने पाँचों विकारों को मारकर वश में कर लिया है,
+**English Line Meaning:** Slaying his five rogue passions to bring them to heel, says Saami—
+
+> सदा रहे लउ लीन, अलिप जी आकाश में।
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) रहे (रहता है, टिका रहता है) लउ (लय, शांत तन्मयता) लीन (विलीन, लीन), अलिप (निर्मल, अस्पृष्ट, असंग) जी (की (स्त्रीलिंग संबंध)) आकाश (नभ, गगन, शून्य विस्तार) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sadā (always, eternally) rahe (remains, abides) lau (absorption, quiet focus) līna (dissolved, absorbed), alipa (stainless, untouched) jī (of (fem.)) ākāśa (open sky, vast ether) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और सदा निर्लेप प्रभु के अनंत आकाश में लौ लगाए लीन रहता है!
+**English Line Meaning:** He abides forever steeped in love inside the stainless sky!
+
+— [श्लोक 149]
+
+#### श्लोक 150 (san_0570 book p.154 (PDF p.374), Gurmukh (Alif) #150)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सरंदीअ कोन तालो, विरलो को गुरमुखु करे,
+> जंहिं जाॻी कढियो जीअ मूं, कलिपत कसालो,
+> पल पल पीए प्रिम जो, भरि करे पियालो,
+> सदा मतवालो, सामी रहे सियार में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सब होते अहंकार न रखे, विरला गुरमुख कोय,
+कल्पना का कष्ट निकाल दे, जाग के मन धोय;
+पल-पल प्रेम-पियाला भर, पीए अखंड सार—
+मस्त मतवाला हो सामी, रहे सदा होशियार!
+
+**Full English Meaning:**
+Even holding plenty, one rare Gurmukh walks unbowed by boast,
+Pulling illusion's nagging ache cleanly off its post.
+Filling love's cup to the brim again with every passing breath—
+Joyfully tipsy yet sharp awake, says Saami, calm past death.
+
+**व्याख्या (Hindi Explanation):** साधनों के बीच विनम्र रहना और प्रेम-मस्ती में भी होश न खोना—यही सच्ची परिपक्वता है।
+
+**Explanation (English):** Staying humble with means and sharp-eyed while steeped in love marks real maturity.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सरंदीअ कोन तालो, विरलो को गुरमुखु करे,
+**हिन्दी शब्दार्थ:** सरंदीअ (सामर्थ्य व साधन होते हुए) कोन (नहीं (निषेध)) तालो (अहंकार-दिखावा, गर्व का शोर), विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) करे (करके / करता है),
+**English Gloss:** saraṁdīa (surrounded by plenty) kona (not, no) tālo (showing off, pomp), viralo (rare one, exceptional soul) ko (someone, any) gurumukhu (guru-centered awakened seeker) kare (having done / makes),
+**हिन्दी पंक्ति-अर्थ:** सब साधन और सामर्थ्य होते हुए भी कोई विरला गुरमुख ही अहंकार से दूर विनम्र रहता है,
+**English Line Meaning:** Even surrounded by plenty, only a rare Gurmukh skips showing off—
+
+> जंहिं जाॻी कढियो जीअ मूं, कलिपत कसालो,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) जाॻी (जागकर, चेत कर) कढियो (निकाल फेंका, दूर किया) जीअ (जीव, प्राण (तिर्यक रूप)) मूं (भीतर से, में से), कलिपत (मन से गढ़ा हुआ, काल्पनिक) कसालो (कष्ट, पीड़ा, झंझट),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) jāɠī (having awakened) kaḍhiyo (cast out, removed) jīa (soul, living being) mūṁ (from inside, out of), kalipata (imagined, mentally fabricated) kasālo (hardship, nagging ache),
+**हिन्दी पंक्ति-अर्थ:** जिसने जागकर अपने जी से कल्पना की सारी पीड़ा बाहर निकाल दी;
+**English Line Meaning:** Waking to pull illusion's bitter ache straight out of the heart;
+
+> पल पल पीए प्रिम जो, भरि करे पियालो,
+**हिन्दी शब्दार्थ:** पल (क्षण, पल) पल (क्षण, पल) पीए (पान करता है, पीता है) प्रिम (प्रेम, स्नेह) जो (का (पुल्लिंग संबंध) / वह जो), भरि (लबालब, पूर्ण भरकर) करे (करके / करता है) पियालो (प्याला, पात्र),
+**English Gloss:** pala (moment, instant) pala (moment, instant) pīe (drinks deep) prima (love, devotion) jo (of (masc.) / who), bhari (brimming full) kare (having done / makes) piyālo (cup, chalice),
+**हिन्दी पंक्ति-अर्थ:** वह हर पल प्रेम का प्याला लबालब भरकर पीता रहता है—
+**English Line Meaning:** Moment by moment he fills and drinks love's brimming goblet—
+
+> सदा मतवालो, सामी रहे सियार में।
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) मतवालो (खुमारी-मग्न, रस-विभोर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रहे (रहता है, टिका रहता है) सियार (सजगता, सधी हुई होशियारी) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sadā (always, eternally) matavālo (happily drunk in bliss), sāmī (poet-signature honoring his guru) rahe (remains, abides) siyāra (alert poise, clarity) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और मस्त-मतवाला होकर भी, सामी कहते हैं, सदा जाग्रत होश में जीता है!
+**English Line Meaning:** Forever happily drunk yet completely alert, says Saami!
+
+— [श्लोक 150]
+
+#### श्लोक 151 (san_0570 book p.155 (PDF p.375), Gurmukh (Alif) #151)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सरंदीअ कोन तालो, विरलो को गुरमुखु करे,
+> जंहिं परुची पीतो प्रिम जो, भरि करे पियालो,
+> सभि घटि ॾिसी सुपिरिनि, नभ जान निरालो,
+> सामी सुकालो, वरती पियो विचार सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सामर्थ्य पा अहं न करे, विरला गुरमुख आज,
+ख़ुशी से पी प्रेम-पियाला, सँवारे सारे काज;
+घट-घट प्रियतम देख पर, नभ-सा रहे निराल—
+सामी सुखी विचार से, जिए सहज ख़ुशहाल!
+
+**Full English Meaning:**
+Holding power without display, one rare Gurmukh drinks deep
+Of love's full goblet poured warm without a debt to keep.
+Spotting the Friend in every form yet clear as open sky—
+Blessed and thoughtful, says Saami, he lets loud ego fly.
+
+**व्याख्या (Hindi Explanation):** प्रेम का पूरा प्याला पी लेने वाला हर घट में प्रियतम देखते हुए भी आकाश-सा निर्लिप्त रहता है।
+
+**Explanation (English):** Drinking love's full cup brings seeing God in all while remaining sky-free and thoughtful.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सरंदीअ कोन तालो, विरलो को गुरमुखु करे,
+**हिन्दी शब्दार्थ:** सरंदीअ (सामर्थ्य व साधन होते हुए) कोन (नहीं (निषेध)) तालो (अहंकार-दिखावा, गर्व का शोर), विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) करे (करके / करता है),
+**English Gloss:** saraṁdīa (surrounded by plenty) kona (not, no) tālo (showing off, pomp), viralo (rare one, exceptional soul) ko (someone, any) gurumukhu (guru-centered awakened seeker) kare (having done / makes),
+**हिन्दी पंक्ति-अर्थ:** समर्थ होते हुए भी कोई विरला गुरमुख ही शांत और विनम्र बना रहता है,
+**English Line Meaning:** Even holding full power, only a rare Gurmukh stays unassuming,
+
+> जंहिं परुची पीतो प्रिम जो, भरि करे पियालो,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) परुची (संतुष्ट होकर, राजी होकर) पीतो (पिया, पान किया) प्रिम (प्रेम, स्नेह) जो (का (पुल्लिंग संबंध) / वह जो), भरि (लबालब, पूर्ण भरकर) करे (करके / करता है) पियालो (प्याला, पात्र),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) parucī (content, reconciled, glad) pīto (drank, quaffed) prima (love, devotion) jo (of (masc.) / who), bhari (brimming full) kare (having done / makes) piyālo (cup, chalice),
+**हिन्दी पंक्ति-अर्थ:** जिसने प्रसन्न होकर प्रेम का पूरा प्याला भरकर पी लिया;
+**English Line Meaning:** Drinking a brimming cup of love down with glad content;
+
+> सभि घटि ॾिसी सुपिरिनि, नभ जान निरालो,
+**हिन्दी शब्दार्थ:** सभि (सभी (बहुवचन)) घटि (हृदय, देह-पात्र) ॾिसी (देखता है, देखकर) सुपिरिनि (प्रियतम, प्रभु), नभ (आकाश, शून्य-गगन) जान (समान, जैसा (उपमा)) निरालो (अलिप्त, अनोखा, सबसे अलग),
+**English Gloss:** sabhi (all (pl.)) ghaṭi (heart, vessel) ɗisī (sees, perceives) supirini (the Beloved), nabha (sky, ether) jāna (like, just as) nirālo (untouched, distinct),
+**हिन्दी पंक्ति-अर्थ:** हर घट में प्रियतम को देखकर भी वह आकाश की भाँति सबसे अलिप्त-निराला रहता है—
+**English Line Meaning:** Spotting the Beloved in every body yet untouched like the sky—
+
+> सामी सुकालो, वरती पियो विचार सां।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुकालो (समृद्ध, मंगलमय, शांत), वरती (व्याप्त हुई, छा गई) पियो (हो गया, पड़ा, लगा) विचार (चिंतन, मनन) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** sāmī (poet-signature honoring his guru) sukālo (blessed, serene), varatī (spread over, prevailed) piyo (became, fell into) vicāra (contemplation, reflection) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, समृद्ध और सुखी होकर विवेक के साथ व्यवहार करता है!
+**English Line Meaning:** Serene and blessed, he deals with everyone thoughtfully, says Saami!
+
+— [श्लोक 151]
+
+#### श्लोक 152 (san_0570 book p.155 (PDF p.375), Gurmukh (Alif) #152)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> आसा कों निरासु, विरलो को गुरमुखु रहे,
+> जंहिं सामी कियो साध संगि, अंतर मुखि अभियासु,
+> जिअं घटनि मंझि आकाशु, तिअं साखी ॾिसे सभि में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+आशाओं से मुक्त रहे, विरला गुरमुख दास,
+साध-संग मिल साध लिया, अंतर्मुखी अभ्यास;
+ज्यों घट-घट एक आकाश, सामी साखी देख—
+कण-कण भीतर एक ही, अखंड सत्य की रेख!
+
+**Full English Meaning:**
+Free from chasing wish-lists stands one Gurmukh calm and rare,
+Turning attention steadily inward beside good saints right there.
+One single sky fills earthen jars no matter how they bend—
+One Witness glows inside us all, says Saami, without end.
+
+**व्याख्या (Hindi Explanation):** व्यर्थ आशाएँ छोड़कर अंतर्मुखी अभ्यास करने से घट-आकाश जैसी निर्मल समदृष्टि प्राप्त होती है।
+
+**Explanation (English):** Dropping wish-chasing for inward focus opens one sky-like Witness everywhere.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> आसा कों निरासु, विरलो को गुरमुखु रहे,
+**हिन्दी शब्दार्थ:** आसा (अपेक्षा, लालसा, मनोकामना) कों (से, के प्रति, को (परसर्ग)) निरासु (आशा-रहित, निष्काम), विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) रहे (रहता है, टिका रहता है),
+**English Gloss:** āsā (expectation, wish-list) koṁ (from, toward, to) nirāsu (free of craving or hope), viralo (rare one, exceptional soul) ko (someone, any) gurumukhu (guru-centered awakened seeker) rahe (remains, abides),
+**हिन्दी पंक्ति-अर्थ:** संसार की आशाओं और अपेक्षाओं से मुक्त कोई विरला गुरमुख ही रहता है,
+**English Line Meaning:** Only a rare Gurmukh walks unhooked from worldly expectations—
+
+> जंहिं सामी कियो साध संगि, अंतर मुखि अभियासु,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) कियो (किया, अपनाया) साध (संत, साधु) संगि (संगत में, साथ में), अंतर (हृदय, अंतःकरण, भीतर) मुखि (अग्रभाग में, आगे रखकर) अभियासु (निरंतर अभ्यास, साधना-रटन),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) sāmī (poet-signature honoring his guru) kiyo (made, claimed) sādha (saint, holy one) saṁgi (in the company of), aṁtara (within, inner heart) mukhi (foremost, up front) abhiyāsu (constant rehearsal, practice),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसने साधु-संगति में लगकर भीतर मुड़ने का अभ्यास किया—
+**English Line Meaning:** Practicing quiet inwardness beside true saints, says Saami,
+
+> जिअं घटनि मंझि आकाशु, तिअं साखी ॾिसे सभि में।
+**हिन्दी शब्दार्थ:** जिअं (जिस प्रकार, जैसे) घटनि (घड़ों, देह-पात्रों में) मंझि (भीतर, के बीच में) आकाशु (अनंत गगन, शून्य-विस्तार), तिअं (उसी प्रकार, वैसे ही) साखी (साक्षी, द्रष्टा, चेतन गवाह) ॾिसे (देखता है) सभि (सभी (बहुवचन)) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** jiaṁ (just as, like) ghaṭani (clay pots, earthen vessels) maṁjhi (within, inside) ākāśu (open sky, vast space), tiaṁ (in that very way, so) sākhī (witness, silent observer) ɗise (sees, beholds) sabhi (all (pl.)) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और जैसे हर घड़े में एक ही आकाश है, वैसे ही सबमें एक साक्षी को देखता है!
+**English Line Meaning:** And seeing one Witness inside all, like one sky filling clay pots!
+
+— [श्लोक 152]
+
+#### श्लोक 153 (san_0570 book p.155 (PDF p.375), Gurmukh (Alif) #153)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो विचारी, को गुरमुखु वाक गुरुअ जा,
+> समझे सारु तनिनि जो, हिरदे मंझि धारी,
+> सामी सम संतोख सां, ममता सभ मारी,
+> सहजी घर बारी, ॾिठो अलिप सार जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला ही विचारे सदा, सद्गुरु के सब बोल,
+सार समझ हृदय धरे, अनमोल और अमोल;
+सम-संतोष से ममता मारी, सामी सहज सुभाव—
+निज घर-बारी देख लिया, निर्लेप ज्योति-भाव!
+
+**Full English Meaning:**
+Rare is the thoughtful listener who weighs the Guru's line,
+Holding the marrow indoors where quiet lanterns shine.
+Slaying clinging with calm content, says Saami, light and clear—
+Through his own plain window shines stainless Essence near.
+
+**व्याख्या (Hindi Explanation):** गुरु-वचनों पर विचार, हृदय-धारण और संतोष—यही तीन क़दम घर की खिड़की खोल देते हैं।
+
+**Explanation (English):** Reflecting, treasuring, and resting content swing open the window right at home.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो विचारी, को गुरमुखु वाक गुरुअ जा,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) विचारी (विचारशील, विवेकी साधक), को (कोई (पुल्लिंग)) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) वाक (वचन, उपदेश (बहुवचन)) गुरुअ (गुरु ने) जा (के (बहुवचन संबंध)),
+**English Gloss:** viralo (rare one, exceptional soul) vicārī (thoughtful, reflective one), ko (someone, any) gurumukhu (guru-centered awakened seeker) vāka (words, utterances) gurua (by the Guru) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला विचारशील गुरमुख ही सद्गुरु के वचनों पर गहराई से सोचता है,
+**English Line Meaning:** Only a rare, reflective Gurmukh weighs the Guru's words deeply,
+
+> समझे सारु तनिनि जो, हिरदे मंझि धारी,
+**हिन्दी शब्दार्थ:** समझे (समझता है / समझकर) सारु (सच्चा, सारभूत, वास्तविक) तनिनि (उन्हीं से, उन तर चुके जनों से) जो (का (पुल्लिंग संबंध) / वह जो), हिरदे (हृदय में) मंझि (भीतर, के बीच में) धारी (धारण करके),
+**English Gloss:** samajhe (understands, grasps) sāru (true, essential, genuine) tanini (from those very ones) jo (of (masc.) / who), hirade (inside the heart) maṁjhi (within, inside) dhārī (assuming, putting on),
+**हिन्दी पंक्ति-अर्थ:** उनका असली सार समझकर वह उन्हें अपने हृदय में सहेज लेता है;
+**English Line Meaning:** Catching their essence and tucking it safe inside the heart;
+
+> सामी सम संतोख सां, ममता सभ मारी,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सम (समभाव, समान) संतोख (संतोष, तृप्ति) सां (साथ, द्वारा (करण परसर्ग)), ममता (मेरापन, आसक्ति, अहं-भाव) सभ (सब, समस्त) मारी (नष्ट करके, वश में करके),
+**English Gloss:** sāmī (poet-signature honoring his guru) sama (equanimity, equal) saṁtokha (contentment, serenity) sāṁ (with, by means of), mamatā (possessiveness, attachment) sabha (all, every) mārī (slaying, subduing),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, समता और संतोष से सारी ममता मार गिराता है—
+**English Line Meaning:** With even contentment he slays all clinging, says Saami—
+
+> सहजी घर बारी, ॾिठो अलिप सार जो।
+**हिन्दी शब्दार्थ:** सहजी (सहज ही, सरलता से) घर (निज धाम, अंतःकरण) बारी (प्रचंड, भारी, महान), ॾिठो (देखा, साक्षात्कार किया) अलिप (निर्मल, अस्पृष्ट, असंग) सार (सार-तत्त्व, असली निचोड़) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** sahajī (effortlessly, naturally) ghara (home, inner Self-abode) bārī (heavy, mighty, fierce), ɗiṭho (saw, beheld) alipa (stainless, untouched) sāra (essence, living core) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और सहज ही अपने घर की खिड़की से निर्लेप सार-तत्व के दर्शन कर लेता है!
+**English Line Meaning:** Peeking effortlessly through his own window at spotless Essence!
+
+— [श्लोक 153]
+
+#### श्लोक 154 (san_0570 book p.156 (PDF p.376), Gurmukh (Alif) #154)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को बोली, समझे सापुरसनि जी,
+> सामी जंहिंजी सतिगुरुअ, अविद्या गंढि खोली,
+> पाई सुम्हियो ख़ुश थी, किमिया कतोली,
+> लिनु लिनु सां लोली, परुची ॾिणी पाण खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+संतों की वह गूढ़ बोली, विरला कोई जान,
+खोली अविद्या गाँठ गुरु ने, सामी कृपा-निधान;
+अमोल रसायन पा ख़ुश सोया, मिटा सभी संताप—
+लिन की मीठी लोरी सुन, परुचा अपने आप!
+
+**Full English Meaning:**
+Few catch the subtle dialect the noble sages speak—
+Only whose knot the Guru slipped free, says Saami, week to week.
+Tasting rare alchemy, he curled asleep without a care—
+Rocked by love's soft lullaby in quiet open air.
+
+**व्याख्या (Hindi Explanation):** गुरु द्वारा अविद्या की गाँठ खुलते ही मन प्रेम की लोरी सुनकर निश्चिंत विश्राम पा जाता है।
+
+**Explanation (English):** Once ignorance's knot unravels, steady love sings the restless mind calmly to sleep.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को बोली, समझे सापुरसनि जी,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) बोली (बोलता है, गुंजायमान है), समझे (समझता है / समझकर) सापुरसनि (सत्पुरुषों, महापुरुषों की) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) bolī (speaks, resounds), samajhe (understands, grasps) sāpurasani (of noble saints) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही महापुरुषों की गूढ़ बोली और भाषा को समझ पाता है,
+**English Line Meaning:** Only a rare soul understands the quiet tongue of noble saints—
+
+> सामी जंहिंजी सतिगुरुअ, अविद्या गंढि खोली,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जंहिंजी (जिसकी (स्त्री.)) सतिगुरुअ (सद्गुरु ने), अविद्या (अविद्या, मूल अज्ञान) गंढि (गाँठ (अज्ञान की ग्रंथि)) खोली (खोलकर, भीतर झाँककर),
+**English Gloss:** sāmī (poet-signature honoring his guru) jaṁhiṁjī (whose (fem.)) satigurua (by the true Guru), avidyā (ignorance, nescience) gaṁḍhi (knot (of ignorance)) kholī (opening, looking inside),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसकी अविद्या की गाँठ सद्गुरु ने स्वयं खोल दी हो;
+**English Line Meaning:** One whose tight knot of ignorance the true Guru untied, says Saami;
+
+> पाई सुम्हियो ख़ुश थी, किमिया कतोली,
+**हिन्दी शब्दार्थ:** पाई (डालकर, पहनकर, प्राप्त करके) सुम्हियो (सो गया, विश्राम पाया) ख़ुश (प्रसन्न, आनंदित) थी (हुई / होकर), किमिया (रसायन-कला, पारस-विद्या) कतोली (पुड़िया, अमूल्य औषधि-रस),
+**English Gloss:** pāī (having placed/put, attaining) sumhiyo (slept peacefully) khuśa (pleased, delighted) thī (became, was (fem.)), kimiyā (alchemy, rare craft) katolī (rare dose, elixir packet),
+**हिन्दी पंक्ति-अर्थ:** वह दिव्य रसायन की अमूल्य पुड़िया पाकर प्रसन्नता से सो गया—
+**English Line Meaning:** Claiming that rare alchemy-dose, he slept off smiling wide—
+
+> लिनु लिनु सां लोली, परुची ॾिणी पाण खे।
+**हिन्दी शब्दार्थ:** लिनु (एकाग्र ध्यान, अनन्य लौ) लिनु (एकाग्र ध्यान, अनन्य लौ) सां (साथ, द्वारा (करण परसर्ग)) लोली (शांति देने वाला गीत, मीठी तान), परुची (संतुष्ट होकर, राजी होकर) ॾिणी (सुनाई, प्रदान की) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** linu (absorbed love, steady focus) linu (absorbed love, steady focus) sāṁ (with, by means of) lolī (soft lullaby), parucī (content, reconciled, glad) ɗiṇī (hummed, offered) pāṇa (self, the true Self) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** और अखंड लगन की मीठी लोरी गाकर अपने ही आप में तृप्त हो गया!
+**English Line Meaning:** Humming steady love's lullaby to lull himself at peace!
+
+— [श्लोक 154]
+
+#### श्लोक 155 (san_0570 book p.156 (PDF p.376), Gurmukh (Alif) #155)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को मेहमानु, गुरमुखु जाणी पाण खे,
+> जंहिंखे हणियो सतिगुरुअ, सामी सीतलु बाणु,
+> मंझिहिं दहि बिदेह थियो, छॾी पांहिंजो पाणु,
+> सदा संतनि साणु, मेलो करे मगन थी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख खुद को जानता, चार दिन का मेहमान,
+सद्गुरु ने मारा सामी, शीतल ज्ञान का बाण;
+पाण छोड़ इसी देह में, हुआ मुक्त विदेह—
+संतों संग मगन मेला, अखंड आनंद-गेह!
+
+**Full English Meaning:**
+Rare is the traveler recalling he's just a passing guest,
+Struck by the Guru's cooling dart, says Saami, in the chest.
+Dropping ego right inside flesh, body-free he goes—
+Rejoicing loud with gentle saints where steady gladness flows.
+
+**व्याख्या (Hindi Explanation):** खुद को मेहमान जानने से देह-भाव छूटता है और जीवन संतों संग आनंद का उत्सव बन जाता है।
+
+**Explanation (English):** Living as a passing guest loosens body-pride and turns life into glad fellowship.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को मेहमानु, गुरमुखु जाणी पाण खे,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) मेहमानु (अतिथि, कुछ दिन का पाहुना), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) जाणी (जानकर, समझकर) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) mehamānu (visiting guest), gurumukhu (guru-centered awakened seeker) jāṇī (knowing, recognizing) pāṇa (self, the true Self) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला गुरमुख ही इस संसार में अपने आपको अस्थायी मेहमान मानता है,
+**English Line Meaning:** Only a rare Gurmukh walks here knowing himself a passing guest—
+
+> जंहिंखे हणियो सतिगुरुअ, सामी सीतलु बाणु,
+**हिन्दी शब्दार्थ:** जंहिंखे (जिसको) हणियो (प्रहार किया, भेद दिया) सतिगुरुअ (सद्गुरु ने), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सीतलु (शीतल, परम शांत) बाणु (तीर, प्रेम का शर),
+**English Gloss:** jaṁhiṁkhe (to whom) haṇiyo (struck, pierced home) satigurua (by the true Guru), sāmī (poet-signature honoring his guru) sītalu (cool, deeply serene) bāṇu (arrow, dart),
+**हिन्दी पंक्ति-अर्थ:** जिसे सद्गुरु ने, सामी कहते हैं, ज्ञान का शीतल तीर मार दिया हो;
+**English Line Meaning:** Pierced straight by the true Guru's cooling arrow, says Saami;
+
+> मंझिहिं दहि बिदेह थियो, छॾी पांहिंजो पाणु,
+**हिन्दी शब्दार्थ:** मंझिहिं (अपने ही भीतर, ठीक मध्य में) दहि (देह, शरीर के भीतर ही) बिदेह (देह-भाव से परे, मुक्त) थियो (हुआ (होना का भूतकाल)), छॾी (छोड़ गई, हट गई) पांहिंजो (अपना (निजवाचक)) पाणु (स्वयं, अपना आपा),
+**English Gloss:** maṁjhihiṁ (right inside oneself) dahi (inside the flesh) bideha (body-free, unattached) thiyo (became, came to be), chaɗī (dropped away, ceased) pāṁhiṁjo (one's own) pāṇu (self, one's own Self),
+**हिन्दी पंक्ति-अर्थ:** अपना अहंकार छोड़कर वह इसी देह में रहते हुए विदेह-मुक्त हो गया—
+**English Line Meaning:** Dropping self-claim, he stands body-free right inside flesh—
+
+> सदा संतनि साणु, मेलो करे मगन थी।
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) संतनि (संतों की) साणु (साथ-साथ, संग), मेलो (भीड़, उत्सव-समूह, समागम) करे (करके / करता है) मगन (तल्लीन, आत्म-विभोर, मस्त) थी (हुई / होकर)।
+**English Gloss:** sadā (always, eternally) saṁtani (of the saints) sāṇu (together with, alongside), melo (fair, crowd, gathering) kare (having done / makes) magana (absorbed, lost in bliss) thī (became, was (fem.)).
+**हिन्दी पंक्ति-अर्थ:** और सदा संतों के साथ आनंदमग्न होकर मिलन मनाता रहता है!
+**English Line Meaning:** Forever celebrating joyful fellowship alongside true saints!
+
+— [श्लोक 155]
+
+#### श्लोक 156 (san_0570 book p.156 (PDF p.376), Gurmukh (Alif) #156)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को गुरमुखु, परुचो रहे पाण में,
+> जंहिंखे ॾिनो सतिगुरुअ, अलिप आतम सुखु,
+> कटी अविद्या दुखु, सामी चढ़ियो सीर ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला गुरमुख परुच रहे, अपने निज में आज,
+सद्गुरु ने जब दे दिया, अलिप आतम-राज;
+अविद्या का दुख काटकर, सामी चढ़ा सुतीर—
+सदा शांत निष्कंप मन, जैसे निर्मल नीर!
+
+**Full English Meaning:**
+One rare Gurmukh rests contented right in his own yard,
+Handed stainless Self-delight by the Guru's steady guard.
+Slicing ignorance's ache, says Saami, calm and free—
+He glides down the river's heart toward serenity.
+
+**व्याख्या (Hindi Explanation):** आत्म-सुख की प्राप्ति ही अविद्या का दुख काटकर सहज धारा में ले जाती है।
+
+**Explanation (English):** Spotless Self-joy ends ignorance's ache and puts life effortlessly in midstream.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को गुरमुखु, परुचो रहे पाण में,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला), परुचो (संतुष्ट, राजी, तृप्त) रहे (रहता है, टिका रहता है) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) gurumukhu (guru-centered awakened seeker), paruco (content, fulfilled) rahe (remains, abides) pāṇa (self, the true Self) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला गुरमुख ही अपने आप में पूरी तरह संतुष्ट और शांत रहता है—
+**English Line Meaning:** Only a rare Gurmukh stays deeply fulfilled inside himself—
+
+> जंहिंखे ॾिनो सतिगुरुअ, अलिप आतम सुखु,
+**हिन्दी शब्दार्थ:** जंहिंखे (जिसको) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) सतिगुरुअ (सद्गुरु ने), अलिप (निर्मल, अस्पृष्ट, असंग) आतम (आत्म-तत्त्व, निज स्वरूप) सुखु (आनंद, सुख (पुल्लिंग)),
+**English Gloss:** jaṁhiṁkhe (to whom) ɗino (recognized, gave) satigurua (by the true Guru), alipa (stainless, untouched) ātama (the inner Self, soul) sukhu (bliss, peace),
+**हिन्दी पंक्ति-अर्थ:** जिसे सद्गुरु ने निर्लेप आत्म-सुख का दान दे दिया,
+**English Line Meaning:** Handed the spotless joy of the Self by the true Guru,
+
+> कटी अविद्या दुखु, सामी चढ़ियो सीर ते।
+**हिन्दी शब्दार्थ:** कटी (काटी, गँवाई, बिताई) अविद्या (अविद्या, मूल अज्ञान) दुखु (पीड़ा, व्यथा, संताप), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चढ़ियो (सवार हुआ, हावी हुआ) सीर (धारा, प्रबल प्रवाह) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** kaṭī (spent, passed, wasted) avidyā (ignorance, nescience) dukhu (ache, sorrow), sāmī (poet-signature honoring his guru) caṛhiyo (mounted, overcame, seized) sīra (stream, deep current) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** और अविद्या का दुख काटकर, सामी कहते हैं, वह मुख्य धारा पर चढ़ गया!
+**English Line Meaning:** Cutting ignorance's ache to ride the deep midstream, says Saami!
+
+— [श्लोक 156]
+
+#### श्लोक 157 (san_0570 book p.157 (PDF p.377), Gurmukh (Alif) #157)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को हरिजनु, करमु करे निहकरमु थियो,
+> चढ़ी विन्यो चौदोल में, मेटी सभु मनणु,
+> जिअं बोद बचायो करमी, कढी अलिप अणु,
+> कलिपत कानोअण, सटी वझे सामी चए।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+कर्म करे निष्कर्म रहे, विरला हरिजन कोय,
+मन की गिनती मेटकर, चौदोल चढ़ा सुजोय;
+अग्नि से ज्यों बीज बचा, अलिप आत्म-कण सार—
+कल्पना का बोझ फेंक दे, सामी उतरा पार!
+
+**Full English Meaning:**
+One rare friend works busy days yet leaves zero karma stuck,
+Climbing up the four-pole litter past worry and bad luck.
+Pulling unburned grain intact straight through crackling flame—
+He flings illusion's burlap sack, says Saami, clear of blame.
+
+**व्याख्या (Hindi Explanation):** निष्काम कर्म से कल्पना का बोझ उतर जाता है और चेतना आनंद की पालकी में सवार हो जाती है।
+
+**Explanation (English):** Selfless action sheds illusion's heavy sack and seats the seeker inside calm joy.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को हरिजनु, करमु करे निहकरमु थियो,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) हरिजनु (प्रभु-भक्त, हरि का जन), करमु (कर्म, किया हुआ श्रम) करे (करके / करता है) निहकरमु (निष्कर्म, कर्म-बंधन से मुक्त) थियो (हुआ (होना का भूतकाल)),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) harijanu (servant of the Lord), karamu (deed, action, labor) kare (having done / makes) nihakaramu (untangled in action) thiyo (became, came to be),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही हरि-भक्त कर्म करते हुए भी निष्कर्म हो पाता है,
+**English Line Meaning:** Only a rare devotee acts without getting tangled in action—
+
+> चढ़ी विन्यो चौदोल में, मेटी सभु मनणु,
+**हिन्दी शब्दार्थ:** चढ़ी (चढ़कर (विष/आवेग)) विन्यो (जा खड़ा हुआ, सामना किया) चौदोल (चार-कहारों वाली पालकी) में (भीतर, स्थान-वाचक परसर्ग), मेटी (मिटाकर, समाप्त करके) सभु (सब कुछ, संपूर्ण) मनणु (मानसिक गणना, लेखा-चिंता),
+**English Gloss:** caṛhī (rising, climbing) vinyo (faced fearless, joined) caudola (royal four-pole palanquin) meṁ (in, within), meṭī (erasing, wiping away) sabhu (everything, wholly) manaṇu (mental tallying, worry),
+**हिन्दी पंक्ति-अर्थ:** सारी मानसिक चिंताएँ मिटाकर वह परम आनंद की पालकी (चौदोल) में सवार हो जाता है;
+**English Line Meaning:** Wiping mental worry clean to climb into the royal palanquin!
+
+> जिअं बोद बचायो करमी, कढी अलिप अणु,
+**हिन्दी शब्दार्थ:** जिअं (जिस प्रकार, जैसे) बोद (अनाज-बीज, आग से बचा सार) बचायो (सुरक्षित निकाल लिया, रक्षा की) करमी (सौभाग्यशाली, पुण्यात्मा), कढी (निकालकर, हटाकर) अलिप (निर्मल, अस्पृष्ट, असंग) अणु (कण, अणु मात्र),
+**English Gloss:** jiaṁ (just as, like) boda (precious grain, kernel) bacāyo (rescued, pulled intact) karamī (blessed, fortunate), kaḍhī (driving out, removing) alipa (stainless, untouched) aṇu (speck, particle),
+**हिन्दी पंक्ति-अर्थ:** जैसे कोई भाग्यशाली आग से सुरक्षित अविनाशी बीज-कण निकाल बचा ले—
+**English Line Meaning:** Rescuing the unburnable Self like precious grain out of blaze—
+
+> कलिपत कानोअण, सटी वझे सामी चए।
+**हिन्दी शब्दार्थ:** कलिपत (मन से गढ़ा हुआ, काल्पनिक) कानोअण (भारी बोझ, व्यर्थ की गठरी), सटी (फेंक दी, झटककर त्याग दी) वझे (डाल देती है, उलझाती है) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु))।
+**English Gloss:** kalipata (imagined, mentally fabricated) kānoaṇa (heavy sack, burden), saṭī (flung off, discarded) vajhe (casts into, plunges) sāmī (poet-signature honoring his guru) cae (says, declares).
+**हिन्दी पंक्ति-अर्थ:** वैसे ही, सामी कहते हैं, वह कल्पना के भारी बोझ को झटककर दूर फेंक देता है!
+**English Line Meaning:** He hurls illusion's heavy sack straight away, says Saami!
+
+— [श्लोक 157]
+
+#### श्लोक 158 (san_0570 book p.157 (PDF p.377), Gurmukh (Alif) #158)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो गुसाईं, को महब्बत सां मन मणि खे,
+> मिली कारीगर सां, पोई गुल पाई,
+> संसो भरमु अंदर जो, गुरगम वञाई,
+> अविद्या पटु लाही, सामी ॾिसी सरूप खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला गुसाईं प्रेम से, सँवारे मन की मणि,
+सच्चे कारीगर से मिल, गूँथे माला बणी;
+गुरगम से संशय-भ्रम गया, हटा अविद्या-पट—
+सामी देखा निज सरूप, निर्मल भीतर घट!
+
+**Full English Meaning:**
+Rare is the master who tunes the heart's gem through love,
+Meeting the skilled jeweler to string bright blooms above.
+Doubt and haze vanish softly under Guru-clarity—
+Lifting ignorance's blindfold, says Saami, Being stands free.
+
+**व्याख्या (Hindi Explanation):** प्रेम और गुरु-कारीगर के संग मन-मणि निखरती है और अविद्या का परदा स्वयं हट जाता है।
+
+**Explanation (English):** Love paired with a skilled Guru refines the mind-jewel until true Being shines plain.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो गुसाईं, को महब्बत सां मन मणि खे,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) गुसाईं (महंत, मठ-स्वामी), को (कोई (पुल्लिंग)) महब्बत (दिव्य प्रेम, अनुराग) सां (साथ, द्वारा (करण परसर्ग)) मन (हृदय, अंतःकरण) मणि (रत्न, अमूल्य हीरा) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) gusāīṁ (masters, abbots), ko (someone, any) mahabbata (divine Love) sāṁ (with, by means of) mana (mind, heart) maṇi (jewel, bright gem) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला स्वामी-साधक ही प्रेम के साथ अपने मन-रूपी मणि को साध पाता है,
+**English Line Meaning:** Only a rare master polishes the jewel of the mind with love,
+
+> मिली कारीगर सां, पोई गुल पाई,
+**हिन्दी शब्दार्थ:** मिली (मिलकर, प्राप्त होकर) कारीगर (शिल्पी, कुशल सृजनकर्ता) सां (साथ, द्वारा (करण परसर्ग)), पोई (पिरोकर, गूँथकर) गुल (पुष्प, फूल, सुमन) पाई (डालकर, पहनकर, प्राप्त करके),
+**English Gloss:** milī (united, received) kārīgara (master craftsman) sāṁ (with, by means of), poī (stringing, threading) gula (flowers, blossoms) pāī (having placed/put, attaining),
+**हिन्दी पंक्ति-अर्थ:** सद्गुरु-रूपी कुशल कारीगर से मिलकर वह उस मणि को फूलों की माला में पिरो देता है;
+**English Line Meaning:** Meeting the skilled Craftsman to string blossoms in a bright wreath;
+
+> संसो भरमु अंदर जो, गुरगम वञाई,
+**हिन्दी शब्दार्थ:** संसो (संशय, दुविधा) भरमु (भ्रम, संदेह (पुल्लिंग)) अंदर (भीतर, अंतःकरण) जो (का (पुल्लिंग संबंध) / वह जो), गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) वञाई (खो देता है, व्यर्थ बिताता है),
+**English Gloss:** saṁso (doubt, hesitation) bharmu (illusion, delusion) aṁdara (inside, within) jo (of (masc.) / who), guragama (Guru-guided insight) vañāī (wastes, loses),
+**हिन्दी पंक्ति-अर्थ:** गुरु-गम से भीतर का सारा संशय और भ्रम मिटाकर—
+**English Line Meaning:** Clearing every doubt and haze indoors via Guru-insight—
+
+> अविद्या पटु लाही, सामी ॾिसी सरूप खे।
+**हिन्दी शब्दार्थ:** अविद्या (अविद्या, मूल अज्ञान) पटु (पर्दा, रेशमी वस्त्र, आवरण) लाही (उतारकर, हटाकर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिसी (देखता है, देखकर) सरूप (निज स्वरूप, असली तत्त्व) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** avidyā (ignorance, nescience) paṭu (veil, cloth, covering) lāhī (removing, casting off), sāmī (poet-signature honoring his guru) ɗisī (sees, perceives) sarūpa (true nature, essential Self) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** अविद्या का परदा उतारकर, सामी कहते हैं, वह वास्तविक स्वरूप का दर्शन करता है!
+**English Line Meaning:** Lifting ignorance's curtain, he beholds true Being, says Saami!
+
+— [श्लोक 158]
+
+#### श्लोक 159 (san_0570 book p.157 (PDF p.377), Gurmukh (Alif) #159)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को करे, दया पांहिंजी पाण ते,
+> देखिया दाति गुरुअ जी, हिरदे मंझि धरे,
+> ममता मिटाई मन जी, सामी अजरु जरे,
+> पलक न उथी परे, सुतह सिद्ध सरूप कों।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+अपने आप पर दया करे, विरला साधक कोई,
+गुरु की दीक्षा उर धरे, निर्मल चेतन होई;
+ममता मिटाकर सामी पचा, अजर अमर संवाद—
+पलक-भर भी दूर नहीं, सिद्ध सरूप अबाद!
+
+**Full English Meaning:**
+Real mercy toward yourself is practiced by the rare:
+Tuck the Guru's quiet gift safely indoors with care.
+Wipe clinging clean and settle firm inside the Undying—
+Never blinking off pure Being, says Saami, calm and smiling.
+
+**व्याख्या (Hindi Explanation):** सबसे बड़ी आत्म-करुणा यही है: गुरु-शिक्षा को हृदय में रखकर पल भर भी निज स्वरूप को न भूलना।
+
+**Explanation (English):** Kindest gift to yourself: hold the Guru's pointer close and stay unblinking in Being.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को करे, दया पांहिंजी पाण ते,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) करे (करके / करता है), दया (करुणा, कृपा) पांहिंजी (अपनी (स्त्रीलिंग)) पाण (स्वयं, निज आत्मा) ते (पर, के ऊपर (परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) kare (having done / makes), dayā (compassion, grace) pāṁhiṁjī (one's own (fem.)) pāṇa (self, the true Self) te (upon, on),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही अपने आप पर यह सच्ची दया करता है,
+**English Line Meaning:** Only a rare soul shows real mercy upon himself:
+
+> देखिया दाति गुरुअ जी, हिरदे मंझि धरे,
+**हिन्दी शब्दार्थ:** देखिया (दीक्षा, गुरु-मंत्र, शिक्षा) दाति (वरदान, भेंट, अनुग्रह) गुरुअ (गुरु ने) जी (की (स्त्रीलिंग संबंध)), हिरदे (हृदय में) मंझि (भीतर, के बीच में) धरे (धरता है, धारण करता है),
+**English Gloss:** dekhiyā (initiation, teaching) dāti (priceless gift, grace) gurua (by the Guru) jī (of (fem.)), hirade (inside the heart) maṁjhi (within, inside) dhare (puts on, assumes),
+**हिन्दी पंक्ति-अर्थ:** कि सद्गुरु की दीक्षा और वरदान को गहराई से हृदय में धारण करे;
+**English Line Meaning:** Holding the Guru's initiation-gift safe inside the chest,
+
+> ममता मिटाई मन जी, सामी अजरु जरे,
+**हिन्दी शब्दार्थ:** ममता (मेरापन, आसक्ति, अहं-भाव) मिटाई (मिटाकर, समाप्त करके) मन (हृदय, अंतःकरण) जी (की (स्त्रीलिंग संबंध)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) अजरु (अविनाशी, अजर) जरे (जलता है),
+**English Gloss:** mamatā (possessiveness, attachment) miṭāī (erasing, wiping out) mana (mind, heart) jī (of (fem.)), sāmī (poet-signature honoring his guru) ajaru (imperishable, undying) jare (burns, smolders),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वह मन की ममता मिटाकर अजर-अमर स्थिति को पचा-टिका लेता है—
+**English Line Meaning:** Wiping clinging away to digest the undying state, says Saami—
+
+> पलक न उथी परे, सुतह सिद्ध सरूप कों।
+**हिन्दी शब्दार्थ:** पलक (पल भर, झपक) न (नहीं, मत) उथी (उठकर, छलांग लगाकर) परे (दूर, अगम, परे), सुतह (स्वतः, अपने आप, सहज ही) सिद्ध (पूर्ण, परिपक्व, अचल) सरूप (निज स्वरूप, असली तत्त्व) कों (से, के प्रति, को (परसर्ग))।
+**English Gloss:** palaka (blink, instant) na (not, do not) uthī (rising up, starting up) pare (far, beyond), sutaha (by itself, effortlessly) siddha (perfected, ripened) sarūpa (true nature, essential Self) koṁ (from, toward, to).
+**हिन्दी पंक्ति-अर्थ:** और पलक झपकने भर को भी उस सिद्ध आत्म-स्वरूप से अलग नहीं होता!
+**English Line Meaning:** Never stepping even a blink away from pure perfected Being!
+
+— [श्लोक 159]
+
+#### श्लोक 160 (san_0570 book p.158 (PDF p.378), Gurmukh (Alif) #160)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो जनु करे, को दया पांहिंजी पाण ते,
+> देखिया दाति गुरुअ जी, हिरदे मंझि धरे,
+> कढी कूड़ कपट खे, जीअंदी जग मरे,
+> सामी ॾिसी नरे, सभि घटि सुपिरिनि खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+कोई विरला निज पर करे, सच्ची कृपा-दयाल,
+गुरु की दात उर में रखे, सामी निर्मल हाल;
+झूठ-कपट हटा जीते-जी, अहं-जगत से तर—
+हर घट में प्रत्यक्ष देखे, प्यारे प्रिय का घर!
+
+**Full English Meaning:**
+Rare is the traveler kind enough to treat himself right,
+Locking the Guru's gift indoors glowing steady and bright.
+Dropping guile and dying to ego while breathing here—
+He sees the Beloved plainly in every chest, says Saami, clear.
+
+**व्याख्या (Hindi Explanation):** छल-कपट छोड़कर जीते-जी अहंकार को मिटाना ही हर प्राणी में प्रियतम के दर्शन कराता है।
+
+**Explanation (English):** Dropping deceit and dying to ego opens clear sight of the Beloved inside everyone.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो जनु करे, को दया पांहिंजी पाण ते,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) जनु (व्यक्ति, साधक जन) करे (करके / करता है), को (कोई (पुल्लिंग)) दया (करुणा, कृपा) पांहिंजी (अपनी (स्त्रीलिंग)) पाण (स्वयं, निज आत्मा) ते (पर, के ऊपर (परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) janu (person, rare seeker) kare (having done / makes), ko (someone, any) dayā (compassion, grace) pāṁhiṁjī (one's own (fem.)) pāṇa (self, the true Self) te (upon, on),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही मनुष्य स्वयं पर इतनी सच्ची दया करता है,
+**English Line Meaning:** Only a rare person does himself so great a kindness,
+
+> देखिया दाति गुरुअ जी, हिरदे मंझि धरे,
+**हिन्दी शब्दार्थ:** देखिया (दीक्षा, गुरु-मंत्र, शिक्षा) दाति (वरदान, भेंट, अनुग्रह) गुरुअ (गुरु ने) जी (की (स्त्रीलिंग संबंध)), हिरदे (हृदय में) मंझि (भीतर, के बीच में) धरे (धरता है, धारण करता है),
+**English Gloss:** dekhiyā (initiation, teaching) dāti (priceless gift, grace) gurua (by the Guru) jī (of (fem.)), hirade (inside the heart) maṁjhi (within, inside) dhare (puts on, assumes),
+**हिन्दी पंक्ति-अर्थ:** कि सद्गुरु की दीक्षा को अपने हृदय के भीतर सुरक्षित बसाए;
+**English Line Meaning:** Treasuring the Guru's instruction deep inside the heart;
+
+> कढी कूड़ कपट खे, जीअंदी जग मरे,
+**हिन्दी शब्दार्थ:** कढी (निकालकर, हटाकर) कूड़ (झूठ, असत्य) कपट (छल-कपट, धोखा) खे (को (कर्म/संप्रदान परसर्ग)), जीअंदी (जीते-जी, इसी देह में रहते) जग (संसार, जगत) मरे (मरता है, समाप्त होता है),
+**English Gloss:** kaḍhī (driving out, removing) kūṛa (falsehood, lie) kapata (deceit, fraud) khe (to, toward), jīaṁdī (while still living) jaga (world) mare (dies, perishes),
+**हिन्दी पंक्ति-अर्थ:** वह झूठ और कपट निकालकर जीते-जी ही अहं-जगत से मर जाता है—
+**English Line Meaning:** Throwing out lies and guile, dying to ego while still alive—
+
+> सामी ॾिसी नरे, सभि घटि सुपिरिनि खे।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिसी (देखता है, देखकर) नरे (एकरस, सीधा, स्पष्ट रूप से), सभि (सभी (बहुवचन)) घटि (हृदय, देह-पात्र) सुपिरिनि (प्रियतम, प्रभु) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** sāmī (poet-signature honoring his guru) ɗisī (sees, perceives) nare (uniformly, plainly), sabhi (all (pl.)) ghaṭi (heart, vessel) supirini (the Beloved) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, हर घट के भीतर स्पष्ट रूप से अपने प्रियतम को निहारता है!
+**English Line Meaning:** He sees the Beloved crystal-clear inside every body, says Saami!
+
+— [श्लोक 160]
+
+#### श्लोक 161 (san_0570 book p.158 (PDF p.378), Gurmukh (Alif) #161)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो जनु ख़लासु, रहे माया मोह कों,
+> जंहिंखे ॾिनो सतिगुरुअ, हिरदे मंझि हुलासु,
+> चढ़ी मेरु महल ते, ॾिसी ब्रह्म बिलासु,
+> करी कलिपत नासु, सुखी थी सामी चए।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला ही ख़लास रहे, माया-मोह के पार,
+गुरु ने हृदय हुलास दिया, खुली ज्ञान-बहार;
+मेरु-महल चढ़ देखता, निर्मल ब्रह्म-विलास—
+कल्पना का नाश कर सामी, सुखी अचल आकाश!
+
+**Full English Meaning:**
+Rare is the soul truly untied from grasping and show,
+Heart lit wide with Guru-gladness in a steady warm glow.
+Atop Mount Meru's airy hall he watches Brahman's play—
+Ending fantasy outright, says Saami, calm as break of day.
+
+**व्याख्या (Hindi Explanation):** हृदय का सच्चा उल्लास कल्पना को मिटाकर साधक को मेरु-शिखर से ब्रह्म-आनंद दिखाता है।
+
+**Explanation (English):** True inward gladness lifts one onto Mount Meru to behold Brahman's joyous play.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो जनु ख़लासु, रहे माया मोह कों,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) जनु (व्यक्ति, साधक जन) ख़लासु (मुक्त, बंधन-रहित, छूटा), रहे (रहता है, टिका रहता है) माया (भ्रम-शक्ति, सांसारिक प्रपंच) मोह (आसक्ति, लगाव, अज्ञान-बंधन) कों (से, के प्रति, को (परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) janu (person, rare seeker) khalāsu (released, untied), rahe (remains, abides) māyā (cosmic illusion, worldly snare) moha (attachment, infatuation) koṁ (from, toward, to),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही मनुष्य माया और मोह से सचमुच आज़ाद (ख़लास) रहता है,
+**English Line Meaning:** Only a rare soul stays truly released past maya and clinging—
+
+> जंहिंखे ॾिनो सतिगुरुअ, हिरदे मंझि हुलासु,
+**हिन्दी शब्दार्थ:** जंहिंखे (जिसको) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) सतिगुरुअ (सद्गुरु ने), हिरदे (हृदय में) मंझि (भीतर, के बीच में) हुलासु (उमंग, गहरी प्रसन्नता),
+**English Gloss:** jaṁhiṁkhe (to whom) ɗino (recognized, gave) satigurua (by the true Guru), hirade (inside the heart) maṁjhi (within, inside) hulāsu (gladness, bright cheer),
+**हिन्दी पंक्ति-अर्थ:** जिसे सद्गुरु ने हृदय के भीतर सच्ची प्रसन्नता और उल्लास दिया है;
+**English Line Meaning:** One whose heart the true Guru filled with bright gladness;
+
+> चढ़ी मेरु महल ते, ॾिसी ब्रह्म बिलासु,
+**हिन्दी शब्दार्थ:** चढ़ी (चढ़कर (विष/आवेग)) मेरु (सुमेरु पर्वत (अचल शिखर)) महल (राजमहल, आत्मा का आवास) ते (पर, के ऊपर (परसर्ग)), ॾिसी (देखता है, देखकर) ब्रह्म (ब्रह्म, परब्रह्म सत्य) बिलासु (आनंद-क्रीड़ा, दिव्य उल्लास),
+**English Gloss:** caṛhī (rising, climbing) meru (Mount Meru (high peak)) mahala (palace, inner royal seat) te (upon, on), ɗisī (sees, perceives) brahma (Brahman, ultimate Reality) bilāsu (radiant play, bliss),
+**हिन्दी पंक्ति-अर्थ:** वह सुमेरु-शिखर के महल पर चढ़कर ब्रह्म के आनंद-विलास को देखता है—
+**English Line Meaning:** Climbing Mount Meru's high palace to watch Brahman's radiant play—
+
+> करी कलिपत नासु, सुखी थी सामी चए।
+**हिन्दी शब्दार्थ:** करी (की, प्राप्त हुई) कलिपत (मन से गढ़ा हुआ, काल्पनिक) नासु (नाश, नश्वरता), सुखी (सुखी, आनंदित, शांत) थी (हुई / होकर) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु))।
+**English Gloss:** karī (gained, realized) kalipata (imagined, mentally fabricated) nāsu (death, ruin), sukhī (happy, at peace) thī (became, was (fem.)) sāmī (poet-signature honoring his guru) cae (says, declares).
+**हिन्दी पंक्ति-अर्थ:** और सारी कल्पना नष्ट कर, सामी कहते हैं, परम सुखी हो जाता है!
+**English Line Meaning:** Ending fantasy outright, he lives in steady ease, says Saami!
+
+— [श्लोक 161]
+
+#### श्लोक 162 (san_0570 book p.158 (PDF p.378), Gurmukh (Alif) #162)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो जनु करे, को पूजा आतम देव जी,
+> सामी जंहिं ते सतिगुरुअ, परुची हथ धरे,
+> सभि खे ॾिसी नरे, प्रीतम जाणी पांहिंजो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भीतर आतम-देव की, पूजा विरला कोय,
+जिसके सिर सद्गुरु धरें, कृपा-हाथ सुख-लोय;
+हर प्राणी में सामी देखे, अपना प्रीतम रूप—
+यही सच्ची अर्चना है, निर्मल ज्ञान अनूप!
+
+**Full English Meaning:**
+Rare is the worshipper who honors the God seated inside,
+Crowned by the happy Guru's palm as calm and trusted guide.
+Every single face he meets looks like his Beloved dear—
+True worship, says Saami, needs zero distant shrine to steer.
+
+**व्याख्या (Hindi Explanation):** गुरु का कृपा-हाथ सिर पर आते ही सब प्राणियों को अपना प्रियतम मानना ही सच्ची पूजा बन जाता है।
+
+**Explanation (English):** Under the Guru's palm, recognizing everyone as the Beloved becomes the purest worship.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो जनु करे, को पूजा आतम देव जी,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) जनु (व्यक्ति, साधक जन) करे (करके / करता है), को (कोई (पुल्लिंग)) पूजा (अर्चना, उपासना) आतम (आत्म-तत्त्व, निज स्वरूप) देव (परम देव, स्वयं-प्रकाश ईश्वर) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** viralo (rare one, exceptional soul) janu (person, rare seeker) kare (having done / makes), ko (someone, any) pūjā (worship, homage) ātama (the inner Self, soul) deva (Lord, luminous One) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही मनुष्य बाहर की मूर्तियों के बजाय भीतर के आत्म-देव की पूजा करता है,
+**English Line Meaning:** Only a rare soul worships the living Self-Lord within—
+
+> सामी जंहिं ते सतिगुरुअ, परुची हथ धरे,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) ते (पर, के ऊपर (परसर्ग)) सतिगुरुअ (सद्गुरु ने), परुची (संतुष्ट होकर, राजी होकर) हथ (हाथ) धरे (धरता है, धारण करता है),
+**English Gloss:** sāmī (poet-signature honoring his guru) jaṁhiṁ (who, which (oblique)) te (upon, on) satigurua (by the true Guru), parucī (content, reconciled, glad) hatha (hand) dhare (puts on, assumes),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वही जिसके सिर पर सद्गुरु ने प्रसन्न होकर कृपा का हाथ रख दिया—
+**English Line Meaning:** The one on whose head the Guru happily rests His hand, says Saami,
+
+> सभि खे ॾिसी नरे, प्रीतम जाणी पांहिंजो।
+**हिन्दी शब्दार्थ:** सभि (सभी (बहुवचन)) खे (को (कर्म/संप्रदान परसर्ग)) ॾिसी (देखता है, देखकर) नरे (एकरस, सीधा, स्पष्ट रूप से), प्रीतम (प्रियतम, परम सखा) जाणी (जानकर, समझकर) पांहिंजो (अपना (निजवाचक))।
+**English Gloss:** sabhi (all (pl.)) khe (to, toward) ɗisī (sees, perceives) nare (uniformly, plainly), prītama (Beloved Friend) jāṇī (knowing, recognizing) pāṁhiṁjo (one's own).
+**हिन्दी पंक्ति-अर्थ:** और अब वह हर किसी को अपने प्रियतम के रूप में पास प्रत्यक्ष निहारता है!
+**English Line Meaning:** Beholding everyone right near as his own Beloved!
+
+— [श्लोक 162]
+
+#### श्लोक 163 (san_0570 book p.159 (PDF p.379), Gurmukh (Alif) #163)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो जनु जिते, को सामी हिन संसार कों,
+> जो मारी मन मवास खे, लश्करु सभु लते,
+> कढी पांहिंजी घर मूं, कलकल कूड़ु कते,
+> बिना चीत चीते, निशानो निरबाण जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला ही जीते सामी, इस दुनिया का जंग,
+बागी मन की फ़ौज को, रौंद करे सब भंग;
+घर से कलह-झूठ निकाल, बिना चिंता-भान—
+ऊँचा झंडा फहरा दे, निर्मल श्री निर्वाण!
+
+**Full English Meaning:**
+Rare is the warrior who conquers this noisy town outright,
+Routing the rebel mind's whole army in plain daylight.
+Sweeping clatter and lies straight out across his porch—
+Worry-free he plants Nirvana's flag and holds the torch!
+
+**व्याख्या (Hindi Explanation):** अपने बागी मन की फ़ौज जीतना और घर से कलह हटाना ही निर्वाण का ध्वज फहराना है।
+
+**Explanation (English):** Routing the rebel mind and clearing strife indoors plants the true flag of Nirvana.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो जनु जिते, को सामी हिन संसार कों,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) जनु (व्यक्ति, साधक जन) जिते (जहाँ, जिस स्थान/अवस्था में), को (कोई (पुल्लिंग)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) हिन (इस (तिर्यक सर्वनाम)) संसार (संसार, भवजगत) कों (से, के प्रति, को (परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) janu (person, rare seeker) jite (where, in which state), ko (someone, any) sāmī (poet-signature honoring his guru) hina (this (oblique)) saṁsāra (the world) koṁ (from, toward, to),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, कोई विरला ही मनुष्य इस संसार की बाज़ी जीत पाता है,
+**English Line Meaning:** Only a rare fighter wins out over this world, says Saami—
+
+> जो मारी मन मवास खे, लश्करु सभु लते,
+**हिन्दी शब्दार्थ:** जो (का (पुल्लिंग संबंध) / वह जो) मारी (नष्ट करके, वश में करके) मन (हृदय, अंतःकरण) मवास (विद्रोही गढ़, अडिग किला) खे (को (कर्म/संप्रदान परसर्ग)), लश्करु (सेना, भारी दल) सभु (सब कुछ, संपूर्ण) लते (रौंद दिया, पराजित किया),
+**English Gloss:** jo (of (masc.) / who) mārī (slaying, subduing) mana (mind, heart) mavāsa (rebel stronghold, fort) khe (to, toward), laśkaru (army, whole troop) sabhu (everything, wholly) late (trampled flat, routed),
+**हिन्दी पंक्ति-अर्थ:** जो उद्दंड बागी मन को मारकर उसकी पूरी फ़ौज को रौंद देता है;
+**English Line Meaning:** Routing the rebel mind and trampling its entire army flat;
+
+> कढी पांहिंजी घर मूं, कलकल कूड़ु कते,
+**हिन्दी शब्दार्थ:** कढी (निकालकर, हटाकर) पांहिंजी (अपनी (स्त्रीलिंग)) घर (निज धाम, अंतःकरण) मूं (भीतर से, में से), कलकल (घबराहट, कलह, मानसिक अशांति) कूड़ु (झूठा, मिथ्या) कते (काटता है, दूर करता है),
+**English Gloss:** kaḍhī (driving out, removing) pāṁhiṁjī (one's own (fem.)) ghara (home, inner Self-abode) mūṁ (from inside, out of), kalakala (agitation, panic, turmoil) kūṛu (false, hollow) kate (cuts, shears away),
+**हिन्दी पंक्ति-अर्थ:** अपने घर से सारा शोर-कलह और झूठ काटकर बाहर फेंक देता है—
+**English Line Meaning:** Clearing every noisy quarrel and lie clean out of the house,
+
+> बिना चीत चीते, निशानो निरबाण जो।
+**हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) चीत (चिंता, उद्वेग, सोच) चीते (स्थापित किया, फहराया), निशानो (ध्वज, पताका, विजय-चिह्न) निरबाण (निर्वाण, परमानंद मुक्ति) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** binā (without, other than) cīta (anxious thought, worry) cīte (raised, planted high), niśāno (banner, tall flag) nirbāṇa (liberation, nirvana) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और बिना चिंता के ही निर्वाण का विजय-ध्वज फहरा देता है!
+**English Line Meaning:** He raises the tall banner of Nirvana free of worry!
+
+— [श्लोक 163]
+
+#### श्लोक 164 (san_0570 book p.159 (PDF p.379), Gurmukh (Alif) #164)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो जनु तके, को अविद्या जी अहंकार कों,
+> जंहिंखे पूरे सतिगुरुअ, हणियो बाणु तकी,
+> जाण वञाई पांहिंजी, अलिप रसु चखी,
+> बेहद कीन बके, सामी हद जी जीअ सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला बचता है अविद्या-अहंकार के तीर,
+जिसे मारा सद्गुरु ने, तान लक्ष्य गंभीर;
+निज चतुराई खो चखा, निर्लेप अखंड रस—
+सीमित जीभ न बके सामी, बेहद को बेबस!
+
+**Full English Meaning:**
+Rare is the traveler who slips free of ignorance's pride,
+Struck square by the Guru's steady aim inside the tide.
+Dropping smartness to taste the spotless nectar clear—
+No fenced-in tongue tries chatting down the Boundless here.
+
+**व्याख्या (Hindi Explanation):** गुरु के अचूक तीर से अहंकार गिरता है और साधक सीमित शब्दों में असीम को नहीं बाँधता।
+
+**Explanation (English):** Pierced by the Guru's arrow, ego drops and bounded words stop chasing the Boundless.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो जनु तके, को अविद्या जी अहंकार कों,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) जनु (व्यक्ति, साधक जन) तके (ताकती है, देखती है), को (कोई (पुल्लिंग)) अविद्या (अविद्या, मूल अज्ञान) जी (की (स्त्रीलिंग संबंध)) अहंकार (अहंकार, 'मैं' का अभिमान) कों (से, के प्रति, को (परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) janu (person, rare seeker) take (glances, looks toward), ko (someone, any) avidyā (ignorance, nescience) jī (of (fem.)) ahaṁkāra (ego, pride) koṁ (from, toward, to),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही मनुष्य अविद्या और अहंकार से बचकर निकल पाता है,
+**English Line Meaning:** Only a rare soul slips free past ignorance's pride—
+
+> जंहिंखे पूरे सतिगुरुअ, हणियो बाणु तकी,
+**हिन्दी शब्दार्थ:** जंहिंखे (जिसको) पूरे (पूर्ण, सिद्ध, सच्चे) सतिगुरुअ (सद्गुरु ने), हणियो (प्रहार किया, भेद दिया) बाणु (तीर, प्रेम का शर) तकी (साधकर, लक्ष्य पर पहुँचकर),
+**English Gloss:** jaṁhiṁkhe (to whom) pūre (perfect, accomplished) satigurua (by the true Guru), haṇiyo (struck, pierced home) bāṇu (arrow, dart) takī (aiming steadily, reaching),
+**हिन्दी पंक्ति-अर्थ:** जिसे परिपूर्ण सद्गुरु ने अचूक निशाना साधकर ज्ञान का बाण मार दिया हो;
+**English Line Meaning:** Struck dead-center by the complete Guru's aimed arrow;
+
+> जाण वञाई पांहिंजी, अलिप रसु चखी,
+**हिन्दी शब्दार्थ:** जाण (भेद-बुद्धि, समझ, अनुमान) वञाई (खो देता है, व्यर्थ बिताता है) पांहिंजी (अपनी (स्त्रीलिंग)), अलिप (निर्मल, अस्पृष्ट, असंग) रसु (रस, आनंद, स्वाद) चखी (आस्वाद लेकर, चखकर),
+**English Gloss:** jāṇa (measure, distinction) vañāī (wastes, loses) pāṁhiṁjī (one's own (fem.)), alipa (stainless, untouched) rasu (nectar, savor) cakhī (tasting, savoring),
+**हिन्दी पंक्ति-अर्थ:** अपनी छोटी चतुराई खोकर वह निर्लेप रस का स्वाद चख लेता है—
+**English Line Meaning:** Losing smartness to sip the spotless nectar of Being—
+
+> बेहद कीन बके, सामी हद जी जीअ सां।
+**हिन्दी शब्दार्थ:** बेहद (असीम, सीमा-रहित) कीन (नहीं, किसी को भी नहीं) बके (बोल-बकवास करे), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) हद (सीमा, हद) जी (की (स्त्रीलिंग संबंध)) जीअ (जीव, प्राण (तिर्यक रूप)) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** behada (boundless, limitless) kīna (not, nothing) bake (babbles, tries to box in), sāmī (poet-signature honoring his guru) hada (limit, boundary) jī (of (fem.)) jīa (soul, living being) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, सीमित मन से असीम सत्य पर व्यर्थ बकवास नहीं करता!
+**English Line Meaning:** He wastes zero bounded chatter trying to box the Boundless, says Saami!
+
+— [श्लोक 164]
+
+#### श्लोक 165 (san_0570 book p.159 (PDF p.379), Gurmukh (Alif) #165)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो जनु बुझे, को अबुझ गुझ पिरिनि जो,
+> जंहिंजो मनु माया में, सामी कीन रुझे,
+> साखी सारु सुझे, अंदर बाहर दह दिसा।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+अबूझ गुझ प्रियतम का, विरला कोई जान,
+जिसका मन माया में न, उलझे सामी मान;
+भीतर-बाहर दसों दिशा, दिखे साखी सार—
+अटल ज्योति फैली रहे, सीमा से उस पार!
+
+**Full English Meaning:**
+Rare is the seeker who reads the Friend's unguessable clue,
+Mind completely unentangled when maya sweeps through.
+Indoors, out, across ten directions shines one Witness plain—
+Steady light, says Saami, untouched by loss or gain.
+
+**व्याख्या (Hindi Explanation):** माया से न उलझने वाले शांत मन को ही दसों दिशाओं में एक साक्षी स्पष्ट दिखाई देता है।
+
+**Explanation (English):** An unentangled mind spots one Witness clearly across all ten directions.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो जनु बुझे, को अबुझ गुझ पिरिनि जो,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) जनु (व्यक्ति, साधक जन) बुझे (समझे, जाने), को (कोई (पुल्लिंग)) अबुझ (अबूझ, दुर्बोध, अगम्य) गुझ (रहस्य, गुप्त तत्त्व) पिरिनि (प्रियतम, आराध्य ईश्वर) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** viralo (rare one, exceptional soul) janu (person, rare seeker) bujhe (understands, discerns), ko (someone, any) abujha (ungraspable, inscrutable) gujha (secret, inner mystery) pirini (the Beloved, dear Lord) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** प्रियतम के उस अबूझ और गहन रहस्य को कोई विरला ही समझ पाता है,
+**English Line Meaning:** Only a rare soul cracks the Beloved's ungraspable secret—
+
+> जंहिंजो मनु माया में, सामी कीन रुझे,
+**हिन्दी शब्दार्थ:** जंहिंजो (जिसका (पुल्लिंग)) मनु (चित्त, मन (पुल्लिंग)) माया (भ्रम-शक्ति, सांसारिक प्रपंच) में (भीतर, स्थान-वाचक परसर्ग), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) कीन (नहीं, किसी को भी नहीं) रुझे (उलझता है, फँसता है),
+**English Gloss:** jaṁhiṁjo (whose (masc.)) manu (mind (masc.)) māyā (cosmic illusion, worldly snare) meṁ (in, within), sāmī (poet-signature honoring his guru) kīna (not, nothing) rujhe (gets tangled up),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसका मन माया के प्रपंचों में तनिक भी नहीं उलझता—
+**English Line Meaning:** One whose mind never gets tangled in maya's net, says Saami,
+
+> साखी सारु सुझे, अंदर बाहर दह दिसा।
+**हिन्दी शब्दार्थ:** साखी (साक्षी, द्रष्टा, चेतन गवाह) सारु (सच्चा, सारभूत, वास्तविक) सुझे (स्पष्ट दिखाई पड़ता है), अंदर (भीतर, अंतःकरण) बाहर (बाह्य दिशा में, परे) दह (दस (दसों दिशाएँ)) दिसा (दिशाएँ, तरफ़)।
+**English Gloss:** sākhī (witness, silent observer) sāru (true, essential, genuine) sujhe (shines plain, appears), aṁdara (inside, within) bāhara (outside) daha (ten (directions)) disā (directions, quarters).
+**हिन्दी पंक्ति-अर्थ:** और जिसे भीतर, बाहर और दसों दिशाओं में एक ही सत्य साक्षी स्पष्ट दिखता है!
+**English Line Meaning:** Seeing the essential Witness plainly indoors, out, and round ten quarters!
+
+— [श्लोक 165]
+
+#### श्लोक 166 (san_0570 book p.160 (PDF p.380), Gurmukh (Alif) #166)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो जनु रखे, देखिया दौलत घर में,
+> चढ़ी रंग महल में, आतम रसु चखे,
+> चाह वञाई चित जी, दरि दरि कीन झके,
+> घट घट मंझि लखे, सामी सुपिरिनि खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+दीक्षा-दौलत घर सँभाले, विरला कोई दास,
+चढ़ रंग-महल में चख रहा, आतम-रस विश्वास;
+चाहत त्याग न दर-दर भटके, शांत अचल है चित—
+घट-घट प्रियतम लख रहा, सामी हरदम नित!
+
+**Full English Meaning:**
+Rare is who guards the Guru's wealth inside his own plain room,
+Climbing bright Rang-Mahal to drink Self-nectar in full bloom.
+No begging door to door once craving drains out of the mind—
+Every single chest, says Saami, holds the Friend enshrined.
+
+**व्याख्या (Hindi Explanation):** घर में ही गुरु-दौलत मिल जाने पर दर-दर भटकना बंद होता है और मन रंग-महल में बस जाता है।
+
+**Explanation (English):** Keeping Guru-wealth at home ends door-to-door begging and opens Rang-Mahal within.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो जनु रखे, देखिया दौलत घर में,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) जनु (व्यक्ति, साधक जन) रखे (रखती है / रखता है), देखिया (दीक्षा, गुरु-मंत्र, शिक्षा) दौलत (संपदा, आत्म-दौलत) घर (निज धाम, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** viralo (rare one, exceptional soul) janu (person, rare seeker) rakhe (keeps, guards), dekhiyā (initiation, teaching) daulata (wealth, treasure) ghara (home, inner Self-abode) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही मनुष्य सद्गुरु की दीक्षा-दौलत को अपने घर-भीतर संजोकर रखता है,
+**English Line Meaning:** Only a rare soul guards the Guru's treasure right at home,
+
+> चढ़ी रंग महल में, आतम रसु चखे,
+**हिन्दी शब्दार्थ:** चढ़ी (चढ़कर (विष/आवेग)) रंग (रंग, भक्ति-रंग) महल (राजमहल, आत्मा का आवास) में (भीतर, स्थान-वाचक परसर्ग), आतम (आत्म-तत्त्व, निज स्वरूप) रसु (रस, आनंद, स्वाद) चखे (आस्वादन करता है, पीता है),
+**English Gloss:** caṛhī (rising, climbing) raṁga (dye, color) mahala (palace, inner royal seat) meṁ (in, within), ātama (the inner Self, soul) rasu (nectar, savor) cakhe (tastes, sips),
+**हिन्दी पंक्ति-अर्थ:** वह प्रेम के रंग-महल में चढ़कर आत्मिक आनंद का रस चखता है;
+**English Line Meaning:** Climbing up into the colored palace (Rang-Mahal) to taste Self-joy;
+
+> चाह वञाई चित जी, दरि दरि कीन झके,
+**हिन्दी शब्दार्थ:** चाह (कामना, इच्छा, लालसा) वञाई (खो देता है, व्यर्थ बिताता है) चित (अंतःकरण, मन-चित्त) जी (की (स्त्रीलिंग संबंध)), दरि (द्वार-द्वार, दरवाज़े पर) दरि (द्वार-द्वार, दरवाज़े पर) कीन (नहीं, किसी को भी नहीं) झके (झुकता है, गिड़गिड़ाता है),
+**English Gloss:** cāha (craving, longing, desire) vañāī (wastes, loses) cita (heart, consciousness) jī (of (fem.)), dari (at door) dari (at door) kīna (not, nothing) jhake (bows begging, stoops),
+**हिन्दी पंक्ति-अर्थ:** चित्त की सारी वासनाएँ खो देने से वह द्वार-द्वार नहीं भटकता—
+**English Line Meaning:** Dropping heart's needy wants, he stops bowing from door to door—
+
+> घट घट मंझि लखे, सामी सुपिरिनि खे।
+**हिन्दी शब्दार्थ:** घट (हृदय, देह रूपी घड़ा) घट (हृदय, देह रूपी घड़ा) मंझि (भीतर, के बीच में) लखे (देख-पहचान ले), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुपिरिनि (प्रियतम, प्रभु) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** ghaṭa (heart, vessel) ghaṭa (heart, vessel) maṁjhi (within, inside) lakhe (discerns, sees), sāmī (poet-signature honoring his guru) supirini (the Beloved) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, हर घट के भीतर उसी प्रियतम को निहारता है!
+**English Line Meaning:** And sees the Beloved inside every single body, says Saami!
+
+— [श्लोक 166]
+
+#### श्लोक 167 (san_0570 book p.160 (PDF p.380), Gurmukh (Alif) #167)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को वसे, अलिप जी आकाश में,
+> जो पंजनि जी परतीति सां, सामी शकति कसे,
+> अंदर बाहर दह दिसा, पांहिंजो पाणु पसे,
+> कंहिंखे कीन ॾसे, आतम सुखु अंदर जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+निर्लेप आकाश में बसे, विरला साधक आज,
+दृढ़ भरोसे पाँचों कसे, सामी संयम-राज;
+दसों दिशा बाहर-भीतर, देखे निज ही आप—
+कहे न किसी से सुख अपना, शांत मौन अमाप!
+
+**Full English Meaning:**
+Rare is who builds his dwelling in the spotless open sky,
+Bridling the five wild senses' force through trust that holds firm high.
+Seeing himself across all quarters, indoors and outside—
+He leaves that private joy untold, says Saami, satisfied.
+
+**व्याख्या (Hindi Explanation):** इंद्रिय-संयम से दसों दिशाओं में निज स्वरूप दिखता है और आनंद भीतर ही शांत रहता है।
+
+**Explanation (English):** Steady restraint reveals your own Self everywhere while keeping joy quietly indoors.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को वसे, अलिप जी आकाश में,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) वसे (बसता है, निवास करता है), अलिप (निर्मल, अस्पृष्ट, असंग) जी (की (स्त्रीलिंग संबंध)) आकाश (नभ, गगन, शून्य विस्तार) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) vase (dwells, abides), alipa (stainless, untouched) jī (of (fem.)) ākāśa (open sky, vast ether) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही उस निर्लेप आकाश के भीतर निवास करता है,
+**English Line Meaning:** Only a rare soul makes his home inside the spotless sky—
+
+> जो पंजनि जी परतीति सां, सामी शकति कसे,
+**हिन्दी शब्दार्थ:** जो (का (पुल्लिंग संबंध) / वह जो) पंजनि (पाँचों (पाँच तत्त्व)) जी (की (स्त्रीलिंग संबंध)) परतीति (प्रतीति, सच्चा विश्वास) सां (साथ, द्वारा (करण परसर्ग)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) शकति (शक्ति, प्रकृति, माया-सत्ता) कसे (नियंत्रण में बाँधता है, साधता है),
+**English Gloss:** jo (of (masc.) / who) paṁjani (five (elements)) jī (of (fem.)) paratīti (trust, deep conviction) sāṁ (with, by means of), sāmī (poet-signature honoring his guru) śakati (Shakti, divine energy) kase (bridles, reins tight),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जो दृढ़ विश्वास के साथ पाँचों इंद्रियों की शक्ति को साध लेता है;
+**English Line Meaning:** Reining in the five senses' power with steady trust, says Saami;
+
+> अंदर बाहर दह दिसा, पांहिंजो पाणु पसे,
+**हिन्दी शब्दार्थ:** अंदर (भीतर, अंतःकरण) बाहर (बाह्य दिशा में, परे) दह (दस (दसों दिशाएँ)) दिसा (दिशाएँ, तरफ़), पांहिंजो (अपना (निजवाचक)) पाणु (स्वयं, अपना आपा) पसे (देखता है, निहारता है),
+**English Gloss:** aṁdara (inside, within) bāhara (outside) daha (ten (directions)) disā (directions, quarters), pāṁhiṁjo (one's own) pāṇu (self, one's own Self) pase (beholds, looks),
+**हिन्दी पंक्ति-अर्थ:** वह भीतर, बाहर और दसों दिशाओं में अपना ही आत्म-स्वरूप देखता है—
+**English Line Meaning:** Seeing his very own Self indoors, out, and across ten directions—
+
+> कंहिंखे कीन ॾसे, आतम सुखु अंदर जो।
+**हिन्दी शब्दार्थ:** कंहिंखे (किसी को) कीन (नहीं, किसी को भी नहीं) ॾसे (बताता है, प्रचारित करता है), आतम (आत्म-तत्त्व, निज स्वरूप) सुखु (आनंद, सुख (पुल्लिंग)) अंदर (भीतर, अंतःकरण) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** kaṁhiṁkhe (to anyone) kīna (not, nothing) ɗase (advertises, tells aloud), ātama (the inner Self, soul) sukhu (bliss, peace) aṁdara (inside, within) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और उस भीतरी आत्म-सुख का बखान किसी के आगे नहीं करता!
+**English Line Meaning:** He keeps that quiet inward joy gracefully unadvertised!
+
+— [श्लोक 167]
+
+#### श्लोक 168 (san_0570 book p.160 (PDF p.380), Gurmukh (Alif) #168)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को आहे, गुरमुखु गियानी गियाति सां,
+> जंहिं पांहिंजो पाणु सही कियो, मुंहु मढ़ीअ पाई,
+> संसो मिटाई, सामी जुड़ियो सरूप सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला ही होता यहाँ, गुरमुख सच्चा ज्ञानी,
+कुटिया ओर मुँह मोड़के, निज पहचान सियानी;
+संशय सारा मिटा सामी, जुड़ा सरूप के साथ—
+अटल एकरस हो गया, पाया आतम-नाथ!
+
+**Full English Meaning:**
+Rare is the Gurmukh rich in lived, unborrowed clarity,
+Facing the humble hermitage to meet who he must be.
+Wiping every doubt away to join pure Being fast—
+He steps straight home, says Saami, anchored sure at last.
+
+**व्याख्या (Hindi Explanation):** सच्चा ज्ञान किताबों से नहीं, संत-कुटिया में आकर अपने आप को पहचानने और संशय मिटाने से मिलता है।
+
+**Explanation (English):** Real wisdom begins at the hermitage: verify your Self, drop doubt, and join Being.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को आहे, गुरमुखु गियानी गियाति सां,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) आहे (है (होना क्रिया)), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) गियानी (ज्ञानी, आत्मवेत्ता) गियाति (आत्म-ज्ञान, तत्व-बोध) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) āhe (is, exists), gurumukhu (guru-centered awakened seeker) giyānī (wise knower, sage) giyāti (spiritual wisdom, insight) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही ज्ञान-संपन्न सच्चा गुरमुख होता है,
+**English Line Meaning:** Only a rare Gurmukh truly walks in lived wisdom—
+
+> जंहिं पांहिंजो पाणु सही कियो, मुंहु मढ़ीअ पाई,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) पांहिंजो (अपना (निजवाचक)) पाणु (स्वयं, अपना आपा) सही (सही पहचान, ठीक-ठीक) कियो (किया, अपनाया), मुंहु (मुख, चेहरा, दिशा) मढ़ीअ (संत-कुटिया, आश्रम की ओर) पाई (डालकर, पहनकर, प्राप्त करके),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) pāṁhiṁjo (one's own) pāṇu (self, one's own Self) sahī (accurately, truly) kiyo (made, claimed), muṁhu (face, front) maṛhīa (toward the hermitage) pāī (having placed/put, attaining),
+**हिन्दी पंक्ति-अर्थ:** जिसने संत-कुटिया की ओर मुख मोड़कर अपने असली आप को पहचान लिया,
+**English Line Meaning:** Facing the quiet hermitage to verify his real Self,
+
+> संसो मिटाई, सामी जुड़ियो सरूप सां।
+**हिन्दी शब्दार्थ:** संसो (संशय, दुविधा) मिटाई (मिटाकर, समाप्त करके), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जुड़ियो (जुड़ गया, लीन हुआ) सरूप (निज स्वरूप, असली तत्त्व) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** saṁso (doubt, hesitation) miṭāī (erasing, wiping out), sāmī (poet-signature honoring his guru) juṛiyo (joined, united, merged) sarūpa (true nature, essential Self) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** और सारा संशय मिटाकर, सामी कहते हैं, अपने स्वरूप से जुड़कर एक हो गया!
+**English Line Meaning:** Wiping doubt clean to unite with pure Being, says Saami!
+
+— [श्लोक 168]
+
+#### श्लोक 169 (san_0570 book p.161 (PDF p.381), Gurmukh (Alif) #169)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को आहे, गुरमुखु गियानी जग में,
+> जंहिं गुरगम ॾिनो पाण खे, अविद्या पटु लाही,
+> भेद वञाई मन मूं, कलिपी अऊं काई,
+> संसो मिटाई, सामी रहे सियार में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला ही जग में हुआ, गुरमुख सच्चा ज्ञानी,
+गुरगम से अविद्या पट, हटा लखा निज बानी;
+भेद और काई मन की, सामी दी है टाल—
+संशय मिटा सियार में, रहे सदा ख़ुशहाल!
+
+**Full English Meaning:**
+Rare is the truly wise Gurmukh stepping through this street,
+Pulling ignorance's blindfold clean down past his feet.
+Scrubbing division and illusion's pond-moss off the mind—
+Doubt gone, says Saami, wide awake and calm you find.
+
+**व्याख्या (Hindi Explanation):** मन पर जमी कल्पना की काई छँटते ही संशय जाता है और जीवन सदा जाग्रत हो उठता है।
+
+**Explanation (English):** Scrubbing fantasy's moss off the mind ends doubt and keeps awareness crisp.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को आहे, गुरमुखु गियानी जग में,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) आहे (है (होना क्रिया)), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) गियानी (ज्ञानी, आत्मवेत्ता) जग (संसार, जगत) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) āhe (is, exists), gurumukhu (guru-centered awakened seeker) giyānī (wise knower, sage) jaga (world) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** संसार में कोई विरला ही ज्ञान-संपन्न सच्चा गुरमुख होता है,
+**English Line Meaning:** Only a rare Gurmukh walks genuinely wise in this world—
+
+> जंहिं गुरगम ॾिनो पाण खे, अविद्या पटु लाही,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)), अविद्या (अविद्या, मूल अज्ञान) पटु (पर्दा, रेशमी वस्त्र, आवरण) लाही (उतारकर, हटाकर),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) guragama (Guru-guided insight) ɗino (recognized, gave) pāṇa (self, the true Self) khe (to, toward), avidyā (ignorance, nescience) paṭu (veil, cloth, covering) lāhī (removing, casting off),
+**हिन्दी पंक्ति-अर्थ:** जिसने गुरु-गम के सहारे स्वयं अविद्या का परदा उतार दिया;
+**English Line Meaning:** Lifting ignorance's blindfold off himself via Guru-insight,
+
+> भेद वञाई मन मूं, कलिपी अऊं काई,
+**हिन्दी शब्दार्थ:** भेद (अंतर, भेद, द्वैत-भाव) वञाई (खो देता है, व्यर्थ बिताता है) मन (हृदय, अंतःकरण) मूं (भीतर से, में से), कलिपी (कल्पित धारणा, भ्रम-रचना) अऊं (और, तथा (संयोजक)) काई (कोई युक्ति/चातुर्य या कुछ),
+**English Gloss:** bheda (difference, division) vañāī (wastes, loses) mana (mind, heart) mūṁ (from inside, out of), kalipī (imagined illusion) aūṁ (and, as well as) kāī (any device, anything),
+**हिन्दी पंक्ति-अर्थ:** मन से भेद-भाव और कल्पना की जमी काई मिटाकर—
+**English Line Meaning:** Clearing division and imagination's green moss out of the mind—
+
+> संसो मिटाई, सामी रहे सियार में।
+**हिन्दी शब्दार्थ:** संसो (संशय, दुविधा) मिटाई (मिटाकर, समाप्त करके), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रहे (रहता है, टिका रहता है) सियार (सजगता, सधी हुई होशियारी) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** saṁso (doubt, hesitation) miṭāī (erasing, wiping out), sāmī (poet-signature honoring his guru) rahe (remains, abides) siyāra (alert poise, clarity) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** सारा संशय समाप्त कर, सामी कहते हैं, वह सदा जाग्रत होश में रहता है!
+**English Line Meaning:** Erasing all doubt, he dwells wide awake, says Saami!
+
+— [श्लोक 169]
+
+#### श्लोक 170 (san_0570 book p.161 (PDF p.381), Gurmukh (Alif) #170)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को आहे, वासी आतम देस जो,
+> जंहिं गुरगम ॾिनो पाण खे, अविद्या पटु लाही,
+> ममता मिटाई, सामी चढ़ियो सीर ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला कोई वासी बना, आतम-देश सुहावन,
+गुरगम से अविद्या हटा, पाया ज्ञान पावन;
+ममता सारी मिटा सामी, चढ़ा गहरी धार—
+निश्चल अपने धाम में, पहुँचा सुरक्षित पार!
+
+**Full English Meaning:**
+Rare is the true native dwelling inside the Self's own land,
+Lifting off ignorance's veil with steady Guru-hand.
+Wiping clinging cleanly out, says Saami, bold and free—
+He glides down the river's heart toward eternity.
+
+**व्याख्या (Hindi Explanation):** आत्म-देश की नागरिकता अविद्या हटाने और ममता मिटाने से सहज मिल जाती है।
+
+**Explanation (English):** Dropping ignorance and clinging puts you right back home in the Self's homeland.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को आहे, वासी आतम देस जो,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) आहे (है (होना क्रिया)), वासी (निवासी, रहने वाला) आतम (आत्म-तत्त्व, निज स्वरूप) देस (मुल्क, प्रांत, क्षेत्र) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) āhe (is, exists), vāsī (dweller, resident) ātama (the inner Self, soul) desa (land, country) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही आत्मा के अपने असली देश का निवासी होता है,
+**English Line Meaning:** Only a rare soul is a true citizen of the Self's own homeland—
+
+> जंहिं गुरगम ॾिनो पाण खे, अविद्या पटु लाही,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)), अविद्या (अविद्या, मूल अज्ञान) पटु (पर्दा, रेशमी वस्त्र, आवरण) लाही (उतारकर, हटाकर),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) guragama (Guru-guided insight) ɗino (recognized, gave) pāṇa (self, the true Self) khe (to, toward), avidyā (ignorance, nescience) paṭu (veil, cloth, covering) lāhī (removing, casting off),
+**हिन्दी पंक्ति-अर्थ:** जिसने गुरु-गम पाकर स्वयं पर से अविद्या का परदा उतार दिया,
+**English Line Meaning:** Peeling ignorance's veil off himself via Guru-insight,
+
+> ममता मिटाई, सामी चढ़ियो सीर ते।
+**हिन्दी शब्दार्थ:** ममता (मेरापन, आसक्ति, अहं-भाव) मिटाई (मिटाकर, समाप्त करके), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चढ़ियो (सवार हुआ, हावी हुआ) सीर (धारा, प्रबल प्रवाह) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** mamatā (possessiveness, attachment) miṭāī (erasing, wiping out), sāmī (poet-signature honoring his guru) caṛhiyo (mounted, overcame, seized) sīra (stream, deep current) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** और ममता मिटाकर, सामी कहते हैं, मुख्य धारा पर आरूढ़ हो गया!
+**English Line Meaning:** Wiping clinging out to ride the deep midstream, says Saami!
+
+— [श्लोक 170]
+
+#### श्लोक 171 (san_0570 book p.161 (PDF p.381), Gurmukh (Alif) #171)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को आहे, सामी सिखु गुरुअ जो,
+> ॾिनो जंहिं गुर गियाति सां, अविद्या पटु लाही,
+> सेवा संगति जी करे, ममता मिटाई,
+> सहजी सलाहें, रोम रोम सां राम खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सच्चा शिष्य गुरु का सामी, विरला कोई होय,
+गुर-ज्ञान से अविद्या हटा, निर्मल मन धोय;
+ममता त्याग सेवा करे, साधू-संगति काम—
+रोम-रोम से सहज गाए, पावन निर्गुण राम!
+
+**Full English Meaning:**
+Rare is the student who learns the Guru's way right through,
+Lifting off ignorance's sheet to stand clear-eyed and new.
+Dropping clinging to serve good saints without a grudge to keep—
+Every pore hums Ram aloud, awake and half-asleep.
+
+**व्याख्या (Hindi Explanation):** सच्चे शिष्य की सरल पहचान है—निस्वार्थ सेवा, ममता-त्याग और रोम-रोम से राम-स्मरण।
+
+**Explanation (English):** True discipleship shows in selfless service, zero clinging, and praise from every pore.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को आहे, सामी सिखु गुरुअ जो,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) आहे (है (होना क्रिया)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सिखु (शिष्य, अनुयायी, साधक) गुरुअ (गुरु ने) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) āhe (is, exists), sāmī (poet-signature honoring his guru) sikhu (disciple, learner) gurua (by the Guru) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, कोई विरला ही सद्गुरु का सच्चा शिष्य होता है,
+**English Line Meaning:** Only a rare soul is a genuine student of the Guru, says Saami—
+
+> ॾिनो जंहिं गुर गियाति सां, अविद्या पटु लाही,
+**हिन्दी शब्दार्थ:** ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) गुर (गुरु, मार्गदर्शक) गियाति (आत्म-ज्ञान, तत्व-बोध) सां (साथ, द्वारा (करण परसर्ग)), अविद्या (अविद्या, मूल अज्ञान) पटु (पर्दा, रेशमी वस्त्र, आवरण) लाही (उतारकर, हटाकर),
+**English Gloss:** ɗino (recognized, gave) jaṁhiṁ (who, which (oblique)) gura (teacher, spiritual master) giyāti (spiritual wisdom, insight) sāṁ (with, by means of), avidyā (ignorance, nescience) paṭu (veil, cloth, covering) lāhī (removing, casting off),
+**हिन्दी पंक्ति-अर्थ:** जिसने गुरु-ज्ञान से अविद्या का परदा उतार फेंका हो;
+**English Line Meaning:** Casting off ignorance's veil through steady Guru-wisdom;
+
+> सेवा संगति जी करे, ममता मिटाई,
+**हिन्दी शब्दार्थ:** सेवा (सेवा, निष्काम समर्पण) संगति (संगत, सत्संग) जी (की (स्त्रीलिंग संबंध)) करे (करके / करता है), ममता (मेरापन, आसक्ति, अहं-भाव) मिटाई (मिटाकर, समाप्त करके),
+**English Gloss:** sevā (service, devotion) saṁgati (fellowship, company) jī (of (fem.)) kare (having done / makes), mamatā (possessiveness, attachment) miṭāī (erasing, wiping out),
+**हिन्दी पंक्ति-अर्थ:** ममता मिटाकर वह संतों-संगति की विनम्र सेवा करता है—
+**English Line Meaning:** Dropping clinging to serve good company with open hands,
+
+> सहजी सलाहें, रोम रोम सां राम खे।
+**हिन्दी शब्दार्थ:** सहजी (सहज ही, सरलता से) सलाहें (प्रशंसा करते हैं, गुण गाते हैं), रोम (रोआँ, शरीर का कण-कण) रोम (रोआँ, शरीर का कण-कण) सां (साथ, द्वारा (करण परसर्ग)) राम (आत्म-राम, सर्वव्यापी परमात्मा) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** sahajī (effortlessly, naturally) salāheṁ (praise, sing glory), roma (pore, every fiber) roma (pore, every fiber) sāṁ (with, by means of) rāma (Rama, the indwelling Divine) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** और सहज ही अपने रोम-रोम से राम का गुणगान गाता रहता है!
+**English Line Meaning:** Every single pore hums effortless praise of Ram!
+
+— [श्लोक 171]
+
+#### श्लोक 175 (san_0570 book p.163 (PDF p.383), Gurmukh (Alif) #175)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> पियालो पियारो, विरले कंहिं गुरमुख खे,
+> ॾिनो जंहिं अखिनि सां, अलिप उजारो,
+> जाॻी कढियाइनि जीअ मूं, भरम जो भारो,
+> रहे मतवारो, पीअती पियारी राम रसु।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्यारे का मधुर पियाला, विरले गुरमुख हाथ,
+जिसकी आँखों को मिला, निर्लेप उजला साथ;
+भ्रम का भार उतार दिया, जागकर सामी आज—
+राम-रस पी मतवाला रहे, अटल प्रेम का राज!
+
+**Full English Meaning:**
+Only one rare Gurmukh lifts the Beloved's warm bright cup,
+Eyes lit clean with spotless noon that never closes up.
+Dropping illusion's heavy crate completely off his back—
+Drunk on Ram's sweet nectar, he stays steady on the track.
+
+**व्याख्या (Hindi Explanation):** भ्रम का भारी बोझ उतरते ही आँखों में निर्लेप उजाला भरता है और राम-रस सहज मिलता है।
+
+**Explanation (English):** Setting illusion's weight down fills the eyes with daylight and Ram's quiet sweetness.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> पियालो पियारो, विरले कंहिं गुरमुख खे,
+**हिन्दी शब्दार्थ:** पियालो (प्याला, पात्र) पियारो (प्रिय, दुलारा स्वामी), विरले (विरले ही, कोई एक) कंहिं (किसी ने (तिर्यक)) गुरमुख (गुरु-वचन पर चलने वाला साधक) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** piyālo (cup, chalice) piyāro (Beloved, dear Lord), virale (rare ones) kaṁhiṁ (anyone, by any) guramukha (Guru-centered disciple) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** प्रियतम का मधुर प्याला किसी विरले गुरमुख को ही मिलता है,
+**English Line Meaning:** Only a rare Gurmukh receives the Beloved's sweet goblet—
+
+> ॾिनो जंहिं अखिनि सां, अलिप उजारो,
+**हिन्दी शब्दार्थ:** ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) अखिनि (आँखों से (बहुवचन)) सां (साथ, द्वारा (करण परसर्ग)), अलिप (निर्मल, अस्पृष्ट, असंग) उजारो (प्रकाश, दीप्ति, सवेरा),
+**English Gloss:** ɗino (recognized, gave) jaṁhiṁ (who, which (oblique)) akhini (with the eyes) sāṁ (with, by means of), alipa (stainless, untouched) ujāro (daylight, bright glow),
+**हिन्दी पंक्ति-अर्थ:** जिसकी आँखों को सद्गुरु ने निर्लेप उजाला दे दिया;
+**English Line Meaning:** Eyes filled bright with spotless daylight;
+
+> जाॻी कढियाइनि जीअ मूं, भरम जो भारो,
+**हिन्दी शब्दार्थ:** जाॻी (जागकर, चेत कर) कढियाइनि (निकाल फेंका, हटा दिया) जीअ (जीव, प्राण (तिर्यक रूप)) मूं (भीतर से, में से), भरम (भ्रांति, संदेह, अज्ञान-भ्रम) जो (का (पुल्लिंग संबंध) / वह जो) भारो (वज़नदार, अति भारी),
+**English Gloss:** jāɠī (having awakened) kaḍhiyāini (pulled out, evicted) jīa (soul, living being) mūṁ (from inside, out of), bharama (delusion, false belief) jo (of (masc.) / who) bhāro (heavy, weighty),
+**हिन्दी पंक्ति-अर्थ:** जागकर उसने अपने जी से भ्रम का भारी बोझ निकाल फेंका—
+**English Line Meaning:** Waking to heave illusion's heavy load straight off the chest,
+
+> रहे मतवारो, पीअती पियारी राम रसु।
+**हिन्दी शब्दार्थ:** रहे (रहता है, टिका रहता है) मतवारो (मस्त, प्रेम-विभोर), पीअती (आस्वादन करता हुआ) पियारी (प्याला, प्रेम का पात्र) राम (आत्म-राम, सर्वव्यापी परमात्मा) रसु (रस, आनंद, स्वाद)।
+**English Gloss:** rahe (remains, abides) matavāro (joyfully steeped), pīatī (sipping steadily) piyārī (cup, loving draught) rāma (Rama, the indwelling Divine) rasu (nectar, savor).
+**हिन्दी पंक्ति-अर्थ:** और अब प्यारे राम का अमृत रस पीता हुआ सदा आनंद-मस्त रहता है!
+**English Line Meaning:** He stays joyfully steeped, sipping Ram's beloved nectar!
+
+— [श्लोक 175]
+
+#### श्लोक 176 (san_0570 book p.163 (PDF p.383), Gurmukh (Alif) #176)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> नाना विध कइनि, वातां आतम पद जूं,
+> वञी बेगम पुर में, गॾु थियूं सभेई,
+> विरले कंहिं गुरमुख खे, सर सूझी पेई,
+> तंहिंजी सभु विई, अविद्या कलिपत नकरी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+नाना विध चर्चा चलें, आतम-पद की बात,
+सब मिलकर बेगमपुर में, होतीं एक प्रभात;
+विरले गुरमुख को मिली, सच्ची सूझ सुजाण—
+दुष्ट अविद्या-कल्पना, मिटी सभी पहचान!
+
+**Full English Meaning:**
+Folks weave twenty theories round the summit's quiet name,
+Yet every real path lands inside Begampura the same.
+One rare Gurmukh grabs the spark and watches fog take flight—
+Clearing every phantom trick cleanly out of sight.
+
+**व्याख्या (Hindi Explanation):** सारी साधनाएँ और वेदांत चर्चाएँ एक ही ठिकाने पर मिलती हैं—शोक-रहित बेगमपुरा।
+
+**Explanation (English):** All varied talks on liberation converge at one quiet home: griefless Begampura.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> नाना विध कइनि, वातां आतम पद जूं,
+**हिन्दी शब्दार्थ:** नाना (अनेक, विविध प्रकार के) विध (विधि, ध्यान-पूर्वक ढंग) कइनि (करते हैं, रचते हैं), वातां (चर्चाएँ, विचार-कथाएँ) आतम (आत्म-तत्त्व, निज स्वरूप) पद (अवस्था, आध्यात्मिक दर्जा) जूं (की (स्त्रीलिंग बहुवचन संबंध)),
+**English Gloss:** nānā (manifold, varied) vidha (method, close attention) kaini (spin, carry on), vātāṁ (discussions, talks) ātama (the inner Self, soul) pada (state, spiritual station) jūṁ (of (fem. pl.)),
+**हिन्दी पंक्ति-अर्थ:** लोग भाँति-भाँति से आत्म-पद की अनेक बातें और चर्चाएँ करते हैं,
+**English Line Meaning:** People spin all sorts of discussions about the highest state,
+
+> वञी बेगम पुर में, गॾु थियूं सभेई,
+**हिन्दी शब्दार्थ:** वञी (जाती है, टलती है) बेगम (शोक-रहित ('बे-ग़म')) पुर (नगर, पुरी ('बेगमपुर')) में (भीतर, स्थान-वाचक परसर्ग), गॾु (एक साथ, मिलकर) थियूं (हुईं, बनीं (स्त्री. बहु.)) सभेई (वे सब के सब),
+**English Gloss:** vañī (goes, escapes) begama (free of sorrow, griefless) pura (city, realm) meṁ (in, within), gaɗu (together, joined) thiyūṁ (became, are (fem. pl.)) sabheī (every single one),
+**हिन्दी पंक्ति-अर्थ:** पर वे सभी बातें अंततः 'बेगमपुरा' (शोक-रहित धाम) में ही जाकर एक हो जाती हैं;
+**English Line Meaning:** Yet every true thread converges inside griefless Begampura;
+
+> विरले कंहिं गुरमुख खे, सर सूझी पेई,
+**हिन्दी शब्दार्थ:** विरले (विरले ही, कोई एक) कंहिं (किसी ने (तिर्यक)) गुरमुख (गुरु-वचन पर चलने वाला साधक) खे (को (कर्म/संप्रदान परसर्ग)), सर (श्रेष्ठ, प्रकट, सरोवर) सूझी (स्पष्ट समझ, अंतर्दृष्टि) पेई (पड़ गई, लग गई, उतरी),
+**English Gloss:** virale (rare ones) kaṁhiṁ (anyone, by any) guramukha (Guru-centered disciple) khe (to, toward), sara (high, rising, lake) sūjhī (clear insight, knowing) peī (struck, fell deep),
+**हिन्दी पंक्ति-अर्थ:** किसी विरले गुरमुख को ही वह सच्ची सूझ प्राप्त होती है—
+**English Line Meaning:** Only a rare Gurmukh catches that clear insight—
+
+> तंहिंजी सभु विई, अविद्या कलिपत नकरी।
+**हिन्दी शब्दार्थ:** तंहिंजी (उसकी (स्त्री.)) सभु (सब कुछ, संपूर्ण) विई (पड़ी-बँधी रही), अविद्या (अविद्या, मूल अज्ञान) कलिपत (मन से गढ़ा हुआ, काल्पनिक) नकरी (दुष्ट, छलपूर्ण, खोट-भरी)।
+**English Gloss:** taṁhiṁjī (whose/his/her (fem.)) sabhu (everything, wholly) viī (waited, stayed), avidyā (ignorance, nescience) kalipata (imagined, mentally fabricated) nakarī (wicked, deceptive).
+**हिन्दी पंक्ति-अर्थ:** और उसकी सारी झूठी अविद्या व दुष्ट कल्पना हमेशा के लिए चली जाती है!
+**English Line Meaning:** Watching every scrap of wicked ignorance and fantasy vanish!
+
+— [श्लोक 176]
+
+#### श्लोक 177 (san_0570 book p.163 (PDF p.383), Gurmukh (Alif) #177)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> पढ़नि सभेई, ता आतम वाक गुरुअ जा,
+> कोड़नि मूं कंहिं हिकड़े, ॿुधा दिलि ॾिई,
+> सामी तंहिं सापुरस खे, गुरगम लख पेई,
+> तंहिंजी सभु विई, अविद्या कलिपत नकरी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सद्गुरु के सब वचन यहाँ, पढ़े सभी संसार,
+करोड़ों में को एक सुने, दिल से धार विचार;
+उसी सापुरुष को सामी, मिली अलख की राह—
+अविद्या-कल्पना मिट गई, पा ली अचल पनाह!
+
+**Full English Meaning:**
+Everyone recites the Guru's verse by rote each day;
+One in ten million offers whole-heart listening along the way.
+To him alone the living signal flashes, says Saami—
+Sweeping ignorance's tricks cleanly out into the sea.
+
+**व्याख्या (Hindi Explanation):** सब पढ़ते हैं पर विरला ही पूरे दिल से सुनता है—फ़र्क़ आँखों का नहीं, सुनने की गहराई का है।
+
+**Explanation (English):** Reading aloud is common; wholehearted listening breaks illusion cleanly open.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> पढ़नि सभेई, ता आतम वाक गुरुअ जा,
+**हिन्दी शब्दार्थ:** पढ़नि (पाठ करते हैं, रटते हैं) सभेई (वे सब के सब), ता (वे सब, तो) आतम (आत्म-तत्त्व, निज स्वरूप) वाक (वचन, उपदेश (बहुवचन)) गुरुअ (गुरु ने) जा (के (बहुवचन संबंध)),
+**English Gloss:** paṛhani (read, recite repeatedly) sabheī (every single one), tā (they, indeed) ātama (the inner Self, soul) vāka (words, utterances) gurua (by the Guru) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** सद्गुरु के आत्म-वचनों को तो सभी लोग पढ़ते और दोहराते रहते हैं,
+**English Line Meaning:** Nearly everyone reads aloud the Guru's Self-awakening lines,
+
+> कोड़नि मूं कंहिं हिकड़े, ॿुधा दिलि ॾिई,
+**हिन्दी शब्दार्थ:** कोड़नि (करोड़ों की संख्या में) मूं (भीतर से, में से) कंहिं (किसी ने (तिर्यक)) हिकड़े (किसी एक ने), ॿुधा (सुने हुए (सिंधी: ॿुधणु)) दिलि (हृदय, अंतर्मन, चित्त) ॾिई (देकर, प्रदान करके),
+**English Gloss:** koṛani (ten million, millions) mūṁ (from inside, out of) kaṁhiṁ (anyone, by any) hikaṛe (one single soul), ɓudhā (heard, listened to) dili (heart, earnest chest) ḍ̱iī (giving, granting),
+**हिन्दी पंक्ति-अर्थ:** पर करोड़ों में किसी एक ने ही सच्चे दिल से ध्यान देकर सुना;
+**English Line Meaning:** Yet just one in ten million actually listens with the whole heart;
+
+> सामी तंहिं सापुरस खे, गुरगम लख पेई,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) तंहिं (उसने, उस (तिर्यक)) सापुरस (सत्पुरुष, महापुरुष, संत) खे (को (कर्म/संप्रदान परसर्ग)), गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) लख (दृष्टि, पहचान / लाखों) पेई (पड़ गई, लग गई, उतरी),
+**English Gloss:** sāmī (poet-signature honoring his guru) taṁhiṁ (that one, he/she) sāpurasa (noble saints, great souls) khe (to, toward), guragama (Guru-guided insight) lakha (glimpse, vision / myriad) peī (struck, fell deep),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसी महापुरुष को गुरु-गम की वास्तविक झलक मिल गई—
+**English Line Meaning:** That noble soul catches the living Guru-clue, says Saami—
+
+> तंहिंजी सभु विई, अविद्या कलिपत नकरी।
+**हिन्दी शब्दार्थ:** तंहिंजी (उसकी (स्त्री.)) सभु (सब कुछ, संपूर्ण) विई (पड़ी-बँधी रही), अविद्या (अविद्या, मूल अज्ञान) कलिपत (मन से गढ़ा हुआ, काल्पनिक) नकरी (दुष्ट, छलपूर्ण, खोट-भरी)।
+**English Gloss:** taṁhiṁjī (whose/his/her (fem.)) sabhu (everything, wholly) viī (waited, stayed), avidyā (ignorance, nescience) kalipata (imagined, mentally fabricated) nakarī (wicked, deceptive).
+**हिन्दी पंक्ति-अर्थ:** और उसकी सारी अविद्या तथा झूठी कल्पना जड़ से मिट गई!
+**English Line Meaning:** And watches every scrap of ignorance and illusion pack up and leave!
+
+— [श्लोक 177]
+
+#### श्लोक 178 (san_0570 book p.164 (PDF p.384), Gurmukh (Alif) #178)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> हिरदे मंझि रखी, को विरलो वाक गुरुअ जा,
+> मंझि कढी मन मूं, आतम रसु चखे,
+> अविद्या जी अहंकार में, सामी कीन थके,
+> घट घटि अलखु लखी, दिव्य दरशति पाई करे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+हृदय में गुरु-वचन रखे, विरला साधक आज,
+मन से मल निकाल चखे, आतम-रस सरताज;
+अविद्या-अहं में न थके, सामी पावे दृष्टि—
+घट-घट अलख निहारता, निर्मल सारी सृष्टि!
+
+**Full English Meaning:**
+Rare is the seeker who keeps Guru-words warm in the chest,
+Clearing mental dust to sip the Self's calm nectar blessed.
+Never bogged by ignorance or pride, says Saami, bright—
+With subtle vision opened, the Unseen fills every sight.
+
+**व्याख्या (Hindi Explanation):** गुरु-वचन को हृदय में उतारते ही सूक्ष्म विवेक-दृष्टि खुलती है और हर देह में अलख दिखता है।
+
+**Explanation (English):** Treasuring Guru-words indoors opens subtle eyes that spot the Unseen in all.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> हिरदे मंझि रखी, को विरलो वाक गुरुअ जा,
+**हिन्दी शब्दार्थ:** हिरदे (हृदय में) मंझि (भीतर, के बीच में) रखी (रखी (स्त्री.)), को (कोई (पुल्लिंग)) विरलो (कोई विरला, दुर्लभ साधक) वाक (वचन, उपदेश (बहुवचन)) गुरुअ (गुरु ने) जा (के (बहुवचन संबंध)),
+**English Gloss:** hirade (inside the heart) maṁjhi (within, inside) rakhī (kept (fem.)), ko (someone, any) viralo (rare one, exceptional soul) vāka (words, utterances) gurua (by the Guru) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही सद्गुरु के वचनों को अपने हृदय में संजोकर रखता है,
+**English Line Meaning:** Only a rare soul treasures the Guru's words right inside the heart,
+
+> मंझि कढी मन मूं, आतम रसु चखे,
+**हिन्दी शब्दार्थ:** मंझि (भीतर, के बीच में) कढी (निकालकर, हटाकर) मन (हृदय, अंतःकरण) मूं (भीतर से, में से), आतम (आत्म-तत्त्व, निज स्वरूप) रसु (रस, आनंद, स्वाद) चखे (आस्वादन करता है, पीता है),
+**English Gloss:** maṁjhi (within, inside) kaḍhī (driving out, removing) mana (mind, heart) mūṁ (from inside, out of), ātama (the inner Self, soul) rasu (nectar, savor) cakhe (tastes, sips),
+**हिन्दी पंक्ति-अर्थ:** मन की उलझनें निकालकर वह आत्मा के अमृतरस का स्वाद चखता है;
+**English Line Meaning:** Pulling mind-tangles out to taste the nectar of the Self;
+
+> अविद्या जी अहंकार में, सामी कीन थके,
+**हिन्दी शब्दार्थ:** अविद्या (अविद्या, मूल अज्ञान) जी (की (स्त्रीलिंग संबंध)) अहंकार (अहंकार, 'मैं' का अभिमान) में (भीतर, स्थान-वाचक परसर्ग), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) कीन (नहीं, किसी को भी नहीं) थके (शिथिल होता है, हारता है),
+**English Gloss:** avidyā (ignorance, nescience) jī (of (fem.)) ahaṁkāra (ego, pride) meṁ (in, within), sāmī (poet-signature honoring his guru) kīna (not, nothing) thake (grows bogged, wears out),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वह अविद्या और अहंकार के चक्कर में थकता-उलझता नहीं—
+**English Line Meaning:** Never worn down by ignorance's pride, says Saami—
+
+> घट घटि अलखु लखी, दिव्य दरशति पाई करे।
+**हिन्दी शब्दार्थ:** घट (हृदय, देह रूपी घड़ा) घटि (हृदय, देह-पात्र) अलखु (अदृश्य, अगोचर) लखी (पहचानकर, जानकर), दिव्य (अलौकिक, ज्योतिर्मय, सूक्ष्म) दरशति (दृष्टि, अंतर-नज़र, अवलोकन) पाई (डालकर, पहनकर, प्राप्त करके) करे (करके / करता है)।
+**English Gloss:** ghaṭa (heart, vessel) ghaṭi (heart, vessel) alakhu (Unseen, Imperceptible) lakhī (knowing, recognizing), divya (subtle, luminous) daraśati (vision, clear sight) pāī (having placed/put, attaining) kare (having done / makes).
+**हिन्दी पंक्ति-अर्थ:** और दिव्य सूक्ष्म दृष्टि पाकर हर घट में उसी अलख को देख लेता है!
+**English Line Meaning:** He wins sharp subtle vision, spotting the Unseen in every body!
+
+— [श्लोक 178]
+
+#### श्लोक 179 (san_0570 book p.164 (PDF p.384), Gurmukh (Alif) #179)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> पढ़ी थियो पुख़तो, गुरमुखु अखरु प्रेम जो,
+> कढियाइनि कोरी करे, नाना जो नुक़्तो,
+> कियाइनि लेखो सभि सां, चित मंझों चुकतो,
+> सदा मुकतो, सामी रहे सियार में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेम का अक्षर पढ़कर, गुरमुख हुआ परिपक्व,
+खुरच निकाला भेद-नुक़्ता, मिटा द्वैत का तर्क;
+चित्त में लेखा चुकता किया, सामी अब निशंक—
+सदा मुक्त सियार में, उजला और निष्कंक!
+
+**Full English Meaning:**
+Master just the single letter love and stand complete,
+Scraping off division's dot cleanly beneath your feet.
+Every ledger settled right indoors without a claim—
+Forever free and wide awake, says Saami, free of blame.
+
+**व्याख्या (Hindi Explanation):** प्रेम का एक अक्षर भेद का हर बिंदु मिटाकर चित्त का सारा हिसाब चुकता कर देता है।
+
+**Explanation (English):** Mastering love's single letter clears every dot of split and balances all accounts.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> पढ़ी थियो पुख़तो, गुरमुखु अखरु प्रेम जो,
+**हिन्दी शब्दार्थ:** पढ़ी (अध्ययन कर) थियो (हुआ (होना का भूतकाल)) पुख़तो (परिपक्व, सुदृढ़, पक्का), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) अखरु (वर्ण, अक्षर, सार-शब्द) प्रेम (निष्काम अनुराग, भक्ति-प्रेम) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** paṛhī (reading, studying) thiyo (became, came to be) pukhato (mature, solid), gurumukhu (guru-centered awakened seeker) akharu (letter, syllable, true Word) prema (divine love, affection) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख प्रेम का एक अक्षर पढ़कर पूरी तरह परिपक्व हो जाता है,
+**English Line Meaning:** Reading just the single syllable of love, the Gurmukh grows mature—
+
+> कढियाइनि कोरी करे, नाना जो नुक़्तो,
+**हिन्दी शब्दार्थ:** कढियाइनि (निकाल फेंका, हटा दिया) कोरी (खुरचकर, छीलकर साफ़ कर) करे (करके / करता है), नाना (अनेक, विविध प्रकार के) जो (का (पुल्लिंग संबंध) / वह जो) नुक़्तो (सूक्ष्म बिंदु, भेद-दाग़),
+**English Gloss:** kaḍhiyāini (pulled out, evicted) korī (scraping cleanly out) kare (having done / makes), nānā (manifold, varied) jo (of (masc.) / who) nuqto (tiny dot, speck),
+**हिन्दी पंक्ति-अर्थ:** उसने अपने भीतर से द्वैत और भेद का हर छोटा नुक़्ता खुरचकर निकाल दिया;
+**English Line Meaning:** Scraping out every speck of duality's tiny dot;
+
+> कियाइनि लेखो सभि सां, चित मंझों चुकतो,
+**हिन्दी शब्दार्थ:** कियाइनि (किया, संपन्न किया) लेखो (हिसाब, बही-खाता) सभि (सभी (बहुवचन)) सां (साथ, द्वारा (करण परसर्ग)), चित (अंतःकरण, मन-चित्त) मंझों (के बीच में से, में से) चुकतो (पूर्णतः चुकता, साफ़ निपटारा),
+**English Gloss:** kiyāini (carried out, made) lekho (ledger, tally) sabhi (all (pl.)) sāṁ (with, by means of), cita (heart, consciousness) maṁjhoṁ (from among, out of) cukato (settled clean, paid off),
+**हिन्दी पंक्ति-अर्थ:** चित्त के भीतर ही सबके साथ अपना हिसाब-किताब साफ़ चुकता कर लिया—
+**English Line Meaning:** Balancing every ledger right inside his own mind—
+
+> सदा मुकतो, सामी रहे सियार में।
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) मुकतो (आज़ाद, बंधन-मुक्त), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रहे (रहता है, टिका रहता है) सियार (सजगता, सधी हुई होशियारी) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sadā (always, eternally) mukato (liberated, unchained), sāmī (poet-signature honoring his guru) rahe (remains, abides) siyāra (alert poise, clarity) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, वह सदा मुक्त होकर जाग्रत होश में जीता है!
+**English Line Meaning:** Forever liberated and wide awake, says Saami!
+
+— [श्लोक 179]
+
+#### श्लोक 180 (san_0570 book p.164 (PDF p.384), Gurmukh (Alif) #180)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> ॾेही न जाणे, गुरमुखु पांहिंजो पाण खे,
+> चेतन सार सरूप खे, गुर करि सुञाणे,
+> ममत मिटाई मन जी, मौजां नित माणे,
+> सुम्हे पटु ताणे, सामी सुखपति सेज ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+देह न खुद को मानता, गुरमुख कभी सुजान,
+गुरु-कृपा से चेतन-सार, लेता है पहचान;
+ममता मिटा मौज करे, निशदिन सुख-विराम—
+चादर तान सोए सामी, सुखपति-सेज अराम!
+
+**Full English Meaning:**
+No true Gurmukh takes himself for just a sack of clay;
+He spots himself as waking Essence in the Guru's ray.
+Clinging wiped out, every day brings effortless delight—
+Tucked warm beneath peace's sheet, says Saami, calm all night.
+
+**व्याख्या (Hindi Explanation):** खुद को देह नहीं, चेतन स्वरूप मानना ही ममता मिटाकर सुखपति की सेज पर सुला देता है।
+
+**Explanation (English):** Knowing yourself as conscious Essence rather than clay opens effortless, carefree rest.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> ॾेही न जाणे, गुरमुखु पांहिंजो पाण खे,
+**हिन्दी शब्दार्थ:** ॾेही (देह-भाव, देहधारी) न (नहीं, मत) जाणे (जानता है, जानते हुए भी), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) पांहिंजो (अपना (निजवाचक)) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** ɗehī (embodied state, body-sense) na (not, do not) jāṇe (knows, even knowing), gurumukhu (guru-centered awakened seeker) pāṁhiṁjo (one's own) pāṇa (self, the true Self) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख अपने आपको केवल मिट्टी की देह नहीं मानता,
+**English Line Meaning:** The true Gurmukh never mistakes himself for mere flesh and bone—
+
+> चेतन सार सरूप खे, गुर करि सुञाणे,
+**हिन्दी शब्दार्थ:** चेतन (शुद्ध चैतन्य सत्ता) सार (सार-तत्त्व, असली निचोड़) सरूप (निज स्वरूप, असली तत्त्व) खे (को (कर्म/संप्रदान परसर्ग)), गुर (गुरु, मार्गदर्शक) करि (करो (आज्ञार्थक)) सुञाणे (पहचानता है),
+**English Gloss:** cetana (pure Consciousness) sāra (essence, living core) sarūpa (true nature, essential Self) khe (to, toward), gura (teacher, spiritual master) kari (do, make (imperative)) suñāṇe (recognizes),
+**हिन्दी पंक्ति-अर्थ:** गुरु-कृपा से वह स्वयं को चेतन सार-स्वरूप के रूप में पहचान लेता है;
+**English Line Meaning:** Guided by the Guru, he knows himself as awake, essential Being;
+
+> ममत मिटाई मन जी, मौजां नित माणे,
+**हिन्दी शब्दार्थ:** ममत (ममता, 'मेरापन', आसक्ति) मिटाई (मिटाकर, समाप्त करके) मन (हृदय, अंतःकरण) जी (की (स्त्रीलिंग संबंध)), मौजां (आनंद-उत्सव, सहज मौज) नित (प्रतिदिन, सदैव) माणे (भोगता है, रसास्वादन करता है),
+**English Gloss:** mamata (mineness, clinging attachment) miṭāī (erasing, wiping out) mana (mind, heart) jī (of (fem.)), maujāṁ (waves of bliss, delight) nita (always, daily) māṇe (relishes, enjoys),
+**हिन्दी पंक्ति-अर्थ:** मन की ममता मिटाकर वह हर रोज़ सहज आनंद की मौज भोगता है—
+**English Line Meaning:** Erasing clinging to enjoy quiet gladness every day—
+
+> सुम्हे पटु ताणे, सामी सुखपति सेज ते।
+**हिन्दी शब्दार्थ:** सुम्हे (सोता है, चैन से विश्राम करता है) पटु (पर्दा, रेशमी वस्त्र, आवरण) ताणे (ओढ़कर, खींचकर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुखपति (परम शांति-स्वामी, आनंदेश्वर) सेज (शय्या, विश्राम-आसन) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** sumhe (sleeps easy, rests) paṭu (veil, cloth, covering) tāṇe (pulling up, tucking warm), sāmī (poet-signature honoring his guru) sukhapati (Lord of Joy, peace-master) seja (couch, resting bed) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, शांति की चादर तानकर आनंद-स्वामी की सेज पर सोता है!
+**English Line Meaning:** Pulling peace up like a quilt, he sleeps on joy's own bed, says Saami!
+
+— [श्लोक 180]
+
+#### श्लोक 181 (san_0570 book p.165 (PDF p.385), Gurmukh (Alif) #181)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सदाईं गुलदारु, गुरमुखु रहे गियाति में,
+> चीटीअ अऊं कुंजर में, साखी ॾिसे सारु,
+> लिनु लिनु ओअंकारु, सामी जपे ज़बान रे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सदा खिला उपवन-सा रहे, गुरमुख ज्ञान के माँहि,
+चींटी और गजराज में, देखे साखी छाँहि;
+बिना जीभ हिलाए सामी, लिन में ले ओंकार—
+अजपा स्वर गूँजे सदा, निर्मल और अपार!
+
+**Full English Meaning:**
+Bright as a flowering garden stands the Gurmukh steeped in light,
+One essential Witness shining in ant and giant alike.
+Without flapping tongue or lip, says Saami, calm and free—
+Unbroken Oankaar hums inside through all eternity.
+
+**व्याख्या (Hindi Explanation):** बिना जीभ हिलाए हर श्वास में ओंकार का स्मरण साधक को खिले उपवन जैसा ताज़ा रखता है।
+
+**Explanation (English):** Tongueless remembrance of Oankaar keeps life blooming fresh as a tended garden.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सदाईं गुलदारु, गुरमुखु रहे गियाति में,
+**हिन्दी शब्दार्थ:** सदाईं (सदा, निरंतर) गुलदारु (पुष्पित, हरा-भरा, खिला हुआ), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) रहे (रहता है, टिका रहता है) गियाति (आत्म-ज्ञान, तत्व-बोध) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** sadāīṁ (always, constantly) guladāru (blooming like a garden), gurumukhu (guru-centered awakened seeker) rahe (remains, abides) giyāti (spiritual wisdom, insight) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख आत्म-ज्ञान में सदा खिले उपवन की तरह हरा-भरा और सुगंधित रहता है,
+**English Line Meaning:** Like a blooming garden stays the Gurmukh in lived wisdom—
+
+> चीटीअ अऊं कुंजर में, साखी ॾिसे सारु,
+**हिन्दी शब्दार्थ:** चीटीअ (नन्हीं चींटी, पिपीलिका) अऊं (और, तथा (संयोजक)) कुंजर (हाथी, गजराज) में (भीतर, स्थान-वाचक परसर्ग), साखी (साक्षी, द्रष्टा, चेतन गवाह) ॾिसे (देखता है) सारु (सच्चा, सारभूत, वास्तविक),
+**English Gloss:** cīṭīa (tiny ant) aūṁ (and, as well as) kuṁjara (elephant) meṁ (in, within), sākhī (witness, silent observer) ɗise (sees, beholds) sāru (true, essential, genuine),
+**हिन्दी पंक्ति-अर्थ:** चींटी और हाथी दोनों में उसी एक सार साक्षी के दर्शन करता है—
+**English Line Meaning:** Spotting one essential Witness in ant and elephant alike,
+
+> लिनु लिनु ओअंकारु, सामी जपे ज़बान रे।
+**हिन्दी शब्दार्थ:** लिनु (एकाग्र ध्यान, अनन्य लौ) लिनु (एकाग्र ध्यान, अनन्य लौ) ओअंकारु (प्रणव, आदि अनहद ध्वनि ॐ), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जपे (जपता है, गुनगुनाता है) ज़बान (वाणी, जिह्वा) रे (बिना, रहित (सिंधी))।
+**English Gloss:** linu (absorbed love, steady focus) linu (absorbed love, steady focus) oaṁkāru (Oankaar (primal sound)), sāmī (poet-signature honoring his guru) jape (hums, repeats inward) zabāna (speech, tongue) re (without).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, जीभ हिलाए बिना ही हर लगन में 'ओंकार' का अजपा जाप करता है!
+**English Line Meaning:** Humming Oankaar unceasingly without moving the tongue, says Saami!
+
+— [श्लोक 181]
+
+#### श्लोक 182 (san_0570 book p.165 (PDF p.385), Gurmukh (Alif) #182)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सदाईं गुलदारु, गुरमुखु रहे गियाति में,
+> कढियाइनि कलिपत जो, वॾो निकेंदु वहवारु,
+> सम ॾिठाइनि सभि में, साखी सिरजणहारु,
+> लिनु लिनु ओअंकारु, सामी जपे ज़बान रे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुल-सा खिला गुरमुख रहे, सदा ज्ञान के साथ,
+कल्पना का भारी बोझ व्यापार, छोड़ दिया निज हाथ;
+सबमें सम साखी लखा, सामी सिरजणहार—
+बिन ज़बान जपता रहे, अखंड ओमकार!
+
+**Full English Meaning:**
+Blooming fresh in clear awareness, dropping fantasy's big store,
+He clears exhausting mental trades right out across his floor.
+One even Witness-Maker gleams across each face he sees—
+Humming quiet Oankaar inside, says Saami, utterly at ease.
+
+**व्याख्या (Hindi Explanation):** कल्पना का बोझिल व्यापार बंद करते ही भीतर से सहज अजपा ओंकार स्वयं गूँजने लगता है।
+
+**Explanation (English):** Shutting down illusion's exhausting trade frees Oankaar to hum softly on its own.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सदाईं गुलदारु, गुरमुखु रहे गियाति में,
+**हिन्दी शब्दार्थ:** सदाईं (सदा, निरंतर) गुलदारु (पुष्पित, हरा-भरा, खिला हुआ), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) रहे (रहता है, टिका रहता है) गियाति (आत्म-ज्ञान, तत्व-बोध) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** sadāīṁ (always, constantly) guladāru (blooming like a garden), gurumukhu (guru-centered awakened seeker) rahe (remains, abides) giyāti (spiritual wisdom, insight) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** ज्ञान में डूबा गुरमुख सदा खिले फूलों की तरह प्रसन्न और ताज़ा रहता है,
+**English Line Meaning:** Forever blooming fresh inside wisdom stands the Gurmukh—
+
+> कढियाइनि कलिपत जो, वॾो निकेंदु वहवारु,
+**हिन्दी शब्दार्थ:** कढियाइनि (निकाल फेंका, हटा दिया) कलिपत (मन से गढ़ा हुआ, काल्पनिक) जो (का (पुल्लिंग संबंध) / वह जो), वॾो (विशाल, बहुत बड़ा) निकेंदु (उलझाव-भरा, अनावश्यक भारी) वहवारु (आचरण, व्यवहार),
+**English Gloss:** kaḍhiyāini (pulled out, evicted) kalipata (imagined, mentally fabricated) jo (of (masc.) / who), vaɗo (huge, sprawling) nikeṁdu (exhausting, troublesome) vahavāru (conduct, manner),
+**हिन्दी पंक्ति-अर्थ:** उसने कल्पना का सारा भारी और व्यर्थ व्यापार बाहर निकाल फेंका;
+**English Line Meaning:** Clearing out illusion's huge, exhausting business trade,
+
+> सम ॾिठाइनि सभि में, साखी सिरजणहारु,
+**हिन्दी शब्दार्थ:** सम (समभाव, समान) ॾिठाइनि (देखा, प्रत्यक्ष अवलोकन किया) सभि (सभी (बहुवचन)) में (भीतर, स्थान-वाचक परसर्ग), साखी (साक्षी, द्रष्टा, चेतन गवाह) सिरजणहारु (सृष्टिकर्ता, रचयिता प्रभु),
+**English Gloss:** sama (equanimity, equal) ɗiṭhāini (beheld, spotted) sabhi (all (pl.)) meṁ (in, within), sākhī (witness, silent observer) sirajaṇahāru (Creator, Maker),
+**हिन्दी पंक्ति-अर्थ:** सब प्राणियों में उसने एक समान साक्षी सृष्टिकर्ता को देख लिया—
+**English Line Meaning:** Seeing one identical Witness-Maker evenly in everyone,
+
+> लिनु लिनु ओअंकारु, सामी जपे ज़बान रे।
+**हिन्दी शब्दार्थ:** लिनु (एकाग्र ध्यान, अनन्य लौ) लिनु (एकाग्र ध्यान, अनन्य लौ) ओअंकारु (प्रणव, आदि अनहद ध्वनि ॐ), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जपे (जपता है, गुनगुनाता है) ज़बान (वाणी, जिह्वा) रे (बिना, रहित (सिंधी))।
+**English Gloss:** linu (absorbed love, steady focus) linu (absorbed love, steady focus) oaṁkāru (Oankaar (primal sound)), sāmī (poet-signature honoring his guru) jape (hums, repeats inward) zabāna (speech, tongue) re (without).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, बिना जीभ चलाए भीतर ही निरंतर 'ओंकार' जपता रहता है!
+**English Line Meaning:** Humming Oankaar silently without using the tongue, says Saami!
+
+— [श्लोक 182]
+
+#### श्लोक 183 (san_0570 book p.165 (PDF p.385), Gurmukh (Alif) #183)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सदाईं मेहमानु, गुरमुखु जाणी पाण खे,
+> सामी जंहिंखे सतिगुरुअ, ॾिनो आतम गियानु,
+> सम रहे सभकंहिं सां, कढी किबरु गुमानु,
+> थियो निरमलु निरबाणु, चित वञाई चित्त जी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सदा मेहमान खुद को जाने, गुरमुख संत सुजान,
+सामी जिसे सद्गुरु दें, निर्मल आतम-ज्ञान;
+अहं-गुमान निकाल दे, रहे सब संग समान—
+चिंता मिट निर्मल बने, अचल मोक्ष-निर्वाण!
+
+**Full English Meaning:**
+Walking lightly like a guest who checks out before noon,
+Handed Self-knowledge clear inside the Guru's steady tune—
+Dropping pride to greet all neighbors evenly, says Saami—
+Anxious thought dissolves away into serenity.
+
+**व्याख्या (Hindi Explanation):** खुद को मेहमान जानने वाला घमंड छोड़ सबके प्रति समान और चिंतामुक्त हो जाता है।
+
+**Explanation (English):** Knowing you are just visiting empties pride into even-eyed, worry-free peace.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सदाईं मेहमानु, गुरमुखु जाणी पाण खे,
+**हिन्दी शब्दार्थ:** सदाईं (सदा, निरंतर) मेहमानु (अतिथि, कुछ दिन का पाहुना), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) जाणी (जानकर, समझकर) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** sadāīṁ (always, constantly) mehamānu (visiting guest), gurumukhu (guru-centered awakened seeker) jāṇī (knowing, recognizing) pāṇa (self, the true Self) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख सदा अपने आपको इस संसार में एक मेहमान ही समझता है,
+**English Line Meaning:** Forever walking as a passing guest, the Gurmukh knows himself—
+
+> सामी जंहिंखे सतिगुरुअ, ॾिनो आतम गियानु,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जंहिंखे (जिसको) सतिगुरुअ (सद्गुरु ने), ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) आतम (आत्म-तत्त्व, निज स्वरूप) गियानु (आत्मज्ञान, बोध (पुल्लिंग)),
+**English Gloss:** sāmī (poet-signature honoring his guru) jaṁhiṁkhe (to whom) satigurua (by the true Guru), ɗino (recognized, gave) ātama (the inner Self, soul) giyānu (wisdom, Self-knowledge),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसे सद्गुरु ने आत्म-ज्ञान का दान दे दिया हो;
+**English Line Meaning:** Gifted Self-knowledge straight from a true Guru, says Saami;
+
+> सम रहे सभकंहिं सां, कढी किबरु गुमानु,
+**हिन्दी शब्दार्थ:** सम (समभाव, समान) रहे (रहता है, टिका रहता है) सभकंहिं (प्रत्येक का, सबका) सां (साथ, द्वारा (करण परसर्ग)), कढी (निकालकर, हटाकर) किबरु (घमंड, बड़ाई, अहंकार) गुमानु (अभिमान, झूठा गर्व),
+**English Gloss:** sama (equanimity, equal) rahe (remains, abides) sabhakaṁhiṁ (everyone, every being) sāṁ (with, by means of), kaḍhī (driving out, removing) kibaru (arrogance, grain of pride) gumānu (pride, arrogance),
+**हिन्दी पंक्ति-अर्थ:** वह घमंड और अहंकार निकालकर सबके साथ समभाव से व्यवहार करता है—
+**English Line Meaning:** Evicting pride and conceit to deal evenly with everyone,
+
+> थियो निरमलु निरबाणु, चित वञाई चित्त जी।
+**हिन्दी शब्दार्थ:** थियो (हुआ (होना का भूतकाल)) निरमलु (निर्मल, स्वच्छ, निष्कलंक) निरबाणु (निर्वाण, परम मुक्ति (पुल्लिंग)), चित (अंतःकरण, मन-चित्त) वञाई (खो देता है, व्यर्थ बिताता है) चित्त (चित्त, अंतर्मन) जी (की (स्त्रीलिंग संबंध))।
+**English Gloss:** thiyo (became, came to be) niramalu (spotless, pure) nirbāṇu (nirvana, liberation), cita (heart, consciousness) vañāī (wastes, loses) citta (heart, inner mind) jī (of (fem.)).
+**हिन्दी पंक्ति-अर्थ:** और मन की चिंता गँवाकर निर्मल और निष्कलंक हो जाता है!
+**English Line Meaning:** Dropping anxious fret, he turns spotless and serene!
+
+— [श्लोक 183]
+
+#### श्लोक 184 (san_0570 book p.166 (PDF p.386), Gurmukh (Alif) #184)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सदाईं मेहमानु, गुरमुखु जाणी पाण खे,
+> ॾिठो जंहिं गुर गियाति सां, फ़ानी सभु जहानु,
+> काया माया कुल जो, रखे न अभिमानु,
+> पाई पदु निरबानु, सामी रहे सियार में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सदा मेहमान समझे खुद को, गुरमुख सच्चा जान,
+गुर-ज्ञान से देखा नश्वर, सारा सकल जहान;
+काया-माया-कुल का कोई, रखे न अभिमान—
+निर्वाण पद पा सामी रहे, जाग्रत शांत समान!
+
+**Full English Meaning:**
+Always a visitor, the Gurmukh sees through solid walls,
+Watching fleeting towns fade past whenever twilight falls.
+Zero boast in body, cash, or noble family line—
+Anchored in Nirvana's calm, says Saami, clear and fine.
+
+**व्याख्या (Hindi Explanation):** संसार की नश्वरता समझ आते ही देह-धन-कुल का अभिमान स्वयं झड़ जाता है।
+
+**Explanation (English):** Seeing transience clearly lets pride in flesh, cash, and pedigree drop cleanly off.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सदाईं मेहमानु, गुरमुखु जाणी पाण खे,
+**हिन्दी शब्दार्थ:** सदाईं (सदा, निरंतर) मेहमानु (अतिथि, कुछ दिन का पाहुना), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) जाणी (जानकर, समझकर) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** sadāīṁ (always, constantly) mehamānu (visiting guest), gurumukhu (guru-centered awakened seeker) jāṇī (knowing, recognizing) pāṇa (self, the true Self) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख सदा अपने आपको चार दिन का मेहमान मानकर चलता है,
+**English Line Meaning:** Forever walking as a passing guest, the Gurmukh watches clearly—
+
+> ॾिठो जंहिं गुर गियाति सां, फ़ानी सभु जहानु,
+**हिन्दी शब्दार्थ:** ॾिठो (देखा, साक्षात्कार किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) गुर (गुरु, मार्गदर्शक) गियाति (आत्म-ज्ञान, तत्व-बोध) सां (साथ, द्वारा (करण परसर्ग)), फ़ानी (नश्वर, मिट जाने वाला) सभु (सब कुछ, संपूर्ण) जहानु (विश्व, जगत (पुल्लिंग)),
+**English Gloss:** ɗiṭho (saw, beheld) jaṁhiṁ (who, which (oblique)) gura (teacher, spiritual master) giyāti (spiritual wisdom, insight) sāṁ (with, by means of), phānī (perishable, fleeting) sabhu (everything, wholly) jahānu (world, universe),
+**हिन्दी पंक्ति-अर्थ:** गुरु-ज्ञान से उसने देख लिया कि यह सारा संसार नश्वर (फ़ानी) है;
+**English Line Meaning:** Seeing the entire world as mortal and fleeting through Guru-wisdom;
+
+> काया माया कुल जो, रखे न अभिमानु,
+**हिन्दी शब्दार्थ:** काया (शरीर, देह) माया (भ्रम-शक्ति, सांसारिक प्रपंच) कुल (वंश, परिवार, गोत्र) जो (का (पुल्लिंग संबंध) / वह जो), रखे (रखती है / रखता है) न (नहीं, मत) अभिमानु (अहंकार, घमंड),
+**English Gloss:** kāyā (body, physical form) māyā (cosmic illusion, worldly snare) kula (lineage, family) jo (of (masc.) / who), rakhe (keeps, guards) na (not, do not) abhimānu (pride, egoism),
+**हिन्दी पंक्ति-अर्थ:** इसलिए वह देह, माया और कुल-वंश का कोई अभिमान नहीं रखता—
+**English Line Meaning:** Keeping zero pride in body, wealth, or family crest—
+
+> पाई पदु निरबानु, सामी रहे सियार में।
+**हिन्दी शब्दार्थ:** पाई (डालकर, पहनकर, प्राप्त करके) पदु (स्थान, आध्यात्मिक अवस्था) निरबानु (निर्वाण, चिंता-रहित परम शांति), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रहे (रहता है, टिका रहता है) सियार (सजगता, सधी हुई होशियारी) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** pāī (having placed/put, attaining) padu (state, station) nirabānu (serene calm, nirvana), sāmī (poet-signature honoring his guru) rahe (remains, abides) siyāra (alert poise, clarity) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और निर्वाण पद पाकर, सामी कहते हैं, सदा जाग्रत होश में जीता है!
+**English Line Meaning:** Winning Nirvana's calm, he stays wide awake, says Saami!
+
+— [श्लोक 184]
+
+#### श्लोक 185 (san_0570 book p.166 (PDF p.386), Gurmukh (Alif) #185)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सदा राज में जोगु, गुरमुखु करे गियाति सां,
+> सामी जंहिंजो सतिगुरुअ, कटियो हउमैं रोगु,
+> हार जीत सुख दुख जो, रखे हरखु न सोगु,
+> तोड़े जोगी भोगु, तान भी रहे अलिप कँवल जान।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+राज-पाट के बीच योग, गुरमुख सदा निभाए,
+सद्गुरु ने हउमैं रोग का, काटा जड़-उपाय;
+हार-जीत सुख-दुख में रखे, न हर्ष न कोई शोक—
+भोगों में भी कमल-सा, निर्लेप अलिप अलोक!
+
+**Full English Meaning:**
+Right inside a palace hall the Gurmukh practices poise,
+Guru's blade having cut out the fever of ego's noise.
+Victory, loss, pleasure, ache spark zero swing of mood—
+Untainted as a floating lotus, says Saami, calm and good.
+
+**व्याख्या (Hindi Explanation):** राज-योग और कमल-भाव का आदर्श: संन्यास जंगल में नहीं, हार-जीत और सुख-दुख में निर्लेप रहने में है।
+
+**Explanation (English):** True detachment needs no forest: stay lotus-untainted amid victory, loss, joy, and grief.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सदा राज में जोगु, गुरमुखु करे गियाति सां,
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) राज (राज्य, शासन, प्रभुत्व) में (भीतर, स्थान-वाचक परसर्ग) जोगु (योग-साधना, परमात्म-मिलन), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) करे (करके / करता है) गियाति (आत्म-ज्ञान, तत्व-बोध) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** sadā (always, eternally) rāja (realm, kingdom, rule) meṁ (in, within) jogu (yoga, spiritual union), gurumukhu (guru-centered awakened seeker) kare (having done / makes) giyāti (spiritual wisdom, insight) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख ज्ञान के साथ राज-पाट के बीच भी सदा योग में स्थित रहता है,
+**English Line Meaning:** Even inside kingship, the Gurmukh practices union through wisdom—
+
+> सामी जंहिंजो सतिगुरुअ, कटियो हउमैं रोगु,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जंहिंजो (जिसका (पुल्लिंग)) सतिगुरुअ (सद्गुरु ने), कटियो (काट डाला, समाप्त किया) हउमैं ('मैं-मैं' का अहंकार-रोग) रोगु (बीमारी, व्याधि, पीड़ा),
+**English Gloss:** sāmī (poet-signature honoring his guru) jaṁhiṁjo (whose (masc.)) satigurua (by the true Guru), kaṭiyo (sliced clean away) haumaiṁ (ego ('I-me' fever)) rogu (fever, sickness),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसका 'हउमैं' (अहंकार) का रोग सद्गुरु ने काट दिया हो;
+**English Line Meaning:** The fever of 'I-me' sliced cleanly away by the true Guru, says Saami;
+
+> हार जीत सुख दुख जो, रखे हरखु न सोगु,
+**हिन्दी शब्दार्थ:** हार (माला, कंठहार) जीत (विजय, सफलता, बढ़त) सुख (सुख, आनंद, चैन) दुख (पीड़ा, कष्ट, संसार-व्यथा) जो (का (पुल्लिंग संबंध) / वह जो), रखे (रखती है / रखता है) हरखु (हर्ष, अत्यधिक उल्लास) न (नहीं, मत) सोगु (शोक, दुख, उदासी),
+**English Gloss:** hāra (necklace, garland) jīta (victory, triumph) sukha (joy, ease, peace) dukha (sorrow, suffering) jo (of (masc.) / who), rakhe (keeps, guards) harakhu (elation, puffed joy) na (not, do not) sogu (sorrow, grief),
+**हिन्दी पंक्ति-अर्थ:** वह हार-जीत और सुख-दुख में न तो फूलकर हर्ष मनाता है न शोक करता है—
+**English Line Meaning:** Neither puffed up by victory or pleasure nor crushed by defeat or pain—
+
+> तोड़े जोगी भोगु, तान भी रहे अलिप कँवल जान।
+**हिन्दी शब्दार्थ:** तोड़े (भले ही, चाहे) जोगी (योगाभ्यासी, संयमी साधु) भोगु (भोग, प्रसाद-चढ़ावा), तान (ध्यान, लय, संतोष) भी (तथापि, फिर भी) रहे (रहता है, टिका रहता है) अलिप (निर्मल, अस्पृष्ट, असंग) कँवल (कमल-पुष्प, सरोज) जान (समान, जैसा (उपमा))।
+**English Gloss:** toṛe (even though, albeit) jogī (yogis, contemplatives) bhogu (offerings, feast), tāna (poise, delight, bliss) bhī (yet, still) rahe (remains, abides) alipa (stainless, untouched) kaṁvala (lotus) jāna (like, just as).
+**हिन्दी पंक्ति-अर्थ:** चाहे भोगों के बीच ही रहे, फिर भी पानी में कमल की तरह सबसे निर्लेप रहता है!
+**English Line Meaning:** Even tasting life's gifts, he floats untouched like a lotus!
+
+— [श्लोक 185]
+
+#### श्लोक 186 (san_0570 book p.166 (PDF p.386), Gurmukh (Alif) #186)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सदा समुझाई, गुरमुखु पांहिंजे पाण खे,
+> भरम मंझि भुली करे, बादि न बकाई,
+> रहियो लिनु लाई, सामी चई सरूप सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सदा स्वयं को समझाता, गुरमुख संत गंभीर,
+भ्रम में कभी न बकबके, रखे संयम धीर;
+सामी सदा ही लौ लगी, अपने निज सरूप—
+शांत सरोवर जैसा मन, निर्मल सहज अनूप!
+
+**Full English Meaning:**
+A Gurmukh talks steady sense directly to his own chest,
+Skipping foggy chatter where loud ego swells unblessed.
+Tied in quiet love to real Being, says Saami, clear—
+He keeps the mirror calm without a single ripple near.
+
+**व्याख्या (Hindi Explanation):** दुनिया को उपदेश देने से पहले अपने ही मन को समझाकर स्वरूप से जोड़े रखना गुरमुख की रीत है।
+
+**Explanation (English):** Before lecturing crowds, a Gurmukh steadies his own heart in quiet focus on Being.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सदा समुझाई, गुरमुखु पांहिंजे पाण खे,
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) समुझाई (समझाता, उपदेश देता है), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) पांहिंजे (अपने (तिर्यक रूप)) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** sadā (always, eternally) samujhāī (lectures, instructs), gurumukhu (guru-centered awakened seeker) pāṁhiṁje (one's own (oblique)) pāṇa (self, the true Self) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख सदा अपने आप को ही समझाता और सँभालता रहता है,
+**English Line Meaning:** The true Gurmukh patiently counsels his very own heart,
+
+> भरम मंझि भुली करे, बादि न बकाई,
+**हिन्दी शब्दार्थ:** भरम (भ्रांति, संदेह, अज्ञान-भ्रम) मंझि (भीतर, के बीच में) भुली (भूलकर, भटककर) करे (करके / करता है), बादि (व्यर्थ, फ़िज़ूल) न (नहीं, मत) बकाई (व्यर्थ प्रलाप, बकवाद करता है),
+**English Gloss:** bharama (delusion, false belief) maṁjhi (within, inside) bhulī (forgetting, losing way) kare (having done / makes), bādi (idly, in vain) na (not, do not) bakāī (blabbers, blows chatter),
+**हिन्दी पंक्ति-अर्थ:** भ्रम में भटककर वह कभी व्यर्थ बहस या कोरी बकवास नहीं करता,
+**English Line Meaning:** Refusing to slip into illusion or blow loud, hollow chatter—
+
+> रहियो लिनु लाई, सामी चई सरूप सां।
+**हिन्दी शब्दार्थ:** रहियो (रहा, बचा रहा) लिनु (एकाग्र ध्यान, अनन्य लौ) लाई (लगाकर, जोड़कर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चई (कहा, कहे) सरूप (निज स्वरूप, असली तत्त्व) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** rahiyo (remained, stayed) linu (absorbed love, steady focus) lāī (fixing, attaching), sāmī (poet-signature honoring his guru) caī (said, says) sarūpa (true nature, essential Self) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, निरंतर अपने शुद्ध स्वरूप से लगन जोड़े रहता है!
+**English Line Meaning:** Staying riveted calmly in love to real Being, says Saami!
+
+— [श्लोक 186]
+
+#### श्लोक 188 (san_0570 book p.167 (PDF p.387), Gurmukh (Alif) #188)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भेद बिना भगवानु, संत लकाइनि सभ खे,
+> रखिनि न रतीअ जेत्रो, अंदर में अभिमानु,
+> समुझे को सामी चए, गुरमुखु इहो गियानु,
+> पाई दरसन दानु, सीतलु रहे सियार में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भेद बिना भगवान को, संत दिखाएँ साफ़,
+रत्ती-भर भी न अहं, मन उनका निष्पाप;
+गुरमुख सामी समझ ले, सीधा यह विज्ञान—
+दर्शन-दान पा शीतल रहे, जाग्रत शांत सुजान!
+
+**Full English Meaning:**
+Saints reveal one spotless God without a single seam,
+Keeping zero speck of pride indoors to cloud the beam.
+One Gurmukh grabs this simple truth, says Saami, light and clear—
+Blessed with sight, forever cool and wide awake right here.
+
+**व्याख्या (Hindi Explanation):** बिना भेद के सबमें एक भगवान दिखाना और रत्ती-भर भी अभिमान न रखना ही सच्चे संतों का ज्ञान है।
+
+**Explanation (English):** Undivided God-vision paired with zero pride marks the saints' clearest gift.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> भेद बिना भगवानु, संत लकाइनि सभ खे,
+**हिन्दी शब्दार्थ:** भेद (अंतर, भेद, द्वैत-भाव) बिना (रहित, सिवाय) भगवानु (परमेश्वर, प्रभु), संत (संत, साधु पुरुष) लकाइनि (प्रकट दिखाते हैं, स्पष्ट करते हैं) सभ (सब, समस्त) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** bheda (difference, division) binā (without, other than) bhagavānu (God, the Lord), saṁta (saints, sages) lakāini (point out, reveal) sabha (all, every) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** संत सबको बिना किसी भेदभाव के उसी एक भगवान का दर्शन करा देते हैं,
+**English Line Meaning:** Saints show everyone the very same God with zero divide,
+
+> रखिनि न रतीअ जेत्रो, अंदर में अभिमानु,
+**हिन्दी शब्दार्थ:** रखिनि (रखते हैं (बहुवचन)) न (नहीं, मत) रतीअ (रत्ती भर, कण मात्र) जेत्रो (जितना, परिमाण-भर), अंदर (भीतर, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग) अभिमानु (अहंकार, घमंड),
+**English Gloss:** rakhini (they keep, hold) na (not, do not) ratīa (even a tiny grain) jetro (as much as, even a speck), aṁdara (inside, within) meṁ (in, within) abhimānu (pride, egoism),
+**हिन्दी पंक्ति-अर्थ:** वे अपने भीतर रत्ती-भर भी अहंकार नहीं रखते;
+**English Line Meaning:** Holding not a red seed's worth of pride indoors;
+
+> समुझे को सामी चए, गुरमुखु इहो गियानु,
+**हिन्दी शब्दार्थ:** समुझे (समझता है) को (कोई (पुल्लिंग)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) इहो (यही (निश्चयवाचक)) गियानु (आत्मज्ञान, बोध (पुल्लिंग)),
+**English Gloss:** samujhe (understands) ko (someone, any) sāmī (poet-signature honoring his guru) cae (says, declares), gurumukhu (guru-centered awakened seeker) iho (this very) giyānu (wisdom, Self-knowledge),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, कोई गुरमुख ही इस सीधी समझ को पकड़ पाता है—
+**English Line Meaning:** Only a Gurmukh grasps this plain wisdom, says Saami—
+
+> पाई दरसन दानु, सीतलु रहे सियार में।
+**हिन्दी शब्दार्थ:** पाई (डालकर, पहनकर, प्राप्त करके) दरसन (दर्शन, साक्षात्कार) दानु (उपहार, कृपा-दान), सीतलु (शीतल, परम शांत) रहे (रहता है, टिका रहता है) सियार (सजगता, सधी हुई होशियारी) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** pāī (having placed/put, attaining) darasana (vision, sacred sight) dānu (gift, bestowal), sītalu (cool, deeply serene) rahe (remains, abides) siyāra (alert poise, clarity) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और दर्शन का वरदान पाकर सदा जाग्रत होश में शीतल रहता है!
+**English Line Meaning:** Winning the gift of clear sight to stay cool and awake!
+
+— [श्लोक 188]
+
+#### श्लोक 190 (san_0570 book p.168 (PDF p.388), Gurmukh (Alif) #190)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> भरियो जंहिं सलामु, सौदो सुपिरिनि जो,
+> मिलिया तंहिं मुशताक़ खे, तेणे रोक इनामु,
+> कियाइनि कलिपत कढी करे, अलिप मंझि आरामु,
+> शादी अऊं मातामु, सामी जाणे सरब सम।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सलाम किया जिसने ख़ुशी से, प्रियतम का सौदा जान,
+उस आशिक़ को तुरंत मिला, नक़द इनाम महान;
+कल्पना हटा निर्लेप में, पाया पूर्ण अराम—
+शादी हो या मातम सामी, देखे एक समान!
+
+**Full English Meaning:**
+Bow politely to receive the Beloved's quiet trade,
+And cash arrives on the spot for the eager heart you laid.
+Clearing fantasy to lounge inside the spotless calm—
+Wedding feast and funeral both receive the exact same palm.
+
+**व्याख्या (Hindi Explanation):** ईश्वर से जुड़ा सौदा नक़द फल देता है—जिसके बाद शादी और मातम दोनों बराबर दिखते हैं।
+
+**Explanation (English):** Closing the deal with the Beloved pays immediately in steady poise across joy and grief.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> भरियो जंहिं सलामु, सौदो सुपिरिनि जो,
+**हिन्दी शब्दार्थ:** भरियो (परिपूर्ण, भरपूर जगमगाया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) सलामु (नमस्कार, शांति-प्रणाम), सौदो (व्यापार, लाभकारी लेन-देन) सुपिरिनि (प्रियतम, प्रभु) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** bhariyo (brimming, glowing full) jaṁhiṁ (who, which (oblique)) salāmu (greeting of peace, salutation), saudo (bargain, trade) supirini (the Beloved) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** जिसने प्रियतम के सौदे को विनम्र प्रणाम (सलाम) से स्वीकार कर लिया,
+**English Line Meaning:** Whoever bowed respectfully to accept the Beloved's trade,
+
+> मिलिया तंहिं मुशताक़ खे, तेणे रोक इनामु,
+**हिन्दी शब्दार्थ:** मिलिया (जुड़े, एक हुए) तंहिं (उसने, उस (तिर्यक)) मुशताक़ (आतुर, उत्सुक, अनन्य प्रेमी) खे (को (कर्म/संप्रदान परसर्ग)), तेणे (वहीं, उसी क्षण) रोक (तत्काल, नक़द, प्रत्यक्ष) इनामु (पुरस्कार, उपहार, अनुग्रह),
+**English Gloss:** miliyā (met, united) taṁhiṁ (that one, he/she) muśatāqa (ardent, eager lovers) khe (to, toward), teṇe (right on the spot) roka (immediate cash, outright) ināmu (reward, prize),
+**हिन्दी पंक्ति-अर्थ:** उस आतुर प्रेमी को वहीं तुरंत नक़द इनाम मिल गया;
+**English Line Meaning:** Collected immediate cash reward on the spot, ardent lover!
+
+> कियाइनि कलिपत कढी करे, अलिप मंझि आरामु,
+**हिन्दी शब्दार्थ:** कियाइनि (किया, संपन्न किया) कलिपत (मन से गढ़ा हुआ, काल्पनिक) कढी (निकालकर, हटाकर) करे (करके / करता है), अलिप (निर्मल, अस्पृष्ट, असंग) मंझि (भीतर, के बीच में) आरामु (परम विश्राम, चैन),
+**English Gloss:** kiyāini (carried out, made) kalipata (imagined, mentally fabricated) kaḍhī (driving out, removing) kare (having done / makes), alipa (stainless, untouched) maṁjhi (within, inside) ārāmu (deep rest, repose),
+**हिन्दी पंक्ति-अर्थ:** कल्पना निकालकर उसने निर्लेप आत्म-स्थिति में सुखद विश्राम पाया—
+**English Line Meaning:** Clearing illusion out to settle calm inside the Stainless—
+
+> शादी अऊं मातामु, सामी जाणे सरब सम।
+**हिन्दी शब्दार्थ:** शादी (आनंद, उत्सव, हर्ष) अऊं (और, तथा (संयोजक)) मातामु (शोक-प्रसंग, विलाप, मातम), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) जाणे (जानता है, जानते हुए भी) सरब (सर्व, संपूर्ण, सर्वव्यापी) सम (समभाव, समान)।
+**English Gloss:** śādī (joy, celebration, festivity) aūṁ (and, as well as) mātāmu (mourning, funeral grief), sāmī (poet-signature honoring his guru) jāṇe (knows, even knowing) saraba (all, universal) sama (equanimity, equal).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, वह विवाह-हर्ष (शादी) और शोक (मातम) दोनों को एक समान जानता है!
+**English Line Meaning:** He counts both wedding cheer and mourning completely equal, says Saami!
+
+— [श्लोक 190]
+
+#### श्लोक 191 (san_0570 book p.168 (PDF p.388), Gurmukh (Alif) #191)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> बधो जंहिं पले, सचु सुञाणे पांहिंजो,
+> हुकुमु तंहिं हरिजन जो, सभि ते सीघे हले,
+> पंज ई कियाइनि पांहिंजा, सामी दरस दले,
+> अचलि कीन चले, निहचलि निरमल सार कों।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+पल्ले बाँध लिया जिसने, अपना असली सत्य,
+उस हरिजन का हुक्म चले, सब पर सहज-प्रत्यक्ष;
+पाँचों विकार दल सामी, अचल न टले तनिक—
+निश्चल निर्मल सार में, स्थिर रहे रसिक!
+
+**Full English Meaning:**
+Knot your real Truth safe and tight inside your daily hem,
+And quiet order flows with ease without a stratagem.
+Routing all five foes through sight, says Saami, rock-firm bright—
+You never drift an inch beyond the spotless core of light.
+
+**व्याख्या (Hindi Explanation):** सत्य पल्ले में बँधा हो और पाँच विकार शांत हों तो साधक अचल सार से कभी नहीं डिगता।
+
+**Explanation (English):** Truth knotted in your hem keeps you rock-steady past all five inner pullings.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> बधो जंहिं पले, सचु सुञाणे पांहिंजो,
+**हिन्दी शब्दार्थ:** बधो (बाँधा) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) पले (पल्ले में, आँचल में), सचु (सत्य, परम सच) सुञाणे (पहचानता है) पांहिंजो (अपना (निजवाचक)),
+**English Gloss:** badho (bound, lashed) jaṁhiṁ (who, which (oblique)) pale (in the hem, knotted), sacu (Truth, ultimate reality) suñāṇe (recognizes) pāṁhiṁjo (one's own),
+**हिन्दी पंक्ति-अर्थ:** जिसने अपने असली सत्य को पहचानकर उसे पल्ले में बाँध लिया,
+**English Line Meaning:** Whoever recognized his own real Truth and tied it in his hem,
+
+> हुकुमु तंहिं हरिजन जो, सभि ते सीघे हले,
+**हिन्दी शब्दार्थ:** हुकुमु (आदेश, सहज प्रभाव) तंहिं (उसने, उस (तिर्यक)) हरिजन (प्रभु-भक्त, हरि का सेवक) जो (का (पुल्लिंग संबंध) / वह जो), सभि (सभी (बहुवचन)) ते (पर, के ऊपर (परसर्ग)) सीघे (सुगम, बिना बाधा चलता है) हले (चलता है),
+**English Gloss:** hukumu (order, quiet command) taṁhiṁ (that one, he/she) harijana (servant of the Lord) jo (of (masc.) / who), sabhi (all (pl.)) te (upon, on) sīghe (flows smoothly) hale (steps, walks),
+**हिन्दी पंक्ति-अर्थ:** उस हरि-भक्त का सहज शासन सब पर बिना रुकावट चलता है;
+**English Line Meaning:** Watches effortless order ripple smoothly round him;
+
+> पंज ई कियाइनि पांहिंजा, सामी दरस दले,
+**हिन्दी शब्दार्थ:** पंज (पाँच (पाँच इन्द्रियाँ/विकार)) ई (ही, तुरंत, इसी) कियाइनि (किया, संपन्न किया) पांहिंजा (अपने (बहुवचन)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) दरस (साक्षात्कार, दिव्य झलक) दले (कुचल दिए, परास्त किए),
+**English Gloss:** paṁja (five (senses/impulses)) ī (indeed, right here) kiyāini (carried out, made) pāṁhiṁjā (one's own (pl.)), sāmī (poet-signature honoring his guru) darasa (sacred vision, glimpse) dale (crushed, routed),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसने अपने पाँचों विकारों को दर्शन-विवेक से कुचल डाला—
+**English Line Meaning:** Crushing all five foes inside clear sight, says Saami—
+
+> अचलि कीन चले, निहचलि निरमल सार कों।
+**हिन्दी शब्दार्थ:** अचलि (अडिग, स्थिर, निश्चल) कीन (नहीं, किसी को भी नहीं) चले (चलती है, कारगर होती है), निहचलि (अडिग, अविचल, शांत) निरमल (निर्मल, स्वच्छ, निष्कलंक) सार (सार-तत्त्व, असली निचोड़) कों (से, के प्रति, को (परसर्ग))।
+**English Gloss:** acali (unmoving, rock-firm) kīna (not, nothing) cale (works, prevails), nihacali (unmoving, unwavering) niramala (spotless, pure, clean) sāra (essence, living core) koṁ (from, toward, to).
+**हिन्दी पंक्ति-अर्थ:** और अब वह उस अचल, निश्चल और निर्मल सार से ज़रा भी नहीं डिगता!
+**English Line Meaning:** He never sways an inch from the unmoving, spotless core!
+
+— [श्लोक 191]
+
+#### श्लोक 192 (san_0570 book p.168 (PDF p.388), Gurmukh (Alif) #192)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सचु अऊं सौदाई, कंहिं गुरमुख जी घर में,
+> तंहिं मिली साध संगति सां, ममता मिटाई,
+> सामी सियाणी, जोति ॾिसी जगदीस जी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सत्य और दीवानगी बसें, विरले गुरमुख घर,
+साध-संग मिल ममता मिटी, छूटा जग का डर;
+सामी वही सियाणा हुआ, निर्मल ज्ञान-अदोल—
+जगदीश्वर की जोति देखी, खुला हृदय का पोल!
+
+**Full English Meaning:**
+Truth and wild longing keep house together in a Gurmukh's room,
+Washing clinging cleanly off where saintly meetings bloom.
+Growing sharp and clear-eyed, says Saami, light and free—
+He gazes on the Master's Lamp burning eternally.
+
+**व्याख्या (Hindi Explanation):** सत्य और प्रेम की दीवानगी एक साथ मिलें तो जगदीश्वर की ज्योति सहज दिख जाती है।
+
+**Explanation (English):** Truth paired with passionate love inside good company opens the Lord's clear Lamp.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सचु अऊं सौदाई, कंहिं गुरमुख जी घर में,
+**हिन्दी शब्दार्थ:** सचु (सत्य, परम सच) अऊं (और, तथा (संयोजक)) सौदाई (उन्मत्त, पागल), कंहिं (किसी ने (तिर्यक)) गुरमुख (गुरु-वचन पर चलने वाला साधक) जी (की (स्त्रीलिंग संबंध)) घर (निज धाम, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** sacu (Truth, ultimate reality) aūṁ (and, as well as) saudāī (frenzied, mad), kaṁhiṁ (anyone, by any) guramukha (Guru-centered disciple) jī (of (fem.)) ghara (home, inner Self-abode) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** किसी विरले गुरमुख के घर में ही सच्चे प्रेम और दीवानगी का बाज़ार सजा है,
+**English Line Meaning:** Only inside a rare Gurmukh's house do truth and mad longing meet—
+
+> तंहिं मिली साध संगति सां, ममता मिटाई,
+**हिन्दी शब्दार्थ:** तंहिं (उसने, उस (तिर्यक)) मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), ममता (मेरापन, आसक्ति, अहं-भाव) मिटाई (मिटाकर, समाप्त करके),
+**English Gloss:** taṁhiṁ (that one, he/she) milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), mamatā (possessiveness, attachment) miṭāī (erasing, wiping out),
+**हिन्दी पंक्ति-अर्थ:** उसने साधु-संगति में लगकर सारी ममता मिटा दी—
+**English Line Meaning:** Wiping clinging clean away inside saintly company,
+
+> सामी सियाणी, जोति ॾिसी जगदीस जी।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सियाणी (विवेकपूर्ण, बुद्धिमत्ता-भरी), जोति (दिव्य प्रकाश, ज्योति) ॾिसी (देखता है, देखकर) जगदीस (जगदीश्वर, ब्रह्मांड के स्वामी) जी (की (स्त्रीलिंग संबंध))।
+**English Gloss:** sāmī (poet-signature honoring his guru) siyāṇī (wise, discerning), joti (divine Light) ɗisī (sees, perceives) jagadīsa (Lord of the universe) jī (of (fem.)).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, बुद्धिमान होकर जगदीश्वर की अखंड ज्योति का दर्शन कर लिया!
+**English Line Meaning:** He grew wise and beheld the radiant Lamp of the Lord of Worlds, says Saami!
+
+— [श्लोक 192]
+
+#### श्लोक 193 (san_0570 book p.169 (PDF p.389), Gurmukh (Alif) #193)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साखीअ जो डेरो, मन बुध वाणीअ कों परे,
+> समुझ री सकिणो अथे, अविद्या जो झेड़ो,
+> गुरमुखु गुर विसाह सां, पातो घरि फेरो,
+> करी निबेरो, वञी सामी मिलियो सरूप सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+साखी का डेरा परे है, मन-बुद्धि-वाणी-बोल,
+बिन समझ अविद्या-झगड़ा, खोखला और निस्तोल;
+गुर-विश्वास से गुरमुख ने, पाया घर का फेर—
+सामी सब निबटा मिला, निज सरूप अब देर!
+
+**Full English Meaning:**
+The Witness pitches camp far past what thought or tongue can say;
+Without clear sight, ignorance's fight runs empty all the day.
+By Guru-trust the Gurmukh swung completely back to home—
+Settling accounts to meet pure Being, says Saami, past the foam.
+
+**व्याख्या (Hindi Explanation):** वाद-विवाद छोड़ गुरु-भरोसे से घर लौटना ही मन-वाणी से परे साक्षी का निवास है।
+
+**Explanation (English):** Skipping empty quarrels to return home by trust reaches the Witness past speech.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> साखीअ जो डेरो, मन बुध वाणीअ कों परे,
+**हिन्दी शब्दार्थ:** साखीअ (साक्षी, द्रष्टा चेतना) जो (का (पुल्लिंग संबंध) / वह जो) डेरो (आवास, शिविर, ठौर), मन (हृदय, अंतःकरण) बुध (समझ, चेतना ('सुध-बुध')) वाणीअ (वचन, अभिव्यक्ति, बोल) कों (से, के प्रति, को (परसर्ग)) परे (दूर, अगम, परे),
+**English Gloss:** sākhīa (the Witness) jo (of (masc.) / who) ḍero (camp, dwelling), mana (mind, heart) budha (awareness, sense) vāṇīa (speech, words) koṁ (from, toward, to) pare (far, beyond),
+**हिन्दी पंक्ति-अर्थ:** सत्य साक्षी का निवास मन, बुद्धि और वाणी से परे है,
+**English Line Meaning:** The Witness's true camp sits past mind, intellect, and tongue;
+
+> समुझ री सकिणो अथे, अविद्या जो झेड़ो,
+**हिन्दी शब्दार्थ:** समुझ (समझ, विवेक) री (रहित, बिना (सिंधी अव्यय)) सकिणो (रीता, ख़ाली हाथ, सूना) अथे (डूबता-उतराता, फँसता है), अविद्या (अविद्या, मूल अज्ञान) जो (का (पुल्लिंग संबंध) / वह जो) झेड़ो (विवाद, तकरार, कलह),
+**English Gloss:** samujha (understanding, sense) rī (without, free from) sakiṇo (empty-handed, barren) athe (founders, flounders), avidyā (ignorance, nescience) jo (of (masc.) / who) jheṛo (quarrel, empty fight),
+**हिन्दी पंक्ति-अर्थ:** समझ के बिना अविद्या का यह सारा झगड़ा एकदम खोखला और सूना है;
+**English Line Meaning:** Without insight, ignorance's entire quarrel stands hollow and bare;
+
+> गुरमुखु गुर विसाह सां, पातो घरि फेरो,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) गुर (गुरु, मार्गदर्शक) विसाह (विश्वास, भरोसा) सां (साथ, द्वारा (करण परसर्ग)), पातो (पाया, प्राप्त किया) घरि (घर में, निज धाम में) फेरो (वापसी, घर लौटना),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) gura (teacher, spiritual master) visāha (trust, faith) sāṁ (with, by means of), pāto (obtained, reached) ghari (home, indoors) phero (return swing, turn home),
+**हिन्दी पंक्ति-अर्थ:** गुरमुख ने गुरु-विश्वास के सहारे अपने असली घर का फेरा पा लिया—
+**English Line Meaning:** Trusting the Guru, the Gurmukh circled straight back home—
+
+> करी निबेरो, वञी सामी मिलियो सरूप सां।
+**हिन्दी शब्दार्थ:** करी (की, प्राप्त हुई) निबेरो (निपटारा, अंतिम निर्णय), वञी (जाती है, टलती है) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) मिलियो (मिला, एकरूप हो गया) सरूप (निज स्वरूप, असली तत्त्व) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** karī (gained, realized) nibero (clean settlement), vañī (goes, escapes) sāmī (poet-signature honoring his guru) miliyo (met, united with) sarūpa (true nature, essential Self) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** और सब निपटाकर, सामी कहते हैं, सीधे अपने स्वरूप से मिल गया!
+**English Line Meaning:** Settling every bill to reunite with pure Being, says Saami!
+
+— [श्लोक 193]
+
+#### श्लोक 194 (san_0570 book p.169 (PDF p.389), Gurmukh (Alif) #194)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सौखमु देसु सही, कियो जंहिं किरपा सां,
+> तंहिं में तिल जेत्री, कलिपत कान रही,
+> आतम लअलु लही, सुखी थियो सामी चए।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सूक्ष्म देश पहचाना जिसने, कृपा के ही साथ,
+तिल-भर भी कल्पना न बची, निर्मल मन की बात;
+आतम-लाल पा गया सामी, हुआ अखंड सुखी—
+भीतर ही रत्न मिल गया, छूटी दौड़ दुखी!
+
+**Full English Meaning:**
+Once grace unlocks the subtle land right where your breath is quiet,
+Zero sesame-seed speck of fantasy can riot.
+Pocketing the Self's own ruby, calm and satisfied—
+True ease settles home, says Saami, utterly clear inside.
+
+**व्याख्या (Hindi Explanation):** सूक्ष्म आत्म-देश दिखते ही तिल-भर कल्पना भी नहीं बचती और सच्चा सुख मिल जाता है।
+
+**Explanation (English):** Grace clears even a sesame seed of fantasy, leaving the ruby of ease right inside.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सौखमु देसु सही, कियो जंहिं किरपा सां,
+**हिन्दी शब्दार्थ:** सौखमु (सूक्ष्म, कोमल, गहन) देसु (धाम, प्रदेश, लोक) सही (सही पहचान, ठीक-ठीक), कियो (किया, अपनाया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) किरपा (कृपा, अनुकंपा, दया) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** saukhamu (subtle, delicate) desu (homeland, realm) sahī (accurately, truly), kiyo (made, claimed) jaṁhiṁ (who, which (oblique)) kirapā (grace, mercy) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** जिसने कृपा के सहारे उस सूक्ष्म आत्म-देश को ठीक-ठीक पहचान लिया,
+**English Line Meaning:** Whoever locked onto that subtle homeland by grace,
+
+> तंहिं में तिल जेत्री, कलिपत कान रही,
+**हिन्दी शब्दार्थ:** तंहिं (उसने, उस (तिर्यक)) में (भीतर, स्थान-वाचक परसर्ग) तिल (तिल का छोटा दाना (अल्पमात्र)) जेत्री (जितनी, रत्ती-भर भी), कलिपत (मन से गढ़ा हुआ, काल्पनिक) कान (नहीं (निषेध, स्त्रीलिंग)) रही (रही (स्त्री.)),
+**English Gloss:** taṁhiṁ (that one, he/she) meṁ (in, within) tila (sesame seed, tiny speck) jetrī (even as tiny as), kalipata (imagined, mentally fabricated) kāna (not, none (fem.)) rahī (remained (fem.)),
+**हिन्दी पंक्ति-अर्थ:** उसके भीतर तिल के दाने जितनी भी कल्पना शेष न बची,
+**English Line Meaning:** Left not even a sesame-seed speck of fantasy indoors—
+
+> आतम लअलु लही, सुखी थियो सामी चए।
+**हिन्दी शब्दार्थ:** आतम (आत्म-तत्त्व, निज स्वरूप) लअलु (लाल मणि, बहुमूल्य माणिक्य) लही (उतार, हटाकर), सुखी (सुखी, आनंदित, शांत) थियो (हुआ (होना का भूतकाल)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु))।
+**English Gloss:** ātama (the inner Self, soul) laalu (ruby, precious crimson gem) lahī (lifting off, shedding), sukhī (happy, at peace) thiyo (became, came to be) sāmī (poet-signature honoring his guru) cae (says, declares).
+**हिन्दी पंक्ति-अर्थ:** और आत्म-रत्न (लाल) पाकर, सामी कहते हैं, वह सदा सुखी हो गया!
+**English Line Meaning:** Claiming the Self's ruby to dwell at peace, says Saami!
+
+— [श्लोक 194]
+
+#### श्लोक 195 (san_0570 book p.169 (PDF p.389), Gurmukh (Alif) #195)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> महब्बतिनि मुलुकु, जीतयो सभु जुगति सां,
+> लाई वेठा लख जो, गुरमुखु तत तिलकु,
+> अंदर बाहर हिकु, सामी ॾिसनि सुपिरिनि।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेमियों ने जीत लिया है, युक्ति से संसार,
+तत्व-तिलक लख का लगाए, गुरमुख शांत अपार;
+भीतर-बाहर एक ही, सामी देखे पीय—
+कण-कण में प्रियतम बसे, निर्मल हुआ जीय!
+
+**Full English Meaning:**
+True lovers won the whole wide realm without a drawn sword,
+The Gurmukh wearing Essence's tilak bright toward the Lord.
+Indoors and out across all streets glows only one Beloved—
+Plain sight, says Saami, keeps the whole town quiet and beloved.
+
+**व्याख्या (Hindi Explanation):** चंदन का नहीं, तत्व-बोध का तिलक माथे पर लगे तो भीतर-बाहर एक ही प्रियतम दिखते हैं।
+
+**Explanation (English):** Insight's tilak on the brow wins the world softly, showing one Beloved everywhere.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> महब्बतिनि मुलुकु, जीतयो सभु जुगति सां,
+**हिन्दी शब्दार्थ:** महब्बतिनि (प्रेमी जनों ने) मुलुकु (साम्राज्य, सारा देश), जीतयो (विजित किया, जीता) सभु (सब कुछ, संपूर्ण) जुगति (युक्ति, सही उपाय, विधि) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** mahabbatini (true lovers (pl.)) muluku (kingdom, wide realm), jītayo (conquered, won over) sabhu (everything, wholly) jugati (skillful means, method) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** सच्चे प्रेमियों ने विवेक-कौशल से यह पूरा संसार जीत लिया है,
+**English Line Meaning:** True lovers conquered the entire kingdom through gentle skill;
+
+> लाई वेठा लख जो, गुरमुखु तत तिलकु,
+**हिन्दी शब्दार्थ:** लाई (लगाकर, जोड़कर) वेठा (बैठे रहे (बहुवचन)) लख (दृष्टि, पहचान / लाखों) जो (का (पुल्लिंग संबंध) / वह जो), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) तत (परम तत्त्व, सार सत्य) तिलकु (माथे का शुभ चिह्न, टीका),
+**English Gloss:** lāī (fixing, attaching) veṭhā (sat, remained seated (pl.)) lakha (glimpse, vision / myriad) jo (of (masc.) / who), gurumukhu (guru-centered awakened seeker) tata (Essence, ultimate Truth) tilaku (brow-mark, tilak),
+**हिन्दी पंक्ति-अर्थ:** गुरमुख अपने माथे पर तत्व-बोध का उज्ज्वल तिलक लगाकर शांत बैठा है—
+**English Line Meaning:** Wearing clear insight as the Essence-tilak on his brow,
+
+> अंदर बाहर हिकु, सामी ॾिसनि सुपिरिनि।
+**हिन्दी शब्दार्थ:** अंदर (भीतर, अंतःकरण) बाहर (बाह्य दिशा में, परे) हिकु (एक (पुल्लिंग)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिसनि (देखते हैं (बहुवचन)) सुपिरिनि (प्रियतम, प्रभु)।
+**English Gloss:** aṁdara (inside, within) bāhara (outside) hiku (one (masc.)), sāmī (poet-signature honoring his guru) ɗisani (they behold, see) supirini (the Beloved).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, भीतर-बाहर सब जगह एक ही प्रियतम को देखता है!
+**English Line Meaning:** The Gurmukh beholds one sole Beloved indoors and out, says Saami!
+
+— [श्लोक 195]
+
+#### श्लोक 196 (san_0570 book p.170 (PDF p.390), Gurmukh (Alif) #196)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> लधो जंहिं धणी, गुरगम घर जो घर मूं,
+> सामी तंहिंजी सुख जी, कहिड़ी ॻाल्हि गणी,
+> तोड़े बिनी पंज खणी, तान भी राजा राउल देस जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरगम से घर-भीतर जिसने, पाया घर का नाथ,
+सामी उसके सुख का क्या, करूँ बखान साथ;
+चाहे पाँच दाने पास हों, फिर भी वह सम्राट—
+राजा रावल देश का, निर्भय अटल विरा‍ट!
+
+**Full English Meaning:**
+Find the Master of this roof right indoors via Guru-light,
+And zero tongue can count your peace through morning or midnight.
+Though only five dry coins stay knotted tight inside your vest—
+You rule the sovereign realm, says Saami, royally blessed.
+
+**व्याख्या (Hindi Explanation):** घर में स्वामी मिल जाने के बाद बाहर की पूँजी कम हो तब भी साधक सच्चा सम्राट् है।
+
+**Explanation (English):** Finding the Master at home crowns you king regardless of how light your purse sits.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> लधो जंहिं धणी, गुरगम घर जो घर मूं,
+**हिन्दी शब्दार्थ:** लधो (पा लिया, खोज निकाला) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) धणी (मालिक, गृहस्वामी), गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) घर (निज धाम, अंतःकरण) जो (का (पुल्लिंग संबंध) / वह जो) घर (निज धाम, अंतःकरण) मूं (भीतर से, में से),
+**English Gloss:** ladho (found, attained) jaṁhiṁ (who, which (oblique)) dhaṇī (Owner, Master), guragama (Guru-guided insight) ghara (home, inner Self-abode) jo (of (masc.) / who) ghara (home, inner Self-abode) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** जिसने गुरु-गम के सहारे अपने ही घर-भीतर घर के स्वामी को पा लिया,
+**English Line Meaning:** Whoever discovered the Master of the house right at home via Guru-insight,
+
+> सामी तंहिंजी सुख जी, कहिड़ी ॻाल्हि गणी,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) तंहिंजी (उसकी (स्त्री.)) सुख (सुख, आनंद, चैन) जी (की (स्त्रीलिंग संबंध)), कहिड़ी (कैसी, कौन सी) ॻाल्हि (बात, तथ्य, वचन) गणी (गिनी जाए, आँकी जाए),
+**English Gloss:** sāmī (poet-signature honoring his guru) taṁhiṁjī (whose/his/her (fem.)) sukha (joy, ease, peace) jī (of (fem.)), kahiṛī (what, how much) g̱ālhi (matter, truth, saying) gaṇī (can be counted),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसके सुख की कौन सी गिनती और बखान किया जाए—
+**English Line Meaning:** Tastes a peace too vast to count or tally, says Saami—
+
+> तोड़े बिनी पंज खणी, तान भी राजा राउल देस जो।
+**हिन्दी शब्दार्थ:** तोड़े (भले ही, चाहे) बिनी (भीगी हुई, तर-बतर (या मग्न)) पंज (पाँच (पाँच इन्द्रियाँ/विकार)) खणी (उठाकर, लेकर), तान (ध्यान, लय, संतोष) भी (तथापि, फिर भी) राजा (सम्राट, नरेश) राउल (अधिपति, सम्राट, महिमावान) देस (मुल्क, प्रांत, क्षेत्र) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** toṛe (even though, albeit) binī (steeped, drenched) paṁja (five (senses/impulses)) khaṇī (taking, carrying along), tāna (poise, delight, bliss) bhī (yet, still) rājā (king, monarch) rāula (sovereign, royal ruler) desa (land, country) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** भले ही पास नाममात्र की पूँजी हो, फिर भी वह उस दिव्य राज्य का सच्चा राजा है!
+**English Line Meaning:** Even carrying just a pinch of coin, he rules as king of the Sovereign Realm!
+
+— [श्लोक 196]
+
+#### श्लोक 197 (san_0570 book p.170 (PDF p.390), Gurmukh (Alif) #197)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> लधो जंहिं लतियो, आतम धनु अलिथी,
+> सामी सो संसार जी, हिरसनि कोन हतियो,
+> गुरगम ख़ासु खटियो, परुची खाए पूरबी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+निर्लेप आतम-धन मिला, जिसे अटल अपार,
+लालच-लोभ संसार के, न करें सामी वार;
+गुरगम ख़ास कमाई कर, परुचा अपने घर—
+आदि देश का सुख खाए, निर्भय और निडर!
+
+**Full English Meaning:**
+Claim the spotless treasure of the Self and walk upright,
+Unwounded by the grasping hands of appetite.
+Earning the Guru's rarest stock right inside your wall—
+You dine content in your first homeland, says Saami, free of thrall.
+
+**व्याख्या (Hindi Explanation):** आत्म-धन मिल जाने के बाद संसार के लोभ-लालच साधक का कुछ नहीं बिगाड़ पाते।
+
+**Explanation (English):** Real Self-wealth makes worldly greed powerless and feeds you from your original home.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> लधो जंहिं लतियो, आतम धनु अलिथी,
+**हिन्दी शब्दार्थ:** लधो (पा लिया, खोज निकाला) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) लतियो (खोजकर पाया, थामा), आतम (आत्म-तत्त्व, निज स्वरूप) धनु (संपत्ति, धन-दौलत) अलिथी (निर्लेप, अलिप्त, निर्विकार),
+**English Gloss:** ladho (found, attained) jaṁhiṁ (who, which (oblique)) latiyo (uncovered, seized), ātama (the inner Self, soul) dhanu (wealth, riches) alithī (unstained, unattached),
+**हिन्दी पंक्ति-अर्थ:** जिसने खोजकर वह निर्लेप और असली आत्म-धन पा लिया,
+**English Line Meaning:** Whoever uncovered the stainless wealth of the Self,
+
+> सामी सो संसार जी, हिरसनि कोन हतियो,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सो (वह, वही) संसार (संसार, भवजगत) जी (की (स्त्रीलिंग संबंध)), हिरसनि (लोभ-लालचों, वासनाओं ने) कोन (नहीं (निषेध)) हतियो (घायल किया, परास्त किया),
+**English Gloss:** sāmī (poet-signature honoring his guru) so (that one, he) saṁsāra (the world) jī (of (fem.)), hirasani (greeds, appetites) kona (not, no) hatiyo (wounded, struck down),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, संसार के लोभ-लालच उसे कभी घायल या परास्त नहीं कर पाते;
+**English Line Meaning:** Never falls wounded by worldly greed, says Saami;
+
+> गुरगम ख़ासु खटियो, परुची खाए पूरबी।
+**हिन्दी शब्दार्थ:** गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) ख़ासु (विशिष्ट, अमूल्य, ख़ास) खटियो (अर्जित किया, कमाया), परुची (संतुष्ट होकर, राजी होकर) खाए (खाता, चुगता है) पूरबी (प्राचीन, आदि-सखा)।
+**English Gloss:** guragama (Guru-guided insight) khāsu (precious, special, choice) khaṭiyo (earned outright), parucī (content, reconciled, glad) khāe (eats, feeds on) pūrabī (ancient, primordial).
+**हिन्दी पंक्ति-अर्थ:** उसने गुरु-गम का ख़ास ख़ज़ाना कमा लिया है और अब संतुष्ट होकर अपने आदि मूल देश के आनंद का भोग करता है!
+**English Line Meaning:** Earning the Guru's rarest treasure outright, he feasts contentedly inside his primal homeland!
+
+— [श्लोक 197]
+
+#### श्लोक 198 (san_0570 book p.170 (PDF p.390), Gurmukh (Alif) #198)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> ख़ालिसो ख़लासु, सतिगुर कियो सभि दुख कों,
+> परुची ॾिनाइनि पाण में, अलिप जो आकाशु,
+> माया मंझि उदासु, सामी सदाईं रहे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+शुद्ध-मुक्त कर सद्गुरु ने, हर दुख दिया मिटाय,
+ख़ुश हो भीतर खोल दिया, अलिप आकाश सुहाय;
+माया बीच भी सामी रहे, सदा अलिप्त-उदास—
+ज्यों आकाश अछूता रहे, चाहे हों बादल पास!
+
+**Full English Meaning:**
+Refined bright gold, the true Guru cut him free of ache,
+Opening stainless sky indoors for clarity's own sake.
+Even inside maya's street he moves calm and unswayed—
+Forever cool, says Saami, inside an open shade.
+
+**व्याख्या (Hindi Explanation):** गुरु भीतर का निर्लेप आकाश खोल देते हैं—फिर माया के बीच भी मन शांत रहता है।
+
+**Explanation (English):** Once the spotless inner sky opens, maya loses all power to ruffle your ease.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> ख़ालिसो ख़लासु, सतिगुर कियो सभि दुख कों,
+**हिन्दी शब्दार्थ:** ख़ालिसो (विशुद्ध, खरा, अमिश्रित) ख़लासु (मुक्त, बंधन-रहित, छूटा), सतिगुर (सच्चे गुरु ने) कियो (किया, अपनाया) सभि (सभी (बहुवचन)) दुख (पीड़ा, कष्ट, संसार-व्यथा) कों (से, के प्रति, को (परसर्ग)),
+**English Gloss:** khāliso (refined pure, spotless) khalāsu (released, untied), satigura (true guru (ergative)) kiyo (made, claimed) sabhi (all (pl.)) dukha (sorrow, suffering) koṁ (from, toward, to),
+**हिन्दी पंक्ति-अर्थ:** सद्गुरु ने उसे शुद्ध-खालिस कर सब दुखों से आज़ाद (ख़लास) कर दिया,
+**English Line Meaning:** Refined pure, the true Guru freed him clean from every ache,
+
+> परुची ॾिनाइनि पाण में, अलिप जो आकाशु,
+**हिन्दी शब्दार्थ:** परुची (संतुष्ट होकर, राजी होकर) ॾिनाइनि (सौंप दिया, थमा दिया) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग), अलिप (निर्मल, अस्पृष्ट, असंग) जो (का (पुल्लिंग संबंध) / वह जो) आकाशु (अनंत गगन, शून्य-विस्तार),
+**English Gloss:** parucī (content, reconciled, glad) ɗināini (handed out, passed) pāṇa (self, the true Self) meṁ (in, within), alipa (stainless, untouched) jo (of (masc.) / who) ākāśu (open sky, vast space),
+**हिन्दी पंक्ति-अर्थ:** प्रसन्न होकर उसके अपने ही भीतर निर्लेप आकाश खोल दिया—
+**English Line Meaning:** Gladly opening the spotless sky right inside his own Self—
+
+> माया मंझि उदासु, सामी सदाईं रहे।
+**हिन्दी शब्दार्थ:** माया (भ्रम-शक्ति, सांसारिक प्रपंच) मंझि (भीतर, के बीच में) उदासु (विरक्त, शांत-अनासक्त), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सदाईं (सदा, निरंतर) रहे (रहता है, टिका रहता है)।
+**English Gloss:** māyā (cosmic illusion, worldly snare) maṁjhi (within, inside) udāsu (quiet, detached), sāmī (poet-signature honoring his guru) sadāīṁ (always, constantly) rahe (remains, abides).
+**हिन्दी पंक्ति-अर्थ:** और अब, सामी कहते हैं, वह माया के बीच रहकर भी सदा उदासीन-निर्लिप्त रहता है!
+**English Line Meaning:** So he moves unmoved amid maya forever, says Saami!
+
+— [श्लोक 198]
+
+#### श्लोक 199 (san_0570 book p.171 (PDF p.391), Gurmukh (Alif) #199)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> खोजीअ लधो खोजु, परुची प्रिम नगर जो,
+> ॿुधाइनि बाणीअ चती, तंहिं में सहजु सरोजु,
+> कढी सटियाइनि सिर तों, सभु बिआईअ जो बोझु,
+> हिरदे मंझि हरोजु, दरसनु करे दोस जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+खोजी ने खोज निकाल लिया, प्रिम-नगर का द्वार,
+सहज राग-सरोज सुना, निर्मल सत्य-विचार;
+सिर से द्वैत का बोझ फेंका, मिटा पराया खेल—
+हर रोज़ हृदय में करे, प्यारे दोस्त से मेल!
+
+**Full English Meaning:**
+The earnest tracker nailed the street of Love's bright capital,
+Hearing its natural dawn-melody ring clear and musical.
+Flinging the sack of two-ness neatly off his aching head—
+Each day inside his beating chest he meets the Friend instead.
+
+**व्याख्या (Hindi Explanation):** प्रेम-नगर बाहर किसी नक़्शे में नहीं—द्वैत का बोझ उतरते ही हर रोज़ अपने हृदय में खुलता है।
+
+**Explanation (English):** Love's City sits on no map—shed duality's load and it opens every day in the chest.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> खोजीअ लधो खोजु, परुची प्रिम नगर जो,
+**हिन्दी शब्दार्थ:** खोजीअ (सत्य-अन्वेषी, साधक ने) लधो (पा लिया, खोज निकाला) खोजु (सुराग, सही पता, निशान), परुची (संतुष्ट होकर, राजी होकर) प्रिम (प्रेम, स्नेह) नगर (शहर, पुरी) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** khojīa (earnest tracker, seeker) ladho (found, attained) khoju (address, trail, clue), parucī (content, reconciled, glad) prima (love, devotion) nagara (city, town) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** सच्चे खोजी ने प्रसन्न होकर प्रेम-नगर का सही पता खोज निकाला,
+**English Line Meaning:** The earnest seeker found the happy address of Love's City (Prem-Nagar),
+
+> ॿुधाइनि बाणीअ चती, तंहिं में सहजु सरोजु,
+**हिन्दी शब्दार्थ:** ॿुधाइनि (सुनाते हैं) बाणीअ (वाणी से (सद्गुरु की)) चती (बावली, पागल (कुतिया)), तंहिं (उसने, उस (तिर्यक)) में (भीतर, स्थान-वाचक परसर्ग) सहजु (सहज, स्वाभाविक) सरोजु (कमल, मधुर राग-उल्लास),
+**English Gloss:** ɓudhāini (tell, broadcast) bāṇīa (by the Word) catī (rabid, mad), taṁhiṁ (that one, he/she) meṁ (in, within) sahaju (effortless, natural) saroju (lotus, dawn melody),
+**हिन्दी पंक्ति-अर्थ:** और स्पष्ट वाणी से उसके भीतर का स्वाभाविक राग-कमल सुन लिया;
+**English Line Meaning:** Hearing its effortless primal melody ring plain inside;
+
+> कढी सटियाइनि सिर तों, सभु बिआईअ जो बोझु,
+**हिन्दी शब्दार्थ:** कढी (निकालकर, हटाकर) सटियाइनि (झटक फेंका, दूर उछाला) सिर (सिर, मस्तक (केश)) तों (से, ऊपर से), सभु (सब कुछ, संपूर्ण) बिआईअ (द्वैत, दूसरेपन का) जो (का (पुल्लिंग संबंध) / वह जो) बोझु (भार, गठरी, दबाये रखने वाला बोझ),
+**English Gloss:** kaḍhī (driving out, removing) saṭiyāini (flung cleanly off) sira (head, crown) toṁ (from off, away from), sabhu (everything, wholly) biāīa (of twofoldness, duality) jo (of (masc.) / who) bojhu (heavy load, sack),
+**हिन्दी पंक्ति-अर्थ:** उसने अपने सिर से द्वैत और भेद का पूरा बोझ उतारकर फेंक दिया—
+**English Line Meaning:** Tossing the whole burden of duality clean off his head—
+
+> हिरदे मंझि हरोजु, दरसनु करे दोस जो।
+**हिन्दी शब्दार्थ:** हिरदे (हृदय में) मंझि (भीतर, के बीच में) हरोजु (प्रतिदिन, हर रोज़), दरसनु (प्रत्यक्ष दर्शन) करे (करके / करता है) दोस (मित्र, दोस्त, प्रियतम) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** hirade (inside the heart) maṁjhi (within, inside) haroju (every single day), darasanu (vision, direct beholding) kare (having done / makes) dosa (Friend, Beloved) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और अब रोज़ाना अपने हृदय में प्रियतम मित्र का दर्शन करता है!
+**English Line Meaning:** Every single day he gazes upon the Friend right inside his heart!
+
+— [श्लोक 199]
+
+#### श्लोक 200 (san_0570 book p.171 (PDF p.391), Gurmukh (Alif) #200)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गियानवानु गुरमुखु, पाणीअ मंझि पनु रहे,
+> ममत मिटाई मन जी, सम जाणे सुखु दुखु,
+> पूरनु हिकु पुरखु, सामी ॾिसी सभि में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+ज्ञानी गुरमुख रहे सदा, जल पर ज्यों कमल-पात,
+ममता मिटा सम माने, सुख-दुख की सब बात;
+पूरन एक ही पुरुष को, सामी देखे माँहि—
+सबके भीतर एक ही, अटल ज्योति की छाँहि!
+
+**Full English Meaning:**
+Like a broad leaf dry atop the pond lives the Gurmukh wise,
+Erasing clinging to greet joy and ache with even eyes.
+One single rounded Being fills every face he meets—
+Steady light, says Saami, along all crowded streets.
+
+**व्याख्या (Hindi Explanation):** कमल-पत्ते की तरह जल में रहकर भी अछूता रहना और सुख-दुख समान मानना ही सच्चा ज्ञान है।
+
+**Explanation (English):** Floating dry like a lotus leaf amid joy and grief defines lived wisdom.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गियानवानु गुरमुखु, पाणीअ मंझि पनु रहे,
+**हिन्दी शब्दार्थ:** गियानवानु (विवेकशील, तत्व-ज्ञानी) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला), पाणीअ (जल में, पानी में) मंझि (भीतर, के बीच में) पनु (कमल-पत्र, पत्ता) रहे (रहता है, टिका रहता है),
+**English Gloss:** giyānavānu (wise, insightful) gurumukhu (guru-centered awakened seeker), pāṇīa (water (oblique)) maṁjhi (within, inside) panu (lotus leaf) rahe (remains, abides),
+**हिन्दी पंक्ति-अर्थ:** ज्ञानी गुरमुख संसार के बीच पानी पर तैरते कमल-पत्ते की भाँति अछूता रहता है,
+**English Line Meaning:** Like a lotus leaf resting dry atop water lives the wise Gurmukh—
+
+> ममत मिटाई मन जी, सम जाणे सुखु दुखु,
+**हिन्दी शब्दार्थ:** ममत (ममता, 'मेरापन', आसक्ति) मिटाई (मिटाकर, समाप्त करके) मन (हृदय, अंतःकरण) जी (की (स्त्रीलिंग संबंध)), सम (समभाव, समान) जाणे (जानता है, जानते हुए भी) सुखु (आनंद, सुख (पुल्लिंग)) दुखु (पीड़ा, व्यथा, संताप),
+**English Gloss:** mamata (mineness, clinging attachment) miṭāī (erasing, wiping out) mana (mind, heart) jī (of (fem.)), sama (equanimity, equal) jāṇe (knows, even knowing) sukhu (bliss, peace) dukhu (ache, sorrow),
+**हिन्दी पंक्ति-अर्थ:** मन की ममता मिटाकर वह सुख और दुख दोनों को एक समान जानता है—
+**English Line Meaning:** Erasing clinging, he holds joy and pain on equal footing,
+
+> पूरनु हिकु पुरखु, सामी ॾिसी सभि में।
+**हिन्दी शब्दार्थ:** पूरनु (पूर्ण, परिपूर्ण) हिकु (एक (पुल्लिंग)) पुरखु (परम पुरुष, आत्मा), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिसी (देखता है, देखकर) सभि (सभी (बहुवचन)) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** pūranu (complete, whole, perfect) hiku (one (masc.)) purakhu (Supreme Being, Purusha), sāmī (poet-signature honoring his guru) ɗisī (sees, perceives) sabhi (all (pl.)) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, सबके भीतर उसी एक परिपूर्ण पुरुष को देखता है!
+**English Line Meaning:** Seeing one complete Being shining through everyone, says Saami!
+
+— [श्लोक 200]
+
+#### श्लोक 201 (san_0570 book p.171 (PDF p.391), Gurmukh (Alif) #201)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> पल पल मंझि पले, गियानी गुरमुखु पाण खे,
+> तोड़े सीतलु थियो सामी चए, पंज ई दूत दले,
+> इहा ॻाल्हि अंदर जी, कंहिंखे कीन सले,
+> बिना चाह चले, साखी थी संसार जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+पल-पल खुद को सँभाले, ज्ञानी गुरमुख दास,
+पाँचों दूत दल शीतल हुआ, सामी शांत निवास;
+अंतर की यह गूढ़ बात, कहे न किसी से जाय—
+बिना चाह साखी बन चले, सहज मुक्त कहलाय!
+
+**Full English Meaning:**
+Breath by breath the wise Gurmukh keeps careful inward guard,
+Cool past all five foes, says Saami, unbothered and unmarred.
+Never spilling secret gold across the town parade—
+He walks desireless as Witness beneath an open shade.
+
+**व्याख्या (Hindi Explanation):** आत्म-सजगता हर क्षण की साधना है—चुपचाप, बिना चाहत के, संसार के साक्षी बनकर चलना।
+
+**Explanation (English):** Steady self-watchfulness stays private, ungrasping, and quietly observant every moment.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> पल पल मंझि पले, गियानी गुरमुखु पाण खे,
+**हिन्दी शब्दार्थ:** पल (क्षण, पल) पल (क्षण, पल) मंझि (भीतर, के बीच में) पले (पल्ले में, आँचल में), गियानी (ज्ञानी, आत्मवेत्ता) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** pala (moment, instant) pala (moment, instant) maṁjhi (within, inside) pale (in the hem, knotted), giyānī (wise knower, sage) gurumukhu (guru-centered awakened seeker) pāṇa (self, the true Self) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** ज्ञानी गुरमुख पल-पल अपने आप को सँभालकर रखता है,
+**English Line Meaning:** Moment by moment the wise Gurmukh guards his own calm,
+
+> तोड़े सीतलु थियो सामी चए, पंज ई दूत दले,
+**हिन्दी शब्दार्थ:** तोड़े (भले ही, चाहे) सीतलु (शीतल, परम शांत) थियो (हुआ (होना का भूतकाल)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), पंज (पाँच (पाँच इन्द्रियाँ/विकार)) ई (ही, तुरंत, इसी) दूत (विकार (कामादि पाँच शत्रु)) दले (कुचल दिए, परास्त किए),
+**English Gloss:** toṛe (even though, albeit) sītalu (cool, deeply serene) thiyo (became, came to be) sāmī (poet-signature honoring his guru) cae (says, declares), paṁja (five (senses/impulses)) ī (indeed, right here) dūta (rogue foes (the five passions)) dale (crushed, routed),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, पाँचों विकार-दूतों को कुचलकर वह पूरी तरह शीतल हो गया है;
+**English Line Meaning:** Crushing the five rogue foes to turn completely cool, says Saami;
+
+> इहा ॻाल्हि अंदर जी, कंहिंखे कीन सले,
+**हिन्दी शब्दार्थ:** इहा (यह (स्त्रीलिंग)) ॻाल्हि (बात, तथ्य, वचन) अंदर (भीतर, अंतःकरण) जी (की (स्त्रीलिंग संबंध)), कंहिंखे (किसी को) कीन (नहीं, किसी को भी नहीं) सले (प्रकट करती है, बताती है),
+**English Gloss:** ihā (this (fem.)) g̱ālhi (matter, truth, saying) aṁdara (inside, within) jī (of (fem.)), kaṁhiṁkhe (to anyone) kīna (not, nothing) sale (reveals, tells),
+**हिन्दी पंक्ति-अर्थ:** वह अपने भीतर की यह गूढ़ बात किसी के आगे प्रचारित नहीं करता—
+**English Line Meaning:** Never broadcasting this private inner matter to passersby—
+
+> बिना चाह चले, साखी थी संसार जो।
+**हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) चाह (कामना, इच्छा, लालसा) चले (चलती है, कारगर होती है), साखी (साक्षी, द्रष्टा, चेतन गवाह) थी (हुई / होकर) संसार (संसार, भवजगत) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** binā (without, other than) cāha (craving, longing, desire) cale (works, prevails), sākhī (witness, silent observer) thī (became, was (fem.)) saṁsāra (the world) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और बिना किसी चाह के संसार का शांत साक्षी बनकर चलता रहता है!
+**English Line Meaning:** He walks desireless as a quiet Witness across the world!
+
+— [श्लोक 201]
+
+#### श्लोक 202 (san_0570 book p.172 (PDF p.392), Gurmukh (Alif) #202)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुख जी गादी, अनल जान आकाश में,
+> हार जीत दुख सुख कों, अगमा अलादी,
+> चढ़ी तंहिं चौकीअ ते, थियो सहजी समाधि,
+> लधाइनि आदी, सामी सुखु सरूप जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख की गादी ऊँची, अनल-सी आकाश,
+हार-जीत दुख-सुख से, न्यारा अलग प्रकाश;
+उस चौकी चढ़ सहज हुई, अखंड शांत समाध—
+आदि सरूप-सुख पा सामी, छूटे सभी विवाद!
+
+**Full English Meaning:**
+Like the fabled sky-bird Anal, he builds his throne in blue,
+Set clean apart from victory, ache, or changing point of view.
+Climbing up that lookout bench, stillness settles fast—
+Original joy of Being, says Saami, safely caught at last.
+
+**व्याख्या (Hindi Explanation):** पौराणिक अनल पक्षी की भाँति गुरमुख धरती के हार-जीत से ऊपर आकाश में अपना आसन लगाता है।
+
+**Explanation (English):** Like the sky-dwelling Anal bird, the Gurmukh sits untroubled above earthly wins and losses.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुख जी गादी, अनल जान आकाश में,
+**हिन्दी शब्दार्थ:** गुरमुख (गुरु-वचन पर चलने वाला साधक) जी (की (स्त्रीलिंग संबंध)) गादी (राजसिंहासन, उच्च आसन), अनल (आकाशचारी कल्पित पक्षी (अनल पखेरू)) जान (समान, जैसा (उपमा)) आकाश (नभ, गगन, शून्य विस्तार) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** guramukha (Guru-centered disciple) jī (of (fem.)) gādī (royal throne, lofty seat), anala (mythical sky-dwelling Anal bird) jāna (like, just as) ākāśa (open sky, vast ether) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सच्चे गुरमुख का सिंहासन अनल पंछी की तरह ऊँचे आकाश में लगा है,
+**English Line Meaning:** Like the mythic sky-bird Anal, the Gurmukh sets his throne in air—
+
+> हार जीत दुख सुख कों, अगमा अलादी,
+**हिन्दी शब्दार्थ:** हार (माला, कंठहार) जीत (विजय, सफलता, बढ़त) दुख (पीड़ा, कष्ट, संसार-व्यथा) सुख (सुख, आनंद, चैन) कों (से, के प्रति, को (परसर्ग)), अगमा (अचिंत्य, बुद्धि से परे) अलादी (न्यारा, अलग, अद्वितीय),
+**English Gloss:** hāra (necklace, garland) jīta (victory, triumph) dukha (sorrow, suffering) sukha (joy, ease, peace) koṁ (from, toward, to), agamā (past intellect, ungraspable) alādī (distinct, set clean apart),
+**हिन्दी पंक्ति-अर्थ:** हार-जीत और दुख-सुख से वह अचिंत्य और सबसे न्यारा-अलादी है;
+**English Line Meaning:** Past intellect and utterly distinct from win, loss, joy, or ache;
+
+> चढ़ी तंहिं चौकीअ ते, थियो सहजी समाधि,
+**हिन्दी शब्दार्थ:** चढ़ी (चढ़कर (विष/आवेग)) तंहिं (उसने, उस (तिर्यक)) चौकीअ (ऊँची चौकी, आसन, मंच) ते (पर, के ऊपर (परसर्ग)), थियो (हुआ (होना का भूतकाल)) सहजी (सहज ही, सरलता से) समाधि (समाधि, गहन शांति),
+**English Gloss:** caṛhī (rising, climbing) taṁhiṁ (that one, he/she) caukīa (high watchpost, bench) te (upon, on), thiyo (became, came to be) sahajī (effortlessly, naturally) samādhi (stillness, samadhi),
+**हिन्दी पंक्ति-अर्थ:** उस ऊँची चौकी पर चढ़कर वह सहज समाधि में स्थित हो गया—
+**English Line Meaning:** Climbing that watchpost, he settles naturally into stillness—
+
+> लधाइनि आदी, सामी सुखु सरूप जो।
+**हिन्दी शब्दार्थ:** लधाइनि (पा लिया, खोज निकाला) आदी (आदि, मूल, सनातन), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुखु (आनंद, सुख (पुल्लिंग)) सरूप (निज स्वरूप, असली तत्त्व) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** ladhāini (discovered, attained) ādī (primordial, original), sāmī (poet-signature honoring his guru) sukhu (bliss, peace) sarūpa (true nature, essential Self) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, अपने आदि आत्म-स्वरूप का सुख पा लिया!
+**English Line Meaning:** Claiming the primal joy of real Being, says Saami!
+
+— [श्लोक 202]
+
+#### श्लोक 203 (san_0570 book p.172 (PDF p.392), Gurmukh (Alif) #203)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु जंहिं कियो, अंतर मुखु अदब सां,
+> सहजी सुपिरिनि जो, तंहिं परलाउ पियो,
+> ॾिसी ॿुधी कीनकी, बाणीअ चती बियो,
+> संसो भरमु वियो, झूलि झरोखनि में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+अदब से अंतर्मुख हुआ, जो गुरमुख सुजान,
+सहज प्रियतम-छवि पड़ी, खुला निज पहचान;
+दूजा न देखा न सुना, स्पष्ट वाणी-संदेश—
+संशय गया झरोखे झूल, शांत अटल निवेश!
+
+**Full English Meaning:**
+Turn humbly inward with respect and watch the mirror clear:
+The Beloved's own reflection drops straight inside right here.
+Zero second face stays left to chase or listen for—
+Doubt vanishes as peace swings gently past the window-door.
+
+**व्याख्या (Hindi Explanation):** विनम्र अंतर्मुखता भीतर प्रियतम की छवि उतारती है और संशय दूर होते ही मन झरोखे में झूलने लगता है।
+
+**Explanation (English):** Courteous inwardness mirrors the Beloved clearly until doubt lifts and ease swings free.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु जंहिं कियो, अंतर मुखु अदब सां,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) कियो (किया, अपनाया), अंतर (हृदय, अंतःकरण, भीतर) मुखु (द्वार, दिशा, चेहरा) अदब (आदर, विनय, श्रद्धा) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) jaṁhiṁ (who, which (oblique)) kiyo (made, claimed), aṁtara (within, inner heart) mukhu (face, direction) adaba (reverence, humble respect) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** जिसने विनम्र विनय (अदब) के साथ अपने आप को अंतर्मुखी कर लिया,
+**English Line Meaning:** Whoever turned gently inward with courteous respect,
+
+> सहजी सुपिरिनि जो, तंहिं परलाउ पियो,
+**हिन्दी शब्दार्थ:** सहजी (सहज ही, सरलता से) सुपिरिनि (प्रियतम, प्रभु) जो (का (पुल्लिंग संबंध) / वह जो), तंहिं (उसने, उस (तिर्यक)) परलाउ (प्रतिबिंब, उज्ज्वल झलक) पियो (हो गया, पड़ा, लगा),
+**English Gloss:** sahajī (effortlessly, naturally) supirini (the Beloved) jo (of (masc.) / who), taṁhiṁ (that one, he/she) paralāu (bright reflection) piyo (became, fell into),
+**हिन्दी पंक्ति-अर्थ:** उसके भीतर सहज ही प्रियतम का उज्ज्वल प्रतिबिंब उतर आया;
+**English Line Meaning:** Caught the Beloved's effortless reflection glowing right inside;
+
+> ॾिसी ॿुधी कीनकी, बाणीअ चती बियो,
+**हिन्दी शब्दार्थ:** ॾिसी (देखता है, देखकर) ॿुधी (सुनकर, सुनी (स्त्री.)) कीनकी (कुछ भी नहीं, बिल्कुल नहीं), बाणीअ (वाणी से (सद्गुरु की)) चती (बावली, पागल (कुतिया)) बियो (दूसरा, अन्य),
+**English Gloss:** ɗisī (sees, perceives) ɓudhī (heard, listened (fem.)) kīnakī (nothing at all), bāṇīa (by the Word) catī (rabid, mad) biyo (other, separate),
+**हिन्दी पंक्ति-अर्थ:** अब स्पष्ट वाणी ने कुछ भी दूसरा देखने-सुनने की आवश्यकता नहीं छोड़ी—
+**English Line Meaning:** Nothing second remains to peek at or overhear—
+
+> संसो भरमु वियो, झूलि झरोखनि में।
+**हिन्दी शब्दार्थ:** संसो (संशय, दुविधा) भरमु (भ्रम, संदेह (पुल्लिंग)) वियो (चला गया, मिट गया), झूलि (आनंद में डोलता, झूलता) झरोखनि (जालीदार खिड़कियों में) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** saṁso (doubt, hesitation) bharmu (illusion, delusion) viyo (went away, vanished), jhūli (swinging peacefully) jharokhani (lattice windows) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और सारा संशय-भ्रम हटते ही वह हृदय के झरोखों में आनंद से झूलता रहता है!
+**English Line Meaning:** Doubt gone, he swings peacefully across the lattice windows!
+
+— [श्लोक 203]
+
+#### श्लोक 204 (san_0570 book p.172 (PDF p.392), Gurmukh (Alif) #204)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु नरु गियानी, कोड़नि में को हिकड़ो,
+> कथी जंहिं कलिपत रे, हासिलु हक़ानी,
+> रहे अलिपु जगत में, सामी सैलानी,
+> पिरिनि रे पिरानी, ख़ाली ॾिसे कोनको।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+करोड़ों में को एक ही, गुरमुख सच्चा ज्ञानी,
+बिन कल्पना सत्य पाया, हासिल-हक़ कहानी;
+अलिप सैलानी बन घूमे, सामी सब संसार—
+प्राणी एक न ख़ाली दिखे, प्रियतम बिन आधार!
+
+**Full English Meaning:**
+One wise Gurmukh walks unbowed among ten million folk,
+Speaking plain reality free of daydreams or cloak.
+Strolling spotless through the town, says Saami, light and free—
+Not a single breathing soul sits empty of Divinity.
+
+**व्याख्या (Hindi Explanation):** सच्चा यात्री संसार को एक खुला उद्यान देखता है—जहाँ कोई भी प्राणी प्रियतम से रिक्त नहीं है।
+
+**Explanation (English):** A free seeker sees zero creature empty of the Beloved anywhere along the road.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु नरु गियानी, कोड़नि में को हिकड़ो,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) नरु (पुरुष, मानव) गियानी (ज्ञानी, आत्मवेत्ता), कोड़नि (करोड़ों की संख्या में) में (भीतर, स्थान-वाचक परसर्ग) को (कोई (पुल्लिंग)) हिकड़ो (कोई एक, अकेला),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) naru (man, mortal) giyānī (wise knower, sage), koṛani (ten million, millions) meṁ (in, within) ko (someone, any) hikaṛo (one single, a lone),
+**हिन्दी पंक्ति-अर्थ:** करोड़ों में कोई एक ही सच्चा ज्ञानी गुरमुख होता है,
+**English Line Meaning:** Just one genuinely wise Gurmukh walks among ten million—
+
+> कथी जंहिं कलिपत रे, हासिलु हक़ानी,
+**हिन्दी शब्दार्थ:** कथी (कथित/गढ़ी हुई बातें, काट डालीं) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) कलिपत (मन से गढ़ा हुआ, काल्पनिक) रे (बिना, रहित (सिंधी)), हासिलु (प्राप्ति, वास्तविक उपलब्धि) हक़ानी (सत्यनिष्ठ, ईश-प्रेमी),
+**English Gloss:** kathī (contrived tales, cut through) jaṁhiṁ (who, which (oblique)) kalipata (imagined, mentally fabricated) re (without), hāsilu (real attainment, truth) haqānī (true to God),
+**हिन्दी पंक्ति-अर्थ:** जिसने कल्पना के बिना सत्य की वास्तविक उपलब्धि (हासिल-हक़ानी) पा ली हो;
+**English Line Meaning:** Speaking pure reality free of daydreaming;
+
+> रहे अलिपु जगत में, सामी सैलानी,
+**हिन्दी शब्दार्थ:** रहे (रहता है, टिका रहता है) अलिपु (अलिप्त, निष्कलंक) जगत (संसार, विश्व) में (भीतर, स्थान-वाचक परसर्ग), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सैलानी (मुक्त विचरणशील),
+**English Gloss:** rahe (remains, abides) alipu (untouched, unstained) jagata (cosmos, world) meṁ (in, within), sāmī (poet-signature honoring his guru) sailānī (free-roving),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वह निर्लेप यात्री (सैलानी) बनकर जगत में घूमता है—
+**English Line Meaning:** Roasting zero roots, he roams unstained like a free traveler, says Saami—
+
+> पिरिनि रे पिरानी, ख़ाली ॾिसे कोनको।
+**हिन्दी शब्दार्थ:** पिरिनि (प्रियतम, आराध्य ईश्वर) रे (बिना, रहित (सिंधी)) पिरानी (जीवधारी, सांसारिक प्राणी), ख़ाली (रीती, कोरी, सारहीन) ॾिसे (देखता है) कोनको (कोई भी नहीं)।
+**English Gloss:** pirini (the Beloved, dear Lord) re (without) pirānī (breathing creature), khālī (empty, hollow) ɗise (sees, beholds) konako (no one at all).
+**हिन्दी पंक्ति-अर्थ:** और उसे एक भी प्राणी ऐसा नहीं दिखता जो प्रियतम से ख़ाली हो!
+**English Line Meaning:** Spotting not one living creature empty of the Beloved!
+
+— [श्लोक 204]
+
+#### श्लोक 205 (san_0570 book p.173 (PDF p.393), Gurmukh (Alif) #205)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु मोड़ी मनु, सामी लायो लख में,
+> बिना सार वचन जी, कंहिंखे ॾिई न कनु,
+> पालाएनि परुची करे, अलिप आतम धनु,
+> सदाईं परसनु, रहे पांहिंजे हाल में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+मन मोड़ सामी जोड़ दिया, गुरमुख ने अलख साथ,
+सार-वचन बिन सुने नहीं, कोई भी फ़िज़ूल बात;
+संतोष से पाला निर्लेप, पावन आतम-धन—
+सदा प्रसन्न अपने हाल, निर्मल शांत मन!
+
+**Full English Meaning:**
+Swing the wandering mind right back and rivet it on grace,
+Closing both ears tightly to loud chatter round the place.
+Gladly tending stainless wealth inside the Self alone—
+Forever cheerful, says Saami, serene upon your throne.
+
+**व्याख्या (Hindi Explanation):** व्यर्थ बातों पर कान न देना और सार-वचन सहेजना ही सदा प्रसन्न रहने का सरल नुस्खा है।
+
+**Explanation (English):** Filtering out idle talk to guard essential wealth keeps daily life steadily cheerful.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु मोड़ी मनु, सामी लायो लख में,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) मोड़ी (मोड़कर, फेरकर) मनु (चित्त, मन (पुल्लिंग)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) लायो (लगाया, प्रज्वलित किया) लख (दृष्टि, पहचान / लाखों) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) moṛī (turning aside) manu (mind (masc.)), sāmī (poet-signature honoring his guru) lāyo (kindled, fixed) lakha (glimpse, vision / myriad) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, गुरमुख ने मन को बाहर से मोड़कर अलख में लगा दिया,
+**English Line Meaning:** Turning the mind back inward, the Gurmukh locks it on the Unseen, says Saami;
+
+> बिना सार वचन जी, कंहिंखे ॾिई न कनु,
+**हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) सार (सार-तत्त्व, असली निचोड़) वचन (वचन, उपदेश, वाक्य) जी (की (स्त्रीलिंग संबंध)), कंहिंखे (किसी को) ॾिई (देकर, प्रदान करके) न (नहीं, मत) कनु (ध्यान, श्रवण, कान),
+**English Gloss:** binā (without, other than) sāra (essence, living core) vacana (words, utterances) jī (of (fem.)), kaṁhiṁkhe (to anyone) ḍ̱iī (giving, granting) na (not, do not) kanu (ear, listening heed),
+**हिन्दी पंक्ति-अर्थ:** सार-वचन के सिवा वह किसी भी व्यर्थ बात को कान नहीं देता;
+**English Line Meaning:** He lends zero ear to any rumor outside words of essence;
+
+> पालाएनि परुची करे, अलिप आतम धनु,
+**हिन्दी शब्दार्थ:** पालाएनि (सहेजता है, रक्षा करता है) परुची (संतुष्ट होकर, राजी होकर) करे (करके / करता है), अलिप (निर्मल, अस्पृष्ट, असंग) आतम (आत्म-तत्त्व, निज स्वरूप) धनु (संपत्ति, धन-दौलत),
+**English Gloss:** pālāeni (guards, nurtures) parucī (content, reconciled, glad) kare (having done / makes), alipa (stainless, untouched) ātama (the inner Self, soul) dhanu (wealth, riches),
+**हिन्दी पंक्ति-अर्थ:** संतुष्ट होकर उसने निर्लेप आत्म-धन की रक्षा और पोषण किया—
+**English Line Meaning:** Gladly guarding and growing his stainless wealth of the Self—
+
+> सदाईं परसनु, रहे पांहिंजे हाल में।
+**हिन्दी शब्दार्थ:** सदाईं (सदा, निरंतर) परसनु (प्रसन्न, हर्षित), रहे (रहता है, टिका रहता है) पांहिंजे (अपने (तिर्यक रूप)) हाल (अवस्था, मनोदशा, मौज) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sadāīṁ (always, constantly) parasanu (delighted, pleased), rahe (remains, abides) pāṁhiṁje (one's own (oblique)) hāla (mood, inner state) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और अब सदा प्रसन्न रहकर अपने सहज हाल में जीता है!
+**English Line Meaning:** Forever cheerful and light inside his own plain state!
+
+— [श्लोक 205]
+
+#### श्लोक 206 (san_0570 book p.173 (PDF p.393), Gurmukh (Alif) #206)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु रिझायो, महा पुरखु महब्बत सां,
+> जाण वञाई पांहिंजी, आगिया मंझि आयो,
+> सहजी तंहिंखे सतिगुरुअ, अलखु लकायो,
+> सामी समायो, जल पपोटो जल में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+प्रेम से रिझा लिया, महापुरुष सद्गुरु देव,
+अक्ल भुला आज्ञा में आया, छोड़ी निज की टेव;
+सहज अलख दिखा दिया, मिटा जगत का छल—
+सामी समाया ज्यों बुदबुदा, जल में मिल गया जल!
+
+**Full English Meaning:**
+Honest love delighted the noble Guru through and through,
+Dropping smarts to step beneath His quiet will so true.
+Easily the Unseen shone plain without a fuss or seam—
+Melting back, says Saami, like a bubble in the stream.
+
+**व्याख्या (Hindi Explanation):** प्रेम और आज्ञा-पालन से गुरु प्रसन्न होते हैं—फिर जल-बुलबुले जैसा अभेद विलय सहज हो जाता है।
+
+**Explanation (English):** Love and willingness please the Guru until the ego melts like a bubble into water.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु रिझायो, महा पुरखु महब्बत सां,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) रिझायो (प्रसन्न किया, रिझा लिया), महा (अत्यंत, महान) पुरखु (परम पुरुष, आत्मा) महब्बत (दिव्य प्रेम, अनुराग) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) rijhāyo (delighted, charmed), mahā (great, utterly) purakhu (Supreme Being, Purusha) mahabbata (divine Love) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** गुरमुख ने सच्चे प्रेम से महापुरुष सद्गुरु को प्रसन्न कर लिया,
+**English Line Meaning:** With honest love the Gurmukh delighted the great noble Guru,
+
+> जाण वञाई पांहिंजी, आगिया मंझि आयो,
+**हिन्दी शब्दार्थ:** जाण (भेद-बुद्धि, समझ, अनुमान) वञाई (खो देता है, व्यर्थ बिताता है) पांहिंजी (अपनी (स्त्रीलिंग)), आगिया (आदेश, रज़ा, प्रभु-मर्ज़ी) मंझि (भीतर, के बीच में) आयो (आया, पड़ गया),
+**English Gloss:** jāṇa (measure, distinction) vañāī (wastes, loses) pāṁhiṁjī (one's own (fem.)), āgiyā (command, Divine Will) maṁjhi (within, inside) āyo (came, fell into),
+**हिन्दी पंक्ति-अर्थ:** अपनी चतुराई भुलाकर वह पूर्णतः उनकी आज्ञा में समा गया;
+**English Line Meaning:** Dropping self-cleverness to step gladly under His Will;
+
+> सहजी तंहिंखे सतिगुरुअ, अलखु लकायो,
+**हिन्दी शब्दार्थ:** सहजी (सहज ही, सरलता से) तंहिंखे (उसे, उस साधक को) सतिगुरुअ (सद्गुरु ने), अलखु (अदृश्य, अगोचर) लकायो (प्रत्यक्ष देखा, झाँक कर लखा),
+**English Gloss:** sahajī (effortlessly, naturally) taṁhiṁkhe (to him, to that one) satigurua (by the true Guru), alakhu (Unseen, Imperceptible) lakāyo (glimpsed, spotted shining),
+**हिन्दी पंक्ति-अर्थ:** सद्गुरु ने सहज ही उसे उस अलख तत्व का प्रत्यक्ष दर्शन करा दिया—
+**English Line Meaning:** Easily the true Guru flashed the Unseen plain before him—
+
+> सामी समायो, जल पपोटो जल में।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) समायो (समा गया, विलीन हुआ), जल (पानी (यहाँ मृगतृष्णा का मिथ्या जल)) पपोटो (पानी का बुलबुला) जल (पानी (यहाँ मृगतृष्णा का मिथ्या जल)) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sāmī (poet-signature honoring his guru) samāyo (merged, dissolved into), jala (water (mirage water)) papoṭo (water-bubble) jala (water (mirage water)) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, जैसे जल का बुलबुला जल में घुल जाता है, वह उसी में समा गया!
+**English Line Meaning:** Melting home like a water-bubble back inside water, says Saami!
+
+— [श्लोक 206]
+
+#### श्लोक 207 (san_0570 book p.173 (PDF p.393), Gurmukh (Alif) #207)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु लधो घरु, बाणीअ गियाति गुरुअ जी,
+> मिटायाइनि मन मूं, सामी दुखु डमरु,
+> आतम पदु अमरु, पाई परुचो पाण में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख ने पाया निज घर, गुरु-ज्ञान के साथ,
+मिटाया दुख-डमरू मन से, सामी धरा हाथ;
+अमर आतम-पद पाकर, परुचा अपने माँहि—
+अब न भटके दर-दर कहीं, अखंड शांति-छाँहि!
+
+**Full English Meaning:**
+By Guru-word the Gurmukh stepped back inside his house,
+Silencing sorrow's rattling drum quiet as a mouse.
+Claiming the undying Self, says Saami, calm and free—
+He rests complete right where he stands in quiet serenity.
+
+**व्याख्या (Hindi Explanation):** गुरु-ज्ञान असली घर दिखाकर मन का शोर बंद करता है और अमर आत्म-शांति सौंपता है।
+
+**Explanation (English):** Guru-wisdom shows the real house, silences grief's racket, and gives undying rest.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु लधो घरु, बाणीअ गियाति गुरुअ जी,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) लधो (पा लिया, खोज निकाला) घरु (घर, देह या आत्म-धाम), बाणीअ (वाणी से (सद्गुरु की)) गियाति (आत्म-ज्ञान, तत्व-बोध) गुरुअ (गुरु ने) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) ladho (found, attained) gharu (house, inner home), bāṇīa (by the Word) giyāti (spiritual wisdom, insight) gurua (by the Guru) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** सद्गुरु के ज्ञान-वचन से गुरमुख ने अपना असली घर खोज निकाला,
+**English Line Meaning:** Guided by the Guru's wisdom-word, the Gurmukh found his real house,
+
+> मिटायाइनि मन मूं, सामी दुखु डमरु,
+**हिन्दी शब्दार्थ:** मिटायाइनि (पूरी तरह हटा दिया, साफ़ किया) मन (हृदय, अंतःकरण) मूं (भीतर से, में से), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) दुखु (पीड़ा, व्यथा, संताप) डमरु (उथल-पुथल, शोर, विघ्न),
+**English Gloss:** miṭāyāini (wiped completely out) mana (mind, heart) mūṁ (from inside, out of), sāmī (poet-signature honoring his guru) dukhu (ache, sorrow) ḍamaru (uproar, commotion),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, मन से दुख और कोलाहल का सारा डमरू मिटा दिया—
+**English Line Meaning:** Wiping sorrow's noisy drum clean out of the mind, says Saami—
+
+> आतम पदु अमरु, पाई परुचो पाण में।
+**हिन्दी शब्दार्थ:** आतम (आत्म-तत्त्व, निज स्वरूप) पदु (स्थान, आध्यात्मिक अवस्था) अमरु (अविनाशी, मृत्यु-रहित), पाई (डालकर, पहनकर, प्राप्त करके) परुचो (संतुष्ट, राजी, तृप्त) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** ātama (the inner Self, soul) padu (state, station) amaru (undying, immortal), pāī (having placed/put, attaining) paruco (content, fulfilled) pāṇa (self, the true Self) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और अमर आत्म-पद पाकर अपने आप में ही पूर्ण संतुष्ट हो गया!
+**English Line Meaning:** Claiming the deathless Self-state to rest content inside himself!
+
+— [श्लोक 207]
+
+#### श्लोक 208 (san_0570 book p.174 (PDF p.394), Gurmukh (Alif) #208)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु पदु पातो, अलिप आकाश जो,
+> ममत मिटाई मन जी, सामी रंगि रातो,
+> साहिबु सुञातो, चीटीअ अऊं कुंजर में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख ने पद पाया ऊँचा, निर्लेप आकाश,
+ममता मिटाई सामी रँगा, प्रेम-रंग प्रकाश;
+चींटी और गजराज में, साहिब लिया पहचान—
+कण-कण में वही मालिक, सहज सत्य समान!
+
+**Full English Meaning:**
+Claiming the lofty stainless sky, erasing clinging clean,
+He soaked bright red in Love's own dye, calm and serene.
+Spotting the exact same Master in ant and elephant—
+No split survives, says Saami, inside his vision's tent.
+
+**व्याख्या (Hindi Explanation):** आकाश जैसा पद मिलते ही ममता झड़ जाती है और चींटी-हाथी में एक ही स्वामी दिखता है।
+
+**Explanation (English):** Sky-like freedom ends clinging and unveils one Master inside ant and elephant alike.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु पदु पातो, अलिप आकाश जो,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) पदु (स्थान, आध्यात्मिक अवस्था) पातो (पाया, प्राप्त किया), अलिप (निर्मल, अस्पृष्ट, असंग) आकाश (नभ, गगन, शून्य विस्तार) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) padu (state, station) pāto (obtained, reached), alipa (stainless, untouched) ākāśa (open sky, vast ether) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** गुरमुख ने निर्लेप आकाश जैसा उच्च परम पद पा लिया,
+**English Line Meaning:** The Gurmukh claimed the high station of the spotless sky,
+
+> ममत मिटाई मन जी, सामी रंगि रातो,
+**हिन्दी शब्दार्थ:** ममत (ममता, 'मेरापन', आसक्ति) मिटाई (मिटाकर, समाप्त करके) मन (हृदय, अंतःकरण) जी (की (स्त्रीलिंग संबंध)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रंगि (रंग में, प्रेम-रस में) रातो (रंगा हुआ, अनुरक्त),
+**English Gloss:** mamata (mineness, clinging attachment) miṭāī (erasing, wiping out) mana (mind, heart) jī (of (fem.)), sāmī (poet-signature honoring his guru) raṁgi (in the color, hue) rāto (dyed, steeped in hue),
+**हिन्दी पंक्ति-अर्थ:** मन की ममता मिटाकर वह, सामी कहते हैं, दिव्य प्रेम-रंग में रँग गया—
+**English Line Meaning:** Wiping clinging out to soak deep in Love's bright dye, says Saami—
+
+> साहिबु सुञातो, चीटीअ अऊं कुंजर में।
+**हिन्दी शब्दार्थ:** साहिबु (स्वामी, प्रभु, परमेश्वर) सुञातो (पहचान लिया, जाना), चीटीअ (नन्हीं चींटी, पिपीलिका) अऊं (और, तथा (संयोजक)) कुंजर (हाथी, गजराज) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sāhibu (Lord, Sovereign Master) suñāto (recognized, knew directly), cīṭīa (tiny ant) aūṁ (and, as well as) kuṁjara (elephant) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और चींटी तथा हाथी दोनों में उसी एक स्वामी को पहचान लिया!
+**English Line Meaning:** Recognizing one identical Lord inside both ant and elephant!
+
+— [श्लोक 208]
+
+#### श्लोक 209 (san_0570 book p.174 (PDF p.394), Gurmukh (Alif) #209)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु लधो लअलु, अमोलु अंदर मूं,
+> मिली साध संगति सां, सामी थियो निहालु,
+> कटिसी कलिपत कालु, समाणो सरूप में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+भीतर से ही पा लिया, गुरमुख अनमोल लाल,
+साधू-संग मिल सामी हुआ, कृतार्थ और निहाल;
+कल्पना का काल काटके, समाया निज सरूप—
+मिट गया सब अँधियारा, उठी अखंड धूप!
+
+**Full English Meaning:**
+Right inside his own chest he struck a ruby past all price,
+Blossoming beside true saints with zero compromise.
+Slicing phantom time clean off to fold inside real Form—
+He steps out safe, says Saami, above the turning storm.
+
+**व्याख्या (Hindi Explanation):** अमूल्य लाल कहीं बाहर नहीं—सत्संग की रोशनी में अपने ही भीतर मिलता है।
+
+**Explanation (English):** The priceless ruby waits right inside; good company lights it up and ends phantom time.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु लधो लअलु, अमोलु अंदर मूं,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) लधो (पा लिया, खोज निकाला) लअलु (लाल मणि, बहुमूल्य माणिक्य), अमोलु (अमूल्य, अनमोल, दुर्लभ) अंदर (भीतर, अंतःकरण) मूं (भीतर से, में से),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) ladho (found, attained) laalu (ruby, precious crimson gem), amolu (priceless, rare) aṁdara (inside, within) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** गुरमुख ने अपने ही भीतर से अनमोल लाल रत्न खोज निकाला,
+**English Line Meaning:** The Gurmukh dug the priceless ruby right from inside himself;
+
+> मिली साध संगति सां, सामी थियो निहालु,
+**हिन्दी शब्दार्थ:** मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) थियो (हुआ (होना का भूतकाल)) निहालु (कृतार्थ, परम प्रसन्न, धन्य),
+**English Gloss:** milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), sāmī (poet-signature honoring his guru) thiyo (became, came to be) nihālu (blessed, overjoyed),
+**हिन्दी पंक्ति-अर्थ:** साधु-संगति में लगकर, सामी कहते हैं, वह धन्य और निहाल हो गया—
+**English Line Meaning:** Joining saintly company, he blossomed wholly blessed, says Saami—
+
+> कटिसी कलिपत कालु, समाणो सरूप में।
+**हिन्दी शब्दार्थ:** कटिसी (काटकर, नष्ट करके) कलिपत (मन से गढ़ा हुआ, काल्पनिक) कालु (काल, मृत्यु), समाणो (लीन हुआ, घुल-मिल गया) सरूप (निज स्वरूप, असली तत्त्व) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** kaṭisī (slicing off, severing) kalipata (imagined, mentally fabricated) kālu (Death, Time), samāṇo (merged, melted into) sarūpa (true nature, essential Self) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और कल्पना का काल काटकर सीधे अपने वास्तविक स्वरूप में समा गया!
+**English Line Meaning:** Slicing phantom time away to merge cleanly into true Being!
+
+— [श्लोक 209]
+
+#### श्लोक 210 (san_0570 book p.174 (PDF p.394), Gurmukh (Alif) #210)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु सभि सतियो, लेखो कढी जीअ मूं,
+> मिली साध संगति सां, आतम रसु पीतो,
+> सामी सारु कथियो, चखी ॿधाइनि गंढि में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख ने सब फेंक दिए, लेखे जी के आज,
+साधु-संग मिल पी लिया, आतम-रस सरताज;
+चखकर सच्चा सार सामी, बाँध लिया है गाँठ—
+अक्षय पूँजी पास रही, खुल गया ज्ञान-पाँठ!
+
+**Full English Meaning:**
+Pitch every stale account sheet clean outside the heart's door,
+Drink deep of Self-nectar upon a saintly floor.
+Tasting genuine essence to tie it safe inside your knot—
+Wealth that stays, says Saami, untouched by rust or rot.
+
+**व्याख्या (Hindi Explanation):** जी से पुराने हिसाब निकलें तभी आत्म-रस की असली पूँजी गाँठ में बँधती है।
+
+**Explanation (English):** Dropping stale scorecards makes room to taste and tie up lasting inner wealth.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु सभि सतियो, लेखो कढी जीअ मूं,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) सभि (सभी (बहुवचन)) सतियो (त्याग दिया, बाहर निकाला), लेखो (हिसाब, बही-खाता) कढी (निकालकर, हटाकर) जीअ (जीव, प्राण (तिर्यक रूप)) मूं (भीतर से, में से),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) sabhi (all (pl.)) satiyo (cast out, tossed clean), lekho (ledger, tally) kaḍhī (driving out, removing) jīa (soul, living being) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** गुरमुख ने अपने मन से सारे पुराने हिसाब-लेखे साफ़ बाहर फेंक दिए,
+**English Line Meaning:** The Gurmukh threw every old ledger clean out of his heart,
+
+> मिली साध संगति सां, आतम रसु पीतो,
+**हिन्दी शब्दार्थ:** मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), आतम (आत्म-तत्त्व, निज स्वरूप) रसु (रस, आनंद, स्वाद) पीतो (पिया, पान किया),
+**English Gloss:** milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), ātama (the inner Self, soul) rasu (nectar, savor) pīto (drank, quaffed),
+**हिन्दी पंक्ति-अर्थ:** साधु-संगति में जुड़कर उसने आत्मा का अमृत रस भरकर पिया—
+**English Line Meaning:** Drinking Self-nectar deeply inside saintly company—
+
+> सामी सारु कथियो, चखी ॿधाइनि गंढि में।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सारु (सच्चा, सारभूत, वास्तविक) कथियो (कहा, व्यक्त किया), चखी (आस्वाद लेकर, चखकर) ॿधाइनि (बाँध लिया, सँभालकर रखा) गंढि (गाँठ (अज्ञान की ग्रंथि)) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sāmī (poet-signature honoring his guru) sāru (true, essential, genuine) kathiyo (tasted, named true), cakhī (tasting, savoring) ɓadhāini (tied safe, knotted) gaṁḍhi (knot (of ignorance)) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और, सामी कहते हैं, सच्चे सार को चखकर उसे कसकर अपनी गाँठ में बाँध लिया!
+**English Line Meaning:** Tasting true essence and knotting it safe in his bundle, says Saami!
+
+— [श्लोक 210]
+
+#### श्लोक 211 (san_0570 book p.175 (PDF p.395), Gurmukh (Alif) #211)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुरमुखु सलाहें, सदाईं सति संग खे,
+> ॾिनो जंहिं गुर गियाति सां, मुंहु मढ़ीअ पाई,
+> ममता मिटाई, सामी चढ़ियो सीर ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरमुख सदा सराहता है, सच्चे सतसंग-भाव,
+गुर-ज्ञान से कुटिया मुड़ा, छूटा भटकन-चाव;
+ममता सारी मिटा सामी, चढ़ा गहरी धार—
+निर्भय जीवन पार हुआ, मिटा जगत का भार!
+
+**Full English Meaning:**
+True Gurmukhs praise good company across every passing day,
+Facing the saints' small hut along the Guru's steady ray.
+Clearing clinging out to ride the river's deepest lane—
+Easy flows the crossing, says Saami, light of strain.
+
+**व्याख्या (Hindi Explanation):** सत्संग के प्रति कृतज्ञता और ममता-त्याग साधक को सहज ही मुख्य धारा पर ले आते हैं।
+
+**Explanation (English):** Gratitude for good company paired with dropping clinging keeps life in midstream.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुरमुखु सलाहें, सदाईं सति संग खे,
+**हिन्दी शब्दार्थ:** गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) सलाहें (प्रशंसा करते हैं, गुण गाते हैं), सदाईं (सदा, निरंतर) सति (सत्य, यथार्थ, वास्तविक) संग (साथ, सान्निध्य, सहवास) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** gurumukhu (guru-centered awakened seeker) salāheṁ (praise, sing glory), sadāīṁ (always, constantly) sati (true, real) saṁga (company, fellowship) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** सच्चा गुरमुख सदा ही सच्चे सत्संग की प्रशंसा और यश गाता है,
+**English Line Meaning:** The true Gurmukh praises genuine company every single day—
+
+> ॾिनो जंहिं गुर गियाति सां, मुंहु मढ़ीअ पाई,
+**हिन्दी शब्दार्थ:** ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) गुर (गुरु, मार्गदर्शक) गियाति (आत्म-ज्ञान, तत्व-बोध) सां (साथ, द्वारा (करण परसर्ग)), मुंहु (मुख, चेहरा, दिशा) मढ़ीअ (संत-कुटिया, आश्रम की ओर) पाई (डालकर, पहनकर, प्राप्त करके),
+**English Gloss:** ɗino (recognized, gave) jaṁhiṁ (who, which (oblique)) gura (teacher, spiritual master) giyāti (spiritual wisdom, insight) sāṁ (with, by means of), muṁhu (face, front) maṛhīa (toward the hermitage) pāī (having placed/put, attaining),
+**हिन्दी पंक्ति-अर्थ:** जिसने गुरु-ज्ञान पाकर संत-कुटिया की ओर अपना मुख मोड़ा,
+**English Line Meaning:** Facing the humble hermitage with steady Guru-wisdom,
+
+> ममता मिटाई, सामी चढ़ियो सीर ते।
+**हिन्दी शब्दार्थ:** ममता (मेरापन, आसक्ति, अहं-भाव) मिटाई (मिटाकर, समाप्त करके), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चढ़ियो (सवार हुआ, हावी हुआ) सीर (धारा, प्रबल प्रवाह) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** mamatā (possessiveness, attachment) miṭāī (erasing, wiping out), sāmī (poet-signature honoring his guru) caṛhiyo (mounted, overcame, seized) sīra (stream, deep current) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** और ममता मिटाकर, सामी कहते हैं, जीवन की मुख्य धारा पर चढ़ गया!
+**English Line Meaning:** Wiping clinging out to ride the deep midstream, says Saami!
+
+— [श्लोक 211]
+
+#### श्लोक 212 (san_0570 book p.175 (PDF p.395), Gurmukh (Alif) #212)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> अलिप आतम ततु, गुरमुखु लधो घर मूं,
+> मिटायाइनि मन मूं, सामी सभि ममतु,
+> जाॻी सभि जगतु, लथि ॾिनाइनि लख में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+निर्लेप आतम-तत्व मिला, गुरमुख अपने गेह,
+ममता सारी मिट गई, सामी निर्मल स्नेह;
+जागकर देखा सब जगत, अलख के ही माँहि—
+एक ही सत्ता छा रही, कहीं भी दूजा नाहिं!
+
+**Full English Meaning:**
+Right inside his own front door the spotless Essence shone,
+Wiping clinging out until old fog was cleanly gone.
+Waking wide, he saw the whole town nested in the One—
+Zero second shadow left, says Saami, under sun.
+
+**व्याख्या (Hindi Explanation):** घर में मिला आत्म-तत्व आँख खुलते ही पूरे जगत को अलख में समाया दिखा देता है।
+
+**Explanation (English):** Finding Essence indoors unveils the entire world glowing inside the One.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> अलिप आतम ततु, गुरमुखु लधो घर मूं,
+**हिन्दी शब्दार्थ:** अलिप (निर्मल, अस्पृष्ट, असंग) आतम (आत्म-तत्त्व, निज स्वरूप) ततु (तत्त्व, मूल सार), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) लधो (पा लिया, खोज निकाला) घर (निज धाम, अंतःकरण) मूं (भीतर से, में से),
+**English Gloss:** alipa (stainless, untouched) ātama (the inner Self, soul) tatu (essence, root truth), gurumukhu (guru-centered awakened seeker) ladho (found, attained) ghara (home, inner Self-abode) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** गुरमुख ने वह निर्लेप आत्म-तत्व अपने ही घर के भीतर खोज निकाला,
+**English Line Meaning:** The Gurmukh uncovered the spotless Self-essence right at home,
+
+> मिटायाइनि मन मूं, सामी सभि ममतु,
+**हिन्दी शब्दार्थ:** मिटायाइनि (पूरी तरह हटा दिया, साफ़ किया) मन (हृदय, अंतःकरण) मूं (भीतर से, में से), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभि (सभी (बहुवचन)) ममतु (ममता, ममत्व),
+**English Gloss:** miṭāyāini (wiped completely out) mana (mind, heart) mūṁ (from inside, out of), sāmī (poet-signature honoring his guru) sabhi (all (pl.)) mamatu (possessiveness, clinging),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसने अपने मन से सारी ममता और मोह मिटा दिया,
+**English Line Meaning:** Wiping all clinging cleanly out of the mind, says Saami—
+
+> जाॻी सभि जगतु, लथि ॾिनाइनि लख में।
+**हिन्दी शब्दार्थ:** जाॻी (जागकर, चेत कर) सभि (सभी (बहुवचन)) जगतु (जगत, सारा संसार), लथि (उतरकर, विलीन होकर) ॾिनाइनि (सौंप दिया, थमा दिया) लख (दृष्टि, पहचान / लाखों) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** jāɠī (having awakened) sabhi (all (pl.)) jagatu (the world, cosmos), lathi (descending, dissolving into) ɗināini (handed out, passed) lakha (glimpse, vision / myriad) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और जागकर पूरे जगत के भीतर उसी एक अलख की झलक देख ली!
+**English Line Meaning:** Waking to spot the entire world glowing inside that single Unseen!
+
+— [श्लोक 212]
+
+#### श्लोक 213 (san_0570 book p.175 (PDF p.395), Gurmukh (Alif) #213)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> अलिप आतम पदु, मन बुधि वाणीअ कों परे,
+> बिना महर गुरुअ जी, पहुंचे कोन अहदु,
+> समुझी ॾिसु सामी चए, कढी दुखु दरदु,
+> हद परे अनहदु, विरलो को गुरमुखु लखे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+निर्लेप आतम-पद परे, मन-बुद्धि-वाणी से,
+बिन गुरु-मेहर कोई न, पहुँचे अहद के बसे;
+दुख-दर्द निकाल देख सामी, बूझ ले यह सार—
+हद के पार अनहद लखे, विरला गुरमुख यार!
+
+**Full English Meaning:**
+The stainless state floats miles beyond thought, wit, and spoken line;
+Without the Guru's grace no climber meets the One divine.
+Drop your ache and look clear-eyed, says Saami, unconfused—
+Past every border shines the Unstruck only rare hearts choose.
+
+**व्याख्या (Hindi Explanation):** मन-बुद्धि से परे उस 'अहद' और 'अनहद' तक केवल गुरु की मेहर ही पहुँचाती है।
+
+**Explanation (English):** Past mind and border lies Ahad/Anahad—reachable only through the Guru's steady grace.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> अलिप आतम पदु, मन बुधि वाणीअ कों परे,
+**हिन्दी शब्दार्थ:** अलिप (निर्मल, अस्पृष्ट, असंग) आतम (आत्म-तत्त्व, निज स्वरूप) पदु (स्थान, आध्यात्मिक अवस्था), मन (हृदय, अंतःकरण) बुधि (बुद्धि, विवेक) वाणीअ (वचन, अभिव्यक्ति, बोल) कों (से, के प्रति, को (परसर्ग)) परे (दूर, अगम, परे),
+**English Gloss:** alipa (stainless, untouched) ātama (the inner Self, soul) padu (state, station), mana (mind, heart) budhi (intellect, wit) vāṇīa (speech, words) koṁ (from, toward, to) pare (far, beyond),
+**हिन्दी पंक्ति-अर्थ:** निर्लेप आत्म-पद मन, बुद्धि और वाणी—तीनों की पहुँच से परे है,
+**English Line Meaning:** The stainless Self-state stands past mind, intellect, and tongue;
+
+> बिना महर गुरुअ जी, पहुंचे कोन अहदु,
+**हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) महर (कृपा, दया, मेहर) गुरुअ (गुरु ने) जी (की (स्त्रीलिंग संबंध)), पहुंचे (जा पाता है, स्पर्श करता है) कोन (नहीं (निषेध)) अहदु (अद्वितीय एक, परम ईश्वर),
+**English Gloss:** binā (without, other than) mahara (mercy, grace) gurua (by the Guru) jī (of (fem.)), pahuṁce (reaches, attains) kona (not, no) ahadu (Indivisible One (Ahad)),
+**हिन्दी पंक्ति-अर्थ:** सद्गुरु की कृपा के बिना कोई भी उस अद्वितीय एक (अहद) तक नहीं पहुँच सकता;
+**English Line Meaning:** Without the Guru's mercy nobody ever reaches the Indivisible One (Ahad);
+
+> समुझी ॾिसु सामी चए, कढी दुखु दरदु,
+**हिन्दी शब्दार्थ:** समुझी (समझकर, मर्म जानकर) ॾिसु (देखो (आज्ञार्थक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), कढी (निकालकर, हटाकर) दुखु (पीड़ा, व्यथा, संताप) दरदु (पीड़ा, दर्द, व्याधि),
+**English Gloss:** samujhī (understanding, grasping) ɗisu (behold, see) sāmī (poet-signature honoring his guru) cae (says, declares), kaḍhī (driving out, removing) dukhu (ache, sorrow) daradu (pain, ache, sorrow),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, दुख और दर्द निकालकर ज़रा समझदारी से देख तो सही—
+**English Line Meaning:** Set down your aches and look with clear eyes, says Saami—
+
+> हद परे अनहदु, विरलो को गुरमुखु लखे।
+**हिन्दी शब्दार्थ:** हद (सीमा, हद) परे (दूर, अगम, परे) अनहदु (अनहद नाद, अखंड शब्द), विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) लखे (देख-पहचान ले)।
+**English Gloss:** hada (limit, boundary) pare (far, beyond) anahadu (Unstruck Sound, infinite), viralo (rare one, exceptional soul) ko (someone, any) gurumukhu (guru-centered awakened seeker) lakhe (discerns, sees).
+**हिन्दी पंक्ति-अर्थ:** सारी सीमाओं के पार गूँजते उस अनहद को कोई विरला गुरमुख ही देख पाता है!
+**English Line Meaning:** Only a rare Gurmukh sees the boundless Unstruck past every border!
+
+— [श्लोक 213]
+
+#### श्लोक 214 (san_0570 book p.176 (PDF p.396), Gurmukh (Alif) #214)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> अलिप जोति जॻी, गुरगम जंहिंजी घर में,
+> सामी तंहिं सापुरस खे, संसो कोन लॻे,
+> तोड़े लोकु लॻे, तान भी रहे अलिप आकाश जान।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गुरगम से जगी घर में, निर्लेप ज्योति अखंड,
+सामी उस सापुरुष पर, संशय न डाले दंड;
+दुनिया चाहे उलझ पड़े, ताने मारे हजार—
+फिर भी अलिप आकाश-सा, निर्मल रहे अपार!
+
+**Full English Meaning:**
+Once Guru-insight sparks the spotless Lamp inside your room,
+No creeping doubt can touch your sleeve, says Saami, or spell gloom.
+Let noisy crowds pick twenty fights along your quiet street—
+You stay untainted as the sky above the dust and heat.
+
+**व्याख्या (Hindi Explanation):** भीतर अखंड ज्योति जल उठे तो संसार की निंदा या टकराव से भी चित्त आकाश-सा अछूता रहता है।
+
+**Explanation (English):** An inner lit lamp keeps one sky-untouched even when crowds pick fights.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> अलिप जोति जॻी, गुरगम जंहिंजी घर में,
+**हिन्दी शब्दार्थ:** अलिप (निर्मल, अस्पृष्ट, असंग) जोति (दिव्य प्रकाश, ज्योति) जॻी (जल उठी, जाग उठी), गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) जंहिंजी (जिसकी (स्त्री.)) घर (निज धाम, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** alipa (stainless, untouched) joti (divine Light) jaɠī (kindled, blazed), guragama (Guru-guided insight) jaṁhiṁjī (whose (fem.)) ghara (home, inner Self-abode) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** गुरु-गम से जिसके घर में निर्लेप ज्योति प्रज्वलित हो चुकी है,
+**English Line Meaning:** Inside whose house Guru-insight lit the spotless Lamp,
+
+> सामी तंहिं सापुरस खे, संसो कोन लॻे,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) तंहिं (उसने, उस (तिर्यक)) सापुरस (सत्पुरुष, महापुरुष, संत) खे (को (कर्म/संप्रदान परसर्ग)), संसो (संशय, दुविधा) कोन (नहीं (निषेध)) लॻे (प्रतीत होता है, भाता है),
+**English Gloss:** sāmī (poet-signature honoring his guru) taṁhiṁ (that one, he/she) sāpurasa (noble saints, great souls) khe (to, toward), saṁso (doubt, hesitation) kona (not, no) lag̱e (tastes, feels),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उस महापुरुष को कभी कोई संशय नहीं छू सकता—
+**English Line Meaning:** No doubt ever lays a finger on that noble soul, says Saami—
+
+> तोड़े लोकु लॻे, तान भी रहे अलिप आकाश जान।
+**हिन्दी शब्दार्थ:** तोड़े (भले ही, चाहे) लोकु (इहलौकिक जगत) लॻे (प्रतीत होता है, भाता है), तान (ध्यान, लय, संतोष) भी (तथापि, फिर भी) रहे (रहता है, टिका रहता है) अलिप (निर्मल, अस्पृष्ट, असंग) आकाश (नभ, गगन, शून्य विस्तार) जान (समान, जैसा (उपमा))।
+**English Gloss:** toṛe (even though, albeit) loku (this world, earth) lag̱e (tastes, feels), tāna (poise, delight, bliss) bhī (yet, still) rahe (remains, abides) alipa (stainless, untouched) ākāśa (open sky, vast ether) jāna (like, just as).
+**हिन्दी पंक्ति-अर्थ:** चाहे सारी दुनिया ही उससे क्यों न उलझ पड़े, फिर भी वह आकाश की तरह अछूता रहता है!
+**English Line Meaning:** Even if crowds pick fights all around, he stays untouched like the sky!
+
+— [श्लोक 214]
+
+#### श्लोक 215 (san_0570 book p.176 (PDF p.396), Gurmukh (Alif) #215)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> आतम पदु अगाध, गुरमुखु लधो घर मूं,
+> पाणु वञायो निंद में, सो जाॻी आयो यादि,
+> मिटी विई मन मूं, सामी सभि अपाधि,
+> सुतह सिधि समाधि, लॻी रही लख में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+गहन अथाह आतम-पद, गुरमुख घर में पाय,
+नींद में जो खोया था, जागते याद सुहाय;
+मिट गईं सब उपाधियाँ, सामी मन से आज—
+सहज सिद्ध समाधि लगी, अलख-अखंड राज!
+
+**Full English Meaning:**
+The bottomless Self-state turned up right on the kitchen floor;
+What slipped away inside sleep flashed back bright as before.
+Every burden drained clear out, says Saami, light and still—
+Natural absorption settled calm past effort or will.
+
+**व्याख्या (Hindi Explanation):** आत्म-बोध कोई नई खोज नहीं—नींद में भूले अपने ही घर को जागकर याद कर लेना है।
+
+**Explanation (English):** Awakening invents nothing new; it simply remembers who we forgot during sleep.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> आतम पदु अगाध, गुरमुखु लधो घर मूं,
+**हिन्दी शब्दार्थ:** आतम (आत्म-तत्त्व, निज स्वरूप) पदु (स्थान, आध्यात्मिक अवस्था) अगाध (अथाह, अपार, अगाध), गुरमुखु (गुरु के बताए मार्ग पर चलने वाला) लधो (पा लिया, खोज निकाला) घर (निज धाम, अंतःकरण) मूं (भीतर से, में से),
+**English Gloss:** ātama (the inner Self, soul) padu (state, station) agādha (fathomless, boundless), gurumukhu (guru-centered awakened seeker) ladho (found, attained) ghara (home, inner Self-abode) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** अथाह और गहन आत्म-पद को गुरमुख ने अपने ही घर में खोज निकाला,
+**English Line Meaning:** The fathomless Self-state surfaced right at home for the Gurmukh;
+
+> पाणु वञायो निंद में, सो जाॻी आयो यादि,
+**हिन्दी शब्दार्थ:** पाणु (स्वयं, अपना आपा) वञायो (खो दिया, विस्मृत हुआ) निंद (नींद, मोह की निद्रा) में (भीतर, स्थान-वाचक परसर्ग), सो (वह, वही) जाॻी (जागकर, चेत कर) आयो (आया, पड़ गया) यादि (स्मरण, याद),
+**English Gloss:** pāṇu (self, one's own Self) vañāyo (misplaced, forgot) ninda (sleep, slumber of delusion) meṁ (in, within), so (that one, he) jāɠī (having awakened) āyo (came, fell into) yādi (memory, heed),
+**हिन्दी पंक्ति-अर्थ:** नींद में जो अपना आप खो गया था, जागते ही वह तुरंत याद आ गया;
+**English Line Meaning:** What got misplaced during sleep snapped straight back on waking;
+
+> मिटी विई मन मूं, सामी सभि अपाधि,
+**हिन्दी शब्दार्थ:** मिटी (मिट गई (स्त्री.)) विई (पड़ी-बँधी रही) मन (हृदय, अंतःकरण) मूं (भीतर से, में से), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभि (सभी (बहुवचन)) अपाधि (उपाधि, झंझट, मानसिक बाधा),
+**English Gloss:** miṭī (vanished (fem.)) viī (waited, stayed) mana (mind, heart) mūṁ (from inside, out of), sāmī (poet-signature honoring his guru) sabhi (all (pl.)) apādhi (nagging burden, overlay),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, मन से सारी उपाधि और बोझ मिट गए—
+**English Line Meaning:** Every nagging burden drained out of the mind, says Saami—
+
+> सुतह सिधि समाधि, लॻी रही लख में।
+**हिन्दी शब्दार्थ:** सुतह (स्वतः, अपने आप, सहज ही) सिधि (सफल, सिद्ध, साकार जैसी) समाधि (समाधि, गहन शांति), लॻी (पहुँचा, लग गया (ध्यान)) रही (रही (स्त्री.)) लख (दृष्टि, पहचान / लाखों) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** sutaha (by itself, effortlessly) sidhi (realized, made real) samādhi (stillness, samadhi), laɠī (reached, united, fixed) rahī (remained (fem.)) lakha (glimpse, vision / myriad) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और अलख में सहज सिद्ध समाधि निरंतर लगी रह गई!
+**English Line Meaning:** Leaving effortless, ripened stillness locked inside the Unseen!
+
+— [श्लोक 215]
+
+#### श्लोक 216 (san_0570 book p.176 (PDF p.396), Gurmukh (Alif) #216)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> आयो हर हिसे, गुरगम जंहिं गुरमुख जी,
+> पेरु तंहिंजो प्रीत कों, सामी कीन खसे,
+> रातियूं ॾींहां ॾिसे, सनमुखु सुपिरिनि खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जिस गुरमुख के हिस्से आए, गुरगम दिव्य विचार,
+प्रीत-पंथ से पैर न फिसले, सामी कभी एक बार;
+रात और दिन हर घड़ी, देखे सम्मुख पीय—
+अटल लगन की डोरी में, बँधा निर्मल जीय!
+
+**Full English Meaning:**
+For one gifted Guru-wisdom as his rightful share,
+Never slips a single step off love's clean thoroughfare.
+Both midnight dark and blazing noon keep the Friend in view—
+Straight ahead forever, says Saami, unwavering and true.
+
+**व्याख्या (Hindi Explanation):** गुरु-गम हाथ आ जाने पर साधक का पैर प्रेम की डगर से कभी नहीं डगमगाता।
+
+**Explanation (English):** Once Guru-insight becomes your portion, footsteps stay firm on love's straight lane.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> आयो हर हिसे, गुरगम जंहिं गुरमुख जी,
+**हिन्दी शब्दार्थ:** आयो (आया, पड़ गया) हर (हर एक, प्रत्येक (घट)) हिसे (भाग, अधिकार, हिस्से में), गुरगम (गुरु-दीक्षा, गुरु-प्राप्त सूक्ष्म विवेक) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) गुरमुख (गुरु-वचन पर चलने वाला साधक) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** āyo (came, fell into) hara (every, each) hise (portion, rightful share), guragama (Guru-guided insight) jaṁhiṁ (who, which (oblique)) guramukha (Guru-centered disciple) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** जिस गुरमुख के हिस्से में सद्गुरु के ज्ञान का यह अनमोल धन आ गया,
+**English Line Meaning:** For the Gurmukh blessed with Guru-insight as his portion,
+
+> पेरु तंहिंजो प्रीत कों, सामी कीन खसे,
+**हिन्दी शब्दार्थ:** पेरु (पग-चिह्न, पदचाप) तंहिंजो (उसका) प्रीत (प्रेम, स्नेह) कों (से, के प्रति, को (परसर्ग)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) कीन (नहीं, किसी को भी नहीं) खसे (फिसलता है, डगमगाता है),
+**English Gloss:** peru (footprint, track) taṁhiṁjo (his/her, of that one) prīta (love, affection) koṁ (from, toward, to), sāmī (poet-signature honoring his guru) kīna (not, nothing) khase (slips, slides off),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, प्रेम की राह से उसका क़दम फिर कभी नहीं फिसलता—
+**English Line Meaning:** Never once does his foot slip off the lane of love, says Saami—
+
+> रातियूं ॾींहां ॾिसे, सनमुखु सुपिरिनि खे।
+**हिन्दी शब्दार्थ:** रातियूं (रातें, रात भर) ॾींहां (दिवस, दिन भर) ॾिसे (देखता है), सनमुखु (सम्मुख, आमने-सामने) सुपिरिनि (प्रियतम, प्रभु) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** rātiyūṁ (nights) ɗīṁhāṁ (days, daytime) ɗise (sees, beholds), sanamukhu (face to face, directly before) supirini (the Beloved) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** और रात-दिन वह अपने प्रियतम को ठीक अपने सामने प्रत्यक्ष देखता रहता है!
+**English Line Meaning:** Gazing day and night straight upon the Beloved face to face!
+
+— [श्लोक 216]
+
+#### श्लोक 217 (san_0570 book p.177 (PDF p.397), Gurmukh (Alif) #217)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गणियां कहिड़ा भाॻ, सामी तंहिं सेवक जा,
+> जंहिं बंधी ॾिनी पांहिंजी, सतिगुर जी हथि वाॻ,
+> छॾी नाना राॻ, लॻो रहे लख में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+कैसे गिनूँ उस सेवक के, सामी परम सुभाग,
+जिसने बाँध के सौंप दी, सद्गुरु हाथ सुवाग;
+नाना राग-झमेले छोड़, अलख में लगा रहे—
+अलिफ़ गुरमुख पूरा हुआ, शांत सरिता बहे!
+
+**Full English Meaning:**
+How could I calculate the fortune of a humble friend,
+Who hands the reins of his own mind straight to the Guru's end?
+Leaving scattered tunes behind to lock onto the One—
+Calmly closing Gurmukh Alif, says Saami, bright as sun.
+
+**व्याख्या (Hindi Explanation):** 'गुरमुख (अलिफ़)' का सुंदर समापन: मन की लगाम सद्गुरु के हाथ में सौंपते ही अनेक राग छूटकर एक अलख बचता है।
+
+**Explanation (English):** Closing Gurmukh Alif: hand mind's reins to the Guru and scattered desires simplify into One.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गणियां कहिड़ा भाॻ, सामी तंहिं सेवक जा,
+**हिन्दी शब्दार्थ:** गणियां (मैं गिनूँ, व्याख्या करूँ) कहिड़ा (कितने, कैसे असीम) भाॻ (सौभाग्य, उत्तम प्रारब्ध), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) तंहिं (उसने, उस (तिर्यक)) सेवक (भक्त, विनम्र शिष्य) जा (के (बहुवचन संबंध)),
+**English Gloss:** gaṇiyāṁ (I tally, calculate) kahiṛā (how vast, what sort) bhāg̱a (fortune, rare luck), sāmī (poet-signature honoring his guru) taṁhiṁ (that one, he/she) sevaka (servant, faithful disciple) jā (of (masc. pl.)),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, मैं उस सौभाग्यशाली सेवक के भाग्य का भला कहाँ तक बखान करूँ,
+**English Line Meaning:** How could I ever measure the luck of that servant, says Saami—
+
+> जंहिं बंधी ॾिनी पांहिंजी, सतिगुर जी हथि वाॻ,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) बंधी (बाँधे हुए) ॾिनी (दी, अर्पित की) पांहिंजी (अपनी (स्त्रीलिंग)), सतिगुर (सच्चे गुरु ने) जी (की (स्त्रीलिंग संबंध)) हथि (हाथ में, नियंत्रण में) वाॻ (लगाम, नियंत्रण की रस्सी),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) baṁdhī (tying, binding) ɗinī (gave, tasted) pāṁhiṁjī (one's own (fem.)), satigura (true guru (ergative)) jī (of (fem.)) hathi (hand, grip) vāg̱a (reins, bridle),
+**हिन्दी पंक्ति-अर्थ:** जिसने अपने मन-घोड़े की लगाम (वाग) पूरी तरह सद्गुरु के हाथ में सौंप दी—
+**English Line Meaning:** Who tied the reins of his own mind straight into the Guru's hand,
+
+> छॾी नाना राॻ, लॻो रहे लख में।
+**हिन्दी शब्दार्थ:** छॾी (छोड़ गई, हट गई) नाना (अनेक, विविध प्रकार के) राॻ (विविध राग-रंग, वासनाएँ), लॻो (लगा, आ पड़ा) रहे (रहता है, टिका रहता है) लख (दृष्टि, पहचान / लाखों) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** chaɗī (dropped away, ceased) nānā (manifold, varied) rāg̱a (scattered tunes, desires), laɠo (struck, seized, touched) rahe (remains, abides) lakha (glimpse, vision / myriad) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और अनेक राग-द्वेष छोड़कर निरंतर एक अलख में ही लगा रहता है!
+**English Line Meaning:** Dropping scattered cravings to stay riveted upon the One Unseen!
+
+— [श्लोक 217]
+
 ### छंदोबद्ध हिन्दी काव्यानुवाद (Poetic Hindi Translation)
 
 श्लोक 1:
@@ -7643,6 +10990,414 @@ One True Witness living inside ant and elephant all.
 बिन कल्पना सबका करे, सामी भाव-सत्कार—
 चींटी-गज में एक साखी, सत्य अखंड आधार!
 
+श्लोक 145:
+चरण-कमल की सिक रखे, गुरमुख हर पल माँहि,
+अक्ल भुलाकर रस चखे, लिन पर लिन सुख-छाँहि;
+घट-घट के भीतर लखा, सामी प्रियतम रूप—
+सब प्राणियों में एक ही, चमके ज्योति अनूप!
+
+श्लोक 146:
+सदा मुक्त गुरमुख रहे, परुचो अपने आप,
+सद्गुरु ने संतोष दिया, मिटा सम विषम ताप;
+अविद्या दोष निकाल के, सामी साखी देख—
+सबके भीतर एक ही, सहज अखंडित रेख!
+
+श्लोक 147:
+गुरमुख कभी न छुप सके, सूरज ज्यों संसार,
+सद्गुरु ने सब बंधन काटे, खुला अखंड द्वार;
+लिन पर लिन जाप जपे, भीतर आतम-राम—
+स्वयं-प्रकाश चमके सदा, निर्मल निज विश्राम!
+
+श्लोक 148:
+गुरमुख कभी न थक पड़े, जिसे सिक ने थामा आज,
+मन और पवन कस बाँध लिया, गुरु-ज्ञान के काज;
+भीतर से धकेल दी, सारी कल्पित बात—
+सरूप-सुख पा सामी सुखी, निशदिन अचल प्रभात!
+
+श्लोक 149:
+परदा हटा जिस गुरमुख का, कभी न छुप पाए,
+बँगले रहे या झोपड़ी, गूदड़ी-लँगोटी लाए;
+पाँचों विकार मार के, सामी किए अधीन—
+निर्लेप आकाश के बीच रहे, सदा अखंड लीन!
+
+श्लोक 150:
+सब होते अहंकार न रखे, विरला गुरमुख कोय,
+कल्पना का कष्ट निकाल दे, जाग के मन धोय;
+पल-पल प्रेम-पियाला भर, पीए अखंड सार—
+मस्त मतवाला हो सामी, रहे सदा होशियार!
+
+श्लोक 151:
+सामर्थ्य पा अहं न करे, विरला गुरमुख आज,
+ख़ुशी से पी प्रेम-पियाला, सँवारे सारे काज;
+घट-घट प्रियतम देख पर, नभ-सा रहे निराल—
+सामी सुखी विचार से, जिए सहज ख़ुशहाल!
+
+श्लोक 152:
+आशाओं से मुक्त रहे, विरला गुरमुख दास,
+साध-संग मिल साध लिया, अंतर्मुखी अभ्यास;
+ज्यों घट-घट एक आकाश, सामी साखी देख—
+कण-कण भीतर एक ही, अखंड सत्य की रेख!
+
+श्लोक 153:
+विरला ही विचारे सदा, सद्गुरु के सब बोल,
+सार समझ हृदय धरे, अनमोल और अमोल;
+सम-संतोष से ममता मारी, सामी सहज सुभाव—
+निज घर-बारी देख लिया, निर्लेप ज्योति-भाव!
+
+श्लोक 154:
+संतों की वह गूढ़ बोली, विरला कोई जान,
+खोली अविद्या गाँठ गुरु ने, सामी कृपा-निधान;
+अमोल रसायन पा ख़ुश सोया, मिटा सभी संताप—
+लिन की मीठी लोरी सुन, परुचा अपने आप!
+
+श्लोक 155:
+गुरमुख खुद को जानता, चार दिन का मेहमान,
+सद्गुरु ने मारा सामी, शीतल ज्ञान का बाण;
+पाण छोड़ इसी देह में, हुआ मुक्त विदेह—
+संतों संग मगन मेला, अखंड आनंद-गेह!
+
+श्लोक 156:
+विरला गुरमुख परुच रहे, अपने निज में आज,
+सद्गुरु ने जब दे दिया, अलिप आतम-राज;
+अविद्या का दुख काटकर, सामी चढ़ा सुतीर—
+सदा शांत निष्कंप मन, जैसे निर्मल नीर!
+
+श्लोक 157:
+कर्म करे निष्कर्म रहे, विरला हरिजन कोय,
+मन की गिनती मेटकर, चौदोल चढ़ा सुजोय;
+अग्नि से ज्यों बीज बचा, अलिप आत्म-कण सार—
+कल्पना का बोझ फेंक दे, सामी उतरा पार!
+
+श्लोक 158:
+विरला गुसाईं प्रेम से, सँवारे मन की मणि,
+सच्चे कारीगर से मिल, गूँथे माला बणी;
+गुरगम से संशय-भ्रम गया, हटा अविद्या-पट—
+सामी देखा निज सरूप, निर्मल भीतर घट!
+
+श्लोक 159:
+अपने आप पर दया करे, विरला साधक कोई,
+गुरु की दीक्षा उर धरे, निर्मल चेतन होई;
+ममता मिटाकर सामी पचा, अजर अमर संवाद—
+पलक-भर भी दूर नहीं, सिद्ध सरूप अबाद!
+
+श्लोक 160:
+कोई विरला निज पर करे, सच्ची कृपा-दयाल,
+गुरु की दात उर में रखे, सामी निर्मल हाल;
+झूठ-कपट हटा जीते-जी, अहं-जगत से तर—
+हर घट में प्रत्यक्ष देखे, प्यारे प्रिय का घर!
+
+श्लोक 161:
+विरला ही ख़लास रहे, माया-मोह के पार,
+गुरु ने हृदय हुलास दिया, खुली ज्ञान-बहार;
+मेरु-महल चढ़ देखता, निर्मल ब्रह्म-विलास—
+कल्पना का नाश कर सामी, सुखी अचल आकाश!
+
+श्लोक 162:
+भीतर आतम-देव की, पूजा विरला कोय,
+जिसके सिर सद्गुरु धरें, कृपा-हाथ सुख-लोय;
+हर प्राणी में सामी देखे, अपना प्रीतम रूप—
+यही सच्ची अर्चना है, निर्मल ज्ञान अनूप!
+
+श्लोक 163:
+विरला ही जीते सामी, इस दुनिया का जंग,
+बागी मन की फ़ौज को, रौंद करे सब भंग;
+घर से कलह-झूठ निकाल, बिना चिंता-भान—
+ऊँचा झंडा फहरा दे, निर्मल श्री निर्वाण!
+
+श्लोक 164:
+विरला बचता है अविद्या-अहंकार के तीर,
+जिसे मारा सद्गुरु ने, तान लक्ष्य गंभीर;
+निज चतुराई खो चखा, निर्लेप अखंड रस—
+सीमित जीभ न बके सामी, बेहद को बेबस!
+
+श्लोक 165:
+अबूझ गुझ प्रियतम का, विरला कोई जान,
+जिसका मन माया में न, उलझे सामी मान;
+भीतर-बाहर दसों दिशा, दिखे साखी सार—
+अटल ज्योति फैली रहे, सीमा से उस पार!
+
+श्लोक 166:
+दीक्षा-दौलत घर सँभाले, विरला कोई दास,
+चढ़ रंग-महल में चख रहा, आतम-रस विश्वास;
+चाहत त्याग न दर-दर भटके, शांत अचल है चित—
+घट-घट प्रियतम लख रहा, सामी हरदम नित!
+
+श्लोक 167:
+निर्लेप आकाश में बसे, विरला साधक आज,
+दृढ़ भरोसे पाँचों कसे, सामी संयम-राज;
+दसों दिशा बाहर-भीतर, देखे निज ही आप—
+कहे न किसी से सुख अपना, शांत मौन अमाप!
+
+श्लोक 168:
+विरला ही होता यहाँ, गुरमुख सच्चा ज्ञानी,
+कुटिया ओर मुँह मोड़के, निज पहचान सियानी;
+संशय सारा मिटा सामी, जुड़ा सरूप के साथ—
+अटल एकरस हो गया, पाया आतम-नाथ!
+
+श्लोक 169:
+विरला ही जग में हुआ, गुरमुख सच्चा ज्ञानी,
+गुरगम से अविद्या पट, हटा लखा निज बानी;
+भेद और काई मन की, सामी दी है टाल—
+संशय मिटा सियार में, रहे सदा ख़ुशहाल!
+
+श्लोक 170:
+विरला कोई वासी बना, आतम-देश सुहावन,
+गुरगम से अविद्या हटा, पाया ज्ञान पावन;
+ममता सारी मिटा सामी, चढ़ा गहरी धार—
+निश्चल अपने धाम में, पहुँचा सुरक्षित पार!
+
+श्लोक 171:
+सच्चा शिष्य गुरु का सामी, विरला कोई होय,
+गुर-ज्ञान से अविद्या हटा, निर्मल मन धोय;
+ममता त्याग सेवा करे, साधू-संगति काम—
+रोम-रोम से सहज गाए, पावन निर्गुण राम!
+
+श्लोक 175:
+प्यारे का मधुर पियाला, विरले गुरमुख हाथ,
+जिसकी आँखों को मिला, निर्लेप उजला साथ;
+भ्रम का भार उतार दिया, जागकर सामी आज—
+राम-रस पी मतवाला रहे, अटल प्रेम का राज!
+
+श्लोक 176:
+नाना विध चर्चा चलें, आतम-पद की बात,
+सब मिलकर बेगमपुर में, होतीं एक प्रभात;
+विरले गुरमुख को मिली, सच्ची सूझ सुजाण—
+दुष्ट अविद्या-कल्पना, मिटी सभी पहचान!
+
+श्लोक 177:
+सद्गुरु के सब वचन यहाँ, पढ़े सभी संसार,
+करोड़ों में को एक सुने, दिल से धार विचार;
+उसी सापुरुष को सामी, मिली अलख की राह—
+अविद्या-कल्पना मिट गई, पा ली अचल पनाह!
+
+श्लोक 178:
+हृदय में गुरु-वचन रखे, विरला साधक आज,
+मन से मल निकाल चखे, आतम-रस सरताज;
+अविद्या-अहं में न थके, सामी पावे दृष्टि—
+घट-घट अलख निहारता, निर्मल सारी सृष्टि!
+
+श्लोक 179:
+प्रेम का अक्षर पढ़कर, गुरमुख हुआ परिपक्व,
+खुरच निकाला भेद-नुक़्ता, मिटा द्वैत का तर्क;
+चित्त में लेखा चुकता किया, सामी अब निशंक—
+सदा मुक्त सियार में, उजला और निष्कंक!
+
+श्लोक 180:
+देह न खुद को मानता, गुरमुख कभी सुजान,
+गुरु-कृपा से चेतन-सार, लेता है पहचान;
+ममता मिटा मौज करे, निशदिन सुख-विराम—
+चादर तान सोए सामी, सुखपति-सेज अराम!
+
+श्लोक 181:
+सदा खिला उपवन-सा रहे, गुरमुख ज्ञान के माँहि,
+चींटी और गजराज में, देखे साखी छाँहि;
+बिना जीभ हिलाए सामी, लिन में ले ओंकार—
+अजपा स्वर गूँजे सदा, निर्मल और अपार!
+
+श्लोक 182:
+गुल-सा खिला गुरमुख रहे, सदा ज्ञान के साथ,
+कल्पना का भारी बोझ व्यापार, छोड़ दिया निज हाथ;
+सबमें सम साखी लखा, सामी सिरजणहार—
+बिन ज़बान जपता रहे, अखंड ओमकार!
+
+श्लोक 183:
+सदा मेहमान खुद को जाने, गुरमुख संत सुजान,
+सामी जिसे सद्गुरु दें, निर्मल आतम-ज्ञान;
+अहं-गुमान निकाल दे, रहे सब संग समान—
+चिंता मिट निर्मल बने, अचल मोक्ष-निर्वाण!
+
+श्लोक 184:
+सदा मेहमान समझे खुद को, गुरमुख सच्चा जान,
+गुर-ज्ञान से देखा नश्वर, सारा सकल जहान;
+काया-माया-कुल का कोई, रखे न अभिमान—
+निर्वाण पद पा सामी रहे, जाग्रत शांत समान!
+
+श्लोक 185:
+राज-पाट के बीच योग, गुरमुख सदा निभाए,
+सद्गुरु ने हउमैं रोग का, काटा जड़-उपाय;
+हार-जीत सुख-दुख में रखे, न हर्ष न कोई शोक—
+भोगों में भी कमल-सा, निर्लेप अलिप अलोक!
+
+श्लोक 186:
+सदा स्वयं को समझाता, गुरमुख संत गंभीर,
+भ्रम में कभी न बकबके, रखे संयम धीर;
+सामी सदा ही लौ लगी, अपने निज सरूप—
+शांत सरोवर जैसा मन, निर्मल सहज अनूप!
+
+श्लोक 188:
+भेद बिना भगवान को, संत दिखाएँ साफ़,
+रत्ती-भर भी न अहं, मन उनका निष्पाप;
+गुरमुख सामी समझ ले, सीधा यह विज्ञान—
+दर्शन-दान पा शीतल रहे, जाग्रत शांत सुजान!
+
+श्लोक 190:
+सलाम किया जिसने ख़ुशी से, प्रियतम का सौदा जान,
+उस आशिक़ को तुरंत मिला, नक़द इनाम महान;
+कल्पना हटा निर्लेप में, पाया पूर्ण अराम—
+शादी हो या मातम सामी, देखे एक समान!
+
+श्लोक 191:
+पल्ले बाँध लिया जिसने, अपना असली सत्य,
+उस हरिजन का हुक्म चले, सब पर सहज-प्रत्यक्ष;
+पाँचों विकार दल सामी, अचल न टले तनिक—
+निश्चल निर्मल सार में, स्थिर रहे रसिक!
+
+श्लोक 192:
+सत्य और दीवानगी बसें, विरले गुरमुख घर,
+साध-संग मिल ममता मिटी, छूटा जग का डर;
+सामी वही सियाणा हुआ, निर्मल ज्ञान-अदोल—
+जगदीश्वर की जोति देखी, खुला हृदय का पोल!
+
+श्लोक 193:
+साखी का डेरा परे है, मन-बुद्धि-वाणी-बोल,
+बिन समझ अविद्या-झगड़ा, खोखला और निस्तोल;
+गुर-विश्वास से गुरमुख ने, पाया घर का फेर—
+सामी सब निबटा मिला, निज सरूप अब देर!
+
+श्लोक 194:
+सूक्ष्म देश पहचाना जिसने, कृपा के ही साथ,
+तिल-भर भी कल्पना न बची, निर्मल मन की बात;
+आतम-लाल पा गया सामी, हुआ अखंड सुखी—
+भीतर ही रत्न मिल गया, छूटी दौड़ दुखी!
+
+श्लोक 195:
+प्रेमियों ने जीत लिया है, युक्ति से संसार,
+तत्व-तिलक लख का लगाए, गुरमुख शांत अपार;
+भीतर-बाहर एक ही, सामी देखे पीय—
+कण-कण में प्रियतम बसे, निर्मल हुआ जीय!
+
+श्लोक 196:
+गुरगम से घर-भीतर जिसने, पाया घर का नाथ,
+सामी उसके सुख का क्या, करूँ बखान साथ;
+चाहे पाँच दाने पास हों, फिर भी वह सम्राट—
+राजा रावल देश का, निर्भय अटल विरा‍ट!
+
+श्लोक 197:
+निर्लेप आतम-धन मिला, जिसे अटल अपार,
+लालच-लोभ संसार के, न करें सामी वार;
+गुरगम ख़ास कमाई कर, परुचा अपने घर—
+आदि देश का सुख खाए, निर्भय और निडर!
+
+श्लोक 198:
+शुद्ध-मुक्त कर सद्गुरु ने, हर दुख दिया मिटाय,
+ख़ुश हो भीतर खोल दिया, अलिप आकाश सुहाय;
+माया बीच भी सामी रहे, सदा अलिप्त-उदास—
+ज्यों आकाश अछूता रहे, चाहे हों बादल पास!
+
+श्लोक 199:
+खोजी ने खोज निकाल लिया, प्रिम-नगर का द्वार,
+सहज राग-सरोज सुना, निर्मल सत्य-विचार;
+सिर से द्वैत का बोझ फेंका, मिटा पराया खेल—
+हर रोज़ हृदय में करे, प्यारे दोस्त से मेल!
+
+श्लोक 200:
+ज्ञानी गुरमुख रहे सदा, जल पर ज्यों कमल-पात,
+ममता मिटा सम माने, सुख-दुख की सब बात;
+पूरन एक ही पुरुष को, सामी देखे माँहि—
+सबके भीतर एक ही, अटल ज्योति की छाँहि!
+
+श्लोक 201:
+पल-पल खुद को सँभाले, ज्ञानी गुरमुख दास,
+पाँचों दूत दल शीतल हुआ, सामी शांत निवास;
+अंतर की यह गूढ़ बात, कहे न किसी से जाय—
+बिना चाह साखी बन चले, सहज मुक्त कहलाय!
+
+श्लोक 202:
+गुरमुख की गादी ऊँची, अनल-सी आकाश,
+हार-जीत दुख-सुख से, न्यारा अलग प्रकाश;
+उस चौकी चढ़ सहज हुई, अखंड शांत समाध—
+आदि सरूप-सुख पा सामी, छूटे सभी विवाद!
+
+श्लोक 203:
+अदब से अंतर्मुख हुआ, जो गुरमुख सुजान,
+सहज प्रियतम-छवि पड़ी, खुला निज पहचान;
+दूजा न देखा न सुना, स्पष्ट वाणी-संदेश—
+संशय गया झरोखे झूल, शांत अटल निवेश!
+
+श्लोक 204:
+करोड़ों में को एक ही, गुरमुख सच्चा ज्ञानी,
+बिन कल्पना सत्य पाया, हासिल-हक़ कहानी;
+अलिप सैलानी बन घूमे, सामी सब संसार—
+प्राणी एक न ख़ाली दिखे, प्रियतम बिन आधार!
+
+श्लोक 205:
+मन मोड़ सामी जोड़ दिया, गुरमुख ने अलख साथ,
+सार-वचन बिन सुने नहीं, कोई भी फ़िज़ूल बात;
+संतोष से पाला निर्लेप, पावन आतम-धन—
+सदा प्रसन्न अपने हाल, निर्मल शांत मन!
+
+श्लोक 206:
+प्रेम से रिझा लिया, महापुरुष सद्गुरु देव,
+अक्ल भुला आज्ञा में आया, छोड़ी निज की टेव;
+सहज अलख दिखा दिया, मिटा जगत का छल—
+सामी समाया ज्यों बुदबुदा, जल में मिल गया जल!
+
+श्लोक 207:
+गुरमुख ने पाया निज घर, गुरु-ज्ञान के साथ,
+मिटाया दुख-डमरू मन से, सामी धरा हाथ;
+अमर आतम-पद पाकर, परुचा अपने माँहि—
+अब न भटके दर-दर कहीं, अखंड शांति-छाँहि!
+
+श्लोक 208:
+गुरमुख ने पद पाया ऊँचा, निर्लेप आकाश,
+ममता मिटाई सामी रँगा, प्रेम-रंग प्रकाश;
+चींटी और गजराज में, साहिब लिया पहचान—
+कण-कण में वही मालिक, सहज सत्य समान!
+
+श्लोक 209:
+भीतर से ही पा लिया, गुरमुख अनमोल लाल,
+साधू-संग मिल सामी हुआ, कृतार्थ और निहाल;
+कल्पना का काल काटके, समाया निज सरूप—
+मिट गया सब अँधियारा, उठी अखंड धूप!
+
+श्लोक 210:
+गुरमुख ने सब फेंक दिए, लेखे जी के आज,
+साधु-संग मिल पी लिया, आतम-रस सरताज;
+चखकर सच्चा सार सामी, बाँध लिया है गाँठ—
+अक्षय पूँजी पास रही, खुल गया ज्ञान-पाँठ!
+
+श्लोक 211:
+गुरमुख सदा सराहता है, सच्चे सतसंग-भाव,
+गुर-ज्ञान से कुटिया मुड़ा, छूटा भटकन-चाव;
+ममता सारी मिटा सामी, चढ़ा गहरी धार—
+निर्भय जीवन पार हुआ, मिटा जगत का भार!
+
+श्लोक 212:
+निर्लेप आतम-तत्व मिला, गुरमुख अपने गेह,
+ममता सारी मिट गई, सामी निर्मल स्नेह;
+जागकर देखा सब जगत, अलख के ही माँहि—
+एक ही सत्ता छा रही, कहीं भी दूजा नाहिं!
+
+श्लोक 213:
+निर्लेप आतम-पद परे, मन-बुद्धि-वाणी से,
+बिन गुरु-मेहर कोई न, पहुँचे अहद के बसे;
+दुख-दर्द निकाल देख सामी, बूझ ले यह सार—
+हद के पार अनहद लखे, विरला गुरमुख यार!
+
+श्लोक 214:
+गुरगम से जगी घर में, निर्लेप ज्योति अखंड,
+सामी उस सापुरुष पर, संशय न डाले दंड;
+दुनिया चाहे उलझ पड़े, ताने मारे हजार—
+फिर भी अलिप आकाश-सा, निर्मल रहे अपार!
+
+श्लोक 215:
+गहन अथाह आतम-पद, गुरमुख घर में पाय,
+नींद में जो खोया था, जागते याद सुहाय;
+मिट गईं सब उपाधियाँ, सामी मन से आज—
+सहज सिद्ध समाधि लगी, अलख-अखंड राज!
+
+श्लोक 216:
+जिस गुरमुख के हिस्से आए, गुरगम दिव्य विचार,
+प्रीत-पंथ से पैर न फिसले, सामी कभी एक बार;
+रात और दिन हर घड़ी, देखे सम्मुख पीय—
+अटल लगन की डोरी में, बँधा निर्मल जीय!
+
+श्लोक 217:
+कैसे गिनूँ उस सेवक के, सामी परम सुभाग,
+जिसने बाँध के सौंप दी, सद्गुरु हाथ सुवाग;
+नाना राग-झमेले छोड़, अलख में लगा रहे—
+अलिफ़ गुरमुख पूरा हुआ, शांत सरिता बहे!
+
 ### Poetic English Verse Translation
 
 Sloka 1:
@@ -8472,6 +12227,414 @@ He sees both Shiva and Shakti awake inside his own chest,
 Staying bent low in humbleness though blessed above the rest.
 Unbiased love honors everyone, says Saami, large and small—
 One True Witness living inside ant and elephant all.
+
+Sloka 145:
+Keeping quiet thirst alive for the lotus feet indoors,
+Forgetting smarts, he tastes love's nectar steadily as it pours.
+Spotting the Beloved glowing bright in every chest—
+One single lamp shines clear, says Saami, east and west.
+
+Sloka 146:
+Forever free, the Gurmukh rests at ease inside his wall,
+Handed calm contentment by the Guru once for all.
+Pulling ignorance's blemish out, says Saami, clear and bright—
+He sees one Witness smiling inside every living light.
+
+Sloka 147:
+Hide a real Gurmukh? Try hiding the noon sun in a box!
+The Guru clipped every iron chain and shattered all his locks.
+Absorbed in love he hums unbroken praise of inner Ram—
+Radiating quiet warmth through storm and summer calm.
+
+Sloka 148:
+Never weary walks the Gurmukh pierced by love's sweet dart,
+Cinched tight in mind and steady breath by Guru-craft and art.
+Shoving every fantasy cleanly across the threshold sill—
+Forever glad in Being's joy, says Saami, calm and still.
+
+Sloka 149:
+Once the curtain clears a Gurmukh, nothing hides his light—
+Bungalow or tiny hut, patched quilt or loincloth tight.
+Subduing all five wild foes cleanly underfoot, says Saami—
+He stays soaked inside the spotless sky, soaring eternally.
+
+Sloka 150:
+Even holding plenty, one rare Gurmukh walks unbowed by boast,
+Pulling illusion's nagging ache cleanly off its post.
+Filling love's cup to the brim again with every passing breath—
+Joyfully tipsy yet sharp awake, says Saami, calm past death.
+
+Sloka 151:
+Holding power without display, one rare Gurmukh drinks deep
+Of love's full goblet poured warm without a debt to keep.
+Spotting the Friend in every form yet clear as open sky—
+Blessed and thoughtful, says Saami, he lets loud ego fly.
+
+Sloka 152:
+Free from chasing wish-lists stands one Gurmukh calm and rare,
+Turning attention steadily inward beside good saints right there.
+One single sky fills earthen jars no matter how they bend—
+One Witness glows inside us all, says Saami, without end.
+
+Sloka 153:
+Rare is the thoughtful listener who weighs the Guru's line,
+Holding the marrow indoors where quiet lanterns shine.
+Slaying clinging with calm content, says Saami, light and clear—
+Through his own plain window shines stainless Essence near.
+
+Sloka 154:
+Few catch the subtle dialect the noble sages speak—
+Only whose knot the Guru slipped free, says Saami, week to week.
+Tasting rare alchemy, he curled asleep without a care—
+Rocked by love's soft lullaby in quiet open air.
+
+Sloka 155:
+Rare is the traveler recalling he's just a passing guest,
+Struck by the Guru's cooling dart, says Saami, in the chest.
+Dropping ego right inside flesh, body-free he goes—
+Rejoicing loud with gentle saints where steady gladness flows.
+
+Sloka 156:
+One rare Gurmukh rests contented right in his own yard,
+Handed stainless Self-delight by the Guru's steady guard.
+Slicing ignorance's ache, says Saami, calm and free—
+He glides down the river's heart toward serenity.
+
+Sloka 157:
+One rare friend works busy days yet leaves zero karma stuck,
+Climbing up the four-pole litter past worry and bad luck.
+Pulling unburned grain intact straight through crackling flame—
+He flings illusion's burlap sack, says Saami, clear of blame.
+
+Sloka 158:
+Rare is the master who tunes the heart's gem through love,
+Meeting the skilled jeweler to string bright blooms above.
+Doubt and haze vanish softly under Guru-clarity—
+Lifting ignorance's blindfold, says Saami, Being stands free.
+
+Sloka 159:
+Real mercy toward yourself is practiced by the rare:
+Tuck the Guru's quiet gift safely indoors with care.
+Wipe clinging clean and settle firm inside the Undying—
+Never blinking off pure Being, says Saami, calm and smiling.
+
+Sloka 160:
+Rare is the traveler kind enough to treat himself right,
+Locking the Guru's gift indoors glowing steady and bright.
+Dropping guile and dying to ego while breathing here—
+He sees the Beloved plainly in every chest, says Saami, clear.
+
+Sloka 161:
+Rare is the soul truly untied from grasping and show,
+Heart lit wide with Guru-gladness in a steady warm glow.
+Atop Mount Meru's airy hall he watches Brahman's play—
+Ending fantasy outright, says Saami, calm as break of day.
+
+Sloka 162:
+Rare is the worshipper who honors the God seated inside,
+Crowned by the happy Guru's palm as calm and trusted guide.
+Every single face he meets looks like his Beloved dear—
+True worship, says Saami, needs zero distant shrine to steer.
+
+Sloka 163:
+Rare is the warrior who conquers this noisy town outright,
+Routing the rebel mind's whole army in plain daylight.
+Sweeping clatter and lies straight out across his porch—
+Worry-free he plants Nirvana's flag and holds the torch!
+
+Sloka 164:
+Rare is the traveler who slips free of ignorance's pride,
+Struck square by the Guru's steady aim inside the tide.
+Dropping smartness to taste the spotless nectar clear—
+No fenced-in tongue tries chatting down the Boundless here.
+
+Sloka 165:
+Rare is the seeker who reads the Friend's unguessable clue,
+Mind completely unentangled when maya sweeps through.
+Indoors, out, across ten directions shines one Witness plain—
+Steady light, says Saami, untouched by loss or gain.
+
+Sloka 166:
+Rare is who guards the Guru's wealth inside his own plain room,
+Climbing bright Rang-Mahal to drink Self-nectar in full bloom.
+No begging door to door once craving drains out of the mind—
+Every single chest, says Saami, holds the Friend enshrined.
+
+Sloka 167:
+Rare is who builds his dwelling in the spotless open sky,
+Bridling the five wild senses' force through trust that holds firm high.
+Seeing himself across all quarters, indoors and outside—
+He leaves that private joy untold, says Saami, satisfied.
+
+Sloka 168:
+Rare is the Gurmukh rich in lived, unborrowed clarity,
+Facing the humble hermitage to meet who he must be.
+Wiping every doubt away to join pure Being fast—
+He steps straight home, says Saami, anchored sure at last.
+
+Sloka 169:
+Rare is the truly wise Gurmukh stepping through this street,
+Pulling ignorance's blindfold clean down past his feet.
+Scrubbing division and illusion's pond-moss off the mind—
+Doubt gone, says Saami, wide awake and calm you find.
+
+Sloka 170:
+Rare is the true native dwelling inside the Self's own land,
+Lifting off ignorance's veil with steady Guru-hand.
+Wiping clinging cleanly out, says Saami, bold and free—
+He glides down the river's heart toward eternity.
+
+Sloka 171:
+Rare is the student who learns the Guru's way right through,
+Lifting off ignorance's sheet to stand clear-eyed and new.
+Dropping clinging to serve good saints without a grudge to keep—
+Every pore hums Ram aloud, awake and half-asleep.
+
+Sloka 175:
+Only one rare Gurmukh lifts the Beloved's warm bright cup,
+Eyes lit clean with spotless noon that never closes up.
+Dropping illusion's heavy crate completely off his back—
+Drunk on Ram's sweet nectar, he stays steady on the track.
+
+Sloka 176:
+Folks weave twenty theories round the summit's quiet name,
+Yet every real path lands inside Begampura the same.
+One rare Gurmukh grabs the spark and watches fog take flight—
+Clearing every phantom trick cleanly out of sight.
+
+Sloka 177:
+Everyone recites the Guru's verse by rote each day;
+One in ten million offers whole-heart listening along the way.
+To him alone the living signal flashes, says Saami—
+Sweeping ignorance's tricks cleanly out into the sea.
+
+Sloka 178:
+Rare is the seeker who keeps Guru-words warm in the chest,
+Clearing mental dust to sip the Self's calm nectar blessed.
+Never bogged by ignorance or pride, says Saami, bright—
+With subtle vision opened, the Unseen fills every sight.
+
+Sloka 179:
+Master just the single letter love and stand complete,
+Scraping off division's dot cleanly beneath your feet.
+Every ledger settled right indoors without a claim—
+Forever free and wide awake, says Saami, free of blame.
+
+Sloka 180:
+No true Gurmukh takes himself for just a sack of clay;
+He spots himself as waking Essence in the Guru's ray.
+Clinging wiped out, every day brings effortless delight—
+Tucked warm beneath peace's sheet, says Saami, calm all night.
+
+Sloka 181:
+Bright as a flowering garden stands the Gurmukh steeped in light,
+One essential Witness shining in ant and giant alike.
+Without flapping tongue or lip, says Saami, calm and free—
+Unbroken Oankaar hums inside through all eternity.
+
+Sloka 182:
+Blooming fresh in clear awareness, dropping fantasy's big store,
+He clears exhausting mental trades right out across his floor.
+One even Witness-Maker gleams across each face he sees—
+Humming quiet Oankaar inside, says Saami, utterly at ease.
+
+Sloka 183:
+Walking lightly like a guest who checks out before noon,
+Handed Self-knowledge clear inside the Guru's steady tune—
+Dropping pride to greet all neighbors evenly, says Saami—
+Anxious thought dissolves away into serenity.
+
+Sloka 184:
+Always a visitor, the Gurmukh sees through solid walls,
+Watching fleeting towns fade past whenever twilight falls.
+Zero boast in body, cash, or noble family line—
+Anchored in Nirvana's calm, says Saami, clear and fine.
+
+Sloka 185:
+Right inside a palace hall the Gurmukh practices poise,
+Guru's blade having cut out the fever of ego's noise.
+Victory, loss, pleasure, ache spark zero swing of mood—
+Untainted as a floating lotus, says Saami, calm and good.
+
+Sloka 186:
+A Gurmukh talks steady sense directly to his own chest,
+Skipping foggy chatter where loud ego swells unblessed.
+Tied in quiet love to real Being, says Saami, clear—
+He keeps the mirror calm without a single ripple near.
+
+Sloka 188:
+Saints reveal one spotless God without a single seam,
+Keeping zero speck of pride indoors to cloud the beam.
+One Gurmukh grabs this simple truth, says Saami, light and clear—
+Blessed with sight, forever cool and wide awake right here.
+
+Sloka 190:
+Bow politely to receive the Beloved's quiet trade,
+And cash arrives on the spot for the eager heart you laid.
+Clearing fantasy to lounge inside the spotless calm—
+Wedding feast and funeral both receive the exact same palm.
+
+Sloka 191:
+Knot your real Truth safe and tight inside your daily hem,
+And quiet order flows with ease without a stratagem.
+Routing all five foes through sight, says Saami, rock-firm bright—
+You never drift an inch beyond the spotless core of light.
+
+Sloka 192:
+Truth and wild longing keep house together in a Gurmukh's room,
+Washing clinging cleanly off where saintly meetings bloom.
+Growing sharp and clear-eyed, says Saami, light and free—
+He gazes on the Master's Lamp burning eternally.
+
+Sloka 193:
+The Witness pitches camp far past what thought or tongue can say;
+Without clear sight, ignorance's fight runs empty all the day.
+By Guru-trust the Gurmukh swung completely back to home—
+Settling accounts to meet pure Being, says Saami, past the foam.
+
+Sloka 194:
+Once grace unlocks the subtle land right where your breath is quiet,
+Zero sesame-seed speck of fantasy can riot.
+Pocketing the Self's own ruby, calm and satisfied—
+True ease settles home, says Saami, utterly clear inside.
+
+Sloka 195:
+True lovers won the whole wide realm without a drawn sword,
+The Gurmukh wearing Essence's tilak bright toward the Lord.
+Indoors and out across all streets glows only one Beloved—
+Plain sight, says Saami, keeps the whole town quiet and beloved.
+
+Sloka 196:
+Find the Master of this roof right indoors via Guru-light,
+And zero tongue can count your peace through morning or midnight.
+Though only five dry coins stay knotted tight inside your vest—
+You rule the sovereign realm, says Saami, royally blessed.
+
+Sloka 197:
+Claim the spotless treasure of the Self and walk upright,
+Unwounded by the grasping hands of appetite.
+Earning the Guru's rarest stock right inside your wall—
+You dine content in your first homeland, says Saami, free of thrall.
+
+Sloka 198:
+Refined bright gold, the true Guru cut him free of ache,
+Opening stainless sky indoors for clarity's own sake.
+Even inside maya's street he moves calm and unswayed—
+Forever cool, says Saami, inside an open shade.
+
+Sloka 199:
+The earnest tracker nailed the street of Love's bright capital,
+Hearing its natural dawn-melody ring clear and musical.
+Flinging the sack of two-ness neatly off his aching head—
+Each day inside his beating chest he meets the Friend instead.
+
+Sloka 200:
+Like a broad leaf dry atop the pond lives the Gurmukh wise,
+Erasing clinging to greet joy and ache with even eyes.
+One single rounded Being fills every face he meets—
+Steady light, says Saami, along all crowded streets.
+
+Sloka 201:
+Breath by breath the wise Gurmukh keeps careful inward guard,
+Cool past all five foes, says Saami, unbothered and unmarred.
+Never spilling secret gold across the town parade—
+He walks desireless as Witness beneath an open shade.
+
+Sloka 202:
+Like the fabled sky-bird Anal, he builds his throne in blue,
+Set clean apart from victory, ache, or changing point of view.
+Climbing up that lookout bench, stillness settles fast—
+Original joy of Being, says Saami, safely caught at last.
+
+Sloka 203:
+Turn humbly inward with respect and watch the mirror clear:
+The Beloved's own reflection drops straight inside right here.
+Zero second face stays left to chase or listen for—
+Doubt vanishes as peace swings gently past the window-door.
+
+Sloka 204:
+One wise Gurmukh walks unbowed among ten million folk,
+Speaking plain reality free of daydreams or cloak.
+Strolling spotless through the town, says Saami, light and free—
+Not a single breathing soul sits empty of Divinity.
+
+Sloka 205:
+Swing the wandering mind right back and rivet it on grace,
+Closing both ears tightly to loud chatter round the place.
+Gladly tending stainless wealth inside the Self alone—
+Forever cheerful, says Saami, serene upon your throne.
+
+Sloka 206:
+Honest love delighted the noble Guru through and through,
+Dropping smarts to step beneath His quiet will so true.
+Easily the Unseen shone plain without a fuss or seam—
+Melting back, says Saami, like a bubble in the stream.
+
+Sloka 207:
+By Guru-word the Gurmukh stepped back inside his house,
+Silencing sorrow's rattling drum quiet as a mouse.
+Claiming the undying Self, says Saami, calm and free—
+He rests complete right where he stands in quiet serenity.
+
+Sloka 208:
+Claiming the lofty stainless sky, erasing clinging clean,
+He soaked bright red in Love's own dye, calm and serene.
+Spotting the exact same Master in ant and elephant—
+No split survives, says Saami, inside his vision's tent.
+
+Sloka 209:
+Right inside his own chest he struck a ruby past all price,
+Blossoming beside true saints with zero compromise.
+Slicing phantom time clean off to fold inside real Form—
+He steps out safe, says Saami, above the turning storm.
+
+Sloka 210:
+Pitch every stale account sheet clean outside the heart's door,
+Drink deep of Self-nectar upon a saintly floor.
+Tasting genuine essence to tie it safe inside your knot—
+Wealth that stays, says Saami, untouched by rust or rot.
+
+Sloka 211:
+True Gurmukhs praise good company across every passing day,
+Facing the saints' small hut along the Guru's steady ray.
+Clearing clinging out to ride the river's deepest lane—
+Easy flows the crossing, says Saami, light of strain.
+
+Sloka 212:
+Right inside his own front door the spotless Essence shone,
+Wiping clinging out until old fog was cleanly gone.
+Waking wide, he saw the whole town nested in the One—
+Zero second shadow left, says Saami, under sun.
+
+Sloka 213:
+The stainless state floats miles beyond thought, wit, and spoken line;
+Without the Guru's grace no climber meets the One divine.
+Drop your ache and look clear-eyed, says Saami, unconfused—
+Past every border shines the Unstruck only rare hearts choose.
+
+Sloka 214:
+Once Guru-insight sparks the spotless Lamp inside your room,
+No creeping doubt can touch your sleeve, says Saami, or spell gloom.
+Let noisy crowds pick twenty fights along your quiet street—
+You stay untainted as the sky above the dust and heat.
+
+Sloka 215:
+The bottomless Self-state turned up right on the kitchen floor;
+What slipped away inside sleep flashed back bright as before.
+Every burden drained clear out, says Saami, light and still—
+Natural absorption settled calm past effort or will.
+
+Sloka 216:
+For one gifted Guru-wisdom as his rightful share,
+Never slips a single step off love's clean thoroughfare.
+Both midnight dark and blazing noon keep the Friend in view—
+Straight ahead forever, says Saami, unwavering and true.
+
+Sloka 217:
+How could I calculate the fortune of a humble friend,
+Who hands the reins of his own mind straight to the Guru's end?
+Leaving scattered tunes behind to lock onto the One—
+Calmly closing Gurmukh Alif, says Saami, bright as sun.
 
 ### दार्शनिक एवं आध्यात्मिक विश्लेषण (गुरमुख अलिफ़, 24 प्रमाणित श्लोक)
 1. **गुरु-गम और आत्म-सिंहासन (#1–9)**: वेदांती वादों और कोरी विद्वत्ता के पार गुरमुख भीतर गगन में आसन लगाता है (#2), महल की खिड़की से प्रिय को झाँकता है (#8), और शब्दाडंबर छोड़कर सुरति को स्वरूप में लीन कर लेता है (#9)।
