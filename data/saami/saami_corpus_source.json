@@ -2,8 +2,8 @@
   "schema_version": "1.1",
   "primary_source_id": "san_0570",
   "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
-  "total_chapters": 10,
-  "total_slokas": 682,
+  "total_chapters": 11,
+  "total_slokas": 706,
   "chapters": [
     {
       "uid": "saami_ang_01_maya",
@@ -27136,6 +27136,951 @@
           "poetic_en": "Across the Undivided sky a boundless garden bloomed!\nDevotion, yoga, detachment—each color brightly loomed.\nOne wide-awake saint strolls inside as witness calm and free—\nPlaying thought-free Holi, says Saami, breath by breath with Thee!",
           "explanation_hi": "साध महिमा का चरम शिखर—भक्ति, योग और वैराग्य आपस में विरोधी नहीं, एक ही असीम उपवन के अलग-अलग रंग हैं।",
           "explanation_en": "A triumphant chapter finale: devotion, yoga, and renunciation are not rivals, only colors in one boundless garden."
+        }
+      ]
+    },
+    {
+      "uid": "saami_ang_11_satsang_mahima",
+      "genre": "satsang_mahima",
+      "genre_label": "सतसंग महिमा (अलिफ़/बे)",
+      "id": 11,
+      "title": "सतसंग महिमा प्रकरण: आहिनि अगम अपार, राहनि राम मिलण जूं",
+      "theme": "सत्संग का अद्वितीय मार्ग, रोम-रोम में दर्शन और जनक-सनक-शुकदेव-दत्त की साखी (भाग 1, अलिफ़ श्लोक 1–12)",
+      "theme_en": "Glory of Holy Company, Seeing the Beloved in Every Pore & Ancient Sages (Part 1, Alif Slokas 1–12)",
+      "tags": [
+        "satsang_mahima",
+        "satsang",
+        "holy-company",
+        "advaita",
+        "vedanta",
+        "part-1"
+      ],
+      "source_ref": "san_0570 Part 1 (Vol. 2), book pp. 23–26 (PDF pp. 243–246), Satsang Mahima (Alif) #1–12",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (सतसंग महिमा अलिफ़, श्लोक 1–12)\n1. **राम-मिलन की एक सीधी राह (1–3)**: यद्यपि ईश्वर तक पहुँचने के असंख्य मार्ग कहे जाते हैं, संत सामी के अनुसार सबका निचोड़ एक ही है—सच्ची साधु-संगति।\n2. **अंतर्मुखी झरोखा और रोम-रोम में मूरत (4–8)**: द्वार-द्वार जाकर विरह का ढिंढोरा पीटने की आवश्यकता नहीं; सत्संग से मिली चाबी अंदर का ताला खोलते ही हर रोम में प्रियतम की मूरत चमक उठती है।\n3. **मृगतृष्णा का भंग और ऋषि-परंपरा (9–12)**: संसार को मृगतृष्णा और स्वप्न जानकर पुरुषार्थ करें; #12 में स्वयं सहस्र-फण शेषनाग, जनक, सनक, शुकदेव और दत्तात्रेय के संग सत्संग की अद्वितीय महिमा गाई गई है।",
+      "slokas": [
+        {
+          "uid": "saami_satsang_alif_001",
+          "sloka_num": 1,
+          "orig_sloka_num": 1,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 23,
+          "pdf_page": 243,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.23 (PDF p.243), Satsang Mahima (Alif) #1",
+          "variants_note": "opens Satsang Mahima (Alif); fn.1 अगम = बेअंत; fn.2 अपार = बेहद; fn.3 निरवारु = ज़ाहिरु/अगह्री; var 'राहूं (गर)'",
+          "lines_dev": [
+            "आहिनि अगम अपार, राहनि राम मिलण जूं,",
+            "तिन सभेई में हिकड़ी, साध संगति निरवारु,",
+            "सामी मिलु तन्हिं सां, करे प्रिम पियारु,",
+            "त दोसत जो दीदारु, ॾिसीं बेहद भरम री।"
+          ],
+          "lines_roman": [
+            "āhini agama apāra, rāhini rāma milaṇa jūṁ,",
+            "tina sabheī meṁ hikaṛī, sādha saṁgati niravāru,",
+            "sāmī milu tanhiṁ sāṁ, kare prima piyāru,",
+            "ta dosata jo dīdāru, ɗisīṁ behada bharama rī."
+          ],
+          "hi": [
+            "राम से मिलने की राहें तो अनंत और अपार हैं,",
+            "पर उन सबमें सबसे सीधी और स्पष्ट एक ही है—सच्ची साधु-संगति!",
+            "सामी कहते हैं, प्रेम और स्नेह से उस संगति में जुड़ जाओ,",
+            "तो बिना किसी भरम के बेहद में उस मित्र-प्रभु के प्रत्यक्ष दर्शन कर सकोगे!"
+          ],
+          "en": [
+            "Boundless and countless run the roads leading to Ram,",
+            "Yet standing clearest among them all is one: the company of true saints;",
+            "Join them with tender love and affection, says Saami—",
+            "And behold the Friend directly in the boundless, free of doubt!"
+          ],
+          "poetic_hi": "राम-मिलन की राहें तो सामी, अगम-अपार बताईं,\nउन सबमें एक सीधी-प्रकट, साधु-संगति गाईं;\nप्रेम-प्यार से मिल जा उसमें, छोड़ सभी संदेह—\nबेहद दोसत का दीदार पा, बिना भरम के गेह!",
+          "poetic_en": "Endless and uncharted spread the highways back to Ram,\nOne shines clearest of them all: good saints calm and warm.\nJoin their circle simply with affection bright and true—\nDoubt drops off, says Saami, and the Friend steps into view.",
+          "explanation_hi": "हज़ार साधनाएँ अपनी जगह हैं, पर संत सामी के अनुसार सबसे सीधी और सुगम राह सच्ची सत्संगति है।",
+          "explanation_en": "Amid countless spiritual highways, Saami names true company as the clearest shortcut straight to the Friend."
+        },
+        {
+          "uid": "saami_satsang_alif_002",
+          "sloka_num": 2,
+          "orig_sloka_num": 2,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 23,
+          "pdf_page": 243,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.23 (PDF p.243), Satsang Mahima (Alif) #2",
+          "variants_note": "fn.4 कलियाणु = भलो, सुखु; apparatus: 'भूलाऊं (को)', 'निज सार (गया)', 'रहिं (गया, गर)'",
+          "lines_dev": [
+            "अथी सभु कलियाणु, भरमु भुलाऊं दूरि करि,",
+            "मिली महद जननि सां, छिन मातरु पदु जाणु,",
+            "पसी पांहिंजो पाणु, तूं सामी रहु सियार में।"
+          ],
+          "lines_roman": [
+            "athī sabhu kaliyāṇu, bharamu bhulāūṁ dūri kari,",
+            "milī mahada janani sāṁ, china mātaru padu jāṇu,",
+            "pasī pāṁhiṁjo pāṇu, tūṁ sāmī rahu siyāra meṁ."
+          ],
+          "hi": [
+            "सारे भ्रम और भटकाव दूर करते ही जीवन में संपूर्ण कल्याण ही कल्याण है,",
+            "महापुरुषों के साथ केवल एक क्षण मात्र बैठकर ही परम पद पहचान लो,",
+            "सामी कहते हैं, अपने आप को प्रत्यक्ष देखकर सदा जाग्रत होश में बने रहो!"
+          ],
+          "en": [
+            "Pure well-being waits once you clear illusion and straying away,",
+            "Even one brief moment beside great souls reveals the highest state;",
+            "Seeing your own true Self, says Saami, stay poised in clear alertness!"
+          ],
+          "poetic_hi": "सब कल्याण ही है सामी, भरम-भूल कर दूर,\nसंतों संग एक छिन बैठ, जान ले पद भरपूर;\nअपना आप देख भीतर—\nसदा सचेत होश में रह, मिटे अंधियारा क्रूर!",
+          "poetic_en": "Pure blessing greets you once you sweep your straying fog aside,\nOne single breath beside great saints throws open doors wide.\nLook directly at yourself—\nAnd dwell awake, says Saami, calm on clarity's shelf.",
+          "explanation_hi": "परम पद वर्षों की तपस्या नहीं मांगता; महापुरुषों के संग एक सजग क्षण भी जीवन की दिशा बदल देता है।",
+          "explanation_en": "Awakening does not count decades; one attentive moment beside great souls points straight at yourself."
+        },
+        {
+          "uid": "saami_satsang_alif_003",
+          "sloka_num": 3,
+          "orig_sloka_num": 3,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 23,
+          "pdf_page": 243,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.23 (PDF p.243), Satsang Mahima (Alif) #3",
+          "variants_note": "clean high-res scan on san_0570.pdf p.243",
+          "lines_dev": [
+            "अथी सभु कलियाणु, भरमु भुलाऊं दूरि करि,",
+            "मिली साध संगति सां, सामी पाणु सुञाणु,",
+            "इहा उदिया जाणु, पाअणु परमेसर जो।"
+          ],
+          "lines_roman": [
+            "athī sabhu kaliyāṇu, bharamu bhulāūṁ dūri kari,",
+            "milī sādha saṁgati sāṁ, sāmī pāṇu suñāṇu,",
+            "ihā udiyā jāṇu, pāaṇu paramesara jo."
+          ],
+          "hi": [
+            "भ्रम और भुलक्कड़पन दूर हटाओ तो हर ओर कल्याण ही है,",
+            "सामी कहते हैं, साधु-संगति में बैठकर अपने असली आप को पहचान लो,",
+            "यही परमेश्वर को प्राप्त करने की सच्ची युक्ति और उषा-किरण समझो!"
+          ],
+          "en": [
+            "All welfare shines once doubt and forgetfulness are cleared away,",
+            "Inside the company of saints, recognize your true Self, says Saami;",
+            "Know this alone to be the real dawn and clue for finding God!"
+          ],
+          "poetic_hi": "कल्याण ही कल्याण है, भरम-भुलक्कड़ दूर कर,\nसाधु-संग मिल सामी, अपना आप पहचान धर;\nपरमेसर पाने की यही—\nसच्ची उदिया-युक्ति जान, भटकन छोड़ अब घर!",
+          "poetic_en": "Clear forgetfulness and doubt—all good already stands,\nKnow yourself inside good company across these waking lands.\nCall that the true sunrise clue—\nFor reaching God directly, says Saami, inside you.",
+          "explanation_hi": "ईश्वर कहीं दूर से नहीं मिलते; सत्संग में स्वयं की पहचान होना ही परमात्म-प्राप्ति का सूर्योदय है।",
+          "explanation_en": "Finding God is not a long expedition—knowing yourself in saintly company is already the sunrise."
+        },
+        {
+          "uid": "saami_satsang_alif_004",
+          "sloka_num": 4,
+          "orig_sloka_num": 4,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 24,
+          "pdf_page": 244,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.24 (PDF p.244), Satsang Mahima (Alif) #4",
+          "variants_note": "fn.1 वाई = बोली (speech/talk); apparatus: 'सामी (को)'",
+          "lines_dev": [
+            "दरि दरि कीम ॿुधाए, सामी सिक पिरिनि जी,",
+            "मिली साध संगति सां, वाईअ सभ वञाए,",
+            "पाई ॻियात गुरूअ जी, अंतरमुखि मनु लाए,",
+            "त लूंअ लूंअ मंझि लकाए, मूरत महबूबनि जी।"
+          ],
+          "lines_roman": [
+            "dari dari kīma ḇudhāe, sāmī sika pirini jī,",
+            "milī sādha saṁgati sāṁ, vāīa sabha vañāe,",
+            "pāī g̱iyāta gurūa jī, aṁtaramukhi manu lāe,",
+            "ta lūṁa lūṁa maṁjhi lakāe, mūrati mahabūbani jī."
+          ],
+          "hi": [
+            "सामी कहते हैं, अपने प्रियतम के प्रेम की तड़प को घर-घर जाकर मत सुनाते फिरो!",
+            "साधु-संगति में जुड़कर बाहर की सारी बेकार बकवास विसर्जित कर दो,",
+            "गुरु से आत्म-ज्ञान पाकर मन को सहज ही अंतर्मुखी लगा दो,",
+            "तब तुम्हारे रोम-रोम के भीतर स्वयं प्रियतम की मूरत चमक उठेगी!"
+          ],
+          "en": [
+            "Never go door to door broadcasting your longing for the Beloved, says Saami!",
+            "Joining the company of saints, let all idle chatter drop away;",
+            "Receiving the Guru's wisdom, bend your attention cleanly inward—",
+            "And inside every single pore the Beloved's living form will glow!"
+          ],
+          "poetic_hi": "घर-घर न सुनाता फिर सामी, प्रीतम-लगन की पीर,\nसाधु-संग मिल व्यर्थ बोली, सब बहा दे तीर;\nगुरु-ग्यान पाकर मन को भीतर जोड़ एक बार—\nरोम-रोम में झलकेगी, महबूब की मूरत यार!",
+          "poetic_en": "Quit knocking door to door to broadcast longing for the Friend,\nIn saintly company let useless chatter hit its end.\nTake wisdom from the Guru and bend attention home—\nEvery pore will glow with His form, says Saami, wherever you roam.",
+          "explanation_hi": "सच्ची विरह-तड़प शोर नहीं मचाती; वाणी थमने और मन के भीतर मुड़ते ही हर रोम में दर्शन होता है।",
+          "explanation_en": "Genuine longing guards its quiet: hush idle talk, face inward, and every pore becomes a shrine."
+        },
+        {
+          "uid": "saami_satsang_alif_005",
+          "sloka_num": 5,
+          "orig_sloka_num": 5,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 24,
+          "pdf_page": 244,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.24 (PDF p.244), Satsang Mahima (Alif) #5",
+          "variants_note": "fn.2 झरोके = दरी, जाअ; fn.3 लूंअ लूंअ = रोम रोम; var 'हबु (को, गया)'",
+          "lines_dev": [
+            "दरि दरि कीम ॿुधाए, हक़ु हक़ीक़त ॻाल्हड़ी,",
+            "मिली महद जननि सां, झाती झरोके पाए,",
+            "अविद्या कुल्फ़ अंदर जो लथु कुंजीअ सां लाहे,",
+            "त लूंअ लूंअ मंझि लकाए, मूरत महबूबनि जी।"
+          ],
+          "lines_roman": [
+            "dari dari kīma ḇudhāe, haqu haqīqata g̱ālhaṛī,",
+            "milī mahada janani sāṁ, jhātī jharoke pāe,",
+            "avidyā kulfa aṁdara jo lathu kuṁjīa sāṁ lāhe,",
+            "ta lūṁa lūṁa maṁjhi lakāe, mūrati mahabūbani jī."
+          ],
+          "hi": [
+            "सत्य और हक़ीक़त की पावन बात दर-दर पर मत बिखेरते फिरो,",
+            "महापुरुषों के संग बैठकर भीतर के झरोखे से एक बार झाँककर देखो,",
+            "अंदर लगे अविद्या के ताले को सत्संग की कुंजी से उतार दो,",
+            "तब रोम-रोम के भीतर स्वयं महबूब की मूरत दमक उठेगी!"
+          ],
+          "en": [
+            "Do not hawk the secret talk of ultimate Truth at every doorway,",
+            "Sitting with great souls, peek quietly through the inner lattice window;",
+            "Open ignorance's inner padlock with the key of wisdom—",
+            "And watch the Beloved's living form shine inside every pore!"
+          ],
+          "poetic_hi": "दर-दर न लुटाता फिर, हक़-हक़ीक़त की बात,\nसंतों संग झरोखे से झाँक, भीतर देख प्रभात;\nअविद्या का ताला चाबी से खोल उतार—\nरोम-रोम में जगमगाए, महबूब की मूरत यार!",
+          "poetic_en": "Stop advertising hidden Truth from street corner to gate,\nSit beside great saints and peep inside the inner grate.\nSlip wisdom's key inside the lock that ignorance kept tight—\nEvery pore will blaze with His image, luminous and bright.",
+          "explanation_hi": "परम सत्य बहस का सामान नहीं; भीतर के झरोखे पर चाबी लगते ही वह रोम-रोम में जगमगा उठता है।",
+          "explanation_en": "Ultimate Truth is meant to be unlocked silently from the inside lattice, not debated on every porch."
+        },
+        {
+          "uid": "saami_satsang_alif_006",
+          "sloka_num": 6,
+          "orig_sloka_num": 6,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 24,
+          "pdf_page": 244,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.24 (PDF p.244), Satsang Mahima (Alif) #6",
+          "variants_note": "fn.4 चौकी = आस्तानु, जाअ (seat/throne)",
+          "lines_dev": [
+            "इहा पोथी पढ़ु, जंहिं सां लहीं अलख खे,",
+            "मिली साध संगति सां, चेतन चौकी चढ़ु,",
+            "अविद्या मंझि न अड़ु, समुझ री सामी चए।"
+          ],
+          "lines_roman": [
+            "ihā pothī paṛhu, jaṁhiṁ sāṁ lahīṁ alakha khe,",
+            "milī sādha saṁgati sāṁ, cetana caukī caṛhu,",
+            "avidyā maṁjhi na aṛu, samujha rī sāmī cae."
+          ],
+          "hi": [
+            "वही एक सच्ची पोथी पढ़ो जिससे अलख प्रभु की प्राप्ति हो,",
+            "साधु-संगति में जुड़कर शुद्ध चेतना की ऊँची चौकी पर आसन जमाओ,",
+            "सामी कहते हैं, बिना समझ के अविद्या के कीचड़ में मत अटकते रहो!"
+          ],
+          "en": [
+            "Read that one real book by which you discover the Unseen,",
+            "In saintly company climb straight onto the seat of pure Consciousness;",
+            "Stop getting stuck inside ignorance, devoid of insight, says Saami!"
+          ],
+          "poetic_hi": "वही एक पोथी पढ़ मना, जिससे अलख मिले,\nसाधु-संग मिल चेतन की ऊँची चौकी पे चढ़े;\nबिना समझ सामी—\nअविद्या के जाल में यूँ ही मत अटक मरे!",
+          "poetic_en": "Read the single living book that brings the Unseen near,\nClimb Awareness' throne beside the saints whose gaze is clear.\nEmpty of understanding—\nQuit snagging feet inside the mud of fog, says Saami here.",
+          "explanation_hi": "ग्रंथ बहुत हैं, पर असली पोथी वही है जो चेतना की चौकी पर बिठाकर अलख से मिला दे।",
+          "explanation_en": "Skip endless shelves—study only what seats you on Awareness' throne and puts the Unseen in reach."
+        },
+        {
+          "uid": "saami_satsang_alif_007",
+          "sloka_num": 7,
+          "orig_sloka_num": 7,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 25,
+          "pdf_page": 245,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.25 (PDF p.245), Satsang Mahima (Alif) #7",
+          "variants_note": "apparatus: 'पांहिंजो (को)'",
+          "lines_dev": [
+            "अजाइबु आहे, संगति साधू जन जी,",
+            "अविद्या मैलु अंदर मूं, धोई सभ लाहे,",
+            "सामी लखाए, पांहिंजो पाणु अखिनि सां।"
+          ],
+          "lines_roman": [
+            "ajāibu āhe, saṁgati sādhū jana jī,",
+            "avidyā mailu aṁdara mūṁ, dhoī sabha lāhe,",
+            "sāmī lakhāe, pāṁhiṁjo pāṇu akhini sāṁ."
+          ],
+          "hi": [
+            "सच्चे साधु-जनों की संगति सचमुच बड़ी अद्भुत और निराली होती है!",
+            "वह भीतर जमी अविद्या की सारी मैल को जड़ से धोकर उतार देती है,",
+            "और सामी कहते हैं, इन्हीं आँखों के सामने तुम्हारा अपना असली रूप दिखा देती है!"
+          ],
+          "en": [
+            "Truly astonishing is the living company of genuine saints!",
+            "Scrubbing every stain of ignorance cleanly from inside;",
+            "It shows you your very own true Self right before your eyes, says Saami!"
+          ],
+          "poetic_hi": "अजब-निराली महिमा है, साधु-जन संग की,\nभीतर की अविद्या-मैल धो, मिटा दे रंग दंग की;\nसामी! सीधा दिखला दे—\nअपना असली आप इन्हीं आँखों से एक क्षण की!",
+          "poetic_en": "Marvelous past telling is the circle of good saints,\nWashing ignorance's grime past all outer paints.\nPlain before your waking sight—\nIt hands you back yourself, says Saami, crystal bright.",
+          "explanation_hi": "सत्संग कोई प्रवचन-सभा नहीं, वह साबुन है जो भीतर की मैल धोकर तुम्हें तुमसे ही मिलवा देता है।",
+          "explanation_en": "True company is not a lecture hall—it is clear water washing away dust so you finally see yourself."
+        },
+        {
+          "uid": "saami_satsang_alif_008",
+          "sloka_num": 8,
+          "orig_sloka_num": 8,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 25,
+          "pdf_page": 245,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.25 (PDF p.245), Satsang Mahima (Alif) #8",
+          "variants_note": "fn.1 बजर कपाट = सख़्त दरवाज़ा; apparatus: 'विसाहु (गर)'",
+          "lines_dev": [
+            "कूड़ा घड़म घात, मूरख मन जी भाउ तूं,",
+            "मिली साध संगति सां, वठु विसाहूं वात,",
+            "त खोली बजर कपाट, कामिल ॾिनी कल सां।"
+          ],
+          "lines_roman": [
+            "kūṛā ghaṛama ghāta, mūrakha mana jī bhāu tūṁ,",
+            "milī sādha saṁgati sāṁ, vaṭhu visāhūṁ vāta,",
+            "ta kholī bajara kapāṭa, kāmila ɗinī kala sāṁ."
+          ],
+          "hi": [
+            "अरे मूर्ख मन! झूठे घड़ंत और कपट के दाँव-पेंच छोड़ दे,",
+            "साधु-संगति में जाकर विश्वास से भरी सीधी बात ग्रहण कर,",
+            "तब वे पूर्ण संत अपनी दिव्य कला से तेरे भीतर के वज्र-कपाट खोल देंगे!"
+          ],
+          "en": [
+            "O foolish mind, stop spinning crooked schemes and false traps!",
+            "Meet the company of saints and take up the word of steady trust;",
+            "Then perfected masters, with quiet art, will swing your diamond-hard doors wide!"
+          ],
+          "poetic_hi": "मूरख मन! झूठी चाल और घड़त छोड़ अब यार,\nसाधु-संग से पकड़ ले विश्वास-भरी विचार;\nखोल वज्र-कपाट तेरे—\nकामिल संत दे दें कला से, भीतर का दीदार!",
+          "poetic_en": "Foolish mind, drop forged excuses and clever crooked plots,\nTake trust's straight counsel from the saints to slip those rusted knots.\nThen diamond doors swing open—\nWith perfected craft they wake the light no lock can ever hold.",
+          "explanation_hi": "चतुराई और बहाने भीतर के दरवाज़े पर ताला लगाते हैं; भरोसा ही वह कला है जिससे वज्र-कपाट खुलते हैं।",
+          "explanation_en": "Clever excuses bolt the gate tighter; honest trust lets masters swing diamond doors wide open."
+        },
+        {
+          "uid": "saami_satsang_alif_009",
+          "sloka_num": 9,
+          "orig_sloka_num": 9,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 25,
+          "pdf_page": 245,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.25 (PDF p.245), Satsang Mahima (Alif) #9",
+          "variants_note": "apparatus: 'ख़ासु (को)'; mirage-water motif",
+          "lines_dev": [
+            "सामी जाणिज छलु, काया माया कुल खे,",
+            "जिअं सुखु सपने जो, मिरगह तरिश्ना जो जलु,",
+            "जाॻी कढी जीअ मूं, गुरुगम खामु ख़ललु,",
+            "करे जनमु सफलु, मिली साध संगति सां।"
+          ],
+          "lines_roman": [
+            "sāmī jāṇija chalu, kāyā māyā kula khe,",
+            "jiaṁ sukhu sapane jo, miragaha tariśnā jo jalu,",
+            "jāg̱ī kaḍhī jīa mūṁ, gurugama khāmu khalalu,",
+            "kare janamu saphalu, milī sādha saṁgati sāṁ."
+          ],
+          "hi": [
+            "सामी कहते हैं, इस देह, माया और परिवार के मोह को छल ही समझना,",
+            "यह सब सपने के सुख और हिरन की मृगतृष्णा के पानी जैसा मिथ्या है!",
+            "जागकर गुरुगम ज्ञान से मन के भीतर का कच्चा उपद्रव बाहर निकाल दो,",
+            "और साधु-संगति में जुड़कर अपना मनुष्य जन्म सफल कर लो!"
+          ],
+          "en": [
+            "Recognize body, wealth, and clan-clinging as passing mirage, says Saami,",
+            "Fleeting like dream-pleasure and desert water chasing a thirsty deer;",
+            "Wake up and clear raw disturbance out through the Guru's insight—",
+            "And make this human birth bear true fruit in saintly company!"
+          ],
+          "poetic_hi": "काया-माया-कुल का खेल, सामी छल पहिचान,\nसपने का सुख जैसे हो, मृगतृष्णा जल समान;\nजागकर निकाल जी से गुरुगम से कच्चा ख़लल—\nसाधु-संग मिल कर ले, अपना मानव जनम सफल!",
+          "poetic_en": "Spot body, wealth, and clan-pride as mirage upon the plain,\nLike joy dreamt in a bedroom or fake pools in desert rain.\nWake up and sweep raw static out by the Guru's quiet lamp—\nMake human birth bear real fruit inside the saints' own camp.",
+          "explanation_hi": "रेगिस्तान का मृगजल प्यास नहीं बुझाता; सत्संग में जागकर कच्चे भ्रम निकाल देना ही मानव जीवन की सार्थकता है।",
+          "explanation_en": "Mirage water never quenched a deer—waking inside saintly company turns a fleeting birth fruitful."
+        },
+        {
+          "uid": "saami_satsang_alif_010",
+          "sloka_num": 10,
+          "orig_sloka_num": 10,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 26,
+          "pdf_page": 246,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.26 (PDF p.246), Satsang Mahima (Alif) #10",
+          "variants_note": "fn.1 पुरखारथु = कोशिश; fn.2 समरथु = बलवानु; fn.3 अकथु = चवण खां बाहर; fn.4 लोड़ी = गोल्ही",
+          "lines_dev": [
+            "करि पुरखारथु, मिली महद जननि सां,",
+            "ममता विञाई मन जी, सामी थीं समरथु,",
+            "त आतमु पदु अकथु, लोड़ी लहीं घर मूं।"
+          ],
+          "lines_roman": [
+            "kari purakhārathu, milī mahada janani sāṁ,",
+            "mamatā viñāī mana jī, sāmī thīṁ samarathu,",
+            "ta ātamu padu akathu, loṛī lahīṁ ghara mūṁ."
+          ],
+          "hi": [
+            "महापुरुषों के साथ जुड़कर सच्चा पुरुषार्थ और प्रयास करो,",
+            "मन से ममता को विसर्जित कर, सामी कहते हैं, भीतर से सामर्थ्यवान बनो,",
+            "तब उस अकथनीय आत्म-पद को तुम खोजकर अपने ही घर के भीतर पा लोगे!"
+          ],
+          "en": [
+            "Join noble souls and put forward earnest spiritual effort,",
+            "Letting clinging leave the mind, grow strong inside, says Saami;",
+            "Then you will search and discover that indescribable Self right inside your home!"
+          ],
+          "poetic_hi": "संतों के संग मिल मना, कर सच्चा पुरखारथु,\nमन की ममता खोय सामी, भीतर से हो समरथु;\nतब वह अकथ आतम-पद—\nखोजते ही मिल जावेगा, अपने ही घर के पथु!",
+          "poetic_en": "Step beside great souls and give one earnest, steady try,\nLet clinging drop until true strength rises calm inside.\nThen the Self beyond all words—\nAwaits discovery right indoors, says Saami, where life abides.",
+          "explanation_hi": "सत्संग आलस्य नहीं सिखाता; वह ममता हटाकर भीतर ही अकथनीय घर खोजने का असली पुरुषार्थ जगाता है।",
+          "explanation_en": "Holy company never breeds laziness—it fires the real courage needed to uncover what lives indoors."
+        },
+        {
+          "uid": "saami_satsang_alif_011",
+          "sloka_num": 11,
+          "orig_sloka_num": 11,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 26,
+          "pdf_page": 246,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.26 (PDF p.246), Satsang Mahima (Alif) #11",
+          "variants_note": "fn.5 मुरचो = आमों सामों थिणु, दूबदू थिणु, मेलो; apparatus: 'कोड़िन (को)', 'जंहिं (को)'",
+          "lines_dev": [
+            "सभ कों पदु ऊंचो, साध संगति हरि भगति जो,",
+            "कोड़िनि में को हिकड़ो, समुझे साधु सचो,",
+            "लायो तंहिं मरुचो, सामी सुपिरिनि सां।"
+          ],
+          "lines_roman": [
+            "sabha koṁ padu ūṁco, sādha saṁgati hari bhagati jo,",
+            "koṛini meṁ ko hikaṛo, samujhe sādhu saco,",
+            "lāyo taṁhiṁ maruco, sāmī supirini sāṁ."
+          ],
+          "hi": [
+            "साधु-संगति और हरि-भक्ति का पद सबसे ऊँचा है,",
+            "पर करोड़ों में कोई एक विरला ही इस सच्ची साधुता को समझ पाता है,",
+            "सामी कहते हैं, उसी ने सचमुच प्रियतम से आमने-सामने का मोर्चा जोड़ा है!"
+          ],
+          "en": [
+            "Higher than every other station stands saintly company and love for God,",
+            "Yet only one in tens of millions grasps the honest saint's worth;",
+            "That rare soul alone locks gaze face to face with the Beloved, says Saami!"
+          ],
+          "poetic_hi": "सबसे ऊँचा पद है सामी, साधु-संग और हरि-भक्त का,\nकोड़िन में कोई एक समझे, सच्चा मोल संत का;\nउसी ने सीधे सामी यार—\nप्रीतम से जोड़ा मुरचा, आमने-सामने प्यार!",
+          "poetic_en": "Above all worldly ranks stand saints and simple love for God,\nOne soul in millions wakes to catch the beauty on that road.\nHe alone locks straight gaze—\nFace to face with the Beloved, says Saami, in open praise.",
+          "explanation_hi": "हरि-भक्ति और सत्संग की कीमत भीड़ नहीं आंक सकती; करोड़ों में कोई एक ही आमने-सामने मिलन का साहस करता है।",
+          "explanation_en": "Crowds miss the highest rank on earth; one soul in millions dares to meet the Beloved head-on."
+        },
+        {
+          "uid": "saami_satsang_alif_012",
+          "sloka_num": 12,
+          "orig_sloka_num": 12,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 26,
+          "pdf_page": 246,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.26 (PDF p.246), Satsang Mahima (Alif) #12",
+          "variants_note": "5-line sloka! fn.6 गावनि = गाइनि; fn.7 सहस फणियां = हज़ारनि फणनि वारा (Sheshnag); fn.8-11 जनकु, सनकु, सुकदेवु, दतु = नाला पुरशनि जा",
+          "lines_dev": [
+            "किती ॻायां, महिमा साध संगति जी,",
+            "सिध साधक जोगी जती, गावनि सहस फणियां,",
+            "जनकु, सनकु, सुकदेवु, दतु,",
+            "सामी दास बखियां,",
+            "जिन की वाक वणियां, से सभेई सुधरिया।"
+          ],
+          "lines_roman": [
+            "kitī g̱āyāṁ, mahimā sādha saṁgati jī,",
+            "sidha sādhaka jogī jatī, gāvani sahasa phaṇiyāṁ,",
+            "janaku, sanaku, sukadevu, datu,",
+            "sāmī dāsa bakhiyāṁ,",
+            "jina kī vāka vaṇiyāṁ, se sabheī sudhariyā."
+          ],
+          "hi": [
+            "साधु-संगति की महिमा भला मैं कितनी गाकर सुनाऊँ?",
+            "सिद्ध, साधक, योगी, यती और यहाँ तक कि सहस्र फनों वाला शेषनाग भी इसका यश गाते हैं!",
+            "राजा जनक, सनक, शुकदेव और दत्तात्रेय जैसे महापुरुष—",
+            "उन सबकी वाणी से सेवक सामी यही दोहराते हैं—",
+            "जिन्होंने उस पावन वचन को हृदय में उतार लिया, वे सब भवसागर से तर गए!"
+          ],
+          "en": [
+            "How deeply can I ever sing the glory of holy company?",
+            "Adepts, seekers, yogis, celibates—even thousand-hooded Sheshnag—sing its praise!",
+            "Janaka, Sanaka, Sukadeva, and Dattatreya alike—",
+            "Humbly servant Saami recounts their testimony—",
+            "Whoever savored their living speech was wholly redeemed!"
+          ],
+          "poetic_hi": "कितनी गाऊँ महिमा मैं, साधु-संगति महान की?\nसिद्ध, साधक, जोगी, जती और सहस-फन शेषनाग भी गावें जी;\nजनक, सनक, शुकदेव, दत्त—\nसेवक सामी यही बखान करे—\nजिनकी जीभ पे यह वाक रमे, वे सारे सुधरें और तरें!",
+          "poetic_en": "How could one tongue finish praising saints in fellowship?\nAdepts, yogis, thousand-hooded Sheshnag lift it to their lip!\nJanaka, Sanaka, Sukadeva, Datta—\nHumble servant Saami echoes the ancient song:\nEvery soul who savors that Word turns whole and strong!",
+          "explanation_hi": "जनक (गृहस्थ), सनक (बाल-ऋषि), शुकदेव (विरक्त) और दत्तात्रेय (अवधूत)—चारों परंपराएँ एक ही बिंदु पर मिलती हैं: सत्संग।",
+          "explanation_en": "King Janaka, boy-sage Sanaka, renunciant Sukadeva, and wild Datta all converge on one root: holy company."
+        },
+        {
+          "uid": "saami_satsang_alif_013",
+          "sloka_num": 13,
+          "orig_sloka_num": 13,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 27,
+          "pdf_page": 247,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.27 (PDF p.247), Satsang Mahima (Alif) #13",
+          "variants_note": "clean high-res scan on san_0570.pdf p.247",
+          "lines_dev": [
+            "लखिनि लोक तरिया, मिली साध संगति सां,",
+            "वञी पुछि तनिनि कों, जिनिनि हिरदे वाक धरिया,",
+            "सदा रहनि तरिया, सामी सीतल जल जान।"
+          ],
+          "lines_roman": [
+            "lakhini loka tariyā, milī sādha saṁgati sāṁ,",
+            "vañī puchi tanini koṁ, jinini hirade vāka dhariyā,",
+            "sadā rahani tariyā, sāmī sītala jala jāna."
+          ],
+          "hi": [
+            "सच्ची साधु-संगति से जुड़कर लाखों लोग भवसागर पार उतर गए,",
+            "जाकर उन्हीं से पूछ देखो जिन्होंने वे वचन अपने हृदय में धारण किए,",
+            "सामी कहते हैं, वे तो शीतल जल की भाँति सदा तृप्त और शांत बने रहते हैं!"
+          ],
+          "en": [
+            "Hundreds of thousands crossed over by joining the company of saints,",
+            "Go ask those very souls who kept that Word deep inside their hearts;",
+            "Forever refreshed and serene, says Saami, they stay cool like clear water!"
+          ],
+          "poetic_hi": "लाखों लोग तर गए सामी, साधु-संगति पाय,\nजा पूछो उन्हीं से, जिन्होंने वाक हिरदे बसाय;\nतप्त नहीं होते कभी—\nशीतल जल से तृप्त सदा, आनंद में लहराय!",
+          "poetic_en": "Multitudes crossed safe ashore inside the saints' embrace,\nAsk any soul who held their Word inside the secret place.\nNever parched or scorched again—\nForever cool like spring water, says Saami, past all strain.",
+          "explanation_hi": "सत्संग केवल सिद्धांत नहीं—उसे हृदय में उतारने वाले लाखों लोगों का प्रत्यक्ष अनुभव है।",
+          "explanation_en": "Fellowship is no abstract theory; go ask those who took it indoors and watch how cool they stay."
+        },
+        {
+          "uid": "saami_satsang_alif_014",
+          "sloka_num": 14,
+          "orig_sloka_num": 14,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 27,
+          "pdf_page": 247,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.27 (PDF p.247), Satsang Mahima (Alif) #14",
+          "variants_note": "fn.1 कलह = झगड़ो; fn.2 कल = फख़्र/लड़ई; fn.3 परुचो = राजी/संतुष्ट",
+          "lines_dev": [
+            "वॾी वॾाई, साध संगति गुरु गिआत जी,",
+            "कोड़िनि मंझों को हिकड़ो, समुझे गुरु भाई,",
+            "जंहिं मिली महद जननि सां, कल कलह मिटाई,",
+            "सामी सदाईं, परुचो रही पाण में।"
+          ],
+          "lines_roman": [
+            "vaɗī vaɗāī, sādha saṁgati guru giāta jī,",
+            "koṛini maṁjhoṁ ko hikaṛo, samujhe guru bhāī,",
+            "jaṁhiṁ milī mahada janani sāṁ, kala kalaha miṭāī,",
+            "sāmī sadāīṁ, paruco rahī pāṇa meṁ."
+          ],
+          "hi": [
+            "सद्गुरु के ज्ञान वाली साधु-संगति की महिमा सबसे बड़ी है,",
+            "करोड़ों में कोई एक सच्चा गुरुभाई ही इसका मर्म समझ पाता है,",
+            "महापुरुषों से मिलकर जिसने भीतर का सारा कलह और द्वंद्व मिटा दिया,",
+            "सामी कहते हैं, वह सदा अपने ही भीतर संतुष्ट और शांत रहता है!"
+          ],
+          "en": [
+            "Great is the glory of saintly company grounded in the Guru's wisdom,",
+            "Only one true fellow-disciple in millions grasps its real depth;",
+            "Joining great souls to wipe out every quarrel and inner clash—",
+            "He abides forever content inside himself, says Saami!"
+          ],
+          "poetic_hi": "सबसे बड़ी महिमा सामी, गुरु-ग्यान सतसंग की,\nकोड़िन में कोई एक गुरुभाई, समझे रीत इस रंग की;\nसंतों संग मिल जिसने, मन का कलह मिटायो—\nसदा परुच अपने आप में, सुखी-शांत समायो!",
+          "poetic_en": "Grand stands the company of saintslit by the Guru's lamp,\nOne brother-seeker in millions wakes inside that camp.\nWiping inner feuds away beside the noble great—\nContent forever in himself, says Saami, calm and straight.",
+          "explanation_hi": "जब भीतर का सारा वाद-विवाद और कलह शांत होता है, तब आत्मा स्वयं अपने ही घर में संतुष्ट हो जाती है।",
+          "explanation_en": "Clear the friction out of your chest in saintly company and contentment needs nothing extra."
+        },
+        {
+          "uid": "saami_satsang_alif_015",
+          "sloka_num": 15,
+          "orig_sloka_num": 15,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 27,
+          "pdf_page": 247,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.27 (PDF p.247), Satsang Mahima (Alif) #15",
+          "variants_note": "fn.3 बूझ = सूझ; apparatus: 'सभोई (गर)', 'लॾ (को)'",
+          "lines_dev": [
+            "परुची सभेई, विया लोलीअ जी लाॾ में,",
+            "वरली कंहिं गुरुमुख खे, सम सूझी पेही,",
+            "जंहिं संगति साधूअ जी कई, सामी दिल ॾेई,",
+            "तंहिंजी सभ विई, अविद्या कलिपत निकरी।"
+          ],
+          "lines_roman": [
+            "parucī sabheī, viyā lolīa jī lāḍa meṁ,",
+            "varalī kaṁhiṁ gurumukha khe, sama sūjhī pehī,",
+            "jaṁhiṁ saṁgati sādhūa jī kaī, sāmī dila ɗeī,",
+            "taṁhiṁjī sabha viī, avidyā kalipata nikarī."
+          ],
+          "hi": [
+            "सब लोग दुनिया की मीठी लोरी और दुलार के नशे में बह गए,",
+            "किसी विरले गुरुमुख के भीतर ही समता की स्पष्ट सूझ उतर सकी,",
+            "सामी कहते हैं, जिसने सच्चे मन से साधु की संगति की,",
+            "उसकी सारी कल्पित अविद्या जड़ से निकलकर समाप्त हो गई!"
+          ],
+          "en": [
+            "Everyone drifted away pampered by the world's sweet lullaby,",
+            "Only one rare Gurmukh felt clear, even insight seep inside;",
+            "Whoever gave his whole heart to a true saint's company, says Saami—",
+            "Watched every trace of imagined ignorance wash cleanly out!"
+          ],
+          "poetic_hi": "सब राजी हो बह गए सामी, दुनिया की मीठी लोरी में,\nविरले गुरुमुख के भीतर ही, समता-सूझ उतरी झोली में;\nसच्चे दिल से जिसने साधु-संगत निभाई यार—\nअविद्या-कल्पना सारी निकल गई मन से पार!",
+          "poetic_en": "Everyone smiled off to sleep rocked by the world's soft song,\nOne rare Gurmukh let calm insight penetrate deep and strong.\nWhoever offered his full heart to saintly fellowship—\nWatched every shred of fog, says Saami, drop cleanly from his grip.",
+          "explanation_hi": "संसार की लोरी हमें मीठी नींद में सुलाती है; दिल लगाकर किया गया सत्संग ही वह नींद तोड़ता है।",
+          "explanation_en": "Comfort hums a lullaby that puts whole towns to sleep; wholehearted company breaks the spell."
+        },
+        {
+          "uid": "saami_satsang_alif_016",
+          "sloka_num": 16,
+          "orig_sloka_num": 16,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 28,
+          "pdf_page": 248,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.28 (PDF p.248), Satsang Mahima (Alif) #16",
+          "variants_note": "fn.1 महरमु = वाक़िफ़ु (intimate knower); fn.2 सूझी = समुझी",
+          "lines_dev": [
+            "कनियो जंहिं क़दमु, साध संगति ॾी सिक सां,",
+            "मिटियो तंहिंजे मन मूं, सामी चए सभु ग़मु,",
+            "महबती महरमु, सूझी थियो सरूप जो।"
+          ],
+          "lines_roman": [
+            "kaniyo jaṁhiṁ qadamu, sādha saṁgati ɗī sika sāṁ,",
+            "miṭiyo taṁhiṁje mana mūṁ, sāmī cae sabhu ġamu,",
+            "mahabatī maharamu, sūjhī thiyo sarūpa jo."
+          ],
+          "hi": [
+            "जिसने सच्ची लगन से साधु-संगति की ओर एक क़दम भी बढ़ाया,",
+            "सामी कहते हैं, उसके मन का सारा दुख और ग़म मिट गया,",
+            "और प्रेम का मर्मज्ञ होकर वह परम स्वरूप का अंतरंग जानकार बन गया!"
+          ],
+          "en": [
+            "Whoever lifted even one earnest step toward the saints' circle,",
+            "Watched all grief vanish cleanly from his heart, says Saami;",
+            "Turning a trusted confidant of love, he came to know pure Being!"
+          ],
+          "poetic_hi": "जिसने लगन से साधु-संग की ओर क़दम बढ़ाया,\nमन से उसका सारा ग़म सामी, मिटकर धुआँ बन छाया;\nप्रेम का महरम बनकर—\nअपने असली सरूप का, सच्चा जानकार कहाया!",
+          "poetic_en": "Take one earnest step with longing toward the circle of the wise,\nEvery sorrow inside your chest dissolves before your eyes.\nTurning love's close confidant—\nYou know pure Being intimately, says Saami, free of want.",
+          "explanation_hi": "पहला क़दम सच्ची प्यास से बढ़ते ही दुख उतरने लगता है और प्रेम साधक को स्वरूप का अंतरंग बना देता है।",
+          "explanation_en": "Just one sincere footstep toward holy company starts melting sorrow and opens intimate union with Being."
+        },
+        {
+          "uid": "saami_satsang_alif_017",
+          "sloka_num": 17,
+          "orig_sloka_num": 17,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 28,
+          "pdf_page": 248,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.28 (PDF p.248), Satsang Mahima (Alif) #17",
+          "variants_note": "fn.3 निपेत = नितांत, पूरा; apparatus: 'सां (को)'",
+          "lines_dev": [
+            "जंहिं दिल ॾिनी, सामी साध संगति ॾेई,",
+            "तंहिं खे पद अगम जी, सहजे सुधि पई,",
+            "पूरा कियाईं प्रिम सां, साधन सभेई,",
+            "वधि निपेट बियाई, मिटी विई मन मूं।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁ dila ɗinī, sāmī sādha saṁgati ɗeī,",
+            "taṁhiṁ khe pada agama jī, sahaje sudhi paī,",
+            "pūrā kiyāīṁ prima sāṁ, sādhana sabheī,",
+            "vadhi nipeṭa biyāī, miṭī viī mana mūṁ."
+          ],
+          "hi": [
+            "सामी कहते हैं, जिसने सच्चे हृदय से साधु-संगति को अपना दिल सौंप दिया,",
+            "उसे उस अगम परम पद की सुध सहज ही प्राप्त हो गई,",
+            "प्रेम के सहारे उसने सारी साधनाएँ पूरी कर लीं,",
+            "और उसके मन से दोपन (द्वैत) की गाँठ पूरी तरह जड़ से मिट गई!"
+          ],
+          "en": [
+            "Whoever gave his heart wholly to the saints' company, says Saami,",
+            "Caught effortless memory of the Unfathomable state;",
+            "Through love he brought every discipline to full completion—",
+            "And duality was erased root and branch from his mind!"
+          ],
+          "poetic_hi": "जिसने दिल दे दिया सामी, साधु-संग के द्वार,\nअगम पद की सुधि सहज मिली, बिन मेहनत-बेकार;\nप्रेम से उसने सारे साधन पूरे कर दिखाए—\nमन से द्वैत की गाँठ कटी, सदा एक समाए!",
+          "poetic_en": "Hand your heart wholeheartedly to good saints' quiet care,\nMemory of the Unseen drops effortlessly right there.\nLove brings every discipline cleanly to its end—\nEvery shred of twoness leaves the mind, says Saami, Friend.",
+          "explanation_hi": "औपचारिक हाज़िरी से नहीं, दिल देने से ही द्वैत की जड़ कटती है और सारी साधनाएँ सहज पूरी हो जाती हैं।",
+          "explanation_en": "Warm presence outperforms rigid routines; once you give your heart fully, duality pulls up its roots."
+        },
+        {
+          "uid": "saami_satsang_alif_018",
+          "sloka_num": 18,
+          "orig_sloka_num": 18,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 28,
+          "pdf_page": 248,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.28 (PDF p.248), Satsang Mahima (Alif) #18",
+          "variants_note": "apparatus: 'जिनिन वॾी मति निरमल साध संगति कों (को)'",
+          "lines_dev": [
+            "जिनिनि निरमल मति, वॾी साध संगति कों,",
+            "अनन आतम राम जी, कई तिन भगति,",
+            "सामी ॿुधनि कीनकी, जग निंदा असतुति,",
+            "जगत सभु असति, ॾिठो तिन जगदीस री।"
+          ],
+          "lines_roman": [
+            "jinini niramala mati, vaɗī sādha saṁgati koṁ,",
+            "anana ātama rāma jī, kaī tina bhagati,",
+            "sāmī ḇudhani kīnakī, jaga niṁdā asatuti,",
+            "jagata sabhu asati, ɗiṭho tina jagadīsa rī."
+          ],
+          "hi": [
+            "जिन्हें साधु-संगति से बड़ी और निर्मल बुद्धि मिल गई,",
+            "उन्होंने अनन्य भाव से आत्म-राम की सच्ची भक्ति की,",
+            "सामी कहते हैं, वे जगत की निंदा या स्तुति किसी की भी परवाह नहीं सुनते,",
+            "क्योंकि जगदीश के सिवाय उन्हें सारा संसार असत्य दिखाई देता है!"
+          ],
+          "en": [
+            "Those blessed with broad, spotless minds through saintly company,",
+            "Gave single-hearted devotion to the Self, their inward Ram;",
+            "Deaf to the world's blame and flattery alike, says Saami—",
+            "They saw the entire world as unreal apart from the Lord!"
+          ],
+          "poetic_hi": "सत्संग से पाई जिन्होंने, निर्मल बड़ी सुबुद्धि,\nअनन्य आतम-राम की, करी उन्होंने शुद्धि-भक्ति;\nजग की निंदा-स्तुति सामी, कान न धरें एक बार—\nजगदीश बिन सारा जगत, असत दिखे निराधार!",
+          "poetic_en": "Given wide and spotless wits inside the saints' own room,\nThey loved their inward Ram alone past praise or public gloom.\nNeither slander nor applause enters once inside—\nWithout God, says Saami, the whole world fades like tide.",
+          "explanation_hi": "जिसने ईश्वर के सिवाय सब कुछ क्षणभंगुर जान लिया हो, वह निंदा और प्रशंसा दोनों की हवा से अछूता रहता है।",
+          "explanation_en": "When only God feels real, both gossip and applause stop swaying your balance."
+        },
+        {
+          "uid": "saami_satsang_alif_019",
+          "sloka_num": 19,
+          "orig_sloka_num": 19,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 29,
+          "pdf_page": 249,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.29 (PDF p.249), Satsang Mahima (Alif) #19",
+          "variants_note": "apparatus: 'जो (को)'; 'शाह सराफ़' (royal jeweler/assayer metaphor)",
+          "lines_dev": [
+            "तंहिंजी खेप खटी, सामी हिन संसार में,",
+            "जो मिली साध संगति सां, सभु सियार मटी,",
+            "ॾिसी नेण पटी, सनमुखि शाह सराफ़ खे।"
+          ],
+          "lines_roman": [
+            "taṁhiṁjī khepa khaṭī, sāmī hina saṁsāra meṁ,",
+            "jo milī sādha saṁgati sāṁ, sabhu siyāra maṭī,",
+            "ɗisī neṇa paṭī, sanamukhi śāha sarāfa khe."
+          ],
+          "hi": [
+            "सामी कहते हैं, इस संसार में उसी व्यापारी का माल मुनाफ़े में बिका,",
+            "जिसने साधु-संगति से जुड़कर चतुराई का सारा घमंड बदल डाला,",
+            "और आँखें खोलकर प्रत्यक्ष उस शाह-सराफ़ (ईश्वर) के सन्मुख खड़ा होकर देखा!"
+          ],
+          "en": [
+            "That merchant alone turned true profit in this world, says Saami,",
+            "Who met the saints and traded away all worldly cleverness;",
+            "Opening wide his eyes right before the Royal Assayer!"
+          ],
+          "poetic_hi": "उसी की खेप खटी सामी, इस जगत-बाज़ार,\nसाधु-संग मिल बदल दिया, चतुराई-अहंकार;\nआँखें खोलकर साक्षात—\nदेखा शाह-सराफ़ को, सन्मुख भरा दीदार!",
+          "poetic_en": "Only one trader's cargo cleared a profit at this fair,\nWho met true saints and traded off his cunning sitting there.\nOpening wide his waking eyes—\nHe faced the Royal Jeweler, says Saami, with zero disguise.",
+          "explanation_hi": "संसार के बाज़ार में वही सौदा खरा निकलता है जो अहंकार बदलकर ईश्वरीय कसौटी (शाह-सराफ़) के सामने जाँच लिया जाए।",
+          "explanation_en": "Swap cleverness for saintly fellowship and your shipment passes inspection straight at the Royal Assayer's desk."
+        },
+        {
+          "uid": "saami_satsang_alif_020",
+          "sloka_num": 20,
+          "orig_sloka_num": 20,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 29,
+          "pdf_page": 249,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.29 (PDF p.249), Satsang Mahima (Alif) #20",
+          "variants_note": "fn.1 हरी = आबी; fn.2 सिध = पूरा; note * line 3 absent in Gurmukhi witness; apparatus: 'तंहिंजी (को)', 'सो (को)'",
+          "lines_dev": [
+            "भुली तितड़ा ॾींह, आदि घर अपार कों,",
+            "पवी सुधि सरूप जी, किरपा बिना कीअं,",
+            "धरती हरी न थिए, बिना पाणीअ मींह,",
+            "साध संगति जी नींह, सामी कारज सिध किया।"
+          ],
+          "lines_roman": [
+            "bhulī titaṛā ɗīṁha, ādi ghara apāra koṁ,",
+            "pavī sudhi sarūpa jī, kirapā binā kīaṁ,",
+            "dharatī harī na thie, binā pāṇīa mīṁha,",
+            "sādha saṁgati jī nīṁha, sāmī kāraja sidha kiyā."
+          ],
+          "hi": [
+            "कितने दिन बीत गए हमें अपने आदि-असीम घर को भूले हुए!",
+            "बिना कृपा के भला अपने स्वरूप की सुध कैसे आ सकती है?",
+            "जैसे वर्षा के पानी के बिना सूखी धरती कभी हरी नहीं हो सकती,",
+            "वैसे ही, सामी कहते हैं, साधु-संगति की नींव से ही जीवन का असली कार्य सिद्ध होता है!"
+          ],
+          "en": [
+            "How many long days have slipped past forgetting our boundless original Home!",
+            "Without grace, how could memory of pure Being ever wake?",
+            "Earth never turns green without rainwater falling from clouds—",
+            "Just so, saintly company brings every aim to fulfillment, says Saami!"
+          ],
+          "poetic_hi": "कितने दिन बीत गए सामी, आदि घर बिसराय!\nबिन कृपा के निज-सरूप की, सुधि कैसे आ पाय?\nपानी-मेह बिन धरती कभी हरी-भरी न होय—\nसाधु-संग की नींव से ही, सब कारज सिद्ध होय!",
+          "poetic_en": "How many seasons drifted past forgetting our first Home?\nWithout grace, how can memory of Being wake alone?\nNo dry field turns emerald without rainfall from the sky—\nSaintly company finishes the work, says Saami, drawing nigh.",
+          "explanation_hi": "जैसे धरती को हरा होने के लिए बारिश चाहिए, वैसे ही भीतर के अंकुर के लिए सत्संग की वर्षा अनिवार्य है।",
+          "explanation_en": "Dry soil cannot fake spring without rain; the seed of awakening waits for the shower of good company."
+        },
+        {
+          "uid": "saami_satsang_alif_021",
+          "sloka_num": 21,
+          "orig_sloka_num": 21,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 29,
+          "pdf_page": 249,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.29 (PDF p.249), Satsang Mahima (Alif) #21",
+          "variants_note": "fn.3 सहज = सोलाईअ सां, सभाविक",
+          "lines_dev": [
+            "तितड़ो जनमु सफलु, मिली साध संगति सां,",
+            "जाॻियो सहज जतन री, पुरखारथु परबलु,",
+            "मिटी विई मन मूं, सामी ममता मलु,",
+            "आतमु पदु अचलु, परुची लधो पाण मूं।"
+          ],
+          "lines_roman": [
+            "titaṛo janamu saphalu, milī sādha saṁgati sāṁ,",
+            "jāg̱iyo sahaja jatana rī, purakhārathu parabalu,",
+            "miṭī viī mana mūṁ, sāmī mamatā malu,",
+            "ātamu padu acalu, parucī ladho pāṇa mūṁ."
+          ],
+          "hi": [
+            "सच्ची साधु-संगति मिलने पर ही मनुष्य का वह जन्म सफल होता है,",
+            "जहाँ बिना जबरन प्रयास के सहज ही महान पुरुषार्थ जाग उठता है,",
+            "सामी कहते हैं, मन से ममता का सारा मैल मिट जाता है,",
+            "और साधक संतुष्ट होकर अपने ही भीतर अचल आत्म-पद को पा लेता है!"
+          ],
+          "en": [
+            "Only such a birth bears true fruit, meeting the company of saints,",
+            "Where mighty resolve awakens effortlessly without strained toil;",
+            "All clinging's grime vanishes cleanly from the mind, says Saami—",
+            "And fulfilled, he uncovers the unshakable Self right indoors!"
+          ],
+          "poetic_hi": "वही जनम सफल हुआ सामी, साधु-संगति पाय,\nबिन ज़बरन सहज जागे, पुरखारथ बलदाय;\nमन से मिटा ममता का मैल, आतम-अचल निधान—\nपरुच अपने भीतर ही मिला, जीवन का वरदान!",
+          "poetic_en": "Count that single birth a win that meets good saints on earth,\nWhere effortless strong courage wakes without forced birth.\nClinging's grime scrubs clean away, says Saami, calm and free—\nThe unmoved Self stands glowing right indoors to see.",
+          "explanation_hi": "सच्ची संगति में ज़बरदस्ती नहीं करनी पड़ती—सत्संकल्प सहज जागता है और अचल पद घर में ही मिल जाता है।",
+          "explanation_en": "Right company replaces strained effort with natural resolve, turning your own home into unmoved peace."
+        },
+        {
+          "uid": "saami_satsang_alif_022",
+          "sloka_num": 22,
+          "orig_sloka_num": 22,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 30,
+          "pdf_page": 250,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.30 (PDF p.250), Satsang Mahima (Alif) #22",
+          "variants_note": "fn.1 सुजाॻु = होशियारु; fn.2 अथाहु = बेहद; fn.3 माहिलु = मलीलु/वासिलु (merged)",
+          "lines_dev": [
+            "अची जाॻियो भाॻु, कंहिं पूरन पुंन ते,",
+            "मिली साध संगति सां, सामी थियो सुजाॻु,",
+            "लूंअ लूंअ मंझि जड़ी पियो, सहजे निरमलु राॻु,",
+            "पाई पदु अथाहु, माहिलु थियो मेहराण में।"
+          ],
+          "lines_roman": [
+            "acī jāg̱iyo bhāg̱u, kaṁhiṁ pūrana puṁna te,",
+            "milī sādha saṁgati sāṁ, sāmī thiyo sujāg̱u,",
+            "lūṁa lūṁa maṁjhi jaṛī piyo, sahaje niramalu rāg̱u,",
+            "pāī padu athāhu, māhilu thiyo meharāṇa meṁ."
+          ],
+          "hi": [
+            "किसी परिपूर्ण पुण्य के उदय से मेरा सौभाग्य जाग उठा,",
+            "साधु-संगति मिलकर, सामी कहते हैं, मैं पूरी तरह सचेत-जाग्रत हो गया,",
+            "मेरे रोम-रोम में सहज ही एक निर्मल दिव्य प्रेम-राग जड़ गया,",
+            "और अथाह परम पद पाकर मैं उसी महासागर में लीन हो गया!"
+          ],
+          "en": [
+            "Out of full accumulated merit, good fortune suddenly woke,",
+            "Joining holy company, he turned bright and wide awake, says Saami;",
+            "A spotless melody riveted itself into every single pore—",
+            "Reaching the fathomless state, he merged deep into the vast Ocean!"
+          ],
+          "poetic_hi": "किसी पूरे पुण्य से सामी, सोया भाग जगा,\nसाधु-संग मिलते ही मन, पूरा सुजाग रहा;\nरोम-रोम में सहज जुड़ा, निर्मल दिव्य अनुराग—\nअथाह पद पा महासागर में, घुलकर हुआ बेदाग़!",
+          "poetic_en": "From ripened quiet merit, bright fortune woke one day,\nAmong true saints awareness grew clear as noon in May.\nA spotless song stitched effortlessly inside every pore—\nDiving past the fathomless, says Saami, merged past every shore.",
+          "explanation_hi": "जब भाग्य जागता है तब सतसंग मिलता है और रोम-रोम में ऐसा निर्मल राग बसता है कि जीव समुद्र में लीन हो जाता है।",
+          "explanation_en": "Ripened fortune brings saintly company, stitching a spotless tune into every pore until the ocean claims you."
+        },
+        {
+          "uid": "saami_satsang_alif_023",
+          "sloka_num": 23,
+          "orig_sloka_num": 23,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 30,
+          "pdf_page": 250,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.30 (PDF p.250), Satsang Mahima (Alif) #23",
+          "variants_note": "fn.4 अथी = चई; fn.5 अचती = पाकु (pure)",
+          "lines_dev": [
+            "पूरन पुरख अथी, मंनी ॻाल्हि मरम जी,",
+            "सामी साध संगति जी, कंहिं जुगति जती,",
+            "कंहिं जी मति विसाह सां, थी अतम अचती,",
+            "वञी दिष्टि कती, अनीत सुक अगम में।"
+          ],
+          "lines_roman": [
+            "pūrana purakha athī, maṁnī g̱ālhi marama jī,",
+            "sāmī sādha saṁgati jī, kaṁhiṁ jugati jatī,",
+            "kaṁhiṁ jī mati visāha sāṁ, thī atama acatī,",
+            "vañī diṣṭi katī, anīta suka agama meṁ."
+          ],
+          "hi": [
+            "पूर्ण महापुरुष ने मर्म की गूढ़ बात स्वीकार कर ली,",
+            "सामी कहते हैं, साधु-संगति की अचूक युक्ति और संयम से,",
+            "किसी साधक की बुद्धि विश्वास के कारण अत्यंत पवित्र हो गई,",
+            "और उसकी दृष्टि सीधे उस अगम और अखंड सुख की ओर खुल गई!"
+          ],
+          "en": [
+            "The perfected noble soul accepted the core secret deeply,",
+            "By the steady discipline and craft of holy company, says Saami;",
+            "Through trust, the seeker's intellect turned utterly pure—",
+            "Opening clear sight straight toward the boundless, Unfathomable joy!"
+          ],
+          "poetic_hi": "पूरन पुरख ने सामी, मर्म की बात मानी,\nसाधु-संग की युक्ति से, सधी सहज जिंदगानी;\nभरोसे से बुद्धि हो गई, निर्मल-पाक अपार—\nदृष्टि खुली सीधे अखंड सुख, अगम-द्वार!",
+          "poetic_en": "The noble master honored the marrow of the Word,\nInside the saints' calm craft every quiet nerve was stirred.\nBy steady trust the mind washed spotless, crystal clear—\nSight swung open straight to boundless bliss, says Saami, here.",
+          "explanation_hi": "सही मर्म, सही संगति और सच्चा विश्वास मिलकर दृष्टि को सीधे असीम आनंद में खोल देते हैं।",
+          "explanation_en": "Clear insight, steady company, and simple trust combine to unlock unobstructed joy."
+        },
+        {
+          "uid": "saami_satsang_alif_024",
+          "sloka_num": 24,
+          "orig_sloka_num": 24,
+          "sub_section": "Satsang Mahima (Alif)",
+          "book_page": 30,
+          "pdf_page": 250,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.30 (PDF p.250), Satsang Mahima (Alif) #24",
+          "variants_note": "fn.6 बोहितु = बेड़ी (ship); fn.7 पातणी = पार उतारण वारो (ferryman); fn.8 आगो = मालकु; fn.9 अंग = महरबानी; fn.10 निसंगु = बेडर; var 'जंहिंखे (को)', 'लॻी (गया, गर)'",
+          "lines_dev": [
+            "बोहितु साधूअ संगु, पूरो सतिगुरु पातणी,",
+            "सामी मिली तंहिंखे, जंहिंते आगो रखी अंग,",
+            "सो भव सागर जी पीड़ कों, बेड़ो पार निसंगु,",
+            "अनीत आतम रंगु, लॻो कोड़िनि मंझों किन खे।"
+          ],
+          "lines_roman": [
+            "bohitu sādhūa saṁgu, pūro satiguru pātaṇī,",
+            "sāmī milī taṁhiṁkhe, jaṁhiṁte āgo rakhī aṁga,",
+            "so bhava sāgara jī pīṛa koṁ, beṛo pāra nisaṁgu,",
+            "anīta ātama raṁgu, lag̱o koṛini maṁjhoṁ kina khe."
+          ],
+          "hi": [
+            "साधु-संग ही सच्चा जलपोत है और पूर्ण सद्गुरु उसके कुशल केवट (पातणी) हैं!",
+            "सामी कहते हैं, यह सौभाग्य उसी को मिलता है जिस पर मालिक अपनी कृपा रखें,",
+            "उसका बेड़ा बिना किसी भय के भवसागर की पीड़ा से पार उतर जाता है—",
+            "करोड़ों में से किन्हीं विरलों को ही यह अखंड आत्म-रंग चढ़ता है!"
+          ],
+          "en": [
+            "The saint's company is the sturdy ship, and the true Guru its captain!",
+            "Given only to the one whom the Master guards with grace, says Saami;",
+            "His vessel glides fearlessly past every pain of the world-ocean—",
+            "Yet only a rare few in tens of millions catch that boundless Self-hue!"
+          ],
+          "poetic_hi": "साधु-संग जहाज़ है सामी, सद्गुरु पूरे मल्लाह,\nमिलता उसी को जिस पर होय, मालिक की मेहर-छांह;\nभवसागर की पीड़ा पार, बेड़ा लगे निसंग—\nकोड़िन में विरले ही रँगे, अखंड आतम-रंग!",
+          "poetic_en": "Saintly company builds the ship; the true Guru holds the oar!\nOnly those blessed by the Lord step safely on that floor.\nPast the world-sea's fiercest aches their boat sails fearless through—\nOne rare heart in millions, says Saami, wears that boundless hue.",
+          "explanation_hi": "संगत नाव है और गुरु केवट—ये दोनों हों तो भवसागर की हर लहर निडर पार हो जाती है।",
+          "explanation_en": "Good company supplies the hull and the Guru steers the rudder—together they take any vessel safely past the sea."
         }
       ]
     }

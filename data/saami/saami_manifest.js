@@ -202,5 +202,25 @@ window.SAAMI_MANIFEST = [
       "vedanta",
       "part-1"
     ]
+  },
+  {
+    "uid": "saami_ang_11_satsang_mahima",
+    "poet": "saami",
+    "genre": "satsang_mahima",
+    "genre_label": "सतसंग महिमा (अलिफ़/बे)",
+    "id": 11,
+    "title": "सतसंग महिमा प्रकरण: आहिनि अगम अपार, राहनि राम मिलण जूं",
+    "theme": "सत्संग का अद्वितीय मार्ग, रोम-रोम में दर्शन और जनक-सनक-शुकदेव-दत्त की साखी (भाग 1, अलिफ़ श्लोक 1–12)",
+    "theme_en": "Glory of Holy Company, Seeing the Beloved in Every Pore & Ancient Sages (Part 1, Alif Slokas 1–12)",
+    "first_line": "आहिनि अगम अपार, राहनि राम मिलण जूं,",
+    "sloka_count": 24,
+    "tags": [
+      "satsang_mahima",
+      "satsang",
+      "holy-company",
+      "advaita",
+      "vedanta",
+      "part-1"
+    ]
   }
 ];

@@ -44,4 +44,6 @@ BATCH_MODULES: list[str] = [
     "sadh_mahima_be_01_12",
     "sadh_mahima_be_13_18",
     "sadh_mahima_be_19_30",
+    "satsang_mahima_alif_01_12",
+    "satsang_mahima_alif_13_24",
 ]
