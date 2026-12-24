@@ -37,4 +37,6 @@ BATCH_MODULES: list[str] = [
     "visasi_alif_31_39",
     "visasi_be_01_18",
     "visasi_be_19_31",
+    "visasi_alif_01_24",
+    "bhavna_01_10",
 ]

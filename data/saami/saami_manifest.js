@@ -29,11 +29,11 @@ window.SAAMI_MANIFEST = [
     "genre": "visasi",
     "genre_label": "विसासी (अलिफ़/बे)",
     "id": 2,
-    "title": "विसासी प्रकरण 1: विसासीअ वरतु, सामी रखियो सच जो",
-    "theme": "अविचल विश्वास, आत्म-ज्ञान और समर्पण (भाग 1, श्लोक 25–30)",
-    "theme_en": "Steadfast Faith, Self-Knowledge and Trust (Part 1, Slokas 25–30)",
-    "first_line": "विसासीअ वरतु, सामी रखियो सच जो,",
-    "sloka_count": 46,
+    "title": "विसासी प्रकरण: अडिग विश्वास, भीतर का तीर्थ एवं सहज अद्वैत",
+    "theme": "अडिग विश्वास, गुरु-वचन में निष्ठा, भीतर का तीर्थ और अहं-मुक्त शांति (भाग 1, 59 प्रमाणित श्लोक)",
+    "theme_en": "Steady Trust, Inner Pilgrimage and Effortless Non-duality (Part 1, 59 verified slokas)",
+    "first_line": "वसि मंझि विसाह, वियापकु सारीअ विसु जो,",
+    "sloka_count": 59,
     "tags": [
       "visasi",
       "faith",
@@ -160,6 +160,26 @@ window.SAAMI_MANIFEST = [
       "advaita",
       "vedanta",
       "awakening",
+      "part-1"
+    ]
+  },
+  {
+    "uid": "saami_ang_09_bhavna",
+    "poet": "saami",
+    "genre": "bhavna",
+    "genre_label": "भावना (अलिफ़/बे)",
+    "id": 9,
+    "title": "भावना प्रकरण: सभ खे ॾई फलु, सामी पांहिंजी भावना",
+    "theme": "मन की धारणा, समदर्शी भावना, भाव-जगत से मुक्ति और आत्म-साक्षात्कार (भाग 1, 10/10 सम्पूर्ण)",
+    "theme_en": "Attitude, Mental Framing, Equanimity and Self-Realization (Part 1, Complete 10/10)",
+    "first_line": "सभ खे ॾई फलु, सामी पांहिंजी भावना,",
+    "sloka_count": 10,
+    "tags": [
+      "bhavna",
+      "attitude",
+      "equanimity",
+      "advaita",
+      "vedanta",
       "part-1"
     ]
   }

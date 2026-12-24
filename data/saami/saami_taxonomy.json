@@ -101,10 +101,10 @@
       "part": 1,
       "label_hi": "विसासी (अलिफ़/बे)",
       "label_en": "Visasi (The Faithful)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "notes": "PDF p.200 (book p.185) confirmed inside Visasi (Alif) #25-30",
-      "status": "pilot_planned"
+      "pdf_start": 192,
+      "pdf_end": 215,
+      "notes": "Alif #1-39 (28 proofed, 11 faded/ambiguous deferred to Phase 6.1) + Be #1-31 (31/31 complete) = 59 verified slokas",
+      "status": "complete"
     },
     {
       "order": 6,
@@ -112,9 +112,10 @@
       "part": 1,
       "label_hi": "भावना (अलिफ़/बे)",
       "label_en": "Bhavna (Contemplative Attitude)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "status": "planned"
+      "pdf_start": 216,
+      "pdf_end": 219,
+      "notes": "Alif #1-2 + Be #1-8 = 10/10 verified slokas complete",
+      "status": "complete"
     },
     {
       "order": 7,

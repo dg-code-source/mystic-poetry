@@ -4188,13 +4188,74 @@ window.SAAMI_DATA = {
     "genre": "visasi",
     "genre_label": "विसासी (अलिफ़/बे)",
     "id": 2,
-    "title": "विसासी प्रकरण 1: विसासीअ वरतु, सामी रखियो सच जो",
-    "theme": "अविचल विश्वास, आत्म-ज्ञान और समर्पण (भाग 1, श्लोक 25–30)",
-    "theme_en": "Steadfast Faith, Self-Knowledge and Trust (Part 1, Slokas 25–30)",
-    "first_line": "विसासीअ वरतु, सामी रखियो सच जो,",
-    "sloka_count": 46,
-    "source_ref": "san_0570 Part 1, book pp. 185–186 (PDF pp. 200–201), Visasi (Alif) #25–30",
+    "title": "विसासी प्रकरण: अडिग विश्वास, भीतर का तीर्थ एवं सहज अद्वैत",
+    "theme": "अडिग विश्वास, गुरु-वचन में निष्ठा, भीतर का तीर्थ और अहं-मुक्त शांति (भाग 1, 59 प्रमाणित श्लोक)",
+    "theme_en": "Steady Trust, Inner Pilgrimage and Effortless Non-duality (Part 1, 59 verified slokas)",
+    "first_line": "वसि मंझि विसाह, वियापकु सारीअ विसु जो,",
+    "sloka_count": 59,
+    "source_ref": "san_0570 PDF pp.192–215 (book pp.177–200): Alif #1–39 (28 proofed, 11 faded deferred) & Be #1–31 (31/31 complete)",
     "lines": [
+      "वसि मंझि विसाह, वियापकु सारीअ विसु जो,",
+      "सहजी सुपिरिनि जी, तूं सामी करि सलाह,",
+      "जुड़ी जोति सरूप सां, करे चितु आचाह,",
+      "अथी इहा राह, संतनि सा पुरसनि जी।",
+      "— [श्लोक 2]",
+      "जंहिं रिझायो, सामी वरु विसाह सां,",
+      "तंहिंखे खावंद खुश थी, ॻलि ॻिचीअ लायो,",
+      "चाढ़े सुखपत सेज ते, संसो मिटायो,",
+      "अहड़ो रसु आयो, जो मुशकी कुशकी कीनकी।",
+      "— [श्लोक 4]",
+      "सदाईं सीतलु, छाया बूध बिरछ जी,",
+      "वीना जी विसाह सां, से नर थिया निरमलु,",
+      "लहति मिटी लन मन जी, खाइनि आतमु फलु,",
+      "पाई पदु अचलु, पूरचा रहनि पाण में।",
+      "— [श्लोक 9]",
+      "वचन ते विसाहु, रखनि सिक सचीअ सां,",
+      "परुची करिअई पांहिंजो, सामी मरुदु मल्लाहु,",
+      "लहज़े मंझि लंघी पवनि, अतका जो दरियाहु,",
+      "हहड़ो दाबु दागु, मोटी ईंदअ कीनकी।",
+      "— [श्लोक 11]",
+      "महा सूगमु राह, आथी पद अगम जी,",
+      "पुहतो कौन पंधु करे, बिना सिक विसाह,",
+      "छॾि चिंता चाह, तूं सामी घरु सही करीं।",
+      "— [श्लोक 12]",
+      "जंहिंखे दरसनु दानु, सामी ॾिनो सतिगुरूअ,",
+      "सो ॾिसी ॾियो अगम खे, विसासी विदिमानु,",
+      "परुची थियो परतीत सां, नाना कों निरबाणु,",
+      "ॼाणे सभु जहानु, सत लहर समुंड जी।",
+      "— [श्लोक 14]",
+      "सामी सभेई, लिखा ओरे लख कों,",
+      "कंहिं वरली विसासीअ खे, गुरुगमु सुधि पई,",
+      "जो अरिधि उरिधि ॿीई, मिटी वियो मन मूं।",
+      "— [श्लोक 15]",
+      "संतनि सबदु ॾिसी, सूगमु सार सरूप जी,",
+      "कंहिं वरली विसासीअ जी, वञी सुरति रसी,",
+      "जंहिं इंद्रियुन जी उलती करे, सामी शकति खसी,",
+      "पांहिंजो पाणु पसी, मुकितु थियो मेहराण में।",
+      "— [श्लोक 17]",
+      "सूगमु सबदु सही, कई गुरुमुखि गूदड़ई,",
+      "विई सभ विसाह में, अविद्या मैलु वही,",
+      "आतमु लअलु लही, सामी चढ़ियो सैर ते।",
+      "— [श्लोक 18]",
+      "जंहिंखे सम विसाहु, सामी ॾिनो सतिगुरूअ,",
+      "सो लहज़े मंझि लंघी पियो, अतका जो दरियाहु,",
+      "पाताईं परुची करे, आतम सुखु असगाहु,",
+      "सदा बेपरवाह, रहे पांहिंजी हाल में।",
+      "— [श्लोक 19]",
+      "विदिया अतूं विसाहु, जंहिंखे ॾिनो सतिगुरूअ,",
+      "तंहिं परुची बरहम नगर जो, लधो अनही राह,",
+      "बूंद मिली पाणीअ सां, सामी थी असगाहु,",
+      "सदा बेपरवाह, रहे पांहिंजी हाल में।",
+      "— [श्लोक 20]",
+      "विसासीअ खे विध, सुध ॾिनी सतिगुरूअ,",
+      "परुची लधाईं पांहिंजी, आदि निरमलु निधि,",
+      "करे कारजु सिध, सीतलु थियो सामी चए।",
+      "— [श्लोक 21]",
+      "विसासिनि जी वात, नियारी वेद विचार कों,",
+      "चेत विञाई चित जी, चढ़िया अवघट घाट,",
+      "सामी वीना सम थी, लधो सां मंझि ललाट,",
+      "खोली बजर कपाट, सनमुखु ॾिसनि सुपिरिनि।",
+      "— [श्लोक 24]",
       "विसासीअ वरतु, सामी रखियो सच जो,",
       "ॾिसी पिद भरम री, नाराइण खे नितु,",
       "चरण कंवल खों चितु, पासे करे न हिकु पलु।",
@@ -4422,6 +4483,67 @@ window.SAAMI_DATA = {
       "— [श्लोक 70]"
     ],
     "hindi_gloss": [
+      "वसि (वश में, अधीन) मंझि (भीतर, के बीच में) विसाह (विश्वास, भरोसा), वियापकु (सर्वत्र व्याप्त, हर जगह रमा हुआ) सारीअ (समूचे, संपूर्ण, सारे) विसु (विश्व, समग्र सृष्टि) जो (का (पुल्लिंग संबंध) / वह जो),",
+      "सहजी (सहज ही, सरलता से) सुपिरिनि (प्रियतम, प्रभु) जी (की (स्त्रीलिंग संबंध)), तूं (तू, तुम) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) करि (करो (आज्ञार्थक)) सलाह (मंत्रणा, योजना, परामर्श),",
+      "जुड़ी (जुड़ गई, एकाकार हुई) जोति (दिव्य प्रकाश, ज्योति) सरूप (निज स्वरूप, असली तत्त्व) सां (साथ, द्वारा (करण परसर्ग)), करे (करके / करता है) चितु (मन, ध्यान (पुल्लिंग)) आचाह (निष्काम, चाह-रहित, निर्मल),",
+      "अथी (है, विद्यमान है) इहा (यह (स्त्रीलिंग)) राह (मार्ग, रास्ता, पथ), संतनि (संतों की) सा (वह (स्त्रीलिंग)) पुरसनि (महापुरुषों, श्रेष्ठ साधकों) जी (की (स्त्रीलिंग संबंध))।",
+      "",
+      "जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) रिझायो (प्रसन्न किया, रिझा लिया), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) वरु (स्वामी, पति, आराध्य प्रियतम) विसाह (विश्वास, भरोसा) सां (साथ, द्वारा (करण परसर्ग)),",
+      "तंहिंखे (उसे, उस साधक को) खावंद (स्वामी, मालिक, परमात्मा) खुश (प्रसन्न, आनंदित, राजी) थी (हुई / होकर), ॻलि (गले में, आलिंगन से) ॻिचीअ (गर्दन, गले से) लायो (लगाया, प्रज्वलित किया),",
+      "चाढ़े (चढ़ाकर, ऊँचे बिठाकर) सुखपत (परम आनंदमय, सुख-स्वामी) सेज (शय्या, विश्राम-आसन) ते (पर, के ऊपर (परसर्ग)), संसो (संशय, दुविधा) मिटायो (धो दिया, दूर कर दिया),",
+      "अहड़ो (ऐसा, इस प्रकार का) रसु (रस, आनंद, स्वाद) आयो (आया, पड़ गया), जो (का (पुल्लिंग संबंध) / वह जो) मुशकी (कठिनाई, संकट) कुशकी (सूखा, रूखा छिलका) कीनकी (कुछ भी नहीं, बिल्कुल नहीं)।",
+      "",
+      "सदाईं (सदा, निरंतर) सीतलु (शीतल, परम शांत), छाया (परछाईं, छाया) बूध (बोध, विवेक, जागृति) बिरछ (वृक्ष, तरुवर, पेड़) जी (की (स्त्रीलिंग संबंध)),",
+      "वीना (विवेक-दृष्टि, स्पष्ट सूझ) जी (की (स्त्रीलिंग संबंध)) विसाह (विश्वास, भरोसा) सां (साथ, द्वारा (करण परसर्ग)), से (वे (बहुवचन निश्चयवाचक)) नर (मनुष्य, पुरुष, साधक जन) थिया (हुए, बन गए (पु. बहु.)) निरमलु (निर्मल, स्वच्छ, निष्कलंक),",
+      "लहति (चमकती दौड़, उत्कंठा, ताप) मिटी (मिट गई (स्त्री.)) लन (ललक, वृत्ति, तड़प) मन (हृदय, अंतःकरण) जी (की (स्त्रीलिंग संबंध)), खाइनि (खाते हैं, झेलते हैं) आतमु (आत्मा का, आत्मिक) फलु (परिणाम, सुफल, मेवा),",
+      "पाई (डालकर, पहनकर, प्राप्त करके) पदु (स्थान, आध्यात्मिक अवस्था) अचलु (अडिग, स्थिर), पूरचा (तृप्त, संतुष्ट, परिपूर्ण जन) रहनि (रहते हैं (बहुवचन)) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग)।",
+      "",
+      "वचन (वचन, उपदेश, वाक्य) ते (पर, के ऊपर (परसर्ग)) विसाहु (दृढ़ विश्वास, अडिग भरोसा), रखनि (रखते हैं) सिक (विरह-लगन, तीव्र तड़प) सचीअ (सच्ची (स्त्रीलिंग)) सां (साथ, द्वारा (करण परसर्ग)),",
+      "परुची (संतुष्ट होकर, राजी होकर) करिअई (अपना लो, बना लो) पांहिंजो (अपना (निजवाचक)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) मरुदु (साहसी वीर, समर्थ पुरुष) मल्लाहु (केवट, नाविक, खेवनहार),",
+      "लहज़े (एक पल, क्षण) मंझि (भीतर, के बीच में) लंघी (लाँघकर, पार करके) पवनि (पड़ते हैं, गिरते हैं), अतका (अटक नदी, विकट बाधा) जो (का (पुल्लिंग संबंध) / वह जो) दरियाहु (विशाल नदी, प्रवाह),",
+      "हहड़ो (ऐसा, इस भाँति का) दाबु (दबाव, आतंक, भय, दबदबा) दागु (कलंक, चोट, घाव, आघात), मोटी (लौट गई, पीछे हट गई) ईंदअ (आएगा, तुम्हें प्राप्त होगा) कीनकी (कुछ भी नहीं, बिल्कुल नहीं)।",
+      "",
+      "महा (अत्यंत, महान) सूगमु (आसान, सरल, सीधी) राह (मार्ग, रास्ता, पथ), आथी (है, होती है) पद (अवस्था, आध्यात्मिक दर्जा) अगम (अगम्य, जहाँ मन-वाणी न पहुँचे) जी (की (स्त्रीलिंग संबंध)),",
+      "पुहतो (पहुँचा, मंज़िल तक आया) कौन (कौन, कहाँ, भला किससे) पंधु (पथ, लंबा सफ़र) करे (करके / करता है), बिना (रहित, सिवाय) सिक (विरह-लगन, तीव्र तड़प) विसाह (विश्वास, भरोसा),",
+      "छॾि (छोड़ दे (आज्ञार्थ)) चिंता (चिंता, उद्वेग, फ़िक्र) चाह (कामना, इच्छा, लालसा), तूं (तू, तुम) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) घरु (घर, देह या आत्म-धाम) सही (सही पहचान, ठीक-ठीक) करीं (पहचानो, पूरा करो)।",
+      "",
+      "जंहिंखे (जिसको) दरसनु (प्रत्यक्ष दर्शन) दानु (उपहार, कृपा-दान), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) सतिगुरूअ (सतगुरु ने (तिर्यक)),",
+      "सो (वह, वही) ॾिसी (देखता है, देखकर) ॾियो (दीपक, दीया) अगम (अगम्य, जहाँ मन-वाणी न पहुँचे) खे (को (कर्म/संप्रदान परसर्ग)), विसासी (विश्वासी, श्रद्धावान साधक) विदिमानु (उपस्थित, साक्षात् प्रकट),",
+      "परुची (संतुष्ट होकर, राजी होकर) थियो (हुआ (होना का भूतकाल)) परतीत (दृढ़ विश्वास, अडिग भरोसा) सां (साथ, द्वारा (करण परसर्ग)), नाना (अनेक, विविध प्रकार के) कों (से, के प्रति, को (परसर्ग)) निरबाणु (निर्वाण, परम मुक्ति (पुल्लिंग)),",
+      "ॼाणे (जानता है) सभु (सब कुछ, संपूर्ण) जहानु (विश्व, जगत (पुल्लिंग)), सत (सत्य, वास्तविक तत्त्व) लहर (लहर, तरंग) समुंड (महासागर, विशाल जलधि) जी (की (स्त्रीलिंग संबंध))।",
+      "",
+      "सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभेई (वे सब के सब), लिखा (लेखे-जोखे, गणनाएँ) ओरे (इस पार, पहले ही, परे) लख (दृष्टि, पहचान / लाखों) कों (से, के प्रति, को (परसर्ग)),",
+      "कंहिं (किसी ने (तिर्यक)) वरली (बिरली, दुर्लभ, अनूठी) विसासीअ (विश्वासी ने (तिर्यक)) खे (को (कर्म/संप्रदान परसर्ग)), गुरुगमु (गुरु द्वारा प्राप्त गहन विद्या) सुधि (सुध, स्मरण, चेतना) पई (पड़ी, प्राप्त हुई (सुध)),",
+      "जो (का (पुल्लिंग संबंध) / वह जो) अरिधि (नीचे, अधोभाग, निम्नता) उरिधि (ऊपर, ऊर्ध्व भाग, उच्चता) ॿीई (द्वैत, दोपन, भेद-भाव), मिटी (मिट गई (स्त्री.)) वियो (चला गया, मिट गया) मन (हृदय, अंतःकरण) मूं (भीतर से, में से)।",
+      "",
+      "संतनि (संतों की) सबदु (वाणी, गुरु-शब्द, अनहद नाद) ॾिसी (देखता है, देखकर), सूगमु (आसान, सरल, सीधी) सार (सार-तत्त्व, असली निचोड़) सरूप (निज स्वरूप, असली तत्त्व) जी (की (स्त्रीलिंग संबंध)),",
+      "कंहिं (किसी ने (तिर्यक)) वरली (बिरली, दुर्लभ, अनूठी) विसासीअ (विश्वासी ने (तिर्यक)) जी (की (स्त्रीलिंग संबंध)), वञी (जाती है, टलती है) सुरति (एकाग्र ध्यान, अंतर्चेतना) रसी (पहुँच गई, लीन हुई),",
+      "जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) इंद्रियुन (इंद्रियों की, ज्ञानेन्द्रियों की) जी (की (स्त्रीलिंग संबंध)) उलती (विपरीत दिशा, भीतर की ओर मोड़) करे (करके / करता है), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) शकति (शक्ति, प्रकृति, माया-सत्ता) खसी (छीनकर, हरकर),",
+      "पांहिंजो (अपना (निजवाचक)) पाणु (स्वयं, अपना आपा) पसी (देखकर, निहारकर), मुकितु (आज़ाद, बंधन-विहीन) थियो (हुआ (होना का भूतकाल)) मेहराण (महासागर, सिंधु (अंतर्मन)) में (भीतर, स्थान-वाचक परसर्ग)।",
+      "",
+      "सूगमु (आसान, सरल, सीधी) सबदु (वाणी, गुरु-शब्द, अनहद नाद) सही (सही पहचान, ठीक-ठीक), कई (की, साध ली (स्त्रीलिंग)) गुरुमुखि (गुरु-परायण, शिष्य, आज्ञाकारी साधक) गूदड़ई (गुदड़ीधारी फकीर, विनम्र साधु),",
+      "विई (पड़ी-बँधी रही) सभ (सब, समस्त) विसाह (विश्वास, भरोसा) में (भीतर, स्थान-वाचक परसर्ग), अविद्या (अविद्या, मूल अज्ञान) मैलु (मलीनता, गंदगी, दोष) वही (बह गया, बहकर),",
+      "आतमु (आत्मा का, आत्मिक) लअलु (लाल मणि, बहुमूल्य माणिक्य) लही (उतार, हटाकर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चढ़ियो (सवार हुआ, हावी हुआ) सैर (विहार, आनंद-भ्रमण, ऊँची उड़ान) ते (पर, के ऊपर (परसर्ग))।",
+      "",
+      "जंहिंखे (जिसको) सम (समभाव, समान) विसाहु (दृढ़ विश्वास, अडिग भरोसा), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) सतिगुरूअ (सतगुरु ने (तिर्यक)),",
+      "सो (वह, वही) लहज़े (एक पल, क्षण) मंझि (भीतर, के बीच में) लंघी (लाँघकर, पार करके) पियो (हो गया, पड़ा, लगा), अतका (अटक नदी, विकट बाधा) जो (का (पुल्लिंग संबंध) / वह जो) दरियाहु (विशाल नदी, प्रवाह),",
+      "पाताईं (उसने पाया (सिंधी भूतकाल)) परुची (संतुष्ट होकर, राजी होकर) करे (करके / करता है), आतम (आत्म-तत्त्व, निज स्वरूप) सुखु (आनंद, सुख (पुल्लिंग)) असगाहु (अथाह, अपार, बेहद),",
+      "सदा (हमेशा, सदैव) बेपरवाह (निश्चिंत, किसी से निर्भय), रहे (रहता है, टिका रहता है) पांहिंजी (अपनी (स्त्रीलिंग)) हाल (अवस्था, मनोदशा, मौज) में (भीतर, स्थान-वाचक परसर्ग)।",
+      "",
+      "विदिया (आत्म-विद्या, ज्ञान) अतूं (अक्षय ख़ज़ाना, अपार संपदा) विसाहु (दृढ़ विश्वास, अडिग भरोसा), जंहिंखे (जिसको) ॾिनो (देखा/पहचाना या अर्पित किया (दिया)) सतिगुरूअ (सतगुरु ने (तिर्यक)),",
+      "तंहिं (उसने, उस (तिर्यक)) परुची (संतुष्ट होकर, राजी होकर) बरहम (परम सत्य, विराट चेतना) नगर (शहर, पुरी) जो (का (पुल्लिंग संबंध) / वह जो), लधो (पा लिया, खोज निकाला) अनही (वही अनूठी, अद्वितीय) राह (मार्ग, रास्ता, पथ),",
+      "बूंद (बूँद, जल-कण) मिली (मिलकर, प्राप्त होकर) पाणीअ (जल में, पानी में) सां (साथ, द्वारा (करण परसर्ग)), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) थी (हुई / होकर) असगाहु (अथाह, अपार, बेहद),",
+      "सदा (हमेशा, सदैव) बेपरवाह (निश्चिंत, किसी से निर्भय), रहे (रहता है, टिका रहता है) पांहिंजी (अपनी (स्त्रीलिंग)) हाल (अवस्था, मनोदशा, मौज) में (भीतर, स्थान-वाचक परसर्ग)।",
+      "",
+      "विसासीअ (विश्वासी ने (तिर्यक)) खे (को (कर्म/संप्रदान परसर्ग)) विध (विधि, ध्यान-पूर्वक ढंग), सुध (शुद्ध, साफ़, सुध-बोध) ॾिनी (दी, अर्पित की) सतिगुरूअ (सतगुरु ने (तिर्यक)),",
+      "परुची (संतुष्ट होकर, राजी होकर) लधाईं (पा लिया (उसने)) पांहिंजी (अपनी (स्त्रीलिंग)), आदि (आदि, आरंभ, मूल स्रोत) निरमलु (निर्मल, स्वच्छ, निष्कलंक) निधि (अमूल्य ख़ज़ाना, संपदा),",
+      "करे (करके / करता है) कारजु (कार्य, जीवन-लक्ष्य) सिध (सिद्ध साधक, योगी), सीतलु (शीतल, परम शांत) थियो (हुआ (होना का भूतकाल)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु))।",
+      "",
+      "विसासिनि (विश्वासी साधकों ने) जी (की (स्त्रीलिंग संबंध)) वात (बात, कथन, चर्चा), नियारी (अनोखी, भिन्न, निराली) वेद (चार वेद ग्रंथ) विचार (चिंतन, मनन) कों (से, के प्रति, को (परसर्ग)),",
+      "चेत (स्मृति, चंचल सुध-बुध) विञाई (खोता है / बजाता है (संदर्भ-अनुसार)) चित (अंतःकरण, मन-चित्त) जी (की (स्त्रीलिंग संबंध)), चढ़िया (चढ़े, आरोहित हुए) अवघट (दुर्गम, कठिन, विकट) घाट (नक़्शे, किले, बनावटें),",
+      "सामी (गुरु-समर्पित उपनाम (कवि की छाप)) वीना (विवेक-दृष्टि, स्पष्ट सूझ) सम (समभाव, समान) थी (हुई / होकर), लधो (पा लिया, खोज निकाला) सां (साथ, द्वारा (करण परसर्ग)) मंझि (भीतर, के बीच में) ललाट (मस्तक, भाल, आज्ञा-स्थल),",
+      "खोली (खोलकर, भीतर झाँककर) बजर (वज्र जैसा कठोर, अभेद्य) कपाट (किवाड़, द्वार, कपाट-पट), सनमुखु (सम्मुख, आमने-सामने) ॾिसनि (देखते हैं (बहुवचन)) सुपिरिनि (प्रियतम, प्रभु)।",
+      "",
       "विसासीअ (विश्वासी ने (तिर्यक)) वरतु (व्रत, दृढ़ संकल्प), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रखियो (रखा, धारण किया) सच (सत्य, परम सत्य) जो (का (पुल्लिंग संबंध) / वह जो),",
       "ॾिसी (देखता है, देखकर) पिद (अवस्था, पद / भेद (पांडुलिपि)) भरम (भ्रांति, संदेह, अज्ञान-भ्रम) री (रहित, बिना (सिंधी अव्यय)), नाराइण (नारायण, परमात्मा) खे (को (कर्म/संप्रदान परसर्ग)) नितु (नित्य, प्रतिदिन, लगातार),",
       "चरण (पाँव, पावन चरण) कंवल (कमल (चरण-कमल)) खों (से (सिंधी अपादान)) चितु (मन, ध्यान (पुल्लिंग)), पासे (दूर, एक तरफ़) करे (करके / करता है) न (नहीं, मत) हिकु (एक (पुल्लिंग)) पलु (एक क्षण)।",
@@ -4649,6 +4771,67 @@ window.SAAMI_DATA = {
       ""
     ],
     "english_gloss": [
+      "vasi (under control, sway) maṁjhi (within, inside) visāha (trust, faith), viyāpaku (all-pervading, ubiquitous) sārīa (entire, whole) visu (universe, cosmos) jo (of (masc.) / who),",
+      "sahajī (effortlessly, naturally) supirini (the Beloved) jī (of (fem.)), tūṁ (you, thou) sāmī (poet-signature honoring his guru) kari (do, make (imperative)) salāha (counsel, scheme),",
+      "juṛī (united, joined closely) joti (divine Light) sarūpa (true nature, essential Self) sāṁ (with, by means of), kare (having done / makes) citu (mind, attention) ācāha (desireless, free of craving),",
+      "athī (is, exists) ihā (this (fem.)) rāha (path, road, way), saṁtani (of the saints) sā (she, that one (fem.)) purasani (of noble souls, great beings) jī (of (fem.)).",
+      "",
+      "jaṁhiṁ (who, which (oblique)) rijhāyo (delighted, charmed), sāmī (poet-signature honoring his guru) varu (lord, bridegroom, Beloved) visāha (trust, faith) sāṁ (with, by means of),",
+      "taṁhiṁkhe (to him, to that one) khāvaṁda (Master, Lord, owner) khuśa (glad, pleased, joyful) thī (became, was (fem.)), g̱ali (around the neck, embracing) ɠicīa (neck, throat (obl.)) lāyo (kindled, fixed),",
+      "cāṛhe (lifting up, seating high) sukhapata (sovereign peace, bliss) seja (couch, resting bed) te (upon, on), saṁso (doubt, hesitation) miṭāyo (erased, wiped away),",
+      "ahaṛo (such, of this kind) rasu (nectar, savor) āyo (came, fell into), jo (of (masc.) / who) muśakī (difficulty, trial) kuśakī (dry husk, coarse fare) kīnakī (nothing at all).",
+      "",
+      "sadāīṁ (always, constantly) sītalu (cool, deeply serene), chāyā (shadow, shade) būdha (wisdom, awakening) biracha (tree) jī (of (fem.)),",
+      "vīnā (clear insight, discernment) jī (of (fem.)) visāha (trust, faith) sāṁ (with, by means of), se (they, those) nara (humans, mortals, seekers) thiyā (became (masc. pl.)) niramalu (spotless, pure),",
+      "lahati (restless fever, surge) miṭī (vanished (fem.)) lana (craving, impulse) mana (mind, heart) jī (of (fem.)), khāini (eat, suffer, swallow) ātamu (of the Self, spiritual) phalu (fruit, reward),",
+      "pāī (having placed/put, attaining) padu (state, station) acalu (unshaken, steadfast), pūracā (fulfilled, contented) rahani (they abide, remain) pāṇa (self, the true Self) meṁ (in, within).",
+      "",
+      "vacana (words, utterances) te (upon, on) visāhu (steady trust, deep faith), rakhani (hold, keep) sika (yearning, deep longing) sacīa (true, sincere (fem.)) sāṁ (with, by means of),",
+      "parucī (content, reconciled, glad) kariaī (make yours, win over) pāṁhiṁjo (one's own), sāmī (poet-signature honoring his guru) marudu (valiant, brave one) mallāhu (boatman, ferryman),",
+      "lahaze (a single instant) maṁjhi (within, inside) laṁghī (crossing over, passing beyond) pavani (fall, tumble), atakā (river Atak, fierce barrier) jo (of (masc.) / who) dariyāhu (broad river, rushing tide),",
+      "hahaṛo (such a, of that sort) dābu (dread, intimidation, awe) dāgu (scar, stain, wound), moṭī (turned back, withdrew) īṁdaa (will come back to you) kīnakī (nothing at all).",
+      "",
+      "mahā (great, utterly) sūgamu (easy, smooth, direct) rāha (path, road, way), āthī (is, exists) pada (state, spiritual station) agama (unfathomable, beyond reach) jī (of (fem.)),",
+      "puhato (arrived, reached) kauna (who, from which, where) paṁdhu (long road, journey) kare (having done / makes), binā (without, other than) sika (yearning, deep longing) visāha (trust, faith),",
+      "chaɗi (drop, give up) ciṁtā (worry, anxiety) cāha (craving, longing, desire), tūṁ (you, thou) sāmī (poet-signature honoring his guru) gharu (house, inner home) sahī (accurately, truly) karīṁ (realize, carry through).",
+      "",
+      "jaṁhiṁkhe (to whom) darasanu (vision, direct beholding) dānu (gift, bestowal), sāmī (poet-signature honoring his guru) ɗino (recognized, gave) satigurūa (by the true Guru),",
+      "so (that one, he) ɗisī (sees, perceives) ɗiyo (lamp, light) agama (unfathomable, beyond reach) khe (to, toward), visāsī (faithful seeker) vidimānu (present, standing manifest),",
+      "parucī (content, reconciled, glad) thiyo (became, came to be) paratīta (firm conviction, deep faith) sāṁ (with, by means of), nānā (manifold, varied) koṁ (from, toward, to) nirbāṇu (nirvana, liberation),",
+      "ʄāṇe (knows) sabhu (everything, wholly) jahānu (world, universe), sata (Truth, reality) lahara (wave, billow) samuṁḍa (vast ocean) jī (of (fem.)).",
+      "",
+      "sāmī (poet-signature honoring his guru) sabheī (every single one), likhā (reckonings, written accounts) ore (short of, before, on this side) lakha (glimpse, vision / myriad) koṁ (from, toward, to),",
+      "kaṁhiṁ (anyone, by any) varalī (rare, singular) visāsīa (by the faithful seeker) khe (to, toward), gurugamu (Guru-transmitted secret insight) sudhi (awareness, mindfulness) paī (dawned, fell (awareness)),",
+      "jo (of (masc.) / who) aridhi (low, downward, below) uridhi (high, upward, above) ḇīī (duality, twoness), miṭī (vanished (fem.)) viyo (went away, vanished) mana (mind, heart) mūṁ (from inside, out of).",
+      "",
+      "saṁtani (of the saints) sabadu (the Word, sacred Sound) ɗisī (sees, perceives), sūgamu (easy, smooth, direct) sāra (essence, living core) sarūpa (true nature, essential Self) jī (of (fem.)),",
+      "kaṁhiṁ (anyone, by any) varalī (rare, singular) visāsīa (by the faithful seeker) jī (of (fem.)), vañī (goes, escapes) surati (focused awareness) rasī (arrived, soaked in savor),",
+      "jaṁhiṁ (who, which (oblique)) iṁdriyuna (of the senses) jī (of (fem.)) ulatī (reversal, turning inward) kare (having done / makes), sāmī (poet-signature honoring his guru) śakati (Shakti, divine energy) khasī (snatching away, seizing),",
+      "pāṁhiṁjo (one's own) pāṇu (self, one's own Self) pasī (beholding, seeing clearly), mukitu (liberated, wholly free) thiyo (became, came to be) meharāṇa (great ocean, inner sea) meṁ (in, within).",
+      "",
+      "sūgamu (easy, smooth, direct) sabadu (the Word, sacred Sound) sahī (accurately, truly), kaī (performed, realized) gurumukhi (Guru-facing disciple) gūdaṛaī (patched-robe mystic),",
+      "viī (waited, stayed) sabha (all, every) visāha (trust, faith) meṁ (in, within), avidyā (ignorance, nescience) mailu (grime, stain, impurity) vahī (drifted, flowed),",
+      "ātamu (of the Self, spiritual) laalu (ruby, precious crimson gem) lahī (lifting off, shedding), sāmī (poet-signature honoring his guru) caṛhiyo (mounted, overcame, seized) saira (joyful journey, open voyage) te (upon, on).",
+      "",
+      "jaṁhiṁkhe (to whom) sama (equanimity, equal) visāhu (steady trust, deep faith), sāmī (poet-signature honoring his guru) ɗino (recognized, gave) satigurūa (by the true Guru),",
+      "so (that one, he) lahaze (a single instant) maṁjhi (within, inside) laṁghī (crossing over, passing beyond) piyo (became, fell into), atakā (river Atak, fierce barrier) jo (of (masc.) / who) dariyāhu (broad river, rushing tide),",
+      "pātāīṁ (attained, won) parucī (content, reconciled, glad) kare (having done / makes), ātama (the inner Self, soul) sukhu (bliss, peace) asagāhu (fathomless, boundless),",
+      "sadā (always, eternally) beparavāha (carefree, unconcerned), rahe (remains, abides) pāṁhiṁjī (one's own (fem.)) hāla (mood, inner state) meṁ (in, within).",
+      "",
+      "vidiyā (wisdom, true knowing) atūṁ (boundless treasure, vast store) visāhu (steady trust, deep faith), jaṁhiṁkhe (to whom) ɗino (recognized, gave) satigurūa (by the true Guru),",
+      "taṁhiṁ (that one, he/she) parucī (content, reconciled, glad) barahama (Brahman, the Absolute) nagara (city, town) jo (of (masc.) / who), ladho (found, attained) anahī (that very, unique) rāha (path, road, way),",
+      "būṁda (drop, droplet) milī (united, received) pāṇīa (water (oblique)) sāṁ (with, by means of), sāmī (poet-signature honoring his guru) thī (became, was (fem.)) asagāhu (fathomless, boundless),",
+      "sadā (always, eternally) beparavāha (carefree, unconcerned), rahe (remains, abides) pāṁhiṁjī (one's own (fem.)) hāla (mood, inner state) meṁ (in, within).",
+      "",
+      "visāsīa (by the faithful seeker) khe (to, toward) vidha (method, close attention), sudha (clear, pure, awareness) ɗinī (gave, tasted) satigurūa (by the true Guru),",
+      "parucī (content, reconciled, glad) ladhāīṁ (found, attained (he/she)) pāṁhiṁjī (one's own (fem.)), ādi (primordial, beginning) niramalu (spotless, pure) nidhi (treasure, store),",
+      "kare (having done / makes) kāraju (errand, life-purpose) sidha (adepts, siddhas), sītalu (cool, deeply serene) thiyo (became, came to be) sāmī (poet-signature honoring his guru) cae (says, declares).",
+      "",
+      "visāsini (the faithful ones) jī (of (fem.)) vāta (talk, chatter, words), niyārī (unique, distinct, rare) veda (the Vedas) vicāra (contemplation, reflection) koṁ (from, toward, to),",
+      "ceta (old memory, mind's chatter) viñāī (loses, wastes / plays (drum)) cita (heart, consciousness) jī (of (fem.)), caṛhiyā (ascended, rose) avaghaṭa (steep, treacherous, difficult) ghāṭa (blueprints, designs),",
+      "sāmī (poet-signature honoring his guru) vīnā (clear insight, discernment) sama (equanimity, equal) thī (became, was (fem.)), ladho (found, attained) sāṁ (with, by means of) maṁjhi (within, inside) lalāṭa (forehead, brow),",
+      "kholī (opening, looking inside) bajara (diamond-hard, unyielding) kapāṭa (doors, heavy shutters), sanamukhu (face to face, directly before) ɗisani (they behold, see) supirini (the Beloved).",
+      "",
       "visāsīa (by the faithful seeker) varatu (vow, sacred pledge), sāmī (poet-signature honoring his guru) rakhiyo (kept, observed) saca (Truth, reality) jo (of (masc.) / who),",
       "ɗisī (sees, perceives) pida (state, mystery) bharama (delusion, false belief) rī (without, free from), nārāiṇa (Narayana, the Supreme Lord) khe (to, toward) nitu (constantly, daily),",
       "caraṇa (feet) kaṁvala (lotus) khoṁ (from, away from) citu (mind, attention), pāse (aside, away) kare (having done / makes) na (not, do not) hiku (one (masc.)) palu (a single moment).",
@@ -4876,6 +5059,67 @@ window.SAAMI_DATA = {
       ""
     ],
     "hindi_line_translations": [
+      "संपूर्ण विश्व में व्याप्त उस प्रभु के प्रति अटूट विश्वास में बस जाओ,",
+      "सामी कहते हैं, सहज भाव से प्रियतम की राह का परामर्श अपनाओ,",
+      "ज्योति-स्वरूप से जुड़कर चित्त को निष्काम और निर्मल बनाओ—",
+      "संतों और महापुरुषों का यही सच्चा मार्ग है।",
+      "",
+      "सामी कहते हैं, जिसने सच्चे विश्वास से अपने स्वामी को रिझा लिया,",
+      "उसे मालिक ने प्रसन्न होकर गले से लगाकर अपना बना लिया,",
+      "सुख-संपत्ति की सेज पर चढ़ाकर उसका हर संशय मिटा दिया,",
+      "ऐसा अद्भुत रस आया कि किसी कष्ट या शुष्कता का नाम न रहा!",
+      "",
+      "बोध-वृक्ष की छाया सदा शीतल और सुखदायी रहती है,",
+      "विवेक के विश्वास से वे साधक पूर्णतः निर्मल हो गए,",
+      "उनके मन की दौड़ और तड़प मिट गई, वे आत्म-फल का रस चखते हैं,",
+      "अटल पद पाकर वे संतुष्ट और शांत अपने भीतर ही बसे रहते हैं।",
+      "",
+      "जो सच्ची लगन से गुरु के वचन पर विश्वास रखते हैं,",
+      "सामी कहते हैं, वे उस साहसी केवट (प्रभु) को अपना साथी बना लेते हैं,",
+      "पल भर में वे अटक जैसी भयानक नदी को पार कर जाते हैं,",
+      "ऐसा अवसर और दाँव बार-बार लौटकर नहीं आता!",
+      "",
+      "उस अगम पद तक पहुँचने की राह असल में बड़ी सरल और सुगम है,",
+      "पर बिना लगन और विश्वास के दौड़कर भला कौन वहाँ पहुँचा है?",
+      "सामी कहते हैं, चिंता और कामना छोड़कर तुम अपने सच्चे घर को पहचानो!",
+      "",
+      "सामी कहते हैं, जिसे सद्गुरु ने दर्शन का पावन दान दिया,",
+      "वह विश्वासी उस अगम प्रभु को सदा सामने प्रत्यक्ष उपस्थित देखता है,",
+      "अटल प्रतीति से संतुष्ट होकर वह अनेकता से मुक्त हो निर्वाण पा गया,",
+      "अब वह पूरे संसार को एक महासागर की सत्य लहर जैसा जानता है।",
+      "",
+      "सामी कहते हैं, सारे लेखे-जोखे उस परम लक्ष्य के पहले ही रह जाते हैं,",
+      "किसी विरले विश्वासी को ही गुरुगम ज्ञान की सच्ची सुध मिलती है,",
+      "जिससे ऊँच-नीच और दोपन का सारा भेद उसके मन से मिट जाता है!",
+      "",
+      "संतों ने सरल शब्द बताकर परम स्वरूप का सार दिखा दिया,",
+      "किसी विरले विश्वासी की सुरति वहाँ तक पहुँचकर रस में डूबी,",
+      "जिसने इंद्रियों को उलटा मोड़कर उनकी बाहरी शक्ति खींच ली, सामी कहते हैं,",
+      "उसने अपने असली आप को पहचानकर महासागर में मुक्ति पा ली!",
+      "",
+      "उस सरल शब्द को पहचानकर गूदड़ी पहने गुरुमुख साधक चल पड़े,",
+      "विश्वास की धारा में उनके भीतर की अविद्या का सारा मैल बह गया,",
+      "सामी कहते हैं, आत्म-रूपी लाल रत्न पाकर वे आनंद की ऊँची सैर पर चढ़ गए!",
+      "",
+      "सामी कहते हैं, जिसे सद्गुरु ने समदृष्टि वाला विश्वास दे दिया,",
+      "वह एक ही पल में अटक जैसी विकट नदी को पार कर गया,",
+      "संतुष्ट होकर उसने असीम आत्मिक सुख पा लिया,",
+      "और अब वह सदा बेपरवाह अपनी मस्त अवस्था में रहता है!",
+      "",
+      "जिसे सद्गुरु ने ज्ञान और विश्वास का अक्षय ख़ज़ाना दे दिया,",
+      "उसने संतुष्ट होकर ब्रह्म-नगर की वह अनूठी राह खोज ली,",
+      "सामी कहते हैं, मानो बूंद पानी में मिलकर स्वयं असीम सागर बन गई—",
+      "वह सदा बेपरवाह अपनी दिव्य अवस्था में रहता है!",
+      "",
+      "सद्गुरु ने विश्वासी साधक को सही विधि और स्पष्ट सुध दे दी,",
+      "संतुष्ट होकर उसने अपनी ही आदि और निर्मल निधि खोज निकाली,",
+      "सामी कहते हैं, जीवन का असली काम पूरा करके वह सदा के लिए शीतल हो गया!",
+      "",
+      "विश्वासी साधकों की बात शास्त्रीय वेद-विचार से भी निराली होती है,",
+      "चित्त की पुरानी सुध-बुध विसर्जित कर वे कठिन दुर्गम घाट चढ़ गए,",
+      "सामी कहते हैं, विवेक से समभाव साधकर उन्होंने मस्तक-द्वार (ललाट) में सत्य पाया,",
+      "वज्र जैसे कठोर कपाट खोलकर वे सामने ही प्रियतम के दर्शन करते हैं!",
+      "",
       "विश्वासी साधक ने, ओ सामी, सत्य का व्रत धारण किया है,",
       "भ्रम से रहित पद को देखते हुए, वह नित्य नारायण का ध्यान करता है,",
       "और उनके चरण-कमलों से अपने चित्त को एक पल भी दूर नहीं करता।",
@@ -5103,6 +5347,67 @@ window.SAAMI_DATA = {
       ""
     ],
     "english_line_translations": [
+      "Dwell deep in trust toward the One pervading the entire cosmos,",
+      "Take effortless counsel from the Beloved, says Saami;",
+      "Joining with the Form of Light, make the heart wholly desireless—",
+      "This alone is the path of true saints and noble souls.",
+      "",
+      "Whoever pleased the divine Lord through steady trust, says Saami,",
+      "The Master gladly clasped him warm around the neck;",
+      "Lifting him onto the couch of sovereign joy, He erased all doubt—",
+      "Such sweet savor flowed that not a speck of strain or dryness stayed!",
+      "",
+      "Forever cool is the shade beneath the tree of Wisdom,",
+      "Through trust in clear discernment those seekers turned pure;",
+      "Craving's fever vanished from their minds as they tasted Self-fruit—",
+      "Reaching the unshakable state, they rest fulfilled inside themselves.",
+      "",
+      "Those who hold faith in the Word with genuine longing,",
+      "Win that valiant Boatman as their own close guide, says Saami;",
+      "In a single instant they cross the roaring river Atak—",
+      "Such a rare fear-free crossing will never turn back again!",
+      "",
+      "The road toward the Unfathomable state is actually wonderfully smooth,",
+      "Yet who ever arrived merely by running, devoid of love and trust?",
+      "Letting go of worry and craving, says Saami, recognize your true Home!",
+      "",
+      "To whom the true Guru gifted the boon of direct Vision, says Saami,",
+      "That trusting seeker sees the Unfathomable standing manifest right here;",
+      "Settled in firm conviction, he attained Nirvana free of multiplicity—",
+      "Knowing the whole cosmos simply as a true wave of the Ocean.",
+      "",
+      "All reckonings stop short before that supreme Goal, says Saami,",
+      "Only one rare trusting seeker receives the Guru's secret clue;",
+      "So the entire duality of high and low vanishes cleanly from the mind!",
+      "",
+      "Pointing out the Word, saints showed the smooth essence of Being,",
+      "Yet only one rare trusting soul's awareness reached that savor;",
+      "Reversing the senses to draw their stray power back, says Saami—",
+      "Seeing his own true Self, he grew liberated in the vast Ocean!",
+      "",
+      "Recognizing that smooth Word, the patched-robe Gurmukh walked straight,",
+      "Inside steady trust, every speck of ignorance's grime washed away;",
+      "Finding the ruby of the Self, says Saami, he rose onto the joyful journey!",
+      "",
+      "To whom the true Guru gave even-eyed trust, says Saami,",
+      "In one single moment he crossed the fierce river Atak;",
+      "Content, he won the boundless bliss of the Self—",
+      "Dwelling forever carefree inside his own true state!",
+      "",
+      "To whom the true Guru gifted the boundless treasure of wisdom and trust,",
+      "Content, he discovered that unique road to the City of Brahman;",
+      "Like a raindrop merging into water, says Saami, he grew fathomless—",
+      "Forever carefree, abiding in his own natural state!",
+      "",
+      "The true Guru handed the trusting seeker clear method and memory,",
+      "Content, he uncovered his own primordial, spotless treasure;",
+      "Bringing his real task to completion, says Saami, he grew deeply cool!",
+      "",
+      "The way of trusting seekers runs stranger than bookish Vedic debate,",
+      "Letting go of the mind's chatter, they scaled the steep, hard pass;",
+      "Turning even-eyed through inner sight, says Saami, they found it within the brow—",
+      "Unlocking the diamond-hard doors, they behold the Beloved face to face!",
+      "",
       "The faithful seeker, O Saami, keeps the vow of Truth,",
       "Beholding the state free from delusion, remembering Narayana continually,",
       "Not for a single instant turning the mind away from His lotus feet.",
@@ -5329,17 +5634,195 @@ window.SAAMI_DATA = {
       "Waking to behold the Unseen Undying One right inside the Flame!",
       ""
     ],
-    "hindi_translation": "श्लोक 25:\nसच्चे विश्वासी ने, सामी, सत्य का कठोर व्रत निभाया,\nभ्रम-रहित परम पद देख नित्य नारायण को ध्याया;\nउनके चरण-कमलों से एक क्षण भी चित्त डिगा न पाया—\nइसी अविचल निष्ठा से साधक ने अमृत धाम पाया।\n\nश्लोक 26:\nविश्वासी हर घड़ी प्रियतम को प्रत्यक्ष सामने देखता है,\nसतगुरु की कृपा से वह अनंत आत्मज्ञान समेटता है;\nसारे जगत को स्वप्नवत् जान निर्वाण पद को पाता—\nसामी! उसकी सच्ची साधना कभी सूखी नहीं जाती है।\n\nश्लोक 27:\nसच्चा विश्वासी इस जग में किसी को बैरी नहीं जानता,\nगुरु-ज्ञान पाकर भटकाव से मुँह मोड़ लेता पहचानता;\nप्रेम की अखंड धारा से मन के अहंकार को मारकर—\nसामी! सारे दोष मिटा समभाव पर आसन तानता।\n\nश्लोक 28:\nसंयम की जड़ी-बूटियाँ विश्वासियों ने सहेजकर रखीं,\nसार-तत्त्व और गूढ़ मर्म की सच्ची समझ परखीं;\nपाँचों विषयों को वश में कर अनंत शिखर पर जा पहुँचे,\nआत्म-राम के सम्मुख सारे बाह्य शृंगार त्याग रखे।\n\nश्लोक 29:\nसामी! जिसने मनमोहन की मधुर मुरली भीतर सुन ली,\nरात-दिन उसकी सुरति उसी एक स्वामी में रम ली;\nगगन-मण्डल में अटल विश्वास का खूँटा गाड़कर—\nफिर उसे संसार के किसी झंझावात की चिंता न रही।\n\nश्लोक 30:\nगहरे भव-जल में जिसने तवक्कुल का बेड़ा बाँध लिया,\nसहज भाव से खोजते हुए प्रियतम को भीतर पा लिया;\nकच्चे और अधूरे सहारों के भरोसे जो चले मुसाफ़िर—\nबीच धार में थक-हारकर वे अपना अवसर गँवा दिया।\n\nश्लोक 31:\nबिन भरम जिन्होंने महबूब का भाणा मान लिया,\nउनका मन सहज ही मस्ती-मौज में समा गया;\nसामी! तकिया लगा—\nवे निश्चिंत भाव से सुख की सेज पर सो गए!\n\nश्लोक 32:\nमन ही मथुरा, दिल द्वारका, काया में ही काशी है,\nचित भीतर बसता वह अलख अविनाशी है;\nकोई विरला विश्वासी ठहर खुद को देख ले—\nसदा वासी हो जाए उस बेहद बेगमपुर जो!\n\nश्लोक 33:\nजिनके मन में पिया की याद, मैं नित उन्हें सुमरूँ,\nसामी! उनकी कृपा-प्रसाद से प्रियतम मिल गए;\nवाद-विवाद छोड़ तन-मन प्रेम से अर्प दिया—\nआदि-जुगादि से भरोसे की यही रीत रही!\n\nश्लोक 34:\nविश्वासी की बस्ती में सच्ची सुध मिल गई,\nजिसके चित्त पर दिव्य महब्बत की मस्ती चढ़ी;\nमन-हाथी को मारकर सामी—\nसहज आनंद की ज्योति जल गई!\n\nश्लोक 35:\nविश्वासी ने सारी सृष्टि का सार पा लिया,\nनींद-आलस छोड़ खुद के भीतर समा लिया;\nमाया-मोह से खालिस-मुक्त हो रहा सामी—\nनिष्पक्ष साक्षी बन विवेक से जीता रहा!\n\nश्लोक 36:\nविश्वासी ने अखंड पद में अपना डेरा जमाया,\nगुरु-ज्ञान पा निर्मल और निष्काम हो गया;\nमन में रत्ती भर भी ममता न रखे सामी—\nसाक्षी बन संसार का तमाशा देखता रहा!\n\nश्लोक 37:\nविश्वासी सदा गूढ़ ज्ञान के भीतर बसा है,\nमन में भी अलिप्त-उजला आकाश सा खुला है;\nमाया-काया-कुल में रह निरासक्त सामी—\nपरमातम से जुड़ परम प्रकाश पा लिया है!\n\nश्लोक 38:\nअनोखा अविनाशी पद खुद भीतर देख लिया,\nकोई विरला विश्वासी सामी यह समझ सका;\nअहं से खुद को निकाल अविनाशी बन गया—\nअनल-पक्षी सा ऊँचे गगन में बस गया!\n\nश्लोक 39:\nमिलाप पाया विश्वासी वहदत में समा गया,\nन तू रहे न मान रहे, न डर न शोर रहा;\nबिन जड़ और रूप-रंग अनदेखा फूल खिला—\nसूरज-चाँद-दीयों का सारा तेज उसी में जगा!\n\nश्लोक 40:\nसाधु की सफ़ाई और सच-ज्ञान ही संत कहें,\nकोई सच्चा विश्वासी सामी यह वचन समझे;\nजागकर एक जोत में पूर्ण प्रभु लख ले—\nसब सोच मिटा मुक्ति की मौज में जीए!\n\nश्लोक 41:\nविश्वासियों की शुद्ध छांव पर वारी जाऊँ,\nजिन्होंने समझ से परख भीतर पचा ली;\nअमृत-फल खा सामी सदा सुखी हो गए—\nसब में समाई जगदीश की जोत देख ली!\n\nश्लोक 42:\nप्रेम का मुफ़्त प्याला हर किसी को न मिले,\nकिसी विरले विश्वासी ने साधु-संग में पिया;\nजिसकी लिव बढ़ी, अविद्या-बंध टूट गया—\nसारा जग ढूँढ़े पर वह मेहराण में मस्त रहा!\n\nश्लोक 43:\nविश्वासी अपनी आँखों से अलख को देखता है,\nसाधु-संग में सामी मति ताज़ी-तीखी रखता है;\nजग की संकीर्ण लकीर को लाँघकर वह—\nशुभ भाव धर पूरे विचार से जीता है!\n\nश्लोक 44:\nबिन सच्ची रीति और भरोसे पद कोई न पाए,\nश्रद्धा से सामी सब समझदारों से पूछ आओ;\nजिन्होंने ठहर घर भीतर राम-नगर की राह पाई—\nचिंता-चाह मिटा आकाश से अचल हो गए!\n\nश्लोक 45:\nबिन रीति-भरोसे परम पद प्राप्त न होए,\nश्रद्धा से दर्दवंद ज्ञानियों से पूछ तो लो;\nजिसके मन से सामी चिंता और चाह मिटे—\nसदा बेपरवाह तन में विदेही हो जाए!\n\nश्लोक 46:\nविवेक-विश्वास बिना पद प्राप्त नहीं होए,\nसब अद्वैती दर्दवंद ज्ञानी यही कह गए;\nजिनके मन से सामी चिंता और चाह मिटे—\nजाग नज़र उठाई तो सजन सामने मिल गए!\n\nश्लोक 47:\nपक्के निश्चय बिना नाम किसी को न मिले,\nचाहे नग्न हो तप-तीरथ खूब किया करे;\nअखंड विश्राम में अद्वैती यही कह गए—\nसमझ आते ही सामी सबको सलाम कर गए!\n\nश्लोक 48:\nविश्वासियों ने गुरु से सच्चा ज्ञान ले लिया,\nपिया-दर्शन की सामी जिन्हें गहरी तड़प रहा;\nसारा शोर काट उन्होंने सुरति ऊँची बढ़ा ली—\nपाँचों विकार बाँध निज देश के राजा हो गया!\n\nश्लोक 49:\nसच्चे संत भरोसे का सीधा वचन सुनाएं,\nकरोड़ों में कोई एक प्रेमी परम को समझ पाए;\nजग के सुख-दुख छोड़ अहं से जो मर गया—\nप्रीति से परमेश्वर का असली ख़ज़ाना पा गया!\n\nश्लोक 50:\nजिसने गुरमुखी गति सामी ठीक से जान ली,\nउसके मन से ममता सहज ही धुल गई;\nपावन शब्द की सुध धर लक्ष्य में लिव लगाई—\nनित पूरे भरोसे संग साधना में टिक गई!\n\nश्लोक 51:\nविश्वासियों ने साधु का पावन संग कर लिया,\nअहं के गहने छोड़ पल-पल राम-रस पिया;\nसम हो घर भीतर सामी घर का धणी पा लिया—\nतो भी उस पाक प्याले की प्यास बनी रही!\n\nश्लोक 52:\nविश्वासी ज़रा भी झूठा विस्तार न बढ़ाएँ,\nजिन्हें सतगुरु ने सच्ची विधि-विचार दिए;\nतृप्त हो खुद में ही अपना पुराना यार पाया—\nसामी! जिसके आसरे यह सारा जग टिका!\n\nश्लोक 53:\nविश्वासी ज़रा भी व्यर्थ विस्तार न करे,\nमन से अनहोना अहंकार मिट ही जाए;\nदेखने वाला प्रत्यक्ष पूर्ण आतम देखे—\nसदा समतल-एक सामी शांति में रहे!\n\nश्लोक 54:\nसतगुरु ने विश्वासी को समता-रीति बताई,\nसामी! उसने अपने सारे काम सिध किए;\nअंधे सा फिर ऊँच-नीच में न भटके—\nनूर-ख़ज़ाना पा सुख-सेज पर चैन से सोए!\n\nश्लोक 55:\nजिस सूरमा ने सामी वचन पर भरोसा किया,\nआँखों आगे अभेद अथाह सच दिख गया;\nकिसी की शिकायत नहीं, अखंड सुख में डूबे—\nसदा बेपरवाह अपने ही हाल में मस्त रहा!\n\nश्लोक 56:\nसच्ची रहनी संग जिसने वचन पर भरोसा धरा,\nवह दर्दवंद सुजान भीतर अंतर्मुख हो चला;\nरोम-रोम में उसे परम पद की राह मिल गई—\nअथाह अखंड सुख पा सामी सम हो गया!\n\nश्लोक 57:\nविश्वासी ने सामी बस सच का व्रत रखा है,\nजिसे सतगुरु ने पक्की समझ का वर दिया है;\nनिज दिल भीतर सदा नारायण को निहारता—\nचरण-कमल से चित पल भर भी न हटाता!\n\nश्लोक 58:\nविश्वासी ने सामी समता का व्रत निभाया,\nअखंड इशारे को पक्का समझ हृदय बसाया;\nदिल में सदा नारायण के दर्शन करते हुए—\nचरण-कमल से चित पल भर भी न हटाया!\n\nश्लोक 59:\nविश्वासी ने लगन से सनम को वकील बना लिया,\nउसने कृपा कर दिल का सारा दलील काट दिया;\nसमता की राह दे परम पद तक पहुँचा दिया—\nअपना दिल देख सामी बाग़-बहार खिल गया!\n\nश्लोक 60:\nविश्वासी-बस्ती ने सच भीतर सुध दिला दी,\nजिस पर ग़ैब से महब्बत की मस्ती चढ़ गई;\nमन-हाथी मार सामी आनंदमय हो गया—\nअब रूप संग हाथों-हाथ दर्शन का सौदा किया!\n\nश्लोक 61:\nविश्वासी-बस्ती में सच से सुध उजियार हुई,\nचित्त पर दिव्य महब्बत की मस्ती सवार हुई;\nमन-हाथी मार सामी आनंदमय हो गया—\nदुर्लभ रूप का सौदा सहज हाथों-हाथ हुआ!\n\nश्लोक 62:\nविश्वासी-बस्ती ने सच भीतर सुध जगा दी,\nग़ैब से महब्बत की मस्ती चित चढ़ा दी;\nमन-हाथी मार सामी आनंदमय हो गया—\nत्यागी हो या गृहस्थ, लाँघ लक्ष्य पर चढ़ गया!\n\nश्लोक 63:\nसब पढ़े बिना ही पल भर में पूरा कर गया,\nजिस विश्वासी को सच का एक अक्षर मिल गया;\nमस्जिद और मढ़ी लाँघ सामी सुमेरु चढ़ गया—\nलिव-ध्यान में रँग वह लाल-गुलाल हो गया!\n\nश्लोक 64:\nविचार-लहर में भी विरला विश्वासी अखंड रहा,\nबिन भरम जिसने गुरु का ज्ञान-प्रकाश पिया;\nअद्वैत का इत्र लगा वह लाल-गुलाल हुआ—\nसामी! इसी नगर भीतर उसे ठाकुर दिख गया!\n\nश्लोक 65:\nविचार-जाल में जग के जीव फँस गिरे,\nसामी! अकड़े मूर्ख सदा भव में पड़ते रहे;\nकोई विरला विश्वासी गगन सा अलिप्त रहा—\nसाधु-संग में जिसे अलख खुद दिख गए!\n\nश्लोक 66:\nप्रभु की रज़ा जिन्होंने हँसकर सिर पर ली,\nलोक-लाज छोड़ वे सब सोच से फ़ारिग़ हो ली;\nसामी! किसी की कोई सज़ा अब न लगे—\nप्रियतम से मिल निश्चिंत मज़े में जी ली!\n\nश्लोक 67:\nनशा और चालाकी दोनों द्वैत में ही खो गए,\nकोई मिला विश्वासी सामी यह राज़ समझ गए;\nअपनी आँखों जिसने इलाही अचरज देख लिया—\nविचार-फंदा काट परम ख़ुशी में चढ़ गए!\n\nश्लोक 68:\nचाह-विचार की दावानल ने सब जग जला दिया,\nकोई विरला विश्वासी नभ सा दाग-मुक्त रहा;\nविचार-फंदा लाँघ जो परम लक्ष्य चढ़ गया—\nसामी! सम हो इलाही न्याय सबके संग किया!\n\nश्लोक 69:\nजिसने अपने पीर पर अडिग सिदक़ धर लिया,\nलिव से कमर कस चेतन शिखर चढ़ गया;\nसारे मुल्क में नभ सा न्यारा मालिक देखा—\nसामी! हर लहर-तरंग में बस एक ही जल रहा!\n\nश्लोक 70:\nमदमस्त माया ने सब इंसानों को मोह लिया,\nभूलकर अपने चित्त की चौरासी में गिर गया;\nसाधु-संग में कोई विरला विश्वासी बचा सामी—\nजाग एक जोत में अलख अविनाशी देख लिया!",
-    "english_translation": "Sloka 25:\nThe faithful seeker keeps the vow of Truth, untouched by fear;\nGazing beyond illusion's mist, the Lord shines ever near.\nNot for a single passing breath does the devoted heart\nTurn from the quiet lotus feet or drift from them apart.\n\nSloka 26:\nTo trusting eyes the Beloved stands forever clear in view,\nLit by the Guru's boundless lamp of wisdom pure and true.\nKnowing the passing world a dream, they reach nirvana's shore,\nWhere yearning never withers dry, fulfilled for evermore.\n\nSloka 27:\nThe trusting heart sees not a foe across the widest earth;\nTaught by the Guru, it turns back from wandering and rebirth.\nSubduing the restless mind beneath a flood of tender love,\nIt wipes out grudge and sits serene, calm as the skies above.\n\nSloka 28:\nHerbs of restraint the faithful gather, keeping inner calm;\nThey know the essence and the root, the subtle healing balm.\nCurbing the five unruly drives, they climb the boundless peak,\nAnd cast off pride before the Self—the only One they seek.\n\nSloka 29:\nOnce you have heard the Enchanter's flute, says Saami, softly play,\nYour mind clings only to the Lord through every night and day.\nWithin the spacious inner sky your tether holds so tight,\nAnchored by quiet certainty, beyond all fear or flight.\n\nSloka 30:\nBind on the flood the raft of trust, steadfast and cleanly tied,\nAnd effortlessly you find the One who waits right there inside.\nWhile travelers trusting shaky floats, half-lashed in hurried fear,\nGrow weary in the swirling stream and vanish far from near.\n\nSloka 31:\nWhoever trusted the Beloved's wish with zero doubt inside,\nFelt the heart slip smoothly down joy's quiet tide.\nResting easy on a pillow, says Saami, light and free—\nThey sleep in deep serenity.\n\nSloka 32:\nMathura sits inside the mind, Dwaraka fills the breast,\nAnd Kashi gleams inside this frame where the Undying rests.\nOne rare trusting heart stops still to look right in its hall—\nDwelling inside Begampura, past ego, grief, and wall!\n\nSloka 33:\nI recall daily all who hold the Beloved inside their thought;\nReceiving grace, says Saami, His living presence is wrought.\nLaying down debate to offer body, mind, and love—\nTrust has walked this timeless road since ages dawned above.\n\nSloka 34:\nInside the village of true trust, he woke to living fact,\nHeart intoxicated high where love holds full impact.\nTaming the wild elephant of pride, says Saami, clean—\nJoy settles quiet and serene.\n\nSloka 35:\nThe trusting heart grasped the whole world's quiet secret,\nShedding drowsiness and sloth to settle deep inside it.\nPure and unentangled past wealth's clinging grip—\nMoving as a fair witness with clear stewardship.\n\nSloka 36:\nThe trusting heart built house inside the Undivided state,\nMade clean and wish-free at the Guru's open gate.\nHolding not a single ounce of clinging in the breast—\nWatching the whole play calmly like a quiet guest.\n\nSloka 37:\nTrusting hearts reside inside deep knowing silently,\nLike untouched bright sky glowing even in the mind's sea.\nAmid kin, body, and wealth remaining light and unensnared—\nFlooded with the Supreme Self's own radiance laid bare.\n\nSloka 38:\nInside himself he saw the wondrous state beyond decay,\nGrasped only by some rare trusting heart along the way.\nPulling self out of small self, he turned undying whole—\nDwelling aloft like the sky-bird past earth's heavy bowl.\n\nSloka 39:\nUnited past parting, trust melted straight into One,\nNo 'you,' no pride, no tremor, no clamor under the sun.\nRootless, past shape or dye, an unseen blossom broke—\nHolding sun, moon, and lamp-glow inside one radiant stroke!\n\nSloka 40:\nSaints praise spotless clarity and wisdom straight and clean,\nGrasped by a trusting listener where truth is clearly seen.\nWaking, he sees the Complete Lord shining in one Flame—\nHushing mental chatter to rest free of every claim.\n\nSloka 41:\nBless the serene shelter of hearts anchored deep in trust,\nDigesting clear discernment till every doubt turns dust.\nTasting nectar's timeless fruit, they shine with steady peace—\nSeeing the Lord's one Flame fill all without cease.\n\nSloka 42:\nThe free-poured cup of love escapes the bargain-hunter's hand,\nSipped by one rare trusting heart where humble seekers stand.\nAs longing rose, ignorance's chain snapped clean away—\nLet crowds search outside while he swims glad in the deep bay.\n\nSloka 43:\nFaithful eyes behold the Unseen plain before them here,\nSharpening clarity afresh where humble saints draw near.\nStepping calmly past the world's cramped wooden line—\nKeeping goodwill bright with thoughtful conduct fine.\n\nSloka 44:\nWithout steady method and trust, no heart reaches the goal,\nAsk any true sage in good faith with an honest soul.\nStopping still indoors reveals the road to Ram's own hall—\nWorry fades, and calm rises sky-high past every wall.\n\nSloka 45:\nThe high state never bends to hearts devoid of faith and care,\nAsk yearning sages gently—every voice confirms it there.\nOnce worry and desire clear cleanly from the mind—\nCarefree, they walk bodiless inside the form confined.\n\nSloka 46:\nWithout discernment wed to trust, the goal eludes each gaze,\nEvery non-dual sage agrees down all the centuries' ways.\nOnce worry and desire melt cleanly from the breast—\nLift waking eyes once: the Friend stands waiting right in front!\n\nSloka 47:\nDevoid of steady faith, the Name escapes each seeker's hand,\nThough bare of robes through shrines and fasts across the land.\nResting undivided, true sages clearly tell—\nOnce insight dawns, we bow and greet everyone well!\n\nSloka 48:\nTrusting hearts drew lucid knowing from the Guru's door,\nLonging fiercely to behold the Beloved evermore.\nCutting every clamor out to lift attention high—\nBinding all five foes, they reign as monarchs of the sky!\n\nSloka 49:\nHonest saints speak plain trust straight without disguise,\nOne lover in ten million sees the Highest with clear eyes.\nStepping past the world's brief sway of comfort and brief pain—\nDying to pride, he wins the Lord's own treasure through love's gain.\n\nSloka 50:\nWhoever catches the Gurmukh's steady pace, says Saami,\nFeels clinging slip effortlessly from the mind's custody.\nAnchoring longing on the aim through the pure Word bright—\nHe walks each day securely wrapped in trusting light.\n\nSloka 51:\nTrusting hearts took refuge in a humble saint's company,\nSlipping off pride's jewels to drink Ram's nectar ceaselessly.\nThey found the Owner right at home in calm equality—\nYet kept fresh thirst alive for that pure cup endlessly!\n\nSloka 52:\nTrusting hearts spin not one scrap of needless sprawl,\nTaught clear, honest inquiry at the Guru's call.\nInside themselves they met their oldest Friend serene—\nUpon whose single pillar leans the entire cosmic scene.\n\nSloka 53:\nNot a single scrap of clutter builds inside true trust,\nUnreal pride dissolving cleanly into quiet dust.\nThe Witness sees the Complete Self manifestly plain—\nLevel, one, and steady past every breeze of strain.\n\nSloka 54:\nThe true Guru handed trust the art of even sight,\nBringing every genuine task smoothly to the light.\nNo more stumbling blind between the lofty and the low—\nCradled on the bed of bliss with treasure all aglow.\n\nSloka 55:\nWhoever set unshakable trust upon the Guru's word,\nSaw boundless Truth right in his eyes, no longer dimly heard.\nWith zero grievance left inside unfathomed joy so bright—\nCarefree forever, resting calm inside his own daylight.\n\nSloka 56:\nBacking faith with honest conduct, steady and upright,\nThe yearning sage turned inward straight into living light.\nEvery pore disclosed the trail to peace beyond decay—\nUnfathomed joy made him serene and even every way.\n\nSloka 57:\nThe faithful heart kept one true fast—Truth only, says Saami,\nSteadied by unshakable grace and deep lucidity.\nWatching Narayana dwell always inside the breast—\nNever turning off His lotus-feet one instant from rest.\n\nSloka 58:\nSteadied in the vow of poise, faithful hearts stay clear,\nReading the Undivided's gentle signal sounding near.\nSeeing Narayana shine inside the breast all day—\nNot for one fleeting blink does the heart look away.\n\nSloka 59:\nWith longing love, he hired the Beloved as his own counsel,\nGrace trimmed away each anxious debate within his soul.\nHanding him poise's road to bring him safe inside the door—\nHe glanced at his own heart and saw spring gardens bloom once more!\n\nSloka 60:\nTrust's bright quarter woke clear sense squarely in Truth,\nSwept by love's unseen flood in timeless glowing youth.\nTaming pride's wild elephant, joy fills the open hall—\nStriking a direct deal with Being past every wall.\n\nSloka 61:\nInside trust's village memory shone cleanly out of Truth,\nSteeping the quiet heart in love's radiant youth.\nFelling the wild elephant, bliss opened wide and near—\nMaking the rarest bargain effortless and clear.\n\nSloka 62:\nTrust's house woke steady memory clearly in the breast,\nLifted on love's unseen tide where joyful spirits rest.\nTaming the elephant of pride past robe or home-line—\nRenunciant and householder alike climb to the shrine!\n\nSloka 63:\nSkipping libraries entirely, he finished in a blink,\nFinding the single living letter of Reality to drink.\nPast mosque and temple-hut alike, he scaled Mount Meru's peak—\nDyed bright vermilion in absorption far past what tongues speak!\n\nSloka 64:\nRight amid shifting thoughts, one faithful heart stands whole,\nDrinking doubt-free light poured from the Guru's bowl.\nPerfumed in Undivided musk, flushing crimson bright—\nHe spots the Lord right inside this town plain in sight!\n\nSloka 65:\nSnared by buzzing thoughts, crowds tumbled down the hill,\nHeadstrong fools keep falling through illusion still.\nOne rare trusting heart stays clean like open morning skies—\nGraced with the Unseen Undying where humble saints advise.\n\nSloka 66:\nThose who welcomed God's own Will gladly on their crown,\nDropped gossip and walked utterly free of mental frown.\nNo court or fine from anywhere touches them, says Saami—\nEnjoying effortless delight beside the Beloved freely.\n\nSloka 67:\nBoth dull stupor and smart conceit sink deep in divided wit,\nOnly one united heart reads straight across the split.\nBeholding God's pure wonder shining in plain view—\nSnipping thought's noose off, he climbs into joy bright and new!\n\nSloka 68:\nThe wildfire of claiming scorched the whole world dry,\nOne rare trusting heart stays claim-free as the sky.\nVaulting cleanly past thought's snare atop the goal bright—\nServing God's even justice balanced pure and right!\n\nSloka 69:\nWhoever kept unshaken trust inside his living Guide,\nClimbed straight up waking consciousness with love taut at his side.\nSeeing the Sovereign clear as sky across the kingdom wide—\nAs one sole water fills every wave and ripple of the tide!\n\nSloka 70:\nWild Maya cast her glittering spell across all humankind,\nLooping careless travelers through eighty-four in mind.\nOne rare trusting heart stood safe where humble saints reside—\nWaking to behold the Unseen Undying Flame inside!",
-    "translation_hindi": "श्लोक 25:\nसच्चे विश्वासी ने, सामी, सत्य का कठोर व्रत निभाया,\nभ्रम-रहित परम पद देख नित्य नारायण को ध्याया;\nउनके चरण-कमलों से एक क्षण भी चित्त डिगा न पाया—\nइसी अविचल निष्ठा से साधक ने अमृत धाम पाया।\n\nश्लोक 26:\nविश्वासी हर घड़ी प्रियतम को प्रत्यक्ष सामने देखता है,\nसतगुरु की कृपा से वह अनंत आत्मज्ञान समेटता है;\nसारे जगत को स्वप्नवत् जान निर्वाण पद को पाता—\nसामी! उसकी सच्ची साधना कभी सूखी नहीं जाती है।\n\nश्लोक 27:\nसच्चा विश्वासी इस जग में किसी को बैरी नहीं जानता,\nगुरु-ज्ञान पाकर भटकाव से मुँह मोड़ लेता पहचानता;\nप्रेम की अखंड धारा से मन के अहंकार को मारकर—\nसामी! सारे दोष मिटा समभाव पर आसन तानता।\n\nश्लोक 28:\nसंयम की जड़ी-बूटियाँ विश्वासियों ने सहेजकर रखीं,\nसार-तत्त्व और गूढ़ मर्म की सच्ची समझ परखीं;\nपाँचों विषयों को वश में कर अनंत शिखर पर जा पहुँचे,\nआत्म-राम के सम्मुख सारे बाह्य शृंगार त्याग रखे।\n\nश्लोक 29:\nसामी! जिसने मनमोहन की मधुर मुरली भीतर सुन ली,\nरात-दिन उसकी सुरति उसी एक स्वामी में रम ली;\nगगन-मण्डल में अटल विश्वास का खूँटा गाड़कर—\nफिर उसे संसार के किसी झंझावात की चिंता न रही।\n\nश्लोक 30:\nगहरे भव-जल में जिसने तवक्कुल का बेड़ा बाँध लिया,\nसहज भाव से खोजते हुए प्रियतम को भीतर पा लिया;\nकच्चे और अधूरे सहारों के भरोसे जो चले मुसाफ़िर—\nबीच धार में थक-हारकर वे अपना अवसर गँवा दिया।\n\nश्लोक 31:\nबिन भरम जिन्होंने महबूब का भाणा मान लिया,\nउनका मन सहज ही मस्ती-मौज में समा गया;\nसामी! तकिया लगा—\nवे निश्चिंत भाव से सुख की सेज पर सो गए!\n\nश्लोक 32:\nमन ही मथुरा, दिल द्वारका, काया में ही काशी है,\nचित भीतर बसता वह अलख अविनाशी है;\nकोई विरला विश्वासी ठहर खुद को देख ले—\nसदा वासी हो जाए उस बेहद बेगमपुर जो!\n\nश्लोक 33:\nजिनके मन में पिया की याद, मैं नित उन्हें सुमरूँ,\nसामी! उनकी कृपा-प्रसाद से प्रियतम मिल गए;\nवाद-विवाद छोड़ तन-मन प्रेम से अर्प दिया—\nआदि-जुगादि से भरोसे की यही रीत रही!\n\nश्लोक 34:\nविश्वासी की बस्ती में सच्ची सुध मिल गई,\nजिसके चित्त पर दिव्य महब्बत की मस्ती चढ़ी;\nमन-हाथी को मारकर सामी—\nसहज आनंद की ज्योति जल गई!\n\nश्लोक 35:\nविश्वासी ने सारी सृष्टि का सार पा लिया,\nनींद-आलस छोड़ खुद के भीतर समा लिया;\nमाया-मोह से खालिस-मुक्त हो रहा सामी—\nनिष्पक्ष साक्षी बन विवेक से जीता रहा!\n\nश्लोक 36:\nविश्वासी ने अखंड पद में अपना डेरा जमाया,\nगुरु-ज्ञान पा निर्मल और निष्काम हो गया;\nमन में रत्ती भर भी ममता न रखे सामी—\nसाक्षी बन संसार का तमाशा देखता रहा!\n\nश्लोक 37:\nविश्वासी सदा गूढ़ ज्ञान के भीतर बसा है,\nमन में भी अलिप्त-उजला आकाश सा खुला है;\nमाया-काया-कुल में रह निरासक्त सामी—\nपरमातम से जुड़ परम प्रकाश पा लिया है!\n\nश्लोक 38:\nअनोखा अविनाशी पद खुद भीतर देख लिया,\nकोई विरला विश्वासी सामी यह समझ सका;\nअहं से खुद को निकाल अविनाशी बन गया—\nअनल-पक्षी सा ऊँचे गगन में बस गया!\n\nश्लोक 39:\nमिलाप पाया विश्वासी वहदत में समा गया,\nन तू रहे न मान रहे, न डर न शोर रहा;\nबिन जड़ और रूप-रंग अनदेखा फूल खिला—\nसूरज-चाँद-दीयों का सारा तेज उसी में जगा!\n\nश्लोक 40:\nसाधु की सफ़ाई और सच-ज्ञान ही संत कहें,\nकोई सच्चा विश्वासी सामी यह वचन समझे;\nजागकर एक जोत में पूर्ण प्रभु लख ले—\nसब सोच मिटा मुक्ति की मौज में जीए!\n\nश्लोक 41:\nविश्वासियों की शुद्ध छांव पर वारी जाऊँ,\nजिन्होंने समझ से परख भीतर पचा ली;\nअमृत-फल खा सामी सदा सुखी हो गए—\nसब में समाई जगदीश की जोत देख ली!\n\nश्लोक 42:\nप्रेम का मुफ़्त प्याला हर किसी को न मिले,\nकिसी विरले विश्वासी ने साधु-संग में पिया;\nजिसकी लिव बढ़ी, अविद्या-बंध टूट गया—\nसारा जग ढूँढ़े पर वह मेहराण में मस्त रहा!\n\nश्लोक 43:\nविश्वासी अपनी आँखों से अलख को देखता है,\nसाधु-संग में सामी मति ताज़ी-तीखी रखता है;\nजग की संकीर्ण लकीर को लाँघकर वह—\nशुभ भाव धर पूरे विचार से जीता है!\n\nश्लोक 44:\nबिन सच्ची रीति और भरोसे पद कोई न पाए,\nश्रद्धा से सामी सब समझदारों से पूछ आओ;\nजिन्होंने ठहर घर भीतर राम-नगर की राह पाई—\nचिंता-चाह मिटा आकाश से अचल हो गए!\n\nश्लोक 45:\nबिन रीति-भरोसे परम पद प्राप्त न होए,\nश्रद्धा से दर्दवंद ज्ञानियों से पूछ तो लो;\nजिसके मन से सामी चिंता और चाह मिटे—\nसदा बेपरवाह तन में विदेही हो जाए!\n\nश्लोक 46:\nविवेक-विश्वास बिना पद प्राप्त नहीं होए,\nसब अद्वैती दर्दवंद ज्ञानी यही कह गए;\nजिनके मन से सामी चिंता और चाह मिटे—\nजाग नज़र उठाई तो सजन सामने मिल गए!\n\nश्लोक 47:\nपक्के निश्चय बिना नाम किसी को न मिले,\nचाहे नग्न हो तप-तीरथ खूब किया करे;\nअखंड विश्राम में अद्वैती यही कह गए—\nसमझ आते ही सामी सबको सलाम कर गए!\n\nश्लोक 48:\nविश्वासियों ने गुरु से सच्चा ज्ञान ले लिया,\nपिया-दर्शन की सामी जिन्हें गहरी तड़प रहा;\nसारा शोर काट उन्होंने सुरति ऊँची बढ़ा ली—\nपाँचों विकार बाँध निज देश के राजा हो गया!\n\nश्लोक 49:\nसच्चे संत भरोसे का सीधा वचन सुनाएं,\nकरोड़ों में कोई एक प्रेमी परम को समझ पाए;\nजग के सुख-दुख छोड़ अहं से जो मर गया—\nप्रीति से परमेश्वर का असली ख़ज़ाना पा गया!\n\nश्लोक 50:\nजिसने गुरमुखी गति सामी ठीक से जान ली,\nउसके मन से ममता सहज ही धुल गई;\nपावन शब्द की सुध धर लक्ष्य में लिव लगाई—\nनित पूरे भरोसे संग साधना में टिक गई!\n\nश्लोक 51:\nविश्वासियों ने साधु का पावन संग कर लिया,\nअहं के गहने छोड़ पल-पल राम-रस पिया;\nसम हो घर भीतर सामी घर का धणी पा लिया—\nतो भी उस पाक प्याले की प्यास बनी रही!\n\nश्लोक 52:\nविश्वासी ज़रा भी झूठा विस्तार न बढ़ाएँ,\nजिन्हें सतगुरु ने सच्ची विधि-विचार दिए;\nतृप्त हो खुद में ही अपना पुराना यार पाया—\nसामी! जिसके आसरे यह सारा जग टिका!\n\nश्लोक 53:\nविश्वासी ज़रा भी व्यर्थ विस्तार न करे,\nमन से अनहोना अहंकार मिट ही जाए;\nदेखने वाला प्रत्यक्ष पूर्ण आतम देखे—\nसदा समतल-एक सामी शांति में रहे!\n\nश्लोक 54:\nसतगुरु ने विश्वासी को समता-रीति बताई,\nसामी! उसने अपने सारे काम सिध किए;\nअंधे सा फिर ऊँच-नीच में न भटके—\nनूर-ख़ज़ाना पा सुख-सेज पर चैन से सोए!\n\nश्लोक 55:\nजिस सूरमा ने सामी वचन पर भरोसा किया,\nआँखों आगे अभेद अथाह सच दिख गया;\nकिसी की शिकायत नहीं, अखंड सुख में डूबे—\nसदा बेपरवाह अपने ही हाल में मस्त रहा!\n\nश्लोक 56:\nसच्ची रहनी संग जिसने वचन पर भरोसा धरा,\nवह दर्दवंद सुजान भीतर अंतर्मुख हो चला;\nरोम-रोम में उसे परम पद की राह मिल गई—\nअथाह अखंड सुख पा सामी सम हो गया!\n\nश्लोक 57:\nविश्वासी ने सामी बस सच का व्रत रखा है,\nजिसे सतगुरु ने पक्की समझ का वर दिया है;\nनिज दिल भीतर सदा नारायण को निहारता—\nचरण-कमल से चित पल भर भी न हटाता!\n\nश्लोक 58:\nविश्वासी ने सामी समता का व्रत निभाया,\nअखंड इशारे को पक्का समझ हृदय बसाया;\nदिल में सदा नारायण के दर्शन करते हुए—\nचरण-कमल से चित पल भर भी न हटाया!\n\nश्लोक 59:\nविश्वासी ने लगन से सनम को वकील बना लिया,\nउसने कृपा कर दिल का सारा दलील काट दिया;\nसमता की राह दे परम पद तक पहुँचा दिया—\nअपना दिल देख सामी बाग़-बहार खिल गया!\n\nश्लोक 60:\nविश्वासी-बस्ती ने सच भीतर सुध दिला दी,\nजिस पर ग़ैब से महब्बत की मस्ती चढ़ गई;\nमन-हाथी मार सामी आनंदमय हो गया—\nअब रूप संग हाथों-हाथ दर्शन का सौदा किया!\n\nश्लोक 61:\nविश्वासी-बस्ती में सच से सुध उजियार हुई,\nचित्त पर दिव्य महब्बत की मस्ती सवार हुई;\nमन-हाथी मार सामी आनंदमय हो गया—\nदुर्लभ रूप का सौदा सहज हाथों-हाथ हुआ!\n\nश्लोक 62:\nविश्वासी-बस्ती ने सच भीतर सुध जगा दी,\nग़ैब से महब्बत की मस्ती चित चढ़ा दी;\nमन-हाथी मार सामी आनंदमय हो गया—\nत्यागी हो या गृहस्थ, लाँघ लक्ष्य पर चढ़ गया!\n\nश्लोक 63:\nसब पढ़े बिना ही पल भर में पूरा कर गया,\nजिस विश्वासी को सच का एक अक्षर मिल गया;\nमस्जिद और मढ़ी लाँघ सामी सुमेरु चढ़ गया—\nलिव-ध्यान में रँग वह लाल-गुलाल हो गया!\n\nश्लोक 64:\nविचार-लहर में भी विरला विश्वासी अखंड रहा,\nबिन भरम जिसने गुरु का ज्ञान-प्रकाश पिया;\nअद्वैत का इत्र लगा वह लाल-गुलाल हुआ—\nसामी! इसी नगर भीतर उसे ठाकुर दिख गया!\n\nश्लोक 65:\nविचार-जाल में जग के जीव फँस गिरे,\nसामी! अकड़े मूर्ख सदा भव में पड़ते रहे;\nकोई विरला विश्वासी गगन सा अलिप्त रहा—\nसाधु-संग में जिसे अलख खुद दिख गए!\n\nश्लोक 66:\nप्रभु की रज़ा जिन्होंने हँसकर सिर पर ली,\nलोक-लाज छोड़ वे सब सोच से फ़ारिग़ हो ली;\nसामी! किसी की कोई सज़ा अब न लगे—\nप्रियतम से मिल निश्चिंत मज़े में जी ली!\n\nश्लोक 67:\nनशा और चालाकी दोनों द्वैत में ही खो गए,\nकोई मिला विश्वासी सामी यह राज़ समझ गए;\nअपनी आँखों जिसने इलाही अचरज देख लिया—\nविचार-फंदा काट परम ख़ुशी में चढ़ गए!\n\nश्लोक 68:\nचाह-विचार की दावानल ने सब जग जला दिया,\nकोई विरला विश्वासी नभ सा दाग-मुक्त रहा;\nविचार-फंदा लाँघ जो परम लक्ष्य चढ़ गया—\nसामी! सम हो इलाही न्याय सबके संग किया!\n\nश्लोक 69:\nजिसने अपने पीर पर अडिग सिदक़ धर लिया,\nलिव से कमर कस चेतन शिखर चढ़ गया;\nसारे मुल्क में नभ सा न्यारा मालिक देखा—\nसामी! हर लहर-तरंग में बस एक ही जल रहा!\n\nश्लोक 70:\nमदमस्त माया ने सब इंसानों को मोह लिया,\nभूलकर अपने चित्त की चौरासी में गिर गया;\nसाधु-संग में कोई विरला विश्वासी बचा सामी—\nजाग एक जोत में अलख अविनाशी देख लिया!",
-    "translation_english": "Sloka 25:\nThe faithful seeker keeps the vow of Truth, untouched by fear;\nGazing beyond illusion's mist, the Lord shines ever near.\nNot for a single passing breath does the devoted heart\nTurn from the quiet lotus feet or drift from them apart.\n\nSloka 26:\nTo trusting eyes the Beloved stands forever clear in view,\nLit by the Guru's boundless lamp of wisdom pure and true.\nKnowing the passing world a dream, they reach nirvana's shore,\nWhere yearning never withers dry, fulfilled for evermore.\n\nSloka 27:\nThe trusting heart sees not a foe across the widest earth;\nTaught by the Guru, it turns back from wandering and rebirth.\nSubduing the restless mind beneath a flood of tender love,\nIt wipes out grudge and sits serene, calm as the skies above.\n\nSloka 28:\nHerbs of restraint the faithful gather, keeping inner calm;\nThey know the essence and the root, the subtle healing balm.\nCurbing the five unruly drives, they climb the boundless peak,\nAnd cast off pride before the Self—the only One they seek.\n\nSloka 29:\nOnce you have heard the Enchanter's flute, says Saami, softly play,\nYour mind clings only to the Lord through every night and day.\nWithin the spacious inner sky your tether holds so tight,\nAnchored by quiet certainty, beyond all fear or flight.\n\nSloka 30:\nBind on the flood the raft of trust, steadfast and cleanly tied,\nAnd effortlessly you find the One who waits right there inside.\nWhile travelers trusting shaky floats, half-lashed in hurried fear,\nGrow weary in the swirling stream and vanish far from near.\n\nSloka 31:\nWhoever trusted the Beloved's wish with zero doubt inside,\nFelt the heart slip smoothly down joy's quiet tide.\nResting easy on a pillow, says Saami, light and free—\nThey sleep in deep serenity.\n\nSloka 32:\nMathura sits inside the mind, Dwaraka fills the breast,\nAnd Kashi gleams inside this frame where the Undying rests.\nOne rare trusting heart stops still to look right in its hall—\nDwelling inside Begampura, past ego, grief, and wall!\n\nSloka 33:\nI recall daily all who hold the Beloved inside their thought;\nReceiving grace, says Saami, His living presence is wrought.\nLaying down debate to offer body, mind, and love—\nTrust has walked this timeless road since ages dawned above.\n\nSloka 34:\nInside the village of true trust, he woke to living fact,\nHeart intoxicated high where love holds full impact.\nTaming the wild elephant of pride, says Saami, clean—\nJoy settles quiet and serene.\n\nSloka 35:\nThe trusting heart grasped the whole world's quiet secret,\nShedding drowsiness and sloth to settle deep inside it.\nPure and unentangled past wealth's clinging grip—\nMoving as a fair witness with clear stewardship.\n\nSloka 36:\nThe trusting heart built house inside the Undivided state,\nMade clean and wish-free at the Guru's open gate.\nHolding not a single ounce of clinging in the breast—\nWatching the whole play calmly like a quiet guest.\n\nSloka 37:\nTrusting hearts reside inside deep knowing silently,\nLike untouched bright sky glowing even in the mind's sea.\nAmid kin, body, and wealth remaining light and unensnared—\nFlooded with the Supreme Self's own radiance laid bare.\n\nSloka 38:\nInside himself he saw the wondrous state beyond decay,\nGrasped only by some rare trusting heart along the way.\nPulling self out of small self, he turned undying whole—\nDwelling aloft like the sky-bird past earth's heavy bowl.\n\nSloka 39:\nUnited past parting, trust melted straight into One,\nNo 'you,' no pride, no tremor, no clamor under the sun.\nRootless, past shape or dye, an unseen blossom broke—\nHolding sun, moon, and lamp-glow inside one radiant stroke!\n\nSloka 40:\nSaints praise spotless clarity and wisdom straight and clean,\nGrasped by a trusting listener where truth is clearly seen.\nWaking, he sees the Complete Lord shining in one Flame—\nHushing mental chatter to rest free of every claim.\n\nSloka 41:\nBless the serene shelter of hearts anchored deep in trust,\nDigesting clear discernment till every doubt turns dust.\nTasting nectar's timeless fruit, they shine with steady peace—\nSeeing the Lord's one Flame fill all without cease.\n\nSloka 42:\nThe free-poured cup of love escapes the bargain-hunter's hand,\nSipped by one rare trusting heart where humble seekers stand.\nAs longing rose, ignorance's chain snapped clean away—\nLet crowds search outside while he swims glad in the deep bay.\n\nSloka 43:\nFaithful eyes behold the Unseen plain before them here,\nSharpening clarity afresh where humble saints draw near.\nStepping calmly past the world's cramped wooden line—\nKeeping goodwill bright with thoughtful conduct fine.\n\nSloka 44:\nWithout steady method and trust, no heart reaches the goal,\nAsk any true sage in good faith with an honest soul.\nStopping still indoors reveals the road to Ram's own hall—\nWorry fades, and calm rises sky-high past every wall.\n\nSloka 45:\nThe high state never bends to hearts devoid of faith and care,\nAsk yearning sages gently—every voice confirms it there.\nOnce worry and desire clear cleanly from the mind—\nCarefree, they walk bodiless inside the form confined.\n\nSloka 46:\nWithout discernment wed to trust, the goal eludes each gaze,\nEvery non-dual sage agrees down all the centuries' ways.\nOnce worry and desire melt cleanly from the breast—\nLift waking eyes once: the Friend stands waiting right in front!\n\nSloka 47:\nDevoid of steady faith, the Name escapes each seeker's hand,\nThough bare of robes through shrines and fasts across the land.\nResting undivided, true sages clearly tell—\nOnce insight dawns, we bow and greet everyone well!\n\nSloka 48:\nTrusting hearts drew lucid knowing from the Guru's door,\nLonging fiercely to behold the Beloved evermore.\nCutting every clamor out to lift attention high—\nBinding all five foes, they reign as monarchs of the sky!\n\nSloka 49:\nHonest saints speak plain trust straight without disguise,\nOne lover in ten million sees the Highest with clear eyes.\nStepping past the world's brief sway of comfort and brief pain—\nDying to pride, he wins the Lord's own treasure through love's gain.\n\nSloka 50:\nWhoever catches the Gurmukh's steady pace, says Saami,\nFeels clinging slip effortlessly from the mind's custody.\nAnchoring longing on the aim through the pure Word bright—\nHe walks each day securely wrapped in trusting light.\n\nSloka 51:\nTrusting hearts took refuge in a humble saint's company,\nSlipping off pride's jewels to drink Ram's nectar ceaselessly.\nThey found the Owner right at home in calm equality—\nYet kept fresh thirst alive for that pure cup endlessly!\n\nSloka 52:\nTrusting hearts spin not one scrap of needless sprawl,\nTaught clear, honest inquiry at the Guru's call.\nInside themselves they met their oldest Friend serene—\nUpon whose single pillar leans the entire cosmic scene.\n\nSloka 53:\nNot a single scrap of clutter builds inside true trust,\nUnreal pride dissolving cleanly into quiet dust.\nThe Witness sees the Complete Self manifestly plain—\nLevel, one, and steady past every breeze of strain.\n\nSloka 54:\nThe true Guru handed trust the art of even sight,\nBringing every genuine task smoothly to the light.\nNo more stumbling blind between the lofty and the low—\nCradled on the bed of bliss with treasure all aglow.\n\nSloka 55:\nWhoever set unshakable trust upon the Guru's word,\nSaw boundless Truth right in his eyes, no longer dimly heard.\nWith zero grievance left inside unfathomed joy so bright—\nCarefree forever, resting calm inside his own daylight.\n\nSloka 56:\nBacking faith with honest conduct, steady and upright,\nThe yearning sage turned inward straight into living light.\nEvery pore disclosed the trail to peace beyond decay—\nUnfathomed joy made him serene and even every way.\n\nSloka 57:\nThe faithful heart kept one true fast—Truth only, says Saami,\nSteadied by unshakable grace and deep lucidity.\nWatching Narayana dwell always inside the breast—\nNever turning off His lotus-feet one instant from rest.\n\nSloka 58:\nSteadied in the vow of poise, faithful hearts stay clear,\nReading the Undivided's gentle signal sounding near.\nSeeing Narayana shine inside the breast all day—\nNot for one fleeting blink does the heart look away.\n\nSloka 59:\nWith longing love, he hired the Beloved as his own counsel,\nGrace trimmed away each anxious debate within his soul.\nHanding him poise's road to bring him safe inside the door—\nHe glanced at his own heart and saw spring gardens bloom once more!\n\nSloka 60:\nTrust's bright quarter woke clear sense squarely in Truth,\nSwept by love's unseen flood in timeless glowing youth.\nTaming pride's wild elephant, joy fills the open hall—\nStriking a direct deal with Being past every wall.\n\nSloka 61:\nInside trust's village memory shone cleanly out of Truth,\nSteeping the quiet heart in love's radiant youth.\nFelling the wild elephant, bliss opened wide and near—\nMaking the rarest bargain effortless and clear.\n\nSloka 62:\nTrust's house woke steady memory clearly in the breast,\nLifted on love's unseen tide where joyful spirits rest.\nTaming the elephant of pride past robe or home-line—\nRenunciant and householder alike climb to the shrine!\n\nSloka 63:\nSkipping libraries entirely, he finished in a blink,\nFinding the single living letter of Reality to drink.\nPast mosque and temple-hut alike, he scaled Mount Meru's peak—\nDyed bright vermilion in absorption far past what tongues speak!\n\nSloka 64:\nRight amid shifting thoughts, one faithful heart stands whole,\nDrinking doubt-free light poured from the Guru's bowl.\nPerfumed in Undivided musk, flushing crimson bright—\nHe spots the Lord right inside this town plain in sight!\n\nSloka 65:\nSnared by buzzing thoughts, crowds tumbled down the hill,\nHeadstrong fools keep falling through illusion still.\nOne rare trusting heart stays clean like open morning skies—\nGraced with the Unseen Undying where humble saints advise.\n\nSloka 66:\nThose who welcomed God's own Will gladly on their crown,\nDropped gossip and walked utterly free of mental frown.\nNo court or fine from anywhere touches them, says Saami—\nEnjoying effortless delight beside the Beloved freely.\n\nSloka 67:\nBoth dull stupor and smart conceit sink deep in divided wit,\nOnly one united heart reads straight across the split.\nBeholding God's pure wonder shining in plain view—\nSnipping thought's noose off, he climbs into joy bright and new!\n\nSloka 68:\nThe wildfire of claiming scorched the whole world dry,\nOne rare trusting heart stays claim-free as the sky.\nVaulting cleanly past thought's snare atop the goal bright—\nServing God's even justice balanced pure and right!\n\nSloka 69:\nWhoever kept unshaken trust inside his living Guide,\nClimbed straight up waking consciousness with love taut at his side.\nSeeing the Sovereign clear as sky across the kingdom wide—\nAs one sole water fills every wave and ripple of the tide!\n\nSloka 70:\nWild Maya cast her glittering spell across all humankind,\nLooping careless travelers through eighty-four in mind.\nOne rare trusting heart stood safe where humble saints reside—\nWaking to behold the Unseen Undying Flame inside!",
+    "hindi_translation": "श्लोक 2:\nसारे जग में जो रमा है, उसी भरोसे में बस जा,\nसहज प्रीतम की सलाह ले, मन की तपन मिटा;\nज्योति-सरूप से चित जोड़, चाहत सारी धो—\nसामी! यही साधु-संतों की सीधी राह हो!\n\nश्लोक 4:\nजिसने पक्के विश्वास से अपने साईं को रिझाया,\nखुश हो मालिक ने उसे झट गले से लगाया;\nसुख की सेज चढ़ाकर सारा संसो धो दिया—\nसामी! ऐसा रस बरसा, दुख-रूखापन कहीं न रहा!\n\nश्लोक 9:\nबोध-वृक्ष की छाँव तो सदा ही शीतल होय,\nग्यान-भरोसे साधु मन, निर्मल झलके सोय;\nतृष्णा की जलन मिटी, आतम-फल नित खाय—\nअचल पद में सामी, वे अपने आप समाय!\n\nश्लोक 11:\nजो सच्ची लगन से गुरु-वचन पर विश्वास धरे,\nउस मर्द-मल्लाह को अपना साथी सहज करे;\nपल भर में पार करे अटक का गहन दरियाव—\nसामी! ऐसा दाग़-डर फिर न लौटकर आव!\n\nश्लोक 12:\nअगम पद की डगर तो बेहद सुगम और साफ़,\nबिन लगन-भरोसे पर, पहुँचे कौन सफर नाप?\nचिंता और चाहत छोड़, सामी सुनो पुकार—\nअपने सच्चे घर की बस सुधि ले एक बार!\n\nश्लोक 14:\nसद्गुरु ने जिसे सामी, दरसन-दान दिया,\nअगम को प्रत्यक्ष हाज़िर उसी ने देख लिया;\nनानापन मिटा, प्रतीति में निर्वाण हुआ आज—\nजग सारा मानो सिंधु की एक लहर का राज!\n\nश्लोक 15:\nसारे लेखे-जोखे सामी, उस लख के इस पार,\nविरले विश्वासी को मिली गुरुगम की सुधि-सार;\nऊँच-नीच की द्वैत तब—\nमन से गई समूल ही, एक रहो निरधार!\n\nश्लोक 17:\nसंतों ने सहज शब्द में सार-सरूप दिखाया,\nविरले विश्वासी ने सुरति को वहाँ रमाया;\nइंद्रियों को उलटा मोड़, बाहर की दौड़ खींची—\nअपना आप देख सामी, वह मुक्त हुआ सागर-बीच!\n\nश्लोक 18:\nसरल शब्द को पहचान, गुदड़ीवाला गुरुमुख चला,\nविश्वास की धार में अविद्या का मैल सब धुला;\nआतम-लाल पाकर—\nसामी! वह ऊँची मस्ती-सैर पर चढ़ा!\n\nश्लोक 19:\nसद्गुरु ने जिसे समता-भरोसा दे दिया,\nएक पल में उसने अटक दरिया लाँघ लिया;\nपा गया असीम आतम-सुख और परम हाल—\nसामी! रहे बेपरवाह, निडर, हर हाल!\n\nश्लोक 20:\nग्यान-भरोसे का ख़ज़ाना गुरु से जिसने पाया,\nब्रह्म-नगर का अनूठा रस्ता सहज ही नज़र आया;\nबूँद मिली पानी में, हो गई अथाह—\nसामी! रहे मस्त वह, सदा बेपरवाह!\n\nश्लोक 21:\nसद्गुरु ने विश्वासी को सुध और रीति बताई,\nभीतर से ही अपनी आदि निर्मल निधि पाई;\nकरके जीवन-काज पूरा—\nसामी! शीतल हुआ, तृष्णा मिटी सवाई!\n\nश्लोक 24:\nविश्वासियों की डगर तो वेद-विचार से न्यारी,\nचित-चंचलता खो चढ़े वे दुर्गम घाटी भारी;\nसम हो ललाट में खोजा, खोले वज्र कपाट—\nसामी! सन्मुख देखें प्रीतम, मिट गया सब बाट!\n\nश्लोक 25:\nसच्चे विश्वासी ने, सामी, सत्य का कठोर व्रत निभाया,\nभ्रम-रहित परम पद देख नित्य नारायण को ध्याया;\nउनके चरण-कमलों से एक क्षण भी चित्त डिगा न पाया—\nइसी अविचल निष्ठा से साधक ने अमृत धाम पाया।\n\nश्लोक 26:\nविश्वासी हर घड़ी प्रियतम को प्रत्यक्ष सामने देखता है,\nसतगुरु की कृपा से वह अनंत आत्मज्ञान समेटता है;\nसारे जगत को स्वप्नवत् जान निर्वाण पद को पाता—\nसामी! उसकी सच्ची साधना कभी सूखी नहीं जाती है।\n\nश्लोक 27:\nसच्चा विश्वासी इस जग में किसी को बैरी नहीं जानता,\nगुरु-ज्ञान पाकर भटकाव से मुँह मोड़ लेता पहचानता;\nप्रेम की अखंड धारा से मन के अहंकार को मारकर—\nसामी! सारे दोष मिटा समभाव पर आसन तानता।\n\nश्लोक 28:\nसंयम की जड़ी-बूटियाँ विश्वासियों ने सहेजकर रखीं,\nसार-तत्त्व और गूढ़ मर्म की सच्ची समझ परखीं;\nपाँचों विषयों को वश में कर अनंत शिखर पर जा पहुँचे,\nआत्म-राम के सम्मुख सारे बाह्य शृंगार त्याग रखे।\n\nश्लोक 29:\nसामी! जिसने मनमोहन की मधुर मुरली भीतर सुन ली,\nरात-दिन उसकी सुरति उसी एक स्वामी में रम ली;\nगगन-मण्डल में अटल विश्वास का खूँटा गाड़कर—\nफिर उसे संसार के किसी झंझावात की चिंता न रही।\n\nश्लोक 30:\nगहरे भव-जल में जिसने तवक्कुल का बेड़ा बाँध लिया,\nसहज भाव से खोजते हुए प्रियतम को भीतर पा लिया;\nकच्चे और अधूरे सहारों के भरोसे जो चले मुसाफ़िर—\nबीच धार में थक-हारकर वे अपना अवसर गँवा दिया।\n\nश्लोक 31:\nबिन भरम जिन्होंने महबूब का भाणा मान लिया,\nउनका मन सहज ही मस्ती-मौज में समा गया;\nसामी! तकिया लगा—\nवे निश्चिंत भाव से सुख की सेज पर सो गए!\n\nश्लोक 32:\nमन ही मथुरा, दिल द्वारका, काया में ही काशी है,\nचित भीतर बसता वह अलख अविनाशी है;\nकोई विरला विश्वासी ठहर खुद को देख ले—\nसदा वासी हो जाए उस बेहद बेगमपुर जो!\n\nश्लोक 33:\nजिनके मन में पिया की याद, मैं नित उन्हें सुमरूँ,\nसामी! उनकी कृपा-प्रसाद से प्रियतम मिल गए;\nवाद-विवाद छोड़ तन-मन प्रेम से अर्प दिया—\nआदि-जुगादि से भरोसे की यही रीत रही!\n\nश्लोक 34:\nविश्वासी की बस्ती में सच्ची सुध मिल गई,\nजिसके चित्त पर दिव्य महब्बत की मस्ती चढ़ी;\nमन-हाथी को मारकर सामी—\nसहज आनंद की ज्योति जल गई!\n\nश्लोक 35:\nविश्वासी ने सारी सृष्टि का सार पा लिया,\nनींद-आलस छोड़ खुद के भीतर समा लिया;\nमाया-मोह से खालिस-मुक्त हो रहा सामी—\nनिष्पक्ष साक्षी बन विवेक से जीता रहा!\n\nश्लोक 36:\nविश्वासी ने अखंड पद में अपना डेरा जमाया,\nगुरु-ज्ञान पा निर्मल और निष्काम हो गया;\nमन में रत्ती भर भी ममता न रखे सामी—\nसाक्षी बन संसार का तमाशा देखता रहा!\n\nश्लोक 37:\nविश्वासी सदा गूढ़ ज्ञान के भीतर बसा है,\nमन में भी अलिप्त-उजला आकाश सा खुला है;\nमाया-काया-कुल में रह निरासक्त सामी—\nपरमातम से जुड़ परम प्रकाश पा लिया है!\n\nश्लोक 38:\nअनोखा अविनाशी पद खुद भीतर देख लिया,\nकोई विरला विश्वासी सामी यह समझ सका;\nअहं से खुद को निकाल अविनाशी बन गया—\nअनल-पक्षी सा ऊँचे गगन में बस गया!\n\nश्लोक 39:\nमिलाप पाया विश्वासी वहदत में समा गया,\nन तू रहे न मान रहे, न डर न शोर रहा;\nबिन जड़ और रूप-रंग अनदेखा फूल खिला—\nसूरज-चाँद-दीयों का सारा तेज उसी में जगा!\n\nश्लोक 40:\nसाधु की सफ़ाई और सच-ज्ञान ही संत कहें,\nकोई सच्चा विश्वासी सामी यह वचन समझे;\nजागकर एक जोत में पूर्ण प्रभु लख ले—\nसब सोच मिटा मुक्ति की मौज में जीए!\n\nश्लोक 41:\nविश्वासियों की शुद्ध छांव पर वारी जाऊँ,\nजिन्होंने समझ से परख भीतर पचा ली;\nअमृत-फल खा सामी सदा सुखी हो गए—\nसब में समाई जगदीश की जोत देख ली!\n\nश्लोक 42:\nप्रेम का मुफ़्त प्याला हर किसी को न मिले,\nकिसी विरले विश्वासी ने साधु-संग में पिया;\nजिसकी लिव बढ़ी, अविद्या-बंध टूट गया—\nसारा जग ढूँढ़े पर वह मेहराण में मस्त रहा!\n\nश्लोक 43:\nविश्वासी अपनी आँखों से अलख को देखता है,\nसाधु-संग में सामी मति ताज़ी-तीखी रखता है;\nजग की संकीर्ण लकीर को लाँघकर वह—\nशुभ भाव धर पूरे विचार से जीता है!\n\nश्लोक 44:\nबिन सच्ची रीति और भरोसे पद कोई न पाए,\nश्रद्धा से सामी सब समझदारों से पूछ आओ;\nजिन्होंने ठहर घर भीतर राम-नगर की राह पाई—\nचिंता-चाह मिटा आकाश से अचल हो गए!\n\nश्लोक 45:\nबिन रीति-भरोसे परम पद प्राप्त न होए,\nश्रद्धा से दर्दवंद ज्ञानियों से पूछ तो लो;\nजिसके मन से सामी चिंता और चाह मिटे—\nसदा बेपरवाह तन में विदेही हो जाए!\n\nश्लोक 46:\nविवेक-विश्वास बिना पद प्राप्त नहीं होए,\nसब अद्वैती दर्दवंद ज्ञानी यही कह गए;\nजिनके मन से सामी चिंता और चाह मिटे—\nजाग नज़र उठाई तो सजन सामने मिल गए!\n\nश्लोक 47:\nपक्के निश्चय बिना नाम किसी को न मिले,\nचाहे नग्न हो तप-तीरथ खूब किया करे;\nअखंड विश्राम में अद्वैती यही कह गए—\nसमझ आते ही सामी सबको सलाम कर गए!\n\nश्लोक 48:\nविश्वासियों ने गुरु से सच्चा ज्ञान ले लिया,\nपिया-दर्शन की सामी जिन्हें गहरी तड़प रहा;\nसारा शोर काट उन्होंने सुरति ऊँची बढ़ा ली—\nपाँचों विकार बाँध निज देश के राजा हो गया!\n\nश्लोक 49:\nसच्चे संत भरोसे का सीधा वचन सुनाएं,\nकरोड़ों में कोई एक प्रेमी परम को समझ पाए;\nजग के सुख-दुख छोड़ अहं से जो मर गया—\nप्रीति से परमेश्वर का असली ख़ज़ाना पा गया!\n\nश्लोक 50:\nजिसने गुरमुखी गति सामी ठीक से जान ली,\nउसके मन से ममता सहज ही धुल गई;\nपावन शब्द की सुध धर लक्ष्य में लिव लगाई—\nनित पूरे भरोसे संग साधना में टिक गई!\n\nश्लोक 51:\nविश्वासियों ने साधु का पावन संग कर लिया,\nअहं के गहने छोड़ पल-पल राम-रस पिया;\nसम हो घर भीतर सामी घर का धणी पा लिया—\nतो भी उस पाक प्याले की प्यास बनी रही!\n\nश्लोक 52:\nविश्वासी ज़रा भी झूठा विस्तार न बढ़ाएँ,\nजिन्हें सतगुरु ने सच्ची विधि-विचार दिए;\nतृप्त हो खुद में ही अपना पुराना यार पाया—\nसामी! जिसके आसरे यह सारा जग टिका!\n\nश्लोक 53:\nविश्वासी ज़रा भी व्यर्थ विस्तार न करे,\nमन से अनहोना अहंकार मिट ही जाए;\nदेखने वाला प्रत्यक्ष पूर्ण आतम देखे—\nसदा समतल-एक सामी शांति में रहे!\n\nश्लोक 54:\nसतगुरु ने विश्वासी को समता-रीति बताई,\nसामी! उसने अपने सारे काम सिध किए;\nअंधे सा फिर ऊँच-नीच में न भटके—\nनूर-ख़ज़ाना पा सुख-सेज पर चैन से सोए!\n\nश्लोक 55:\nजिस सूरमा ने सामी वचन पर भरोसा किया,\nआँखों आगे अभेद अथाह सच दिख गया;\nकिसी की शिकायत नहीं, अखंड सुख में डूबे—\nसदा बेपरवाह अपने ही हाल में मस्त रहा!\n\nश्लोक 56:\nसच्ची रहनी संग जिसने वचन पर भरोसा धरा,\nवह दर्दवंद सुजान भीतर अंतर्मुख हो चला;\nरोम-रोम में उसे परम पद की राह मिल गई—\nअथाह अखंड सुख पा सामी सम हो गया!\n\nश्लोक 57:\nविश्वासी ने सामी बस सच का व्रत रखा है,\nजिसे सतगुरु ने पक्की समझ का वर दिया है;\nनिज दिल भीतर सदा नारायण को निहारता—\nचरण-कमल से चित पल भर भी न हटाता!\n\nश्लोक 58:\nविश्वासी ने सामी समता का व्रत निभाया,\nअखंड इशारे को पक्का समझ हृदय बसाया;\nदिल में सदा नारायण के दर्शन करते हुए—\nचरण-कमल से चित पल भर भी न हटाया!\n\nश्लोक 59:\nविश्वासी ने लगन से सनम को वकील बना लिया,\nउसने कृपा कर दिल का सारा दलील काट दिया;\nसमता की राह दे परम पद तक पहुँचा दिया—\nअपना दिल देख सामी बाग़-बहार खिल गया!\n\nश्लोक 60:\nविश्वासी-बस्ती ने सच भीतर सुध दिला दी,\nजिस पर ग़ैब से महब्बत की मस्ती चढ़ गई;\nमन-हाथी मार सामी आनंदमय हो गया—\nअब रूप संग हाथों-हाथ दर्शन का सौदा किया!\n\nश्लोक 61:\nविश्वासी-बस्ती में सच से सुध उजियार हुई,\nचित्त पर दिव्य महब्बत की मस्ती सवार हुई;\nमन-हाथी मार सामी आनंदमय हो गया—\nदुर्लभ रूप का सौदा सहज हाथों-हाथ हुआ!\n\nश्लोक 62:\nविश्वासी-बस्ती ने सच भीतर सुध जगा दी,\nग़ैब से महब्बत की मस्ती चित चढ़ा दी;\nमन-हाथी मार सामी आनंदमय हो गया—\nत्यागी हो या गृहस्थ, लाँघ लक्ष्य पर चढ़ गया!\n\nश्लोक 63:\nसब पढ़े बिना ही पल भर में पूरा कर गया,\nजिस विश्वासी को सच का एक अक्षर मिल गया;\nमस्जिद और मढ़ी लाँघ सामी सुमेरु चढ़ गया—\nलिव-ध्यान में रँग वह लाल-गुलाल हो गया!\n\nश्लोक 64:\nविचार-लहर में भी विरला विश्वासी अखंड रहा,\nबिन भरम जिसने गुरु का ज्ञान-प्रकाश पिया;\nअद्वैत का इत्र लगा वह लाल-गुलाल हुआ—\nसामी! इसी नगर भीतर उसे ठाकुर दिख गया!\n\nश्लोक 65:\nविचार-जाल में जग के जीव फँस गिरे,\nसामी! अकड़े मूर्ख सदा भव में पड़ते रहे;\nकोई विरला विश्वासी गगन सा अलिप्त रहा—\nसाधु-संग में जिसे अलख खुद दिख गए!\n\nश्लोक 66:\nप्रभु की रज़ा जिन्होंने हँसकर सिर पर ली,\nलोक-लाज छोड़ वे सब सोच से फ़ारिग़ हो ली;\nसामी! किसी की कोई सज़ा अब न लगे—\nप्रियतम से मिल निश्चिंत मज़े में जी ली!\n\nश्लोक 67:\nनशा और चालाकी दोनों द्वैत में ही खो गए,\nकोई मिला विश्वासी सामी यह राज़ समझ गए;\nअपनी आँखों जिसने इलाही अचरज देख लिया—\nविचार-फंदा काट परम ख़ुशी में चढ़ गए!\n\nश्लोक 68:\nचाह-विचार की दावानल ने सब जग जला दिया,\nकोई विरला विश्वासी नभ सा दाग-मुक्त रहा;\nविचार-फंदा लाँघ जो परम लक्ष्य चढ़ गया—\nसामी! सम हो इलाही न्याय सबके संग किया!\n\nश्लोक 69:\nजिसने अपने पीर पर अडिग सिदक़ धर लिया,\nलिव से कमर कस चेतन शिखर चढ़ गया;\nसारे मुल्क में नभ सा न्यारा मालिक देखा—\nसामी! हर लहर-तरंग में बस एक ही जल रहा!\n\nश्लोक 70:\nमदमस्त माया ने सब इंसानों को मोह लिया,\nभूलकर अपने चित्त की चौरासी में गिर गया;\nसाधु-संग में कोई विरला विश्वासी बचा सामी—\nजाग एक जोत में अलख अविनाशी देख लिया!",
+    "english_translation": "Sloka 2:\nSettle deep in steady trust toward Him who fills the whole,\nTake quiet counsel from the Beloved, easy in your soul.\nJoin your heart to pure Light, wash every wish away—\nThat, says Saami, is the straight road where real saints stay.\n\nSloka 4:\nWhoever won the Master over through steady, simple trust,\nFound Him wrapping loving arms around the pilgrim's dust.\nSet high upon the couch of peace with every doubt undone—\nSuch nectar poured, says Saami, that strain and thirst were gone.\n\nSloka 9:\nCool forever stays the shade beneath awareness' tree,\nWhere trusting seekers wash the mind spotless, calm, and free.\nRestless craving fades away while Self-fruit feeds the soul—\nSettled on the unmoving peak, says Saami, they live whole.\n\nSloka 11:\nThose who anchor earnest longing firmly on the Word,\nTake the fearless Boatman as their pilot and their Lord.\nIn a single flash they cross wild Atak's rushing tide—\nSuch a scar or dread, says Saami, never turns inside.\n\nSloka 12:\nSimple lies the open road leading past the known,\nYet who arrives by racing hard without warm trust alone?\nDrop your fret and chasing wishes, listen, Saami cries—\nKnow the quiet home that waits before your very eyes.\n\nSloka 14:\nOne blessed by the living Guru with direct sight to see,\nFinds the Hidden standing clear right where he happens to be.\nSettled past all manyness, in nirvana calm and wide—\nEvery creature glows as waves upon one ocean tide.\n\nSloka 15:\nEvery ledger falls behind before the highest Aim,\nOnly one rare trusting soul wakes to the Guru's flame.\nHigh and low, all twoness then—\nMelts straight out of heart and mind, leaving One unbroken Name.\n\nSloka 17:\nSaints offered the clear Word pointing straight to Being's core,\nOne rare trusting heart swam home beyond the shifting shore.\nTurning straying senses back and reclaiming scattered might—\nSeeing his own Self, says Saami, he floated free in infinite light.\n\nSloka 18:\nSpotting that simple Word, the humble Gurmukh rose,\nTrust washed ignorance's grime clean as a river flows.\nClutching the Self's bright ruby rare—\nHe soared, says Saami, free into boundless open air.\n\nSloka 19:\nGiven even-hearted trust straight from the living guide,\nIn a single heartbeat he crossed wild Atak's tide.\nResting full in Self-bliss, fathomless and bright—\nCarefree, says Saami, he lives in his own inner light.\n\nSloka 20:\nBlessed with wisdom's treasure and trust's unshaken key,\nHe found the secret road into Brahman's city free.\nOne small drop meets water, turns fathomless and whole—\nCarefree, says Saami, rests that awakened soul.\n\nSloka 21:\nThe living Guru showed the way and woke clear memory bright,\nInside himself he claimed his ancient hoard of spotless light.\nFinishing his one true task—\nCool and quiet, says Saami, he rests past every fight.\n\nSloka 24:\nTrusting lovers take a trail stranger than scripture lore,\nDropping mind's old fuss they climb the steep pass to the core.\nCalm inside the brow they swing the diamond doors apart—\nFace to face, says Saami, they meet the Beloved heart to heart.\n\nSloka 25:\nThe faithful seeker keeps the vow of Truth, untouched by fear;\nGazing beyond illusion's mist, the Lord shines ever near.\nNot for a single passing breath does the devoted heart\nTurn from the quiet lotus feet or drift from them apart.\n\nSloka 26:\nTo trusting eyes the Beloved stands forever clear in view,\nLit by the Guru's boundless lamp of wisdom pure and true.\nKnowing the passing world a dream, they reach nirvana's shore,\nWhere yearning never withers dry, fulfilled for evermore.\n\nSloka 27:\nThe trusting heart sees not a foe across the widest earth;\nTaught by the Guru, it turns back from wandering and rebirth.\nSubduing the restless mind beneath a flood of tender love,\nIt wipes out grudge and sits serene, calm as the skies above.\n\nSloka 28:\nHerbs of restraint the faithful gather, keeping inner calm;\nThey know the essence and the root, the subtle healing balm.\nCurbing the five unruly drives, they climb the boundless peak,\nAnd cast off pride before the Self—the only One they seek.\n\nSloka 29:\nOnce you have heard the Enchanter's flute, says Saami, softly play,\nYour mind clings only to the Lord through every night and day.\nWithin the spacious inner sky your tether holds so tight,\nAnchored by quiet certainty, beyond all fear or flight.\n\nSloka 30:\nBind on the flood the raft of trust, steadfast and cleanly tied,\nAnd effortlessly you find the One who waits right there inside.\nWhile travelers trusting shaky floats, half-lashed in hurried fear,\nGrow weary in the swirling stream and vanish far from near.\n\nSloka 31:\nWhoever trusted the Beloved's wish with zero doubt inside,\nFelt the heart slip smoothly down joy's quiet tide.\nResting easy on a pillow, says Saami, light and free—\nThey sleep in deep serenity.\n\nSloka 32:\nMathura sits inside the mind, Dwaraka fills the breast,\nAnd Kashi gleams inside this frame where the Undying rests.\nOne rare trusting heart stops still to look right in its hall—\nDwelling inside Begampura, past ego, grief, and wall!\n\nSloka 33:\nI recall daily all who hold the Beloved inside their thought;\nReceiving grace, says Saami, His living presence is wrought.\nLaying down debate to offer body, mind, and love—\nTrust has walked this timeless road since ages dawned above.\n\nSloka 34:\nInside the village of true trust, he woke to living fact,\nHeart intoxicated high where love holds full impact.\nTaming the wild elephant of pride, says Saami, clean—\nJoy settles quiet and serene.\n\nSloka 35:\nThe trusting heart grasped the whole world's quiet secret,\nShedding drowsiness and sloth to settle deep inside it.\nPure and unentangled past wealth's clinging grip—\nMoving as a fair witness with clear stewardship.\n\nSloka 36:\nThe trusting heart built house inside the Undivided state,\nMade clean and wish-free at the Guru's open gate.\nHolding not a single ounce of clinging in the breast—\nWatching the whole play calmly like a quiet guest.\n\nSloka 37:\nTrusting hearts reside inside deep knowing silently,\nLike untouched bright sky glowing even in the mind's sea.\nAmid kin, body, and wealth remaining light and unensnared—\nFlooded with the Supreme Self's own radiance laid bare.\n\nSloka 38:\nInside himself he saw the wondrous state beyond decay,\nGrasped only by some rare trusting heart along the way.\nPulling self out of small self, he turned undying whole—\nDwelling aloft like the sky-bird past earth's heavy bowl.\n\nSloka 39:\nUnited past parting, trust melted straight into One,\nNo 'you,' no pride, no tremor, no clamor under the sun.\nRootless, past shape or dye, an unseen blossom broke—\nHolding sun, moon, and lamp-glow inside one radiant stroke!\n\nSloka 40:\nSaints praise spotless clarity and wisdom straight and clean,\nGrasped by a trusting listener where truth is clearly seen.\nWaking, he sees the Complete Lord shining in one Flame—\nHushing mental chatter to rest free of every claim.\n\nSloka 41:\nBless the serene shelter of hearts anchored deep in trust,\nDigesting clear discernment till every doubt turns dust.\nTasting nectar's timeless fruit, they shine with steady peace—\nSeeing the Lord's one Flame fill all without cease.\n\nSloka 42:\nThe free-poured cup of love escapes the bargain-hunter's hand,\nSipped by one rare trusting heart where humble seekers stand.\nAs longing rose, ignorance's chain snapped clean away—\nLet crowds search outside while he swims glad in the deep bay.\n\nSloka 43:\nFaithful eyes behold the Unseen plain before them here,\nSharpening clarity afresh where humble saints draw near.\nStepping calmly past the world's cramped wooden line—\nKeeping goodwill bright with thoughtful conduct fine.\n\nSloka 44:\nWithout steady method and trust, no heart reaches the goal,\nAsk any true sage in good faith with an honest soul.\nStopping still indoors reveals the road to Ram's own hall—\nWorry fades, and calm rises sky-high past every wall.\n\nSloka 45:\nThe high state never bends to hearts devoid of faith and care,\nAsk yearning sages gently—every voice confirms it there.\nOnce worry and desire clear cleanly from the mind—\nCarefree, they walk bodiless inside the form confined.\n\nSloka 46:\nWithout discernment wed to trust, the goal eludes each gaze,\nEvery non-dual sage agrees down all the centuries' ways.\nOnce worry and desire melt cleanly from the breast—\nLift waking eyes once: the Friend stands waiting right in front!\n\nSloka 47:\nDevoid of steady faith, the Name escapes each seeker's hand,\nThough bare of robes through shrines and fasts across the land.\nResting undivided, true sages clearly tell—\nOnce insight dawns, we bow and greet everyone well!\n\nSloka 48:\nTrusting hearts drew lucid knowing from the Guru's door,\nLonging fiercely to behold the Beloved evermore.\nCutting every clamor out to lift attention high—\nBinding all five foes, they reign as monarchs of the sky!\n\nSloka 49:\nHonest saints speak plain trust straight without disguise,\nOne lover in ten million sees the Highest with clear eyes.\nStepping past the world's brief sway of comfort and brief pain—\nDying to pride, he wins the Lord's own treasure through love's gain.\n\nSloka 50:\nWhoever catches the Gurmukh's steady pace, says Saami,\nFeels clinging slip effortlessly from the mind's custody.\nAnchoring longing on the aim through the pure Word bright—\nHe walks each day securely wrapped in trusting light.\n\nSloka 51:\nTrusting hearts took refuge in a humble saint's company,\nSlipping off pride's jewels to drink Ram's nectar ceaselessly.\nThey found the Owner right at home in calm equality—\nYet kept fresh thirst alive for that pure cup endlessly!\n\nSloka 52:\nTrusting hearts spin not one scrap of needless sprawl,\nTaught clear, honest inquiry at the Guru's call.\nInside themselves they met their oldest Friend serene—\nUpon whose single pillar leans the entire cosmic scene.\n\nSloka 53:\nNot a single scrap of clutter builds inside true trust,\nUnreal pride dissolving cleanly into quiet dust.\nThe Witness sees the Complete Self manifestly plain—\nLevel, one, and steady past every breeze of strain.\n\nSloka 54:\nThe true Guru handed trust the art of even sight,\nBringing every genuine task smoothly to the light.\nNo more stumbling blind between the lofty and the low—\nCradled on the bed of bliss with treasure all aglow.\n\nSloka 55:\nWhoever set unshakable trust upon the Guru's word,\nSaw boundless Truth right in his eyes, no longer dimly heard.\nWith zero grievance left inside unfathomed joy so bright—\nCarefree forever, resting calm inside his own daylight.\n\nSloka 56:\nBacking faith with honest conduct, steady and upright,\nThe yearning sage turned inward straight into living light.\nEvery pore disclosed the trail to peace beyond decay—\nUnfathomed joy made him serene and even every way.\n\nSloka 57:\nThe faithful heart kept one true fast—Truth only, says Saami,\nSteadied by unshakable grace and deep lucidity.\nWatching Narayana dwell always inside the breast—\nNever turning off His lotus-feet one instant from rest.\n\nSloka 58:\nSteadied in the vow of poise, faithful hearts stay clear,\nReading the Undivided's gentle signal sounding near.\nSeeing Narayana shine inside the breast all day—\nNot for one fleeting blink does the heart look away.\n\nSloka 59:\nWith longing love, he hired the Beloved as his own counsel,\nGrace trimmed away each anxious debate within his soul.\nHanding him poise's road to bring him safe inside the door—\nHe glanced at his own heart and saw spring gardens bloom once more!\n\nSloka 60:\nTrust's bright quarter woke clear sense squarely in Truth,\nSwept by love's unseen flood in timeless glowing youth.\nTaming pride's wild elephant, joy fills the open hall—\nStriking a direct deal with Being past every wall.\n\nSloka 61:\nInside trust's village memory shone cleanly out of Truth,\nSteeping the quiet heart in love's radiant youth.\nFelling the wild elephant, bliss opened wide and near—\nMaking the rarest bargain effortless and clear.\n\nSloka 62:\nTrust's house woke steady memory clearly in the breast,\nLifted on love's unseen tide where joyful spirits rest.\nTaming the elephant of pride past robe or home-line—\nRenunciant and householder alike climb to the shrine!\n\nSloka 63:\nSkipping libraries entirely, he finished in a blink,\nFinding the single living letter of Reality to drink.\nPast mosque and temple-hut alike, he scaled Mount Meru's peak—\nDyed bright vermilion in absorption far past what tongues speak!\n\nSloka 64:\nRight amid shifting thoughts, one faithful heart stands whole,\nDrinking doubt-free light poured from the Guru's bowl.\nPerfumed in Undivided musk, flushing crimson bright—\nHe spots the Lord right inside this town plain in sight!\n\nSloka 65:\nSnared by buzzing thoughts, crowds tumbled down the hill,\nHeadstrong fools keep falling through illusion still.\nOne rare trusting heart stays clean like open morning skies—\nGraced with the Unseen Undying where humble saints advise.\n\nSloka 66:\nThose who welcomed God's own Will gladly on their crown,\nDropped gossip and walked utterly free of mental frown.\nNo court or fine from anywhere touches them, says Saami—\nEnjoying effortless delight beside the Beloved freely.\n\nSloka 67:\nBoth dull stupor and smart conceit sink deep in divided wit,\nOnly one united heart reads straight across the split.\nBeholding God's pure wonder shining in plain view—\nSnipping thought's noose off, he climbs into joy bright and new!\n\nSloka 68:\nThe wildfire of claiming scorched the whole world dry,\nOne rare trusting heart stays claim-free as the sky.\nVaulting cleanly past thought's snare atop the goal bright—\nServing God's even justice balanced pure and right!\n\nSloka 69:\nWhoever kept unshaken trust inside his living Guide,\nClimbed straight up waking consciousness with love taut at his side.\nSeeing the Sovereign clear as sky across the kingdom wide—\nAs one sole water fills every wave and ripple of the tide!\n\nSloka 70:\nWild Maya cast her glittering spell across all humankind,\nLooping careless travelers through eighty-four in mind.\nOne rare trusting heart stood safe where humble saints reside—\nWaking to behold the Unseen Undying Flame inside!",
+    "translation_hindi": "श्लोक 2:\nसारे जग में जो रमा है, उसी भरोसे में बस जा,\nसहज प्रीतम की सलाह ले, मन की तपन मिटा;\nज्योति-सरूप से चित जोड़, चाहत सारी धो—\nसामी! यही साधु-संतों की सीधी राह हो!\n\nश्लोक 4:\nजिसने पक्के विश्वास से अपने साईं को रिझाया,\nखुश हो मालिक ने उसे झट गले से लगाया;\nसुख की सेज चढ़ाकर सारा संसो धो दिया—\nसामी! ऐसा रस बरसा, दुख-रूखापन कहीं न रहा!\n\nश्लोक 9:\nबोध-वृक्ष की छाँव तो सदा ही शीतल होय,\nग्यान-भरोसे साधु मन, निर्मल झलके सोय;\nतृष्णा की जलन मिटी, आतम-फल नित खाय—\nअचल पद में सामी, वे अपने आप समाय!\n\nश्लोक 11:\nजो सच्ची लगन से गुरु-वचन पर विश्वास धरे,\nउस मर्द-मल्लाह को अपना साथी सहज करे;\nपल भर में पार करे अटक का गहन दरियाव—\nसामी! ऐसा दाग़-डर फिर न लौटकर आव!\n\nश्लोक 12:\nअगम पद की डगर तो बेहद सुगम और साफ़,\nबिन लगन-भरोसे पर, पहुँचे कौन सफर नाप?\nचिंता और चाहत छोड़, सामी सुनो पुकार—\nअपने सच्चे घर की बस सुधि ले एक बार!\n\nश्लोक 14:\nसद्गुरु ने जिसे सामी, दरसन-दान दिया,\nअगम को प्रत्यक्ष हाज़िर उसी ने देख लिया;\nनानापन मिटा, प्रतीति में निर्वाण हुआ आज—\nजग सारा मानो सिंधु की एक लहर का राज!\n\nश्लोक 15:\nसारे लेखे-जोखे सामी, उस लख के इस पार,\nविरले विश्वासी को मिली गुरुगम की सुधि-सार;\nऊँच-नीच की द्वैत तब—\nमन से गई समूल ही, एक रहो निरधार!\n\nश्लोक 17:\nसंतों ने सहज शब्द में सार-सरूप दिखाया,\nविरले विश्वासी ने सुरति को वहाँ रमाया;\nइंद्रियों को उलटा मोड़, बाहर की दौड़ खींची—\nअपना आप देख सामी, वह मुक्त हुआ सागर-बीच!\n\nश्लोक 18:\nसरल शब्द को पहचान, गुदड़ीवाला गुरुमुख चला,\nविश्वास की धार में अविद्या का मैल सब धुला;\nआतम-लाल पाकर—\nसामी! वह ऊँची मस्ती-सैर पर चढ़ा!\n\nश्लोक 19:\nसद्गुरु ने जिसे समता-भरोसा दे दिया,\nएक पल में उसने अटक दरिया लाँघ लिया;\nपा गया असीम आतम-सुख और परम हाल—\nसामी! रहे बेपरवाह, निडर, हर हाल!\n\nश्लोक 20:\nग्यान-भरोसे का ख़ज़ाना गुरु से जिसने पाया,\nब्रह्म-नगर का अनूठा रस्ता सहज ही नज़र आया;\nबूँद मिली पानी में, हो गई अथाह—\nसामी! रहे मस्त वह, सदा बेपरवाह!\n\nश्लोक 21:\nसद्गुरु ने विश्वासी को सुध और रीति बताई,\nभीतर से ही अपनी आदि निर्मल निधि पाई;\nकरके जीवन-काज पूरा—\nसामी! शीतल हुआ, तृष्णा मिटी सवाई!\n\nश्लोक 24:\nविश्वासियों की डगर तो वेद-विचार से न्यारी,\nचित-चंचलता खो चढ़े वे दुर्गम घाटी भारी;\nसम हो ललाट में खोजा, खोले वज्र कपाट—\nसामी! सन्मुख देखें प्रीतम, मिट गया सब बाट!\n\nश्लोक 25:\nसच्चे विश्वासी ने, सामी, सत्य का कठोर व्रत निभाया,\nभ्रम-रहित परम पद देख नित्य नारायण को ध्याया;\nउनके चरण-कमलों से एक क्षण भी चित्त डिगा न पाया—\nइसी अविचल निष्ठा से साधक ने अमृत धाम पाया।\n\nश्लोक 26:\nविश्वासी हर घड़ी प्रियतम को प्रत्यक्ष सामने देखता है,\nसतगुरु की कृपा से वह अनंत आत्मज्ञान समेटता है;\nसारे जगत को स्वप्नवत् जान निर्वाण पद को पाता—\nसामी! उसकी सच्ची साधना कभी सूखी नहीं जाती है।\n\nश्लोक 27:\nसच्चा विश्वासी इस जग में किसी को बैरी नहीं जानता,\nगुरु-ज्ञान पाकर भटकाव से मुँह मोड़ लेता पहचानता;\nप्रेम की अखंड धारा से मन के अहंकार को मारकर—\nसामी! सारे दोष मिटा समभाव पर आसन तानता।\n\nश्लोक 28:\nसंयम की जड़ी-बूटियाँ विश्वासियों ने सहेजकर रखीं,\nसार-तत्त्व और गूढ़ मर्म की सच्ची समझ परखीं;\nपाँचों विषयों को वश में कर अनंत शिखर पर जा पहुँचे,\nआत्म-राम के सम्मुख सारे बाह्य शृंगार त्याग रखे।\n\nश्लोक 29:\nसामी! जिसने मनमोहन की मधुर मुरली भीतर सुन ली,\nरात-दिन उसकी सुरति उसी एक स्वामी में रम ली;\nगगन-मण्डल में अटल विश्वास का खूँटा गाड़कर—\nफिर उसे संसार के किसी झंझावात की चिंता न रही।\n\nश्लोक 30:\nगहरे भव-जल में जिसने तवक्कुल का बेड़ा बाँध लिया,\nसहज भाव से खोजते हुए प्रियतम को भीतर पा लिया;\nकच्चे और अधूरे सहारों के भरोसे जो चले मुसाफ़िर—\nबीच धार में थक-हारकर वे अपना अवसर गँवा दिया।\n\nश्लोक 31:\nबिन भरम जिन्होंने महबूब का भाणा मान लिया,\nउनका मन सहज ही मस्ती-मौज में समा गया;\nसामी! तकिया लगा—\nवे निश्चिंत भाव से सुख की सेज पर सो गए!\n\nश्लोक 32:\nमन ही मथुरा, दिल द्वारका, काया में ही काशी है,\nचित भीतर बसता वह अलख अविनाशी है;\nकोई विरला विश्वासी ठहर खुद को देख ले—\nसदा वासी हो जाए उस बेहद बेगमपुर जो!\n\nश्लोक 33:\nजिनके मन में पिया की याद, मैं नित उन्हें सुमरूँ,\nसामी! उनकी कृपा-प्रसाद से प्रियतम मिल गए;\nवाद-विवाद छोड़ तन-मन प्रेम से अर्प दिया—\nआदि-जुगादि से भरोसे की यही रीत रही!\n\nश्लोक 34:\nविश्वासी की बस्ती में सच्ची सुध मिल गई,\nजिसके चित्त पर दिव्य महब्बत की मस्ती चढ़ी;\nमन-हाथी को मारकर सामी—\nसहज आनंद की ज्योति जल गई!\n\nश्लोक 35:\nविश्वासी ने सारी सृष्टि का सार पा लिया,\nनींद-आलस छोड़ खुद के भीतर समा लिया;\nमाया-मोह से खालिस-मुक्त हो रहा सामी—\nनिष्पक्ष साक्षी बन विवेक से जीता रहा!\n\nश्लोक 36:\nविश्वासी ने अखंड पद में अपना डेरा जमाया,\nगुरु-ज्ञान पा निर्मल और निष्काम हो गया;\nमन में रत्ती भर भी ममता न रखे सामी—\nसाक्षी बन संसार का तमाशा देखता रहा!\n\nश्लोक 37:\nविश्वासी सदा गूढ़ ज्ञान के भीतर बसा है,\nमन में भी अलिप्त-उजला आकाश सा खुला है;\nमाया-काया-कुल में रह निरासक्त सामी—\nपरमातम से जुड़ परम प्रकाश पा लिया है!\n\nश्लोक 38:\nअनोखा अविनाशी पद खुद भीतर देख लिया,\nकोई विरला विश्वासी सामी यह समझ सका;\nअहं से खुद को निकाल अविनाशी बन गया—\nअनल-पक्षी सा ऊँचे गगन में बस गया!\n\nश्लोक 39:\nमिलाप पाया विश्वासी वहदत में समा गया,\nन तू रहे न मान रहे, न डर न शोर रहा;\nबिन जड़ और रूप-रंग अनदेखा फूल खिला—\nसूरज-चाँद-दीयों का सारा तेज उसी में जगा!\n\nश्लोक 40:\nसाधु की सफ़ाई और सच-ज्ञान ही संत कहें,\nकोई सच्चा विश्वासी सामी यह वचन समझे;\nजागकर एक जोत में पूर्ण प्रभु लख ले—\nसब सोच मिटा मुक्ति की मौज में जीए!\n\nश्लोक 41:\nविश्वासियों की शुद्ध छांव पर वारी जाऊँ,\nजिन्होंने समझ से परख भीतर पचा ली;\nअमृत-फल खा सामी सदा सुखी हो गए—\nसब में समाई जगदीश की जोत देख ली!\n\nश्लोक 42:\nप्रेम का मुफ़्त प्याला हर किसी को न मिले,\nकिसी विरले विश्वासी ने साधु-संग में पिया;\nजिसकी लिव बढ़ी, अविद्या-बंध टूट गया—\nसारा जग ढूँढ़े पर वह मेहराण में मस्त रहा!\n\nश्लोक 43:\nविश्वासी अपनी आँखों से अलख को देखता है,\nसाधु-संग में सामी मति ताज़ी-तीखी रखता है;\nजग की संकीर्ण लकीर को लाँघकर वह—\nशुभ भाव धर पूरे विचार से जीता है!\n\nश्लोक 44:\nबिन सच्ची रीति और भरोसे पद कोई न पाए,\nश्रद्धा से सामी सब समझदारों से पूछ आओ;\nजिन्होंने ठहर घर भीतर राम-नगर की राह पाई—\nचिंता-चाह मिटा आकाश से अचल हो गए!\n\nश्लोक 45:\nबिन रीति-भरोसे परम पद प्राप्त न होए,\nश्रद्धा से दर्दवंद ज्ञानियों से पूछ तो लो;\nजिसके मन से सामी चिंता और चाह मिटे—\nसदा बेपरवाह तन में विदेही हो जाए!\n\nश्लोक 46:\nविवेक-विश्वास बिना पद प्राप्त नहीं होए,\nसब अद्वैती दर्दवंद ज्ञानी यही कह गए;\nजिनके मन से सामी चिंता और चाह मिटे—\nजाग नज़र उठाई तो सजन सामने मिल गए!\n\nश्लोक 47:\nपक्के निश्चय बिना नाम किसी को न मिले,\nचाहे नग्न हो तप-तीरथ खूब किया करे;\nअखंड विश्राम में अद्वैती यही कह गए—\nसमझ आते ही सामी सबको सलाम कर गए!\n\nश्लोक 48:\nविश्वासियों ने गुरु से सच्चा ज्ञान ले लिया,\nपिया-दर्शन की सामी जिन्हें गहरी तड़प रहा;\nसारा शोर काट उन्होंने सुरति ऊँची बढ़ा ली—\nपाँचों विकार बाँध निज देश के राजा हो गया!\n\nश्लोक 49:\nसच्चे संत भरोसे का सीधा वचन सुनाएं,\nकरोड़ों में कोई एक प्रेमी परम को समझ पाए;\nजग के सुख-दुख छोड़ अहं से जो मर गया—\nप्रीति से परमेश्वर का असली ख़ज़ाना पा गया!\n\nश्लोक 50:\nजिसने गुरमुखी गति सामी ठीक से जान ली,\nउसके मन से ममता सहज ही धुल गई;\nपावन शब्द की सुध धर लक्ष्य में लिव लगाई—\nनित पूरे भरोसे संग साधना में टिक गई!\n\nश्लोक 51:\nविश्वासियों ने साधु का पावन संग कर लिया,\nअहं के गहने छोड़ पल-पल राम-रस पिया;\nसम हो घर भीतर सामी घर का धणी पा लिया—\nतो भी उस पाक प्याले की प्यास बनी रही!\n\nश्लोक 52:\nविश्वासी ज़रा भी झूठा विस्तार न बढ़ाएँ,\nजिन्हें सतगुरु ने सच्ची विधि-विचार दिए;\nतृप्त हो खुद में ही अपना पुराना यार पाया—\nसामी! जिसके आसरे यह सारा जग टिका!\n\nश्लोक 53:\nविश्वासी ज़रा भी व्यर्थ विस्तार न करे,\nमन से अनहोना अहंकार मिट ही जाए;\nदेखने वाला प्रत्यक्ष पूर्ण आतम देखे—\nसदा समतल-एक सामी शांति में रहे!\n\nश्लोक 54:\nसतगुरु ने विश्वासी को समता-रीति बताई,\nसामी! उसने अपने सारे काम सिध किए;\nअंधे सा फिर ऊँच-नीच में न भटके—\nनूर-ख़ज़ाना पा सुख-सेज पर चैन से सोए!\n\nश्लोक 55:\nजिस सूरमा ने सामी वचन पर भरोसा किया,\nआँखों आगे अभेद अथाह सच दिख गया;\nकिसी की शिकायत नहीं, अखंड सुख में डूबे—\nसदा बेपरवाह अपने ही हाल में मस्त रहा!\n\nश्लोक 56:\nसच्ची रहनी संग जिसने वचन पर भरोसा धरा,\nवह दर्दवंद सुजान भीतर अंतर्मुख हो चला;\nरोम-रोम में उसे परम पद की राह मिल गई—\nअथाह अखंड सुख पा सामी सम हो गया!\n\nश्लोक 57:\nविश्वासी ने सामी बस सच का व्रत रखा है,\nजिसे सतगुरु ने पक्की समझ का वर दिया है;\nनिज दिल भीतर सदा नारायण को निहारता—\nचरण-कमल से चित पल भर भी न हटाता!\n\nश्लोक 58:\nविश्वासी ने सामी समता का व्रत निभाया,\nअखंड इशारे को पक्का समझ हृदय बसाया;\nदिल में सदा नारायण के दर्शन करते हुए—\nचरण-कमल से चित पल भर भी न हटाया!\n\nश्लोक 59:\nविश्वासी ने लगन से सनम को वकील बना लिया,\nउसने कृपा कर दिल का सारा दलील काट दिया;\nसमता की राह दे परम पद तक पहुँचा दिया—\nअपना दिल देख सामी बाग़-बहार खिल गया!\n\nश्लोक 60:\nविश्वासी-बस्ती ने सच भीतर सुध दिला दी,\nजिस पर ग़ैब से महब्बत की मस्ती चढ़ गई;\nमन-हाथी मार सामी आनंदमय हो गया—\nअब रूप संग हाथों-हाथ दर्शन का सौदा किया!\n\nश्लोक 61:\nविश्वासी-बस्ती में सच से सुध उजियार हुई,\nचित्त पर दिव्य महब्बत की मस्ती सवार हुई;\nमन-हाथी मार सामी आनंदमय हो गया—\nदुर्लभ रूप का सौदा सहज हाथों-हाथ हुआ!\n\nश्लोक 62:\nविश्वासी-बस्ती ने सच भीतर सुध जगा दी,\nग़ैब से महब्बत की मस्ती चित चढ़ा दी;\nमन-हाथी मार सामी आनंदमय हो गया—\nत्यागी हो या गृहस्थ, लाँघ लक्ष्य पर चढ़ गया!\n\nश्लोक 63:\nसब पढ़े बिना ही पल भर में पूरा कर गया,\nजिस विश्वासी को सच का एक अक्षर मिल गया;\nमस्जिद और मढ़ी लाँघ सामी सुमेरु चढ़ गया—\nलिव-ध्यान में रँग वह लाल-गुलाल हो गया!\n\nश्लोक 64:\nविचार-लहर में भी विरला विश्वासी अखंड रहा,\nबिन भरम जिसने गुरु का ज्ञान-प्रकाश पिया;\nअद्वैत का इत्र लगा वह लाल-गुलाल हुआ—\nसामी! इसी नगर भीतर उसे ठाकुर दिख गया!\n\nश्लोक 65:\nविचार-जाल में जग के जीव फँस गिरे,\nसामी! अकड़े मूर्ख सदा भव में पड़ते रहे;\nकोई विरला विश्वासी गगन सा अलिप्त रहा—\nसाधु-संग में जिसे अलख खुद दिख गए!\n\nश्लोक 66:\nप्रभु की रज़ा जिन्होंने हँसकर सिर पर ली,\nलोक-लाज छोड़ वे सब सोच से फ़ारिग़ हो ली;\nसामी! किसी की कोई सज़ा अब न लगे—\nप्रियतम से मिल निश्चिंत मज़े में जी ली!\n\nश्लोक 67:\nनशा और चालाकी दोनों द्वैत में ही खो गए,\nकोई मिला विश्वासी सामी यह राज़ समझ गए;\nअपनी आँखों जिसने इलाही अचरज देख लिया—\nविचार-फंदा काट परम ख़ुशी में चढ़ गए!\n\nश्लोक 68:\nचाह-विचार की दावानल ने सब जग जला दिया,\nकोई विरला विश्वासी नभ सा दाग-मुक्त रहा;\nविचार-फंदा लाँघ जो परम लक्ष्य चढ़ गया—\nसामी! सम हो इलाही न्याय सबके संग किया!\n\nश्लोक 69:\nजिसने अपने पीर पर अडिग सिदक़ धर लिया,\nलिव से कमर कस चेतन शिखर चढ़ गया;\nसारे मुल्क में नभ सा न्यारा मालिक देखा—\nसामी! हर लहर-तरंग में बस एक ही जल रहा!\n\nश्लोक 70:\nमदमस्त माया ने सब इंसानों को मोह लिया,\nभूलकर अपने चित्त की चौरासी में गिर गया;\nसाधु-संग में कोई विरला विश्वासी बचा सामी—\nजाग एक जोत में अलख अविनाशी देख लिया!",
+    "translation_english": "Sloka 2:\nSettle deep in steady trust toward Him who fills the whole,\nTake quiet counsel from the Beloved, easy in your soul.\nJoin your heart to pure Light, wash every wish away—\nThat, says Saami, is the straight road where real saints stay.\n\nSloka 4:\nWhoever won the Master over through steady, simple trust,\nFound Him wrapping loving arms around the pilgrim's dust.\nSet high upon the couch of peace with every doubt undone—\nSuch nectar poured, says Saami, that strain and thirst were gone.\n\nSloka 9:\nCool forever stays the shade beneath awareness' tree,\nWhere trusting seekers wash the mind spotless, calm, and free.\nRestless craving fades away while Self-fruit feeds the soul—\nSettled on the unmoving peak, says Saami, they live whole.\n\nSloka 11:\nThose who anchor earnest longing firmly on the Word,\nTake the fearless Boatman as their pilot and their Lord.\nIn a single flash they cross wild Atak's rushing tide—\nSuch a scar or dread, says Saami, never turns inside.\n\nSloka 12:\nSimple lies the open road leading past the known,\nYet who arrives by racing hard without warm trust alone?\nDrop your fret and chasing wishes, listen, Saami cries—\nKnow the quiet home that waits before your very eyes.\n\nSloka 14:\nOne blessed by the living Guru with direct sight to see,\nFinds the Hidden standing clear right where he happens to be.\nSettled past all manyness, in nirvana calm and wide—\nEvery creature glows as waves upon one ocean tide.\n\nSloka 15:\nEvery ledger falls behind before the highest Aim,\nOnly one rare trusting soul wakes to the Guru's flame.\nHigh and low, all twoness then—\nMelts straight out of heart and mind, leaving One unbroken Name.\n\nSloka 17:\nSaints offered the clear Word pointing straight to Being's core,\nOne rare trusting heart swam home beyond the shifting shore.\nTurning straying senses back and reclaiming scattered might—\nSeeing his own Self, says Saami, he floated free in infinite light.\n\nSloka 18:\nSpotting that simple Word, the humble Gurmukh rose,\nTrust washed ignorance's grime clean as a river flows.\nClutching the Self's bright ruby rare—\nHe soared, says Saami, free into boundless open air.\n\nSloka 19:\nGiven even-hearted trust straight from the living guide,\nIn a single heartbeat he crossed wild Atak's tide.\nResting full in Self-bliss, fathomless and bright—\nCarefree, says Saami, he lives in his own inner light.\n\nSloka 20:\nBlessed with wisdom's treasure and trust's unshaken key,\nHe found the secret road into Brahman's city free.\nOne small drop meets water, turns fathomless and whole—\nCarefree, says Saami, rests that awakened soul.\n\nSloka 21:\nThe living Guru showed the way and woke clear memory bright,\nInside himself he claimed his ancient hoard of spotless light.\nFinishing his one true task—\nCool and quiet, says Saami, he rests past every fight.\n\nSloka 24:\nTrusting lovers take a trail stranger than scripture lore,\nDropping mind's old fuss they climb the steep pass to the core.\nCalm inside the brow they swing the diamond doors apart—\nFace to face, says Saami, they meet the Beloved heart to heart.\n\nSloka 25:\nThe faithful seeker keeps the vow of Truth, untouched by fear;\nGazing beyond illusion's mist, the Lord shines ever near.\nNot for a single passing breath does the devoted heart\nTurn from the quiet lotus feet or drift from them apart.\n\nSloka 26:\nTo trusting eyes the Beloved stands forever clear in view,\nLit by the Guru's boundless lamp of wisdom pure and true.\nKnowing the passing world a dream, they reach nirvana's shore,\nWhere yearning never withers dry, fulfilled for evermore.\n\nSloka 27:\nThe trusting heart sees not a foe across the widest earth;\nTaught by the Guru, it turns back from wandering and rebirth.\nSubduing the restless mind beneath a flood of tender love,\nIt wipes out grudge and sits serene, calm as the skies above.\n\nSloka 28:\nHerbs of restraint the faithful gather, keeping inner calm;\nThey know the essence and the root, the subtle healing balm.\nCurbing the five unruly drives, they climb the boundless peak,\nAnd cast off pride before the Self—the only One they seek.\n\nSloka 29:\nOnce you have heard the Enchanter's flute, says Saami, softly play,\nYour mind clings only to the Lord through every night and day.\nWithin the spacious inner sky your tether holds so tight,\nAnchored by quiet certainty, beyond all fear or flight.\n\nSloka 30:\nBind on the flood the raft of trust, steadfast and cleanly tied,\nAnd effortlessly you find the One who waits right there inside.\nWhile travelers trusting shaky floats, half-lashed in hurried fear,\nGrow weary in the swirling stream and vanish far from near.\n\nSloka 31:\nWhoever trusted the Beloved's wish with zero doubt inside,\nFelt the heart slip smoothly down joy's quiet tide.\nResting easy on a pillow, says Saami, light and free—\nThey sleep in deep serenity.\n\nSloka 32:\nMathura sits inside the mind, Dwaraka fills the breast,\nAnd Kashi gleams inside this frame where the Undying rests.\nOne rare trusting heart stops still to look right in its hall—\nDwelling inside Begampura, past ego, grief, and wall!\n\nSloka 33:\nI recall daily all who hold the Beloved inside their thought;\nReceiving grace, says Saami, His living presence is wrought.\nLaying down debate to offer body, mind, and love—\nTrust has walked this timeless road since ages dawned above.\n\nSloka 34:\nInside the village of true trust, he woke to living fact,\nHeart intoxicated high where love holds full impact.\nTaming the wild elephant of pride, says Saami, clean—\nJoy settles quiet and serene.\n\nSloka 35:\nThe trusting heart grasped the whole world's quiet secret,\nShedding drowsiness and sloth to settle deep inside it.\nPure and unentangled past wealth's clinging grip—\nMoving as a fair witness with clear stewardship.\n\nSloka 36:\nThe trusting heart built house inside the Undivided state,\nMade clean and wish-free at the Guru's open gate.\nHolding not a single ounce of clinging in the breast—\nWatching the whole play calmly like a quiet guest.\n\nSloka 37:\nTrusting hearts reside inside deep knowing silently,\nLike untouched bright sky glowing even in the mind's sea.\nAmid kin, body, and wealth remaining light and unensnared—\nFlooded with the Supreme Self's own radiance laid bare.\n\nSloka 38:\nInside himself he saw the wondrous state beyond decay,\nGrasped only by some rare trusting heart along the way.\nPulling self out of small self, he turned undying whole—\nDwelling aloft like the sky-bird past earth's heavy bowl.\n\nSloka 39:\nUnited past parting, trust melted straight into One,\nNo 'you,' no pride, no tremor, no clamor under the sun.\nRootless, past shape or dye, an unseen blossom broke—\nHolding sun, moon, and lamp-glow inside one radiant stroke!\n\nSloka 40:\nSaints praise spotless clarity and wisdom straight and clean,\nGrasped by a trusting listener where truth is clearly seen.\nWaking, he sees the Complete Lord shining in one Flame—\nHushing mental chatter to rest free of every claim.\n\nSloka 41:\nBless the serene shelter of hearts anchored deep in trust,\nDigesting clear discernment till every doubt turns dust.\nTasting nectar's timeless fruit, they shine with steady peace—\nSeeing the Lord's one Flame fill all without cease.\n\nSloka 42:\nThe free-poured cup of love escapes the bargain-hunter's hand,\nSipped by one rare trusting heart where humble seekers stand.\nAs longing rose, ignorance's chain snapped clean away—\nLet crowds search outside while he swims glad in the deep bay.\n\nSloka 43:\nFaithful eyes behold the Unseen plain before them here,\nSharpening clarity afresh where humble saints draw near.\nStepping calmly past the world's cramped wooden line—\nKeeping goodwill bright with thoughtful conduct fine.\n\nSloka 44:\nWithout steady method and trust, no heart reaches the goal,\nAsk any true sage in good faith with an honest soul.\nStopping still indoors reveals the road to Ram's own hall—\nWorry fades, and calm rises sky-high past every wall.\n\nSloka 45:\nThe high state never bends to hearts devoid of faith and care,\nAsk yearning sages gently—every voice confirms it there.\nOnce worry and desire clear cleanly from the mind—\nCarefree, they walk bodiless inside the form confined.\n\nSloka 46:\nWithout discernment wed to trust, the goal eludes each gaze,\nEvery non-dual sage agrees down all the centuries' ways.\nOnce worry and desire melt cleanly from the breast—\nLift waking eyes once: the Friend stands waiting right in front!\n\nSloka 47:\nDevoid of steady faith, the Name escapes each seeker's hand,\nThough bare of robes through shrines and fasts across the land.\nResting undivided, true sages clearly tell—\nOnce insight dawns, we bow and greet everyone well!\n\nSloka 48:\nTrusting hearts drew lucid knowing from the Guru's door,\nLonging fiercely to behold the Beloved evermore.\nCutting every clamor out to lift attention high—\nBinding all five foes, they reign as monarchs of the sky!\n\nSloka 49:\nHonest saints speak plain trust straight without disguise,\nOne lover in ten million sees the Highest with clear eyes.\nStepping past the world's brief sway of comfort and brief pain—\nDying to pride, he wins the Lord's own treasure through love's gain.\n\nSloka 50:\nWhoever catches the Gurmukh's steady pace, says Saami,\nFeels clinging slip effortlessly from the mind's custody.\nAnchoring longing on the aim through the pure Word bright—\nHe walks each day securely wrapped in trusting light.\n\nSloka 51:\nTrusting hearts took refuge in a humble saint's company,\nSlipping off pride's jewels to drink Ram's nectar ceaselessly.\nThey found the Owner right at home in calm equality—\nYet kept fresh thirst alive for that pure cup endlessly!\n\nSloka 52:\nTrusting hearts spin not one scrap of needless sprawl,\nTaught clear, honest inquiry at the Guru's call.\nInside themselves they met their oldest Friend serene—\nUpon whose single pillar leans the entire cosmic scene.\n\nSloka 53:\nNot a single scrap of clutter builds inside true trust,\nUnreal pride dissolving cleanly into quiet dust.\nThe Witness sees the Complete Self manifestly plain—\nLevel, one, and steady past every breeze of strain.\n\nSloka 54:\nThe true Guru handed trust the art of even sight,\nBringing every genuine task smoothly to the light.\nNo more stumbling blind between the lofty and the low—\nCradled on the bed of bliss with treasure all aglow.\n\nSloka 55:\nWhoever set unshakable trust upon the Guru's word,\nSaw boundless Truth right in his eyes, no longer dimly heard.\nWith zero grievance left inside unfathomed joy so bright—\nCarefree forever, resting calm inside his own daylight.\n\nSloka 56:\nBacking faith with honest conduct, steady and upright,\nThe yearning sage turned inward straight into living light.\nEvery pore disclosed the trail to peace beyond decay—\nUnfathomed joy made him serene and even every way.\n\nSloka 57:\nThe faithful heart kept one true fast—Truth only, says Saami,\nSteadied by unshakable grace and deep lucidity.\nWatching Narayana dwell always inside the breast—\nNever turning off His lotus-feet one instant from rest.\n\nSloka 58:\nSteadied in the vow of poise, faithful hearts stay clear,\nReading the Undivided's gentle signal sounding near.\nSeeing Narayana shine inside the breast all day—\nNot for one fleeting blink does the heart look away.\n\nSloka 59:\nWith longing love, he hired the Beloved as his own counsel,\nGrace trimmed away each anxious debate within his soul.\nHanding him poise's road to bring him safe inside the door—\nHe glanced at his own heart and saw spring gardens bloom once more!\n\nSloka 60:\nTrust's bright quarter woke clear sense squarely in Truth,\nSwept by love's unseen flood in timeless glowing youth.\nTaming pride's wild elephant, joy fills the open hall—\nStriking a direct deal with Being past every wall.\n\nSloka 61:\nInside trust's village memory shone cleanly out of Truth,\nSteeping the quiet heart in love's radiant youth.\nFelling the wild elephant, bliss opened wide and near—\nMaking the rarest bargain effortless and clear.\n\nSloka 62:\nTrust's house woke steady memory clearly in the breast,\nLifted on love's unseen tide where joyful spirits rest.\nTaming the elephant of pride past robe or home-line—\nRenunciant and householder alike climb to the shrine!\n\nSloka 63:\nSkipping libraries entirely, he finished in a blink,\nFinding the single living letter of Reality to drink.\nPast mosque and temple-hut alike, he scaled Mount Meru's peak—\nDyed bright vermilion in absorption far past what tongues speak!\n\nSloka 64:\nRight amid shifting thoughts, one faithful heart stands whole,\nDrinking doubt-free light poured from the Guru's bowl.\nPerfumed in Undivided musk, flushing crimson bright—\nHe spots the Lord right inside this town plain in sight!\n\nSloka 65:\nSnared by buzzing thoughts, crowds tumbled down the hill,\nHeadstrong fools keep falling through illusion still.\nOne rare trusting heart stays clean like open morning skies—\nGraced with the Unseen Undying where humble saints advise.\n\nSloka 66:\nThose who welcomed God's own Will gladly on their crown,\nDropped gossip and walked utterly free of mental frown.\nNo court or fine from anywhere touches them, says Saami—\nEnjoying effortless delight beside the Beloved freely.\n\nSloka 67:\nBoth dull stupor and smart conceit sink deep in divided wit,\nOnly one united heart reads straight across the split.\nBeholding God's pure wonder shining in plain view—\nSnipping thought's noose off, he climbs into joy bright and new!\n\nSloka 68:\nThe wildfire of claiming scorched the whole world dry,\nOne rare trusting heart stays claim-free as the sky.\nVaulting cleanly past thought's snare atop the goal bright—\nServing God's even justice balanced pure and right!\n\nSloka 69:\nWhoever kept unshaken trust inside his living Guide,\nClimbed straight up waking consciousness with love taut at his side.\nSeeing the Sovereign clear as sky across the kingdom wide—\nAs one sole water fills every wave and ripple of the tide!\n\nSloka 70:\nWild Maya cast her glittering spell across all humankind,\nLooping careless travelers through eighty-four in mind.\nOne rare trusting heart stood safe where humble saints reside—\nWaking to behold the Unseen Undying Flame inside!",
     "sloka_cards": [
       {
-        "sloka_num": 25,
+        "sloka_num": 2,
         "line_indices": [
           0,
           1,
-          2
+          2,
+          3
+        ],
+        "source_ref": "san_0570 book p.177 (PDF p.192), Visasi (Alif) #2",
+        "full_hi": "सारे जग में जो रमा है, उसी भरोसे में बस जा,\nसहज प्रीतम की सलाह ले, मन की तपन मिटा;\nज्योति-सरूप से चित जोड़, चाहत सारी धो—\nसामी! यही साधु-संतों की सीधी राह हो!",
+        "full_en": "Settle deep in steady trust toward Him who fills the whole,\nTake quiet counsel from the Beloved, easy in your soul.\nJoin your heart to pure Light, wash every wish away—\nThat, says Saami, is the straight road where real saints stay.",
+        "explanation_hi": "संपूर्ण ब्रह्मांड में व्याप्त सत्ता को मानकर मन को कामना-रहित कर लेना ही संतों का सीधा मार्ग है।",
+        "explanation_en": "Living inside steady trust in the All-Pervading naturally empties the heart of restless craving."
+      },
+      {
+        "sloka_num": 4,
+        "line_indices": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "source_ref": "san_0570 book p.178 (PDF p.193), Visasi (Alif) #4",
+        "full_hi": "जिसने पक्के विश्वास से अपने साईं को रिझाया,\nखुश हो मालिक ने उसे झट गले से लगाया;\nसुख की सेज चढ़ाकर सारा संसो धो दिया—\nसामी! ऐसा रस बरसा, दुख-रूखापन कहीं न रहा!",
+        "full_en": "Whoever won the Master over through steady, simple trust,\nFound Him wrapping loving arms around the pilgrim's dust.\nSet high upon the couch of peace with every doubt undone—\nSuch nectar poured, says Saami, that strain and thirst were gone.",
+        "explanation_hi": "जब साधक शंका छोड़कर भरोसा करता है, तब कृपा स्वयं आगे बढ़कर सारा बोझ और संशय उतार देती है।",
+        "explanation_en": "Steady trust turns spiritual labor into embrace, wiping away doubt and dryness at once."
+      },
+      {
+        "sloka_num": 9,
+        "line_indices": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "source_ref": "san_0570 book p.179 (PDF p.194), Visasi (Alif) #9",
+        "full_hi": "बोध-वृक्ष की छाँव तो सदा ही शीतल होय,\nग्यान-भरोसे साधु मन, निर्मल झलके सोय;\nतृष्णा की जलन मिटी, आतम-फल नित खाय—\nअचल पद में सामी, वे अपने आप समाय!",
+        "full_en": "Cool forever stays the shade beneath awareness' tree,\nWhere trusting seekers wash the mind spotless, calm, and free.\nRestless craving fades away while Self-fruit feeds the soul—\nSettled on the unmoving peak, says Saami, they live whole.",
+        "explanation_hi": "ज्ञान की शीतल छाया में बैठते ही मन की भागदौड़ ठहर जाती है और आत्मा अपने स्वाभाविक फल का आनंद लेती है।",
+        "explanation_en": "Sitting under wisdom's shade cools feverish desire so the soul simply savors its own natural fruit."
+      },
+      {
+        "sloka_num": 11,
+        "line_indices": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "source_ref": "san_0570 book p.180 (PDF p.195), Visasi (Alif) #11",
+        "full_hi": "जो सच्ची लगन से गुरु-वचन पर विश्वास धरे,\nउस मर्द-मल्लाह को अपना साथी सहज करे;\nपल भर में पार करे अटक का गहन दरियाव—\nसामी! ऐसा दाग़-डर फिर न लौटकर आव!",
+        "full_en": "Those who anchor earnest longing firmly on the Word,\nTake the fearless Boatman as their pilot and their Lord.\nIn a single flash they cross wild Atak's rushing tide—\nSuch a scar or dread, says Saami, never turns inside.",
+        "explanation_hi": "सद्गुरु के शब्द पर भरोसा रखने वाला साधक पलक झपकते भवसागर की दुर्गम नदी पार कर लेता है।",
+        "explanation_en": "Trust in the Guru's Word recruits the true Boatman, turning a terrifying river into a single-blink crossing."
+      },
+      {
+        "sloka_num": 12,
+        "line_indices": [
+          20,
+          21,
+          22
+        ],
+        "source_ref": "san_0570 book p.180 (PDF p.195), Visasi (Alif) #12",
+        "full_hi": "अगम पद की डगर तो बेहद सुगम और साफ़,\nबिन लगन-भरोसे पर, पहुँचे कौन सफर नाप?\nचिंता और चाहत छोड़, सामी सुनो पुकार—\nअपने सच्चे घर की बस सुधि ले एक बार!",
+        "full_en": "Simple lies the open road leading past the known,\nYet who arrives by racing hard without warm trust alone?\nDrop your fret and chasing wishes, listen, Saami cries—\nKnow the quiet home that waits before your very eyes.",
+        "explanation_hi": "आध्यात्मिक पथ कठिन नहीं, बस बिना विश्वास और प्रेम के केवल भागदौड़ करने से हाथ कुछ नहीं लगता।",
+        "explanation_en": "The path to the infinite is surprisingly simple—yet running hard without faith and love gets nowhere."
+      },
+      {
+        "sloka_num": 14,
+        "line_indices": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "source_ref": "san_0570 book p.181 (PDF p.196), Visasi (Alif) #14",
+        "full_hi": "सद्गुरु ने जिसे सामी, दरसन-दान दिया,\nअगम को प्रत्यक्ष हाज़िर उसी ने देख लिया;\nनानापन मिटा, प्रतीति में निर्वाण हुआ आज—\nजग सारा मानो सिंधु की एक लहर का राज!",
+        "full_en": "One blessed by the living Guru with direct sight to see,\nFinds the Hidden standing clear right where he happens to be.\nSettled past all manyness, in nirvana calm and wide—\nEvery creature glows as waves upon one ocean tide.",
+        "explanation_hi": "गुरु की दृष्टि मिलते ही जगत के अनेक रूप एक ही समुद्र की लहरों की तरह सरल और सत्य दिखते हैं।",
+        "explanation_en": "Once the Guru opens inner sight, multiplicity softens into waves dancing across one single ocean."
+      },
+      {
+        "sloka_num": 15,
+        "line_indices": [
+          29,
+          30,
+          31
+        ],
+        "source_ref": "san_0570 book p.181 (PDF p.196), Visasi (Alif) #15",
+        "full_hi": "सारे लेखे-जोखे सामी, उस लख के इस पार,\nविरले विश्वासी को मिली गुरुगम की सुधि-सार;\nऊँच-नीच की द्वैत तब—\nमन से गई समूल ही, एक रहो निरधार!",
+        "full_en": "Every ledger falls behind before the highest Aim,\nOnly one rare trusting soul wakes to the Guru's flame.\nHigh and low, all twoness then—\nMelts straight out of heart and mind, leaving One unbroken Name.",
+        "explanation_hi": "गुरुगम बोध मिलते ही ऊपर-नीचे और छोटे-बड़े के सारे हिसाब-किताब मन से पुँछ जाते हैं।",
+        "explanation_en": "True Guru-given awareness dissolves mental ledgers, erasing every trace of high-versus-low duality."
+      },
+      {
+        "sloka_num": 17,
+        "line_indices": [
+          33,
+          34,
+          35,
+          36
+        ],
+        "source_ref": "san_0570 book p.182 (PDF p.197), Visasi (Alif) #17",
+        "full_hi": "संतों ने सहज शब्द में सार-सरूप दिखाया,\nविरले विश्वासी ने सुरति को वहाँ रमाया;\nइंद्रियों को उलटा मोड़, बाहर की दौड़ खींची—\nअपना आप देख सामी, वह मुक्त हुआ सागर-बीच!",
+        "full_en": "Saints offered the clear Word pointing straight to Being's core,\nOne rare trusting heart swam home beyond the shifting shore.\nTurning straying senses back and reclaiming scattered might—\nSeeing his own Self, says Saami, he floated free in infinite light.",
+        "explanation_hi": "जब बाहर भागती इंद्रियों की ऊर्जा भीतर मुड़ती है, तब आत्मा स्वयं अपने ही महासागर में मुक्त हो जाती है।",
+        "explanation_en": "Turning sensory energy inward reveals the Self already swimming free in an unbounded ocean."
+      },
+      {
+        "sloka_num": 18,
+        "line_indices": [
+          38,
+          39,
+          40
+        ],
+        "source_ref": "san_0570 book p.182 (PDF p.197), Visasi (Alif) #18",
+        "full_hi": "सरल शब्द को पहचान, गुदड़ीवाला गुरुमुख चला,\nविश्वास की धार में अविद्या का मैल सब धुला;\nआतम-लाल पाकर—\nसामी! वह ऊँची मस्ती-सैर पर चढ़ा!",
+        "full_en": "Spotting that simple Word, the humble Gurmukh rose,\nTrust washed ignorance's grime clean as a river flows.\nClutching the Self's bright ruby rare—\nHe soared, says Saami, free into boundless open air.",
+        "explanation_hi": "सीधा शब्द और सच्चा भरोसा मिल जाए तो वेश की सादगी के भीतर ही आत्म-रत्न चमक उठता है।",
+        "explanation_en": "Honest faith washes old ignorance clean away, letting a humble patched-robe seeker claim the Self's ruby."
+      },
+      {
+        "sloka_num": 19,
+        "line_indices": [
+          42,
+          43,
+          44,
+          45
+        ],
+        "source_ref": "san_0570 book p.183 (PDF p.198), Visasi (Alif) #19",
+        "full_hi": "सद्गुरु ने जिसे समता-भरोसा दे दिया,\nएक पल में उसने अटक दरिया लाँघ लिया;\nपा गया असीम आतम-सुख और परम हाल—\nसामी! रहे बेपरवाह, निडर, हर हाल!",
+        "full_en": "Given even-hearted trust straight from the living guide,\nIn a single heartbeat he crossed wild Atak's tide.\nResting full in Self-bliss, fathomless and bright—\nCarefree, says Saami, he lives in his own inner light.",
+        "explanation_hi": "समभाव वाला भरोसा भय की नदी को एक झटके में पार कराकर साधक को स्वाभाविक बेपरवाही में स्थापित कर देता है।",
+        "explanation_en": "Even-eyed trust carries you past fierce waters instantly into carefree poise within your own true state."
+      },
+      {
+        "sloka_num": 20,
+        "line_indices": [
+          47,
+          48,
+          49,
+          50
+        ],
+        "source_ref": "san_0570 book p.183 (PDF p.198), Visasi (Alif) #20",
+        "full_hi": "ग्यान-भरोसे का ख़ज़ाना गुरु से जिसने पाया,\nब्रह्म-नगर का अनूठा रस्ता सहज ही नज़र आया;\nबूँद मिली पानी में, हो गई अथाह—\nसामी! रहे मस्त वह, सदा बेपरवाह!",
+        "full_en": "Blessed with wisdom's treasure and trust's unshaken key,\nHe found the secret road into Brahman's city free.\nOne small drop meets water, turns fathomless and whole—\nCarefree, says Saami, rests that awakened soul.",
+        "explanation_hi": "ज्ञान और विश्वास का ख़ज़ाना मिलते ही सीमित 'मैं' की बूँद विराट चेतना के पानी में घुलकर अथाह हो जाती है।",
+        "explanation_en": "Like a drop vanishing into the sea, the trusting soul widens into Brahman's boundless, carefree poise."
+      },
+      {
+        "sloka_num": 21,
+        "line_indices": [
+          52,
+          53,
+          54
+        ],
+        "source_ref": "san_0570 book p.183 (PDF p.198), Visasi (Alif) #21",
+        "full_hi": "सद्गुरु ने विश्वासी को सुध और रीति बताई,\nभीतर से ही अपनी आदि निर्मल निधि पाई;\nकरके जीवन-काज पूरा—\nसामी! शीतल हुआ, तृष्णा मिटी सवाई!",
+        "full_en": "The living Guru showed the way and woke clear memory bright,\nInside himself he claimed his ancient hoard of spotless light.\nFinishing his one true task—\nCool and quiet, says Saami, he rests past every fight.",
+        "explanation_hi": "गुरु कुछ नया नहीं थमाते; वे बस भीतर रखी आदि निर्मल निधि तक पहुँचने की विधि याद दिलाते हैं।",
+        "explanation_en": "The Guru hands over nothing foreign—only the simple knack for noticing the spotless treasure already indoors."
+      },
+      {
+        "sloka_num": 24,
+        "line_indices": [
+          56,
+          57,
+          58,
+          59
+        ],
+        "source_ref": "san_0570 book p.184 (PDF p.199), Visasi (Alif) #24",
+        "full_hi": "विश्वासियों की डगर तो वेद-विचार से न्यारी,\nचित-चंचलता खो चढ़े वे दुर्गम घाटी भारी;\nसम हो ललाट में खोजा, खोले वज्र कपाट—\nसामी! सन्मुख देखें प्रीतम, मिट गया सब बाट!",
+        "full_en": "Trusting lovers take a trail stranger than scripture lore,\nDropping mind's old fuss they climb the steep pass to the core.\nCalm inside the brow they swing the diamond doors apart—\nFace to face, says Saami, they meet the Beloved heart to heart.",
+        "explanation_hi": "शास्त्रीय बहस से आगे बढ़कर जब चित्त समभाव में ठहरता है, तब भीतर के कठोर कपाट स्वयं खुल जाते हैं।",
+        "explanation_en": "Beyond scholastic argument, stillness opens the diamond-hard doors right behind the brow to direct sight."
+      },
+      {
+        "sloka_num": 25,
+        "line_indices": [
+          61,
+          62,
+          63
         ],
         "source_ref": "san_0570 book p.185 (PDF p.200), visasi #25",
         "full_hi": "सच्चे विश्वासी ने, सामी, सत्य का कठोर व्रत निभाया,\nभ्रम-रहित परम पद देख नित्य नारायण को ध्याया;\nउनके चरण-कमलों से एक क्षण भी चित्त डिगा न पाया—\nइसी अविचल निष्ठा से साधक ने अमृत धाम पाया।",
@@ -5350,10 +5833,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 26,
         "line_indices": [
-          4,
-          5,
-          6,
-          7
+          65,
+          66,
+          67,
+          68
         ],
         "source_ref": "san_0570 book p.185 (PDF p.200), visasi #26",
         "full_hi": "विश्वासी हर घड़ी प्रियतम को प्रत्यक्ष सामने देखता है,\nसतगुरु की कृपा से वह अनंत आत्मज्ञान समेटता है;\nसारे जगत को स्वप्नवत् जान निर्वाण पद को पाता—\nसामी! उसकी सच्ची साधना कभी सूखी नहीं जाती है।",
@@ -5364,10 +5847,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 27,
         "line_indices": [
-          9,
-          10,
-          11,
-          12
+          70,
+          71,
+          72,
+          73
         ],
         "source_ref": "san_0570 book p.185 (PDF p.200), visasi #27",
         "full_hi": "सच्चा विश्वासी इस जग में किसी को बैरी नहीं जानता,\nगुरु-ज्ञान पाकर भटकाव से मुँह मोड़ लेता पहचानता;\nप्रेम की अखंड धारा से मन के अहंकार को मारकर—\nसामी! सारे दोष मिटा समभाव पर आसन तानता।",
@@ -5378,10 +5861,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 28,
         "line_indices": [
-          14,
-          15,
-          16,
-          17
+          75,
+          76,
+          77,
+          78
         ],
         "source_ref": "san_0570 book p.186 (PDF p.201), visasi #28",
         "full_hi": "संयम की जड़ी-बूटियाँ विश्वासियों ने सहेजकर रखीं,\nसार-तत्त्व और गूढ़ मर्म की सच्ची समझ परखीं;\nपाँचों विषयों को वश में कर अनंत शिखर पर जा पहुँचे,\nआत्म-राम के सम्मुख सारे बाह्य शृंगार त्याग रखे।",
@@ -5392,9 +5875,9 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 29,
         "line_indices": [
-          19,
-          20,
-          21
+          80,
+          81,
+          82
         ],
         "source_ref": "san_0570 book p.186 (PDF p.201), visasi #29",
         "full_hi": "सामी! जिसने मनमोहन की मधुर मुरली भीतर सुन ली,\nरात-दिन उसकी सुरति उसी एक स्वामी में रम ली;\nगगन-मण्डल में अटल विश्वास का खूँटा गाड़कर—\nफिर उसे संसार के किसी झंझावात की चिंता न रही।",
@@ -5405,9 +5888,9 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 30,
         "line_indices": [
-          23,
-          24,
-          25
+          84,
+          85,
+          86
         ],
         "source_ref": "san_0570 book p.186 (PDF p.201), visasi #30",
         "full_hi": "गहरे भव-जल में जिसने तवक्कुल का बेड़ा बाँध लिया,\nसहज भाव से खोजते हुए प्रियतम को भीतर पा लिया;\nकच्चे और अधूरे सहारों के भरोसे जो चले मुसाफ़िर—\nबीच धार में थक-हारकर वे अपना अवसर गँवा दिया।",
@@ -5418,9 +5901,9 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 31,
         "line_indices": [
-          27,
-          28,
-          29
+          88,
+          89,
+          90
         ],
         "source_ref": "san_0570 book p.187 (PDF p.202), Visasi (Alif) #31",
         "full_hi": "बिन भरम जिन्होंने महबूब का भाणा मान लिया,\nउनका मन सहज ही मस्ती-मौज में समा गया;\nसामी! तकिया लगा—\nवे निश्चिंत भाव से सुख की सेज पर सो गए!",
@@ -5431,10 +5914,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 32,
         "line_indices": [
-          31,
-          32,
-          33,
-          34
+          92,
+          93,
+          94,
+          95
         ],
         "source_ref": "san_0570 book p.187 (PDF p.202), Visasi (Alif) #32",
         "full_hi": "मन ही मथुरा, दिल द्वारका, काया में ही काशी है,\nचित भीतर बसता वह अलख अविनाशी है;\nकोई विरला विश्वासी ठहर खुद को देख ले—\nसदा वासी हो जाए उस बेहद बेगमपुर जो!",
@@ -5445,10 +5928,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 33,
         "line_indices": [
-          36,
-          37,
-          38,
-          39
+          97,
+          98,
+          99,
+          100
         ],
         "source_ref": "san_0570 book p.187 (PDF p.202), Visasi (Alif) #33",
         "full_hi": "जिनके मन में पिया की याद, मैं नित उन्हें सुमरूँ,\nसामी! उनकी कृपा-प्रसाद से प्रियतम मिल गए;\nवाद-विवाद छोड़ तन-मन प्रेम से अर्प दिया—\nआदि-जुगादि से भरोसे की यही रीत रही!",
@@ -5459,9 +5942,9 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 34,
         "line_indices": [
-          41,
-          42,
-          43
+          102,
+          103,
+          104
         ],
         "source_ref": "san_0570 book p.188 (PDF p.203), Visasi (Alif) #34",
         "full_hi": "विश्वासी की बस्ती में सच्ची सुध मिल गई,\nजिसके चित्त पर दिव्य महब्बत की मस्ती चढ़ी;\nमन-हाथी को मारकर सामी—\nसहज आनंद की ज्योति जल गई!",
@@ -5472,10 +5955,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 35,
         "line_indices": [
-          45,
-          46,
-          47,
-          48
+          106,
+          107,
+          108,
+          109
         ],
         "source_ref": "san_0570 book p.188 (PDF p.203), Visasi (Alif) #35",
         "full_hi": "विश्वासी ने सारी सृष्टि का सार पा लिया,\nनींद-आलस छोड़ खुद के भीतर समा लिया;\nमाया-मोह से खालिस-मुक्त हो रहा सामी—\nनिष्पक्ष साक्षी बन विवेक से जीता रहा!",
@@ -5486,10 +5969,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 36,
         "line_indices": [
-          50,
-          51,
-          52,
-          53
+          111,
+          112,
+          113,
+          114
         ],
         "source_ref": "san_0570 book p.188 (PDF p.203), Visasi (Alif) #36",
         "full_hi": "विश्वासी ने अखंड पद में अपना डेरा जमाया,\nगुरु-ज्ञान पा निर्मल और निष्काम हो गया;\nमन में रत्ती भर भी ममता न रखे सामी—\nसाक्षी बन संसार का तमाशा देखता रहा!",
@@ -5500,10 +5983,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 37,
         "line_indices": [
-          55,
-          56,
-          57,
-          58
+          116,
+          117,
+          118,
+          119
         ],
         "source_ref": "san_0570 book p.189 (PDF p.204), Visasi (Alif) #37",
         "full_hi": "विश्वासी सदा गूढ़ ज्ञान के भीतर बसा है,\nमन में भी अलिप्त-उजला आकाश सा खुला है;\nमाया-काया-कुल में रह निरासक्त सामी—\nपरमातम से जुड़ परम प्रकाश पा लिया है!",
@@ -5514,10 +5997,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 38,
         "line_indices": [
-          60,
-          61,
-          62,
-          63
+          121,
+          122,
+          123,
+          124
         ],
         "source_ref": "san_0570 book p.189 (PDF p.204), Visasi (Alif) #38",
         "full_hi": "अनोखा अविनाशी पद खुद भीतर देख लिया,\nकोई विरला विश्वासी सामी यह समझ सका;\nअहं से खुद को निकाल अविनाशी बन गया—\nअनल-पक्षी सा ऊँचे गगन में बस गया!",
@@ -5528,10 +6011,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 39,
         "line_indices": [
-          65,
-          66,
-          67,
-          68
+          126,
+          127,
+          128,
+          129
         ],
         "source_ref": "san_0570 book p.189 (PDF p.204), Visasi (Alif) #39",
         "full_hi": "मिलाप पाया विश्वासी वहदत में समा गया,\nन तू रहे न मान रहे, न डर न शोर रहा;\nबिन जड़ और रूप-रंग अनदेखा फूल खिला—\nसूरज-चाँद-दीयों का सारा तेज उसी में जगा!",
@@ -5542,10 +6025,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 40,
         "line_indices": [
-          70,
-          71,
-          72,
-          73
+          131,
+          132,
+          133,
+          134
         ],
         "source_ref": "san_0570 book p.190 (PDF p.205), Visasi (Be) #1",
         "full_hi": "साधु की सफ़ाई और सच-ज्ञान ही संत कहें,\nकोई सच्चा विश्वासी सामी यह वचन समझे;\nजागकर एक जोत में पूर्ण प्रभु लख ले—\nसब सोच मिटा मुक्ति की मौज में जीए!",
@@ -5556,10 +6039,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 41,
         "line_indices": [
-          75,
-          76,
-          77,
-          78
+          136,
+          137,
+          138,
+          139
         ],
         "source_ref": "san_0570 book p.190 (PDF p.205), Visasi (Be) #2",
         "full_hi": "विश्वासियों की शुद्ध छांव पर वारी जाऊँ,\nजिन्होंने समझ से परख भीतर पचा ली;\nअमृत-फल खा सामी सदा सुखी हो गए—\nसब में समाई जगदीश की जोत देख ली!",
@@ -5570,10 +6053,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 42,
         "line_indices": [
-          80,
-          81,
-          82,
-          83
+          141,
+          142,
+          143,
+          144
         ],
         "source_ref": "san_0570 book p.190 (PDF p.205), Visasi (Be) #3",
         "full_hi": "प्रेम का मुफ़्त प्याला हर किसी को न मिले,\nकिसी विरले विश्वासी ने साधु-संग में पिया;\nजिसकी लिव बढ़ी, अविद्या-बंध टूट गया—\nसारा जग ढूँढ़े पर वह मेहराण में मस्त रहा!",
@@ -5584,10 +6067,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 43,
         "line_indices": [
-          85,
-          86,
-          87,
-          88
+          146,
+          147,
+          148,
+          149
         ],
         "source_ref": "san_0570 book p.191 (PDF p.206), Visasi (Be) #4",
         "full_hi": "विश्वासी अपनी आँखों से अलख को देखता है,\nसाधु-संग में सामी मति ताज़ी-तीखी रखता है;\nजग की संकीर्ण लकीर को लाँघकर वह—\nशुभ भाव धर पूरे विचार से जीता है!",
@@ -5598,10 +6081,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 44,
         "line_indices": [
-          90,
-          91,
-          92,
-          93
+          151,
+          152,
+          153,
+          154
         ],
         "source_ref": "san_0570 book p.191 (PDF p.206), Visasi (Be) #5",
         "full_hi": "बिन सच्ची रीति और भरोसे पद कोई न पाए,\nश्रद्धा से सामी सब समझदारों से पूछ आओ;\nजिन्होंने ठहर घर भीतर राम-नगर की राह पाई—\nचिंता-चाह मिटा आकाश से अचल हो गए!",
@@ -5612,10 +6095,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 45,
         "line_indices": [
-          95,
-          96,
-          97,
-          98
+          156,
+          157,
+          158,
+          159
         ],
         "source_ref": "san_0570 book p.191 (PDF p.206), Visasi (Be) #6",
         "full_hi": "बिन रीति-भरोसे परम पद प्राप्त न होए,\nश्रद्धा से दर्दवंद ज्ञानियों से पूछ तो लो;\nजिसके मन से सामी चिंता और चाह मिटे—\nसदा बेपरवाह तन में विदेही हो जाए!",
@@ -5626,10 +6109,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 46,
         "line_indices": [
-          100,
-          101,
-          102,
-          103
+          161,
+          162,
+          163,
+          164
         ],
         "source_ref": "san_0570 book p.192 (PDF p.207), Visasi (Be) #7",
         "full_hi": "विवेक-विश्वास बिना पद प्राप्त नहीं होए,\nसब अद्वैती दर्दवंद ज्ञानी यही कह गए;\nजिनके मन से सामी चिंता और चाह मिटे—\nजाग नज़र उठाई तो सजन सामने मिल गए!",
@@ -5640,10 +6123,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 47,
         "line_indices": [
-          105,
-          106,
-          107,
-          108
+          166,
+          167,
+          168,
+          169
         ],
         "source_ref": "san_0570 book p.192 (PDF p.207), Visasi (Be) #8",
         "full_hi": "पक्के निश्चय बिना नाम किसी को न मिले,\nचाहे नग्न हो तप-तीरथ खूब किया करे;\nअखंड विश्राम में अद्वैती यही कह गए—\nसमझ आते ही सामी सबको सलाम कर गए!",
@@ -5654,10 +6137,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 48,
         "line_indices": [
-          110,
-          111,
-          112,
-          113
+          171,
+          172,
+          173,
+          174
         ],
         "source_ref": "san_0570 book p.192 (PDF p.207), Visasi (Be) #9",
         "full_hi": "विश्वासियों ने गुरु से सच्चा ज्ञान ले लिया,\nपिया-दर्शन की सामी जिन्हें गहरी तड़प रहा;\nसारा शोर काट उन्होंने सुरति ऊँची बढ़ा ली—\nपाँचों विकार बाँध निज देश के राजा हो गया!",
@@ -5668,10 +6151,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 49,
         "line_indices": [
-          115,
-          116,
-          117,
-          118
+          176,
+          177,
+          178,
+          179
         ],
         "source_ref": "san_0570 book p.193 (PDF p.208), Visasi (Be) #10",
         "full_hi": "सच्चे संत भरोसे का सीधा वचन सुनाएं,\nकरोड़ों में कोई एक प्रेमी परम को समझ पाए;\nजग के सुख-दुख छोड़ अहं से जो मर गया—\nप्रीति से परमेश्वर का असली ख़ज़ाना पा गया!",
@@ -5682,10 +6165,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 50,
         "line_indices": [
-          120,
-          121,
-          122,
-          123
+          181,
+          182,
+          183,
+          184
         ],
         "source_ref": "san_0570 book p.193 (PDF p.208), Visasi (Be) #11",
         "full_hi": "जिसने गुरमुखी गति सामी ठीक से जान ली,\nउसके मन से ममता सहज ही धुल गई;\nपावन शब्द की सुध धर लक्ष्य में लिव लगाई—\nनित पूरे भरोसे संग साधना में टिक गई!",
@@ -5696,10 +6179,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 51,
         "line_indices": [
-          125,
-          126,
-          127,
-          128
+          186,
+          187,
+          188,
+          189
         ],
         "source_ref": "san_0570 book p.193 (PDF p.208), Visasi (Be) #12",
         "full_hi": "विश्वासियों ने साधु का पावन संग कर लिया,\nअहं के गहने छोड़ पल-पल राम-रस पिया;\nसम हो घर भीतर सामी घर का धणी पा लिया—\nतो भी उस पाक प्याले की प्यास बनी रही!",
@@ -5710,10 +6193,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 52,
         "line_indices": [
-          130,
-          131,
-          132,
-          133
+          191,
+          192,
+          193,
+          194
         ],
         "source_ref": "san_0570 book p.194 (PDF p.209), Visasi (Be) #13",
         "full_hi": "विश्वासी ज़रा भी झूठा विस्तार न बढ़ाएँ,\nजिन्हें सतगुरु ने सच्ची विधि-विचार दिए;\nतृप्त हो खुद में ही अपना पुराना यार पाया—\nसामी! जिसके आसरे यह सारा जग टिका!",
@@ -5724,10 +6207,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 53,
         "line_indices": [
-          135,
-          136,
-          137,
-          138
+          196,
+          197,
+          198,
+          199
         ],
         "source_ref": "san_0570 book p.194 (PDF p.209), Visasi (Be) #14",
         "full_hi": "विश्वासी ज़रा भी व्यर्थ विस्तार न करे,\nमन से अनहोना अहंकार मिट ही जाए;\nदेखने वाला प्रत्यक्ष पूर्ण आतम देखे—\nसदा समतल-एक सामी शांति में रहे!",
@@ -5738,10 +6221,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 54,
         "line_indices": [
-          140,
-          141,
-          142,
-          143
+          201,
+          202,
+          203,
+          204
         ],
         "source_ref": "san_0570 book p.194 (PDF p.209), Visasi (Be) #15",
         "full_hi": "सतगुरु ने विश्वासी को समता-रीति बताई,\nसामी! उसने अपने सारे काम सिध किए;\nअंधे सा फिर ऊँच-नीच में न भटके—\nनूर-ख़ज़ाना पा सुख-सेज पर चैन से सोए!",
@@ -5752,10 +6235,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 55,
         "line_indices": [
-          145,
-          146,
-          147,
-          148
+          206,
+          207,
+          208,
+          209
         ],
         "source_ref": "san_0570 book p.195 (PDF p.210), Visasi (Be) #16",
         "full_hi": "जिस सूरमा ने सामी वचन पर भरोसा किया,\nआँखों आगे अभेद अथाह सच दिख गया;\nकिसी की शिकायत नहीं, अखंड सुख में डूबे—\nसदा बेपरवाह अपने ही हाल में मस्त रहा!",
@@ -5766,10 +6249,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 56,
         "line_indices": [
-          150,
-          151,
-          152,
-          153
+          211,
+          212,
+          213,
+          214
         ],
         "source_ref": "san_0570 book p.195 (PDF p.210), Visasi (Be) #17",
         "full_hi": "सच्ची रहनी संग जिसने वचन पर भरोसा धरा,\nवह दर्दवंद सुजान भीतर अंतर्मुख हो चला;\nरोम-रोम में उसे परम पद की राह मिल गई—\nअथाह अखंड सुख पा सामी सम हो गया!",
@@ -5780,10 +6263,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 57,
         "line_indices": [
-          155,
-          156,
-          157,
-          158
+          216,
+          217,
+          218,
+          219
         ],
         "source_ref": "san_0570 book p.195 (PDF p.210), Visasi (Be) #18",
         "full_hi": "विश्वासी ने सामी बस सच का व्रत रखा है,\nजिसे सतगुरु ने पक्की समझ का वर दिया है;\nनिज दिल भीतर सदा नारायण को निहारता—\nचरण-कमल से चित पल भर भी न हटाता!",
@@ -5794,10 +6277,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 58,
         "line_indices": [
-          160,
-          161,
-          162,
-          163
+          221,
+          222,
+          223,
+          224
         ],
         "source_ref": "san_0570 book p.196 (PDF p.211), Visasi (Be) #19",
         "full_hi": "विश्वासी ने सामी समता का व्रत निभाया,\nअखंड इशारे को पक्का समझ हृदय बसाया;\nदिल में सदा नारायण के दर्शन करते हुए—\nचरण-कमल से चित पल भर भी न हटाया!",
@@ -5808,10 +6291,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 59,
         "line_indices": [
-          165,
-          166,
-          167,
-          168
+          226,
+          227,
+          228,
+          229
         ],
         "source_ref": "san_0570 book p.196 (PDF p.211), Visasi (Be) #20",
         "full_hi": "विश्वासी ने लगन से सनम को वकील बना लिया,\nउसने कृपा कर दिल का सारा दलील काट दिया;\nसमता की राह दे परम पद तक पहुँचा दिया—\nअपना दिल देख सामी बाग़-बहार खिल गया!",
@@ -5822,10 +6305,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 60,
         "line_indices": [
-          170,
-          171,
-          172,
-          173
+          231,
+          232,
+          233,
+          234
         ],
         "source_ref": "san_0570 book p.196 (PDF p.211), Visasi (Be) #21",
         "full_hi": "विश्वासी-बस्ती ने सच भीतर सुध दिला दी,\nजिस पर ग़ैब से महब्बत की मस्ती चढ़ गई;\nमन-हाथी मार सामी आनंदमय हो गया—\nअब रूप संग हाथों-हाथ दर्शन का सौदा किया!",
@@ -5836,10 +6319,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 61,
         "line_indices": [
-          175,
-          176,
-          177,
-          178
+          236,
+          237,
+          238,
+          239
         ],
         "source_ref": "san_0570 book p.197 (PDF p.212), Visasi (Be) #22",
         "full_hi": "विश्वासी-बस्ती में सच से सुध उजियार हुई,\nचित्त पर दिव्य महब्बत की मस्ती सवार हुई;\nमन-हाथी मार सामी आनंदमय हो गया—\nदुर्लभ रूप का सौदा सहज हाथों-हाथ हुआ!",
@@ -5850,10 +6333,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 62,
         "line_indices": [
-          180,
-          181,
-          182,
-          183
+          241,
+          242,
+          243,
+          244
         ],
         "source_ref": "san_0570 book p.197 (PDF p.212), Visasi (Be) #23",
         "full_hi": "विश्वासी-बस्ती ने सच भीतर सुध जगा दी,\nग़ैब से महब्बत की मस्ती चित चढ़ा दी;\nमन-हाथी मार सामी आनंदमय हो गया—\nत्यागी हो या गृहस्थ, लाँघ लक्ष्य पर चढ़ गया!",
@@ -5864,10 +6347,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 63,
         "line_indices": [
-          185,
-          186,
-          187,
-          188
+          246,
+          247,
+          248,
+          249
         ],
         "source_ref": "san_0570 book p.197 (PDF p.212), Visasi (Be) #24",
         "full_hi": "सब पढ़े बिना ही पल भर में पूरा कर गया,\nजिस विश्वासी को सच का एक अक्षर मिल गया;\nमस्जिद और मढ़ी लाँघ सामी सुमेरु चढ़ गया—\nलिव-ध्यान में रँग वह लाल-गुलाल हो गया!",
@@ -5878,10 +6361,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 64,
         "line_indices": [
-          190,
-          191,
-          192,
-          193
+          251,
+          252,
+          253,
+          254
         ],
         "source_ref": "san_0570 book p.198 (PDF p.213), Visasi (Be) #25",
         "full_hi": "विचार-लहर में भी विरला विश्वासी अखंड रहा,\nबिन भरम जिसने गुरु का ज्ञान-प्रकाश पिया;\nअद्वैत का इत्र लगा वह लाल-गुलाल हुआ—\nसामी! इसी नगर भीतर उसे ठाकुर दिख गया!",
@@ -5892,10 +6375,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 65,
         "line_indices": [
-          195,
-          196,
-          197,
-          198
+          256,
+          257,
+          258,
+          259
         ],
         "source_ref": "san_0570 book p.198 (PDF p.213), Visasi (Be) #26",
         "full_hi": "विचार-जाल में जग के जीव फँस गिरे,\nसामी! अकड़े मूर्ख सदा भव में पड़ते रहे;\nकोई विरला विश्वासी गगन सा अलिप्त रहा—\nसाधु-संग में जिसे अलख खुद दिख गए!",
@@ -5906,10 +6389,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 66,
         "line_indices": [
-          200,
-          201,
-          202,
-          203
+          261,
+          262,
+          263,
+          264
         ],
         "source_ref": "san_0570 book p.198 (PDF p.213), Visasi (Be) #27",
         "full_hi": "प्रभु की रज़ा जिन्होंने हँसकर सिर पर ली,\nलोक-लाज छोड़ वे सब सोच से फ़ारिग़ हो ली;\nसामी! किसी की कोई सज़ा अब न लगे—\nप्रियतम से मिल निश्चिंत मज़े में जी ली!",
@@ -5920,10 +6403,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 67,
         "line_indices": [
-          205,
-          206,
-          207,
-          208
+          266,
+          267,
+          268,
+          269
         ],
         "source_ref": "san_0570 book p.199 (PDF p.214), Visasi (Be) #28",
         "full_hi": "नशा और चालाकी दोनों द्वैत में ही खो गए,\nकोई मिला विश्वासी सामी यह राज़ समझ गए;\nअपनी आँखों जिसने इलाही अचरज देख लिया—\nविचार-फंदा काट परम ख़ुशी में चढ़ गए!",
@@ -5934,10 +6417,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 68,
         "line_indices": [
-          210,
-          211,
-          212,
-          213
+          271,
+          272,
+          273,
+          274
         ],
         "source_ref": "san_0570 book p.199 (PDF p.214), Visasi (Be) #29",
         "full_hi": "चाह-विचार की दावानल ने सब जग जला दिया,\nकोई विरला विश्वासी नभ सा दाग-मुक्त रहा;\nविचार-फंदा लाँघ जो परम लक्ष्य चढ़ गया—\nसामी! सम हो इलाही न्याय सबके संग किया!",
@@ -5948,10 +6431,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 69,
         "line_indices": [
-          215,
-          216,
-          217,
-          218
+          276,
+          277,
+          278,
+          279
         ],
         "source_ref": "san_0570 book p.199 (PDF p.214), Visasi (Be) #30",
         "full_hi": "जिसने अपने पीर पर अडिग सिदक़ धर लिया,\nलिव से कमर कस चेतन शिखर चढ़ गया;\nसारे मुल्क में नभ सा न्यारा मालिक देखा—\nसामी! हर लहर-तरंग में बस एक ही जल रहा!",
@@ -5962,10 +6445,10 @@ window.SAAMI_DATA = {
       {
         "sloka_num": 70,
         "line_indices": [
-          220,
-          221,
-          222,
-          223
+          281,
+          282,
+          283,
+          284
         ],
         "source_ref": "san_0570 book p.200 (PDF p.215), Visasi (Be) #31",
         "full_hi": "मदमस्त माया ने सब इंसानों को मोह लिया,\nभूलकर अपने चित्त की चौरासी में गिर गया;\nसाधु-संग में कोई विरला विश्वासी बचा सामी—\nजाग एक जोत में अलख अविनाशी देख लिया!",
@@ -5974,7 +6457,7 @@ window.SAAMI_DATA = {
         "explanation_en": "Closing Visasi with clarity: eighty-four circles turn right inside the mind until waking trust sees the Undying Flame."
       }
     ],
-    "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (विसासी प्रकरण, श्लोक 25–30)\n1. **विसास (सच्चा विश्वास) का व्रत**: श्लोक 25 में सामी बताते हैं कि सच्चा विश्वासी सत्य का व्रत धारण करता है और अपने चित्त को नारायण के चरण-कमलों से एक पल भी अलग नहीं होने देता।\n2. **अंतर्दृष्टि और निर्वाण**: श्लोक 26–27 में वे दिखाते हैं कि सतगुरु के आत्मज्ञान से विश्वासी को सर्वत्र प्रियतम विद्यमान दिखता है; वह मन को मारकर समता में स्थित रहता है।\n3. **आंतरिक अनुभव की अनुभूति**: श्लोक 28–30 में जड़ी-बूटी/औषधि, मोहन की मुरली और विश्वास (तवक्कुल) के बेड़े के सुंदर रूपक आते हैं—संसार के कच्चे सहारों पर टिके लोग डूब जाते हैं, पर विश्वास और सहज से साधक प्रियतम को पा लेता है।",
+    "commentary": "विसासी (विश्वास और गुरु-वचन में अडिग निष्ठा) प्रकरण में संत सामी बताते हैं कि सच्चा भरोसा तर्क या किताबों का बोझ नहीं बल्कि भीतर की शांत स्थिरता है। यहाँ 'मन मथुरा, दिल द्वारका, काया मंझि काशी' और 'जिअं पाणी हिकु, सामी लहर तरंग में' जैसे कालजयी श्लोक मिलते हैं।",
     "tags": [
       "visasi",
       "faith",
@@ -23174,6 +23657,429 @@ window.SAAMI_DATA = {
       "advaita",
       "vedanta",
       "awakening",
+      "part-1"
+    ]
+  },
+  "saami_ang_09_bhavna": {
+    "uid": "saami_ang_09_bhavna",
+    "poet": "saami",
+    "poet_name": "संत सामी (भाई चैनराई)",
+    "genre": "bhavna",
+    "genre_label": "भावना (अलिफ़/बे)",
+    "id": 9,
+    "title": "भावना प्रकरण: सभ खे ॾई फलु, सामी पांहिंजी भावना",
+    "theme": "मन की धारणा, समदर्शी भावना, भाव-जगत से मुक्ति और आत्म-साक्षात्कार (भाग 1, 10/10 सम्पूर्ण)",
+    "theme_en": "Attitude, Mental Framing, Equanimity and Self-Realization (Part 1, Complete 10/10)",
+    "first_line": "सभ खे ॾई फलु, सामी पांहिंजी भावना,",
+    "sloka_count": 10,
+    "source_ref": "san_0570 Part 1, book pp. 201–204 (PDF pp. 216–219), Bhavna (Alif #1–2 & Be #1–8, 10/10 complete)",
+    "lines": [
+      "सभ खे ॾई फलु, सामी पांहिंजी भावना,",
+      "चवनि वेद पुराण ता, इहा ॻाल्हि असुलु,",
+      "ॾिनाऊं करे निरमलु, हाज़िरु शीशो हथ में।",
+      "— [श्लोक 1]",
+      "भावना ॾई भाड़ो, सभकंहिं खे पांहिंजो,",
+      "समुझि ॾिसु सामी चए, कढि खीपाड़ो,",
+      "साझरु सुपिरिनि ॾी, करि लिउ सचीअ लाड़ो,",
+      "अहड़ो ॾिहाड़ो, मोटी ईंदअ कीनकी।",
+      "— [श्लोक 2]",
+      "भावना करे भूतु, राकसु, मानुखु, देवता,",
+      "भावना भगतु गिआनी, आचारजु अवधूतु,",
+      "भावना भरता इसतिरी, गुरू चेलो, पूतु कपूतु,",
+      "सामी सभ जो सूतु, भाॻवतनि भावना चए।",
+      "— [श्लोक 3]",
+      "भावना ॾई भाड़ो, सभकंहिं खे पांहिंजो,",
+      "समुझि ॾिसु सामी चए, छॾी रोसु राड़ो,",
+      "साझरु करि साईंअ ॾी, लिव सचीअ लाड़ो,",
+      "अहड़ो ॾिहाड़ो, मोटी ईंदअ कीनकी।",
+      "— [श्लोक 4]",
+      "भावना करे भगतु, मिलाए महबूब सां,",
+      "भावना वझे भरम में, नितु रुलाए रतु,",
+      "समुझि ॾिसु सामी चए, छॾी मोह ममतु,",
+      "गिरहसती अऊं विरकतु, भावना री पासे रहे।",
+      "— [श्लोक 5]",
+      "करे करम करोड़, भावना पोवनि दह दिसा,",
+      "भावना में अमीरु थी, भावना मंझि मजूरु,",
+      "सामी भावना साध संगि, मिटी संसो सूरु,",
+      "भावना ॾिसी भरपूरु, अंदर बाहर आतमा।",
+      "— [श्लोक 6]",
+      "भावना भरमु करे, भावना कते भरमु सभु,",
+      "भावना सुञो सखणो, भावना सुमेरु भरे,",
+      "समुझि ॾिसु सामी चए, निरमलु धियानु धरे,",
+      "भावना नी सूई, भावना अखिन ओॾड़ो।",
+      "— [श्लोक 7]",
+      "भावना ॻियानु, धियानु, भावना मूरखु मसखरो,",
+      "भावना पापी, पाखंडी, भावना, दानु, सिनानु,",
+      "समुझि ॾिसु सामी चए, छॾी सभु ईमानु,",
+      "भावना कौन भगवानु, पलक पराहों न थी।",
+      "— [श्लोक 8]",
+      "भावना भवाए, चौरासी लख जूनि में,",
+      "भावना मनु निहचलु करे, लिव सची लाए,",
+      "समुझि ॾिसु सामी चए, मुंहु मड़हीअ पाए,",
+      "भावना लखाए, परतखि पूरनु आतमा।",
+      "— [श्लोक 9]",
+      "भावना भवाए, चौरासी लख जूनि में,",
+      "भावना गोता ॻैब जा, खपी नितु खाए,",
+      "भावना मिली साधूअ सां, साधन कमाए,",
+      "पद में पहुंचाए, शुधि भावना सामी चए।",
+      "— [श्लोक 10]"
+    ],
+    "hindi_gloss": [
+      "सभ (सब, समस्त) खे (को (कर्म/संप्रदान परसर्ग)) ॾई (देकर) फलु (परिणाम, सुफल, मेवा), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) पांहिंजी (अपनी (स्त्रीलिंग)) भावना (मानसिक धारणा, दृष्टिकोण, नीयत),",
+      "चवनि (कहते, गाते हैं) वेद (चार वेद ग्रंथ) पुराण (अठारह पुराण ग्रंथ) ता (वे सब, तो), इहा (यह (स्त्रीलिंग)) ॻाल्हि (बात, तथ्य, वचन) असुलु (आदि मूल, वास्तविक),",
+      "ॾिनाऊं (दे दिया, सौंप दिया) करे (करके / करता है) निरमलु (निर्मल, स्वच्छ, निष्कलंक), हाज़िरु (तैयार, समक्ष उपस्थित) शीशो (दर्पण, आईना) हथ (हाथ) में (भीतर, स्थान-वाचक परसर्ग)।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) ॾई (देकर) भाड़ो (मजदूरी, प्रतिफल, कमाई का मोल), सभकंहिं (प्रत्येक का, सबका) खे (को (कर्म/संप्रदान परसर्ग)) पांहिंजो (अपना (निजवाचक)),",
+      "समुझि (विचारकर, परखकर) ॾिसु (देखो (आज्ञार्थक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), कढि (बाहर निकाल, दूर कर) खीपाड़ो (खोट, छल, दोष, कपट),",
+      "साझरु (प्रातःकाल, भोर होते ही) सुपिरिनि (प्रियतम, प्रभु) ॾी (देकर, लेकर), करि (करो (आज्ञार्थक)) लिउ (लगन, ध्यान-तन्मयता) सचीअ (सच्ची (स्त्रीलिंग)) लाड़ो (झुकाव, लगाव, अनुराग की ओर मोड़),",
+      "अहड़ो (ऐसा, इस प्रकार का) ॾिहाड़ो (दिन, अवसर का दिवस), मोटी (लौट गई, पीछे हट गई) ईंदअ (आएगा, तुम्हें प्राप्त होगा) कीनकी (कुछ भी नहीं, बिल्कुल नहीं)।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) करे (करके / करता है) भूतु (प्रेत, अतृप्त आत्मा), राकसु (राक्षस, असुर, क्रूर प्राणी), मानुखु (मनुष्य, इंसान, जन), देवता (देवगण),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) भगतु (उपासक, प्रेम-भक्त) गिआनी (ज्ञानवान, तत्ववेत्ता, पंडित), आचारजु (आचार्य, गुरु, प्रशिक्षक) अवधूतु (विरक्त, निर्द्वंद्व संन्यासी),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) भरता (पति, जीवनसाथी, पालक) इसतिरी (स्त्री, पत्नी, नारी), गुरू (सद्गुरु, मार्गदर्शक आचार्य) चेलो (शिष्य, विद्यार्थी, अनुयायी), पूतु (पुत्र, बेटा, सुयोग्य संतान) कपूतु (कुपुत्र, अयोग्य संतान),",
+      "सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभ (सब, समस्त) जो (का (पुल्लिंग संबंध) / वह जो) सूतु (धागा, मूल सूत्र, सार-तत्व), भाॻवतनि (ईश्वर-ज्ञानी संतों ने) भावना (मानसिक धारणा, दृष्टिकोण, नीयत) चए (कहता है (सिंधी: चवणु))।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) ॾई (देकर) भाड़ो (मजदूरी, प्रतिफल, कमाई का मोल), सभकंहिं (प्रत्येक का, सबका) खे (को (कर्म/संप्रदान परसर्ग)) पांहिंजो (अपना (निजवाचक)),",
+      "समुझि (विचारकर, परखकर) ॾिसु (देखो (आज्ञार्थक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), छॾी (छोड़ गई, हट गई) रोसु (क्रोध, नाराज़गी, रोष-ताप) राड़ो (शोर-शराबा, कलह, कहासुनी),",
+      "साझरु (प्रातःकाल, भोर होते ही) करि (करो (आज्ञार्थक)) साईंअ (ईश्वर की, प्रभु की ओर) ॾी (देकर, लेकर), लिव (लिव, एकाग्र तल्लीनता) सचीअ (सच्ची (स्त्रीलिंग)) लाड़ो (झुकाव, लगाव, अनुराग की ओर मोड़),",
+      "अहड़ो (ऐसा, इस प्रकार का) ॾिहाड़ो (दिन, अवसर का दिवस), मोटी (लौट गई, पीछे हट गई) ईंदअ (आएगा, तुम्हें प्राप्त होगा) कीनकी (कुछ भी नहीं, बिल्कुल नहीं)।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) करे (करके / करता है) भगतु (उपासक, प्रेम-भक्त), मिलाए (संग करा देती है, जोड़ती है) महबूब (प्रियतम प्रभु) सां (साथ, द्वारा (करण परसर्ग)),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) वझे (डाल देती है, उलझाती है) भरम (भ्रांति, संदेह, अज्ञान-भ्रम) में (भीतर, स्थान-वाचक परसर्ग), नितु (नित्य, प्रतिदिन, लगातार) रुलाए (अश्रु बहाने पर विवश करती है) रतु (रक्त, लहू),",
+      "समुझि (विचारकर, परखकर) ॾिसु (देखो (आज्ञार्थक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), छॾी (छोड़ गई, हट गई) मोह (आसक्ति, लगाव, अज्ञान-बंधन) ममतु (ममता, ममत्व),",
+      "गिरहसती (गृहस्थ, पारिवारिक) अऊं (और, तथा (संयोजक)) विरकतु (विरागी, आसक्ति-मुक्त साधु), भावना (मानसिक धारणा, दृष्टिकोण, नीयत) री (रहित, बिना (सिंधी अव्यय)) पासे (दूर, एक तरफ़) रहे (रहता है, टिका रहता है)।",
+      "",
+      "करे (करके / करता है) करम (कर्म, कर्मकांड) करोड़ (करोड़, अनमोल मोल), भावना (मानसिक धारणा, दृष्टिकोण, नीयत) पोवनि (भटक पड़ते हैं, बिखर जाते हैं) दह (दस (दसों दिशाएँ)) दिसा (दिशाएँ, तरफ़),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) में (भीतर, स्थान-वाचक परसर्ग) अमीरु (धनाढ्य, सरदार) थी (हुई / होकर), भावना (मानसिक धारणा, दृष्टिकोण, नीयत) मंझि (भीतर, के बीच में) मजूरु (श्रमिक, चाकर),",
+      "सामी (गुरु-समर्पित उपनाम (कवि की छाप)) भावना (मानसिक धारणा, दृष्टिकोण, नीयत) साध (संत, साधु) संगि (संगत में, साथ में), मिटी (मिट गई (स्त्री.)) संसो (संशय, दुविधा) सूरु (पीड़ा, टीस, अंतर्वेदना),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) ॾिसी (देखता है, देखकर) भरपूरु (परिपूर्ण, लबालब, सर्वव्यापी), अंदर (भीतर, अंतःकरण) बाहर (बाह्य दिशा में, परे) आतमा (आत्मा, शुद्ध चेतना)।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) भरमु (भ्रम, संदेह (पुल्लिंग)) करे (करके / करता है), भावना (मानसिक धारणा, दृष्टिकोण, नीयत) कते (काटता है, दूर करता है) भरमु (भ्रम, संदेह (पुल्लिंग)) सभु (सब कुछ, संपूर्ण),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) सुञो (सूना, निर्जन, रिक्त) सखणो (खाली हाथ, शून्य), भावना (मानसिक धारणा, दृष्टिकोण, नीयत) सुमेरु (सुमेरु (सर्वोच्च चेतना-शिखर)) भरे (भरकर, लबालब),",
+      "समुझि (विचारकर, परखकर) ॾिसु (देखो (आज्ञार्थक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), निरमलु (निर्मल, स्वच्छ, निष्कलंक) धियानु (ध्यान, एकाग्रता) धरे (धरता है, धारण करता है),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) नी (त्यागकर, छोड़ देने पर) सूई (शांत सो गई, थम गई), भावना (मानसिक धारणा, दृष्टिकोण, नीयत) अखिन (आँखों को) ओॾड़ो (परदा, आवरण, ओट)।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) ॻियानु (ज्ञान, शास्त्र-बोध), धियानु (ध्यान, एकाग्रता), भावना (मानसिक धारणा, दृष्टिकोण, नीयत) मूरखु (मूर्ख, विवेकहीन व्यक्ति) मसखरो (विदूषक, हँसी उड़ाने वाला जोकर),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) पापी (अधर्मी, दुराचारी), पाखंडी (ढोंगी, आडंबरी व्यक्ति), भावना (मानसिक धारणा, दृष्टिकोण, नीयत), दानु (उपहार, कृपा-दान), सिनानु (तीर्थ-स्नान, मज्जन),",
+      "समुझि (विचारकर, परखकर) ॾिसु (देखो (आज्ञार्थक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), छॾी (छोड़ गई, हट गई) सभु (सब कुछ, संपूर्ण) ईमानु (अभिमान, अहं-वृत्ति),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) कौन (कौन, कहाँ, भला किससे) भगवानु (परमेश्वर, प्रभु), पलक (पल भर, झपक) पराहों (दूर, परले पार, अलग) न (नहीं, मत) थी (हुई / होकर)।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) भवाए (घुमाती है, भटकाती है), चौरासी (चौरासी लाख योनियाँ) लख (दृष्टि, पहचान / लाखों) जूनि (योनि, जन्म-अवस्था) में (भीतर, स्थान-वाचक परसर्ग),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) मनु (चित्त, मन (पुल्लिंग)) निहचलु (अडिग, स्थिर, सुदृढ़) करे (करके / करता है), लिव (लिव, एकाग्र तल्लीनता) सची (सच्ची, प्रामाणिक (स्त्री.)) लाए (जोड़कर, लगाकर),",
+      "समुझि (विचारकर, परखकर) ॾिसु (देखो (आज्ञार्थक)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु)), मुंहु (मुख, चेहरा, दिशा) मड़हीअ (मिट्टी की झोपड़ी / अज्ञानी ढक्कन (माया-घेरा)) पाए (पाता है, प्राप्त करता है),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) लखाए (दिखलाती है, पहचान कराती है), परतखि (प्रत्यक्ष, साक्षात् सामने) पूरनु (पूर्ण, परिपूर्ण) आतमा (आत्मा, शुद्ध चेतना)।",
+      "",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) भवाए (घुमाती है, भटकाती है), चौरासी (चौरासी लाख योनियाँ) लख (दृष्टि, पहचान / लाखों) जूनि (योनि, जन्म-अवस्था) में (भीतर, स्थान-वाचक परसर्ग),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) गोता (डुबकी, गोते) ॻैब (अदृश्य लोक, अज्ञात गहराई) जा (के (बहुवचन संबंध)), खपी (परिश्रम करके, थककर, व्यथित होकर) नितु (नित्य, प्रतिदिन, लगातार) खाए (खाता, चुगता है),",
+      "भावना (मानसिक धारणा, दृष्टिकोण, नीयत) मिली (मिलकर, प्राप्त होकर) साधूअ (साधु का/की) सां (साथ, द्वारा (करण परसर्ग)), साधन (साधन, आध्यात्मिक उपाय) कमाए (अर्जित करे, साधना करे),",
+      "पद (अवस्था, आध्यात्मिक दर्जा) में (भीतर, स्थान-वाचक परसर्ग) पहुंचाए (ले जाता है, दाखिल करता है), शुधि (पवित्र, निर्मल, निष्कपट) भावना (मानसिक धारणा, दृष्टिकोण, नीयत) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु))।",
+      ""
+    ],
+    "english_gloss": [
+      "sabha (all, every) khe (to, toward) ɗaī (giving, inflicting) phalu (fruit, reward), sāmī (poet-signature honoring his guru) pāṁhiṁjī (one's own (fem.)) bhāvanā (inner attitude, mental framing),",
+      "cavani (say, proclaim) veda (the Vedas) purāṇa (the Puranas) tā (they, indeed), ihā (this (fem.)) g̱ālhi (matter, truth, saying) asulu (primal, true),",
+      "ɗināūṁ (gave, handed over) kare (having done / makes) niramalu (spotless, pure), hāziru (present, ready before one) śīśo (mirror, looking-glass) hatha (hand) meṁ (in, within).",
+      "",
+      "bhāvanā (inner attitude, mental framing) ɗaī (giving, inflicting) bhāṛo (wage, fare, matching return), sabhakaṁhiṁ (everyone, every being) khe (to, toward) pāṁhiṁjo (one's own),",
+      "samujhi (understanding, looking closely) ɗisu (behold, see) sāmī (poet-signature honoring his guru) cae (says, declares), kaḍhi (pull out, clear away) khīpāṛo (blemish, deceit, flaw),",
+      "sājharu (at dawn, early morning) supirini (the Beloved) ɗī (giving, bringing), kari (do, make (imperative)) liu (devotion, steady attention) sacīa (true, sincere (fem.)) lāṛo (bend, leaning, fondness),",
+      "ahaṛo (such, of this kind) ɗihāṛo (day, fleeting daytime), moṭī (turned back, withdrew) īṁdaa (will come back to you) kīnakī (nothing at all).",
+      "",
+      "bhāvanā (inner attitude, mental framing) kare (having done / makes) bhūtu (ghost, wandering spirit), rākasu (demon, fiend), mānukhu (human being, mortal), devatā (deities, celestial beings),",
+      "bhāvanā (inner attitude, mental framing) bhagatu (devotee, worshiper) giānī (sage, knower of wisdom), ācāraju (teacher, preceptor) avadhūtu (detached ascetic, Avadhut),",
+      "bhāvanā (inner attitude, mental framing) bharatā (husband, spouse) isatirī (woman, wife), gurū (teacher, spiritual guide) celo (pupil, disciple), pūtu (son, worthy child) kapūtu (wayward son, unworthy child),",
+      "sāmī (poet-signature honoring his guru) sabha (all, every) jo (of (masc.) / who) sūtu (thread, core principle), bhāg̱avatani (knowers of God, Bhagavatas) bhāvanā (inner attitude, mental framing) cae (says, declares).",
+      "",
+      "bhāvanā (inner attitude, mental framing) ɗaī (giving, inflicting) bhāṛo (wage, fare, matching return), sabhakaṁhiṁ (everyone, every being) khe (to, toward) pāṁhiṁjo (one's own),",
+      "samujhi (understanding, looking closely) ɗisu (behold, see) sāmī (poet-signature honoring his guru) cae (says, declares), chaɗī (dropped away, ceased) rosu (anger, resentment) rāṛo (quarrel, shouting fight),",
+      "sājharu (at dawn, early morning) kari (do, make (imperative)) sāīṁa (of the Lord, toward God) ɗī (giving, bringing), liva (absorbed love, steady focus) sacīa (true, sincere (fem.)) lāṛo (bend, leaning, fondness),",
+      "ahaṛo (such, of this kind) ɗihāṛo (day, fleeting daytime), moṭī (turned back, withdrew) īṁdaa (will come back to you) kīnakī (nothing at all).",
+      "",
+      "bhāvanā (inner attitude, mental framing) kare (having done / makes) bhagatu (devotee, worshiper), milāe (unites, brings together) mahabūba (the Beloved) sāṁ (with, by means of),",
+      "bhāvanā (inner attitude, mental framing) vajhe (casts into, plunges) bharama (delusion, false belief) meṁ (in, within), nitu (constantly, daily) rulāe (causes to weep) ratu (blood),",
+      "samujhi (understanding, looking closely) ɗisu (behold, see) sāmī (poet-signature honoring his guru) cae (says, declares), chaɗī (dropped away, ceased) moha (attachment, infatuation) mamatu (possessiveness, clinging),",
+      "girahasatī (householders) aūṁ (and, as well as) virakatu (renunciant, unattached), bhāvanā (inner attitude, mental framing) rī (without, free from) pāse (aside, away) rahe (remains, abides).",
+      "",
+      "kare (having done / makes) karama (deeds, rituals) kroṛa (millions, huge worth), bhāvanā (inner attitude, mental framing) povani (wander, scatter, fall) daha (ten (directions)) disā (directions, quarters),",
+      "bhāvanā (inner attitude, mental framing) meṁ (in, within) amīru (wealthy noble) thī (became, was (fem.)), bhāvanā (inner attitude, mental framing) maṁjhi (within, inside) majūru (hired laborer),",
+      "sāmī (poet-signature honoring his guru) bhāvanā (inner attitude, mental framing) sādha (saint, holy one) saṁgi (in the company of), miṭī (vanished (fem.)) saṁso (doubt, hesitation) sūru (ache, piercing pain),",
+      "bhāvanā (inner attitude, mental framing) ɗisī (sees, perceives) bharapūru (completely full, pervading), aṁdara (inside, within) bāhara (outside) ātamā (the Self, pure spirit).",
+      "",
+      "bhāvanā (inner attitude, mental framing) bharmu (illusion, delusion) kare (having done / makes), bhāvanā (inner attitude, mental framing) kate (cuts, shears away) bharmu (illusion, delusion) sabhu (everything, wholly),",
+      "bhāvanā (inner attitude, mental framing) suño (barren, desolate, empty) sakhaṇo (empty-handed), bhāvanā (inner attitude, mental framing) sumeru (Mount Sumeru (cosmic peak)) bhare (filling full, brimming),",
+      "samujhi (understanding, looking closely) ɗisu (behold, see) sāmī (poet-signature honoring his guru) cae (says, declares), niramalu (spotless, pure) dhiyānu (meditation, focus) dhare (puts on, assumes),",
+      "bhāvanā (inner attitude, mental framing) nī (letting go, renouncing) sūī (went calm, rested quiet), bhāvanā (inner attitude, mental framing) akhina (the eyes) oḍ̱aṛo (veil, screen, covering).",
+      "",
+      "bhāvanā (inner attitude, mental framing) ɠiyānu (knowledge, learning), dhiyānu (meditation, focus), bhāvanā (inner attitude, mental framing) mūrakhu (fool, unwary one) masakharo (jester, clown),",
+      "bhāvanā (inner attitude, mental framing) pāpī (wrongdoer, sinner), pākhaṁḍī (hypocrite, pretender), bhāvanā (inner attitude, mental framing), dānu (gift, bestowal), sinānu (ritual bath, washing),",
+      "samujhi (understanding, looking closely) ɗisu (behold, see) sāmī (poet-signature honoring his guru) cae (says, declares), chaɗī (dropped away, ceased) sabhu (everything, wholly) īmānu (ego, pride),",
+      "bhāvanā (inner attitude, mental framing) kauna (who, from which, where) bhagavānu (God, the Lord), palaka (blink, instant) parāhoṁ (far off, distant, away) na (not, do not) thī (became, was (fem.)).",
+      "",
+      "bhāvanā (inner attitude, mental framing) bhavāe (whirls around, makes wander), caurāsī (eighty-four lakh birth-cycles) lakha (glimpse, vision / myriad) jūni (species, round of birth) meṁ (in, within),",
+      "bhāvanā (inner attitude, mental framing) manu (mind (masc.)) nihacalu (unshaken, steady, firm) kare (having done / makes), liva (absorbed love, steady focus) sacī (true, sincere (fem.)) lāe (fixing, uniting),",
+      "samujhi (understanding, looking closely) ɗisu (behold, see) sāmī (poet-signature honoring his guru) cae (says, declares), muṁhu (face, front) maṛhīa (hut, earthen shell, narrow cover) pāe (attains, obtains),",
+      "bhāvanā (inner attitude, mental framing) lakhāe (reveals, lets recognize), paratakhi (directly visible, manifest) pūranu (complete, whole, perfect) ātamā (the Self, pure spirit).",
+      "",
+      "bhāvanā (inner attitude, mental framing) bhavāe (whirls around, makes wander), caurāsī (eighty-four lakh birth-cycles) lakha (glimpse, vision / myriad) jūni (species, round of birth) meṁ (in, within),",
+      "bhāvanā (inner attitude, mental framing) gotā (plunges, duckings) g̱aiba (the Unseen, hidden depth) jā (of (masc. pl.)), khapī (toiling hard, wearing out) nitu (constantly, daily) khāe (eats, feeds on),",
+      "bhāvanā (inner attitude, mental framing) milī (united, received) sādhūa (of a saint) sāṁ (with, by means of), sādhana (practices, rites) kamāe (earns, practices steadily),",
+      "pada (state, spiritual station) meṁ (in, within) pahuṁcāe (delivers, carries home), śudhi (pure, clean, refined) bhāvanā (inner attitude, mental framing) sāmī (poet-signature honoring his guru) cae (says, declares).",
+      ""
+    ],
+    "hindi_line_translations": [
+      "सामी कहते हैं, हर किसी को अपनी ही भावना के अनुसार फल मिलता है,",
+      "वेद और पुराण भी यही मूल सच्चाई कहकर सुनाते हैं,",
+      "उन्होंने तो इसे साफ़-निर्मल करके मानो तैयार दर्पण हाथ में सौंप दिया है!",
+      "",
+      "भावना हर प्राणी को उसका उचित प्रतिफल (भाड़ा) स्वयं चुकाती है,",
+      "सामी कहते हैं, समझकर अपने मन की सारी खोट बाहर निकाल दो,",
+      "सवेरे ही प्रियतम की ओर सच्ची लगन और स्नेह का रुख मोड़ो—",
+      "ऐसा अनमोल दिन फिर लौटकर आने वाला नहीं है!",
+      "",
+      "भावना ही किसी को भूत, राक्षस, मनुष्य या देवता बनाती है,",
+      "भावना ही भक्त, ज्ञानी, आचार्य और अवधूत के रूप गढ़ती है,",
+      "भावना से ही पति-पत्नी, गुरु-चेला, सुपुत्र और कुपुत्र के रिश्ते बनते हैं,",
+      "सामी कहते हैं, ईश्वर-ज्ञानी जनों ने इसी भावना को सबका मूल सूत्र कहा है!",
+      "",
+      "भावना सबको अपने-अपने किए का ठीक भाड़ा चुका देती है,",
+      "सामी कहते हैं, समझकर क्रोध और झगड़े-टंटे को छोड़ दो,",
+      "सवेरे ही साईं की ओर सच्ची प्रीति और लगन लगाओ—",
+      "ऐसा सुअवसर वाला दिन फिर लौटकर नहीं आता!",
+      "",
+      "भावना ही भक्त को प्रेम के रंग में रँगकर प्रियतम से मिला देती है,",
+      "और वही भावना भ्रम में फँसाकर नित्य खून के आँसू रुलाती है,",
+      "सामी कहते हैं, मोह और ममता छोड़कर इसे ध्यान से समझो—",
+      "चाहे गृहस्थ हो या विरक्त, भावना से मुक्त हुए बिना कोई पार नहीं पाता!",
+      "",
+      "करोड़ों कर्म करने पर भी भावना दसों दिशाओं में भटकती फिरती है,",
+      "अपनी ही भावना में कोई धनी सेठ बनता है और कोई मज़दूर,",
+      "सामी कहते हैं, साधु-संग में आकर संशय और पीड़ा सब मिट गए,",
+      "अब यही भावना भीतर और बाहर एक परिपूर्ण आत्मा को देखती है!",
+      "",
+      "भावना ही भ्रम पैदा करती है और भावना ही हर भ्रम को काट देती है,",
+      "भावना ही सब सूना-खाली कर देती है और भावना ही भरकर सुमेरु बना देती है,",
+      "सामी कहते हैं, निर्मल ध्यान धरकर इस खेल को ध्यान से देखो—",
+      "त्यागने पर यही शांत सो जाती है, वरना आँखों के आगे परदा डाल देती है!",
+      "",
+      "भावना ही ज्ञान और ध्यान है, और भावना ही मूर्ख और मसखरा भी,",
+      "भावना ही पापी और पाखंडी है, और वही दान और तीर्थ-स्नान भी,",
+      "सामी कहते हैं, हर संकीर्ण धारणा छोड़कर ध्यान से देखो—",
+      "भगवान तो अपनी ही सच्ची दृष्टि से एक पल भी दूर नहीं है!",
+      "",
+      "भटकी भावना चौरासी लाख योनियों में चक्कर कटवाती है,",
+      "और शुद्ध भावना मन को अटल कर सच्ची लगन जोड़ देती है,",
+      "सामी कहते हैं, अपनी इस देह-कुटिया के भीतर मुँह मोड़कर देखो—",
+      "यही भावना प्रत्यक्ष परिपूर्ण आत्मा का साक्षात्कार करा देगी!",
+      "",
+      "भावना चौरासी लाख योनियों में भटकाती रहती है,",
+      "और अंधेरी अनजानी गहराइयों में नित्य गोते खिलाती है,",
+      "पर जब यही भावना साधु से मिलकर सच्ची साधना कमाती है,",
+      "सामी कहते हैं, वही शुद्ध भावना साधक को परम पद पर पहुँचा देती है!",
+      ""
+    ],
+    "english_line_translations": [
+      "To everyone, says Saami, his own inner attitude bears its matching fruit,",
+      "This fundamental truth the Vedas and Puranas declare aloud;",
+      "Polishing it spotless, they handed the clear mirror right into your hand!",
+      "",
+      "Inner attitude pays every person his own matching wage,",
+      "Look carefully, says Saami, and root out every hidden blemish;",
+      "At dawn turn genuine longing warmly toward the Beloved—",
+      "Such a precious day will never circle back again!",
+      "",
+      "Attitude crafts ghost, demon, human, and shining god alike,",
+      "Attitude shapes devotee, sage, teacher, and free ascetic;",
+      "Attitude casts husband, wife, guru, pupil, worthy son, and wayward child—",
+      "Knowers of God, says Saami, call attitude the hidden thread behind all!",
+      "",
+      "Inner attitude settles every person's exact wage,",
+      "Watch wisely, says Saami, dropping anger and noisy quarrels;",
+      "Early in the day lean steady love toward the Lord—",
+      "Such a bright day of opportunity will never come again!",
+      "",
+      "Attitude makes a devotee and brings him to the Beloved,",
+      "Yet the same attitude traps souls in doubt to weep tears of blood;",
+      "Drop clinging and possessiveness and see clearly, says Saami—",
+      "Householder or renunciant alike stays free only once past framing!",
+      "",
+      "Even across ten million deeds, attitude scatters in all ten directions,",
+      "Inside one mindset you play a rich lord, inside another a laborer;",
+      "In holy company, says Saami, every ache and doubt melted away—",
+      "And vision beholds the single Self filling both within and without!",
+      "",
+      "Attitude spins illusion, and attitude slices illusion clean away,",
+      "Attitude hollows life bare, and attitude fills it brimming like Mount Meru;",
+      "Look sharply with pure attention, says Saami—",
+      "Released, it grows wholly calm; clung to, it throws a veil across the eyes!",
+      "",
+      "Attitude makes wisdom and stillness, attitude makes the fool and clown,",
+      "Attitude shapes sinner and hypocrite, charity and sacred bath alike;",
+      "Look clearly, says Saami, setting aside every narrow creed—",
+      "God never stepped a single blink away from your true inner eye!",
+      "",
+      "Wayward attitude whirls you through eighty-four lakh rounds of birth,",
+      "Yet steady attitude stills the mind and lights true longing;",
+      "Turn your face inward toward this temple-hut, says Saami—",
+      "And vision shows the Complete Self standing plain before your eyes!",
+      "",
+      "Attitude spins souls around eighty-four lakh rounds of birth,",
+      "Toiling endlessly, it plunges deep into unseen dark waters;",
+      "Yet joined with a true saint, it earns genuine spiritual practice—",
+      "And pure attitude, says Saami, delivers you straight to the highest state!",
+      ""
+    ],
+    "hindi_translation": "श्लोक 1:\nसबको फल देती है सामी, अपनी ही भावना,\nवेद-पुराण भी कह गए, यही मूल बात सुनो ना;\nसाफ़-चमकता दर्पण मानो—\nसंतों ने सीधा लाकर, तेरे हाथ में रखा!\n\nश्लोक 2:\nभावना सबको सामी, अपना भाड़ा देय,\nसमझ-बूझ मन की खोट सारी बाहर लेय;\nभोर होते ही प्रीतम की ओर मोड़ सच्ची डोर—\nऐसा अनमोल दिन फिर कभी न आवे और!\n\nश्लोक 3:\nभावना से भूत-राक्षस, मानव और देवता होय,\nभावना से भक्त-ग्यानी, गुरु-अवधूत सोय;\nपति-पत्नी, गुरु-चेला, पूत-कपूत यही गढ़े—\nसामी! भागवतों ने इसी को सबका मूल सूत्र पढ़े!\n\nश्लोक 4:\nभावना सबको देती अपना-अपना हिसाब-भाड़ा,\nसामी समझ—अब छोड़ दे यह रोष और झगड़ा-राड़ा;\nभोर सवेरे साईं की ओर सच्ची लिव लगा ले—\nऐसा दिन फिर लौट न आवे, समय रहते संभाल ले!\n\nश्लोक 5:\nभावना ही भक्त को ले जाकर महबूब मिलावे,\nभावना ही भरम में डाले, लहू के आँसू रुलावे;\nमोह-ममता छोड़ समझ ले, सामी यही बखान—\nगृहस्थी हो या विरक्त, भावना बिन हो निदान!\n\nश्लोक 6:\nकरम करोड़ करे पर, भावना दसों दिशा भटके,\nकहीं बने अमीर-राजा, कहीं मज़दूर-सी अटके;\nसामी! साधु-संग मिलते ही संसो-शूल मिटे—\nअंदर-बाहर एक ही आतम भरपूर दिखे!\n\nश्लोक 7:\nभावना ही भरम गढ़े, भावना ही भरम काटे,\nभावना सूना-ख़ाली करे, या सुमेरु भरकर बाँटे;\nनिर्मल ध्यान धर देख ले, सामी कहे पुकार—\nछोड़ो तो शांत सो जाए, पकड़ो तो आँख की दीवार!\n\nश्लोक 8:\nभावना ही ग्यान-ध्यान, यही मूरख-मसखरा होय,\nपापी-पाखंडी भी यही, दान-स्नान भी सोय;\nसब ईमान-ज़िद छोड़ देख, सामी कहे बखान—\nएक पल भी दूर नहीं बैठा तेरा भगवान!\n\nश्लोक 9:\nभावना ही भटकावे चौरासी लाख जून में,\nभावना ही मन अचल करे, सच्ची धुन-लगन में;\nभीतर की मड़ही में मुँह मोड़, सामी देखो निज-धाम—\nयही लखावे प्रत्यक्ष, पूरन आतम-राम!\n\nश्लोक 10:\nभावना चौरासी के चक्कर में रोज़ भटकाती है,\nग़ैब के अंधेरे में खप-खपकर गोते खिलाती है;\nपर साधु-संग मिल, साधना की कमाई करे जो—\nसामी! वही शुद्ध भावना, परम पद पहुँचा दे हो!",
+    "english_translation": "Sloka 1:\nEvery soul reaps fruit shaped straight by its own thought,\nThis root truth the Vedas and Puranas long have taught.\nPolished bright and crystal clean—\nA ready mirror sits right in your hand to be seen.\n\nSloka 2:\nAttitude pays every heart the exact wage it earned,\nScour deceit out cleanly once the lesson has been learned.\nEarly in the morning bend true longing toward the Lord—\nSuch a golden day, says Saami, never rolls forward once more.\n\nSloka 3:\nMindset shapes the ghost, the demon, mortal, and the god,\nMindset draws the mystic, sage, and wanderer on the road.\nSpouse and guru, loyal child or rebel on the floor—\nGod-knowers name this single thread, says Saami, as the core.\n\nSloka 4:\nYour own stance settles fairly every penny you are owed,\nDrop your wrath and shouting fights along the dusty road.\nLean true affection toward the Lord before the noon grows hot—\nDays like this, says Saami, return to no one's lot.\n\nSloka 5:\nAttitude can build a lover and introduce the Friend,\nOr toss the soul in blinding doubt where bloody tears won't end.\nDrop possessiveness and watch—householder or recluse—\nBoth sit free, says Saami, once the mind's own knot is loose.\n\nSloka 6:\nRun ten million busy deeds, yet thought drifts far and wide,\nPlaying rich man in one mood, poor worker deep inside.\nAmong true saints, says Saami, all ache and doubt depart—\nOne full Self shines everywhere, outside and in the heart.\n\nSloka 7:\nMindset weaves illusion's web, mindset cuts the cord,\nEmpties out a hollow shell or brims a golden hoard.\nWatch in spotless stillness, listen, Saami cries—\nLet go and it sleeps quiet; cling, it veils your very eyes.\n\nSloka 8:\nThought designs the sage, the clown, the sinner in the street,\nPaints the hypocrite, the gift, and holy river-seat.\nDrop every stiff belief and look, as Saami softly says—\nGod is never even one blink away from where you gaze.\n\nSloka 9:\nRestless outlook spins us through eight million fleeting lives,\nSteady outlook anchors mind where true affection thrives.\nTurn your face inside this shrine, says Saami, clear and whole—\nDirect sight shows the Complete Self shining as your soul.\n\nSloka 10:\nMindset drives us round the wheel of countless passing births,\nDiving blind in hidden deeps across uneasy earths.\nYet partnered with a living saint to practice calm and true—\nPure mindset, says Saami, carries straight to home with you.",
+    "translation_hindi": "श्लोक 1:\nसबको फल देती है सामी, अपनी ही भावना,\nवेद-पुराण भी कह गए, यही मूल बात सुनो ना;\nसाफ़-चमकता दर्पण मानो—\nसंतों ने सीधा लाकर, तेरे हाथ में रखा!\n\nश्लोक 2:\nभावना सबको सामी, अपना भाड़ा देय,\nसमझ-बूझ मन की खोट सारी बाहर लेय;\nभोर होते ही प्रीतम की ओर मोड़ सच्ची डोर—\nऐसा अनमोल दिन फिर कभी न आवे और!\n\nश्लोक 3:\nभावना से भूत-राक्षस, मानव और देवता होय,\nभावना से भक्त-ग्यानी, गुरु-अवधूत सोय;\nपति-पत्नी, गुरु-चेला, पूत-कपूत यही गढ़े—\nसामी! भागवतों ने इसी को सबका मूल सूत्र पढ़े!\n\nश्लोक 4:\nभावना सबको देती अपना-अपना हिसाब-भाड़ा,\nसामी समझ—अब छोड़ दे यह रोष और झगड़ा-राड़ा;\nभोर सवेरे साईं की ओर सच्ची लिव लगा ले—\nऐसा दिन फिर लौट न आवे, समय रहते संभाल ले!\n\nश्लोक 5:\nभावना ही भक्त को ले जाकर महबूब मिलावे,\nभावना ही भरम में डाले, लहू के आँसू रुलावे;\nमोह-ममता छोड़ समझ ले, सामी यही बखान—\nगृहस्थी हो या विरक्त, भावना बिन हो निदान!\n\nश्लोक 6:\nकरम करोड़ करे पर, भावना दसों दिशा भटके,\nकहीं बने अमीर-राजा, कहीं मज़दूर-सी अटके;\nसामी! साधु-संग मिलते ही संसो-शूल मिटे—\nअंदर-बाहर एक ही आतम भरपूर दिखे!\n\nश्लोक 7:\nभावना ही भरम गढ़े, भावना ही भरम काटे,\nभावना सूना-ख़ाली करे, या सुमेरु भरकर बाँटे;\nनिर्मल ध्यान धर देख ले, सामी कहे पुकार—\nछोड़ो तो शांत सो जाए, पकड़ो तो आँख की दीवार!\n\nश्लोक 8:\nभावना ही ग्यान-ध्यान, यही मूरख-मसखरा होय,\nपापी-पाखंडी भी यही, दान-स्नान भी सोय;\nसब ईमान-ज़िद छोड़ देख, सामी कहे बखान—\nएक पल भी दूर नहीं बैठा तेरा भगवान!\n\nश्लोक 9:\nभावना ही भटकावे चौरासी लाख जून में,\nभावना ही मन अचल करे, सच्ची धुन-लगन में;\nभीतर की मड़ही में मुँह मोड़, सामी देखो निज-धाम—\nयही लखावे प्रत्यक्ष, पूरन आतम-राम!\n\nश्लोक 10:\nभावना चौरासी के चक्कर में रोज़ भटकाती है,\nग़ैब के अंधेरे में खप-खपकर गोते खिलाती है;\nपर साधु-संग मिल, साधना की कमाई करे जो—\nसामी! वही शुद्ध भावना, परम पद पहुँचा दे हो!",
+    "translation_english": "Sloka 1:\nEvery soul reaps fruit shaped straight by its own thought,\nThis root truth the Vedas and Puranas long have taught.\nPolished bright and crystal clean—\nA ready mirror sits right in your hand to be seen.\n\nSloka 2:\nAttitude pays every heart the exact wage it earned,\nScour deceit out cleanly once the lesson has been learned.\nEarly in the morning bend true longing toward the Lord—\nSuch a golden day, says Saami, never rolls forward once more.\n\nSloka 3:\nMindset shapes the ghost, the demon, mortal, and the god,\nMindset draws the mystic, sage, and wanderer on the road.\nSpouse and guru, loyal child or rebel on the floor—\nGod-knowers name this single thread, says Saami, as the core.\n\nSloka 4:\nYour own stance settles fairly every penny you are owed,\nDrop your wrath and shouting fights along the dusty road.\nLean true affection toward the Lord before the noon grows hot—\nDays like this, says Saami, return to no one's lot.\n\nSloka 5:\nAttitude can build a lover and introduce the Friend,\nOr toss the soul in blinding doubt where bloody tears won't end.\nDrop possessiveness and watch—householder or recluse—\nBoth sit free, says Saami, once the mind's own knot is loose.\n\nSloka 6:\nRun ten million busy deeds, yet thought drifts far and wide,\nPlaying rich man in one mood, poor worker deep inside.\nAmong true saints, says Saami, all ache and doubt depart—\nOne full Self shines everywhere, outside and in the heart.\n\nSloka 7:\nMindset weaves illusion's web, mindset cuts the cord,\nEmpties out a hollow shell or brims a golden hoard.\nWatch in spotless stillness, listen, Saami cries—\nLet go and it sleeps quiet; cling, it veils your very eyes.\n\nSloka 8:\nThought designs the sage, the clown, the sinner in the street,\nPaints the hypocrite, the gift, and holy river-seat.\nDrop every stiff belief and look, as Saami softly says—\nGod is never even one blink away from where you gaze.\n\nSloka 9:\nRestless outlook spins us through eight million fleeting lives,\nSteady outlook anchors mind where true affection thrives.\nTurn your face inside this shrine, says Saami, clear and whole—\nDirect sight shows the Complete Self shining as your soul.\n\nSloka 10:\nMindset drives us round the wheel of countless passing births,\nDiving blind in hidden deeps across uneasy earths.\nYet partnered with a living saint to practice calm and true—\nPure mindset, says Saami, carries straight to home with you.",
+    "sloka_cards": [
+      {
+        "sloka_num": 1,
+        "line_indices": [
+          0,
+          1,
+          2
+        ],
+        "source_ref": "san_0570 book p.201 (PDF p.216), Bhavna (Alif) #1",
+        "full_hi": "सबको फल देती है सामी, अपनी ही भावना,\nवेद-पुराण भी कह गए, यही मूल बात सुनो ना;\nसाफ़-चमकता दर्पण मानो—\nसंतों ने सीधा लाकर, तेरे हाथ में रखा!",
+        "full_en": "Every soul reaps fruit shaped straight by its own thought,\nThis root truth the Vedas and Puranas long have taught.\nPolished bright and crystal clean—\nA ready mirror sits right in your hand to be seen.",
+        "explanation_hi": "संसार के व्यवहार में हमें अक्सर बाहरी दुनिया नहीं, बल्कि अपनी ही भावना का दर्पण दिखाई देता है।",
+        "explanation_en": "Scriptures do not mystify life; they hand you a clean mirror showing your own mindset returning as fruit."
+      },
+      {
+        "sloka_num": 2,
+        "line_indices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "source_ref": "san_0570 book p.201 (PDF p.216), Bhavna (Alif) #2",
+        "full_hi": "भावना सबको सामी, अपना भाड़ा देय,\nसमझ-बूझ मन की खोट सारी बाहर लेय;\nभोर होते ही प्रीतम की ओर मोड़ सच्ची डोर—\nऐसा अनमोल दिन फिर कभी न आवे और!",
+        "full_en": "Attitude pays every heart the exact wage it earned,\nScour deceit out cleanly once the lesson has been learned.\nEarly in the morning bend true longing toward the Lord—\nSuch a golden day, says Saami, never rolls forward once more.",
+        "explanation_hi": "समय रहते मन की खोट निकालकर प्रभु की ओर मुड़ जाना ही आज के दिन का सच्चा सदुपयोग है।",
+        "explanation_en": "Clear out deceit today and bend your morning toward the Beloved—lost days never pay a refund."
+      },
+      {
+        "sloka_num": 3,
+        "line_indices": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "source_ref": "san_0570 book p.202 (PDF p.217), Bhavna (Be) #1",
+        "full_hi": "भावना से भूत-राक्षस, मानव और देवता होय,\nभावना से भक्त-ग्यानी, गुरु-अवधूत सोय;\nपति-पत्नी, गुरु-चेला, पूत-कपूत यही गढ़े—\nसामी! भागवतों ने इसी को सबका मूल सूत्र पढ़े!",
+        "full_en": "Mindset shapes the ghost, the demon, mortal, and the god,\nMindset draws the mystic, sage, and wanderer on the road.\nSpouse and guru, loyal child or rebel on the floor—\nGod-knowers name this single thread, says Saami, as the core.",
+        "explanation_hi": "हर पद, रिश्ता और भूमिका मन की अपनी रचना है; इस मूल धागे को देख लेना ही विवेक है।",
+        "explanation_en": "Every role—saint or demon, teacher or pupil—hangs on the single thread of mental framing."
+      },
+      {
+        "sloka_num": 4,
+        "line_indices": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "source_ref": "san_0570 book p.202 (PDF p.217), Bhavna (Be) #2",
+        "full_hi": "भावना सबको देती अपना-अपना हिसाब-भाड़ा,\nसामी समझ—अब छोड़ दे यह रोष और झगड़ा-राड़ा;\nभोर सवेरे साईं की ओर सच्ची लिव लगा ले—\nऐसा दिन फिर लौट न आवे, समय रहते संभाल ले!",
+        "full_en": "Your own stance settles fairly every penny you are owed,\nDrop your wrath and shouting fights along the dusty road.\nLean true affection toward the Lord before the noon grows hot—\nDays like this, says Saami, return to no one's lot.",
+        "explanation_hi": "क्रोध और कलह समय गँवाते हैं; सुबह-सुबह प्रभु की ओर मुड़ना जीवन को सार्थक कर देता है।",
+        "explanation_en": "Dropping petty quarrels frees the day for wholehearted devotion before life's chance slips away."
+      },
+      {
+        "sloka_num": 5,
+        "line_indices": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "source_ref": "san_0570 book p.203 (PDF p.218), Bhavna (Be) #3",
+        "full_hi": "भावना ही भक्त को ले जाकर महबूब मिलावे,\nभावना ही भरम में डाले, लहू के आँसू रुलावे;\nमोह-ममता छोड़ समझ ले, सामी यही बखान—\nगृहस्थी हो या विरक्त, भावना बिन हो निदान!",
+        "full_en": "Attitude can build a lover and introduce the Friend,\nOr toss the soul in blinding doubt where bloody tears won't end.\nDrop possessiveness and watch—householder or recluse—\nBoth sit free, says Saami, once the mind's own knot is loose.",
+        "explanation_hi": "मन की यही शक्ति बाँधती भी है और मिलाती भी है; गृहस्थ और साधु दोनों के लिए मुक्ति मोह-त्याग में है।",
+        "explanation_en": "The very faculty that unites you with love can drown you in illusion—freedom rests in dropping clinging."
+      },
+      {
+        "sloka_num": 6,
+        "line_indices": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "source_ref": "san_0570 book p.203 (PDF p.218), Bhavna (Be) #4",
+        "full_hi": "करम करोड़ करे पर, भावना दसों दिशा भटके,\nकहीं बने अमीर-राजा, कहीं मज़दूर-सी अटके;\nसामी! साधु-संग मिलते ही संसो-शूल मिटे—\nअंदर-बाहर एक ही आतम भरपूर दिखे!",
+        "full_en": "Run ten million busy deeds, yet thought drifts far and wide,\nPlaying rich man in one mood, poor worker deep inside.\nAmong true saints, says Saami, all ache and doubt depart—\nOne full Self shines everywhere, outside and in the heart.",
+        "explanation_hi": "अमीर और मज़दूर का भेद मन की भूमिका है; सत्संग में दृष्टि बदलते ही भीतर-बाहर एक ही आत्मा झलकती है।",
+        "explanation_en": "Rags and riches live inside perspective; saintly company heals the ache and reveals one Self everywhere."
+      },
+      {
+        "sloka_num": 7,
+        "line_indices": [
+          29,
+          30,
+          31,
+          32
+        ],
+        "source_ref": "san_0570 book p.203 (PDF p.218), Bhavna (Be) #5",
+        "full_hi": "भावना ही भरम गढ़े, भावना ही भरम काटे,\nभावना सूना-ख़ाली करे, या सुमेरु भरकर बाँटे;\nनिर्मल ध्यान धर देख ले, सामी कहे पुकार—\nछोड़ो तो शांत सो जाए, पकड़ो तो आँख की दीवार!",
+        "full_en": "Mindset weaves illusion's web, mindset cuts the cord,\nEmpties out a hollow shell or brims a golden hoard.\nWatch in spotless stillness, listen, Saami cries—\nLet go and it sleeps quiet; cling, it veils your very eyes.",
+        "explanation_hi": "मन की धारणा दुधारी तलवार है—वही भ्रम खड़ा करती है और समझ आते ही उसे काटकर शांत हो जाती है।",
+        "explanation_en": "Perspective cuts both ways: it builds illusions and slices them down, blinding you only while you grip it."
+      },
+      {
+        "sloka_num": 8,
+        "line_indices": [
+          34,
+          35,
+          36,
+          37
+        ],
+        "source_ref": "san_0570 book p.204 (PDF p.219), Bhavna (Be) #6",
+        "full_hi": "भावना ही ग्यान-ध्यान, यही मूरख-मसखरा होय,\nपापी-पाखंडी भी यही, दान-स्नान भी सोय;\nसब ईमान-ज़िद छोड़ देख, सामी कहे बखान—\nएक पल भी दूर नहीं बैठा तेरा भगवान!",
+        "full_en": "Thought designs the sage, the clown, the sinner in the street,\nPaints the hypocrite, the gift, and holy river-seat.\nDrop every stiff belief and look, as Saami softly says—\nGod is never even one blink away from where you gaze.",
+        "explanation_hi": "पाप-पुण्य और मूर्ख-ज्ञानी के लेबल मन के चश्मे हैं; ज़िद हटते ही ईश्वर पलक झपके बिना पास दिखता है।",
+        "explanation_en": "Good, bad, sage, and clown are labels painted by thought; drop rigid dogma and God stands right here."
+      },
+      {
+        "sloka_num": 9,
+        "line_indices": [
+          39,
+          40,
+          41,
+          42
+        ],
+        "source_ref": "san_0570 book p.204 (PDF p.219), Bhavna (Be) #7",
+        "full_hi": "भावना ही भटकावे चौरासी लाख जून में,\nभावना ही मन अचल करे, सच्ची धुन-लगन में;\nभीतर की मड़ही में मुँह मोड़, सामी देखो निज-धाम—\nयही लखावे प्रत्यक्ष, पूरन आतम-राम!",
+        "full_en": "Restless outlook spins us through eight million fleeting lives,\nSteady outlook anchors mind where true affection thrives.\nTurn your face inside this shrine, says Saami, clear and whole—\nDirect sight shows the Complete Self shining as your soul.",
+        "explanation_hi": "जिस मन की धारणा बाहर भटकाती है, उसी का मुख भीतर मोड़ते ही वह पूर्ण आत्मा का प्रत्यक्ष दर्पण बन जाती है।",
+        "explanation_en": "The same mind that chases endless rounds turns into direct vision the moment you face inward."
+      },
+      {
+        "sloka_num": 10,
+        "line_indices": [
+          44,
+          45,
+          46,
+          47
+        ],
+        "source_ref": "san_0570 book p.204 (PDF p.219), Bhavna (Be) #8",
+        "full_hi": "भावना चौरासी के चक्कर में रोज़ भटकाती है,\nग़ैब के अंधेरे में खप-खपकर गोते खिलाती है;\nपर साधु-संग मिल, साधना की कमाई करे जो—\nसामी! वही शुद्ध भावना, परम पद पहुँचा दे हो!",
+        "full_en": "Mindset drives us round the wheel of countless passing births,\nDiving blind in hidden deeps across uneasy earths.\nYet partnered with a living saint to practice calm and true—\nPure mindset, says Saami, carries straight to home with you.",
+        "explanation_hi": "जब भटकी हुई धारणा साधु-संग से शुद्ध होती है, तब बंधन की वही जंजीर मुक्ति की सीढ़ी बन जाती है।",
+        "explanation_en": "Refined in saintly company, the very attitude that kept plunging you under becomes the ladder home."
+      }
+    ],
+    "commentary": "भावना (दृष्टिकोण और मानसिक धारणा) प्रकरण के दसों श्लोकों में संत सामी दिखाते हैं कि मनुष्य की समूची दुनिया—सुख-दुख, अमीर-मज़दूर, पाप-पुण्य, गुरु-चेला और यहाँ तक कि स्वर्ग-नरक—उसकी अपनी ही 'भावना' (मानसिक कल्पना) से बनती और मिटती है। निर्मल साधु-संग में यह धारणा शुद्ध होकर पूर्ण आत्मा का दर्पण बन जाती है।",
+    "tags": [
+      "bhavna",
+      "attitude",
+      "equanimity",
+      "advaita",
+      "vedanta",
       "part-1"
     ]
   }
