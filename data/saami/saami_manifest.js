@@ -150,10 +150,10 @@ window.SAAMI_MANIFEST = [
     "genre_label": "अज्ञानी (अलिफ़/बे)",
     "id": 8,
     "title": "अज्ञानी प्रकरण 1: अचरजु हिकु आहे, सामीअ खे हिन जीअ जो",
-    "theme": "अज्ञान की नींद, बगुला-हंस विवेक और वेदांत-सार (भाग 1, अलिफ़ 1–55 सम्पूर्ण)",
-    "theme_en": "Sleep of Ignorance, Crane-and-Swan Discernment and Vedantic Essence (Alif #1–55 Complete)",
+    "theme": "घट-आकाश महा-आकाश, समता और निर्भय आत्म-दर्शन (भाग 1, अलिफ़ 1–55 व बे 1–36)",
+    "theme_en": "Pot-Space and Infinite Sky, Equanimity and Fearless Self-Vision (Alif #1–55 & Be #1–36)",
     "first_line": "अचरजु हिकु आहे, सामीअ खे हिन जीअ जो,",
-    "sloka_count": 55,
+    "sloka_count": 91,
     "tags": [
       "agyani",
       "ignorance",
