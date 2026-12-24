@@ -222,5 +222,25 @@ window.SAAMI_MANIFEST = [
       "vedanta",
       "part-1"
     ]
+  },
+  {
+    "uid": "saami_ang_12_gurmukh",
+    "poet": "saami",
+    "genre": "gurmukh",
+    "genre_label": "गुरमुख (Gurmukh)",
+    "id": 12,
+    "title": "गुरमुख (अलिफ़) — The Guru-Centered Seeker",
+    "theme": "गुरु-ज्ञान, पांच विकार-विजय, बेगमपुरा, निर्वाण-नगाड़ा व सुई-पाहू अभेद (भाग 1, 24 प्रमाणित श्लोक)",
+    "theme_en": "Guru-Wisdom, Victory over the Five Foes, Begampura, Nirvana's Drum & Needle-Eye Oneness (Part 1, 24 verified slokas)",
+    "first_line": "वेदांतनि वखाणु, कियो सुतह सरूप जो,",
+    "sloka_count": 24,
+    "tags": [
+      "गुरमुख",
+      "गुरु",
+      "विवेक",
+      "बेगमपुरा",
+      "निर्वाण",
+      "अद्वैत"
+    ]
   }
 ];
