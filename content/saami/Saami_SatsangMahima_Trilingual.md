@@ -4,7 +4,7 @@
 
 - **Theme:** सत्संग का अद्वितीय मार्ग, रोम-रोम में दर्शन और जनक-सनक-शुकदेव-दत्त की साखी (भाग 1, अलिफ़ श्लोक 1–12) / Glory of Holy Company, Seeing the Beloved in Every Pore & Ancient Sages (Part 1, Alif Slokas 1–12)
 - **Source:** san_0570 Part 1 (Vol. 2), book pp. 23–26 (PDF pp. 243–246), Satsang Mahima (Alif) #1–12
-- **Slokas:** 92
+- **Slokas:** 116
 
 ### मूल रचना एवं त्रिभाषी शब्दार्थ (Original Text & Word-by-Word Gloss)
 
@@ -4629,6 +4629,1177 @@ Settling down as citizens of Begampura's sorrowless ward!
 
 — [श्लोक 96]
 
+#### श्लोक 97 (san_0570 book p.55 (PDF p.275), Satsang Mahima (Alif) #97)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> जनि लिव लाई, सामी साध संगति सां,
+> ताति तनी जी मन मूं, मिटी पराई,
+> रही न राई, चिंता चाह अंदर में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जिन्होंने लगन लगाई सामी, साधु-संगति के साथ,
+पराई तपन और जलन मिटी, शांत हुई दिन-रात;
+भीतर राई बराबर भी—
+कोई चिंता या चाह न बची, खुला प्रेम-प्रभात!
+
+**Full English Meaning:**
+Tie steady affection warmly onto good saints' street,
+Alien fever leaves the mind cool past every heat.
+Not one mustard-seed—
+Of fret or chasing stays inside, says Saami, wholly freed.
+
+**व्याख्या (Hindi Explanation):** सत्संग की लगन लगते ही भीतर की जलन शांत हो जाती है और राई भर भी चिंता नहीं बचती।
+
+**Explanation (English):** True fellowship cools borrowed fevers until not a mustard-seed of anxiety survives indoors.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> जनि लिव लाई, सामी साध संगति सां,
+**हिन्दी शब्दार्थ:** जनि (जिन्होंने (सापेक्ष बहु.)) लिव (लिव, एकाग्र तल्लीनता) लाई (लगाकर, जोड़कर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** jani (those who (ergative)) liva (absorbed love, steady focus) lāī (fixing, attaching), sāmī (poet-signature honoring his guru) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिन्होंने सच्ची साधु-संगति से अपनी लगन जोड़ ली,
+**English Line Meaning:** Those who tied steady longing to saintly company, says Saami,
+
+> ताति तनी जी मन मूं, मिटी पराई,
+**हिन्दी शब्दार्थ:** ताति (तपन, ऊष्मा, दाह) तनी (उनका, शरीर-मन का) जी (की (स्त्रीलिंग संबंध)) मन (हृदय, अंतःकरण) मूं (भीतर से, में से), मिटी (मिट गई (स्त्री.)) पराई (परायापन, अन्यता),
+**English Gloss:** tāti (fever, heat, burning) tanī (their, alien) jī (of (fem.)) mana (mind, heart) mūṁ (from inside, out of), miṭī (vanished (fem.)) parāī (otherness, what is another's),
+**हिन्दी पंक्ति-अर्थ:** उनके मन से पराई जलन और तपन सदा के लिए मिट गई,
+**English Line Meaning:** Watched every fever of alien longing die out from their minds;
+
+> रही न राई, चिंता चाह अंदर में।
+**हिन्दी शब्दार्थ:** रही (रही (स्त्री.)) न (नहीं, मत) राई (सरसों-कण बराबर, ज़रा-सी), चिंता (चिंता, उद्वेग, फ़िक्र) चाह (कामना, इच्छा, लालसा) अंदर (भीतर, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** rahī (remained (fem.)) na (not, do not) rāī (mustard-seed's speck), ciṁtā (worry, anxiety) cāha (craving, longing, desire) aṁdara (inside, within) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** अब भीतर राई के दाने के बराबर भी चिंता या चाह बाकी नहीं बची!
+**English Line Meaning:** Not a single mustard-seed of worry or craving stayed inside!
+
+— [श्लोक 97]
+
+#### श्लोक 98 (san_0570 book p.55 (PDF p.275), Satsang Mahima (Alif) #98)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> जिनिनि लाई ख़ाक, सिर ते साध संगति जी,
+> सहजी सुखु सरूप जो, माणिनि सी मुशताक़,
+> ॿुधी तन जा वाक, सहजी मनु सीतलु थियो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सिर पे धूल लगाई जिन्होंने, साधु-संगति की पाक,
+सहज सरूप-सुख भोगते, जैसे आशिक़ मुशताक़;
+सुनकर उनके मीठे वचन—
+मन बिना जतन ही शीतल हुआ, बुझ गई सारी आग!
+
+**Full English Meaning:**
+Brush humble dust from saintly courtyards warm across your brow,
+Ardent lovers savor easy Being glowing here and now.
+Just hearing their plain words—
+Cools the burning chest at once without a single sword.
+
+**व्याख्या (Hindi Explanation):** विनम्रता से धूल माथे लगाते ही संत-वाणी सुनने से मन बिना किसी जटिल विधि के शीतल हो जाता है।
+
+**Explanation (English):** Humility opens the ear—just listening in good company cools a fevered heart effortlessly.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> जिनिनि लाई ख़ाक, सिर ते साध संगति जी,
+**हिन्दी शब्दार्थ:** जिनिनि (जिन्होंने, जिन साधकों ने) लाई (लगाकर, जोड़कर) ख़ाक (राख, धूल), सिर (सिर, मस्तक (केश)) ते (पर, के ऊपर (परसर्ग)) साध (संत, साधु) संगति (संगत, सत्संग) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** jinini (those who) lāī (fixing, attaching) ḵhāka (dust, ash), sira (head, crown) te (upon, on) sādha (saint, holy one) saṁgati (fellowship, company) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** जिन्होंने साधु-संगति की पावन धूल अपने सिर-माथे पर लगाई,
+**English Line Meaning:** Those who brushed the sacred dust of saintly company onto their heads,
+
+> सहजी सुखु सरूप जो, माणिनि सी मुशताक़,
+**हिन्दी शब्दार्थ:** सहजी (सहज ही, सरलता से) सुखु (आनंद, सुख (पुल्लिंग)) सरूप (निज स्वरूप, असली तत्त्व) जो (का (पुल्लिंग संबंध) / वह जो), माणिनि (भोगते हैं, आनंद लेते हैं) सी (उन सबको, वे सब) मुशताक़ (आतुर, उत्सुक, अनन्य प्रेमी),
+**English Gloss:** sahajī (effortlessly, naturally) sukhu (bliss, peace) sarūpa (true nature, essential Self) jo (of (masc.) / who), māṇini (enjoy, savor) sī (those very crusts) muśatāqa (ardent, eager lovers),
+**हिन्दी पंक्ति-अर्थ:** वे आतुर प्रेमी सहज ही अपने शुद्ध स्वरूप का आनंद भोगने लगे,
+**English Line Meaning:** Savor effortlessly the bliss of pure Being like ardent lovers;
+
+> ॿुधी तन जा वाक, सहजी मनु सीतलु थियो।
+**हिन्दी शब्दार्थ:** ॿुधी (सुनकर, सुनी (स्त्री.)) तन (शरीर, अंतस्तल) जा (के (बहुवचन संबंध)) वाक (वचन, उपदेश (बहुवचन)), सहजी (सहज ही, सरलता से) मनु (चित्त, मन (पुल्लिंग)) सीतलु (शीतल, परम शांत) थियो (हुआ (होना का भूतकाल))।
+**English Gloss:** ɓudhī (heard, listened (fem.)) tana (body, frame) jā (of (masc. pl.)) vāka (words, utterances), sahajī (effortlessly, naturally) manu (mind (masc.)) sītalu (cool, deeply serene) thiyo (became, came to be).
+**हिन्दी पंक्ति-अर्थ:** उनके वचन सुनते ही मन बिना प्रयास परम शीतल हो गया!
+**English Line Meaning:** Simply hearing their clear speech cooled the restless mind at once!
+
+— [श्लोक 98]
+
+#### श्लोक 99 (san_0570 book p.55 (PDF p.275), Satsang Mahima (Alif) #99)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> जिनिनि लाई ख़ाक, सिर ते साध संगति जी,
+> सामी सुखु सरूप जो, माणिनि सी मुशताक़,
+> मुकता थिया मनन कों, लन जा खोली ताक,
+> बोलिनि अलेप वाक, सिआउक़ संसे री।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+साधु-संग की धूलि माथे लगाई जिन्होंने यार,
+सामी! सरूप-सुख भोगते वे, आशिक़ सरस अपार;
+बंद ताक खोलकर मनन से मुक्त हुए तमाम—
+बोलें निर्लेप वाक, न कोई संसो-काम!
+
+**Full English Meaning:**
+Touch saints' bright courtyard dust softly to your crown,
+Ardent lovers taste pure Being past the spinning town.
+Opening stuck shutters wide, free of daydream flight—
+Spotless words pour out, says Saami, calm and bright.
+
+**व्याख्या (Hindi Explanation):** जब मन के बंद ताक खुलते हैं, तब वाणी स्वतः संदेह से मुक्त और निर्लेप हो जाती है।
+
+**Explanation (English):** Open the inner shutters and speech turns naturally clean, honest, and free of anxious doubt.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> जिनिनि लाई ख़ाक, सिर ते साध संगति जी,
+**हिन्दी शब्दार्थ:** जिनिनि (जिन्होंने, जिन साधकों ने) लाई (लगाकर, जोड़कर) ख़ाक (राख, धूल), सिर (सिर, मस्तक (केश)) ते (पर, के ऊपर (परसर्ग)) साध (संत, साधु) संगति (संगत, सत्संग) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** jinini (those who) lāī (fixing, attaching) ḵhāka (dust, ash), sira (head, crown) te (upon, on) sādha (saint, holy one) saṁgati (fellowship, company) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** जिन्होंने साधु-संगति की धूलि अपने माथे पर धारण की,
+**English Line Meaning:** Those who touched saintly courtyard dust onto their heads,
+
+> सामी सुखु सरूप जो, माणिनि सी मुशताक़,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुखु (आनंद, सुख (पुल्लिंग)) सरूप (निज स्वरूप, असली तत्त्व) जो (का (पुल्लिंग संबंध) / वह जो), माणिनि (भोगते हैं, आनंद लेते हैं) सी (उन सबको, वे सब) मुशताक़ (आतुर, उत्सुक, अनन्य प्रेमी),
+**English Gloss:** sāmī (poet-signature honoring his guru) sukhu (bliss, peace) sarūpa (true nature, essential Self) jo (of (masc.) / who), māṇini (enjoy, savor) sī (those very crusts) muśatāqa (ardent, eager lovers),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वे प्रेमी सहज ही स्वरूप का सुख भोगते हैं,
+**English Line Meaning:** Enjoy pure Being's calm sweetness as ardent lovers, says Saami;
+
+> मुकता थिया मनन कों, लन जा खोली ताक,
+**हिन्दी शब्दार्थ:** मुकता (बंधन-हीन, स्वतंत्र) थिया (हुए, बन गए (पु. बहु.)) मनन (मन-ख़यालों में) कों (से, के प्रति, को (परसर्ग)), लन (ललक, वृत्ति, तड़प) जा (के (बहुवचन संबंध)) खोली (खोलकर, भीतर झाँककर) ताक (किवाड़, पल्ले, द्वार-पट),
+**English Gloss:** mukatā (freed, released) thiyā (became (masc. pl.)) manana (in thoughts, minds) koṁ (from, toward, to), lana (craving, impulse) jā (of (masc. pl.)) kholī (opening, looking inside) tāka (shutters, doors),
+**हिन्दी पंक्ति-अर्थ:** भीतर के बंद किवाड़ खोलकर वे मन की कल्पनाओं से मुक्त हो गए,
+**English Line Meaning:** Swinging open inner shutters, they stepped free of mental spinning—
+
+> बोलिनि अलेप वाक, सिआउक़ संसे री।
+**हिन्दी शब्दार्थ:** बोलिनि (बोलते हैं (बहुवचन)) अलेप (निर्लेप, बेदाग़, अछूते) वाक (वचन, उपदेश (बहुवचन)), सिआउक़ (सत्यनिष्ठ, श्रद्धालु) संसे (संशय, दुविधा, भ्रम) री (रहित, बिना (सिंधी अव्यय))।
+**English Gloss:** bolini (speak, utter) alepa (spotless, untainted) vāka (words, utterances), siāuqa (faithful, sincere) saṁse (doubt, anxiety) rī (without, free from).
+**हिन्दी पंक्ति-अर्थ:** और अब बिना संशय के निर्लेप तथा सत्यनिष्ठ वाणी बोलते हैं!
+**English Line Meaning:** Speaking spotless, faithful words untouched by doubt!
+
+— [श्लोक 99]
+
+#### श्लोक 100 (san_0570 book p.56 (PDF p.276), Satsang Mahima (Alif) #100)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> जिनि सुञातो सचु, मिली साध संगति सां,
+> सदा तन जी मन में, बरे महबत मचु,
+> कढी कलिपित कचु, सामी चढ़िया सैर ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सत्य पहचाना जिन्होंने, साधु-संगति पाय,
+सदा मन भीतर प्रेम-अलाव, धधकता ही जाय;
+कच्ची कल्पना बाहर निकाल—
+सामी! आनंद की ऊँची सैर पे, मस्त उड़े आकाश!
+
+**Full English Meaning:**
+Spot Truth once clearly inside the saints' warm hall,
+Love's bright hearth-fire burns inside without a lull.
+Clearing every raw mirage—
+Upward, says Saami, you ride the open breeze.
+
+**व्याख्या (Hindi Explanation):** सत्य पहचानते ही प्रेम की आग कभी बुझती नहीं और कल्पना का कच्चापन अपने आप बाहर हो जाता है।
+
+**Explanation (English):** Real recognition lights an indoor hearth-fire that cooks away raw fantasy and never dies down.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> जिनि सुञातो सचु, मिली साध संगति सां,
+**हिन्दी शब्दार्थ:** जिनि (जिन, जिन्होंने) सुञातो (पहचान लिया, जाना) सचु (सत्य, परम सच), मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** jini (whom, those who) suñāto (recognized, knew directly) sacu (Truth, ultimate reality), milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** जिन्होंने साधु-संगति में जुड़कर सत्य को पहचान लिया,
+**English Line Meaning:** Those who recognized Truth inside saintly company,
+
+> सदा तन जी मन में, बरे महबत मचु,
+**हिन्दी शब्दार्थ:** सदा (हमेशा, सदैव) तन (शरीर, अंतस्तल) जी (की (स्त्रीलिंग संबंध)) मन (हृदय, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग), बरे (जलता रहता है, प्रदीप्त है) महबत (प्रेम, अनुराग, इश्क़) मचु (अलाव, धूनी, प्रबल अग्नि),
+**English Gloss:** sadā (always, eternally) tana (body, frame) jī (of (fem.)) mana (mind, heart) meṁ (in, within), bare (burns steady, blazes) mahabata (divine love, affection) macu (bonfire, blazing hearth),
+**हिन्दी पंक्ति-अर्थ:** उनके मन के भीतर सदा प्रेम का अलाव दहकता रहता है,
+**English Line Meaning:** Keep love's bright bonfire blazing nonstop inside their minds;
+
+> कढी कलिपित कचु, सामी चढ़िया सैर ते।
+**हिन्दी शब्दार्थ:** कढी (निकालकर, हटाकर) कलिपित (मनगढ़ंत, भ्रमजन्य, काल्पनिक) कचु (काँच, तुच्छ नाशवान वस्तु), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चढ़िया (चढ़े, आरोहित हुए) सैर (विहार, आनंद-भ्रमण, ऊँची उड़ान) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** kaḍhī (driving out, removing) kalipita (imagined, fabricated) kacu (worthless glass, cheap trinket), sāmī (poet-signature honoring his guru) caṛhiyā (ascended, rose) saira (joyful journey, open voyage) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** कल्पना का सारा कच्चापन निकाल फेंककर, सामी कहते हैं, वे ऊँची सैर पर चढ़ गए!
+**English Line Meaning:** Pulling out every raw fantasy, says Saami, they climbed onto joyful flight!
+
+— [श्लोक 100]
+
+#### श्लोक 101 (san_0570 book p.56 (PDF p.276), Satsang Mahima (Alif) #101)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> गुज़री सा गुज़री, बाक़ी रखु रहित सां,
+> वञी साध संगति में, सामी पऊ करी,
+> त परची पाणु पिरी, कढी वटनि हथ सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जो बीती सो बीती यार! बाक़ी रहणी से निभा,
+सामी! साधु-संग में जा, सिर झुक विनम्र हो जा;
+फिर ख़ुश होकर प्रीतम ख़ुद—
+तेरा हाथ पकड़, भव से बाहर खींच लेगा!
+
+**Full English Meaning:**
+Past is past! Keep what remains steady, clean, and true,
+Take the lowest seat beside good saints, says Saami, too.
+Smiling, the Beloved Himself—
+Reaches down to lift you clear out by the hand!
+
+**व्याख्या (Hindi Explanation):** बीती गलतियों का रोना बंद करें—बचे हुए जीवन को सच्ची रहणी और विनम्र सत्संग में सौंप दें।
+
+**Explanation (English):** Drop chewing on yesterday's mistakes—spend today cleanly at the saints' door and let Love lift you.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> गुज़री सा गुज़री, बाक़ी रखु रहित सां,
+**हिन्दी शब्दार्थ:** गुज़री (बीत गई, व्यतीत हुई) सा (वह (स्त्रीलिंग)) गुज़री (बीत गई, व्यतीत हुई), बाक़ी (शेष, बचा हुआ समय) रखु (बनाए रखो, निभाओ) रहित (आचरण, धर्म-निष्ठा, जीवन-रीति) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** guzarī (is past, slipped by) sā (she, that one (fem.)) guzarī (is past, slipped by), bāqī (remaining, left) rakhu (guard, keep steady) rahita (honest conduct, steady way) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** जो बीत गया सो बीत गया! अब बचा हुआ जीवन सच्चे आचरण के साथ बिताओ,
+**English Line Meaning:** What is past is past! Guard whatever remains in honest conduct,
+
+> वञी साध संगति में, सामी पऊ करी,
+**हिन्दी शब्दार्थ:** वञी (जाती है, टलती है) साध (संत, साधु) संगति (संगत, सत्संग) में (भीतर, स्थान-वाचक परसर्ग), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) पऊ (विनम्र, नीचे झुककर) करी (की, प्राप्त हुई),
+**English Gloss:** vañī (goes, escapes) sādha (saint, holy one) saṁgati (fellowship, company) meṁ (in, within), sāmī (poet-signature honoring his guru) paū (humble, lowliest) karī (gained, realized),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, साधु-संगति में जाकर विनम्र होकर बैठ जाओ,
+**English Line Meaning:** Go sit humbly inside saintly company, says Saami;
+
+> त परची पाणु पिरी, कढी वटनि हथ सां।
+**हिन्दी शब्दार्थ:** त (तो, तब) परची (परिचित होकर, रच-बसकर) पाणु (स्वयं, अपना आपा) पिरी (प्रिय, स्वामी, परमात्मा), कढी (निकालकर, हटाकर) वटनि (समेटते हैं, खरीदते हैं) हथ (हाथ) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** ta (then, so) paracī (attuned, intimately familiar) pāṇu (self, one's own Self) pirī (Beloved, gracious One), kaḍhī (driving out, removing) vaṭani (gather, take home) hatha (hand) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** तब प्रियतम स्वयं प्रसन्न होकर अपना हाथ बढ़ा तुम्हें बाहर निकाल लेंगे!
+**English Line Meaning:** Then the Beloved Himself will gladly reach out and pull you clear by hand!
+
+— [श्लोक 101]
+
+#### श्लोक 102 (san_0570 book p.56 (PDF p.276), Satsang Mahima (Alif) #102)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विधो जंहिं सती, पांहिंजो पाणु संगति में,
+> सो नकी वादीअ वधी, नकी घांटी मंझि घती,
+> सामी सुम्हियो सेज ते, कलिपित सभ कती,
+> बिना चेत चती, सल अभोठी सम जी।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जिसने सच्चा आपा सौंपा, साधु-संग के द्वार,
+न तो बढ़ा अभिमान में, न सिकुड़ा घाटी-भार;
+सब कल्पना काट सामी, सुख की सेज जा सोया—
+अस्वाद समता-मरम में, सहज निरद्वंद्व होया!
+
+**Full English Meaning:**
+Cast your honest self squarely inside saintly company,
+Neither puffed in pride nor pinched inside narrow misery.
+Cutting every daydream through, you sleep on peace's bed—
+Inside flavorless equanimity, says Saami, calm ahead.
+
+**व्याख्या (Hindi Explanation):** न सफलता पर फूलना, न तंगी में सिकुड़ना—समता का यह निश्चिंत मर्म ही सच्ची नींद देता है।
+
+**Explanation (English):** Neither boasting when ahead nor shrinking in tight passes—plain equanimity makes the softest bed.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विधो जंहिं सती, पांहिंजो पाणु संगति में,
+**हिन्दी शब्दार्थ:** विधो (डाल दिया (सिंधी: विझणु)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) सती (सत्य-निष्ठा, विवेक/वीर), पांहिंजो (अपना (निजवाचक)) पाणु (स्वयं, अपना आपा) संगति (संगत, सत्संग) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** vidho (cast, thrust) jaṁhiṁ (who, which (oblique)) satī (firm truth, resolve), pāṁhiṁjo (one's own) pāṇu (self, one's own Self) saṁgati (fellowship, company) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** जिसने अपने आप को सच्ची श्रद्धा से संगति में समर्पित कर दिया,
+**English Line Meaning:** Whoever truly cast himself inside the saints' circle,
+
+> सो नकी वादीअ वधी, नकी घांटी मंझि घती,
+**हिन्दी शब्दार्थ:** सो (वह, वही) नकी (न तो ... न ही) वादीअ (फैलाव, अहंकार-विस्तार) वधी (बढ़कर, विस्तार पाकर), नकी (न तो ... न ही) घांटी (संकीर्ण दर्रा, तंग घाटी) मंझि (भीतर, के बीच में) घती (सिकुड़ा, फँसा, गिरा),
+**English Gloss:** so (that one, he) nakī (neither ... nor) vādīa (swelling pride, valley) vadhī (growing, expanding), nakī (neither ... nor) ghāṁṭī (narrow pass, gorge) maṁjhi (within, inside) ghatī (squeezed, shrank down),
+**हिन्दी पंक्ति-अर्थ:** वह न अहं में फूलकर बढ़ा और न दुख के संकरे दर्रे में दबा,
+**English Line Meaning:** Neither swelled wide with pride nor shrank squeezed inside narrow passes;
+
+> सामी सुम्हियो सेज ते, कलिपित सभ कती,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुम्हियो (सो गया, विश्राम पाया) सेज (शय्या, विश्राम-आसन) ते (पर, के ऊपर (परसर्ग)), कलिपित (मनगढ़ंत, भ्रमजन्य, काल्पनिक) सभ (सब, समस्त) कती (काटती/काटने का उस्तरा),
+**English Gloss:** sāmī (poet-signature honoring his guru) sumhiyo (slept peacefully) seja (couch, resting bed) te (upon, on), kalipita (imagined, fabricated) sabha (all, every) katī (cutting, razor-blade),
+**हिन्दी पंक्ति-अर्थ:** सारी कल्पना काटकर, सामी कहते हैं, वह सुख की सेज पर निश्चिंत सो गया—
+**English Line Meaning:** Slicing every fantasy away, he slept easy on joy's couch, says Saami—
+
+> बिना चेत चती, सल अभोठी सम जी।
+**हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) चेत (स्मृति, चंचल सुध-बुध) चती (बावली, पागल (कुतिया)), सल (मर्म, गहरा रहस्य) अभोठी (स्वाद-रहित, निष्पक्ष, समरस) सम (समभाव, समान) जी (की (स्त्रीलिंग संबंध))।
+**English Gloss:** binā (without, other than) ceta (old memory, mind's chatter) catī (rabid, mad), sala (secret, inner mystery) abhoṭhī (flavorless, neutral poise) sama (equanimity, equal) jī (of (fem.)).
+**हिन्दी पंक्ति-अर्थ:** बिना खट्टे-मीठे स्वाद के द्वंद्व में पड़े समता के शांत मर्म में लीन हो गया!
+**English Line Meaning:** Tasting the flavorless mystery of pure equanimity!
+
+— [श्लोक 102]
+
+#### श्लोक 103 (san_0570 book p.57 (PDF p.277), Satsang Mahima (Alif) #103)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> रखियो जंहिं नातो, सिर ते साध संगति जो,
+> भगति हारु ॻिचीअ में, पोई तंहिं पातो,
+> सामी सुपिरिनि खे, सभु घटि सुञातो,
+> वाती न वातो, शेवक थी शेवा करे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+जिसने सिर-माथे धरा, साधु-संग का नाता,
+भक्ति का सुंदर हार उसने, गले में पिरो के डाला;
+सामी! हर घट में उसने, प्रीतम को पहचाना—
+मुख से न कुछ बखान, चुप सेवक बन सेवा जाना!
+
+**Full English Meaning:**
+Carry the kinship of good saints proudly on your crown,
+Love's sweet garland drapes your neck past every fret in town.
+Spotting the Beloved inside every beating heart—
+Zero bragging on his tongue, says Saami, serving plays its part.
+
+**व्याख्या (Hindi Explanation):** सच्ची भक्ति ढिंढोरा नहीं पीटती; वह हर हृदय में प्रभु को पहचानकर चुपचाप सेवा करती है।
+
+**Explanation (English):** Real devotion talks less and washes more dishes—recognizing the Beloved inside everyone it meets.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> रखियो जंहिं नातो, सिर ते साध संगति जो,
+**हिन्दी शब्दार्थ:** रखियो (रखा, धारण किया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) नातो (रिश्ता, संबंध, लगन-डोर), सिर (सिर, मस्तक (केश)) ते (पर, के ऊपर (परसर्ग)) साध (संत, साधु) संगति (संगत, सत्संग) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** rakhiyo (kept, observed) jaṁhiṁ (who, which (oblique)) nāto (kinship, bond), sira (head, crown) te (upon, on) sādha (saint, holy one) saṁgati (fellowship, company) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** जिसने साधु-संगति के नाते को अपने सिर-माथे पर धारण किया,
+**English Line Meaning:** Whoever wore the bond of saintly company like a crown,
+
+> भगति हारु ॻिचीअ में, पोई तंहिं पातो,
+**हिन्दी शब्दार्थ:** भगति (निष्काम ईश्वर-प्रेम, साधना) हारु (गले का हार) ॻिचीअ (गर्दन, गले से) में (भीतर, स्थान-वाचक परसर्ग), पोई (पिरोकर, गूँथकर) तंहिं (उसने, उस (तिर्यक)) पातो (पाया, प्राप्त किया),
+**English Gloss:** bhagati (devotion, bhakti) hāru (garland, necklace) ɠicīa (neck, throat (obl.)) meṁ (in, within), poī (stringing, threading) taṁhiṁ (that one, he/she) pāto (obtained, reached),
+**हिन्दी पंक्ति-अर्थ:** उसने अपने गले में भक्ति का पावन हार पिरोकर पहन लिया,
+**English Line Meaning:** Strung and slipped devotion's bright garland around his neck;
+
+> सामी सुपिरिनि खे, सभु घटि सुञातो,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुपिरिनि (प्रियतम, प्रभु) खे (को (कर्म/संप्रदान परसर्ग)), सभु (सब कुछ, संपूर्ण) घटि (हृदय, देह-पात्र) सुञातो (पहचान लिया, जाना),
+**English Gloss:** sāmī (poet-signature honoring his guru) supirini (the Beloved) khe (to, toward), sabhu (everything, wholly) ghaṭi (heart, vessel) suñāto (recognized, knew directly),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसने हर हृदय के भीतर प्रियतम को पहचान लिया,
+**English Line Meaning:** Recognizing the Beloved inside every single heart, says Saami—
+
+> वाती न वातो, शेवक थी शेवा करे।
+**हिन्दी शब्दार्थ:** वाती (मुख से, बोली में) न (नहीं, मत) वातो (बोल-चाल, डींग, बखान), शेवक (दास, विनम्र सेवक) थी (हुई / होकर) शेवा (निस्वार्थ सेवा, टहल) करे (करके / करता है)।
+**English Gloss:** vātī (from the lips, aloud) na (not, do not) vāto (boasting, speech), śevaka (humble servant) thī (became, was (fem.)) śevā (selfless service) kare (having done / makes).
+**हिन्दी पंक्ति-अर्थ:** और मुँह से ज़रा भी डींग न मारते हुए वह सच्चा सेवक बनकर सेवा करता रहता है!
+**English Line Meaning:** He serves quietly without bragging a single boast from his lips!
+
+— [श्लोक 103]
+
+#### श्लोक 104 (san_0570 book p.57 (PDF p.277), Satsang Mahima (Alif) #104)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को जाणे, मरुदु सिख मरम खे,
+> जो मिली साध संगति सां, पसरियो घरि आणे,
+> हली हथु छॾी करे, भगवंत जी भाणे,
+> सुम्हे पटु ताणे, सामी सुखपत सेज ते।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला कोई वीर शिष्य, इस मर्म को जाणे,
+साधु-संग मिल अपने ही घर में आराम बिछाणे;
+प्रभु की मर्ज़ी पे हाथ छोड़, सब ज़िद को हटा—
+चादर तान सुख की सेज पे सामी, बेफ़िकर सो जा!
+
+**Full English Meaning:**
+Only a rare brave student grasps the secret to the bone:
+Beside good saints you finally rest easy in your own home.
+Dropping frantic steering into God's calm care—
+Sheet tucked warm, says Saami, sleeping deep past fret and glare.
+
+**व्याख्या (Hindi Explanation):** जिसने अपने काम प्रभु की रज़ा पर छोड़ दिए, वही सच्चे अर्थों में चद्दर तानकर निश्चिंत सो सकता है।
+
+**Explanation (English):** Hand the steering wheel back to God, pull up the blanket, and sleep like a child.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को जाणे, मरुदु सिख मरम खे,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) जाणे (जानता है, जानते हुए भी), मरुदु (साहसी वीर, समर्थ पुरुष) सिख (शिष्य, साधक) मरम (मर्म, विवेक, समझ) खे (को (कर्म/संप्रदान परसर्ग)),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) jāṇe (knows, even knowing), marudu (valiant, brave one) sikha (disciple, student) marama (insight, secret meaning, discernment) khe (to, toward),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला वीर शिष्य ही इस गहरे मर्म को समझ पाता है,
+**English Line Meaning:** Only one rare brave disciple grasps this secret core,
+
+> जो मिली साध संगति सां, पसरियो घरि आणे,
+**हिन्दी शब्दार्थ:** जो (का (पुल्लिंग संबंध) / वह जो) मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), पसरियो (विश्राम पाया, चैन से बैठा) घरि (घर में, निज धाम में) आणे (लाकर, अपने भीतर ठहराकर),
+**English Gloss:** jo (of (masc.) / who) milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), pasariyo (rested easy, settled) ghari (home, indoors) āṇe (settling within, bringing),
+**हिन्दी पंक्ति-अर्थ:** जो साधु-संगति में जुड़कर अपने ही घर में आराम से विश्राम पा गया,
+**English Line Meaning:** Who joined good saints and settled easy right inside his house;
+
+> हली हथु छॾी करे, भगवंत जी भाणे,
+**हिन्दी शब्दार्थ:** हली (चल पड़ा, अग्रसर हुआ) हथु (हाथ) छॾी (छोड़ गई, हट गई) करे (करके / करता है), भगवंत (भगवान, ईश्वर) जी (की (स्त्रीलिंग संबंध)) भाणे (ईश्वर की मर्ज़ी, आज्ञा),
+**English Gloss:** halī (walked on, headed) hathu (hand, palm) chaɗī (dropped away, ceased) kare (having done / makes), bhagavaṁta (the Lord) jī (of (fem.)) bhāṇe (Divine Will, pleasure),
+**हिन्दी पंक्ति-अर्थ:** अपनी ज़िद छोड़कर भगवान की इच्छा पर हाथ छोड़ते हुए,
+**English Line Meaning:** Taking his hands off the wheel in God's own steady will—
+
+> सुम्हे पटु ताणे, सामी सुखपत सेज ते।
+**हिन्दी शब्दार्थ:** सुम्हे (सोता है, चैन से विश्राम करता है) पटु (पर्दा, रेशमी वस्त्र, आवरण) ताणे (ओढ़कर, खींचकर), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुखपत (परम आनंदमय, सुख-स्वामी) सेज (शय्या, विश्राम-आसन) ते (पर, के ऊपर (परसर्ग))।
+**English Gloss:** sumhe (sleeps easy, rests) paṭu (veil, cloth, covering) tāṇe (pulling up, tucking warm), sāmī (poet-signature honoring his guru) sukhapata (sovereign peace, bliss) seja (couch, resting bed) te (upon, on).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वह चादर तानकर सुखपति की सेज पर निश्चिंत सोता है!
+**English Line Meaning:** He pulls the sheet up, says Saami, sleeping peaceful on joy's bed!
+
+— [श्लोक 104]
+
+#### श्लोक 105 (san_0570 book p.57 (PDF p.277), Satsang Mahima (Alif) #105)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरलो को जाणे, क़दरु मानुख देह जो,
+> जो मिली साध संगति सां, पसरियो घरि आणे,
+> ॾिसी सभु संसार खे, छाटीअ मंझि छाणे,
+> सामी सुञाणे, जाॻी पांहिंजे पाण खे।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरला कोई जानता है, मानव-देह की क़दर,
+साधु-संग मिल अपने घर में, पावे अचल गुज़र;
+सारे जग को छलनी में, साफ़ छान निहार—
+सामी! जाग पहचान लिया, अपना असली सार!
+
+**Full English Meaning:**
+Rare is the soul who prices human breath at its true rate,
+Settled calm beside good saints inside the inner gate.
+Sifting the whole busy market neatly through a sieve—
+Awake, says Saami, knowing the real Self he's meant to live.
+
+**व्याख्या (Hindi Explanation):** मानव देह का सही उपयोग यही है—संसार के भूसे और सार को छलनी में छानकर अपने असली स्वरूप में जाग जाना।
+
+**Explanation (English):** Spend human birth sifting chaff from wheat until your own awakened Self stays alone in the pan.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरलो को जाणे, क़दरु मानुख देह जो,
+**हिन्दी शब्दार्थ:** विरलो (कोई विरला, दुर्लभ साधक) को (कोई (पुल्लिंग)) जाणे (जानता है, जानते हुए भी), क़दरु (महत्व, मूल्य, असली क़ीमत) मानुख (मानव, मनुष्य योनि का) देह (शरीर, पंचतत्त्व-काया) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** viralo (rare one, exceptional soul) ko (someone, any) jāṇe (knows, even knowing), qadaru (true worth, value) mānukha (human) deha (body) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** कोई विरला ही इस अनमोल मनुष्य देह की असली क़द्र जानता है,
+**English Line Meaning:** Only a rare soul knows the real value of this human body,
+
+> जो मिली साध संगति सां, पसरियो घरि आणे,
+**हिन्दी शब्दार्थ:** जो (का (पुल्लिंग संबंध) / वह जो) मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), पसरियो (विश्राम पाया, चैन से बैठा) घरि (घर में, निज धाम में) आणे (लाकर, अपने भीतर ठहराकर),
+**English Gloss:** jo (of (masc.) / who) milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), pasariyo (rested easy, settled) ghari (home, indoors) āṇe (settling within, bringing),
+**हिन्दी पंक्ति-अर्थ:** जो साधु-संगति में मिलकर अपने घर भीतर शांति से आ बसा,
+**English Line Meaning:** Who met true saints and settled comfortably indoors;
+
+> ॾिसी सभु संसार खे, छाटीअ मंझि छाणे,
+**हिन्दी शब्दार्थ:** ॾिसी (देखता है, देखकर) सभु (सब कुछ, संपूर्ण) संसार (संसार, भवजगत) खे (को (कर्म/संप्रदान परसर्ग)), छाटीअ (छलनी, सूप, छानने का साधन) मंझि (भीतर, के बीच में) छाणे (छानकर, सार-असार अलग करके),
+**English Gloss:** ɗisī (sees, perceives) sabhu (everything, wholly) saṁsāra (the world) khe (to, toward), chāṭīa (sieve, winnowing pan) maṁjhi (within, inside) chāṇe (sifting, straining clean),
+**हिन्दी पंक्ति-अर्थ:** पूरे संसार को छलनी में छानकर सार-असार अलग परखते हुए,
+**English Line Meaning:** Sifting the entire world neatly through a clear sieve—
+
+> सामी सुञाणे, जाॻी पांहिंजे पाण खे।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सुञाणे (पहचानता है), जाॻी (जागकर, चेत कर) पांहिंजे (अपने (तिर्यक रूप)) पाण (स्वयं, निज आत्मा) खे (को (कर्म/संप्रदान परसर्ग))।
+**English Gloss:** sāmī (poet-signature honoring his guru) suñāṇe (recognizes), jāɠī (having awakened) pāṁhiṁje (one's own (oblique)) pāṇa (self, the true Self) khe (to, toward).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वह जागकर अपने असली आप को पहचान लेता है!
+**English Line Meaning:** He wakes up, says Saami, recognizing his own true Self!
+
+— [श्लोक 105]
+
+#### श्लोक 106 (san_0570 book p.58 (PDF p.278), Satsang Mahima (Alif) #106)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> विरली कंहिं जातो, क़दरु मानुख देह जो,
+> जंहिं मिली साध संगति सां, मुंह मड़हीअ पातो,
+> सामी छई सरूप खे, सुतह सुञातो,
+> वारी कतु कातो, जीअंथी वियो जम सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विरले ने ही जानी सामी, मानव देह की बात,
+साधु-संग मिल भीतर मड़ही, मोड़ी अपनी आँख;
+सहज सरूप को पहचाना, खोला अमर विधान—
+जीते-जी फाड़ फेंका, जम-राजा का खाता-बयान!
+
+**Full English Meaning:**
+Only the rare soul sees what human life is truly worth,
+Turning face inside this shrine beside good saints on earth.
+Spotting pure Being effortlessly as living light—
+While still breathing, says Saami, he shreds Death's ledger out of sight!
+
+**व्याख्या (Hindi Explanation):** जीते-जी अपने भीतर झाँककर स्वरूप पहचान लो, तो मृत्यु के बाद के हिसाब-किताब का डर आज ही खत्म हो जाता है।
+
+**Explanation (English):** Meet your own true Self while breathing and Death's entire ledger turns to confetti today.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> विरली कंहिं जातो, क़दरु मानुख देह जो,
+**हिन्दी शब्दार्थ:** विरली (कोई विरला, दुर्लभ) कंहिं (किसी ने (तिर्यक)) जातो (जाना, पहचाना), क़दरु (महत्व, मूल्य, असली क़ीमत) मानुख (मानव, मनुष्य योनि का) देह (शरीर, पंचतत्त्व-काया) जो (का (पुल्लिंग संबंध) / वह जो),
+**English Gloss:** viralī (rare, exceptional) kaṁhiṁ (anyone, by any) jāto (knew, prized), qadaru (true worth, value) mānukha (human) deha (body) jo (of (masc.) / who),
+**हिन्दी पंक्ति-अर्थ:** किसी विरले ने ही इस मनुष्य देह की सच्ची क़द्र पहचानी,
+**English Line Meaning:** Only one rare soul truly prized this human body,
+
+> जंहिं मिली साध संगति सां, मुंह मड़हीअ पातो,
+**हिन्दी शब्दार्थ:** जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), मुंह (चेहरा, मुख, रुख) मड़हीअ (मिट्टी की झोपड़ी / अज्ञानी ढक्कन (माया-घेरा)) पातो (पाया, प्राप्त किया),
+**English Gloss:** jaṁhiṁ (who, which (oblique)) milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), muṁha (face, front) maṛhīa (hut, earthen shell, narrow cover) pāto (obtained, reached),
+**हिन्दी पंक्ति-अर्थ:** जिसने साधु-संगति में जुड़कर अपना मुख भीतर की कुटिया में मोड़ लिया,
+**English Line Meaning:** Joining good saints to turn his face inside his own heart-shrine;
+
+> सामी छई सरूप खे, सुतह सुञातो,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) छई (सत्य, शुद्ध, साक्षात्) सरूप (निज स्वरूप, असली तत्त्व) खे (को (कर्म/संप्रदान परसर्ग)), सुतह (स्वतः, अपने आप, सहज ही) सुञातो (पहचान लिया, जाना),
+**English Gloss:** sāmī (poet-signature honoring his guru) chaī (true, pure, very) sarūpa (true nature, essential Self) khe (to, toward), sutaha (by itself, effortlessly) suñāto (recognized, knew directly),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसने सहज ही शुद्ध स्वरूप को पहचान लिया,
+**English Line Meaning:** Recognizing pure Being effortlessly, says Saami—
+
+> वारी कतु कातो, जीअंथी वियो जम सां।
+**हिन्दी शब्दार्थ:** वारी (मोड़कर, उतार फेंककर) कतु (ज़ंग, मैल, मलिन धार) कातो (चाकू, छुरा (भ्रम-धार)), जीअंथी (जीते-जी, इसी जीवन में) वियो (चला गया, मिट गया) जम (यमराज, काल) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** vārī (turning back, casting aside) katu (rust, grime, tarnished edge) kāto (knife, blade), jīaṁthī (while still alive) viyo (went away, vanished) jama (Yama, Death) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** और जीते-जी यमराज के पुराने हिसाब-किताब का खाता फाड़कर समाप्त कर दिया!
+**English Line Meaning:** While still alive, he tore up Yama's entire ledger account!
+
+— [श्लोक 106]
+
+#### श्लोक 107 (san_0570 book p.58 (PDF p.278), Satsang Mahima (Alif) #107)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> वल छल सभ छॾी, अची साध संगति में,
+> संतनि सापुरसनि सां, जोड़ी जीअ गॾी,
+> त वझिनी संत अॾी, ॾिसी सिक सामी चए।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+छल-प्रपंच सब छोड़ के, आ साधु-संग के द्वार,
+संत-महापुरस से जोड़ ले, अपना जी-आकार;
+तेरी सच्ची लगन देख—
+सामी! संत ख़ुद दे देंगे, करुणा का सहारा यार!
+
+**Full English Meaning:**
+Leave crooked tricks behind and step inside the saints' bright gate,
+Knit your earnest heart together with the calm and great.
+Spotting true hunger in your chest—
+They draw you straight under their wing, says Saami, warm and blest.
+
+**व्याख्या (Hindi Explanation):** सत्संग में किसी होशियारी की ज़रूरत नहीं; छल छोड़कर सच्ची प्यास लेकर आओ तो संत स्वयं थाम लेते हैं।
+
+**Explanation (English):** Skip cleverness at the threshold—walk in honest and yearning, and saints handle the welcome.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> वल छल सभ छॾी, अची साध संगति में,
+**हिन्दी शब्दार्थ:** वल (पेच, चक्कर, घुमाव-छल) छल (धोखा, कपट, फ़रेब) सभ (सब, समस्त) छॾी (छोड़ गई, हट गई), अची (आकर, उपजकर) साध (संत, साधु) संगति (संगत, सत्संग) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** vala (twists, cunning turns) chala (guile, deceit, trickery) sabha (all, every) chaɗī (dropped away, ceased), acī (coming, arising) sādha (saint, holy one) saṁgati (fellowship, company) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सारे घुमाव-फिराव और छल-कपट छोड़कर साधु-संगति में आ जाओ,
+**English Line Meaning:** Drop every twist and trick and step straight into saintly company,
+
+> संतनि सापुरसनि सां, जोड़ी जीअ गॾी,
+**हिन्दी शब्दार्थ:** संतनि (संतों की) सापुरसनि (सत्पुरुषों, महापुरुषों की) सां (साथ, द्वारा (करण परसर्ग)), जोड़ी (रचकर, गढ़कर) जीअ (जीव, प्राण (तिर्यक रूप)) गॾी (जुड़ना, मिलना),
+**English Gloss:** saṁtani (of the saints) sāpurasani (of noble saints) sāṁ (with, by means of), joṛī (having fashioned, composed) jīa (soul, living being) gaɗī (to join, unite),
+**हिन्दी पंक्ति-अर्थ:** संतों और महापुरुषों के साथ अपने हृदय को सच्चे मन से जोड़ दो,
+**English Line Meaning:** Weave your heart warmly together with those noble saints;
+
+> त वझिनी संत अॾी, ॾिसी सिक सामी चए।
+**हिन्दी शब्दार्थ:** त (तो, तब) वझिनी (दे देते हैं, डाल देते हैं) संत (संत, साधु पुरुष) अॾी (शरण, सहारा, आश्रय), ॾिसी (देखता है, देखकर) सिक (विरह-लगन, तीव्र तड़प) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चए (कहता है (सिंधी: चवणु))।
+**English Gloss:** ta (then, so) vajhinī (place over, grant) saṁta (saints, sages) aɗī (shelter, gracious wing), ɗisī (sees, perceives) sika (yearning, deep longing) sāmī (poet-signature honoring his guru) cae (says, declares).
+**हिन्दी पंक्ति-अर्थ:** तो, सामी कहते हैं, तुम्हारी सच्ची लगन देखकर वे स्वयं अपनी शरण में ले लेंगे!
+**English Line Meaning:** Seeing your genuine longing, says Saami, they shelter you right away!
+
+— [श्लोक 107]
+
+#### श्लोक 108 (san_0570 book p.58 (PDF p.278), Satsang Mahima (Alif) #108)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सती जंहिं विधो, पांहिंजो पाणु संगति में,
+> तनु मनु तंहिं सापुरस जो, समुझ मंझि सिधो,
+> सामी मुल्हि लिधो, तंहिं परमेसर खे प्रीति सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सत्यनिष्ठा से आपा सौंपा जिसने संगति बीच,
+तन-मन सधा विवेक में, सब संसो दिया खींच;
+प्रेम की क़ीमत चुकाकर—
+सामी! परमेसर को ही उसने, सीधा लिया खरीद!
+
+**Full English Meaning:**
+Drop your full self in steady truth inside the saints' embrace,
+Body and mind settle straight in lucid inner grace.
+Paying with one coin of love—
+He bought God outright, says Saami, from above.
+
+**व्याख्या (Hindi Explanation):** ईश्वर सोने-चाँदी से नहीं बिकते; पर सच्चे प्रेम का मोल चुकाओ तो वे स्वयं तुम्हारे हो जाते हैं।
+
+**Explanation (English):** God laughs at gold bars—yet pay one honest coin of love and He walks right home with you.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सती जंहिं विधो, पांहिंजो पाणु संगति में,
+**हिन्दी शब्दार्थ:** सती (सत्य-निष्ठा, विवेक/वीर) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) विधो (डाल दिया (सिंधी: विझणु)), पांहिंजो (अपना (निजवाचक)) पाणु (स्वयं, अपना आपा) संगति (संगत, सत्संग) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** satī (firm truth, resolve) jaṁhiṁ (who, which (oblique)) vidho (cast, thrust), pāṁhiṁjo (one's own) pāṇu (self, one's own Self) saṁgati (fellowship, company) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** जिसने सत्यनिष्ठा से अपना पूरा आपा साधु-संगति में सौंप दिया,
+**English Line Meaning:** Whoever cast himself in honest faith inside saintly company,
+
+> तनु मनु तंहिं सापुरस जो, समुझ मंझि सिधो,
+**हिन्दी शब्दार्थ:** तनु (देह, शरीर (पुल्लिंग)) मनु (चित्त, मन (पुल्लिंग)) तंहिं (उसने, उस (तिर्यक)) सापुरस (सत्पुरुष, महापुरुष, संत) जो (का (पुल्लिंग संबंध) / वह जो), समुझ (समझ, विवेक) मंझि (भीतर, के बीच में) सिधो (सधा हुआ, सीधा, पारंगत),
+**English Gloss:** tanu (body, physical self) manu (mind (masc.)) taṁhiṁ (that one, he/she) sāpurasa (noble saints, great souls) jo (of (masc.) / who), samujha (understanding, sense) maṁjhi (within, inside) sidho (perfected, straight),
+**हिन्दी पंक्ति-अर्थ:** उस महापुरुष का तन और मन विवेक के भीतर पूरी तरह सध गया,
+**English Line Meaning:** Found body and mind perfected smoothly inside clear insight;
+
+> सामी मुल्हि लिधो, तंहिं परमेसर खे प्रीति सां।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) मुल्हि (मूल्य देकर, मोल लेकर) लिधो (प्राप्त किया, मोल लिया), तंहिं (उसने, उस (तिर्यक)) परमेसर (परमेश्वर) खे (को (कर्म/संप्रदान परसर्ग)) प्रीति (स्नेह, प्रेम, अनन्य लगन) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** sāmī (poet-signature honoring his guru) mulhi (at full price, bought) lidho (bought, won outright), taṁhiṁ (that one, he/she) paramesara (Supreme Lord) khe (to, toward) prīti (love, affection) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसने तो प्रेम की क़ीमत देकर मानो स्वयं परमेश्वर को ही मोल ले लिया!
+**English Line Meaning:** Paying the coin of love, says Saami, he bought God Himself outright!
+
+— [श्लोक 108]
+
+#### श्लोक 109 (san_0570 book p.59 (PDF p.279), Satsang Mahima (Alif) #109)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साध संगति जी ओट, वठी जंहिं विसाह सां,
+> कंहिंजी चली कानका, तंहिं चेतन ते चोट,
+> सामी सती सम थियो, पाप पुंन जी पोट,
+> तन में तीरथ कोट, करे नितु कलिपित री।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+पक्के भरोसे ली जिसने, साधु-संग की ओट,
+चल न सकी उसकी चेतना पे, किसी की भी चोट;
+पाप-पुण्य की पोटली सामी, समता में गई घुल—
+बिन कल्पना निज-तन भीतर, कोट तीरथ लिए खुल!
+
+**Full English Meaning:**
+Lean once in steady trust upon the saints' warm side,
+No stray blow dents consciousness standing wide inside.
+Sin and merit's bundle flattens level on the floor—
+Ten million shrines bloom free of fantasy behind your very door.
+
+**व्याख्या (Hindi Explanation):** जब पाप-पुण्य की पोटली सम हो जाए और कल्पना रुक जाए, तो इसी देह में करोड़ों तीर्थ घटते हैं।
+
+**Explanation (English):** Drop sin-and-merit bookkeeping and your own living body turns into ten million shrines at once.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> साध संगति जी ओट, वठी जंहिं विसाह सां,
+**हिन्दी शब्दार्थ:** साध (संत, साधु) संगति (संगत, सत्संग) जी (की (स्त्रीलिंग संबंध)) ओट (आड़, परदा, बचाव), वठी (लेकर, थामकर) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) विसाह (विश्वास, भरोसा) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** sādha (saint, holy one) saṁgati (fellowship, company) jī (of (fem.)) oṭa (shield, cover, excuse), vaṭhī (taking, clutching) jaṁhiṁ (who, which (oblique)) visāha (trust, faith) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** जिसने पूरे विश्वास से साधु-संगति की पक्की ओट ली,
+**English Line Meaning:** Whoever leaned in steady trust on saintly company,
+
+> कंहिंजी चली कानका, तंहिं चेतन ते चोट,
+**हिन्दी शब्दार्थ:** कंहिंजी (किसी की) चली (चली, कारगर हुई) कानका (कोई भी, तनिक भी), तंहिं (उसने, उस (तिर्यक)) चेतन (शुद्ध चैतन्य सत्ता) ते (पर, के ऊपर (परसर्ग)) चोट (चोट, आघात, प्रहार),
+**English Gloss:** kaṁhiṁjī (of anyone, anyone's) calī (prevailed, worked) kānakā (none at all, not any), taṁhiṁ (that one, he/she) cetana (pure Consciousness) te (upon, on) coṭa (blow, wound, strike),
+**हिन्दी पंक्ति-अर्थ:** उसकी जाग्रत चेतना पर किसी की भी कोई चोट नहीं चल सकी,
+**English Line Meaning:** Let no outer strike dent his awakened consciousness;
+
+> सामी सती सम थियो, पाप पुंन जी पोट,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सती (सत्य-निष्ठा, विवेक/वीर) सम (समभाव, समान) थियो (हुआ (होना का भूतकाल)), पाप (पाप, अधर्म) पुंन (सुकर्म, पुण्य-फल) जी (की (स्त्रीलिंग संबंध)) पोट (गठरी, बोझ, पोटली),
+**English Gloss:** sāmī (poet-signature honoring his guru) satī (firm truth, resolve) sama (equanimity, equal) thiyo (became, came to be), pāpa (sin, wrongdoing) puṁna (merit, virtuous fruit) jī (of (fem.)) poṭa (bundle, heavy sack),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, पाप और पुण्य की पोटली उसके लिए समभाव में शांत हो गई,
+**English Line Meaning:** The bundle of sin and merit leveled even, says Saami—
+
+> तन में तीरथ कोट, करे नितु कलिपित री।
+**हिन्दी शब्दार्थ:** तन (शरीर, अंतस्तल) में (भीतर, स्थान-वाचक परसर्ग) तीरथ (तीर्थयात्रा, पुण्य-स्थल) कोट (किला, दुर्ग), करे (करके / करता है) नितु (नित्य, प्रतिदिन, लगातार) कलिपित (मनगढ़ंत, भ्रमजन्य, काल्पनिक) री (रहित, बिना (सिंधी अव्यय))।
+**English Gloss:** tana (body, frame) meṁ (in, within) tīratha (pilgrimage shrine) koṭa (fortress, wall), kare (having done / makes) nitu (constantly, daily) kalipita (imagined, fabricated) rī (without, free from).
+**हिन्दी पंक्ति-अर्थ:** और कल्पना से मुक्त रहकर वह अपने ही तन में रोज़ करोड़ों तीर्थ कर लेता है!
+**English Line Meaning:** Free of fantasy, he visits ten million shrines inside his own body daily!
+
+— [श्लोक 109]
+
+#### श्लोक 110 (san_0570 book p.59 (PDF p.279), Satsang Mahima (Alif) #110)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साध संगति जी ओट, वठी जंहिं विसाह सां,
+> सामी चली न कंहिंजी, तंहिं चेतन ते चोट,
+> कढी सतियाअ सिर तूं, पाप पुंन जी पोट,
+> तन में तीरथ कोट, परुची करे पिरिनि सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+विश्वास से थामी जिसने, साधु-संग की ओट,
+सामी! लगी न चेतना पे, किसी निंदा-चोट;
+सिर से उतारी पाप-पुण्य की भारी पोट तमाम—
+तन में ही कोट तीरथ किए, परुच प्रीतम-धाम!
+
+**Full English Meaning:**
+Take refuge in good company with steady trust inside,
+No insult bruises consciousness calm as the morning tide.
+Lift the bundle of good-and-bad cleanly off your head—
+Right indoors with the Beloved, ten million shrines are tread.
+
+**व्याख्या (Hindi Explanation):** सिर पर रखा हिसाब-किताब ही भारी बोझ है; उसे उतारते ही भीतर प्रियतम के संग नित्य तीर्थ है।
+
+**Explanation (English):** That sack of accounts on your head is the only heavy load—drop it and celebrate inside with Love.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> साध संगति जी ओट, वठी जंहिं विसाह सां,
+**हिन्दी शब्दार्थ:** साध (संत, साधु) संगति (संगत, सत्संग) जी (की (स्त्रीलिंग संबंध)) ओट (आड़, परदा, बचाव), वठी (लेकर, थामकर) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) विसाह (विश्वास, भरोसा) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** sādha (saint, holy one) saṁgati (fellowship, company) jī (of (fem.)) oṭa (shield, cover, excuse), vaṭhī (taking, clutching) jaṁhiṁ (who, which (oblique)) visāha (trust, faith) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** जिसने विश्वास से साधु-संगति का आश्रय ग्रहण कर लिया,
+**English Line Meaning:** Whoever took sure shelter in saintly company with faith,
+
+> सामी चली न कंहिंजी, तंहिं चेतन ते चोट,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) चली (चली, कारगर हुई) न (नहीं, मत) कंहिंजी (किसी की), तंहिं (उसने, उस (तिर्यक)) चेतन (शुद्ध चैतन्य सत्ता) ते (पर, के ऊपर (परसर्ग)) चोट (चोट, आघात, प्रहार),
+**English Gloss:** sāmī (poet-signature honoring his guru) calī (prevailed, worked) na (not, do not) kaṁhiṁjī (of anyone, anyone's), taṁhiṁ (that one, he/she) cetana (pure Consciousness) te (upon, on) coṭa (blow, wound, strike),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसकी जाग्रत चेतना पर कोई आघात असर नहीं करता,
+**English Line Meaning:** Stands unbruised by any blow aimed at his aware mind, says Saami;
+
+> कढी सतियाअ सिर तूं, पाप पुंन जी पोट,
+**हिन्दी शब्दार्थ:** कढी (निकालकर, हटाकर) सतियाअ (सत्यनिष्ठा से, धैर्यपूर्वक) सिर (सिर, मस्तक (केश)) तूं (तू, तुम), पाप (पाप, अधर्म) पुंन (सुकर्म, पुण्य-फल) जी (की (स्त्रीलिंग संबंध)) पोट (गठरी, बोझ, पोटली),
+**English Gloss:** kaḍhī (driving out, removing) satiyāa (faithfully, honestly) sira (head, crown) tūṁ (you, thou), pāpa (sin, wrongdoing) puṁna (merit, virtuous fruit) jī (of (fem.)) poṭa (bundle, heavy sack),
+**हिन्दी पंक्ति-अर्थ:** सिर से पाप और पुण्य की भारी पोटली नीचे उतारकर,
+**English Line Meaning:** Lifting sin and merit's heavy sack straight off his head—
+
+> तन में तीरथ कोट, परुची करे पिरिनि सां।
+**हिन्दी शब्दार्थ:** तन (शरीर, अंतस्तल) में (भीतर, स्थान-वाचक परसर्ग) तीरथ (तीर्थयात्रा, पुण्य-स्थल) कोट (किला, दुर्ग), परुची (संतुष्ट होकर, राजी होकर) करे (करके / करता है) पिरिनि (प्रियतम, आराध्य ईश्वर) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** tana (body, frame) meṁ (in, within) tīratha (pilgrimage shrine) koṭa (fortress, wall), parucī (content, reconciled, glad) kare (having done / makes) pirini (the Beloved, dear Lord) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** वह अपने ही तन में प्रियतम के साथ राजी होकर करोड़ों तीर्थ मना लेता है!
+**English Line Meaning:** He celebrates ten million shrines indoors, content beside the Beloved!
+
+— [श्लोक 110]
+
+#### श्लोक 111 (san_0570 book p.59 (PDF p.279), Satsang Mahima (Alif) #111)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साध संगति ॾी पॻु, कनियो जंहिं ख़ुशीअ सां,
+> लधो तंहिं लोची करे, देस अगम जो दॻु,
+> सामी थियो सरबॻु, पाई सुखु सरूप जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+ख़ुशी से क़दम बढ़ाया जिसने, साधु-संग के द्वार,
+खोजते ही मिल गई उसे, अगम-देश की राह;
+सरूप का सुख पा सामी—
+सर्वज्ञ हुआ आपा, मिटी सब अथाह!
+
+**Full English Meaning:**
+Take one glad step toward good saints with willing heart,
+The road to the Unseen country opens from the start.
+Tasting pure Being's calm—
+You know all worth knowing, says Saami, free of harm.
+
+**व्याख्या (Hindi Explanation):** सच्ची प्रसन्नता से बढ़ा एक क़दम ही अगम देश का नक्शा हाथ में थमा देता है।
+
+**Explanation (English):** One cheerful footstep toward good company reveals the hidden map straight to the Unseen.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> साध संगति ॾी पॻु, कनियो जंहिं ख़ुशीअ सां,
+**हिन्दी शब्दार्थ:** साध (संत, साधु) संगति (संगत, सत्संग) ॾी (देकर, लेकर) पॻु (क़दम, चरण, पग), कनियो (उठाया, बढ़ाया) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) ख़ुशीअ (प्रसन्नता के साथ) सां (साथ, द्वारा (करण परसर्ग)),
+**English Gloss:** sādha (saint, holy one) saṁgati (fellowship, company) ɗī (giving, bringing) pag̱u (footstep, pace), kaniyo (lifted, stepped forward) jaṁhiṁ (who, which (oblique)) khuśīa (in joy, gladly) sāṁ (with, by means of),
+**हिन्दी पंक्ति-अर्थ:** जिसने प्रसन्नता के साथ साधु-संगति की ओर अपना क़दम उठाया,
+**English Line Meaning:** Whoever joyfully turned a step toward saintly company,
+
+> लधो तंहिं लोची करे, देस अगम जो दॻु,
+**हिन्दी शब्दार्थ:** लधो (पा लिया, खोज निकाला) तंहिं (उसने, उस (तिर्यक)) लोची (तलाशकर, चाहकर) करे (करके / करता है), देस (मुल्क, प्रांत, क्षेत्र) अगम (अगम्य, जहाँ मन-वाणी न पहुँचे) जो (का (पुल्लिंग संबंध) / वह जो) दॻु (मार्ग, राह, पथ),
+**English Gloss:** ladho (found, attained) taṁhiṁ (that one, he/she) locī (searching, yearning) kare (having done / makes), desa (land, country) agama (unfathomable, beyond reach) jo (of (masc.) / who) daɠu (path, road, way),
+**हिन्दी पंक्ति-अर्थ:** उसने खोजकर उस अगम देश का सीधा मार्ग ढूँढ निकाला,
+**English Line Meaning:** Searched and discovered the straight road to the Unseen country;
+
+> सामी थियो सरबॻु, पाई सुखु सरूप जो।
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) थियो (हुआ (होना का भूतकाल)) सरबॻु (सर्वज्ञ, सब कुछ जानने वाला), पाई (डालकर, पहनकर, प्राप्त करके) सुखु (आनंद, सुख (पुल्लिंग)) सरूप (निज स्वरूप, असली तत्त्व) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** sāmī (poet-signature honoring his guru) thiyo (became, came to be) sarabag̱u (all-knowing), pāī (having placed/put, attaining) sukhu (bliss, peace) sarūpa (true nature, essential Self) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, स्वरूप का सुख पाकर वह सर्वज्ञ हो गया!
+**English Line Meaning:** Tasting pure Being's peace, says Saami, he grew all-knowing!
+
+— [श्लोक 111]
+
+#### श्लोक 112 (san_0570 book p.60 (PDF p.280), Satsang Mahima (Alif) #112)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साध संगति मूं राह, जंहिं सामी लधी सच जी,
+> सहजी तंहिंजे चित मूं, मिटी चिंता चाह,
+> कंहिंजी रखी कीनकी, पिरिनि री परवाह,
+> निरमलु धरी निगाह, सनमुखु ॾिसी सुपिरि।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+साधु-संग से जिसने सामी, सच की राह खोज ली,
+चित से उसकी चिंता-चाह, सहज ही हो गई खाली;
+प्रीतम बिन किसी और की, रखी न कोई परवाह—
+निर्मल निगाह धर देखे, सन्मुख प्रीतम-शाह!
+
+**Full English Meaning:**
+Find Truth's road inside good company, says Saami, light and clear,
+Anxiety and craving evaporate right here.
+Seeking approval from none apart from the Beloved alone—
+Clear eyes stay locked face to face upon the throne.
+
+**व्याख्या (Hindi Explanation):** जब दुनिया की परवाह घटकर एक प्रियतम तक सिमट जाए, तब चिंता-चाह विदा हो जाती हैं।
+
+**Explanation (English):** Shrink all anxious people-pleasing down to one Beloved and clear sight opens immediately.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> साध संगति मूं राह, जंहिं सामी लधी सच जी,
+**हिन्दी शब्दार्थ:** साध (संत, साधु) संगति (संगत, सत्संग) मूं (भीतर से, में से) राह (मार्ग, रास्ता, पथ), जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) सामी (गुरु-समर्पित उपनाम (कवि की छाप)) लधी (पा ली, प्राप्त की (स्त्री.)) सच (सत्य, परम सत्य) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** sādha (saint, holy one) saṁgati (fellowship, company) mūṁ (from inside, out of) rāha (path, road, way), jaṁhiṁ (who, which (oblique)) sāmī (poet-signature honoring his guru) ladhī (found, discovered (fem.)) saca (Truth, reality) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसने साधु-संगति से सत्य की सीधी राह खोज ली,
+**English Line Meaning:** Whoever discovered Truth's road inside saintly company, says Saami,
+
+> सहजी तंहिंजे चित मूं, मिटी चिंता चाह,
+**हिन्दी शब्दार्थ:** सहजी (सहज ही, सरलता से) तंहिंजे (उसके (तिर्यक)) चित (अंतःकरण, मन-चित्त) मूं (भीतर से, में से), मिटी (मिट गई (स्त्री.)) चिंता (चिंता, उद्वेग, फ़िक्र) चाह (कामना, इच्छा, लालसा),
+**English Gloss:** sahajī (effortlessly, naturally) taṁhiṁje (of his/her (oblique)) cita (heart, consciousness) mūṁ (from inside, out of), miṭī (vanished (fem.)) ciṁtā (worry, anxiety) cāha (craving, longing, desire),
+**हिन्दी पंक्ति-अर्थ:** उसके चित्त से चिंता और कामना दोनों सहज ही मिट गईं,
+**English Line Meaning:** Watched worry and craving melt effortlessly out of mind;
+
+> कंहिंजी रखी कीनकी, पिरिनि री परवाह,
+**हिन्दी शब्दार्थ:** कंहिंजी (किसी की) रखी (रखी (स्त्री.)) कीनकी (कुछ भी नहीं, बिल्कुल नहीं), पिरिनि (प्रियतम, आराध्य ईश्वर) री (रहित, बिना (सिंधी अव्यय)) परवाह (चिंता, फ़िक्र, लिहाज़),
+**English Gloss:** kaṁhiṁjī (of anyone, anyone's) rakhī (kept (fem.)) kīnakī (nothing at all), pirini (the Beloved, dear Lord) rī (without, free from) paravāha (care, approval, worry),
+**हिन्दी पंक्ति-अर्थ:** प्रियतम के सिवाय वह किसी और की ज़रा भी परवाह नहीं करता,
+**English Line Meaning:** Caring for no one's favor apart from the Beloved—
+
+> निरमलु धरी निगाह, सनमुखु ॾिसी सुपिरि।
+**हिन्दी शब्दार्थ:** निरमलु (निर्मल, स्वच्छ, निष्कलंक) धरी (रख, धारण कर) निगाह (दृष्टि, नज़र), सनमुखु (सम्मुख, आमने-सामने) ॾिसी (देखता है, देखकर) सुपिरि (प्यारा मित्र, प्रभु)।
+**English Gloss:** niramalu (spotless, pure) dharī (holding, keeping) nigāha (gaze, eye), sanamukhu (face to face, directly before) ɗisī (sees, perceives) supiri (supreme Beloved).
+**हिन्दी पंक्ति-अर्थ:** और निर्मल दृष्टि धरकर ठीक सामने अपने प्रियतम को देखता रहता है!
+**English Line Meaning:** He holds pure gaze straight upon the Friend face to face!
+
+— [श्लोक 112]
+
+#### श्लोक 113 (san_0570 book p.60 (PDF p.280), Satsang Mahima (Alif) #113)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साध संगति हिकु पलु, कई जंहिं कलिपित री,
+> मिटियो तंहिंजे मन मूं, सामी सभु ख़ललु,
+> अठई पहर अचलु, परुचो रहे पाण में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+बिन कल्पना एक पल भी, जो साधु-संग निभाए,
+मन का सारा ख़लल सामी, मिटकर धूल उड़ जाए;
+आठों पहर अचल रहे—
+अपने ही आप में परुच के, शांत दीप जलाए!
+
+**Full English Meaning:**
+Spend just one honest moment with saints, empty of pretense,
+All static drains cleanly out, says Saami, with zero defense.
+Unmoved across all eight watches—
+Content right inside yourself past clocks and watches.
+
+**व्याख्या (Hindi Explanation):** समय की लंबाई नहीं, शुद्धता मायने रखती है—निश्छल एक पल भी जीवन भर की अशांति मिटा देता है।
+
+**Explanation (English):** Depth beats hours: one unguarded, honest moment in good company stills an entire restless day.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> साध संगति हिकु पलु, कई जंहिं कलिपित री,
+**हिन्दी शब्दार्थ:** साध (संत, साधु) संगति (संगत, सत्संग) हिकु (एक (पुल्लिंग)) पलु (एक क्षण), कई (की, साध ली (स्त्रीलिंग)) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) कलिपित (मनगढ़ंत, भ्रमजन्य, काल्पनिक) री (रहित, बिना (सिंधी अव्यय)),
+**English Gloss:** sādha (saint, holy one) saṁgati (fellowship, company) hiku (one (masc.)) palu (a single moment), kaī (performed, realized) jaṁhiṁ (who, which (oblique)) kalipita (imagined, fabricated) rī (without, free from),
+**हिन्दी पंक्ति-अर्थ:** जिसने बिना किसी कल्पना और स्वार्थ के एक पल भी साधु-संगति की,
+**English Line Meaning:** Whoever spent even a single moment in saintly company free of fantasy,
+
+> मिटियो तंहिंजे मन मूं, सामी सभु ख़ललु,
+**हिन्दी शब्दार्थ:** मिटियो (मिट गया, दूर हुआ) तंहिंजे (उसके (तिर्यक)) मन (हृदय, अंतःकरण) मूं (भीतर से, में से), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभु (सब कुछ, संपूर्ण) ख़ललु (उत्पात, विकार, अशांति),
+**English Gloss:** miṭiyo (was erased, vanished) taṁhiṁje (of his/her (oblique)) mana (mind, heart) mūṁ (from inside, out of), sāmī (poet-signature honoring his guru) sabhu (everything, wholly) ḵhalalu (disturbance, turmoil, flaw),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, उसके मन की सारी हलचल और उपद्रव मिट गया,
+**English Line Meaning:** Watched every disturbance clear out of the mind, says Saami;
+
+> अठई पहर अचलु, परुचो रहे पाण में।
+**हिन्दी शब्दार्थ:** अठई (आठों (आठों पहर)) पहर (पहर, तीन घंटे का काल (आठों पहर)) अचलु (अडिग, स्थिर), परुचो (संतुष्ट, राजी, तृप्त) रहे (रहता है, टिका रहता है) पाण (स्वयं, निज आत्मा) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** aṭhaī (all eight (watches)) pahara (watch of the day) acalu (unshaken, steadfast), paruco (content, fulfilled) rahe (remains, abides) pāṇa (self, the true Self) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** अब वह आठों पहर अचल और संतुष्ट अपने ही भीतर बसा रहता है!
+**English Line Meaning:** Now steady across all eight watches, he rests fulfilled inside himself!
+
+— [श्लोक 113]
+
+#### श्लोक 114 (san_0570 book p.60 (PDF p.280), Satsang Mahima (Alif) #114)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> साध संगति जो फलु, पारि करम कलिप कों,
+> कढी सभु अंदर मूं, सामी ममता मलु,
+> तत्तो कोट जनम जो, करे सम सीतलु,
+> आतम पदु अचलु, संत लखाइनि घर में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+साधु-संग का फल सामी, करम-कल्प के पार,
+भीतर से ममता-मैल खींच, करे मन को उजियार;
+कोट जनम की तपन सारी, कर दे सम-शीतल—
+घर में ही संत दिखा दें, आतम-पद अचल!
+
+**Full English Meaning:**
+The harvest of good company outruns every crafted rite,
+Pulling clinging's stain indoors clean out into the light.
+Cooling ten million lifetimes' blaze straight down to even peace—
+Indoors, says Saami, saints reveal the Self that never will cease.
+
+**व्याख्या (Hindi Explanation):** जन्मों का ताप उतारने के लिए कहीं दूर जाना नहीं पड़ता; संत उसे तुम्हारे ही घर में शांत कर देते हैं।
+
+**Explanation (English):** Lifetimes of heat cool down right at home once true saints point past imagined karma.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> साध संगति जो फलु, पारि करम कलिप कों,
+**हिन्दी शब्दार्थ:** साध (संत, साधु) संगति (संगत, सत्संग) जो (का (पुल्लिंग संबंध) / वह जो) फलु (परिणाम, सुफल, मेवा), पारि (पार, उस किनारे) करम (कर्म, कर्मकांड) कलिप (कल्पना, भ्रम, मानसिक विकार) कों (से, के प्रति, को (परसर्ग)),
+**English Gloss:** sādha (saint, holy one) saṁgati (fellowship, company) jo (of (masc.) / who) phalu (fruit, reward), pāri (across, farther shore) karama (deeds, rituals) kalipa (false imagining, fantasy) koṁ (from, toward, to),
+**हिन्दी पंक्ति-अर्थ:** साधु-संगति का फल सारे कल्पित कर्मों से भी पार ले जाता है,
+**English Line Meaning:** The fruit of saintly company passes far beyond imagined deeds,
+
+> कढी सभु अंदर मूं, सामी ममता मलु,
+**हिन्दी शब्दार्थ:** कढी (निकालकर, हटाकर) सभु (सब कुछ, संपूर्ण) अंदर (भीतर, अंतःकरण) मूं (भीतर से, में से), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) ममता (मेरापन, आसक्ति, अहं-भाव) मलु (अज्ञान-मैल, जड़ता, बंधन),
+**English Gloss:** kaḍhī (driving out, removing) sabhu (everything, wholly) aṁdara (inside, within) mūṁ (from inside, out of), sāmī (poet-signature honoring his guru) mamatā (possessiveness, attachment) malu (impurity, dull tangle, knot),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, वह भीतर से ममता का सारा मैल बाहर निकालकर,
+**English Line Meaning:** Scouring all clinging's grime cleanly out from inside, says Saami;
+
+> तत्तो कोट जनम जो, करे सम सीतलु,
+**हिन्दी शब्दार्थ:** तत्तो (तपा हुआ, जलन, संताप) कोट (किला, दुर्ग) जनम (जन्म, जीवन-चक्र) जो (का (पुल्लिंग संबंध) / वह जो), करे (करके / करता है) सम (समभाव, समान) सीतलु (शीतल, परम शांत),
+**English Gloss:** tatto (scorching heat, burn) koṭa (fortress, wall) janama (births, lifetimes) jo (of (masc.) / who), kare (having done / makes) sama (equanimity, equal) sītalu (cool, deeply serene),
+**हिन्दी पंक्ति-अर्थ:** करोड़ों जन्मों की जलन को एक समान शीतल कर देता है—
+**English Line Meaning:** Cooling the scorching heat of ten million births straight to calm—
+
+> आतम पदु अचलु, संत लखाइनि घर में।
+**हिन्दी शब्दार्थ:** आतम (आत्म-तत्त्व, निज स्वरूप) पदु (स्थान, आध्यात्मिक अवस्था) अचलु (अडिग, स्थिर), संत (संत, साधु पुरुष) लखाइनि (दिखलाते हैं, साक्षात् कराते हैं) घर (निज धाम, अंतःकरण) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** ātama (the inner Self, soul) padu (state, station) acalu (unshaken, steadfast), saṁta (saints, sages) lakhāini (reveal, let behold) ghara (home, inner Self-abode) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और संत जन घर के भीतर ही अचल आत्म-पद का दर्शन करा देते हैं!
+**English Line Meaning:** Saints show you the unshaken Self right inside your own house!
+
+— [श्लोक 114]
+
+#### श्लोक 115 (san_0570 book p.61 (PDF p.281), Satsang Mahima (Alif) #115)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> समुझी जंहिं सलाह, सामी साध संगति जी,
+> वधी तंहिं विसाह सां, उलटी अनीत राह,
+> जाॻी कढियाईं जीअ मूं, ॿी सभ चिंता चाह,
+> बिना कलिपित काह, करे पुहतो पद में।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+साधु-संग की सलाह सामी, जिसने बूझी मन में,
+बढ़ा भरोसे उलटी, अखंड राह जीवन में;
+जाग निकाली जी से सारी, चिंता-चाह बेकार—
+बिन कलिपित दौड़ के पहुँचा, सीधे पद के द्वार!
+
+**Full English Meaning:**
+Grasp the saints' plain advice once deep inside your chest,
+You walk back up the quiet road in trust, calm and blest.
+Clearing every stray wish out wide awake—
+No frantic running needed, says Saami, home for real sake.
+
+**व्याख्या (Hindi Explanation):** सही सलाह समझ में आते ही व्यर्थ की मानसिक दौड़ बंद हो जाती है और साधक सीधे घर पहुँच जाता है।
+
+**Explanation (English):** Clear counsel spares you miles of needless mental sprinting—you arrive simply by turning around.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> समुझी जंहिं सलाह, सामी साध संगति जी,
+**हिन्दी शब्दार्थ:** समुझी (समझकर, मर्म जानकर) जंहिं (जिसने, जिसमें (सापेक्ष सर्वनाम)) सलाह (मंत्रणा, योजना, परामर्श), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) साध (संत, साधु) संगति (संगत, सत्संग) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** samujhī (understanding, grasping) jaṁhiṁ (who, which (oblique)) salāha (counsel, scheme), sāmī (poet-signature honoring his guru) sādha (saint, holy one) saṁgati (fellowship, company) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिसने साधु-संगति की सच्ची सलाह समझ ली,
+**English Line Meaning:** Whoever truly understood the saints' straight counsel, says Saami,
+
+> वधी तंहिं विसाह सां, उलटी अनीत राह,
+**हिन्दी शब्दार्थ:** वधी (बढ़कर, विस्तार पाकर) तंहिं (उसने, उस (तिर्यक)) विसाह (विश्वास, भरोसा) सां (साथ, द्वारा (करण परसर्ग)), उलटी (उलटकर, अंतर्मुखी होकर) अनीत (समस्त, समग्र, अभेद) राह (मार्ग, रास्ता, पथ),
+**English Gloss:** vadhī (growing, expanding) taṁhiṁ (that one, he/she) visāha (trust, faith) sāṁ (with, by means of), ulaṭī (turning back, turning inward) anīta (entire, undivided) rāha (path, road, way),
+**हिन्दी पंक्ति-अर्थ:** वह विश्वास के साथ उलटकर अखंड राह पर आगे बढ़ गया,
+**English Line Meaning:** Stepped confidently back onto the reverse Undivided path;
+
+> जाॻी कढियाईं जीअ मूं, ॿी सभ चिंता चाह,
+**हिन्दी शब्दार्थ:** जाॻी (जागकर, चेत कर) कढियाईं (निकाल फेंका, दूर कर दिया) जीअ (जीव, प्राण (तिर्यक रूप)) मूं (भीतर से, में से), ॿी (दूसरी, अन्य (स्त्री.)) सभ (सब, समस्त) चिंता (चिंता, उद्वेग, फ़िक्र) चाह (कामना, इच्छा, लालसा),
+**English Gloss:** jāɠī (having awakened) kaḍhiyāīṁ (pulled out, cast away) jīa (soul, living being) mūṁ (from inside, out of), ɓī (other, another (fem.)) sabha (all, every) ciṁtā (worry, anxiety) cāha (craving, longing, desire),
+**हिन्दी पंक्ति-अर्थ:** जागकर उसने हृदय से बाक़ी सारी चिंता और चाह निकाल दी,
+**English Line Meaning:** Waking, he emptied every other worry and wish out of his heart—
+
+> बिना कलिपित काह, करे पुहतो पद में।
+**हिन्दी शब्दार्थ:** बिना (रहित, सिवाय) कलिपित (मनगढ़ंत, भ्रमजन्य, काल्पनिक) काह (भागदौड़, श्रम-व्यस्तता), करे (करके / करता है) पुहतो (पहुँचा, मंज़िल तक आया) पद (अवस्था, आध्यात्मिक दर्जा) में (भीतर, स्थान-वाचक परसर्ग)।
+**English Gloss:** binā (without, other than) kalipita (imagined, fabricated) kāha (frantic running, chase), kare (having done / makes) puhato (arrived, reached) pada (state, spiritual station) meṁ (in, within).
+**हिन्दी पंक्ति-अर्थ:** और बिना किसी काल्पनिक भागदौड़ के सीधे परम पद तक जा पहुँचा!
+**English Line Meaning:** Reaching the Goal directly without frantic mental running!
+
+— [श्लोक 115]
+
+#### श्लोक 116 (san_0570 book p.61 (PDF p.281), Satsang Mahima (Alif) #116)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> समुझी जनि संन, सामी साध संगति जी,
+> सी ममता मिटाई मन जी, थिया अवधूती ऐन,
+> जाॻी खणि नेण, ताड़ी ॾिसनि सुपिरि।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+इशारा समझ लिया जिन्होंने, साधु-संगति का यार,
+मन की ममता मिटा बने, शुद्ध अवधूत अपार;
+जागकर खोली आँखें—
+एकटक ताड़ी में सामी, देखें प्रीतम-दीदार!
+
+**Full English Meaning:**
+Catch one quiet wink dropped inside the saints' own hall,
+Clinging vanishes until you walk free, Avadhut of all.
+Eyes flung wide awake—
+Gazing unblinking, says Saami, for the Beloved's sake.
+
+**व्याख्या (Hindi Explanation):** सच्चा अवधूत बनने के लिए जंगल नहीं, बल्कि मन की ममता मिटाकर खुली आँखों से प्रियतम को देखना पड़ता है।
+
+**Explanation (English):** True detachment happens in wide-awake eyes—drop clinging and stare unblinking at the Friend.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> समुझी जनि संन, सामी साध संगति जी,
+**हिन्दी शब्दार्थ:** समुझी (समझकर, मर्म जानकर) जनि (जिन्होंने (सापेक्ष बहु.)) संन (संकेत, गूढ़ इशारा), सामी (गुरु-समर्पित उपनाम (कवि की छाप)) साध (संत, साधु) संगति (संगत, सत्संग) जी (की (स्त्रीलिंग संबंध)),
+**English Gloss:** samujhī (understanding, grasping) jani (those who (ergative)) saṁna (hint, subtle wink), sāmī (poet-signature honoring his guru) sādha (saint, holy one) saṁgati (fellowship, company) jī (of (fem.)),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, जिन्होंने साधु-संगति के गूढ़ इशारे को समझ लिया,
+**English Line Meaning:** Those who caught the subtle wink of saintly company, says Saami,
+
+> सी ममता मिटाई मन जी, थिया अवधूती ऐन,
+**हिन्दी शब्दार्थ:** सी (उन सबको, वे सब) ममता (मेरापन, आसक्ति, अहं-भाव) मिटाई (मिटाकर, समाप्त करके) मन (हृदय, अंतःकरण) जी (की (स्त्रीलिंग संबंध)), थिया (हुए, बन गए (पु. बहु.)) अवधूती (परमहंस, मुक्त, निर्द्वंद्व साधु) ऐन (सीधा, यथार्थ, साक्षात्),
+**English Gloss:** sī (those very crusts) mamatā (possessiveness, attachment) miṭāī (erasing, wiping out) mana (mind, heart) jī (of (fem.)), thiyā (became (masc. pl.)) avadhūtī (free ascetic, Avadhut) aina (true, direct),
+**हिन्दी पंक्ति-अर्थ:** उन्होंने मन की ममता मिटाकर स्वयं को शुद्ध अवधूत बना लिया,
+**English Line Meaning:** Erased clinging from the mind and turned pure, free Avadhuts;
+
+> जाॻी खणि नेण, ताड़ी ॾिसनि सुपिरि।
+**हिन्दी शब्दार्थ:** जाॻी (जागकर, चेत कर) खणि (उठाकर, खोलकर) नेण (आँखें, नयन), ताड़ी (ताड़ी, मादक लत, नशा) ॾिसनि (देखते हैं (बहुवचन)) सुपिरि (प्यारा मित्र, प्रभु)।
+**English Gloss:** jāɠī (having awakened) khaṇi (lifting, opening wide) neṇa (eyes), tāṛī (toddy, bitter addiction) ɗisani (they behold, see) supiri (supreme Beloved).
+**हिन्दी पंक्ति-अर्थ:** और जागते ही आँखें खोलकर वे एकटक समाधि में प्रियतम को देखते रहते हैं!
+**English Line Meaning:** Opening wide-awake eyes, they gaze unblinking straight upon the Beloved!
+
+— [श्लोक 116]
+
+#### श्लोक 117 (san_0570 book p.61 (PDF p.281), Satsang Mahima (Alif) #117)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सामी नीमति अनीत, कोह गुटें थो जीअ में,
+> मिली साध संगति सां, इहा अविद्या जीति,
+> पाणु कढी करि प्रीति, त सनमुखु ॾिसें सुपिरिनि।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+अखंड अमोलक देन सामी, क्यों जी में घुटता रहे?
+साधु-संग मिल इस अविद्या को, आज ही जीत ले;
+आपा बाहर निकालकर कर प्रीति—
+सीधा सन्मुख पाएगा, प्रीतम-दर्शन मीत!
+
+**Full English Meaning:**
+Why stifle this priceless boundless gift inside your chest, says Saami?
+Step beside good saints and wrestle ignorance free!
+Set ego aside and love whole—
+Face to face shines the Beloved before your waking soul.
+
+**व्याख्या (Hindi Explanation):** परम आनंद की दौलत भीतर ही है; उसे संकोच या अज्ञान में घुटने न दें—सत्संग से बाहर लाएँ।
+
+**Explanation (English):** Don't suffocate an endless treasure under shyness or habit—let good company bring it face to face.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सामी नीमति अनीत, कोह गुटें थो जीअ में,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) नीमति (अमूल्य वरदान, ईश्वरीय देन) अनीत (समस्त, समग्र, अभेद), कोह (क्यों, किस कारण) गुटें (दबाकर घुटाता है, छुपाता है) थो (करता है (वर्तमान सहायक)) जीअ (जीव, प्राण (तिर्यक रूप)) में (भीतर, स्थान-वाचक परसर्ग),
+**English Gloss:** sāmī (poet-signature honoring his guru) nīmati (priceless blessing, gift) anīta (entire, undivided), kohu (why, for what) guṭeṁ (chokes down, stifles) tho (is / does (present marker)) jīa (soul, living being) meṁ (in, within),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, इस अखंड अनमोल देन को तू अपने जी में दबाकर क्यों घुटाता है?
+**English Line Meaning:** Why choke down this priceless boundless blessing inside you, says Saami?
+
+> मिली साध संगति सां, इहा अविद्या जीति,
+**हिन्दी शब्दार्थ:** मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), इहा (यह (स्त्रीलिंग)) अविद्या (अविद्या, मूल अज्ञान) जीति (विजय, लाभ),
+**English Gloss:** milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), ihā (this (fem.)) avidyā (ignorance, nescience) jīti (victory, win),
+**हिन्दी पंक्ति-अर्थ:** साधु-संगति में जुड़कर इस अविद्या को जीत ले!
+**English Line Meaning:** Join the company of saints and conquer this ignorance outright!
+
+> पाणु कढी करि प्रीति, त सनमुखु ॾिसें सुपिरिनि।
+**हिन्दी शब्दार्थ:** पाणु (स्वयं, अपना आपा) कढी (निकालकर, हटाकर) करि (करो (आज्ञार्थक)) प्रीति (स्नेह, प्रेम, अनन्य लगन), त (तो, तब) सनमुखु (सम्मुख, आमने-सामने) ॾिसें (तुम देखो, प्रत्यक्ष पाओ) सुपिरिनि (प्रियतम, प्रभु)।
+**English Gloss:** pāṇu (self, one's own Self) kaḍhī (driving out, removing) kari (do, make (imperative)) prīti (love, affection), ta (then, so) sanamukhu (face to face, directly before) ɗiseṁ (you behold) supirini (the Beloved).
+**हिन्दी पंक्ति-अर्थ:** अपना 'मैं-पन' बाहर निकालकर सच्ची प्रीति कर, तो ठीक सामने प्रियतम दिखेगा!
+**English Line Meaning:** Pull ego out and love earnestly—and see the Beloved face to face!
+
+— [श्लोक 117]
+
+#### श्लोक 118 (san_0570 book p.62 (PDF p.282), Satsang Mahima (Alif) #118)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सामी सभ विचाउ, घेट वधि जाण अंदर मूं,
+> गुरुगम सारु सही करे, लूंअ लूंअ सां लिव लाउ,
+> चढ़ी नूर महल में, अनीत अलखु जॻाउ,
+> निरभउ राजु कमाउ, मिली साध संगति सां।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+कम-ज़्यादा के सारे विचार, मन से निकाल दे यार,
+गुरुगम सार पहचान, रोम-रोम में जोड़ प्यार;
+नूर-महल चढ़ अखंड अलख का, भीतर दीप जलाउ—
+सामी! साधु-संग मिल, निर्भय राज कमाउ!
+
+**Full English Meaning:**
+Clear every yardstick of more and less cleanly from inside,
+Know the Guru's marrow and stitch love through every fiber wide.
+Climb the Palace of Light and wake the Unseen flame—
+Rule a fearless realm, says Saami, inside the saints' own name.
+
+**व्याख्या (Hindi Explanation):** कम-ज़्यादा का तुलनात्मक मन छोड़ते ही नूर-महल खुल जाता है और साधक अपने निर्भय साम्राज्य का राजा बन जाता है।
+
+**Explanation (English):** Drop mental scorekeeping and you climb straight into the Palace of Light to rule a fearless realm.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सामी सभ विचाउ, घेट वधि जाण अंदर मूं,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभ (सब, समस्त) विचाउ (अंतर, भेद, नाप-तौल), घेट (कम, छोटा, न्यून) वधि (अत्यधिक, भारी) जाण (भेद-बुद्धि, समझ, अनुमान) अंदर (भीतर, अंतःकरण) मूं (भीतर से, में से),
+**English Gloss:** sāmī (poet-signature honoring his guru) sabha (all, every) vicāu (distinction, gap), gheṭa (less, smaller) vadhi (heavily, deeply) jāṇa (measure, distinction) aṁdara (inside, within) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, भीतर से छोटे-बड़े और कम-ज़्यादा के सारे भेद-विचार निकाल दो,
+**English Line Meaning:** Clear all thoughts of less and more out from within, says Saami,
+
+> गुरुगम सारु सही करे, लूंअ लूंअ सां लिव लाउ,
+**हिन्दी शब्दार्थ:** गुरुगम (सद्गुरु-प्रदत्त गहन समझ) सारु (सच्चा, सारभूत, वास्तविक) सही (सही पहचान, ठीक-ठीक) करे (करके / करता है), लूंअ (रोएँ, त्वचा का एक-एक कण) लूंअ (रोएँ, त्वचा का एक-एक कण) सां (साथ, द्वारा (करण परसर्ग)) लिव (लिव, एकाग्र तल्लीनता) लाउ (लाभ, प्रेम-प्राप्ति),
+**English Gloss:** gurugama (Guru's deep insight) sāru (true, essential, genuine) sahī (accurately, truly) kare (having done / makes), lūṁa (pore, every hair-root) lūṁa (pore, every hair-root) sāṁ (with, by means of) liva (absorbed love, steady focus) lāu (gain, true harvest),
+**हिन्दी पंक्ति-अर्थ:** गुरुगम के सार को पहचानकर रोम-रोम से अपनी लगन जोड़ दो,
+**English Line Meaning:** Knowing the Guru's essence, stitch longing into every single pore;
+
+> चढ़ी नूर महल में, अनीत अलखु जॻाउ,
+**हिन्दी शब्दार्थ:** चढ़ी (चढ़कर (विष/आवेग)) नूर (अंधा/गहरा (यहाँ 'नूर खूही')) महल (राजमहल, आत्मा का आवास) में (भीतर, स्थान-वाचक परसर्ग), अनीत (समस्त, समग्र, अभेद) अलखु (अदृश्य, अगोचर) जॻाउ (प्रज्वलित करो, जागृत करो),
+**English Gloss:** caṛhī (rising, climbing) nūra (dark, deep) mahala (palace, inner royal seat) meṁ (in, within), anīta (entire, undivided) alakhu (Unseen, Imperceptible) jag̱āu (kindle, awaken),
+**हिन्दी पंक्ति-अर्थ:** ज्योति के महल (नूर महल) में चढ़कर उस अखंड अलख को भीतर जगा लो—
+**English Line Meaning:** Climb the Palace of Light and wake the Undivided Unseen—
+
+> निरभउ राजु कमाउ, मिली साध संगति सां।
+**हिन्दी शब्दार्थ:** निरभउ (भय-रहित, निडर) राजु (राज्य, सिंहासन, साम्राज्य) कमाउ (अर्जित करो, शासन भोगो), मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग))।
+**English Gloss:** nirabhau (fearless, undaunted) rāju (kingdom, sovereignty) kamāu (earn, rule calmly), milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of).
+**हिन्दी पंक्ति-अर्थ:** और साधु-संगति में मिलकर एक निडर, निर्भय साम्राज्य का सुख भोगो!
+**English Line Meaning:** Ruling a fearless kingdom inside the company of true saints!
+
+— [श्लोक 118]
+
+#### श्लोक 119 (san_0570 book p.62 (PDF p.282), Satsang Mahima (Alif) #119)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सामी सभ विसारि, लेखा चोखा जीअ मूं,
+> मिली साध संगति सां, पांहिंजो पाणु संवारि,
+> त दोसतिअ दरबारि, ख़ासो ख़िलवत दारु थीं।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+सारे लेखे-चोखे सामी, दिल से आज बिसार,
+साधु-संग मिल अपना आपा, निर्मल कर ले संवार;
+तब मित्र के दरबार में—
+ख़ास एकांत-साथी बनेगा, पाएगा निज-दीदार!
+
+**Full English Meaning:**
+Shut every mental account book and forget the tally, friend,
+Meet good saints and polish your true nature clean again.
+Inside the Friend's own court—
+You walk straight past the guards, says Saami, as closest confidant.
+
+**व्याख्या (Hindi Explanation):** मन के हिसाब-किताब मिटाकर सादगी से बैठो तो ईश्वर के निजी दरबार में विशेष स्थान मिलता है।
+
+**Explanation (English):** Toss out scorecards and enter the Beloved's private inner chamber as a trusted friend.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सामी सभ विसारि, लेखा चोखा जीअ मूं,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) सभ (सब, समस्त) विसारि (भुला दो, छोड़ दो), लेखा (हिसाब-किताब, गिनती) चोखा (हिसाब-किताब, लेखे-जोखे) जीअ (जीव, प्राण (तिर्यक रूप)) मूं (भीतर से, में से),
+**English Gloss:** sāmī (poet-signature honoring his guru) sabha (all, every) visāri (forget, drop), lekhā (accounts, tallies) cokhā (tallies, accounts) jīa (soul, living being) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, अपने हृदय से बाक़ी सारे हिसाब-किताब भुला दो,
+**English Line Meaning:** Forget every mental ledger and tally inside your heart, says Saami,
+
+> मिली साध संगति सां, पांहिंजो पाणु संवारि,
+**हिन्दी शब्दार्थ:** मिली (मिलकर, प्राप्त होकर) साध (संत, साधु) संगति (संगत, सत्संग) सां (साथ, द्वारा (करण परसर्ग)), पांहिंजो (अपना (निजवाचक)) पाणु (स्वयं, अपना आपा) संवारि (सुधार लो, स्वच्छ बनाओ),
+**English Gloss:** milī (united, received) sādha (saint, holy one) saṁgati (fellowship, company) sāṁ (with, by means of), pāṁhiṁjo (one's own) pāṇu (self, one's own Self) saṁvāri (tend cleanly, refine),
+**हिन्दी पंक्ति-अर्थ:** साधु-संगति में जुड़कर अपने असली स्वरूप को सँवार लो,
+**English Line Meaning:** Join good saints and tend your own true Self cleanly;
+
+> त दोसतिअ दरबारि, ख़ासो ख़िलवत दारु थीं।
+**हिन्दी शब्दार्थ:** त (तो, तब) दोसतिअ (मित्र के, प्रियतम प्रभु के) दरबारि (राजसभा, प्रभु-सान्निध्य में), ख़ासो (विशेष, सबसे प्रिय, ख़ास) ख़िलवत (एकांत, निजी अंतःकक्ष) दारु (अधिकारी, साथी, धारक) थीं (हो जाओ, बनो)।
+**English Gloss:** ta (then, so) dosatia (of the Friend) darabāri (royal court, presence), khāso (special, chosen intimate) khilavata (private inner chamber) dāru (holder, confidant) thīṁ (become, grow).
+**हिन्दी पंक्ति-अर्थ:** तब उस मित्र-प्रभु के दरबार में तुम उनके सबसे अंतरंग एकांत-साथी बन जाओगे!
+**English Line Meaning:** Then at the Friend's royal court you enter as His private confidant!
+
+— [श्लोक 119]
+
+#### श्लोक 120 (san_0570 book p.62 (PDF p.282), Satsang Mahima (Alif) #120)
+
+**मूल सम्पूर्ण श्लोक (Full Sloka):**
+> सामी रची कीन, साध संगति हरि भगति मूं,
+> रही सदाईं जल में, जिअं पियासी मीन,
+> भँवरु न छॾे गुल खे, मरी थिए लीन,
+> मिरगु मोहियो रस बीन, सरफ़ो करे न सिर जो।
+
+**सम्पूर्ण हिन्दी अर्थ (Full Hindi Meaning):**
+साधु-संग और हरि-भक्ति में, क्यों न रचे तू आज?
+सदा जल में रह प्यासी, जैसे मछली का काज;
+भँवरा फूल न छोड़े, मर उसी में जावे लीन—
+मृग मोहित बीन-रस पर, सिर का न रखे भीन!
+
+**Full English Meaning:**
+Why not steep deep in fellowship and love for God today?
+Like a thirsty fish inside the stream, refusing to drift away;
+Like a bee that quits no blossom, dying folded in the scent—
+Like a deer entranced by flute-song, unsparing of life spent.
+
+**व्याख्या (Hindi Explanation):** मछली (निरंतरता), भँवरा (समर्पण) और हिरन (निर्भय तन्मयता)—सच्ची भक्ति और सत्संग के तीन अमर प्रतीक।
+
+**Explanation (English):** Fish (constant immersion), bee (total surrender), and deer (fearless absorption)—three classic emblems of love.
+
+**पंक्ति-वार शब्दार्थ (Word-by-Word Gloss):**
+
+> सामी रची कीन, साध संगति हरि भगति मूं,
+**हिन्दी शब्दार्थ:** सामी (गुरु-समर्पित उपनाम (कवि की छाप)) रची (रचकर, बनाकर) कीन (नहीं, किसी को भी नहीं), साध (संत, साधु) संगति (संगत, सत्संग) हरि (हरि, परमेश्वर) भगति (निष्काम ईश्वर-प्रेम, साधना) मूं (भीतर से, में से),
+**English Gloss:** sāmī (poet-signature honoring his guru) racī (having fashioned, created) kīna (not, nothing), sādha (saint, holy one) saṁgati (fellowship, company) hari (Hari, God) bhagati (devotion, bhakti) mūṁ (from inside, out of),
+**हिन्दी पंक्ति-अर्थ:** सामी कहते हैं, साधु-संगति और हरि-भक्ति में वह क्यों नहीं रच-बस जाता?
+**English Line Meaning:** Why not soak deep inside saintly company and love for God, says Saami?
+
+> रही सदाईं जल में, जिअं पियासी मीन,
+**हिन्दी शब्दार्थ:** रही (रही (स्त्री.)) सदाईं (सदा, निरंतर) जल (पानी (यहाँ मृगतृष्णा का मिथ्या जल)) में (भीतर, स्थान-वाचक परसर्ग), जिअं (जिस प्रकार, जैसे) पियासी (प्यासा, तृष्णाग्रस्त) मीन (मछली, जलचर),
+**English Gloss:** rahī (remained (fem.)) sadāīṁ (always, constantly) jala (water (mirage water)) meṁ (in, within), jiaṁ (just as, like) piyāsī (thirsty (fem.)) mīna (fish),
+**हिन्दी पंक्ति-अर्थ:** सदा जल में ही रहकर भी जैसे मछली प्यासी ही बनी रहती है,
+**English Line Meaning:** Just as a thirsty fish stays forever swimming inside water,
+
+> भँवरु न छॾे गुल खे, मरी थिए लीन,
+**हिन्दी शब्दार्थ:** भँवरु (भ्रमर, मधुप, भौंरा) न (नहीं, मत) छॾे (छोड़ती है) गुल (पुष्प, फूल, सुमन) खे (को (कर्म/संप्रदान परसर्ग)), मरी (मरकर) थिए (हो जाए, बनता है) लीन (विलीन, लीन),
+**English Gloss:** bhaṁvaru (bumblebee) na (not, do not) chaɗe (lets go, releases) gula (flowers, blossoms) khe (to, toward), marī (dying) thie (becomes, grows) līna (dissolved, absorbed),
+**हिन्दी पंक्ति-अर्थ:** जैसे भँवरा फूल को नहीं छोड़ता और उसी में मरकर लीन हो जाता है,
+**English Line Meaning:** As a bumblebee refuses to quit the blossom, dying absorbed inside—
+
+> मिरगु मोहियो रस बीन, सरफ़ो करे न सिर जो।
+**हिन्दी शब्दार्थ:** मिरगु (मृग, हिरण) मोहियो (मुग्ध हुआ, खिंच गया) रस (प्रेम-रस, सार-स्वाद) बीन (मुरली, बाँसुरी, वाद्य-स्वर), सरफ़ो (बचाव, संकोच, कंजूसी) करे (करके / करता है) न (नहीं, मत) सिर (सिर, मस्तक (केश)) जो (का (पुल्लिंग संबंध) / वह जो)।
+**English Gloss:** miragu (deer, stag) mohiyo (entranced, charmed) rasa (nectar, essence, joy) bīna (flute, reed-pipe), sarafo (sparing, holding back) kare (having done / makes) na (not, do not) sira (head, crown) jo (of (masc.) / who).
+**हिन्दी पंक्ति-अर्थ:** जैसे हिरन बीन के मधुर स्वर पर मोहित होकर अपने सिर की भी परवाह नहीं करता!
+**English Line Meaning:** And a deer charmed by flute-music spares zero thought for its own head!
+
+— [श्लोक 120]
+
 ### छंदोबद्ध हिन्दी काव्यानुवाद (Poetic Hindi Translation)
 
 श्लोक 1:
@@ -5189,6 +6360,150 @@ Settling down as citizens of Begampura's sorrowless ward!
 अपने घर में खोज निकाला अलख-अविनाशी यार—
 बने निवासी सदा को, बेगमपुर के द्वार!
 
+श्लोक 97:
+जिन्होंने लगन लगाई सामी, साधु-संगति के साथ,
+पराई तपन और जलन मिटी, शांत हुई दिन-रात;
+भीतर राई बराबर भी—
+कोई चिंता या चाह न बची, खुला प्रेम-प्रभात!
+
+श्लोक 98:
+सिर पे धूल लगाई जिन्होंने, साधु-संगति की पाक,
+सहज सरूप-सुख भोगते, जैसे आशिक़ मुशताक़;
+सुनकर उनके मीठे वचन—
+मन बिना जतन ही शीतल हुआ, बुझ गई सारी आग!
+
+श्लोक 99:
+साधु-संग की धूलि माथे लगाई जिन्होंने यार,
+सामी! सरूप-सुख भोगते वे, आशिक़ सरस अपार;
+बंद ताक खोलकर मनन से मुक्त हुए तमाम—
+बोलें निर्लेप वाक, न कोई संसो-काम!
+
+श्लोक 100:
+सत्य पहचाना जिन्होंने, साधु-संगति पाय,
+सदा मन भीतर प्रेम-अलाव, धधकता ही जाय;
+कच्ची कल्पना बाहर निकाल—
+सामी! आनंद की ऊँची सैर पे, मस्त उड़े आकाश!
+
+श्लोक 101:
+जो बीती सो बीती यार! बाक़ी रहणी से निभा,
+सामी! साधु-संग में जा, सिर झुक विनम्र हो जा;
+फिर ख़ुश होकर प्रीतम ख़ुद—
+तेरा हाथ पकड़, भव से बाहर खींच लेगा!
+
+श्लोक 102:
+जिसने सच्चा आपा सौंपा, साधु-संग के द्वार,
+न तो बढ़ा अभिमान में, न सिकुड़ा घाटी-भार;
+सब कल्पना काट सामी, सुख की सेज जा सोया—
+अस्वाद समता-मरम में, सहज निरद्वंद्व होया!
+
+श्लोक 103:
+जिसने सिर-माथे धरा, साधु-संग का नाता,
+भक्ति का सुंदर हार उसने, गले में पिरो के डाला;
+सामी! हर घट में उसने, प्रीतम को पहचाना—
+मुख से न कुछ बखान, चुप सेवक बन सेवा जाना!
+
+श्लोक 104:
+विरला कोई वीर शिष्य, इस मर्म को जाणे,
+साधु-संग मिल अपने ही घर में आराम बिछाणे;
+प्रभु की मर्ज़ी पे हाथ छोड़, सब ज़िद को हटा—
+चादर तान सुख की सेज पे सामी, बेफ़िकर सो जा!
+
+श्लोक 105:
+विरला कोई जानता है, मानव-देह की क़दर,
+साधु-संग मिल अपने घर में, पावे अचल गुज़र;
+सारे जग को छलनी में, साफ़ छान निहार—
+सामी! जाग पहचान लिया, अपना असली सार!
+
+श्लोक 106:
+विरले ने ही जानी सामी, मानव देह की बात,
+साधु-संग मिल भीतर मड़ही, मोड़ी अपनी आँख;
+सहज सरूप को पहचाना, खोला अमर विधान—
+जीते-जी फाड़ फेंका, जम-राजा का खाता-बयान!
+
+श्लोक 107:
+छल-प्रपंच सब छोड़ के, आ साधु-संग के द्वार,
+संत-महापुरस से जोड़ ले, अपना जी-आकार;
+तेरी सच्ची लगन देख—
+सामी! संत ख़ुद दे देंगे, करुणा का सहारा यार!
+
+श्लोक 108:
+सत्यनिष्ठा से आपा सौंपा जिसने संगति बीच,
+तन-मन सधा विवेक में, सब संसो दिया खींच;
+प्रेम की क़ीमत चुकाकर—
+सामी! परमेसर को ही उसने, सीधा लिया खरीद!
+
+श्लोक 109:
+पक्के भरोसे ली जिसने, साधु-संग की ओट,
+चल न सकी उसकी चेतना पे, किसी की भी चोट;
+पाप-पुण्य की पोटली सामी, समता में गई घुल—
+बिन कल्पना निज-तन भीतर, कोट तीरथ लिए खुल!
+
+श्लोक 110:
+विश्वास से थामी जिसने, साधु-संग की ओट,
+सामी! लगी न चेतना पे, किसी निंदा-चोट;
+सिर से उतारी पाप-पुण्य की भारी पोट तमाम—
+तन में ही कोट तीरथ किए, परुच प्रीतम-धाम!
+
+श्लोक 111:
+ख़ुशी से क़दम बढ़ाया जिसने, साधु-संग के द्वार,
+खोजते ही मिल गई उसे, अगम-देश की राह;
+सरूप का सुख पा सामी—
+सर्वज्ञ हुआ आपा, मिटी सब अथाह!
+
+श्लोक 112:
+साधु-संग से जिसने सामी, सच की राह खोज ली,
+चित से उसकी चिंता-चाह, सहज ही हो गई खाली;
+प्रीतम बिन किसी और की, रखी न कोई परवाह—
+निर्मल निगाह धर देखे, सन्मुख प्रीतम-शाह!
+
+श्लोक 113:
+बिन कल्पना एक पल भी, जो साधु-संग निभाए,
+मन का सारा ख़लल सामी, मिटकर धूल उड़ जाए;
+आठों पहर अचल रहे—
+अपने ही आप में परुच के, शांत दीप जलाए!
+
+श्लोक 114:
+साधु-संग का फल सामी, करम-कल्प के पार,
+भीतर से ममता-मैल खींच, करे मन को उजियार;
+कोट जनम की तपन सारी, कर दे सम-शीतल—
+घर में ही संत दिखा दें, आतम-पद अचल!
+
+श्लोक 115:
+साधु-संग की सलाह सामी, जिसने बूझी मन में,
+बढ़ा भरोसे उलटी, अखंड राह जीवन में;
+जाग निकाली जी से सारी, चिंता-चाह बेकार—
+बिन कलिपित दौड़ के पहुँचा, सीधे पद के द्वार!
+
+श्लोक 116:
+इशारा समझ लिया जिन्होंने, साधु-संगति का यार,
+मन की ममता मिटा बने, शुद्ध अवधूत अपार;
+जागकर खोली आँखें—
+एकटक ताड़ी में सामी, देखें प्रीतम-दीदार!
+
+श्लोक 117:
+अखंड अमोलक देन सामी, क्यों जी में घुटता रहे?
+साधु-संग मिल इस अविद्या को, आज ही जीत ले;
+आपा बाहर निकालकर कर प्रीति—
+सीधा सन्मुख पाएगा, प्रीतम-दर्शन मीत!
+
+श्लोक 118:
+कम-ज़्यादा के सारे विचार, मन से निकाल दे यार,
+गुरुगम सार पहचान, रोम-रोम में जोड़ प्यार;
+नूर-महल चढ़ अखंड अलख का, भीतर दीप जलाउ—
+सामी! साधु-संग मिल, निर्भय राज कमाउ!
+
+श्लोक 119:
+सारे लेखे-चोखे सामी, दिल से आज बिसार,
+साधु-संग मिल अपना आपा, निर्मल कर ले संवार;
+तब मित्र के दरबार में—
+ख़ास एकांत-साथी बनेगा, पाएगा निज-दीदार!
+
+श्लोक 120:
+साधु-संग और हरि-भक्ति में, क्यों न रचे तू आज?
+सदा जल में रह प्यासी, जैसे मछली का काज;
+भँवरा फूल न छोड़े, मर उसी में जावे लीन—
+मृग मोहित बीन-रस पर, सिर का न रखे भीन!
+
 ### Poetic English Verse Translation
 
 Sloka 1:
@@ -5748,6 +7063,150 @@ When deep longing draws you inside saintly company,
 Yama's noose slips off your neck, says Saami, light and free.
 Right indoors they uncovered the Unseen Undying Lord—
 Settling down as citizens of Begampura's sorrowless ward!
+
+Sloka 97:
+Tie steady affection warmly onto good saints' street,
+Alien fever leaves the mind cool past every heat.
+Not one mustard-seed—
+Of fret or chasing stays inside, says Saami, wholly freed.
+
+Sloka 98:
+Brush humble dust from saintly courtyards warm across your brow,
+Ardent lovers savor easy Being glowing here and now.
+Just hearing their plain words—
+Cools the burning chest at once without a single sword.
+
+Sloka 99:
+Touch saints' bright courtyard dust softly to your crown,
+Ardent lovers taste pure Being past the spinning town.
+Opening stuck shutters wide, free of daydream flight—
+Spotless words pour out, says Saami, calm and bright.
+
+Sloka 100:
+Spot Truth once clearly inside the saints' warm hall,
+Love's bright hearth-fire burns inside without a lull.
+Clearing every raw mirage—
+Upward, says Saami, you ride the open breeze.
+
+Sloka 101:
+Past is past! Keep what remains steady, clean, and true,
+Take the lowest seat beside good saints, says Saami, too.
+Smiling, the Beloved Himself—
+Reaches down to lift you clear out by the hand!
+
+Sloka 102:
+Cast your honest self squarely inside saintly company,
+Neither puffed in pride nor pinched inside narrow misery.
+Cutting every daydream through, you sleep on peace's bed—
+Inside flavorless equanimity, says Saami, calm ahead.
+
+Sloka 103:
+Carry the kinship of good saints proudly on your crown,
+Love's sweet garland drapes your neck past every fret in town.
+Spotting the Beloved inside every beating heart—
+Zero bragging on his tongue, says Saami, serving plays its part.
+
+Sloka 104:
+Only a rare brave student grasps the secret to the bone:
+Beside good saints you finally rest easy in your own home.
+Dropping frantic steering into God's calm care—
+Sheet tucked warm, says Saami, sleeping deep past fret and glare.
+
+Sloka 105:
+Rare is the soul who prices human breath at its true rate,
+Settled calm beside good saints inside the inner gate.
+Sifting the whole busy market neatly through a sieve—
+Awake, says Saami, knowing the real Self he's meant to live.
+
+Sloka 106:
+Only the rare soul sees what human life is truly worth,
+Turning face inside this shrine beside good saints on earth.
+Spotting pure Being effortlessly as living light—
+While still breathing, says Saami, he shreds Death's ledger out of sight!
+
+Sloka 107:
+Leave crooked tricks behind and step inside the saints' bright gate,
+Knit your earnest heart together with the calm and great.
+Spotting true hunger in your chest—
+They draw you straight under their wing, says Saami, warm and blest.
+
+Sloka 108:
+Drop your full self in steady truth inside the saints' embrace,
+Body and mind settle straight in lucid inner grace.
+Paying with one coin of love—
+He bought God outright, says Saami, from above.
+
+Sloka 109:
+Lean once in steady trust upon the saints' warm side,
+No stray blow dents consciousness standing wide inside.
+Sin and merit's bundle flattens level on the floor—
+Ten million shrines bloom free of fantasy behind your very door.
+
+Sloka 110:
+Take refuge in good company with steady trust inside,
+No insult bruises consciousness calm as the morning tide.
+Lift the bundle of good-and-bad cleanly off your head—
+Right indoors with the Beloved, ten million shrines are tread.
+
+Sloka 111:
+Take one glad step toward good saints with willing heart,
+The road to the Unseen country opens from the start.
+Tasting pure Being's calm—
+You know all worth knowing, says Saami, free of harm.
+
+Sloka 112:
+Find Truth's road inside good company, says Saami, light and clear,
+Anxiety and craving evaporate right here.
+Seeking approval from none apart from the Beloved alone—
+Clear eyes stay locked face to face upon the throne.
+
+Sloka 113:
+Spend just one honest moment with saints, empty of pretense,
+All static drains cleanly out, says Saami, with zero defense.
+Unmoved across all eight watches—
+Content right inside yourself past clocks and watches.
+
+Sloka 114:
+The harvest of good company outruns every crafted rite,
+Pulling clinging's stain indoors clean out into the light.
+Cooling ten million lifetimes' blaze straight down to even peace—
+Indoors, says Saami, saints reveal the Self that never will cease.
+
+Sloka 115:
+Grasp the saints' plain advice once deep inside your chest,
+You walk back up the quiet road in trust, calm and blest.
+Clearing every stray wish out wide awake—
+No frantic running needed, says Saami, home for real sake.
+
+Sloka 116:
+Catch one quiet wink dropped inside the saints' own hall,
+Clinging vanishes until you walk free, Avadhut of all.
+Eyes flung wide awake—
+Gazing unblinking, says Saami, for the Beloved's sake.
+
+Sloka 117:
+Why stifle this priceless boundless gift inside your chest, says Saami?
+Step beside good saints and wrestle ignorance free!
+Set ego aside and love whole—
+Face to face shines the Beloved before your waking soul.
+
+Sloka 118:
+Clear every yardstick of more and less cleanly from inside,
+Know the Guru's marrow and stitch love through every fiber wide.
+Climb the Palace of Light and wake the Unseen flame—
+Rule a fearless realm, says Saami, inside the saints' own name.
+
+Sloka 119:
+Shut every mental account book and forget the tally, friend,
+Meet good saints and polish your true nature clean again.
+Inside the Friend's own court—
+You walk straight past the guards, says Saami, as closest confidant.
+
+Sloka 120:
+Why not steep deep in fellowship and love for God today?
+Like a thirsty fish inside the stream, refusing to drift away;
+Like a bee that quits no blossom, dying folded in the scent—
+Like a deer entranced by flute-song, unsparing of life spent.
 
 ### दार्शनिक एवं आध्यात्मिक विश्लेषण (सतसंग महिमा अलिफ़, श्लोक 1–12)
 1. **राम-मिलन की एक सीधी राह (1–3)**: यद्यपि ईश्वर तक पहुँचने के असंख्य मार्ग कहे जाते हैं, संत सामी के अनुसार सबका निचोड़ एक ही है—सच्ची साधु-संगति।
