@@ -150,10 +150,10 @@ window.SAAMI_MANIFEST = [
     "genre_label": "अज्ञानी (अलिफ़/बे)",
     "id": 8,
     "title": "अज्ञानी प्रकरण 1: अचरजु हिकु आहे, सामीअ खे हिन जीअ जो",
-    "theme": "सौ सुनार की एक लोहार की, खिला कमल और सर्व-दिश दर्शन (भाग 1, अलिफ़ 1–55 व बे 1–126)",
-    "theme_en": "Goldsmith and Blacksmith, Blooming Lotus and All-Directional Sight (Alif #1–55 & Be #1–126)",
+    "theme": "अज्ञान की नींद, बगुला-हंस विवेक, काशी-केदार के पार समता और जल में प्यासी मछली (सम्पूर्ण: 212 श्लोक; #154 स्थगित)",
+    "theme_en": "Sleep of Ignorance, Crane-and-Swan Discernment and Thirsty Fish in Water (Complete: 212 Slokas; #154 Deferred)",
     "first_line": "अचरजु हिकु आहे, सामीअ खे हिन जीअ जो,",
-    "sloka_count": 181,
+    "sloka_count": 212,
     "tags": [
       "agyani",
       "ignorance",

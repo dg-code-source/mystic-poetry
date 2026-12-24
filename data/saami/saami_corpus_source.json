@@ -3,7 +3,7 @@
   "primary_source_id": "san_0570",
   "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
   "total_chapters": 8,
-  "total_slokas": 523,
+  "total_slokas": 554,
   "chapters": [
     {
       "uid": "saami_ang_01_maya",
@@ -13590,8 +13590,8 @@
       "genre_label": "अज्ञानी (अलिफ़/बे)",
       "id": 8,
       "title": "अज्ञानी प्रकरण 1: अचरजु हिकु आहे, सामीअ खे हिन जीअ जो",
-      "theme": "सौ सुनार की एक लोहार की, खिला कमल और सर्व-दिश दर्शन (भाग 1, अलिफ़ 1–55 व बे 1–126)",
-      "theme_en": "Goldsmith and Blacksmith, Blooming Lotus and All-Directional Sight (Alif #1–55 & Be #1–126)",
+      "theme": "अज्ञान की नींद, बगुला-हंस विवेक, काशी-केदार के पार समता और जल में प्यासी मछली (सम्पूर्ण: 212 श्लोक; #154 स्थगित)",
+      "theme_en": "Sleep of Ignorance, Crane-and-Swan Discernment and Thirsty Fish in Water (Complete: 212 Slokas; #154 Deferred)",
       "tags": [
         "agyani",
         "ignorance",
@@ -13600,8 +13600,8 @@
         "awakening",
         "part-1"
       ],
-      "source_ref": "san_0570 Part 1, book pp. 105–165 (PDF pp. 120–180), Agyani (Alif #1–55, Be #1–126)",
-      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (अज्ञानी अलिफ़, श्लोक 1–21)\n1. **पांडित्य का अचरज और आदि घर की विस्मृति (1–6)**: हीरे-मोती को परखकर भी अपने आपे को गँवा देना सबसे बड़ा अचरज है; घर में दीपक जलता है पर अज्ञानी उसकी ओर देखता तक नहीं।\n2. **असली सामी कस्तूरी-मृग व अपनी छाया का डर (7–12)**: यहाँ #8 में *san_0570* का प्रामाणिक सिंधी कस्तूरी-मृग श्लोक मिलता है—जो बाहर भटकने की अपेक्षा अविद्या का पट खोलने का सीधा उपदेश देता है।\n3. **दसों द्वार, कुंभी नरक की चेतावनी और निष्पक्ष साक्षी (13–21)**: साधु-संगत छोड़कर अहंकार में जलने से लेकर एक पल में सृष्टि समेटने वाले अगम पुरुष, दसों द्वार खोलने की युक्ति और 'थालिसु' (निष्पक्ष साक्षी) बनकर जीने तक की यात्रा वर्णित है।",
+      "source_ref": "san_0570 Part 1, book pp. 105–176 (PDF pp. 120–191), Agyani (Alif #1–55, Be #1–153 & #155–158; Be #154 deferred)",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (अज्ञानी सम्पूर्ण: अलिफ़ 1–55 व बे 1–158; #154 स्थगित)\n1. **पांडित्य का अचरज और कस्तूरी-मृग (अलिफ़ 1–21)**: *san_0570* का प्रामाणिक सिंधी कस्तूरी-मृग श्लोक (#8), कुंभी नरक की चेतावनी और निष्पक्ष साक्षी ('थालिसु')।\n2. **बगुला-हंस, शीशमहल का कुत्ता और स्वप्न-राजा (अलिफ़ 22–55)**: बाह्य पूजा-अर्चना और कोरे विवाद से परे हृदय में प्रियतम को देखने का आह्वान।\n3. **घट-आकाश, तवक्कल, सूखे में बेड़ा और सर्व-दिश दर्शन (बे 1–144)**: कोल्हू का बैल, निर्वाण का नगाड़ा, सौ सुनार की एक लोहार की, और गंगा-गया-केदार-काशी से पार सम-सत्ता की अनुभूति।\n4. **जल समाया जल में और प्यासी मछली (बे 145–158)**: आदि-व्याधि-उपाधि के बीच घर के मालिक को पहचानकर अंततः जल में प्यासी मछली की कबीर-सदृश चेतावनी पर 'अज्ञानी' महाप्रकरण पूर्ण होता है। *(नोट: बे #154, PDF पृ. 190 की दूसरी पंक्ति का प्रारंभ स्याही मिटने के कारण अनुमान से न भरकर द्वितीय पांडुलिपि सत्यापन हेतु स्थगित है।)*",
       "slokas": [
         {
           "uid": "saami_agyani_alif_001",
@@ -20810,6 +20810,1234 @@
           "poetic_en": "Empty of quiet trust, they tumbled blind down shifting floors,\nKnotting tight chains while spinning tall tales behind closed doors.\nOne lover swept out craving's dust and climbed into clear light—\nMeeting the Complete Beloved north, south, east, and west in sight!",
           "explanation_hi": "'सरव दिसा पूरनु ॾिसे पीअ खे'—मन की इच्छाएँ शांत होते ही चारों दिशाएँ प्रियतम के ही मुखमंडल में बदल जाती हैं।",
           "explanation_en": "Clear out mental wishes once, and every compass point shows the Complete Beloved."
+        },
+        {
+          "uid": "saami_agyani_be_127",
+          "sloka_num": 182,
+          "orig_sloka_num": 127,
+          "sub_section": "Agyani (Be)",
+          "book_page": 166,
+          "pdf_page": 181,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.166 (PDF p.181), Agyani (Be) #127",
+          "variants_note": "bound in duality like a blind moth vs crossing home straight with steady fullness",
+          "lines_dev": [
+            "बेहद बक बकी, ॿधो जीअ बियाईअ में,",
+            "सामी चए सरॻ जान, तमअ नितु लकी,",
+            "अनीत घरु अॻम में, पालो तांउ तकी,",
+            "जंहिंखे पूर पकी, पार लंघायो पाणहीं।"
+          ],
+          "lines_roman": [
+            "behada baka bakī, ɓadho jīa biyāīa meṁ,",
+            "sāmī cae saraɠa jāna, tamaa nitu lakī,",
+            "anīta gharu aɠama meṁ, pālo tāṁu takī,",
+            "jaṁhiṁkhe pūra pakī, pāra laṁghāyo pāṇahīṁ."
+          ],
+          "hi": [
+            "बेहद बकवास करते हुए जीव द्वैत के बंधन में बँध गया,",
+            "सामी कहते हैं, वह नित्य लालच में पड़ा स्वर्ग की ही आस जोहता रहता है,",
+            "अगम्य के उस अखंड घर का ठिकाना तो कोई साधकर ही पाता है—",
+            "और जिसकी लगन-पूर्ति पक्की हो जाए, वह स्वयं ही पार उतर जाता है!"
+          ],
+          "en": [
+            "Babbling endlessly, the soul stayed chained inside duality,",
+            "Chasing daily greed while dreaming of heaven, says Saami;",
+            "Only steady aim reaches that undivided home in the Unfathomable—",
+            "And ripe inner wholeness lifts him cleanly to the far shore."
+          ],
+          "poetic_hi": "बेहद बकबक करते जीव द्वैत में बँध गया,\nसामी! लालच में पड़ नित स्वर्ग तकता रहा;\nअगम अखंड घर का ठौर कोई साध कर पाए—\nजिसकी पूर पकी वह खुद ही पार उतर गया!",
+          "poetic_en": "Chattering nonstop, the soul stayed lashed in twoness tight,\nChasing daily greed while picturing heaven bright.\nSteady focus finds the undivided boundless shore—\nWhere ripe fullness ferries the heart across forevermore.",
+          "explanation_hi": "'जंहिंखे पूर पकी'—जब भीतर की पात्रता पक जाती है तो किसी बाहरी नाव की प्रतीक्षा नहीं रह जाती; वह स्वयं पार उतर जाता है।",
+          "explanation_en": "Ripe wholeness carries the seeker effortlessly across where endless chatter stalls."
+        },
+        {
+          "uid": "saami_agyani_be_128",
+          "sloka_num": 183,
+          "orig_sloka_num": 128,
+          "sub_section": "Agyani (Be)",
+          "book_page": 166,
+          "pdf_page": 181,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.166 (PDF p.181), Agyani (Be) #128",
+          "variants_note": "fear without cause vs perfect Guru laying His hand upon a faithful lover's head",
+          "lines_dev": [
+            "बिना ॾर ॾरी, जॻतु सियोई जीअ में,",
+            "परिछिन जाणी पाण खे, जनमे नितु मरे,",
+            "पूरनु ॾिसे पीअ खे, को नीही नेण भरी,",
+            "जंहिंते हथु धरी, सामी पूरो सतिगुरू।"
+          ],
+          "lines_roman": [
+            "binā ɗara ɗarī, jaɠatu siyoī jīa meṁ,",
+            "parichina jāṇī pāṇa khe, janame nitu mare,",
+            "pūranu ɗise pīa khe, ko nīhī neṇa bharī,",
+            "jaṁhiṁte hathu dharī, sāmī pūro satigurū."
+          ],
+          "hi": [
+            "बिना किसी वास्तविक भय के ही सारा जगत भीतर से डर-काँप रहा है,",
+            "स्वयं को छोटा और सीमित मानकर यह रोज़ जन्मता और मरता रहता है,",
+            "कोई प्रेमी ही आँखें भरकर उस पूर्ण प्रियतम के दर्शन कर पाता है—",
+            "जिसके सिर पर, सामी कहते हैं, पूर्ण सतगुरु अपना हाथ रख दें।"
+          ],
+          "en": [
+            "Shaking with no true danger, the whole world frets indoors,",
+            "Deeming itself tiny, cycling through daily birth and death;",
+            "Only some lover drinks in the Complete Beloved with brimming eyes—",
+            "The one on whose head, says Saami, the perfect Guru lays His hand."
+          ],
+          "poetic_hi": "बिना डर के डरता जग मन में काँप रहा,\nखुद को अल्प मान रोज़ जनमता-मरता रहा;\nकोई प्रेमी ही नैन भर पूर्ण पिया देख सके—\nजिसके सिर सामी पूर्ण सतगुरु हाथ रखे!",
+          "poetic_en": "Trembling without cause, the crowd stays cramped inside its mind,\nDying and being born again believing itself confined.\nOne lover fills both eyes with the Complete Beloved's face—\nBlessed beneath the perfect Guru's steady hand of grace.",
+          "explanation_hi": "'नेण भरी'—आँख भरकर देखने के लिए सतगुरु का हाथ सिर पर चाहिए, वरना संसार अपनी ही परछाई से काँपता रहता है।",
+          "explanation_en": "One touch of the Guru's palm trades phantom dread for eyes brimming with the Beloved."
+        },
+        {
+          "uid": "saami_agyani_be_129",
+          "sloka_num": 184,
+          "orig_sloka_num": 129,
+          "sub_section": "Agyani (Be)",
+          "book_page": 166,
+          "pdf_page": 181,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.166 (PDF p.181), Agyani (Be) #129",
+          "variants_note": "paired with #130; awakened hero slicing through imagination to behold the Undivided goal",
+          "lines_dev": [
+            "बिना ॻप ॻपी, पिया सभि जीअ जहान जा,",
+            "मरनि मति मरम री, कपट मंझि कपी,",
+            "कंहिं सुजाॻी सूरमे, सामी कलपित कपी,",
+            "जंहिंखे चती चपी, लख लखाई अनीती।"
+          ],
+          "lines_roman": [
+            "binā ɠapa ɠapī, piyā sabhi jīa jahāna jā,",
+            "marani mati marama rī, kapaṭa maṁjhi kapī,",
+            "kaṁhiṁ sujāɠī sūrame, sāmī kalapita kapī,",
+            "jaṁhiṁkhe catī capī, lakha lakhāī anītī."
+          ],
+          "hi": [
+            "बिना सार की कोरी गपशप में ही जगत के सभी जीव फँस गए,",
+            "समझ और मर्म के बिना वे कपट में कटकर मर जाते हैं,",
+            "सामी कहते हैं, किसी जागृत शूरवीर ने ही कल्पना को जड़ से काट डाला—",
+            "जिसे एकांत में चित्त टिकते ही अखंड परम लक्ष्य दिखाई दे गया!"
+          ],
+          "en": [
+            "Trapped in hollow chatter, every soul in the world stumbled down,",
+            "Cut to pieces in deceit, dying empty of insight;",
+            "Only some waking hero sheared imagination clean off, says Saami—",
+            "Shown the undivided goal once the quiet heart grew still."
+          ],
+          "poetic_hi": "कोरी गप में पड़ सब जीव जग के गिर गए,\nबिन मति-मर्म कपट भीतर कट मर गए;\nकिसी जागे सूरमा ने सामी कल्पना काट दी—\nचित्त शांत होते ही अखंड लक्ष्य दिख गए!",
+          "poetic_en": "Lost in idle chatter, crowds went down without a trace,\nSliced apart inside deceit while staring empty space.\nOne waking hero cut fantasy off at the stem—\nSeeing the Undivided shine once silence settled in him.",
+          "explanation_hi": "जहाँ दुनिया गप में डूबी रहती है, वहाँ शूरवीर कल्पना को काटकर शांत चित्त में अखंड लक्ष्य पा लेता है।",
+          "explanation_en": "Chatter feeds deceit; slicing fantasy away lets stillness unveil the Undivided goal."
+        },
+        {
+          "uid": "saami_agyani_be_130",
+          "sloka_num": 185,
+          "orig_sloka_num": 130,
+          "sub_section": "Agyani (Be)",
+          "book_page": 167,
+          "pdf_page": 182,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.167 (PDF p.182), Agyani (Be) #130",
+          "variants_note": "paired with #129; Guru whispers the secret once the knot of fancy is severed",
+          "lines_dev": [
+            "बिना ॻप ॻपी, पिया सभि जीअ जहान जा,",
+            "मरनि मति मरम री, कपट मंझि कपी,",
+            "कंहिं सुजाॻी सूरमे, कलपित ॻंढि कपी,",
+            "जंहिंखे ॻालह चपी, सामी ॿुधाई सतिगुरूअ।"
+          ],
+          "lines_roman": [
+            "binā ɠapa ɠapī, piyā sabhi jīa jahāna jā,",
+            "marani mati marama rī, kapaṭa maṁjhi kapī,",
+            "kaṁhiṁ sujāɠī sūrame, kalapita ɠaṁḍhi kapī,",
+            "jaṁhiṁkhe ɠālaha capī, sāmī ɓudhāī satigurūa."
+          ],
+          "hi": [
+            "व्यर्थ की गप में ही जगत के सभी जीव जा गिरे,",
+            "मर्म के बिना वे कपट में कटकर समाप्त हो जाते हैं,",
+            "किसी जागृत शूरवीर ने ही कल्पना की गाँठ काट डाली—",
+            "जिसे, सामी कहते हैं, सतगुरु ने धीरे से सच्ची गुप्त बात समझा दी!"
+          ],
+          "en": [
+            "Sunk in empty talk, all the world's souls tumbled down,",
+            "Dying sliced by deceit without real understanding;",
+            "Only some waking hero cut the knot of imagination—",
+            "The one to whom the Guru whispered truth, says Saami."
+          ],
+          "poetic_hi": "बिन सार गप में सब जीव जग के गिर गए,\nबिन समझ कपट के बीच कट मर गए;\nकिसी जागे सूरमा ने कल्पना की गाँठ काटी—\nसामी! जिसे सतगुरु ने सच्ची बात बता दी!",
+          "poetic_en": "Empty gossip drowned the crowd without a single clue,\nTorn inside their own deceit with nothing left of true.\nOne waking hero sliced clean through illusion's knotted rope—\nHeard the Guru's quiet word, and stood alive in hope.",
+          "explanation_hi": "'कलपित ॻंढि कपी'—जब साधक अपनी कल्पना की गाँठ काटने को तैयार होता है, तभी सतगुरु की बात भीतर उतरती है।",
+          "explanation_en": "Slice the knot of daydreaming, and the Guru's quiet word lands straight home."
+        },
+        {
+          "uid": "saami_agyani_be_131",
+          "sloka_num": 186,
+          "orig_sloka_num": 131,
+          "sub_section": "Agyani (Be)",
+          "book_page": 167,
+          "pdf_page": 182,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.167 (PDF p.182), Agyani (Be) #131",
+          "variants_note": "vivid plea: deaf crowds miss the cries of yearning hearts ('दांहां दरदवंदन जूं')",
+          "lines_dev": [
+            "बोड़ा कीन ॿुधनि, दांहां दरदवंदन जूं,",
+            "मिरघ तिरिशना जी जल में, वहिया नितु वञनि,",
+            "समुझी के सामी चए, परेमी पार पवनि,",
+            "जाॻी ॾिठो जिनि, अंदर बाहिर आतमा।"
+          ],
+          "lines_roman": [
+            "boṛā kīna ɓudhani, dāṁhāṁ daradavaṁdana jūṁ,",
+            "miragha tiriśanā jī jala meṁ, vahiyā nitu vañani,",
+            "samujhī ke sāmī cae, paremī pāra pavani,",
+            "jāɠī ɗiṭho jini, aṁdara bāhira ātamā."
+          ],
+          "hi": [
+            "बहरे लोग प्रेम-दर्द से भरे जनों की पुकार बिल्कुल नहीं सुनते,",
+            "मृगतृष्णा के झूठे जल में वे रोज़ बहे चले जाते हैं,",
+            "सामी कहते हैं, जबकि कुछ समझदार प्रेमी पार उतर जाते हैं—",
+            "जिन्होंने जागकर भीतर और बाहर सर्वत्र एक ही आत्मा देख लिया।"
+          ],
+          "en": [
+            "Deaf ears never hear the pleading cries of aching hearts,",
+            "Swept daily down the shimmering flood of mirage thirst;",
+            "Yet discerning lovers cross cleanly over, says Saami—",
+            "Waking to behold one Self indoors and out."
+          ],
+          "poetic_hi": "बहरे लोग दर्दवंदों की पुकार न सुन पाते,\nमृगतृष्णा के झूठे जल में रोज़ बहते जाते;\nसमझदार प्रेमी सामी पार उतर जाते—\nजाग भीतर-बाहर एक ही आतम देख पाते!",
+          "poetic_en": "Deaf ears let the yearning cry pass unheard on the street,\nCarried off down mirage waves swirling at their feet.\nKnowing lovers step across safe on quiet ground—\nWaking to the single Self shining all around.",
+          "explanation_hi": "'दांहां दरदवंदन जूं'—सच्चे साधक की पुकार को केवल वही सुन सकता है जो मृगतृष्णा का शोर छोड़ दे।",
+          "explanation_en": "Only ears turned away from mirage noise catch the honest call of yearning hearts."
+        },
+        {
+          "uid": "saami_agyani_be_132",
+          "sloka_num": 187,
+          "orig_sloka_num": 132,
+          "sub_section": "Agyani (Be)",
+          "book_page": 167,
+          "pdf_page": 182,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.167 (PDF p.182), Agyani (Be) #132",
+          "variants_note": "fn.1 लपवा = लख कान थेंदड़ तप / ecstasy; free from raw fancy's noose",
+          "lines_dev": [
+            "फाहीअ री फासी, ख़लक़ ख़ाम ख़ियाल में,",
+            "सामी मारी सभ खे, सपने जो हासी,",
+            "जाॻी कंहिं जतन री, लिव लपवा लाई,",
+            "सदा संगि साली, ॾिसे अनीत आतमा।"
+          ],
+          "lines_roman": [
+            "phāhīa rī phāsī, khalaqa khāma khiyāla meṁ,",
+            "sāmī mārī sabha khe, sapane jo hāsī,",
+            "jāɠī kaṁhiṁ jatana rī, liva lapavā lāī,",
+            "sadā saṁgi sālī, ɗise anīta ātamā."
+          ],
+          "hi": [
+            "बिना सच्चे फंदे के ही दुनिया कच्चे ख़यालों में फँस गई है,",
+            "सामी कहते हैं, सपने की झूठी हँसी-मोह ने सबको मार डाला,",
+            "किसी एक ने जागकर बिना प्रयास के ही उस लगन की ज्योति जोड़ ली—",
+            "और शांत सहवास में वह सदा अखंड आत्मा को देखता है।"
+          ],
+          "en": [
+            "Snared with zero real rope inside raw, half-baked thought,",
+            "Everyone fell victim to a dream's mocking laugh, says Saami;",
+            "One waking soul lit effortless longing without straining—",
+            "Seeing the undivided Self always close in calm peace."
+          ],
+          "poetic_hi": "बिन फंदे दुनिया कच्चे ख़यालों में फँस गई,\nसामी! सपने की हँसी ने सबको मार दी;\nकिसी एक ने जाग सहज लिव जोड़ ली—\nसदा शांत संग अखंड आतम देख ली!",
+          "poetic_en": "No real noose binds the crowd caught in raw daydreaming,\nFelled by laughter from a dream glittering and gleaming.\nOne waking soul lit effortless longing bright and still—\nWatching the Undivided walk beside him on every hill.",
+          "explanation_hi": "'फाहीअ री फासी'—जहाँ रस्सी है ही नहीं वहाँ फँसकर दुनिया रो रही है; जागते ही सहज लिव अखंड आत्मा दिखा देती है।",
+          "explanation_en": "There is no actual rope—just raw imagining that dissolves at effortless waking."
+        },
+        {
+          "uid": "saami_agyani_be_133",
+          "sloka_num": 188,
+          "orig_sloka_num": 133,
+          "sub_section": "Agyani (Be)",
+          "book_page": 168,
+          "pdf_page": 183,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.168 (PDF p.183), Agyani (Be) #133",
+          "variants_note": "mirrors #126; seeing the Friend openly in all ten directions ('दोस्तु दह दिसा पूरनु')",
+          "lines_dev": [
+            "बिना विसाह विसा, भुली पिया भरम में,",
+            "ॿनी ॾेई पाण खे, कूड़ा कनि क़िसा,",
+            "सामी सोधी सुध कनी, महबतिन मंशा,",
+            "दोस्तु दह दिसा, पूरनु ॾिसनि पधरो।"
+          ],
+          "lines_roman": [
+            "binā visāha visā, bhulī piyā bharama meṁ,",
+            "ɓanī ɗeī pāṇa khe, kūṛā kani qisā,",
+            "sāmī sodhī sudha kanī, mahabatina maṁśā,",
+            "dostu daha disā, pūranu ɗisani padharo."
+          ],
+          "hi": [
+            "सच्चे विश्वास के बिना सब भ्रम में भटक गए,",
+            "स्वयं को बाँधकर वे झूठे क़िस्से गढ़ते फिरते हैं,",
+            "सामी कहते हैं, जबकि प्रेमियों ने अपनी सुध-कामना को शुद्ध कर लिया—",
+            "और वे दसों दिशाओं में पूर्ण मित्र को खुले तौर पर प्रत्यक्ष देखते हैं!"
+          ],
+          "en": [
+            "Lacking true trust, crowds wandered straight into illusion,",
+            "Binding themselves up while spinning hollow tales;",
+            "Yet lovers purified awareness and desire, says Saami—",
+            "Seeing the Complete Friend standing plainly in all ten directions!"
+          ],
+          "poetic_hi": "बिन भरोसे सब भरम में भटक गए,\nखुद को बाँधकर झूठे क़िस्से गढ़ गए;\nप्रेमियों ने सामी सुध-मंशा साफ की—\nदसों दिशा पूर्ण दोस्त प्रत्यक्ष देख गए!",
+          "poetic_en": "Empty of quiet trust, they tumbled blind in doubt,\nSpinning fables from tight chains winding all about.\nLovers washed attention clean of every private whim—\nSeeing the Complete Friend shine wide from rim to rim.",
+          "explanation_hi": "'दोस्तु दह दिसा पूरनु'—जहाँ कामना निर्मल हुई, वहाँ दसों दिशाएँ खुले रूप से मित्र से भरी दिखती हैं।",
+          "explanation_en": "Purify longing once, and all ten directions open straight onto the Friend."
+        },
+        {
+          "uid": "saami_agyani_be_134",
+          "sloka_num": 189,
+          "orig_sloka_num": 134,
+          "sub_section": "Agyani (Be)",
+          "book_page": 168,
+          "pdf_page": 183,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.168 (PDF p.183), Agyani (Be) #134",
+          "variants_note": "ICONIC sacred-geography verse! Ganga, Gaya, Kedarnath & Kashi need no chase once All-Knowing poise dawns",
+          "lines_dev": [
+            "फ़ुरनी मंझि फासी, पिया सभि जीअ जहान जा,",
+            "रहे अलिपु अकास जान, को नीही निरासी,",
+            "सामी जंहिंखे सरबॻ, सम सता पासी,",
+            "गंगा, गया, केदार, काशी, पोइ कीन भुलनि जान।"
+          ],
+          "lines_roman": [
+            "phuranī maṁjhi phāsī, piyā sabhi jīa jahāna jā,",
+            "rahe alipu akāsa jāna, ko nīhī nirāsī,",
+            "sāmī jaṁhiṁkhe sarabaɠa, sama satā pāsī,",
+            "gaṁgā, gayā, kedāra, kāśī, poi kīna bhulani jāna."
+          ],
+          "hi": [
+            "विचार-तरंगों के जाल में जगत के सभी जीव फँसकर गिर पड़े,",
+            "कोई निस्पृह प्रेमी ही आकाश की भाँति अलिप्त रहता है—",
+            "जिसे, सामी कहते हैं, सर्वज्ञ सम-सत्ता प्राप्त हो गई हो,",
+            "फिर वह गंगा, गया, केदारनाथ और काशी में भटककर भूल नहीं करता!"
+          ],
+          "en": [
+            "Tangled inside restless thought-ripples, all worldly souls fell,",
+            "Only some unattached lover stays spotless like open sky—",
+            "The one, says Saami, who dwells inside all-knowing evenness;",
+            "No longer straying after Ganga, Gaya, Kedarnath, or Kashi!"
+          ],
+          "poetic_hi": "विचार-लहर में जग के सब जीव फँस गए,\nकोई निष्काम प्रेमी आकाश सा अलिप्त रहे;\nजिसे सामी सर्वज्ञ सम-सत्ता मिल गई—\nगंगा, गया, केदार, काशी फिर भटके नहीं!",
+          "poetic_en": "Snared inside restless ripples of thought, crowds stumbled low,\nOne unattached lover walks stainless as sky's wide glow.\nGrounded inside all-knowing poise where peace flows steady—\nNo longer straying round Ganga, Gaya, Kedarnath, or Kashi.",
+          "explanation_hi": "कबीर-रविदास परंपरा का अद्वितीय संवाद! भीतर सर्वज्ञ सम-सत्ता मिल जाने पर गंगा, गया, केदार और काशी की बाहरी दौड़ शांत हो जाती है।",
+          "explanation_en": "Echoing Kabir and Ravidas: once evenness blooms indoors, frantic trekking between Ganga, Gaya, Kedarnath, and Kashi rests."
+        },
+        {
+          "uid": "saami_agyani_be_135",
+          "sloka_num": 190,
+          "orig_sloka_num": 135,
+          "sub_section": "Agyani (Be)",
+          "book_page": 168,
+          "pdf_page": 183,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.168 (PDF p.183), Agyani (Be) #135",
+          "variants_note": "fn.1 राह ली = wandering road; neither worn out walking nor bitter in loss",
+          "lines_dev": [
+            "फ़ुरनी सभि फाही, छॾिया जीअ जहान जा,",
+            "भुली पवनि पाणहीं, रूप रंग ठाही,",
+            "सामी सती कंहिं सूरमे, परिचन पंधु लाही,",
+            "नकी रुली राही, नकी कठी ख़ुआरु थी।"
+          ],
+          "lines_roman": [
+            "phuranī sabhi phāhī, chaɗiyā jīa jahāna jā,",
+            "bhulī pavani pāṇahīṁ, rūpa raṁga ṭhāhī,",
+            "sāmī satī kaṁhiṁ sūrame, paricana paṁdhu lāhī,",
+            "nakī rulī rāhī, nakī kaṭhī khuāru thī."
+          ],
+          "hi": [
+            "विचार-कल्पना के फंदे ने जगत के सारे जीवों को जकड़ रखा है,",
+            "रंग और रूप सजाकर वे भूल से अपने आप गिर पड़ते हैं,",
+            "सामी कहते हैं, किसी सत्यनिष्ठ शूरवीर ने पराये पथ का बोझ उतार फेंका—",
+            "न वह राहों में रुलता है और न ही किसी हानि से बर्बाद होता है।"
+          ],
+          "en": [
+            "The noose of restless thoughts ensnares every soul in the world,",
+            "Dressing up colors and shapes, they stumble down themselves;",
+            "Yet one truthful hero dropped the heavy road-pack, says Saami—",
+            "Neither wandering lost nor torn apart in wretched ruin."
+          ],
+          "poetic_hi": "विचार-फंदे ने जग के सब जीव बाँध दिए,\nरूप-रंग सजाकर खुद ही नीचे गिर गए;\nकिसी सच्चे सूरमा ने सामी सफ़र-बोझ उतार दिया—\nन राहों में रुले, न कटकर ख्वार हुए!",
+          "poetic_en": "Restless ripples strung a noose round every creature's throat,\nPainting masks and tripping down beneath their own bright coat.\nOne true hero laid the dusty road-pack gently down—\nNeither drifting lost nor crushed inside a noisy town.",
+          "explanation_hi": "'परिचन पंधु लाही'—लंबा सफ़र नहीं, मन की अनावश्यक विचार-गठरी उतार देना ही असली विश्राम है।",
+          "explanation_en": "Setting down the pack of restless thought cures both drifting and weariness."
+        },
+        {
+          "uid": "saami_agyani_be_136",
+          "sloka_num": 191,
+          "orig_sloka_num": 136,
+          "sub_section": "Agyani (Be)",
+          "book_page": 169,
+          "pdf_page": 184,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.169 (PDF p.184), Agyani (Be) #136",
+          "variants_note": "fn.1 फोकु = ख़ाली; fn.2 तौक़ु = गले की ज़ंजीर; fn.3 असोकु = बिना चिंता (avadhut free of grief)",
+          "lines_dev": [
+            "फ़ुरनी करी फोकु, किया सभि जीअ जहान जा,",
+            "पवनि भव सागर में, पाई तमअ तौक़ु,",
+            "इसथित रहे अकास जान, को अवधूत असोकु,",
+            "जाॻी लोकु परलोकु, लखु ॾिठो जंहिं लख में।"
+          ],
+          "lines_roman": [
+            "phuranī karī phoku, kiyā sabhi jīa jahāna jā,",
+            "pavani bhava sāgara meṁ, pāī tamaa tauqu,",
+            "isathita rahe akāsa jāna, ko avadhūta asoku,",
+            "jāɠī loku paraloku, lakhu ɗiṭho jaṁhiṁ lakha meṁ."
+          ],
+          "hi": [
+            "कल्पना की तरंग ने जगत के सभी जीवों को खोखला बना दिया है,",
+            "लालच का तौक़-ज़ंजीर गले में पहनकर वे भवसागर में गिर पड़ते हैं,",
+            "जबकि कोई शोक-रहित अवधूत आकाश की भाँति अचल रहता है—",
+            "लोक और परलोक के प्रति जागकर जिसने एकमात्र परम लक्ष्य देख लिया।"
+          ],
+          "en": [
+            "Idle thought-impulses emptied every soul in the world,",
+            "Wearing greed's iron collar, they drop into the sea;",
+            "Meanwhile a sorrowless avadhut stands steady like the sky—",
+            "Waking past both worlds to see the One goal right in focus."
+          ],
+          "poetic_hi": "कल्पना की तरंग ने सबको खोखला बना दिया,\nलालच की ज़ंजीर पहन भवसागर गिरा दिया;\nअसोक अवधूत तो गगन सा अचल रहा—\nलोक-परलोक से जाग एक लक्ष्य देख लिया!",
+          "poetic_en": "Restless ripples left crowds hollow, drained of steady fire,\nClamped in iron collars forged of greedy dark desire.\nOne sorrowless avadhut stands clear as open air—\nWaking past both earth and heaven to see the single aim right there.",
+          "explanation_hi": "'तमअ तौक़ु'—लालच गले में पड़ी भारी ज़ंजीर है; शोक-रहित अवधूत दोनों लोकों से जागकर निश्चिंत रहता है।",
+          "explanation_en": "Greed hangs round the throat like iron; the griefless avadhut stands free past both worlds."
+        },
+        {
+          "uid": "saami_agyani_be_137",
+          "sloka_num": 192,
+          "orig_sloka_num": 137,
+          "sub_section": "Agyani (Be)",
+          "book_page": 169,
+          "pdf_page": 184,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.169 (PDF p.184), Agyani (Be) #137",
+          "variants_note": "mirrors #8; deep calm saints revealed the Complete One within",
+          "lines_dev": [
+            "क़ुरली क़ुरी फ़क़ीर, किया जीअ जहान जा,",
+            "पिनन कारण पेट जी, धरी सघनि न धीर,",
+            "सामी के साधू बची, ॻियानवान ग़ंभीर,",
+            "पाणु लखायो पीर, जंहिंखे पूरनु पाण में।"
+          ],
+          "lines_roman": [
+            "quralī qurī faqīra, kiyā jīa jahāna jā,",
+            "pinana kāraṇa peṭa jī, dharī saghani na dhīra,",
+            "sāmī ke sādhū bacī, ɠiyānavāna ġaṁbhīra,",
+            "pāṇu lakhāyo pīra, jaṁhiṁkhe pūranu pāṇa meṁ."
+          ],
+          "hi": [
+            "पेट की भूख के लिए भीख माँगते हुए सब जीव कंगाल फ़कीर जैसे भटक गए,",
+            "वे अपने भीतर ज़रा भी धीरज धारण नहीं कर पाते,",
+            "सामी कहते हैं, केवल कुछ गंभीर और ज्ञानवान साधु ही बच पाए—",
+            "जिन्हें पीर-सतगुरु ने उनके ही भीतर पूर्ण स्वरूप दिखा दिया!"
+          ],
+          "en": [
+            "Begging to fill the belly, worldly souls grew stranded beggars,",
+            "Unable to keep one ounce of quiet patience inside;",
+            "Only a few calm, knowing saints stayed whole, says Saami—",
+            "Shown the Complete One right inside themselves by the Guide."
+          ],
+          "poetic_hi": "पेट की भूख खातिर सब कंगाल फ़कीर बने,\nज़रा धीरज न धर सकें भटकते फिरें;\nकुछ गंभीर ज्ञानी साधु सामी बच गए—\nजिन्हें पीर ने भीतर ही पूर्ण रूप दिखा दिए!",
+          "poetic_en": "Scrambling to feed the belly, crowds turn ragged beggars all,\nUnable to hold patience upright along the windy wall.\nCalm, knowing saints stand unshaken, says Saami, clear and whole—\nShown the Complete One shining right inside their own soul.",
+          "explanation_hi": "पेट की चिंता धीरज छीन लेती है; गंभीर ज्ञानवान अपने ही भीतर पूर्णता पाकर निश्चिंत रहते हैं।",
+          "explanation_en": "Deep wisdom restores patience by uncovering fullness right indoors."
+        },
+        {
+          "uid": "saami_agyani_be_138",
+          "sloka_num": 193,
+          "orig_sloka_num": 138,
+          "sub_section": "Agyani (Be)",
+          "book_page": 169,
+          "pdf_page": 184,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.169 (PDF p.184), Agyani (Be) #138",
+          "variants_note": "mirrors #124; culminates in spontaneous bliss ('सदा माणे सहजु सुखु')",
+          "lines_dev": [
+            "फ़ुरनी फासाई, छॾिया जीअ जहान जा,",
+            "भुली पवनि पाणहीं, कोटि जनम पाई,",
+            "सामी बचियो को सूरमो, साधूअ जी साई,",
+            "ममता मिटाई, सदा माणे सहजु सुखु।"
+          ],
+          "lines_roman": [
+            "phuranī phāsāī, chaɗiyā jīa jahāna jā,",
+            "bhulī pavani pāṇahīṁ, koṭi janama pāī,",
+            "sāmī baciyo ko sūramo, sādhūa jī sāī,",
+            "mamatā miṭāī, sadā māṇe sahaju sukhu."
+          ],
+          "hi": [
+            "विचार-तरंग ने जगत के सभी जीवों को फंदे में जकड़कर छोड़ दिया,",
+            "करोड़ों जन्म लेकर वे भूल से अपने ही हाथों गिर पड़ते हैं,",
+            "सामी कहते हैं, कोई शूरवीर ही साधु की कृपा-छाया में बच पाया—",
+            "जिसने ममता मिटाकर सदा सहज सुख का आनंद भोगा।"
+          ],
+          "en": [
+            "Thought-ripples snared and abandoned every soul in the world,",
+            "Through crores of births they trip themselves up again;",
+            "Only one hero stood safe beneath a saint's shade, says Saami—",
+            "Wiping clinging out to savor effortless joy forever."
+          ],
+          "poetic_hi": "विचार-लहर ने जग के जीव फँसा दिए,\nकरोड़ों जनम भूले खुद ही गिरते गए;\nसाधु की छांव में कोई सूरमा ही बचा सामी—\nममता मिटा सदा सहज सुख लूटते रहे!",
+          "poetic_en": "Restless ripples left each heart tangled in its snare,\nFalling through ten million births without a clue out there.\nOne hero safe beneath a saint let clinging fade away—\nSavoring spontaneous ease every single day.",
+          "explanation_hi": "'फ़ुरनी' से थकान बढ़ती है; साधु-संग और ममता-त्याग से सहज सुख बिना प्रयास के मिलता है।",
+          "explanation_en": "Drop mental churning under a saint's shade, and joy stops costing strain."
+        },
+        {
+          "uid": "saami_agyani_be_139",
+          "sloka_num": 194,
+          "orig_sloka_num": 139,
+          "sub_section": "Agyani (Be)",
+          "book_page": 170,
+          "pdf_page": 185,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.170 (PDF p.185), Agyani (Be) #139",
+          "variants_note": "finding the Unseen Imperishable inside one's own home in a single hour ('घड़ी लधो जंहिं घर में')",
+          "lines_dev": [
+            "फ़ुरनी मंझि फासी, पिया सभि जीअ जहान जा,",
+            "भुली पवनि पाणहीं, चरिया चौरासी,",
+            "सामी बचियो को साध संगि, विरलो विसासी,",
+            "अलखु अबिनासी, घड़ी लधो जंहिं घर में।"
+          ],
+          "lines_roman": [
+            "phuranī maṁjhi phāsī, piyā sabhi jīa jahāna jā,",
+            "bhulī pavani pāṇahīṁ, cariyā caurāsī,",
+            "sāmī baciyo ko sādha saṁgi, viralo visāsī,",
+            "alakhu abināsī, ghaṛī ladho jaṁhiṁ ghara meṁ."
+          ],
+          "hi": [
+            "विचारों के जाल में जगत के सभी जीव फँसकर गिर पड़े,",
+            "भूलकर वे स्वयं ही चौरासी लाख योनियों की बावलेपन में पड़ जाते हैं,",
+            "सामी कहते हैं, साधु-संगत में कोई विरला विश्वासी ही बच सका—",
+            "जिसने घड़ी भर में ही अपने घर के भीतर उस अलख अविनाशी को पा लिया!"
+          ],
+          "en": [
+            "Snared inside rippling thoughts, every worldly soul tumbled down,",
+            "Wandering madly through eighty-four rounds all by themselves;",
+            "Only one rare trusting seeker survived among saints, says Saami—",
+            "Finding the Unseen Undying One right indoors inside an hour!"
+          ],
+          "poetic_hi": "विचार-जाल में जग के जीव फँस गिरे,\nखुद ही बावले चौरासी में भटकते फिरे;\nसाधु-संग में कोई विरला विश्वासी बचा सामी—\nपल भर में घर भीतर अलख को पा गए!",
+          "poetic_en": "Tangled up in busy thought, the crowd dropped down the track,\nSpinning wild through eighty-four with no road leading back.\nOne rare trusting heart stood safe where humble saints reside—\nFinding the Undying Unseen inside an hour indoors!",
+          "explanation_hi": "'अलखु अबिनासी, घड़ी लधो घर में'—जिसे चौरासी लाख चक्कर न दिला पाए, उसे विश्वास ने घर के भीतर घड़ी भर में खोज लिया।",
+          "explanation_en": "Eighty-four rounds miss what quiet trust spots inside one hour at home."
+        },
+        {
+          "uid": "saami_agyani_be_140",
+          "sloka_num": 195,
+          "orig_sloka_num": 140,
+          "sub_section": "Agyani (Be)",
+          "book_page": 170,
+          "pdf_page": 185,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.170 (PDF p.185), Agyani (Be) #140",
+          "variants_note": "mirrors #17; heroic devotion sounds flute and drum of Nirvana",
+          "lines_dev": [
+            "फ़ुरनी फासाई, विधा जीअ वहण में,",
+            "गोता खाअनि ग़ैब जा, कोटि जनम पाई,",
+            "सामी बचियो को सूरमो, हरि सां लिव लाई,",
+            "वेणु वजाई, नगारो निरबाण जो।"
+          ],
+          "lines_roman": [
+            "phuranī phāsāī, vidhā jīa vahaṇa meṁ,",
+            "gotā khāani ġaiba jā, koṭi janama pāī,",
+            "sāmī baciyo ko sūramo, hari sāṁ liva lāī,",
+            "veṇu vajāī, nagāro nirabāṇa jo."
+          ],
+          "hi": [
+            "विचार-तरंग ने फँसाकर जीवों को तेज़ धारा में झोंक दिया,",
+            "करोड़ों जन्म पाकर वे अनदेखे गर्त में गोते खाते रहते हैं,",
+            "सामी कहते हैं, कोई शूरवीर ही हरि से सच्ची लगन लगाकर बच सका—",
+            "और मुरली बजाते हुए उसने निर्वाण का विजयी नगाड़ा बजा दिया!"
+          ],
+          "en": [
+            "Thought-ripples caught and cast living souls into the swift stream,",
+            "Plunging blindly through crores of births again;",
+            "Only one brave hero fixed love in God and survived, says Saami—",
+            "Sounding the flute and beating the kettle-drum of Nirvana!"
+          ],
+          "poetic_hi": "विचार-लहर ने जीव तेज़ धार में झोंक दिए,\nकरोड़ों जनम गोते गहरे खाते रह गए;\nहरि से लिव लगा कोई सूरमा ही बचा सामी—\nमुरली संग निर्वाण का नगाड़ा बजा गए!",
+          "poetic_en": "Restless ripples threw live souls straight down the roaring tide,\nGulping plunges through ten million births with nowhere dry.\nOne hero fixed his heart in God and stepped cleanly to shore—\nSounding flutes and victory drums across Nirvana's floor!",
+          "explanation_hi": "'हरि सां लिव लाई'—मन की धारा पर हरि से जुड़ी लगन बजते ही जीवन निर्वाण का उत्सव बन जाता है।",
+          "explanation_en": "Linking longing straight to Hari silences the flood and rings Nirvana's celebration."
+        },
+        {
+          "uid": "saami_agyani_be_141",
+          "sloka_num": 196,
+          "orig_sloka_num": 141,
+          "sub_section": "Agyani (Be)",
+          "book_page": 170,
+          "pdf_page": 185,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.170 (PDF p.185), Agyani (Be) #141",
+          "variants_note": "paired with #140; no ledger left once utterly set free ('तिंहिंजो लेखो कोन को')",
+          "lines_dev": [
+            "फ़ुरनी फासाई, छॾिया जीअ जहान जा,",
+            "पवनि भव सागर में, कोटि जनम पाई,",
+            "तिंहिंजो लेखो कोन को, जंहिंखे छुटो छॾाई,",
+            "विही वजाई, नगारो निरबाण जो।"
+          ],
+          "lines_roman": [
+            "phuranī phāsāī, chaɗiyā jīa jahāna jā,",
+            "pavani bhava sāgara meṁ, koṭi janama pāī,",
+            "tiṁhiṁjo lekho kona ko, jaṁhiṁkhe chuṭo chaɗāī,",
+            "vihī vajāī, nagāro nirabāṇa jo."
+          ],
+          "hi": [
+            "विचारों के फंदे ने जगत के सभी जीवों को जकड़ रखा है,",
+            "करोड़ों जन्म पाकर वे भवसागर में गिरते रहते हैं,",
+            "पर जिसे पूरी तरह मुक्त कर दिया गया हो उसका कोई लेखा-जोखा नहीं बचता—",
+            "वह निश्चिंत बैठकर निर्वाण का विजयी नगाड़ा बजाता है!"
+          ],
+          "en": [
+            "Rippling thoughts snared and left every worldly soul bound,",
+            "Tumbling through crores of births across the ocean;",
+            "Yet no ledger at all remains for the one set wholly free—",
+            "Sitting calm, he beats the kettle-drum of Nirvana!"
+          ],
+          "poetic_hi": "विचार-फंदे ने जग के जीव बाँध रखे,\nकरोड़ों जनम भवसागर में गिरते रहे;\nजिसे मुक्त कर दिया उसका कोई लेखा नहीं—\nबैठ निश्चिंत वह निर्वाण का नगाड़ा बजाए!",
+          "poetic_en": "Restless thoughts kept every mortal wrapped in heavy cord,\nDropping through ten million births beneath the ocean roar.\nZero ledger waits for one completely released—\nSeated calm, beating the victory drum of peace.",
+          "explanation_hi": "'लेखो कोन को'—जहाँ मुक्ति पूर्ण है, वहाँ न कोई उधार बचता है न कोई पुरानी बही; बस निर्भय आनंद बजता है।",
+          "explanation_en": "Total release burns the last ledger sheet and plays only peaceful joy."
+        },
+        {
+          "uid": "saami_agyani_be_142",
+          "sloka_num": 197,
+          "orig_sloka_num": 142,
+          "sub_section": "Agyani (Be)",
+          "book_page": 171,
+          "pdf_page": 186,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.171 (PDF p.186), Agyani (Be) #142",
+          "variants_note": "mirrors Murkha (Be) #43; true lover discovers the Unseen mark inside eternal samadhi",
+          "lines_dev": [
+            "वेद पढ़ि वादी, मूरख थिया मरम री,",
+            "जाॻी जाचनि कीनकी, मूड़ी मुरादी,",
+            "लधी लख अलख जी, कंहिं आशिक़ आलादी,",
+            "सदा समाधी, सामी रहनि सिया में।"
+          ],
+          "lines_roman": [
+            "veda paṛhi vādī, mūrakha thiyā marama rī,",
+            "jāɠī jācani kīnakī, mūṛī murādī,",
+            "ladhī lakha alakha jī, kaṁhiṁ āśiqa ālādī,",
+            "sadā samādhī, sāmī rahani siyā meṁ."
+          ],
+          "hi": [
+            "वेद पढ़कर भी कोरे बहसबाज़ बनकर मूर्ख मर्म से वंचित रह गए,",
+            "जागकर उन्होंने अपनी सच्ची नकद पूँजी को ज़रा भी नहीं परखा,",
+            "किसी आनंद-विभोर आशिक़ ने ही अलख का लक्ष्य पा लिया—",
+            "और, सामी कहते हैं, वह सदा समाधि में रहकर शांति-समता में बसता है!"
+          ],
+          "en": [
+            "Reading Vedas only to argue, fools stayed blind to the core,",
+            "Never waking to check their own real ready capital;",
+            "Only one joyful lover found the mark of the Unseen—",
+            "Forever in calm samadhi, says Saami, resting in quiet poise."
+          ],
+          "poetic_hi": "वेद पढ़ वादी बने मूर्ख मर्म खो बैठे,\nजाग अपनी नकद पूँजी भी न परख सके;\nकिसी मगन आशिक़ ने अलख-लक्ष्य पा लिया—\nसदा समाधि में सामी शांति में टिके!",
+          "poetic_en": "Reading Vedas just to spar, fools miss the living marrow,\nLeaving ready wealth unchecked in debates dry and narrow.\nOne glad lover caught the mark where the Unseen gleams bright—\nEver in samadhi, bathed in quiet morning light.",
+          "explanation_hi": "आनंदित प्रेमी ('आशिक़ आलादी') को अलख का लक्ष्य विवाद से नहीं, जागकर अपनी पूँजी परखने से मिलता है।",
+          "explanation_en": "Glad lovers claim what dry wranglers overlook: true capital inside quiet poise."
+        },
+        {
+          "uid": "saami_agyani_be_143",
+          "sloka_num": 198,
+          "orig_sloka_num": 143,
+          "sub_section": "Agyani (Be)",
+          "book_page": 171,
+          "pdf_page": 186,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.171 (PDF p.186), Agyani (Be) #143",
+          "variants_note": "fn.1-2 चाअनि = समझनि; lover comes home, opens eyes, and sees the Beloved manifest",
+          "lines_dev": [
+            "वेदन बिगाड़े, कोड़िनि छॾिया कीतरा,",
+            "पुहत चाअनि पद में, करी ॻंढि पाड़े,",
+            "को आशिक़ आइयो घर में, लिव सां मनु लाड़े,",
+            "अखियूं अघारे, परतख ॾिसे पीअ खे।"
+          ],
+          "lines_roman": [
+            "vedana bigāṛe, koṛini chaɗiyā kītarā,",
+            "puhata cāani pada meṁ, karī ɠaṁḍhi pāṛe,",
+            "ko āśiqa āiyo ghara meṁ, liva sāṁ manu lāṛe,",
+            "akhiyūṁ aghāre, paratakha ɗise pīa khe."
+          ],
+          "hi": [
+            "कोरे शास्त्र-पाठ और बहस में उलझकर करोड़ों लोगों ने अपना रास्ता बिगाड़ लिया,",
+            "वे भेद-गाँठ डालकर ऊँचे पद को केवल अनुमान से समझना चाहते हैं,",
+            "पर कोई आशिक़ लगन से मन को दुलराकर अपने ही घर में लौट आया—",
+            "और आँखें खोलकर उसने प्रत्यक्ष प्रियतम के दर्शन कर लिए!"
+          ],
+          "en": [
+            "Twisting scriptures out of shape, crores lost their footing,",
+            "Trying to guess the high state while knotting divisions tighter;",
+            "One lover coaxed his heart homeward with tender longing—",
+            "Opening his eyes wide to behold the Beloved right in front of him!"
+          ],
+          "poetic_hi": "शास्त्र-अर्थ बिगाड़ करोड़ों भटक रह गए,\nगाँठ डाल अनुमान से ऊँचा पद चाहे रहे;\nकोई आशिक़ लिव से मन मना घर लौट आया—\nआँखें खोल प्रत्यक्ष प्रियतम देख गए!",
+          "poetic_en": "Wrenching words apart, millions wrecked their own clean trail,\nTying knots while guessing highs behind a heavy veil.\nOne lover led his heart straight home on longing's gentle thread—\nOpening his eyes wide to see the Beloved bright and red!",
+          "explanation_hi": "'अखियूं अघारे, परतख ॾिसे पीअ खे'—वेदों को उलझाकर बहस करने के बजाय घर लौटकर आँख खोलना ही सीधा दर्शन है।",
+          "explanation_en": "Skip twisting texts—bring the heart home and open your eyes onto the Beloved."
+        },
+        {
+          "uid": "saami_agyani_be_144",
+          "sloka_num": 199,
+          "orig_sloka_num": 144,
+          "sub_section": "Agyani (Be)",
+          "book_page": 171,
+          "pdf_page": 186,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.171 (PDF p.186), Agyani (Be) #144",
+          "variants_note": "learning makes one 'clever' to others while racing ten directions & missing one's own hut",
+          "lines_dev": [
+            "पढ़ी परझाई, सियाणो बणी सभु खे,",
+            "माया कारण मन खे, दह दिस दौड़ाई,",
+            "विही ॾिसे न पाण खे, मुंहं मड़हीअ पाई,",
+            "जाॻियो जाॻाई, त सुखी थिए सामी चए।"
+          ],
+          "lines_roman": [
+            "paṛhī parajhāī, siyāṇo baṇī sabha khe,",
+            "māyā kāraṇa mana khe, daha disa dauṛāī,",
+            "vihī ɗise na pāṇa khe, muṁhaṁ maṛahīa pāī,",
+            "jāɠiyo jāɠāī, ta sukhī thie sāmī cae."
+          ],
+          "hi": [
+            "पढ़-लिखकर और औरों को समझाकर वह सबकी नज़र में सयाना बन गया,",
+            "पर माया की ख़ातिर अपने मन को दसों दिशाओं में दौड़ाता फिरता है,",
+            "देह-कुटिया के भीतर मुँह मोड़कर ठहरकर स्वयं को नहीं देखता—",
+            "सामी कहते हैं, जब वह जागकर स्वयं को जगा ले तभी सुखी हो सकता है!"
+          ],
+          "en": [
+            "Reading and lecturing, he plays the clever sage for everyone,",
+            "Yet sprints his mind across ten directions chasing wealth;",
+            "Never pausing inside this body-hut to look at himself—",
+            "Wake up and rouse yourself, says Saami, and peace arrives!"
+          ],
+          "poetic_hi": "पढ़-पढ़ाकर सबके आगे सयाना बन गया,\nमाया खातिर मन दसों दिशा दौड़ाता रहा;\nकुटिया भीतर ठहर ज़रा खुद को न देखे—\nजागकर खुद को जगा सामी सुखी हो जा!",
+          "poetic_en": "Reading and explaining, he looks clever to the town,\nSending his wild mind ten ways chasing silver down.\nNever pausing indoors to catch one quiet look—\nWake yourself awake, says Saami, past every book!",
+          "explanation_hi": "'जाॻियो जाॻाई'—बाहर सबको उपदेश देने वाले को सबसे पहले अपने भीतर की नींद से जागना होगा।",
+          "explanation_en": "Lecturing the town never wakes the lecturer; rouse yourself right inside your own hut."
+        },
+        {
+          "uid": "saami_agyani_be_145",
+          "sloka_num": 200,
+          "orig_sloka_num": 145,
+          "sub_section": "Agyani (Be)",
+          "book_page": 172,
+          "pdf_page": 187,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.172 (PDF p.187), Agyani (Be) #145",
+          "variants_note": "forgetting the undivided Self drops the diamond-birth downhill; awakened lover climbs the upper pavilion",
+          "lines_dev": [
+            "विसनि विसारी, ॾिनो अनीत आतमा,",
+            "लुड़ही लहवारा थिया, हीरो जनमु बाजी,",
+            "अलती कंहिं आशिक़ ॾिठो, सामी संवारी,",
+            "चढ़ी चौबारे, सैल करे संसार जा।"
+          ],
+          "lines_roman": [
+            "visani visārī, ɗino anīta ātamā,",
+            "luṛahī lahavārā thiyā, hīro janamu bājī,",
+            "alatī kaṁhiṁ āśiqa ɗiṭho, sāmī saṁvārī,",
+            "caṛhī caubāre, saila kare saṁsāra jā."
+          ],
+          "hi": [
+            "भूल-विस्मृति में उन्होंने उस अखंड आत्मा को ही भुला दिया,",
+            "बहकर नीचे गिरते हुए उन्होंने हीरा-जन्म की बाज़ी हार दी,",
+            "किसी प्रेमी ने ही, सामी कहते हैं, संभलकर उसे भीतर देख लिया—",
+            "और ऊँचे चौबारे पर चढ़कर वह जगत के खेल को निर्लिप्त निहारता है!"
+          ],
+          "en": [
+            "Slipping into forgetfulness, they mislaid the undivided Self,",
+            "Sliding sharply downhill, losing the wager of this diamond birth;",
+            "Only some careful lover beheld Him inside, says Saami—",
+            "Climbing to the upper terrace, watching the world's play free."
+          ],
+          "poetic_hi": "विस्मृति में भूल उन्होंने अखंड आतम गँवा दिया,\nलुढ़क नीचे गिर हीरा-जनम की बाज़ी हार दिया;\nकिसी आशिक़ ने सामी सँभल भीतर देख लिया—\nचौबारे चढ़ वह सहज जगत की सैर किया!",
+          "poetic_en": "Forgetting all, they mislaid the Undivided standing near,\nRolling downhill as this diamond life grew dim and sere.\nOne attentive lover caught the vision right indoors—\nStepping up the terrace high to watch the world's floors.",
+          "explanation_hi": "'चढ़ी चौबारे'—संसार से भागना नहीं, चेतना के ऊँचे चौबारे पर चढ़कर पूरे नाटक को हल्के मन से देख लेना ही मुक्ति है।",
+          "explanation_en": "Liberation climbs to the upper balcony and watches the worldly street with light eyes."
+        },
+        {
+          "uid": "saami_agyani_be_146",
+          "sloka_num": 201,
+          "orig_sloka_num": 146,
+          "sub_section": "Agyani (Be)",
+          "book_page": 172,
+          "pdf_page": 187,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.172 (PDF p.187), Agyani (Be) #146",
+          "variants_note": "losing the Master inside His own house; 'mine & yours' grows silent inside the Undivided",
+          "lines_dev": [
+            "विसनि विञायो, घर जो धणी घर में,",
+            "अलती ॾिसनि कीनकी, जंहिं जॻु उपायो,",
+            "सामी सुजाॻनि खे, अनीत में आयो,",
+            "पुंहिंजो परायो, ख़ियालु सती ख़ामोश थिया।"
+          ],
+          "lines_roman": [
+            "visani viñāyo, ghara jo dhaṇī ghara meṁ,",
+            "alatī ɗisani kīnakī, jaṁhiṁ jaɠu upāyo,",
+            "sāmī sujāɠani khe, anīta meṁ āyo,",
+            "puṁhiṁjo parāyo, khiyālu satī khāmośa thiyā."
+          ],
+          "hi": [
+            "भूलकर उन्होंने घर के स्वामी को अपने ही घर में खो दिया,",
+            "जिसने यह समूचा जगत रचा, वे उसे भीतर से बिल्कुल नहीं देखते,",
+            "सामी कहते हैं, जबकि जाग्रत जनों के जीवन में वह अखंड सत्य उतर आया—",
+            "और 'मेरा-तेरा' का हर विचार सदा के लिए शांत व ख़ामोश हो गया!"
+          ],
+          "en": [
+            "Through forgetfulness, they lost the House's Owner inside the house itself,",
+            "Never seeing indoors the very One who brought the cosmos forth;",
+            "Yet in awakened souls, says Saami, the undivided One dawned—",
+            "Hushing every thought of 'mine and theirs' into silence!"
+          ],
+          "poetic_hi": "भूलकर उन्होंने घर का मालिक घर में ही खो दिया,\nजिसने सारा जग रचा उसे भीतर देख न लिया;\nजाग्रत जनों के जीवन में सामी अखंड आ गया—\nअपना-पराया हर ख़याल चुपचाप ख़ामोश हो गया!",
+          "poetic_en": "Forgetting all, they lost the House's Master in the hall,\nMissing Him who raised this cosmos standing close at call.\nInto awake hearts, says Saami, the Undivided stepped—\nQuieting each thought of 'mine and yours' till silence slept.",
+          "explanation_hi": "'ख़ियालु सती ख़ामोश थिया'—घर के मालिक से भेंट का सबसे मधुर चिह्न यही है कि अपने-पराये का शोर अपने आप चुप हो जाता है।",
+          "explanation_en": "Meeting the Owner inside your own hall silences every argument over 'mine and theirs.'"
+        },
+        {
+          "uid": "saami_agyani_be_147",
+          "sloka_num": 202,
+          "orig_sloka_num": 147,
+          "sub_section": "Agyani (Be)",
+          "book_page": 172,
+          "pdf_page": 187,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.172 (PDF p.187), Agyani (Be) #147",
+          "variants_note": "dispelling multiplicity ('नानत निवारी') through careful inquiry to taste serene peace",
+          "lines_dev": [
+            "विसनि विसारी, छॾियो अनीत आतमा,",
+            "पवनि भव सागर में, नाना रूप धारी,",
+            "विरले कंहिं गुरमुख लधो, विध सां विचारी,",
+            "नानत निवारी, सामी माणे सांति सुखु।"
+          ],
+          "lines_roman": [
+            "visani visārī, chaɗiyo anīta ātamā,",
+            "pavani bhava sāgara meṁ, nānā rūpa dhārī,",
+            "virale kaṁhiṁ guramukha ladho, vidha sāṁ vicārī,",
+            "nānata nivārī, sāmī māṇe sāṁti sukhu."
+          ],
+          "hi": [
+            "भूल-विस्मृति में उन्होंने अखंड आत्मा को ही छोड़ दिया,",
+            "नाना रूप धरकर वे भवसागर में गिरते रहते हैं,",
+            "किसी विरले गुरमुख ने ही पूरी विधि से विचारकर उसे पा लिया—",
+            "और अनेकता को मिटाकर, सामी कहते हैं, वह शांत सुख भोगता है।"
+          ],
+          "en": [
+            "Forgetting completely, they abandoned the undivided Self,",
+            "Taking shape after shape as they drop in the world-sea;",
+            "Only one rare Gurmukh found Him through honest reflection—",
+            "Dispelling multiplicity, says Saami, enjoying quiet peace."
+          ],
+          "poetic_hi": "विस्मृति में भूल उन्होंने अखंड आतम छोड़ दिया,\nनाना रूप धर भवसागर में गिरते रह गया;\nकिसी विरले गुरमुख ने विधि से विचार पा लिया—\nअनेकता मिटा सामी शांत सुख में बस गया!",
+          "poetic_en": "Careless forgetfulness left the Undivided behind,\nMasking in form after form down oceans wild and blind.\nOne rare Gurmukh pondered deeply till the core shone plain—\nClearing twoness out to live in peaceful ease again.",
+          "explanation_hi": "'विध सां विचारी'—विवेकपूर्वक एक ही बार ठीक विचार हो जाए तो अनेकता का कोहरा छँट जाता है।",
+          "explanation_en": "Clear, steady reflection lifts the mist of multiplicity right into calm joy."
+        },
+        {
+          "uid": "saami_agyani_be_148",
+          "sloka_num": 203,
+          "orig_sloka_num": 148,
+          "sub_section": "Agyani (Be)",
+          "book_page": 173,
+          "pdf_page": 188,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.173 (PDF p.188), Agyani (Be) #148",
+          "variants_note": "calling door-to-door like madmen while missing the manifest Self right at hand",
+          "lines_dev": [
+            "विसनि विसारी, ॾिनो अनीत आतमा,",
+            "दरि दरि दीवाननि जान, पुछनि पुकारी,",
+            "परतख ॾिसनि न पाण खे, सामी संवारी,",
+            "दुलो ॾेखारी, त इसथित थिनि राम में।"
+          ],
+          "lines_roman": [
+            "visani visārī, ɗino anīta ātamā,",
+            "dari dari dīvānani jāna, puchani pukārī,",
+            "paratakha ɗisani na pāṇa khe, sāmī saṁvārī,",
+            "dulo ɗekhārī, ta isathita thini rāma meṁ."
+          ],
+          "hi": [
+            "भूलकर उन्होंने अखंड आत्मा को दूर कर दिया,",
+            "दीवानों की भाँति दर-दर पुकारते और पूछते फिरते हैं,",
+            "सामी कहते हैं, पर संभलकर अपने भीतर प्रत्यक्ष स्वयं को नहीं देखते—",
+            "यदि एक बार अंदर झलक दिखा दी जाए तो वे तुरंत राम में अचल टिक जाएं!"
+          ],
+          "en": [
+            "Forgetting all, they set aside the undivided Self,",
+            "Calling out and asking door to door like frantic madmen;",
+            "Never looking cleanly right at themselves, says Saami—",
+            "Once shown the open heart within, they settle steady in Ram!"
+          ],
+          "poetic_hi": "विस्मृति में अखंड आतम इन्होंने भुला दिया,\nदीवानों सा दर-दर पुकार पूछते रह गया;\nसामी! खुद को भीतर प्रत्यक्ष कभी न देखा—\nएक बार हृदय खुल जाए तो राम में टिक गया!",
+          "poetic_en": "Careless forgetfulness misplaced the Unsplit Soul,\nCrying at every door like madmen asking for the goal.\nNever once glancing plainly right inside themselves—\nShow one glimpse of the open heart, and Ram becomes their home.",
+          "explanation_hi": "'दरि दरि दीवाननि जान'—दर-दर चिल्लाने वाले को कहीं दूर नहीं, बस भीतर के खुले द्वार पर टिकना सीखना है।",
+          "explanation_en": "Shouting down the street stops the moment one glimpse settles the heart in Ram."
+        },
+        {
+          "uid": "saami_agyani_be_149",
+          "sloka_num": 204,
+          "orig_sloka_num": 149,
+          "sub_section": "Agyani (Be)",
+          "book_page": 173,
+          "pdf_page": 188,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.173 (PDF p.188), Agyani (Be) #149",
+          "variants_note": "shedding 'mine & yours' and doubt as the Undivided enters the Gurmukh",
+          "lines_dev": [
+            "विसनि विञायो, परतख पूरनु आतमा,",
+            "जंहिंसां सीखी सिधु थए, पुंहिंजो परायो,",
+            "विरले कंहिं गुरमुख खे, अनीत में आयो,",
+            "रमी रंगु लायो, सामी संसे भरम री।"
+          ],
+          "lines_roman": [
+            "visani viñāyo, paratakha pūranu ātamā,",
+            "jaṁhiṁsāṁ sīkhī sidhu thae, puṁhiṁjo parāyo,",
+            "virale kaṁhiṁ guramukha khe, anīta meṁ āyo,",
+            "ramī raṁgu lāyo, sāmī saṁse bharama rī."
+          ],
+          "hi": [
+            "भूलकर उन्होंने प्रत्यक्ष पूर्ण आत्मा को गँवा दिया,",
+            "जिससे सीखकर 'अपने-पराये' का भेद सिद्ध-समाप्त हो सकता था,",
+            "किसी विरले गुरमुख के जीवन में ही वह अखंड सत्य उदित हुआ—",
+            "सामी कहते हैं, जिसने संदेह-भ्रम से मुक्त होकर भीतर प्रेम-रंग जमा लिया।"
+          ],
+          "en": [
+            "Through forgetfulness, they lost the manifest Complete Self—",
+            "The very wisdom that resolves 'mine and theirs' completely;",
+            "Only inside some rare Gurmukh did the Undivided dawn—",
+            "Steeping him in radiant hue, says Saami, clear of doubt and error."
+          ],
+          "poetic_hi": "विस्मृति में प्रत्यक्ष पूर्ण आतम गँवा दिया,\nजिससे सीख अपना-पराया सारा मिट गया;\nकिसी विरले गुरमुख में सामी अखंड उग गया—\nसंदेह-भरम छोड़ भीतर रंग जमा गया!",
+          "poetic_en": "Forgetting lost the manifest whole Self right overhead,\nWhose teaching heals all 'mine and thine' until division's dead.\nInside one rare Gurmukh, the Undivided shone—\nSaturating the heart with joy past every doubt alone.",
+          "explanation_hi": "'रमी रंगु लायो संसे भरम री'—सच्चा रंग संदेह मिटने के बाद चढ़ता है और फिर उतरता नहीं।",
+          "explanation_en": "True spiritual dye takes hold deepest once doubt and illusion step out of the way."
+        },
+        {
+          "uid": "saami_agyani_be_150",
+          "sloka_num": 205,
+          "orig_sloka_num": 150,
+          "sub_section": "Agyani (Be)",
+          "book_page": 173,
+          "pdf_page": 188,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.173 (PDF p.188), Agyani (Be) #150",
+          "variants_note": "ICONIC Advaita merger simile: 'जलु भोंनो जल में' (water melted back into water!)",
+          "lines_dev": [
+            "विसनि विञायो, परतख पूरनु आतमा,",
+            "देही जाणी पाण खे, फाहीअ फासायो,",
+            "विरले कंहिं गुरमुख खे, अनीत में आयो,",
+            "सामी समायो, जलु भोंनो जल में।"
+          ],
+          "lines_roman": [
+            "visani viñāyo, paratakha pūranu ātamā,",
+            "dehī jāṇī pāṇa khe, phāhīa phāsāyo,",
+            "virale kaṁhiṁ guramukha khe, anīta meṁ āyo,",
+            "sāmī samāyo, jalu bhoṁno jala meṁ."
+          ],
+          "hi": [
+            "भूलकर उन्होंने प्रत्यक्ष पूर्ण आत्मा को खो दिया,",
+            "स्वयं को केवल देह मानकर अपने ही फंदे में फँस गए,",
+            "किसी विरले गुरमुख के भीतर ही वह अखंड सत्य प्रकट हुआ—",
+            "और, सामी कहते हैं, वह ऐसे समा गया जैसे पानी पुनः पानी में मिल जाए!"
+          ],
+          "en": [
+            "Forgetting all, they lost sight of the manifest Complete Self,",
+            "Mistaking flesh for home, they snared themselves in the noose;",
+            "Yet in one rare Gurmukh, the Undivided dawned—",
+            "Merging cleanly, says Saami, like water poured back into water!"
+          ],
+          "poetic_hi": "विस्मृति में प्रत्यक्ष पूर्ण आतम खो गया,\nतन को खुद मान फंदे में खुद फँस गया;\nकिसी विरले गुरमुख में अखंड सत्य आ गया—\nसामी! ऐसे समाया जैसे जल जल में मिल गया!",
+          "poetic_en": "Forgetting misplaced the Complete Self plain before the face,\nMistaking clay for self to tighten bondage's embrace.\nInto one rare Gurmukh, the Undivided broke—\nMerging smooth as water poured back in water's cloak.",
+          "explanation_hi": "'जलु भोंनो जल में'—इस अद्वैत पंक्ति में कोई दरार नहीं बचती; मुक्त हुआ साधक जल में पानी की तरह बिना चिह्न छोड़े समा जाता है।",
+          "explanation_en": "Water returning to water leaves zero seam—Advaita's cleanest image of final merger."
+        },
+        {
+          "uid": "saami_agyani_be_151",
+          "sloka_num": 206,
+          "orig_sloka_num": 151,
+          "sub_section": "Agyani (Be)",
+          "book_page": 174,
+          "pdf_page": 189,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.174 (PDF p.189), Agyani (Be) #151",
+          "variants_note": "unbroken single-wire poise ('सदा रहनि हिक तार') for supportless lovers",
+          "lines_dev": [
+            "विसा बिना विचार, पवनि भव सागर में,",
+            "गोता खाअनि ग़ैब जा, रुअनि ज़ारों ज़ार,",
+            "माणिनि सुख सरूप जा, के नीही निराधार,",
+            "सदा रहनि हिक तार, सामी सम सिया में।"
+          ],
+          "lines_roman": [
+            "visā binā vicāra, pavani bhava sāgara meṁ,",
+            "gotā khāani ġaiba jā, ruani zāroṁ zāra,",
+            "māṇini sukha sarūpa jā, ke nīhī nirādhāra,",
+            "sadā rahani hika tāra, sāmī sama siyā meṁ."
+          ],
+          "hi": [
+            "भरोसे और विचार के बिना वे भवसागर में गिर पड़ते हैं,",
+            "अनदेखे गर्त में गोते खाते हुए ज़ार-ज़ार रोते रहते हैं,",
+            "जबकि कुछ निरालंब प्रेमी निज स्वरूप के सुख भोगते हैं—",
+            "और, सामी कहते हैं, सदा एक-तार होकर समता-शांति में रहते हैं।"
+          ],
+          "en": [
+            "Devoid of trust and reflection, they fall straight in the world-sea,",
+            "Gulping waves in the dark and sobbing bitter tears;",
+            "Meanwhile supportless lovers enjoy the bliss of true Being—",
+            "Held forever on one unbroken wire, says Saami, in cool poise."
+          ],
+          "poetic_hi": "बिन भरोसे-विचार भवसागर में गिर गए,\nगहरे गोते खाते ज़ार-ज़ार रोते रह गए;\nनिरालंब प्रेमी निज रूप का सुख पाते—\nसदा एक-तार सामी समता में जी गए!",
+          "poetic_en": "Lacking trust and inquiry, crowds sink beneath the waves,\nSobbing loudly while dark currents carve their watery graves.\nSupportless lovers taste true Being bright and whole—\nTuned forever to one steady wire inside a peaceful soul.",
+          "explanation_hi": "'सदा रहनि हिक तार'—न ऊपर-नीचे डोलना, न रोना-धोना; बस एक शांत तार में समता के साथ टिके रहना।",
+          "explanation_en": "Tuned to one calm string, life drops all wild highs and bitter plunges."
+        },
+        {
+          "uid": "saami_agyani_be_152",
+          "sloka_num": 207,
+          "orig_sloka_num": 152,
+          "sub_section": "Agyani (Be)",
+          "book_page": 174,
+          "pdf_page": 189,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.174 (PDF p.189), Agyani (Be) #152",
+          "variants_note": "chasing worldly relish vs wise saint abiding forever in Nirvana",
+          "lines_dev": [
+            "विसा विसारी पाणु, पवनि भव सागर में,",
+            "सति जाणी संसार खे, चाटिनि चाटियो चाणु,",
+            "माणे सुख सरूप जो, को साधूजनु सुजाणु,",
+            "सदाईं निरबाणु, सामी रहे सिया में।"
+          ],
+          "lines_roman": [
+            "visā visārī pāṇu, pavani bhava sāgara meṁ,",
+            "sati jāṇī saṁsāra khe, cāṭini cāṭiyo cāṇu,",
+            "māṇe sukha sarūpa jo, ko sādhūjanu sujāṇu,",
+            "sadāīṁ nirabāṇu, sāmī rahe siyā meṁ."
+          ],
+          "hi": [
+            "विश्वास और स्वयं को भुलाकर वे भवसागर में गिर पड़ते हैं,",
+            "संसार को सत्य मानकर वे तृष्णा के स्वाद को ही चाटते रहते हैं,",
+            "कोई समझदार साधुजन ही निज स्वरूप का सच्चा सुख भोगता है—",
+            "और, सामी कहते हैं, सदा निर्वाणमय शांत समता में टिकता है।"
+          ],
+          "en": [
+            "Forgetting trust and themselves, they drop straight in the sea,",
+            "Calling the world real, lapping greedily at passing flavors;",
+            "Only some knowing saint savors the joy of true Being—",
+            "Forever in Nirvana, says Saami, resting in serene calm."
+          ],
+          "poetic_hi": "भरोसा और आपा भूल भवसागर में गिरे,\nजग को सच मान लालसा का स्वाद चाटते फिरे;\nकोई सुजान साधु ही निज रूप का सुख पाए—\nसदा निर्वाणमय सामी शांति में रह जाए!",
+          "poetic_en": "Forgetting faith and Self, they drop down in the sea,\nLapping passing tastes as though they last eternally.\nOne wise saint drinks calmly from true Being's gentle stream—\nEver in Nirvana past the shifting dream.",
+          "explanation_hi": "क्षणिक स्वाद के पीछे भागने से अधिक स्थिर और मीठा वह शांत निर्वाण है जो स्वयं के भीतर ही बहता है।",
+          "explanation_en": "Chasing tastes drains energy; Nirvana flows steadily indoors with no aftertaste."
+        },
+        {
+          "uid": "saami_agyani_be_153",
+          "sloka_num": 208,
+          "orig_sloka_num": 153,
+          "sub_section": "Agyani (Be)",
+          "book_page": 174,
+          "pdf_page": 189,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.174 (PDF p.189), Agyani (Be) #153",
+          "variants_note": "weeping blood in regret vs turning indoors inside the clay-hut to drop clinging",
+          "lines_dev": [
+            "विसा विञाई, विधा अनीत आतमा,",
+            "रुअनि रतु अखिनि मों, पुछनि पछताई,",
+            "सामी सुजाॻनि ॾिनो, मुंहं मड़हीअ पाई,",
+            "ममता मिटाई, सदा माणिनि सहजु सुखु।"
+          ],
+          "lines_roman": [
+            "visā viñāī, vidhā anīta ātamā,",
+            "ruani ratu akhini moṁ, puchani pachataī,",
+            "sāmī sujāɠani ɗino, muṁhaṁ maṛahīa pāī,",
+            "mamatā miṭāī, sadā māṇini sahaju sukhu."
+          ],
+          "hi": [
+            "भरोसा खोकर उन्होंने उस अखंड आत्मा को ही दूर फेंक दिया,",
+            "बाद में पछता-पछताकर वे आँखों से खून के आँसू रोते और पूछते फिरते हैं,",
+            "सामी कहते हैं, जबकि जाग्रत जनों ने अपनी देह-कुटिया के भीतर मुँह मोड़ लिया—",
+            "और ममता मिटाकर वे सदा सहज सुख का आनंद भोगते हैं।"
+          ],
+          "en": [
+            "Losing trust, they pushed the undivided Self far out of reach,",
+            "Weeping tears of blood afterward, asking in bitter regret;",
+            "Yet awakened ones turned their gaze inward inside this clay-hut, says Saami—",
+            "Erasing clinging to enjoy effortless joy forever."
+          ],
+          "poetic_hi": "भरोसा खो अखंड आतम दूर कर दिया,\nखून के आँसू रो-रो पछता पूछते रहा;\nजाग्रत जनों ने सामी कुटी भीतर मुँह मोड़ा—\nममता मिटा सदा सहज सुख लूट लिया!",
+          "poetic_en": "Squandering trust, they shoved the Undivided far away,\nWeeping tears of blood too late in sorrow and dismay.\nAwake ones simply turned indoors inside their hut of clay—\nErasing clinging out to savor peace each day.",
+          "explanation_hi": "'पुछनि पछताई'—खोने के बाद पूछना और खून के आँसू रोना केवल थकान है; समय रहते कुटिया में भीतर मुड़ना ही सच्चा सुख है।",
+          "explanation_en": "Regret asks too late; turning inside the clay-hut now wins effortless calm."
+        },
+        {
+          "uid": "saami_agyani_be_155",
+          "sloka_num": 209,
+          "orig_sloka_num": 155,
+          "sub_section": "Agyani (Be)",
+          "book_page": 175,
+          "pdf_page": 190,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.175 (PDF p.190), Agyani (Be) #155",
+          "variants_note": "follows deferred faded #154; fn.1 आदि = मन जा दुख; fn.2 वियादि = सरीर जा दुख; fn.3 अपादि = बाहरी दुख; fn.4 ताप = दुख",
+          "lines_dev": [
+            "आदि वियादि अपादि, तिई ताप लॻा हिन जीअ खे,",
+            "वही तिंहिंजी वह में, सो जनमु विञाई बादि,",
+            "जाॻी करे न याद, सामी सुपिरिनि खे।"
+          ],
+          "lines_roman": [
+            "ādi viyādi apādi, tiī tāpa laɠā hina jīa khe,",
+            "vahī tiṁhiṁjī vaha meṁ, so janamu viñāī bādi,",
+            "jāɠī kare na yāda, sāmī supirini khe."
+          ],
+          "hi": [
+            "आधि (मन का दुख), व्याधि (तन का दुख) और उपाधि (बाहरी दुख)—ये तीनों ताप इस जीव को आ लगे हैं,",
+            "इन्हीं की धारा में बहकर वह अपना पूरा जन्म व्यर्थ गँवा देता है—",
+            "और, सामी कहते हैं, जागकर अपने प्रियतम को ज़रा भी याद नहीं करता!"
+          ],
+          "en": [
+            "Mental ache, bodily pain, and outer blows—all three fevers struck this soul;",
+            "Swept along inside their rush, he wastes his whole birth for nothing—",
+            "Never waking, says Saami, to remember his Beloved even once!"
+          ],
+          "poetic_hi": "आधि, व्याधि, उपाधि—तीनों ताप जीव को लगे,\nइनकी धार में बह व्यर्थ ही जनम खो गए;\nसामी! जागकर एक बार भी—\nअपने प्रियतम को याद नहीं किए!",
+          "poetic_en": "Three fevers strike each life: mind's ache, body's hurt, and world's blow,\nSweeping precious years away inside their noisy flow.\nYet never waking once to pause and call the Beloved dear—\nWhat a waste of breathing while He stands right here!",
+          "explanation_hi": "भारतीय दर्शन के प्रसिद्ध 'तापत्रय' (आध्यात्मिक, आधिदैविक, आधिभौतिक) की सरल सिंधी अभिव्यक्ति! तीनों दुखों के बीच भी एक ही याद उबार लेती है।",
+          "explanation_en": "Saami names the classic threefold suffering (mind, body, world)—all eased by one waking remembrance."
+        },
+        {
+          "uid": "saami_agyani_be_156",
+          "sloka_num": 210,
+          "orig_sloka_num": 156,
+          "sub_section": "Agyani (Be)",
+          "book_page": 175,
+          "pdf_page": 190,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.175 (PDF p.190), Agyani (Be) #156",
+          "variants_note": "sannyasis, gurus & naked ascetics alike find peace only by pulling themselves out of themselves",
+          "lines_dev": [
+            "सहसीं संन्यासी, गुरु गुसाईं ॻियानवान,",
+            "कोड़िनि घुमिनि कीतरा, नानगा निहकामी,",
+            "सुखी से सामी, पाणु कढियो जिनि पाण मों।"
+          ],
+          "lines_roman": [
+            "sahasīṁ sanyāsī, guru gusāīṁ ɠiyānavāna,",
+            "koṛini ghumini kītarā, nānagā nihakāmī,",
+            "sukhī se sāmī, pāṇu kaḍhiyo jini pāṇa moṁ."
+          ],
+          "hi": [
+            "हज़ारों संन्यासी, गुरु, गोसाईं और बड़े ज्ञानी घूमते हैं,",
+            "करोड़ों नागा साधु और निष्काम वेशधारी विचरते हैं,",
+            "पर, सामी कहते हैं, सच्चे सुखी केवल वही हैं जिन्होंने अपने आप को अपने ही भीतर के अहं से बाहर निकाल लिया!"
+          ],
+          "en": [
+            "Thousands of renunciants, gurus, masters, and learned sages roam,",
+            "Crores of naked ascetics claiming to be desireless;",
+            "Yet only those are happy, says Saami, who pulled themselves out of their own ego!"
+          ],
+          "poetic_hi": "हज़ारों संन्यासी, गुरु-गोसाईं और ज्ञानी घूमते,\nकरोड़ों नागा-निष्काम भी जग में फिरते;\nसच्चे सुखी वही सामी जानो—\nजिन्होंने खुद को अपने ही अहं से बाहर निकाले!",
+          "poetic_en": "Thousands of monks, gurus, and learned heads pass by,\nMillions of bare ascetics vowed beneath the open sky.\nYet only they know real peace, says Saami, calm and free—\nWho pulled their truest Self right out of ego's custody.",
+          "explanation_hi": "'पाणु कढियो जिनि पाण मों'—गजब की सूत्र-पंक्ति! संन्यास की असली परिभाषा वस्त्र त्याग नहीं, अपने ही अहं से स्वयं को निकाल लेना है।",
+          "explanation_en": "Not robes or titles, but pulling yourself clean out of your own ego earns lasting peace."
+        },
+        {
+          "uid": "saami_agyani_be_157",
+          "sloka_num": 211,
+          "orig_sloka_num": 157,
+          "sub_section": "Agyani (Be)",
+          "book_page": 176,
+          "pdf_page": 191,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.176 (PDF p.191), Agyani (Be) #157",
+          "variants_note": "boasting pandits miss the Lord living inside their own house ('ठाकुरु वसे घर में')",
+          "lines_dev": [
+            "लाफ़ां लख हणिनि, पंडित चाई पाण खे,",
+            "ॻालिहियूं वेदन जूं ॿुधी, मरमु न रखनि मनि,",
+            "ठाकुरु वसे घर में, सो अंधा कीन ॾिसनि,",
+            "लखाया लहनि, सामी सुपिरिनि खे।"
+          ],
+          "lines_roman": [
+            "lāphāṁ lakha haṇini, paṁḍita cāī pāṇa khe,",
+            "ɠālihiyūṁ vedana jūṁ ɓudhī, maramu na rakhani mani,",
+            "ṭhākuru vase ghara meṁ, so aṁdhā kīna ɗisani,",
+            "lakhāyā lahani, sāmī supirini khe."
+          ],
+          "hi": [
+            "पंडित लोग अपने आप को बड़ा बताकर लाखों डींगें मारते हैं,",
+            "वेदों की बातें सुनकर भी मन में उसका मर्म नहीं धारते,",
+            "ठाकुर तो अपने ही घर के भीतर बसते हैं, पर वे अंधे उन्हें बिल्कुल नहीं देखते—",
+            "सामी कहते हैं, जिन्हें दर्शन करा दिया जाए, वही अपने प्रियतम को पा लेते हैं!"
+          ],
+          "en": [
+            "Pandits fire off a lakh of boasts calling themselves great,",
+            "Hearing Vedic talks while holding zero essence indoors;",
+            "The Lord dwells right inside the house, yet those blind eyes miss Him—",
+            "Only those shown clearly, says Saami, find the Beloved."
+          ],
+          "poetic_hi": "पंडित अपने को बड़ा कह लाखों डींग मारते,\nवेद-बातें सुनकर भी मर्म मन में न धरते;\nठाकुर घर भीतर बसें पर अंधे न देख पाते—\nसामी! जिन पर नज़र खुले वही पिया पाते!",
+          "poetic_en": "Scholars boast a hundred thousand times of what they know,\nQuoting Vedic sentences without the marrow's glow.\nThe Lord lives right indoors—still blind eyes miss the door;\nOnly awakened vision meets the Beloved evermore.",
+          "explanation_hi": "'ठाकुरु वसे घर में'—जो लाखों डींग मारते हैं उनके घर में भी ठाकुर चुपचाप बैठा है; बस देखने की आँख चाहिए।",
+          "explanation_en": "Boasting fills the hall with noise while the Lord quietly keeps house right inside."
+        },
+        {
+          "uid": "saami_agyani_be_158",
+          "sloka_num": 212,
+          "orig_sloka_num": 158,
+          "sub_section": "Agyani (Be)",
+          "book_page": 176,
+          "pdf_page": 191,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.176 (PDF p.191), Agyani (Be) #158",
+          "variants_note": "CLOSES Agyani chapter (212 verified slokas; #154 deferred)! Iconic thirsty-fish-in-water finale (cf. Kabir); fn.1 मीना = मच्छी; fn.2 गोन = चक्कर",
+          "lines_dev": [
+            "पाणी मंझि मरी, मीना पियासी पाणहीं,",
+            "भरम मंझि भुली करी, दह दिस गोन करे,",
+            "बिना प्रेम परी, सामी जाणी सीर खे।"
+          ],
+          "lines_roman": [
+            "pāṇī maṁjhi marī, mīnā piyāsī pāṇahīṁ,",
+            "bharama maṁjhi bhulī karī, daha disa gona kare,",
+            "binā prema parī, sāmī jāṇī sīra khe."
+          ],
+          "hi": [
+            "मछली पानी के भीतर रहकर भी प्यासी ही तड़पकर मर जाती है,",
+            "भ्रम में भटककर वह दसों दिशाओं में व्यर्थ चक्कर लगाती फिरती है,",
+            "सामी कहते हैं, सच्चे प्रेम के बिना जीवन-धारा की सच्ची थाह कोई नहीं जान पाता!"
+          ],
+          "en": [
+            "Right inside the water, the fish dies gasping of thirst,",
+            "Bewildered in error, spinning futile circles all ten ways;",
+            "Without love, says Saami, no one ever knows the living current!"
+          ],
+          "poetic_hi": "पानी भीतर रहकर भी मछली प्यासी मर गई,\nभरम में भटक दसों दिशा चक्कर लगाती रही;\nसामी! सच्चे प्रेम बिना—\nजीवन की इस धारा की थाह न मिल सकी!",
+          "poetic_en": "Swimming deep in water, the fish still dies of thirst,\nCircling all ten compass points where doubt holds out its curse.\nWithout living love, says Saami, clear as morning light—\nNo soul ever grasps the living stream in sight.",
+          "explanation_hi": "'अज्ञानी' महाप्रकरण (212 श्लोक) का अमर समापन! कबीर की 'पानी बिच मीन पियासी' की तरह सामी अंतिम श्लोक में सब कुछ कह देते हैं—ज्ञान बिना प्रेम के अधूरा है; मछली को पानी में रहकर भी प्रेम के बिना प्यास ही मार देती है।",
+          "explanation_en": "An unforgettable finale to all 212 verified Agyani slokas, resonating with Kabir's thirsty fish: even immersed in the ocean, love alone quenches the thirst."
         }
       ]
     }
