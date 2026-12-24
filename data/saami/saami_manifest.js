@@ -233,7 +233,7 @@ window.SAAMI_MANIFEST = [
     "theme": "गुरु-ज्ञान, पांच विकार-विजय, बेगमपुरा, निर्वाण-नगाड़ा व सुई-पाहू अभेद (भाग 1, 24 प्रमाणित श्लोक)",
     "theme_en": "Guru-Wisdom, Victory over the Five Foes, Begampura, Nirvana's Drum & Needle-Eye Oneness (Part 1, 24 verified slokas)",
     "first_line": "वेदांतनि वखाणु, कियो सुतह सरूप जो,",
-    "sloka_count": 92,
+    "sloka_count": 138,
     "tags": [
       "गुरमुख",
       "गुरु",
