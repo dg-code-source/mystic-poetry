@@ -91,9 +91,9 @@
       "part": 1,
       "label_hi": "अज्ञानी (अलिफ़/बे)",
       "label_en": "Agyani (The Unawakened)",
-      "pdf_start": null,
+      "pdf_start": 120,
       "pdf_end": null,
-      "status": "planned"
+      "status": "in_progress"
     },
     {
       "order": 5,

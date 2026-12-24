@@ -142,5 +142,25 @@ window.SAAMI_MANIFEST = [
       "satguru",
       "part-1"
     ]
+  },
+  {
+    "uid": "saami_ang_08_agyani",
+    "poet": "saami",
+    "genre": "agyani",
+    "genre_label": "अज्ञानी (अलिफ़/बे)",
+    "id": 8,
+    "title": "अज्ञानी प्रकरण 1: अचरजु हिकु आहे, सामीअ खे हिन जीअ जो",
+    "theme": "अज्ञान की नींद, भीतर का दीपक और आत्म-जागृति (भाग 1, अलिफ़ श्लोक 1–21)",
+    "theme_en": "Sleep of Ignorance, the Inner Lamp and Awakening (Part 1, Alif Slokas 1–21)",
+    "first_line": "अचरजु हिकु आहे, सामीअ खे हिन जीअ जो,",
+    "sloka_count": 21,
+    "tags": [
+      "agyani",
+      "ignorance",
+      "advaita",
+      "vedanta",
+      "awakening",
+      "part-1"
+    ]
   }
 ];
