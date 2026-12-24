@@ -213,7 +213,7 @@ window.SAAMI_MANIFEST = [
     "theme": "सत्संग का अद्वितीय मार्ग, रोम-रोम में दर्शन और जनक-सनक-शुकदेव-दत्त की साखी (भाग 1, अलिफ़ श्लोक 1–12)",
     "theme_en": "Glory of Holy Company, Seeing the Beloved in Every Pore & Ancient Sages (Part 1, Alif Slokas 1–12)",
     "first_line": "आहिनि अगम अपार, राहनि राम मिलण जूं,",
-    "sloka_count": 68,
+    "sloka_count": 92,
     "tags": [
       "satsang_mahima",
       "satsang",
