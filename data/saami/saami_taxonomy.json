@@ -123,9 +123,10 @@
       "part": 1,
       "label_hi": "साध महिमा (अलिफ़/बे)",
       "label_en": "Sadh Mahima (Glory of the Saint)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "status": "planned"
+      "pdf_start": 221,
+      "pdf_end": 242,
+      "notes": "Alif #1-35 + Be #1-30 = 65/65 verified slokas complete",
+      "status": "complete"
     },
     {
       "order": 8,

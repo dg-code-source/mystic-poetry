@@ -3,7 +3,7 @@
   "primary_source_id": "san_0570",
   "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
   "total_chapters": 10,
-  "total_slokas": 652,
+  "total_slokas": 682,
   "chapters": [
     {
       "uid": "saami_ang_01_maya",
@@ -24559,9 +24559,9 @@
       "genre": "sadh_mahima",
       "genre_label": "साध महिमा (अलिफ़/बे)",
       "id": 10,
-      "title": "साध महिमा प्रकरण: ॾोखी वञाई, ॾुना जीअ जहान जा",
-      "theme": "संत की पारस-कृपा, निस्वार्थ उपकार, हृदय के ताले खुलना और सहज अद्वैत (भाग 1, अलिफ़ श्लोक 1–21)",
-      "theme_en": "Grace of the Saint, Philosopher's Stone, Unlocking Hearts and Advaita (Part 1, Alif Slokas 1–21)",
+      "title": "साध महिमा (अलिफ़/बे) — Glory of the True Saint",
+      "theme": "संत की पारस-कृपा, हरिजन का हाट, कबीर-रविदास-धन्ना की साखी और बेहद बाग़ (भाग 1, 65/65 सम्पूर्ण)",
+      "theme_en": "Grace of the Saint, Honest Trade, Kabir-Ravidas-Dhanna Witness & Boundless Garden (Part 1, 65/65)",
       "tags": [
         "sadh_mahima",
         "saint",
@@ -24570,8 +24570,8 @@
         "vedanta",
         "part-1"
       ],
-      "source_ref": "san_0570 Part 1 (Vol. 2), book pp. 1–7 (PDF pp. 221–227), Sadh Mahima (Alif) #1–21",
-      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (साध महिमा अलिफ़, श्लोक 1–21)\n1. **निस्वार्थ महापुरुष और शब्द का दीपक (1–6)**: सच्चे साधु बिना किसी स्वार्थ के जगत के दुख हरते हैं और भीतर की अविद्या का अहंकार काटकर प्रत्यक्ष सृष्टिकर्ता को हाथ में सौंप देते हैं।\n2. **बिना चाबी हृदय के ताले खुलना (7–12)**: साधु न तो विवाद करते हैं न किसी को रोकते हैं; वे भीतर के दर्पण को चमकाकर बिना किसी कुंजी के बंद हृदयों के ताले खोल देते हैं।\n3. **पारस-स्पर्श, सोनार और प्रेम का मीठा ठग (13–21)**: साधु लोहे को कंचन बना देते हैं, सुनार की तरह जीव को शुद्ध कर जगदीश से जोड़ते हैं, और 'मीठे ठग' बनकर मेरे-तेरे का सारा माल घर से समेट ले जाते हैं।",
+      "source_ref": "san_0570 Part 1 (Vol. 2), book pp. 1–22 (PDF pp. 221–242): Alif #1–35 & Be #1–30 (65/65 complete)",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (साध महिमा अलिफ़/बे, 65/65 श्लोक सम्पूर्ण)\n1. **निस्वार्थ पारस, सुनार और कलईगर (अलिफ़ 1–35, बे 1–6)**: संत किसी स्वार्थ के बिना तराज़ू-बाट सम रखकर 'सार-सौदा' बाँटते हैं और मन का ज़ंग उतारकर बिना चाबी दिल के ताले खोल देते हैं।\n2. **हीर-रांझा और भक्ति त्रयी (बे 8, 12)**: #8 में हर रोम में रांझा देखने का सूफ़ी बिंब है और #12 में स्वयं संत सामी कबीर, रविदास व धन्ना का नाम लेकर साधु-शरण की सच्ची साखी देते हैं।\n3. **ऊनी वस्त्र का अद्वैत व बेहद बाग़ (बे 25, 30)**: #25 में कंबल-लोई-वस्त्र सबको एक ही ऊन जानने का अद्वैत है और #30 में भक्ति, योग व वैराग्य के सभी रंगों वाले 'बेहद बाग़' में नित्य फाग खेलने का आह्वान है।",
       "slokas": [
         {
           "uid": "saami_sadh_alif_001",
@@ -25936,6 +25936,1206 @@
           "poetic_en": "Every sentence saints repeat points back to pure Being bright,\nYet only a Gurmukh clears mind-spin out to greet the light.\nBending clever wit to direct Knowing calm and clear—\nForever, says Saami, they abide right here.",
           "explanation_hi": "सोचने-विचारने वाली बुद्धि जब प्रत्यक्ष बोध (अनुभव) में बदल जाती है, तब साधु-वाणी का असली मर्म खुलता है।",
           "explanation_en": "True understanding completes the jump from busy intellect into quiet, direct Knowing."
+        },
+        {
+          "uid": "saami_sadh_be_001",
+          "sloka_num": 36,
+          "orig_sloka_num": 1,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 13,
+          "pdf_page": 233,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.13 (PDF p.233), Sadh Mahima (Be) #1",
+          "variants_note": "opens Sadh Mahima (Be); fn.1 समानु = जेहड़ो (like)",
+          "lines_dev": [
+            "जाची सभु जहानु, ॾिठुम बुधि विवेक सां,",
+            "सामी आहे कोन को, साधू जन समानु,",
+            "जंहिं सहजे मनु सीतलु कियो, ॾेई आतम गिआनु,",
+            "सदाईं क़ुरबानु, वञां तंहिंजे नांउ कों।"
+          ],
+          "lines_roman": [
+            "jācī sabhu jahānu, ɗiṭhuma budhi viveka sāṁ,",
+            "sāmī āhe kona ko, sādhū jana samānu,",
+            "jaṁhiṁ sahaje manu sītalu kiyo, ɗeī ātama giānu,",
+            "sadāīṁ qurbānu, vañāṁ taṁhiṁje nāṁu koṁ."
+          ],
+          "hi": [
+            "मैंने पूरे संसार को बुद्धि और विवेक से जाँच-परखकर देख लिया,",
+            "सामी कहते हैं, सच्चे साधु के बराबर दुनिया में कोई नहीं है,",
+            "जिसने आत्म-ज्ञान देकर सहज ही मेरे मन को शीतल कर दिया,",
+            "मैं सदा ही उसके पावन नाम पर न्योछावर होता हूँ!"
+          ],
+          "en": [
+            "Testing the entire world with clear reason and discernment,",
+            "None exists to rival a genuine saint, says Saami;",
+            "Giving Self-knowledge, he cooled my restless mind effortlessly—",
+            "Forever do I offer myself in gratitude to his very name!"
+          ],
+          "poetic_hi": "जाँचा मैंने सारा जगत, बुधि-विवेक लगाकर,\nसाधु-जन सम कोई नहीं, देखा खूब परखकर;\nआतम-ग्यान दे सहज ही, मन किया शीतल-ठार—\nसामी! जाऊँ कुर्बान सदा, उनके नाम पे वार!",
+          "poetic_en": "I weighed the wide world carefully with steady, sober eye—\nNo rival matches a true saint beneath the open sky.\nHanding me Self-knowledge bright, he cooled my blazing mind—\nForever sacrificed, says Saami, to his name so kind.",
+          "explanation_hi": "पूरे संसार की कसौटी पर केवल संत खरे उतरते हैं जो बिना शोर के मन की जलन शीतल कर देते हैं।",
+          "explanation_en": "Tested against the whole market of the world, only the saint cools a burning heart effortlessly."
+        },
+        {
+          "uid": "saami_sadh_be_002",
+          "sloka_num": 37,
+          "orig_sloka_num": 2,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 13,
+          "pdf_page": 233,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.13 (PDF p.233), Sadh Mahima (Be) #2",
+          "variants_note": "fn.2 पुकरे = पुकारे, वॾो आवाज़ु करे; fn.3 नरे = हिकजेहड़ी (uniformly/directly)",
+          "lines_dev": [
+            "पंडित पुकरे, सार लखाइनि सभ खे,",
+            "सामी समुझे को सूरमो, हिरदे मंझि धरे,",
+            "लाही छॾी सिर कों, भरम बंद परे,",
+            "सामी ॾिसे नरे, परतकि पूरनु आतमा।"
+          ],
+          "lines_roman": [
+            "paṁḍita pukare, sāra lakhāini sabha khe,",
+            "sāmī samujhe ko sūramo, hirade maṁjhi dhare,",
+            "lāhī chaɗī sira koṁ, bharama baṁda pare,",
+            "sāmī ɗise nare, paratakhi pūranu ātamā."
+          ],
+          "hi": [
+            "ज्ञानी संत पुकार-पुकारकर सबको परम सार दिखाते हैं,",
+            "सामी कहते हैं, कोई शूरवीर ही समझकर उसे अपने हृदय में धारण करता है,",
+            "सिर से भ्रम के बंधन दूर उतार फेंकते ही,",
+            "वह साक्षात् एकरस परिपूर्ण आत्मा के दर्शन करने लगता है!"
+          ],
+          "en": [
+            "The wise proclaim aloud, showing the Essence to everyone,",
+            "Yet only a brave hero grasps and keeps it inside the heart, says Saami;",
+            "Tossing doubt's heavy chains cleanly off his head—",
+            "He beholds uniformly and directly the Complete Self!"
+          ],
+          "poetic_hi": "पंडित-संत पुकार सुनाएँ, सार दिखाएँ सबको,\nकोई शूरमा समझ उसे, हिरदे बसावे अपने को;\nसिर से उतार भरम के बंधन, दूर करे सब ताप—\nसामी! देखे प्रत्यक्ष पूरन आतम आप!",
+          "poetic_en": "Teachers shout in open streets, holding the Essence high,\nOnly a warrior takes it home beneath the quiet sky.\nLifting illusion's iron bands squarely off his head—\nHe sees the one Complete Self live, says Saami, plain instead.",
+          "explanation_hi": "सत्य की पुकार आम है, पर उसे सिर पर से भ्रम उतारकर हृदय में उतारने का साहस किसी शूरवीर में होता है।",
+          "explanation_en": "Truth is announced publicly; taking it into your chest instead of just nodding takes real courage."
+        },
+        {
+          "uid": "saami_sadh_be_003",
+          "sloka_num": 38,
+          "orig_sloka_num": 3,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 13,
+          "pdf_page": 233,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.13 (PDF p.233), Sadh Mahima (Be) #3",
+          "variants_note": "fn.4 निहकपटु = छल बिना (without deceit)",
+          "lines_dev": [
+            "हरजन कढी हटु, वेठा सौदी सार जो,",
+            "सम रखियाऊं साहमी, सम रखियाऊं वटु,",
+            "वठी को विसाह सां, निही निहकपटु,",
+            "परमेसरु परघटु, सुतह ॾिसे सामी चए।"
+          ],
+          "lines_roman": [
+            "harajana kaḍhī haṭu, veṭhā saudī sāra jo,",
+            "sama rakhiyāūṁ sāhamī, sama rakhiyāūṁ vaṭu,",
+            "vaṭhī ko visāha sāṁ, nihī nihakapaṭu,",
+            "paramesaru parghaṭu, sutaha ɗise sāmī cae."
+          ],
+          "hi": [
+            "प्रभु के संतों ने सार-सत्य के सौदे की अपनी दुकान खोल रखी है,",
+            "उन्होंने तराज़ू भी सम रखा है और तौलने के बाट भी एकदम सम रखे हैं!",
+            "जो निष्कपट साधक भरोसे से वह सौदा खरीद लेता है,",
+            "सामी कहते हैं, वह अपने आप प्रत्यक्ष परमेश्वर के दर्शन पाता है!"
+          ],
+          "en": [
+            "God's saints have opened a shop dealing strictly in the Essence,",
+            "Keeping the balance-beam level and every measuring weight exact;",
+            "Whoever buys in guileless trust without deceit—",
+            "Beholds God manifest all by himself, says Saami!"
+          ],
+          "poetic_hi": "हरिजनों ने हाट लगायो, सच्चे सौदे-सार का,\nसम रखी तराज़ू-साहमी, बाट भी सम विचार का;\nनिष्कपट जो भरोसे से, सौदा लेय खरीद—\nपरमेसर परगट दिखे सामी, सहज-सुधी की दीद!",
+          "poetic_en": "God's saints keep a humble stall stocked with pure Essence rare,\nWith honest scales and level weights balanced clean and fair.\nStep up free of craft or guile, trusting as you buy—\nGod shines manifest right here, says Saami, to your eye.",
+          "explanation_hi": "हरिजन की दुकान में कोई मिलावट नहीं; बाट-तराज़ू सम हैं और निष्कपट ग्राहक सीधे ईश्वर को पाता है।",
+          "explanation_en": "No rigged scales at the saints' counter—buy with guileless trust and walk out carrying God directly."
+        },
+        {
+          "uid": "saami_sadh_be_004",
+          "sloka_num": 39,
+          "orig_sloka_num": 4,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 14,
+          "pdf_page": 234,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.14 (PDF p.234), Sadh Mahima (Be) #4",
+          "variants_note": "fn.1 मुसकिलो = साफ़ करण जो औज़ारु (burnisher/scouring tool); fn.2 मतु = समानु (like)",
+          "lines_dev": [
+            "हरजन कढी हटु, वेठा क़लईगर जो,",
+            "मन खे ॾेई मुसकिलो, लाहिनि कलिपित कटु,",
+            "सामी ॾेखारिनि दिल में, परमेसरु परघटु,",
+            "तिनजी मिहनत मतु, अची कीन अक़्ल में।"
+          ],
+          "lines_roman": [
+            "harajana kaḍhī haṭu, veṭhā qalaīgara jo,",
+            "mana khe ɗeī musakilo, lāhini kalipita kaṭu,",
+            "sāmī ɗekhārini dila meṁ, paramesaru parghaṭu,",
+            "tinajī mihanata matu, acī kīna aqla meṁ."
+          ],
+          "hi": [
+            "प्रभु के संतों ने मानो कलईगर (बर्तन चमकाने वाले) की दुकान खोल रखी है,",
+            "मन को चमकाने के औज़ार से वे सारी काल्पनिक ज़ंग और मैल उतार देते हैं,",
+            "सामी कहते हैं, दिल के भीतर ही वे प्रत्यक्ष परमेश्वर दिखा देते हैं,",
+            "उनकी इस अद्भुत कारीगरी का मोल कोरी अक्ल की समझ से भी बाहर है!"
+          ],
+          "en": [
+            "God's saints have opened the workshop of a master tin-polisher,",
+            "Scouring the mind with their burnisher to scrape off imagined rust;",
+            "Inside the very heart they reveal God standing manifest, says Saami—",
+            "And mere intellect can never measure the worth of such labor!"
+          ],
+          "poetic_hi": "हरिजनों ने हाट लगायो, साँचे कलईगर का,\nघिस-माँज मन की काट दें, ज़ंग सब भरम-अहंकार का;\nदिल भीतर सामी दिखला दें, परगट परमेसर आप—\nउनकी इस मेहनत का मोल, अक्ल न पावे नाप!",
+          "poetic_en": "God's saints run a tin-smith's bench, burnishing dull brass,\nScraping imagined coats of rust cleanly off the glass.\nInside your very chest they shine the living Lord—\nClever brains can never price, says Saami, their reward.",
+          "explanation_hi": "जिस तरह कलईगर पीतल से काला ज़ंग छुड़ाकर चमका देता है, संत भी मन की ज़ंग उतारकर ईश्वर को चमका देते हैं।",
+          "explanation_en": "Like a tinsmith scouring dark soot off a vessel, saints polish rust off the heart until God gleams."
+        },
+        {
+          "uid": "saami_sadh_be_005",
+          "sloka_num": 40,
+          "orig_sloka_num": 5,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 14,
+          "pdf_page": 234,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.14 (PDF p.234), Sadh Mahima (Be) #5",
+          "variants_note": "clean high-res scan on san_0570.pdf p.234",
+          "lines_dev": [
+            "हरजन हटु पती, वेठा सौदी सार जो,",
+            "वठी को विसाह सां, सामी सुरु सती,",
+            "पाणु वराई पाण खे, ॾिसी खेप कती,",
+            "कलिपित सभ कती, इसथितु थी आकाश जान।"
+          ],
+          "lines_roman": [
+            "harajana haṭu patī, veṭhā saudī sāra jo,",
+            "vaṭhī ko visāha sāṁ, sāmī suru satī,",
+            "pāṇu varāī pāṇa khe, ɗisī khepa katī,",
+            "kalipita sabha katī, isathitu thī ākāśa jāna."
+          ],
+          "hi": [
+            "हरिजनों ने सत्य के सौदे की अपनी दुकान फिर फैला रखी है,",
+            "सामी कहते हैं, कोई भरोसे से इस सच्चे स्वर और सिद्धांत को थाम ले,",
+            "संसार की झूठी खेप तौल-परखकर वह अपना मुख अपने भीतर मोड़ लेता है,",
+            "और सारी कल्पनाएँ काटकर आकाश जैसा निश्चल-स्थिर हो जाता है!"
+          ],
+          "en": [
+            "God's saints sit with their shop of true Essence spread wide,",
+            "Whoever accepts that truthful tune in steady trust, says Saami;",
+            "Weighing illusion's shipment carefully, he turns back to himself—",
+            "Slicing every fantasy away, he stands steady like the open sky!"
+          ],
+          "poetic_hi": "हरिजनों ने हाट पसारा, सच्चे सौदे-सार का,\nलेय भरोसे सामी कोई, सुर सती-आधार का;\nखेप परख अपना आप मोड़े, कल्पना काटे तमाम—\nअचल आकाश-सा थिर रहे, नित्य अपने धाम!",
+          "poetic_en": "God's saints lay their stall wide out, selling Essence pure,\nOne trusting customer buys the tune honest, clear, and sure.\nTurning from false cargo home, cutting dreams right through—\nSteady as the sky, says Saami, calm in open blue.",
+          "explanation_hi": "हरिजन की वाणी से सौदा करते ही साधक अपनी ही कल्पना काटकर आकाश जैसा स्थिर हो जाता है।",
+          "explanation_en": "Buying truth at the saints' counter turns you back inside until you sit as still as the sky."
+        },
+        {
+          "uid": "saami_sadh_be_006",
+          "sloka_num": 41,
+          "orig_sloka_num": 6,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 14,
+          "pdf_page": 234,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.14 (PDF p.234), Sadh Mahima (Be) #6",
+          "variants_note": "fn.3 कवोल = रगो (only/sheer); fn.4 कलोलि = मौजी (joyful reveler); fn.5 अमोली = अमूल्य",
+          "lines_dev": [
+            "कवोल कलोलि, साधू जन संसार में,",
+            "जिनिखे ॾिनी सतिगुरूअ, अनीत अमोली,",
+            "सती वधाईं सिर कों, परिचनि पंध पोली,",
+            "हमेशह होली, सामी कनि सरूप सां।"
+          ],
+          "lines_roman": [
+            "kavola kaloli, sādhū jana saṁsāra meṁ,",
+            "jinikhe ɗinī satigurūa, anīta amolī,",
+            "satī vadhāīṁ sira koṁ, paricani paṁdha polī,",
+            "hameśaha holī, sāmī kani sarūpa sāṁ."
+          ],
+          "hi": [
+            "इस संसार में सच्चे साधु केवल आनंद में क्रीड़ा करने वाले मौजी होते हैं,",
+            "जिन्हें सद्गुरु ने अखंड और अमूल्य आत्म-निधि प्रदान की है,",
+            "सिर से बंधन उतारकर वे दुनिया की खोखली राहों को लाँघ जाते हैं,",
+            "सामी कहते हैं, वे तो अपने ही स्वरूप के साथ सदा होली खेलते रहते हैं!"
+          ],
+          "en": [
+            "Genuine saints in this world live purely as joyful revelers,",
+            "Gifted by the true Guru with boundless, priceless wisdom;",
+            "Lifting burdens off their heads, they step past hollow worldly trails—",
+            "And play eternal Holi with pure Being, says Saami!"
+          ],
+          "poetic_hi": "सदा मौज-कलोल में रहते, साधु इस संसार,\nसद्गुरु से जिन्हें मिल गई, अखंड निधि अपार;\nसिर से उतार भरम का फंदा, सामी हुए निहाल—\nअपने ही सरूप संग, नित्य खेलें होली-गुलाल!",
+          "poetic_en": "Pure joyful revelers walk earth inside the saints' plain grace,\nRich with the Guru's priceless gift past every time or place.\nFlicking illusion's hollow loops cleanly from the brow—\nEternal Holi with Being, says Saami, colors every now.",
+          "explanation_hi": "संतों का जीवन उदासी का तप नहीं, बल्कि भ्रम टूटने के बाद स्वरूप के साथ नित्य आनंद की होली है।",
+          "explanation_en": "Liberation is not grim gloom; once doubt's hollow noose drops, every day turns into Holi with Being."
+        },
+        {
+          "uid": "saami_sadh_be_007",
+          "sloka_num": 42,
+          "orig_sloka_num": 7,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 15,
+          "pdf_page": 235,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.15 (PDF p.235), Sadh Mahima (Be) #7",
+          "variants_note": "fn.1 शरधा = विश्वासु (faith)",
+          "lines_dev": [
+            "आणी के आदरु, शरधा सां साधू करे,",
+            "मिटियो जंहिंजे मन मूं, ममता मोह मकरु,",
+            "ॾिसी ऐन आकाश जान, पूरनु परमेसरु,",
+            "सदा अजरु अमरु, सामी रहे सियार में।"
+          ],
+          "lines_roman": [
+            "āṇī ke ādaru, śaradhā sāṁ sādhū kare,",
+            "miṭiyo jaṁhiṁje mana mūṁ, mamatā moha makaru,",
+            "ɗisī aina ākāśa jāna, pūranu paramesaru,",
+            "sadā ajaru amaru, sāmī rahe siyāra meṁ."
+          ],
+          "hi": [
+            "जो श्रद्धा और आदर के साथ सच्चे साधु की सेवा-सत्कार करता है,",
+            "उसके मन से ममता, मोह और छल-कपट सब मिट जाते हैं,",
+            "आकाश के समान सर्वत्र पूर्ण परमेश्वर के प्रत्यक्ष दर्शन करके,",
+            "सामी कहते हैं, वह सदा अजर-अमर होकर जाग्रत होश में रहता है!"
+          ],
+          "en": [
+            "Whoever honors a genuine saint with faith and heartfelt respect,",
+            "Watches clinging, infatuation, and deceit vanish from his mind;",
+            "Seeing the Complete Lord plain as the open sky—",
+            "Ageless and undying, says Saami, he abides in steady poise!"
+          ],
+          "poetic_hi": "श्रद्धा और आदर से जो, साधु-सेवा करे,\nममता-मोह और मकर मन का, पल भर में सब झरे;\nदेखे अंबर-सा पूरन, हर घट परमेसर आप—\nसामी! अजर-अमर बन, रहे सजग बिन ताप!",
+          "poetic_en": "Serve a true saint lovingly with faith and quiet grace,\nClinging, fog, and craftiness fade without a trace.\nBeholding God as full and clear as heaven overhead—\nAgeless, deathless, calm, says Saami, waking where you tread.",
+          "explanation_hi": "श्रद्धा सहित साधु-सेवा से मन के छल-कपट धुल जाते हैं और परमात्मा खुले आकाश की तरह स्पष्ट दिखता है।",
+          "explanation_en": "Honest devotion toward a saint strips away deceit until God stands clear as open sky."
+        },
+        {
+          "uid": "saami_sadh_be_008",
+          "sloka_num": 43,
+          "orig_sloka_num": 8,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 15,
+          "pdf_page": 235,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.15 (PDF p.235), Sadh Mahima (Be) #8",
+          "variants_note": "fn.2 सांझो = सुमाचारु/सहज; fn.3 लांझो = लाॻापो (worldly entanglement); Heer-Ranjha motif!",
+          "lines_dev": [
+            "साधू जन सांझो, कनि उपदेशु अनीत,",
+            "समुझे को सामी चए, महबती मांझो,",
+            "कतियो जंहिं किरपा सां, लोकाई लांझो,",
+            "रोम रोम रांझो, हरदम ॾिसे हीर जान।"
+          ],
+          "lines_roman": [
+            "sādhū jana sāṁjho, kani upadeśu anīta,",
+            "samujhe ko sāmī cae, mahabatī māṁjho,",
+            "katiyo jaṁhiṁ kirapā sāṁ, lokāī lāṁjho,",
+            "roma roma rāṁjho, hardama ɗise hīra jāna."
+          ],
+          "hi": [
+            "साधु जन उस अखंड सत्य का मधुर और सबके लिए साझा उपदेश देते हैं,",
+            "सामी कहते हैं, कोई प्रेम का वीर-दीवाना ही इसका मर्म समझ पाता है,",
+            "जिसने कृपा से दुनियादारी की सारी उलझनें काट फेंकी हैं,",
+            "वह हीर की भाँति हर पल अपने रोम-रोम में प्रियतम रांझा को ही देखता है!"
+          ],
+          "en": [
+            "True saints deliver a shared, clear teaching of the Undivided,",
+            "Yet only a brave lover grasps its secret core, says Saami;",
+            "Slicing off worldly entanglements through quiet grace—",
+            "Just like Heer, he beholds Ranjha glowing in every pore every breath!"
+          ],
+          "poetic_hi": "साधु जन साझा उपदेश दें, अखंड का संदेश,\nसमझे कोई प्रेम का सूरमा, छोड़े जग का वेश;\nकृपा से काट लोक-लाग, ऐसा होय तन्मय—\nहीन-हीर की तरह रोम-रोम, रांझा दिखे हर पल-समय!",
+          "poetic_en": "Saints teach the Undivided truth for anyone to hear,\nYet only a daring lover catches every syllable clear.\nGrace shears the world's old tangles off—\nLike Heer, says Saami, every pore sees Ranjha breathe and laugh!",
+          "explanation_hi": "सिंधी वेदांत और पंजाबी सूफ़ी प्रेम का अद्भुत संगम—साधु-कृपा से साधक हर रोम में 'रांझा' (ईश्वर) देखने लगता है।",
+          "explanation_en": "Sindhi Vedanta greets Sufi romance: cut free of social noise, every pore beholds Ranjha just like Heer."
+        },
+        {
+          "uid": "saami_sadh_be_009",
+          "sloka_num": 44,
+          "orig_sloka_num": 9,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 15,
+          "pdf_page": 235,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.15 (PDF p.235), Sadh Mahima (Be) #9",
+          "variants_note": "clean high-res scan on san_0570.pdf p.235",
+          "lines_dev": [
+            "जिअं कँवलु खुली, कनि ख़ुशबूइ ख़ुशीअ जी,",
+            "तिअं साधू ॾेनि सभ खे, अनीत अण मुल्ही,",
+            "वटनि वदि विसाह सां, के आशिक़ आला,",
+            "मिटी कलिप खली, सामी अचनि संतोख में।"
+          ],
+          "lines_roman": [
+            "jiaṁ kaṁvalu khulī, kani khuśabūi khuśīa jī,",
+            "tiaṁ sādhū ɗeni sabha khe, anīta aṇa mulhī,",
+            "vaṭani vadi visāha sāṁ, ke āśiqa ālā,",
+            "miṭī kalipa khalī, sāmī acani saṁtokha meṁ."
+          ],
+          "hi": [
+            "जैसे कमल खिलकर बिना भेद के आनंद की सुगंध बिखेरता है,",
+            "वैसे ही साधु सबको अखंड और अमूल्य प्रेम-ज्ञान बाँटते हैं,",
+            "कोई श्रेष्ठ प्रेमी ही पूरे विश्वास से उसे समेट पाता है,",
+            "सामी कहते हैं, उसकी झूठी कल्पना मिटती है और वह सच्चे संतोष में उतर जाता है!"
+          ],
+          "en": [
+            "Just as a lotus opens wide, pouring out joyful fragrance,",
+            "Saints freely gift the priceless Undivided to everyone;",
+            "Only exalted lovers gather it up in steady trust—",
+            "Erasing idle fantasy, says Saami, they enter deep contentment!"
+          ],
+          "poetic_hi": "जैसे कमल खिलकर बाँटे, खुशियाँ और सुगंध,\nसाधु दें सबको अमोल, अखंड-रस निर्बंध;\nऊँचे आशिक़ विश्वास से उसे झोली भर पायँ—\nकल्पना-भटकन मिटे, सामी संतोष में ठहरायँ!",
+          "poetic_en": "Just as a blossom spreads its scent free to the morning air,\nSaints pour the priceless Undivided without price or snare.\nOnly bold lovers scoop it up in trusting hands—\nDropping fantasy, says Saami, they settle on peaceful lands.",
+          "explanation_hi": "कमल से सुगंध माँगनी नहीं पड़ती; वैसे ही साधु का ज्ञान निःशुल्क बहता है—बस विश्वास की झोली चाहिए।",
+          "explanation_en": "A lotus never bills the breeze for perfume; saints pour truth freely to anyone bringing trust."
+        },
+        {
+          "uid": "saami_sadh_be_010",
+          "sloka_num": 45,
+          "orig_sloka_num": 10,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 16,
+          "pdf_page": 236,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.16 (PDF p.236), Sadh Mahima (Be) #10",
+          "variants_note": "clean high-res scan on san_0570.pdf p.236",
+          "lines_dev": [
+            "जेको ॾुखी जीअ, सरनि पए साधूअ जी,",
+            "मिटी तंहिंजे मन मूं, सहजे संसो सीअ,",
+            "सामी लखाई लख सां, परतकि पूरन पीअ,",
+            "चोवी जीअ न थीअ, पुनी ॾेई पाण खे।"
+          ],
+          "lines_roman": [
+            "jeko ɗukhī jīa, sarani pae sādhūa jī,",
+            "miṭī taṁhiṁje mana mūṁ, sahaje saṁso sīa,",
+            "sāmī lakhāī lakha sāṁ, paratakhi pūrana pīa,",
+            "covī jīa na thīa, punī ɗeī pāṇa khe."
+          ],
+          "hi": [
+            "जो कोई दुखी प्राणी सच्चे साधु की शरण में गिर पड़ता है,",
+            "उसके मन से सहज ही संशय की ठिठुरन और पीड़ा मिट जाती है,",
+            "सामी कहते हैं, साधु उसे प्रत्यक्ष परिपूर्ण प्रियतम के दर्शन करा देते हैं,",
+            "और स्वयं को समर्पित करते ही वह 'जीव' की सीमित गाँठ से बाहर आ जाता है!"
+          ],
+          "en": [
+            "Whatever grieving soul falls humbly at a saint's shelter,",
+            "Watches doubt's chill shiver melt effortlessly from his mind;",
+            "Revealing the Complete Beloved directly in sight, says Saami—",
+            "He offers himself whole and steps past cramped 'mortal' identity!"
+          ],
+          "poetic_hi": "जो दुखी जीअ जा गिरे, साधु के पावन द्वार,\nमन से सहज ही मिट जावे, संसो-ठिठुरन भार;\nसामी! प्रत्यक्ष दिखावें वे, पूरन पीतम आप—\nसौंप आपा खो दे वह, छोटे 'जीव' का ताप!",
+          "poetic_en": "Let any bruised heart stumble to a true saint's door,\nDoubt's cold shiver melts right out onto the quiet floor.\nShowing the Complete Beloved plainly face to face—\nGiving himself up, says Saami, he drops the tiny mortal trace.",
+          "explanation_hi": "शरण में आते ही दुख की ठंडक उतर जाती है और 'मैं छोटा जीव हूँ' का भ्रम समाप्त हो जाता है।",
+          "explanation_en": "Refuge thaws the chill of doubt and releases the cramped story of being a small, wounded self."
+        },
+        {
+          "uid": "saami_sadh_be_011",
+          "sloka_num": 46,
+          "orig_sloka_num": 11,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 16,
+          "pdf_page": 236,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.16 (PDF p.236), Sadh Mahima (Be) #11",
+          "variants_note": "clean high-res scan on san_0570.pdf p.236",
+          "lines_dev": [
+            "साधूअ सरनि पियो, जेको हारी हिम्मत सां,",
+            "सहजे तंहिंजो सतिगुरूअ, कारजु सिध कियो,",
+            "ॾेई कंधि कलिपित खे, सामी सुखी थियो,",
+            "बिना बोध बियो, ॾिसे कीन अखिनि सां।"
+          ],
+          "lines_roman": [
+            "sādhūa sarani piyo, jeko hārī himmata sāṁ,",
+            "sahaje taṁhiṁjo satigurūa, kāraju sidha kiyo,",
+            "ɗeī kaṁdhi kalipita khe, sāmī sukhī thiyo,",
+            "binā bodha biyo, ɗise kīna akhini sāṁ."
+          ],
+          "hi": [
+            "जो अपनी थकी हुई कोशिशों को हारकर साधु की शरण में गिर पड़ा,",
+            "सद्गुरु ने सहज ही उसका सारा आध्यात्मिक कार्य सिद्ध कर दिया!",
+            "कल्पना की तरफ़ पीठ मोड़कर, सामी कहते हैं, वह सदा के लिए सुखी हो गया,",
+            "अब उसे अपनी आँखों से एक बोध के सिवाय दूसरा कुछ दिखाई ही नहीं देता!"
+          ],
+          "en": [
+            "Whoever dropped exhausted striving and knelt at a saint's feet,",
+            "Found the true Guru bringing his whole quest to easy fulfillment;",
+            "Turning his back on fantasy, he grew serene, says Saami—",
+            "Seeing nothing anywhere now except pure Knowing!"
+          ],
+          "poetic_hi": "अपनी कोशिश हारकर, जो साधु-शरण पड़ जाय,\nसहज ही उसका काज सारा, सद्गुरु सिद्ध कराय;\nकल्पना की ओर पीठ मोड़, सामी हुआ निहाल—\nअब एक बोध बिन न दिखे, कोई और जंजाल!",
+          "poetic_en": "Quit exhausted wrestling, drop quietly at the feet,\nAt once the living Guru makes your lifelong quest complete.\nTurning your back on daydream fog, gladness fills the sky—\nNothing stands but pure Awareness, says Saami, before your eye.",
+          "explanation_hi": "जब अपनी सीमित कोशिश थककर समर्पण में बदलती है, तभी असली काम सहज पूरा होता है।",
+          "explanation_en": "Effort finishes when stubborn struggle surrenders—then illusion drops behind your back."
+        },
+        {
+          "uid": "saami_sadh_be_012",
+          "sloka_num": 47,
+          "orig_sloka_num": 12,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 16,
+          "pdf_page": 236,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.16 (PDF p.236), Sadh Mahima (Be) #12",
+          "variants_note": "fn.1 कबीरु, रविदासु, धनी = नाला भगतनि जा (names of Bhakti saints Kabir, Ravidas, Dhanna!)",
+          "lines_dev": [
+            "साधूअ जी सरनी, लखिनि लोक तरी विया,",
+            "सुखी थिया सामी चए, वचनु साफ़ु मनी,",
+            "परतकि ॾिसनि पांहिंजा, बेड़ा लॻा बनी,",
+            "कबीरु, रविदासु, धनी, साक ॾिनी सींधी सची।"
+          ],
+          "lines_roman": [
+            "sādhūa jī saranī, lakhini loka tarī viyā,",
+            "sukhī thiyā sāmī cae, vacanu sāfu manī,",
+            "paratakhi ɗisani pāṁhiṁjā, beṛā lag̱ā banī,",
+            "kabīru, ravidāsu, dhanī, sāka ɗinī sīṁdhī sacī."
+          ],
+          "hi": [
+            "सच्चे साधु की शरण लेकर लाखों लोग भवसागर पार कर गए,",
+            "सामी कहते हैं, उनका स्पष्ट वचन मानकर वे सदा के लिए सुखी हो गए,",
+            "वे अपनी आँखों से अपने बेड़े को किनारे लगते हुए प्रत्यक्ष देख लेते हैं—",
+            "कबीर, रविदास और धन्ना जैसे भक्तों ने इसकी सीधी और सच्ची गवाही दी है!"
+          ],
+          "en": [
+            "Taking shelter with true saints, hundreds of thousands crossed over,",
+            "Accepting the clear Word, they turned deeply peaceful, says Saami;",
+            "Watching directly as their own boats bump safe against the shore—",
+            "Kabir, Ravidas, and Dhanna themselves gave straight, true witness!"
+          ],
+          "poetic_hi": "साधु-शरण से लाखों प्राणी, सहज उतर गए पार,\nसाफ़ वचन मान सुखी हुए, छूटा जग का भार;\nप्रत्यक्ष देखें अपना बेड़ा, लग गया सुरक्षित तीर—\nकबीर, रविदास, धन्ना ने सामी, दी साखी सच्ची-सीधी धीर!",
+          "poetic_en": "Hundreds of thousands crossed the flood safe in saintly care,\nTrusting the straight Word they found calm shelter everywhere.\nWatching their own ferries kiss the solid bank in light—\nKabir, Ravidas, and Dhanna gave witness straight and bright!",
+          "explanation_hi": "ऐतिहासिक एकता—संत सामी स्वयं कबीर, रविदास और धन्ना का नाम लेकर साधु-शरण की परंपरा पर सच्ची मुहर लगाते हैं।",
+          "explanation_en": "A historic bridge across our archive: Saami invokes Kabir, Ravidas, and Dhanna as direct witnesses to saintly grace."
+        },
+        {
+          "uid": "saami_sadh_be_013",
+          "sloka_num": 48,
+          "orig_sloka_num": 13,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 17,
+          "pdf_page": 237,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.17 (PDF p.237), Sadh Mahima (Be) #13",
+          "variants_note": "clean high-res scan on san_0570.pdf p.237",
+          "lines_dev": [
+            "हरजनु हज़ूरी, अची मिलियो ओचती,",
+            "तंहिं ॻाल्हि ॿुधाई गुझ जी, सभ वठी पूरी,",
+            "समुझे आई जीअ खे, सामी सबूरी,",
+            "नज़र थी नूरी, हाजत रही न हज जी।"
+          ],
+          "lines_roman": [
+            "harajanu hazūrī, acī miliyo ocatī,",
+            "taṁhiṁ g̱ālhi ḇudhāī gujha jī, sabha vaṭhī pūrī,",
+            "samujhe āī jīa khe, sāmī sabūrī,",
+            "nazar thī nūrī, hājata rahī na haja jī."
+          ],
+          "hi": [
+            "परमात्मा के सान्निध्य में रहने वाला हरिजन अचानक आ मिला,",
+            "उसने भीतर के रहस्य की पूरी बात खोलकर सुना दी,",
+            "सामी कहते हैं, जी को धैर्य और गहरी समझ आ गई,",
+            "मेरी दृष्टि ज्योतिर्मय हो गई और फिर किसी बाहरी हज या यात्रा की आवश्यकता न रही!"
+          ],
+          "en": [
+            "A saint dwelling in direct Presence arrived quite unexpectedly,",
+            "Revealing the entire hidden secret straight from start to finish;",
+            "Calm patience and understanding flooded the soul, says Saami—",
+            "My sight turned luminous, and zero need for Hajj remained!"
+          ],
+          "poetic_hi": "हज़ूरी हरिजन मिल गया, अचानक राह के बीच,\nगुप्त बात पूरी सुना, कर दी आँखें खींच;\nजी में सबूरी समझ आई, सामी हुई सहर—\nनज़र हो गई नूरी, न रही हज की ख़बर!",
+          "poetic_en": "One living inside Presence met me out of the blue,\nSpelling the whole secret out cleanly through and through.\nCalm patience woke inside my chest, says Saami, clear and bright—\nWith eyes turned luminous, no Hajj was left in sight!",
+          "explanation_hi": "जब दृष्टि भीतर से ज्योतिर्मय ('नूरी') हो जाती है, तब बाहरी तीर्थ या हज की तलाश स्वतः शांत हो जाती है।",
+          "explanation_en": "Once vision itself shines luminous from within, outer pilgrimage loses all urgency."
+        },
+        {
+          "uid": "saami_sadh_be_014",
+          "sloka_num": 49,
+          "orig_sloka_num": 14,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 17,
+          "pdf_page": 237,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.17 (PDF p.237), Sadh Mahima (Be) #14",
+          "variants_note": "clean high-res scan on san_0570.pdf p.237; Anal sky-bird motif",
+          "lines_dev": [
+            "साधू जनु सखी, मिलियो देस मलार जो,",
+            "तंहिं जाॻायो ज़ोर सां, तीदी रमज़ रखी,",
+            "सामी सभ सीतलु थी, बेहद बूलंद चखी,",
+            "अची अनल पखी, उलटी चढ़ियो आकाश ते।"
+          ],
+          "lines_roman": [
+            "sādhū janu sakhī, miliyo desa malāra jo,",
+            "taṁhiṁ jāg̱āyo zora sāṁ, tīdī ramaza rakhī,",
+            "sāmī sabha sītalu thī, behada būlaṁda cakhī,",
+            "acī anala pakhī, ulaṭī caṛhiyo ākāśa te."
+          ],
+          "hi": [
+            "मल्हार जैसे वर्षा-भरे आनंद-देश का एक उदार साधु सखा मिल गया,",
+            "उसने तीक्ष्ण गूढ़ इशारे से मुझे ज़ोर देकर जगा दिया,",
+            "सामी कहते हैं, बेहद की ऊँचाई चखते ही रोम-रोम शीतल हो गया,",
+            "और जैसे अनल पक्षी लौटकर सीधे आकाश की ओर चढ़ जाता है, मन भी वहीं उड़ चला!"
+          ],
+          "en": [
+            "A generous saint-friend arrived from the cool rain-country of Malhar,",
+            "Waking me vigorously with a sharp, secret hint;",
+            "Tasting boundless height, everything grew cool, says Saami—",
+            "And like the mythical Anal bird, spirit soared straight into the sky!"
+          ],
+          "poetic_hi": "मल्हार देस का सखा-साधु, मिल गया एक यार,\nगूढ़ इशारे ज़ोर से, दिया सुप्त को तार;\nबेहद-ऊँचाई चख सामी, शीतल हुआ तमाम—\nअनल पक्षी बन उलट चढ़ा, ऊँचे आकाश-धाम!",
+          "poetic_en": "A generous saint from rain-sweet Malhar met me on the road,\nWaking me sharp with one quick hint that shook off every load.\nTasting the boundless peak, cool peace washed every sigh—\nLike the mythical Anal bird, says Saami, I climbed back to the sky.",
+          "explanation_hi": "लोककथा का 'अनल पक्षी' धरती पर नहीं उतरता—संत का इशारा जीव को उसी आकाश-उड़ान की याद दिलाता है।",
+          "explanation_en": "Myth says the Anal bird never nests on earth; one sharp hint from a saint returns the soul to open sky."
+        },
+        {
+          "uid": "saami_sadh_be_015",
+          "sloka_num": 50,
+          "orig_sloka_num": 15,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 17,
+          "pdf_page": 237,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.17 (PDF p.237), Sadh Mahima (Be) #15",
+          "variants_note": "fn.1 पारि = पासी, तरहें (across); fn.2 घूरम = गोली (searching/room)",
+          "lines_dev": [
+            "साधू जन सुॻमु, मारॻु ॾसिनि मोख जो,",
+            "सामी रखियो कंहिं सूरमे, कलिपित पारि क़दमु,",
+            "मारी कियो जंहिं मन जो, पुलातो सभु भसमु,",
+            "घर में घरु घूरम, पाई वियो पाकु थी।"
+          ],
+          "lines_roman": [
+            "sādhū jana sug̱amu, mārag̱u ɗasini mokha jo,",
+            "sāmī rakhiyo kaṁhiṁ sūrame, kalipita pāri qadamu,",
+            "mārī kiyo jaṁhiṁ mana jo, pulāto sabhu bhasamu,",
+            "ghara meṁ gharu ghūrama, pāī viyo pāku thī."
+          ],
+          "hi": [
+            "सच्चे साधु जन मुक्ति (मोक्ष) का सरल और सीधा मार्ग दिखाते हैं,",
+            "सामी कहते हैं, किसी शूरवीर ने ही कल्पना से पार अपना क़दम रखा,",
+            "जिसने मन के कठोर फ़ौलाद को मारकर राख कर डाला,",
+            "और घर के भीतर घर खोजते हुए वह पवित्र होकर अपने आप को पा गया!"
+          ],
+          "en": [
+            "True saints point out an easy, clear highway toward liberation,",
+            "Yet only a hero plants one foot past imagined worlds, says Saami;",
+            "Crushing the mind's steel armor straight down into ash—",
+            "Searching room inside room, he walked off pure and whole!"
+          ],
+          "poetic_hi": "साधु जन दिखलाते सामी, सरल मोक्ष का द्वार,\nकोई सूरमा ही क़दम धरे, कल्पना के उस पार;\nमन का फ़ौलाद फूँककर, किया राख का ढेर—\nघर में घर खोजते-खोजते, पाक हुआ बिन देर!",
+          "poetic_en": "Saints lay a smooth, straight avenue to freedom plain to see,\nOnly the brave step one clear pace past fantasy.\nReducing mind's tough steel plate clean into silent dust—\nSearching home inside this home, says Saami, pure and just.",
+          "explanation_hi": "मुक्ति का रास्ता आसान है, बस मन के लोहे जैसे ज़िद्दी अहंकार को राख करके भीतर के घर को खोजना पड़ता है।",
+          "explanation_en": "Freedom's road is wide and plain once the steel shell of stubborn ego burns down to quiet ash."
+        },
+        {
+          "uid": "saami_sadh_be_016",
+          "sloka_num": 51,
+          "orig_sloka_num": 16,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 18,
+          "pdf_page": 238,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.18 (PDF p.238), Sadh Mahima (Be) #16",
+          "variants_note": "clean high-res scan on san_0570.pdf p.238",
+          "lines_dev": [
+            "साधू जनु सचारु, अची मिलियो ओचती,",
+            "कियो तंहिं किरपा सां, ॻियात ॾई गुलज़ारु,",
+            "रहियो न रतीअ जेतिरो, अविद्या जो अहंकारु,",
+            "सामी चए संसारु, लथि ॾिनो सभु लख में।"
+          ],
+          "lines_roman": [
+            "sādhū janu sacāru, acī miliyo ocatī,",
+            "kiyo taṁhiṁ kirapā sāṁ, g̱iyāta ɗaī gulazāru,",
+            "rahiyo na ratīa jetiro, avidyā jo ahaṁkāru,",
+            "sāmī cae saṁsāru, lathi ɗino sabhu lakha meṁ."
+          ],
+          "hi": [
+            "एक सच्चा साधु अचानक कृपा करके आ मिला,",
+            "उसने आत्म-ज्ञान देकर जीवन को खिलते उद्यान (गुलज़ार) जैसा बना दिया,",
+            "अविद्या का अहंकार रत्ती भर भी भीतर बाकी नहीं बचा,",
+            "सामी कहते हैं, और पूरा संसार उस एक लक्ष्य में सिमटकर विलीन हो गया!"
+          ],
+          "en": [
+            "A truthful saint arrived out of nowhere with quiet grace,",
+            "Handing out wisdom that turned life into a blooming garden;",
+            "Not a grain of ignorance's pride remained behind—",
+            "And the entire world dissolved, says Saami, into the one Goal!"
+          ],
+          "poetic_hi": "सच्चा साधु मिल गया, अचानक करुणा-द्वार,\nग्यान देकर कृपा से, किया मन-आँगन गुलज़ार;\nरत्ती भर न बाक़ी रहा अविद्या-अहंकार—\nसामी! एक लख में ढल गया, समूचा संसार!",
+          "poetic_en": "An honest saint stepped quietly across my path one day,\nHis gift of wisdom bloomed a spring garden on my way.\nNot one mustard-seed of pride survived inside the chest—\nAll creation settled home, says Saami, inside one Goal at rest.",
+          "explanation_hi": "जहाँ रत्ती भर भी अहंकार न बचे, वहाँ पूरा संसार उद्यान की तरह खिलकर एक सत्य में समा जाता है।",
+          "explanation_en": "Remove even a grain of ego and life flowers into a garden folding smoothly back into One."
+        },
+        {
+          "uid": "saami_sadh_be_017",
+          "sloka_num": 52,
+          "orig_sloka_num": 17,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 18,
+          "pdf_page": 238,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.18 (PDF p.238), Sadh Mahima (Be) #17",
+          "variants_note": "clean high-res scan on san_0570.pdf p.238",
+          "lines_dev": [
+            "साधू जनु सचारु, काणि न कढे कंहिंजी,",
+            "जंहिंखे ॾिनी सतिगुरूअ, अनीत मति अपार,",
+            "सुतह रहे सामी चए, बठीअ ते हसवारु,",
+            "पियाई अम्रितु सारु, सीतलु करे सभ खे।"
+          ],
+          "lines_roman": [
+            "sādhū janu sacāru, kāṇi na kaḍhe kaṁhiṁjī,",
+            "jaṁhiṁkhe ɗinī satigurūa, anīta mati apāra,",
+            "sutaha rahe sāmī cae, baṭhīa te hasavāru,",
+            "piyāī amritu sāru, sītalu kare sabha khe."
+          ],
+          "hi": [
+            "सच्चा साधु किसी के दबाव या लिहाज़ में कभी नहीं झुकता,",
+            "क्योंकि सद्गुरु ने उसे अखंड और अपार विवेक दिया है,",
+            "सामी कहते हैं, वह अपने आप निर्द्वंद्व घुड़सवार की भाँति ऊँचे आसन पर डटा रहता है,",
+            "और अमृत-सार पिलाकर सबको शीतल-शांत करता रहता है!"
+          ],
+          "en": [
+            "A truthful saint bows to no one's pressure or flattery,",
+            "Gifted by the true Guru with boundless, undivided vision;",
+            "Sitting steady as a rider mounted high, says Saami—",
+            "He pours immortal nectar, cooling everyone around him!"
+          ],
+          "poetic_hi": "सच्चा साधु किसी का डर-काण न रखे मन में,\nसद्गुरु से मिली जिसे अपार मति जीवन में;\nअसवार बन ऊँचे डटा रहे सामी सहज-अडोल—\nअमृत-सार पिलाकर, सबको करे शीतल-विभोर!",
+          "poetic_en": "A genuine saint owes anxious tribute to no king or crowd,\nRich with endless clarity, steady, unbought, unbowed.\nMounted like a poised rider above the roaring street—\nPouring nectar, says Saami, he cools all whom he meets.",
+          "explanation_hi": "जिसका विवेक सद्गुरु ने जगा दिया हो, वह भीड़ के डर से मुक्त होकर सबको शीतलता बाँटता है।",
+          "explanation_en": "Fearless poise lets a saint sit above passing noise while handing cool nectar to weary travelers."
+        },
+        {
+          "uid": "saami_sadh_be_018",
+          "sloka_num": 53,
+          "orig_sloka_num": 18,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 18,
+          "pdf_page": 238,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.18 (PDF p.238), Sadh Mahima (Be) #18",
+          "variants_note": "clean high-res scan on san_0570.pdf p.238",
+          "lines_dev": [
+            "साधू जनु सचारु, करे कान कलपना,",
+            "जंहिंखे अज़ग़ैबी चढ़ियो, पूरनु प्रिम ख़ुमारु,",
+            "परतकि ॾिसी पीअ जो, दह दिसा दीदारु,",
+            "बठीअ ते हसवारु, सदा रहे सामी चए।"
+          ],
+          "lines_roman": [
+            "sādhū janu sacāru, kare kāna kalapanā,",
+            "jaṁhiṁkhe azaġaibī caṛhiyo, pūranu prima khumāru,",
+            "paratakhi ɗisī pīa jo, daha disā dīdāru,",
+            "baṭhīa te hasavāru, sadā rahe sāmī cae."
+          ],
+          "hi": [
+            "सच्चा साधु कभी व्यर्थ कल्पनाएँ और अटकलें नहीं गढ़ता,",
+            "उसे तो अदृश्य लोक से पूर्ण प्रेम की मदहोशी चढ़ी रहती है,",
+            "दसों दिशाओं में प्रियतम का प्रत्यक्ष दीदार देखते हुए,",
+            "सामी कहते हैं, वह सदा निर्भय घुड़सवार की तरह ऊँचाई पर टिका रहता है!"
+          ],
+          "en": [
+            "A genuine saint spins zero idle guesses or anxieties,",
+            "Swept up in complete love's intoxication from the Unseen;",
+            "Beholding the Beloved face to face across all ten directions—",
+            "He stays forever mounted high as a fearless rider, says Saami!"
+          ],
+          "poetic_hi": "सच्चा साधु कोई कल्पना-अटकल कभी न करे,\nअलौकिक प्रेम-ख़ुमारी में वह सदा डूबा रहे;\nदसों दिशा में प्रत्यक्ष देखे प्रीतम का दीदार—\nसामी! सदा ऊँचा टिका रहे, निडर असवार!",
+          "poetic_en": "True saints build zero worries from idle ifs and schemes,\nSteeped warm inside love's rapture from unseen glowing streams.\nSeeing the Beloved plain in every cardinal sky—\nMounted calm forever, says Saami, riding free and high.",
+          "explanation_hi": "जब दसों दिशाओं में एक ही प्रियतम दिखाई दे, तब मन की सारी अटकलें और शंकाएँ शांत हो जाती हैं।",
+          "explanation_en": "Spot the Beloved in all ten directions and anxious daydreaming simply runs out of fuel."
+        },
+        {
+          "uid": "saami_sadh_be_019",
+          "sloka_num": 54,
+          "orig_sloka_num": 19,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 19,
+          "pdf_page": 239,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.19 (PDF p.239), Sadh Mahima (Be) #19",
+          "variants_note": "fn.1 निगहदारी = नितांत, कनिताइंतो (utterly watchful/humble)",
+          "lines_dev": [
+            "साधू जनु सचारु, पासी थी न बीअ कों,",
+            "समुझियो जंहिं सामी चए, सुपनी जो संसारु,",
+            "रखे न रतीअ जेतिरो, अंदर में अहंकारु,",
+            "जिअं बेहद भारु, वरती विध निगहदारी।"
+          ],
+          "lines_roman": [
+            "sādhū janu sacāru, pāsī thī na bīa koṁ,",
+            "samujhiyo jaṁhiṁ sāmī cae, supanī jo saṁsāru,",
+            "rakhe na ratīa jetiro, aṁdara meṁ ahaṁkāru,",
+            "jiaṁ behada bhāru, varatī vidha nigahadārī."
+          ],
+          "hi": [
+            "सच्चा साधु कभी किसी अन्य से अलग-थलग या पराया नहीं होता,",
+            "सामी कहते हैं, जिसने पूरे संसार को सपने जैसा समझ लिया,",
+            "वह अपने भीतर रत्ती भर भी अहंकार नहीं रखता,",
+            "और मानो असीम ज़िम्मेदारी थामे अत्यंत सतर्क और विनम्र व्यवहार करता है!"
+          ],
+          "en": [
+            "A truthful saint never holds himself aloof from another soul,",
+            "Having understood the entire world to be a fleeting dream, says Saami;",
+            "Not keeping even a grain of ego indoors—",
+            "He moves with watchful humility, carrying boundless quiet poise!"
+          ],
+          "poetic_hi": "सच्चा साधु किसी दूसरे से अलग कभी न होय,\nजिसने सपने-सा संसार समझ, छोड़ा सब मोह;\nरत्ती भर अहंकार न रखे भीतर सामी यार—\nगहरी सजगता से निभावे, बेहद का सब भार!",
+          "poetic_en": "An honest saint never sets himself apart from other souls,\nKnowing the shifting world spins like a dream as time unfolds.\nZero trace of ego left inside his chest—\nAlert and humble, says Saami, he bears the endless test.",
+          "explanation_hi": "संसार को स्वप्न मानने वाला साधु उदासीन नहीं होता, बल्कि अहं-मुक्त होकर और अधिक सजग व्यवहार करता है।",
+          "explanation_en": "Seeing life as a dream creates gentleness, not arrogance—zero ego paired with calm watchfulness."
+        },
+        {
+          "uid": "saami_sadh_be_020",
+          "sloka_num": 55,
+          "orig_sloka_num": 20,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 19,
+          "pdf_page": 239,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.19 (PDF p.239), Sadh Mahima (Be) #20",
+          "variants_note": "fn.2 सुचकु = पारखू (discerning tester); fn.3 पकु = तरफ़ु (side/bias)",
+          "lines_dev": [
+            "साधू जनु सुचकु, कोड़िनि में को हिकड़ो,",
+            "मिटियो जंहिंजे मन मूं, सामी परचनु पकु,",
+            "ख़ाली ॾिसे कोन को, करता बाझों कखु,",
+            "थी पूरनु पारखु, वरती विध विचार सां।"
+          ],
+          "lines_roman": [
+            "sādhū janu sucaku, koṛini meṁ ko hikaṛo,",
+            "miṭiyo jaṁhiṁje mana mūṁ, sāmī paracanu paku,",
+            "khālī ɗise kona ko, karatā bājhoṁ kakhu,",
+            "thī pūranu pārakhu, varatī vidha vicāra sāṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक विरला साधु ही सच्चा पारखी होता है,",
+            "सामी कहते हैं, जिसके मन से पक्षपात और तरफ़दारी मिट गई है,",
+            "उसे कर्ता-प्रभु के बिना एक तिनका भी ख़ाली दिखाई नहीं देता,",
+            "ऐसा पूर्ण पारखी सदा शुद्ध विवेक और विचार के साथ व्यवहार करता है!"
+          ],
+          "en": [
+            "One rare saint in tens of millions proves a true appraiser,",
+            "From whose mind every leaning and bias has vanished, says Saami;",
+            "Not a single blade of straw looks empty of the Creator to him—",
+            "Acting as a complete judge, he walks in crystal clarity!"
+          ],
+          "poetic_hi": "कोड़िन में कोई एक साधु, असली पारखी होय,\nमन से जिसके पक्षपात सब, गए जड़ से खोय;\nबिना रचनहार न दिखे सामी, तिनका एक भी सूना—\nपूरन पारखी विचार से, रहे न कोई दूना!",
+          "poetic_en": "One rare saint among ten million knows true weight and grain,\nEvery partisan slant long scrubbed cleanly from the brain.\nNot one single stray of straw looks bare of God to him—\nWalking straight in clear reflection, says Saami, never dim.",
+          "explanation_hi": "सच्चा पारखी वह है जिसे किसी एक तिनके में भी ईश्वर की अनुपस्थिति नहीं दिखती—पक्षपात स्वयं गिर जाता है।",
+          "explanation_en": "When not even a speck of straw feels empty of God, taking biased sides becomes impossible."
+        },
+        {
+          "uid": "saami_sadh_be_021",
+          "sloka_num": 56,
+          "orig_sloka_num": 21,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 19,
+          "pdf_page": 239,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.19 (PDF p.239), Sadh Mahima (Be) #21",
+          "variants_note": "clean high-res scan on san_0570.pdf p.239",
+          "lines_dev": [
+            "साधू जनु सचो, करे उपदेशु अनीत,",
+            "सामी चए सीखे, उलटी घरि अचो,",
+            "कॾी न थी कीनकी, कलिपित मंझि कचो,",
+            "रहे रंगु रचो, सुतह सुध सरूप जी।"
+          ],
+          "lines_roman": [
+            "sādhū janu saco, kare upadeśu anīta,",
+            "sāmī cae sīkhe, ulaṭī ghari aco,",
+            "kaɗī na thī kīnakī, kalipita maṁjhi kaco,",
+            "rahe raṁgu raco, sutaha sudha sarūpa jī."
+          ],
+          "hi": [
+            "सच्चा साधु उस अखंड और असीम सत्य का उपदेश देता है,",
+            "सामी कहते हैं, वह सीख देता है कि बाहर भटकना छोड़कर उलटकर घर लौट आओ!",
+            "कल्पना के कच्चे खेल में वह कभी कच्चा या भ्रमित नहीं पड़ता,",
+            "बल्कि अपने ही स्वरूप की शुद्ध स्मृति के रंग में सहज रँगा रहता है!"
+          ],
+          "en": [
+            "A truthful saint delivers the teaching of the Undivided,",
+            "Calling out, says Saami: turn around and come straight home!",
+            "Never once caught unripe inside imagined schemes—",
+            "He stays dyed effortlessly in clear memory of pure Being!"
+          ],
+          "poetic_hi": "सच्चा साधु दे उपदेश, अखंड की सीधी बात,\nसामी सीखे—उलट घर आ, छोड़ भटकन-रात;\nकल्पना के खेल में कच्चा कभी न होय—\nसहज सरूप की सुधि में, रंग रचा रहे सोय!",
+          "poetic_en": "An honest saint teaches one thing, seamless, straight, and true:\nTurn back home, says Saami—quit the chase that wears out you!\nNever raw or gullible in daydream's dizzy trade—\nBright inside true Being's dye, never to fade.",
+          "explanation_hi": "संत की पूरी शिक्षा एक वाक्य में सिमट जाती है—'उलटी घरि अचो', यानी बाहर की दौड़ मोड़कर भीतर लौट आओ।",
+          "explanation_en": "Every sermon boils down to one line: spin around and walk straight back inside your own house."
+        },
+        {
+          "uid": "saami_sadh_be_022",
+          "sloka_num": 57,
+          "orig_sloka_num": 22,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 20,
+          "pdf_page": 240,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.20 (PDF p.240), Sadh Mahima (Be) #22",
+          "variants_note": "clean high-res scan on san_0570.pdf p.240",
+          "lines_dev": [
+            "साधू जनु सुजाणु, मिलियो पूरन पुंन ते,",
+            "तंहिं लखायो रमज़ सां, चितो चेतन पाणु,",
+            "ख़ाली जंहिंकां नांहि को, करण वेद वकाणु,",
+            "अंदर मूं ईमानु, छॾी ॾिसे को सूरमो।"
+          ],
+          "lines_roman": [
+            "sādhū janu sujāṇu, miliyo pūrana puṁna te,",
+            "taṁhiṁ lakhāyo ramaza sāṁ, cito cetana pāṇu,",
+            "khālī jaṁhiṁkāṁ nāṁhi ko, karaṇa veda vakāṇu,",
+            "aṁdara mūṁ īmānu, chaɗī ɗise ko sūramo."
+          ],
+          "hi": [
+            "पूर्ण पुण्य के फल से एक सुजान-ज्ञानी साधु मिल गया,",
+            "उसने गूढ़ इशारे से मुझे उस शुद्ध चैतन्य आत्म-स्वरूप का दर्शन करा दिया,",
+            "जिससे कुछ भी खाली नहीं है—वेद भी उसी का गुणगान करते रहते हैं,",
+            "कोई शूरवीर ही भीतर के पुराने अंधे मत को छोड़कर उसे प्रत्यक्ष देख पाता है!"
+          ],
+          "en": [
+            "Out of full merit arrived a deeply wise, knowing saint,",
+            "Showing with one subtle wink the pure, awakened Self;",
+            "From which nothing stands empty—as the Vedas ever proclaim—",
+            "Only a hero drops stiff inner belief to behold it directly!"
+          ],
+          "poetic_hi": "पूरे पुण्य से मिल गया, साधु एक सुजान,\nगूढ़ इशारे लखा दिया, चैतन्य निज-पहचान;\nजिससे कुछ खाली नहीं, वेद करें बखान—\nकोई शूरमा ही देख पाए, छोड़ मन का अभिमान!",
+          "poetic_en": "Full merit brought a wise saint standing quietly in view,\nWinking once to point straight at the conscious Self in you.\nNothing stands outside its light, as Vedas sing aloud—\nOnly the brave drop old beliefs to look past every cloud.",
+          "explanation_hi": "जब तक भीतर पुरानी धारणाओं का किला बंद है, वेद की गवाही भी अधूरी रहती है; शूरवीर ही उसे उतारकर देखता है।",
+          "explanation_en": "Scriptures stay second-hand until you gather enough nerve to set down stiff inner convictions and look."
+        },
+        {
+          "uid": "saami_sadh_be_023",
+          "sloka_num": 58,
+          "orig_sloka_num": 23,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 20,
+          "pdf_page": 240,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.20 (PDF p.240), Sadh Mahima (Be) #23",
+          "variants_note": "clean high-res scan on san_0570.pdf p.240",
+          "lines_dev": [
+            "साधू जनु सुजाणु, करे कान कलपना,",
+            "ॾिठो जंहिं अखिनि सां, चढ़ियो चेतन पाणु,",
+            "आहे जंहिंजे आसरे, सामी समाधि अथाणु,",
+            "मिटी सभु अनुमानु, माणे मौज मुकित जी।"
+          ],
+          "lines_roman": [
+            "sādhū janu sujāṇu, kare kāna kalapanā,",
+            "ɗiṭho jaṁhiṁ akhini sāṁ, caṛhiyo cetana pāṇu,",
+            "āhe jaṁhiṁje āsare, sāmī samādhi athāṇu,",
+            "miṭī sabhu anumānu, māṇe moja mukita jī."
+          ],
+          "hi": [
+            "सुजान साधु व्यर्थ की कल्पना और अटकल कभी नहीं करता,",
+            "उसने तो अपनी आँखों से उस जाग्रत चैतन्य को उभरता हुआ प्रत्यक्ष देख लिया है,",
+            "सामी कहते हैं, उसी के आश्रय में वह अटल समाधि में लीन रहता है,",
+            "और सारे अनुमान मिटाकर वह मुक्ति की आनंद-तरंग भोगता है!"
+          ],
+          "en": [
+            "A wise saint spins zero idle speculation,",
+            "Having beheld with his own eyes the risen conscious Self;",
+            "Resting on that sure support in fathomless stillness, says Saami—",
+            "Every guess dissolved, he rides the waves of pure freedom!"
+          ],
+          "poetic_hi": "सुजान साधु मन में कोई, कल्पना करे न यार,\nअपनी आँखों देख चुका, चैतन्य का उजियार;\nउसी सहारे अथाह समाधि, सामी टिका रहे—\nसारे अनुमान मिट गए, मुक्ति की मौज बहे!",
+          "poetic_en": "A knowing saint invents no castles out of maybe-dust,\nHis eyes have seen pure Consciousness rising bright and just.\nAnchored deep in steady peace, says Saami, calm and free—\nGuesswork gone, he floats upon liberation's open sea.",
+          "explanation_hi": "अनुमान की ज़रूरत तब तक है जब तक देखा न हो; प्रत्यक्ष दर्शन के बाद समाधि और मुक्ति एक ही लहर बन जाती हैं।",
+          "explanation_en": "Guessing lasts only until direct sight arrives; afterward, stillness and freedom merge into one wave."
+        },
+        {
+          "uid": "saami_sadh_be_024",
+          "sloka_num": 59,
+          "orig_sloka_num": 24,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 20,
+          "pdf_page": 240,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.20 (PDF p.240), Sadh Mahima (Be) #24",
+          "variants_note": "fn.1 बदी = बे ॾंगा, ॾीक वीक वारा (crooked/evil foes)",
+          "lines_dev": [
+            "साधू जन सिपाही, मारी मन मवास खे,",
+            "जोधा पंजेई ज़ोर सां, करी बदी जा घाही,",
+            "सामी चलाई सरब ग़ति, अदुलु इलाही,",
+            "दह दिसि दुहाई, फेरी फुरनी फौज बिन।"
+          ],
+          "lines_roman": [
+            "sādhū jana sipāhī, mārī mana mavāsa khe,",
+            "jodhā paṁjeī zora sāṁ, karī badī jā ghāhī,",
+            "sāmī calāī saraba ġati, adulu ilāhī,",
+            "daha disi duhāī, pherī phuranī phauja bina."
+          ],
+          "hi": [
+            "सच्चे साधु ऐसे वीर सिपाही हैं जिन्होंने विद्रोही मन के गढ़ को जीत लिया!",
+            "ये योद्धा पूरे वेग से काम-क्रोध आदि पाँचों दुष्ट विकारों को काट गिराते हैं,",
+            "सामी कहते हैं, वे हर स्थिति में ईश्वर के समदर्शी न्याय का शासन चलाते हैं,",
+            "और बिना किसी चंचल विचारों की फ़ौज के ही दसों दिशाओं में अपनी दुहाई फेर देते हैं!"
+          ],
+          "en": [
+            "Saints are bold soldiers who conquered the rebel citadel of the mind!",
+            "Mighty warriors cutting down all five unruly vices with sheer resolve;",
+            "Ruling every state with divine impartial justice, says Saami—",
+            "They proclaim peace across all ten directions without any army of thoughts!"
+          ],
+          "poetic_hi": "साधु ऐसे वीर सिपाही, जीतें मन का गढ़-मवास,\nपाँचों दुष्ट विकार काटें, ज़ोर-ताक़त से कर नाश;\nहर हाल चलाएँ सामी, ईश्वरीय समता-इंसाफ़—\nबिन फ़ौज-ख़याल दसों दिशा, करें दुहाई साफ़!",
+          "poetic_en": "Saints are soldiers storming down the mind's rebellious fort,\nCutting all five crooked foes before they can retort.\nDealing God's fair justice evenly across the floor—\nWithout one troop of thoughts, says Saami, peace rings shore to shore.",
+          "explanation_hi": "सबसे बड़ी विजय बाहरी युद्ध नहीं, बल्कि मन के पाँचों विकारों को जीतकर शांत विचारों में जीना है।",
+          "explanation_en": "True conquest requires zero spears outside: tame the five inner rebels and peace governs ten directions."
+        },
+        {
+          "uid": "saami_sadh_be_025",
+          "sloka_num": 60,
+          "orig_sloka_num": 25,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 21,
+          "pdf_page": 241,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.21 (PDF p.241), Sadh Mahima (Be) #25",
+          "variants_note": "wool-garment Advaita metaphor: katho (blanket), loī (shawl), raw wool (una)!",
+          "lines_dev": [
+            "साधू जनु सूरो, सदा रसे संग्राम में,",
+            "मारी काठी मन खे, अनीत अजूरो,",
+            "सामी ॾिसे सभ में, परमेसरु पूरो,",
+            "कथो, लोई, पूरो, जाणे असली उन जो।"
+          ],
+          "lines_roman": [
+            "sādhū janu sūro, sadā rase saṁgrāma meṁ,",
+            "mārī kāṭhī mana khe, anīta ajūro,",
+            "sāmī ɗise sabha meṁ, paramesaru pūro,",
+            "katho, loī, pūro, jāṇe asalī una jo."
+          ],
+          "hi": [
+            "सच्चा साधु वह शूरवीर है जो सदा भीतर के संग्राम में विजय पाता है,",
+            "कठोर मन की गाँठ जीतकर वह अखंड आनंद की मज़दूरी अर्जित करता है,",
+            "सामी कहते हैं, वह सबके भीतर पूर्ण परमेश्वर को प्रत्यक्ष देखता है—",
+            "जैसे कोई कंबल, लोई और हर वस्त्र को असल में एक ही ऊन का बना जान लेता है!"
+          ],
+          "en": [
+            "A saint is a warrior forever victorious on the inner battlefield,",
+            "Conquering the knotted mind to earn boundless, endless pay;",
+            "Seeing the Complete Lord inside every creature, says Saami—",
+            "He knows blanket, shawl, and cloth are all one genuine wool!"
+          ],
+          "poetic_hi": "साधु वही शूरवीर है, जीते अंतर-संग्राम,\nकठोर मन को साध पावे, अखंड का इनाम;\nसब में देखे परमेसर पूरन, सामी करे बखान—\nकंबल, लोई, वस्त्र सबको, एक ही ऊन पहिचान!",
+          "poetic_en": "A saint stands like a hero winning quiet inward fights,\nSubduing knotted ego to collect unbounded lights.\nBeholding God complete inside each being large and small—\nBlanket, shawl, and cloak, says Saami, are simply wool through all!",
+          "explanation_hi": "कितना सहज अद्वैत—कंबल, लोई और शॉल के नाम अलग हैं, पर धागा एक ही ऊन है; वैसे ही हर जीव में एक ईश्वर है।",
+          "explanation_en": "Blanket, shawl, and coat carry separate price tags—yet pull one thread and it is all the very same wool."
+        },
+        {
+          "uid": "saami_sadh_be_026",
+          "sloka_num": 61,
+          "orig_sloka_num": 26,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 21,
+          "pdf_page": 241,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.21 (PDF p.241), Sadh Mahima (Be) #26",
+          "variants_note": "clean high-res scan on san_0570.pdf p.241",
+          "lines_dev": [
+            "राति ॾींह जो फेरु, ॾिसणु अञोन बुझ में,",
+            "समुझे को सामी चए, साधू जनु सुमेरु,",
+            "परुची लधो जंहिं पद जो, परचिंता जो पेरु,",
+            "थी निरैसु निरोरु, करे अदालत अनीत।"
+          ],
+          "lines_roman": [
+            "rāti ɗīṁha jo pheru, ɗisaṇu añona bujha meṁ,",
+            "samujhe ko sāmī cae, sādhū janu sumeru,",
+            "parucī ladho jaṁhiṁ pada jo, paraciṁtā jo peru,",
+            "thī niraisu niroru, kare adālata anīta."
+          ],
+          "hi": [
+            "रात और दिन के इस आने-जाने के चक्र को समझ-बूझकर देखने वाला,",
+            "सामी कहते हैं, कोई सुमेरु जैसा अडिग साधु ही इस मर्म को समझ पाता है,",
+            "संतुष्ट होकर जिसने उस निश्चिंत परम पद की पदचाप पहचान ली है,",
+            "वह निर्द्वंद्व और निर्भय होकर अखंड सत्य के दरबार में न्याय करता है!"
+          ],
+          "en": [
+            "Watching the turning wheel of night and day with clear awareness,",
+            "Only a saint steady as Mount Meru grasps the secret, says Saami;",
+            "Content, having spotted the footprints of the carefree state—",
+            "Free of fear or craving, he holds court in the Undivided!"
+          ],
+          "poetic_hi": "रात-दिन के फेर को जो, गहरी बूझ से देखे,\nसुमेरु-सा अडिग साधु ही, सामी असली मर्म लेखे;\nनिश्चिंत पद के पग-चिह्न पा, रहे तृप्त-निर्भय—\nअखंड अदालत में सदा, करे सत्य का न्याय!",
+          "poetic_en": "Watching day and night trade places with awake, clear gaze,\nOnly a saint firm as Meru reads the shifting maze.\nTracing footprints straight toward the carefree resting place—\nFearless and desireless, says Saami, he rules in undivided grace.",
+          "explanation_hi": "दिन-रात की धूप-छाँव के बीच जो सुमेरु की तरह अटल रहे, वही सच्चे न्याय और शांति की गद्दी पर बैठता है।",
+          "explanation_en": "Steady as a mountain while day and night spin past, the saint judges calmly from undivided poise."
+        },
+        {
+          "uid": "saami_sadh_be_027",
+          "sloka_num": 62,
+          "orig_sloka_num": 27,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 21,
+          "pdf_page": 241,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.21 (PDF p.241), Sadh Mahima (Be) #27",
+          "variants_note": "clean high-res scan on san_0570.pdf p.241",
+          "lines_dev": [
+            "तंहिंखे चवनि चरी, चरिया जीअ जहान जा,",
+            "जा लंघी चढ़ी लख ते, तमअ तार तरी,",
+            "पीअ ॾिनाईं पधरो, पती दरस दरी,",
+            "सामी अजरु जरी, मुशकी कुशकी कीनकी।"
+          ],
+          "lines_roman": [
+            "taṁhiṁkhe cavani carī, cariyā jīa jahāna jā,",
+            "jā laṁghī caṛhī lakha te, tamaa tāra tarī,",
+            "pīa ɗināīṁ padharo, patī darasa darī,",
+            "sāmī ajaru jarī, muśakī kuśakī kīnakī."
+          ],
+          "hi": [
+            "इस संसार के पागल जीव उस जागी हुई आत्मा को ही 'पगली' कहकर पुकारते हैं!",
+            "जो लोभ के गहरे बहाव को पार करके सीधे परम लक्ष्य पर चढ़ गई,",
+            "प्रियतम ने स्वयं उसे साफ़-खुलकर दर्शन की खिड़की (दरी) थमा दी,",
+            "सामी कहते हैं, अब वह अजर-अमर हो चुकी है—न कोई तंगी बची न कोई शुष्कता!"
+          ],
+          "en": [
+            "This world's truly crazy crowd calls that awakened soul 'mad'!",
+            "Having swum greed's deep torrent to climb onto the single Goal;",
+            "The Beloved swung open a plain window straight to His sight—",
+            "Ageless and bright, says Saami, free of every strain or dryness!"
+          ],
+          "poetic_hi": "संसार के पगले उसी को, पगली कहकर हँसें,\nजो लोभ-दरिया तैरकर, सीधे लख पे जा बसें;\nप्रीतम ने साफ़ खोल दी, अपने दरस की दरी—\nसामी! अजर हुई वह, न दुख-रूखापन कहीं धरी!",
+          "poetic_en": "The world's frantic sleepers laugh and call her mad,\nWho swam greed's fierce flood to reach the summit glad.\nThe Beloved swung His window wide for open sight—\nAgeless, says Saami, past every strain and blight.",
+          "explanation_hi": "जब दुनिया की दौड़ से कोई बाहर निकल आए, तो अक्सर उसे पागल कहा जाता है—मगर दर्शन की खिड़की उसी के लिए खुलती है।",
+          "explanation_en": "Sleepers always tease the one who wakes up early—yet only her window opens straight onto the Beloved."
+        },
+        {
+          "uid": "saami_sadh_be_028",
+          "sloka_num": 63,
+          "orig_sloka_num": 28,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 22,
+          "pdf_page": 242,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.22 (PDF p.242), Sadh Mahima (Be) #28",
+          "variants_note": "clean high-res scan on san_0570.pdf p.242",
+          "lines_dev": [
+            "सदा पाकु बुज़ुर्ग, वरती वेद विचार सां,",
+            "दया धारी दिल में, सभ जो मेटे ॾुखु,",
+            "पीअे पियारी प्रेम रसु, माणे समता सुखु,",
+            "सदाईं सनमुखु, सामी रहे सरूप जी।"
+          ],
+          "lines_roman": [
+            "sadā pāku buzurg, varatī veda vicāra sāṁ,",
+            "dayā dhārī dila meṁ, sabha jo meṭe ɗukhu,",
+            "pīae piyārī prema rasu, māṇe samatā sukhu,",
+            "sadāīṁ sanamukhu, sāmī rahe sarūpa jī."
+          ],
+          "hi": [
+            "सदा पवित्र और श्रेष्ठ संत ज्ञान-विचार के अनुसार जीवन जीते हैं,",
+            "दिल में करुणा रखकर वे सबके दुख और ताप को मिटाते रहते हैं,",
+            "स्वयं भी प्रेम-रस पीकर सबको पिलाते और समता का सुख भोगते हैं,",
+            "सामी कहते हैं, और वे सदा परम स्वरूप के सन्मुख ही निवास करते हैं!"
+          ],
+          "en": [
+            "Forever pure and dignified, the wise elder lives by clear inquiry,",
+            "Holding compassion in the heart to lift everyone's grief;",
+            "Sipping and sharing love's sweet juice in equanimity's calm joy—",
+            "He abides always face to face with pure Being, says Saami!"
+          ],
+          "poetic_hi": "पावन-श्रेष्ठ संत सदा, वेद-विचार से जीएं,\nदया रखकर दिल में, सबका दुख हर लीएं;\nपीएं-पिलाएं प्रेम-रस, भोगें समता-सुख यार—\nसामी! सदा सन्मुख रहें, निज-सरूप दरबार!",
+          "poetic_en": "Pure and grounded, wise elders move by lucid thought,\nMercy warming every heart to ease the ache life brought.\nSipping love and sharing cups in even-tempered grace—\nForever, says Saami, they stand before Being face to face.",
+          "explanation_hi": "ज्ञान, करुणा, प्रेम-रस और समता—ये चारों गुण जब एक साथ खिलें, वही सच्चा संत जीवन है।",
+          "explanation_en": "Clear wisdom, mercy, shared love, and equanimity blend together to form one spotless life."
+        },
+        {
+          "uid": "saami_sadh_be_029",
+          "sloka_num": 64,
+          "orig_sloka_num": 29,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 22,
+          "pdf_page": 242,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.22 (PDF p.242), Sadh Mahima (Be) #29",
+          "variants_note": "clean high-res scan on san_0570.pdf p.242",
+          "lines_dev": [
+            "दोस जो दुठारो, सुच कसद जी विच में,",
+            "सामी पुहचे को साधू जनु, भाॻवानु पारो,",
+            "मिटियो जंहिंजे मन मूं, अविद्या अंधारो,",
+            "लखी लख वारो, माणे मौज मुकित जी।"
+          ],
+          "lines_roman": [
+            "dosa jo duṭhāro, suca kasada jī vica meṁ,",
+            "sāmī puhace ko sādhū janu, bhāg̱avānu pāro,",
+            "miṭiyo jaṁhiṁje mana mūṁ, avidyā aṁdhāro,",
+            "lakhī lakha vāro, māṇe moja mukita jī."
+          ],
+          "hi": [
+            "सच्चे और शुद्ध संकल्प के बीच उस मित्र-प्रभु का दुलारा संदेशवाहक,",
+            "सामी कहते हैं, कोई भाग्यवान साधु ही उस परम पार तक पहुँच पाता है,",
+            "जिसके मन से अविद्या का सारा घना अंधकार मिट चुका हो,",
+            "और लक्ष्य के स्वामी को पहचानकर वह मुक्ति की मौज भोगता है!"
+          ],
+          "en": [
+            "Beloved companion of the Friend upon the straight, pure aim,",
+            "Only a blessed saint arrives safely across to the far shore, says Saami;",
+            "Ignorance's thick darkness wholly vanished from his mind—",
+            "Knowing the Lord of the Goal, he savors freedom's open wave!"
+          ],
+          "poetic_hi": "मित्र का दुलारा वही, शुद्ध लगन के बीच,\nपहुँचे कोई भाग्यवान साधु, पार सभी दुख खींच;\nमन से मिटे अविद्या-अंधेरा, सामी होय उजियार—\nलखवाले को पहचानकर, मौज-मुक्ति रसधार!",
+          "poetic_en": "Cherished friend of the Beloved along the earnest trail,\nOnly a blessed saint docks safe past every blinding gale.\nIgnorance's midnight gone, clear noon inside the soul—\nRiding freedom's joyful wave, says Saami, in the Goal.",
+          "explanation_hi": "सच्चा संकल्प ही अविद्या का अंधेरा चीरकर साधक को उस पार मुक्ति की मौज तक पहुँचाता है।",
+          "explanation_en": "Honest aspiration splits open the dark of ignorance until freedom's wave carries you home."
+        },
+        {
+          "uid": "saami_sadh_be_030",
+          "sloka_num": 65,
+          "orig_sloka_num": 30,
+          "sub_section": "Sadh Mahima (Be)",
+          "book_page": 22,
+          "pdf_page": 242,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.22 (PDF p.242), Sadh Mahima (Be) #30",
+          "variants_note": "closes Sadh Mahima chapter (65/65); boundless garden of devotion, yoga & renunciation!",
+          "lines_dev": [
+            "खुलियो बेहद बाग़ु, अनीत जी आकास में,",
+            "सामी गुल सभ रंग जा, भगति, जोगु, वैरागु,",
+            "सैल करे साखी थी, को साधू जनु सुजाॻु,",
+            "फुरनी बिना फ़ागु, पल पल खेले पाक सां।"
+          ],
+          "lines_roman": [
+            "khuliyo behada bāġu, anīta jī ākāśa meṁ,",
+            "sāmī gula sabha raṁga jā, bhagati, jogu, vairāgu,",
+            "saila kare sākhī thī, ko sādhū janu sujāg̱u,",
+            "phuranī binā fāgu, pala pala khele pāka sāṁ."
+          ],
+          "hi": [
+            "अखंड चेतना के आकाश में एक असीम उद्यान (बेहद बाग़) खिल उठा है!",
+            "सामी कहते हैं, वहाँ भक्ति, योग और वैराग्य—हर रंग के फूल खिले हैं,",
+            "कोई जागा हुआ साधु ही साक्षी भाव से उसमें आनंद-विहार करता है,",
+            "और चंचल विचारों के बिना हर पल उस पवित्र प्रभु संग फाग-होली खेलता है!"
+          ],
+          "en": [
+            "A boundless garden has opened across the sky of the Undivided!",
+            "Flowers of every hue bloom there—devotion, yoga, and renunciation, says Saami;",
+            "An awakened saint strolls through it as calm, clear witness—",
+            "Playing Holi every breath with the Pure One, free of restless thoughts!"
+          ],
+          "poetic_hi": "अखंड के आकाश में, खिल उठा बेहद बाग़!\nसामी वहाँ सब रंग के फूल—भक्ति, जोग, वैराग;\nसाक्षी बन कोई जागा साधु, सैर करे भरपूर—\nबिन ख़याल हर पल-छिन, पाक संग खेले फाग-हुज़ूर!",
+          "poetic_en": "Across the Undivided sky a boundless garden bloomed!\nDevotion, yoga, detachment—each color brightly loomed.\nOne wide-awake saint strolls inside as witness calm and free—\nPlaying thought-free Holi, says Saami, breath by breath with Thee!",
+          "explanation_hi": "साध महिमा का चरम शिखर—भक्ति, योग और वैराग्य आपस में विरोधी नहीं, एक ही असीम उपवन के अलग-अलग रंग हैं।",
+          "explanation_en": "A triumphant chapter finale: devotion, yoga, and renunciation are not rivals, only colors in one boundless garden."
         }
       ]
     }
