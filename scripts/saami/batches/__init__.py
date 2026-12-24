@@ -54,4 +54,7 @@ BATCH_MODULES: list[str] = [
     "satsang_mahima_alif_85_96",
     "satsang_mahima_alif_97_108",
     "satsang_mahima_alif_109_120",
+    "satsang_mahima_alif_121_132",
+    "satsang_mahima_alif_133_144",
+    "satsang_mahima_be_01_15",
 ]
