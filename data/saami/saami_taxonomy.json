@@ -134,9 +134,9 @@
       "part": 1,
       "label_hi": "सतसंग महिमा (अलिफ़/बे)",
       "label_en": "Satsang Mahima (Holy Company)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "status": "planned"
+      "pdf_start": 243,
+      "pdf_end": 324,
+      "status": "complete"
     },
     {
       "order": 9,
