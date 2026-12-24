@@ -96,8 +96,9 @@ POETS = {
         "expected_works": 12,
         "manifest": "data/saami/saami_manifest.js",
         "manifest_global": "SAAMI_MANIFEST",
-        "data_js": "data/saami/saami_data.js",
+        "data_js": "data/saami/chapters",
         "data_js_global": "SAAMI_DATA",
+        "data_js_chunked": True,
         "data_json": "data/saami/saami_data.json",
         "content_dir": "content/saami",
         "schema": "flat",
@@ -303,6 +304,38 @@ def load_js_assignment(path, global_name):
         return json.loads(payload)
     except json.JSONDecodeError as exc:
         raise AuditLoadError(f"{path}: invalid JSON assignment for {global_name}: {exc}") from exc
+
+
+def load_chunked_js_dir(directory, global_name):
+    if not directory.is_dir():
+        raise AuditLoadError(f"{directory}: chunk directory not found")
+    chunk_files = sorted(directory.glob("*.js"))
+    if not chunk_files:
+        raise AuditLoadError(f"{directory}: no .js chunk files found")
+    pattern = re.compile(
+        r"window\." + re.escape(global_name) + r'\[\s*"([^"]+)"\s*\]\s*=\s*'
+    )
+    merged = {}
+    duplicates = []
+    for path in chunk_files:
+        text = path.read_text(encoding="utf-8")
+        match = pattern.search(text)
+        if not match:
+            raise AuditLoadError(f"{path}: chunk assignment for window.{global_name}[uid] not found")
+        uid = match.group(1)
+        if uid != path.stem:
+            raise AuditLoadError(f"{path}: chunk uid {uid!r} does not match filename {path.stem!r}")
+        payload = text[match.end():].strip()
+        if payload.endswith(";"):
+            payload = payload[:-1].rstrip()
+        try:
+            obj = json.loads(payload)
+        except json.JSONDecodeError as exc:
+            raise AuditLoadError(f"{path}: invalid JSON payload for {uid}: {exc}") from exc
+        if uid in merged:
+            duplicates.append(uid)
+        merged[uid] = obj
+    return merged, duplicates
 
 
 def load_json_file(path):
@@ -1106,8 +1139,13 @@ def audit_poet(poet_key, cfg, allowlist, strict):
         manifest_uids, duplicate_manifest = load_manifest(
             manifest_path, cfg["manifest_global"]
         )
-        js_raw = load_js_assignment(ROOT / cfg["data_js"], cfg["data_js_global"])
-        js_map, duplicate_js = normalize_dataset(js_raw, str(ROOT / cfg["data_js"]))
+        if cfg.get("data_js_chunked"):
+            js_map, duplicate_js = load_chunked_js_dir(
+                ROOT / cfg["data_js"], cfg["data_js_global"]
+            )
+        else:
+            js_raw = load_js_assignment(ROOT / cfg["data_js"], cfg["data_js_global"])
+            js_map, duplicate_js = normalize_dataset(js_raw, str(ROOT / cfg["data_js"]))
         json_raw = load_json_file(ROOT / cfg["data_json"])
         json_map, duplicate_json = normalize_dataset(json_raw, str(ROOT / cfg["data_json"]))
 

@@ -28,19 +28,40 @@ STRUCTURAL_RE = re.compile(r"^[—–-]*\s*\[[^\]]*\]\s*$")
 
 
 def check_saami_invariants() -> None:
-    data_js = (ROOT / "data" / "saami" / "saami_data.js").read_text(encoding="utf-8")
     data_json_raw = (ROOT / "data" / "saami" / "saami_data.json").read_text(encoding="utf-8")
     manifest_js = (ROOT / "data" / "saami" / "saami_manifest.js").read_text(encoding="utf-8")
+    chunks_dir = ROOT / "data" / "saami" / "chapters"
 
-    for label, text in (("saami_data.js", data_js), ("saami_data.json", data_json_raw), ("saami_manifest.js", manifest_js)):
+    for label, text in (("saami_data.json", data_json_raw), ("saami_manifest.js", manifest_js)):
         if ARABIC_RE.search(text):
             raise AssertionError(f"Perso-Arabic codepoint leaked into {label}")
 
     obj_json = json.loads(data_json_raw)
-    m = re.search(r"window\.SAAMI_DATA\s*=\s*(\{.*\})\s*;\s*$", data_js, re.S)
-    assert m, "Could not parse window.SAAMI_DATA"
-    obj_js = json.loads(m.group(1))
-    assert obj_js == obj_json, "JS and JSON parity mismatch"
+    assert chunks_dir.is_dir(), f"Missing chunks directory: {chunks_dir}"
+    chunk_files = sorted(chunks_dir.glob("*.js"))
+    assert {p.stem for p in chunk_files} == set(obj_json.keys()), (
+        f"Chunk file mismatch: {sorted(p.stem for p in chunk_files)} vs {sorted(obj_json.keys())}"
+    )
+
+    obj_js = {}
+    for cf in chunk_files:
+        raw = cf.read_text(encoding="utf-8")
+        if ARABIC_RE.search(raw):
+            raise AssertionError(f"Perso-Arabic codepoint leaked into {cf.name}")
+        m = re.search(r'window\.SAAMI_DATA\["([^"]+)"\]\s*=\s*(\{.*\})\s*;\s*$', raw, re.S)
+        assert m, f"Could not parse chunk assignment in {cf.name}"
+        assert m.group(1) == cf.stem, f"Chunk UID mismatch in {cf.name}: {m.group(1)}"
+        obj_js[m.group(1)] = json.loads(m.group(2))
+    assert obj_js == obj_json, "Chunked JS and JSON parity mismatch"
+
+    m_man = re.search(r"window\.SAAMI_MANIFEST\s*=\s*(\[.*\])\s*;\s*$", manifest_js, re.S)
+    assert m_man, "Could not parse window.SAAMI_MANIFEST"
+    manifest_items = json.loads(m_man.group(1))
+    assert len(manifest_items) == len(obj_json), "Manifest count mismatch"
+    for item in manifest_items:
+        expected_url = f"data/saami/chapters/{item['uid']}.js"
+        assert item.get("data_url") == expected_url, f"Bad data_url for {item['uid']}: {item.get('data_url')}"
+        assert (ROOT / expected_url).is_file(), f"Missing chunk file: {expected_url}"
 
     implosive_count = 0
     verse_lines = 0

@@ -27,6 +27,7 @@ def main() -> int:
             "theme_en": rec["theme_en"],
             "first_line": rec["first_line"],
             "sloka_count": rec.get("sloka_count", 0),
+            "data_url": f"data/saami/chapters/{uid}.js",
             "tags": rec.get("tags", []),
         })
 

@@ -14,6 +14,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Maya, Illusion and Non-Dual Awakening (Part 1, Alif 1–36 & Be 1–71 — Complete)",
     "first_line": "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी,",
     "sloka_count": 107,
+    "data_url": "data/saami/chapters/saami_ang_01_maya.js",
     "tags": [
       "maya",
       "advaita",
@@ -34,6 +35,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Steady Trust, Inner Pilgrimage and Effortless Non-duality (Part 1, 59 verified slokas)",
     "first_line": "वसि मंझि विसाह, वियापकु सारीअ विसु जो,",
     "sloka_count": 59,
+    "data_url": "data/saami/chapters/saami_ang_02_visasi.js",
     "tags": [
       "visasi",
       "faith",
@@ -54,6 +56,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Selfless Devotion, Equality and Surrender (Part 2, Slokas 1–10)",
     "first_line": "भगति पदु पारिया, सामी अथेई सभु खों,",
     "sloka_count": 10,
+    "data_url": "data/saami/chapters/saami_ang_03_bhakti.js",
     "tags": [
       "bhakti",
       "devotion",
@@ -74,6 +77,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Divine Love, Spontaneous Union and Sufi-Vedanta Synthesis (Part 2, Slokas 7–16)",
     "first_line": "महब्बति मजलिस, परचे कई पाण में,",
     "sloka_count": 10,
+    "data_url": "data/saami/chapters/saami_ang_04_mahabbat.js",
     "tags": [
       "mahabbat",
       "love",
@@ -94,6 +98,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "The Blessed Bride-Soul, Humility and Divine Union (Part 2, Slokas 10–18)",
     "first_line": "सुहागणि साई, कांधु जंहिंजी कंझ में,",
     "sloka_count": 9,
+    "data_url": "data/saami/chapters/saami_ang_05_suhagani.js",
     "tags": [
       "suhagani",
       "bride-soul",
@@ -114,6 +119,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Avidya, Nescience and Awakening of Discernment (Part 1, Alif #1–57 & Be #1–25 — Complete)",
     "first_line": "हीअ कंहिं लाई आहे, अविदिया ॾाइणि जीअ खे,",
     "sloka_count": 80,
+    "data_url": "data/saami/chapters/saami_ang_06_avidya.js",
     "tags": [
       "avidya",
       "ignorance",
@@ -134,6 +140,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Warnings to the Deluded Mind and Value of Human Birth (Complete: Alif #1–69 & Be #1–51)",
     "first_line": "अमोलकु आहे, माणकु देही दीप रतनु,",
     "sloka_count": 120,
+    "data_url": "data/saami/chapters/saami_ang_07_murkha.js",
     "tags": [
       "murkha",
       "chetavni",
@@ -154,6 +161,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Sleep of Ignorance, Crane-and-Swan Discernment and Thirsty Fish in Water (Complete: 212 Slokas; #154 Deferred)",
     "first_line": "अचरजु हिकु आहे, सामीअ खे हिन जीअ जो,",
     "sloka_count": 212,
+    "data_url": "data/saami/chapters/saami_ang_08_agyani.js",
     "tags": [
       "agyani",
       "ignorance",
@@ -174,6 +182,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Attitude, Mental Framing, Equanimity and Self-Realization (Part 1, Complete 10/10)",
     "first_line": "सभ खे ॾई फलु, सामी पांहिंजी भावना,",
     "sloka_count": 10,
+    "data_url": "data/saami/chapters/saami_ang_09_bhavna.js",
     "tags": [
       "bhavna",
       "attitude",
@@ -194,6 +203,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Grace of the Saint, Honest Trade, Kabir-Ravidas-Dhanna Witness & Boundless Garden (Part 1, 65/65)",
     "first_line": "ॾोखी वञाई, ॾुना जीअ जहान जा,",
     "sloka_count": 65,
+    "data_url": "data/saami/chapters/saami_ang_10_sadh_mahima.js",
     "tags": [
       "sadh_mahima",
       "saint",
@@ -214,6 +224,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Satsang Mahima (153) & Sadh Sangat Mahima (82): Ancient Sages, Begampura, Gem-Shop & Swing of Love (235 verified slokas, complete)",
     "first_line": "आहिनि अगम अपार, राहनि राम मिलण जूं,",
     "sloka_count": 235,
+    "data_url": "data/saami/chapters/saami_ang_11_satsang_mahima.js",
     "tags": [
       "satsang_mahima",
       "satsang",
@@ -234,6 +245,7 @@ window.SAAMI_MANIFEST = [
     "theme_en": "Guru-Wisdom, Victory over the Five Foes, Begampura, Nirvana's Drum & Needle-Eye Oneness (Part 1, 24 verified slokas)",
     "first_line": "वेदांतनि वखाणु, कियो सुतह सरूप जो,",
     "sloka_count": 206,
+    "data_url": "data/saami/chapters/saami_ang_12_gurmukh.js",
     "tags": [
       "गुरमुख",
       "गुरु",

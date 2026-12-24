@@ -122,19 +122,18 @@
         name: 'संत सामी (भाई चैनराई)',
         name_en: 'Sant Saami',
         emblem: 'सा',
-        total: 5,
+        total: (window.SAAMI_MANIFEST || []).length,
         color: 'hsl(265, 78%, 65%)',
         manifest: window.SAAMI_MANIFEST || [],
         data: window.SAAMI_DATA || {},
-        lazyDataUrl: 'data/saami/saami_data.js',
+        chunkedByManifest: true,
         dataGlobal: 'SAAMI_DATA',
         tabs: [
-          { id: 'all', label: 'सभी अध्याय (5)' },
-          { id: 'maya', label: 'माया (15)' },
-          { id: 'visasi', label: 'विसासी (6)' },
-          { id: 'bhakti', label: 'भगती (10)' },
-          { id: 'mahabbat', label: 'महब्बत (10)' },
-          { id: 'suhagani', label: 'सुहागणि (9)' },
+          { id: 'all', label: `सभी अध्याय (${(window.SAAMI_MANIFEST || []).length})` },
+          ...(window.SAAMI_MANIFEST || []).map(c => ({
+            id: c.genre,
+            label: `${String(c.genre_label || c.genre).split(' (')[0]} (${c.sloka_count || 0})`
+          })),
           { id: 'bookmarks', label: '★ पसंदीदा' }
         ]
       }
@@ -340,16 +339,11 @@
       state.currentPoet = 'saami';
       const sub = hash.replace('#/saami', '').replace(/^\//, '');
       showPoetWorkspace('saami');
-      ensurePoetDataLoaded('saami').then(() => {
-        if (state.currentPoet !== 'saami') return;
-        if (!sub) {
-          showPoetWelcome();
-        } else {
-          resolveWorkRoute('saami', sub);
-        }
-      }).catch(() => {
-        if (state.currentPoet === 'saami') renderLazyLoadError('saami', sub);
-      });
+      if (!sub) {
+        showPoetWelcome();
+      } else {
+        resolveWorkRoute('saami', sub);
+      }
       return;
     }
 
@@ -402,7 +396,7 @@
       return mg === genre || mg.startsWith(genre.slice(0, 4)) || (genre === 'siharfi' && mg === 'siharfian');
     });
 
-    if (manifestItem && poetObj.data[manifestItem.uid]) {
+    if (manifestItem && (poetObj.data[manifestItem.uid] || (poetObj.chunkedByManifest && manifestItem.data_url))) {
       loadWork(manifestItem.uid, false);
       return;
     }
@@ -417,7 +411,7 @@
       `kabir_ramaini_${id}`,
       `kabir_sakhi_${id}`,
       `kabir_pad_${id}`,
-      `saami_ang_0${id}_${genre}`,
+      `saami_ang_${String(id).padStart(2, '0')}_${genre}`,
       `saami_${genre}_${id}`,
       `farid_${genre}_${id}`,
       `farid_salok_${id}`,
@@ -456,7 +450,7 @@
     // Header adjustments
     el.headerEmblem.textContent = '✨';
     el.headerMainTitle.textContent = 'रहस्यवादी काव्य महाकोश';
-    el.headerSubTitle.textContent = `Mystic Poetry Archive • ${(window.MYSTIC_POETS_HUB?.total_compositions || 1679).toLocaleString('en-US')} Masterpieces`;
+    el.headerSubTitle.textContent = `Mystic Poetry Archive • ${(window.MYSTIC_POETS_HUB?.total_compositions || 1685).toLocaleString('en-US')} Masterpieces`;
     el.navHubBtn.style.display = 'none';
     el.poetSwitcherBtn.style.display = 'none';
     el.sidebarToggleBtn.style.display = 'none';
@@ -679,7 +673,55 @@
     return p;
   }
 
-  function renderLazyLoadError(poetId, sub) {
+  function ensureWorkLoaded(poetId, uid) {
+    const poetObj = state.poets[poetId];
+    if (!poetObj) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
+    if (poetObj.data && poetObj.data[uid]) {
+      return Promise.resolve(poetObj.data[uid]);
+    }
+    if (!poetObj.chunkedByManifest) {
+      return ensurePoetDataLoaded(poetId).then(() => poetObj.data[uid]);
+    }
+    const manifestItem = (poetObj.manifest || []).find(m => m.uid === uid);
+    if (!manifestItem || !manifestItem.data_url) {
+      return Promise.reject(new Error(`No chunk URL for ${poetId}:${uid}`));
+    }
+    const promiseKey = `${poetId}:${uid}`;
+    if (state.loadingPromises[promiseKey]) {
+      return state.loadingPromises[promiseKey];
+    }
+
+    el.poemView.style.display = 'none';
+    el.welcomeView.style.display = 'block';
+    const descEl = document.getElementById('poet-welcome-desc');
+    if (descEl) descEl.innerHTML = 'अध्याय का डेटा लोड हो रहा है… कृपया प्रतीक्षा करें।';
+
+    const p = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = manifestItem.data_url;
+      script.async = true;
+      script.onload = () => {
+        poetObj.data = window[poetObj.dataGlobal] || poetObj.data || {};
+        delete state.poetWordIndex[poetId];
+        delete state.loadingPromises[promiseKey];
+        if (poetObj.data[uid]) {
+          resolve(poetObj.data[uid]);
+        } else {
+          reject(new Error(`Chunk loaded without expected UID: ${uid}`));
+        }
+      };
+      script.onerror = () => {
+        delete state.loadingPromises[promiseKey];
+        script.remove();
+        reject(new Error(`Failed to load ${manifestItem.data_url}`));
+      };
+      document.head.appendChild(script);
+    });
+    state.loadingPromises[promiseKey] = p;
+    return p;
+  }
+
+  function renderLazyLoadError(poetId, sub, retryUid = null) {
     el.poemView.style.display = 'none';
     el.welcomeView.style.display = 'block';
     const descEl = document.getElementById('poet-welcome-desc');
@@ -688,9 +730,12 @@
       const retryBtn = document.getElementById('retry-lazy-load-btn');
       if (retryBtn) {
         retryBtn.onclick = () => {
-          ensurePoetDataLoaded(poetId).then(() => {
-            if (!sub) showPoetWelcome(); else resolveWorkRoute(poetId, sub);
-          }).catch(() => renderLazyLoadError(poetId, sub));
+          const loader = retryUid ? ensureWorkLoaded(poetId, retryUid) : ensurePoetDataLoaded(poetId);
+          loader.then(() => {
+            if (retryUid) loadWork(retryUid, false);
+            else if (!sub) showPoetWelcome();
+            else resolveWorkRoute(poetId, sub);
+          }).catch(() => renderLazyLoadError(poetId, sub, retryUid));
         };
       }
     }
@@ -700,6 +745,18 @@
   function loadWork(uid, updateHash = true) {
     const poetObj = state.poets[state.currentPoet];
     if (!poetObj) return;
+
+    if (poetObj.chunkedByManifest && !poetObj.data[uid]) {
+      const activePoetId = state.currentPoet;
+      ensureWorkLoaded(activePoetId, uid)
+        .then(() => {
+          if (state.currentPoet === activePoetId) loadWork(uid, updateHash);
+        })
+        .catch(() => {
+          if (state.currentPoet === activePoetId) renderLazyLoadError(activePoetId, '', uid);
+        });
+      return;
+    }
 
     if (poetObj.lazyDataUrl && Object.keys(poetObj.data || {}).length === 0) {
       const activePoetId = state.currentPoet;

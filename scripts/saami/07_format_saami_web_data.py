@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Phase 4.2: Assemble data/saami/saami_data.json and data/saami/saami_data.js.
+"""Phase 4.2+: Assemble data/saami/saami_data.json and chunked data/saami/chapters/<uid>.js.
 
-Reads data/saami/pilot_50_source.json + saami_lexicon.json + gloss_repair_map.json,
-generates Kabir-flat-schema records with exact JS == JSON parity, and enforces
-zero Perso-Arabic leakage and zero Devanagari in English/Roman fields.
+Reads data/saami/saami_corpus_source.json (or pilot_50_source.json fallback) +
+saami_lexicon.json + gloss_repair_map.json, generates Kabir-flat-schema records
+with exact per-chapter JS == JSON parity, and enforces zero Perso-Arabic leakage
+and zero Devanagari in English/Roman fields.
 """
 from __future__ import annotations
 
@@ -21,7 +22,8 @@ import saami_gloss_engine as ge
 CORPUS_JSON = ROOT / "data" / "saami" / "saami_corpus_source.json"
 SRC_JSON = CORPUS_JSON if CORPUS_JSON.exists() else (ROOT / "data" / "saami" / "pilot_50_source.json")
 OUT_JSON = ROOT / "data" / "saami" / "saami_data.json"
-OUT_JS = ROOT / "data" / "saami" / "saami_data.js"
+OUT_CHUNKS_DIR = ROOT / "data" / "saami" / "chapters"
+LEGACY_OUT_JS = ROOT / "data" / "saami" / "saami_data.js"
 ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]")
 DEVA_RE = re.compile(r"[\u0900-\u097F]")
 
@@ -135,14 +137,34 @@ def main() -> int:
     assert not ARABIC_RE.search(json_text), "Arabic codepoint leaked into saami_data.json"
     OUT_JSON.write_text(json_text + "\n", encoding="utf-8")
 
-    js_text = f"window.SAAMI_DATA = {json_text};\n"
-    OUT_JS.write_text(js_text, encoding="utf-8")
+    OUT_CHUNKS_DIR.mkdir(parents=True, exist_ok=True)
+    expected_stems = set(out.keys())
+    for stale in OUT_CHUNKS_DIR.glob("*.js"):
+        if stale.stem not in expected_stems:
+            stale.unlink()
+
+    total_chunk_bytes = 0
+    max_chunk_bytes = 0
+    for uid, rec in out.items():
+        chunk_json = json.dumps(rec, ensure_ascii=False, indent=2)
+        chunk_js = (
+            "window.SAAMI_DATA = window.SAAMI_DATA || {};\n"
+            f'window.SAAMI_DATA["{uid}"] = {chunk_json};\n'
+        )
+        assert not ARABIC_RE.search(chunk_js), f"Arabic codepoint leaked into chunk {uid}.js"
+        chunk_path = OUT_CHUNKS_DIR / f"{uid}.js"
+        chunk_path.write_text(chunk_js, encoding="utf-8")
+        sz = chunk_path.stat().st_size
+        total_chunk_bytes += sz
+        max_chunk_bytes = max(max_chunk_bytes, sz)
+
+    if LEGACY_OUT_JS.exists():
+        LEGACY_OUT_JS.unlink()
 
     print(
-        f"Wrote {OUT_JSON.relative_to(ROOT)} & {OUT_JS.relative_to(ROOT)}: "
-        f"{len(out)} chapters, {total_slokas} slokas, "
-        f"{total_verse_lines} verse lines, {total_structural} structural markers "
-        f"({OUT_JS.stat().st_size} bytes)"
+        f"Wrote {OUT_JSON.relative_to(ROOT)} & {len(out)} chunks in {OUT_CHUNKS_DIR.relative_to(ROOT)}: "
+        f"{total_slokas} slokas, {total_verse_lines} verse lines, {total_structural} structural markers "
+        f"(total chunks {total_chunk_bytes} bytes, max chunk {max_chunk_bytes} bytes)"
     )
     return 0
 
