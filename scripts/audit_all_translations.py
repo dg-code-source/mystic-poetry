@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ALLOWLIST = ROOT / "scripts" / "audit_all_translations_allowlist.json"
 MAX_SAMPLES = 5
-EXPECTED_TOTAL_WORKS = 1682
+EXPECTED_TOTAL_WORKS = 1683
 
 POETS = {
     "bulleh_shah": {
@@ -93,7 +93,7 @@ POETS = {
     },
     "saami": {
         "label": "Sant Saami",
-        "expected_works": 9,
+        "expected_works": 10,
         "manifest": "data/saami/saami_manifest.js",
         "manifest_global": "SAAMI_MANIFEST",
         "data_js": "data/saami/saami_data.js",

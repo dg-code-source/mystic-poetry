@@ -182,5 +182,25 @@ window.SAAMI_MANIFEST = [
       "vedanta",
       "part-1"
     ]
+  },
+  {
+    "uid": "saami_ang_10_sadh_mahima",
+    "poet": "saami",
+    "genre": "sadh_mahima",
+    "genre_label": "साध महिमा (अलिफ़/बे)",
+    "id": 10,
+    "title": "साध महिमा प्रकरण: ॾोखी वञाई, ॾुना जीअ जहान जा",
+    "theme": "संत की पारस-कृपा, निस्वार्थ उपकार, हृदय के ताले खुलना और सहज अद्वैत (भाग 1, अलिफ़ श्लोक 1–21)",
+    "theme_en": "Grace of the Saint, Philosopher's Stone, Unlocking Hearts and Advaita (Part 1, Alif Slokas 1–21)",
+    "first_line": "ॾोखी वञाई, ॾुना जीअ जहान जा,",
+    "sloka_count": 35,
+    "tags": [
+      "sadh_mahima",
+      "saint",
+      "grace",
+      "advaita",
+      "vedanta",
+      "part-1"
+    ]
   }
 ];
