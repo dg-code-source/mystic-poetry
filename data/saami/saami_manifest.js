@@ -150,10 +150,10 @@ window.SAAMI_MANIFEST = [
     "genre_label": "अज्ञानी (अलिफ़/बे)",
     "id": 8,
     "title": "अज्ञानी प्रकरण 1: अचरजु हिकु आहे, सामीअ खे हिन जीअ जो",
-    "theme": "घट-आकाश महा-आकाश, समता और निर्भय आत्म-दर्शन (भाग 1, अलिफ़ 1–55 व बे 1–36)",
-    "theme_en": "Pot-Space and Infinite Sky, Equanimity and Fearless Self-Vision (Alif #1–55 & Be #1–36)",
+    "theme": "सूखे में नाव-बोझ, क्षमा का खटोला और सफ़ेद प्रभात (भाग 1, अलिफ़ 1–55 व बे 1–90)",
+    "theme_en": "Raft on Dry Land, Cot of Forgiveness and Spotless Dawn (Alif #1–55 & Be #1–90)",
     "first_line": "अचरजु हिकु आहे, सामीअ खे हिन जीअ जो,",
-    "sloka_count": 91,
+    "sloka_count": 145,
     "tags": [
       "agyani",
       "ignorance",
