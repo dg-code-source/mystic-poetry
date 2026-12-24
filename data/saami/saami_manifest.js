@@ -33,7 +33,7 @@ window.SAAMI_MANIFEST = [
     "theme": "अविचल विश्वास, आत्म-ज्ञान और समर्पण (भाग 1, श्लोक 25–30)",
     "theme_en": "Steadfast Faith, Self-Knowledge and Trust (Part 1, Slokas 25–30)",
     "first_line": "विसासीअ वरतु, सामी रखियो सच जो,",
-    "sloka_count": 6,
+    "sloka_count": 46,
     "tags": [
       "visasi",
       "faith",

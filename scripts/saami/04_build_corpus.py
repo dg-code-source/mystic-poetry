@@ -111,6 +111,8 @@ def main() -> int:
             ch.update(mod.CHAPTER_META_OVERRIDE)
 
     chapters = sorted(chapters_by_uid.values(), key=lambda c: c["id"])
+    for ch in chapters:
+        ch["slokas"].sort(key=lambda s: s["sloka_num"])
 
     seen_uids: set[str] = set()
     seen_phi: set[str] = set()
