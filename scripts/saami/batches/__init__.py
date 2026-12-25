@@ -91,4 +91,8 @@ BATCH_MODULES: list[str] = [
     "bhakti_be_01_19",
     "bhakti_be_20_38",
     "bhakti_be_40_57",
+    "sika_alif_01_24",
+    "sika_alif_25_47",
+    "sika_alif_48_65",
+    "sika_be_01_24",
 ]

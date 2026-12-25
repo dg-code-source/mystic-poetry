@@ -185,10 +185,10 @@
       "part": 2,
       "label_hi": "सिक",
       "label_en": "Sika (Spiritual Longing)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "notes": "PDF p.561 (book p.52) confirmed inside Sika",
-      "status": "planned"
+      "pdf_start": 539,
+      "pdf_end": 568,
+      "notes": "COMPLETE: Alif #1-65 (incl. dual #33a/#33b) + Be #1-24 (89 distinct proofed; Be #22 doublet of Alif #57 omitted)",
+      "status": "complete"
     },
     {
       "order": 14,

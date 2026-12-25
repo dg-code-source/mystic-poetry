@@ -298,5 +298,26 @@ window.SAAMI_MANIFEST = [
       "सद्गुरु",
       "part-1"
     ]
+  },
+  {
+    "uid": "saami_ang_15_sika",
+    "poet": "saami",
+    "genre": "sika",
+    "genre_label": "सिक (अलिफ़/बे)",
+    "id": 15,
+    "title": "सिक (Sika — Spiritual Longing)",
+    "theme": "प्रियतम की सच्ची तड़प, विरह की प्यास, लोक-लाज त्याग, गुरु-कृपा और अद्वैत मिलन के 89 प्रमाणित श्लोक।",
+    "theme_en": "89 authenticated slokas on spiritual longing, yearning's ache, dropping social shame, Guru's grace, and non-dual union.",
+    "first_line": "वेदन पुरातन में, चरचा हीअ चली,",
+    "sloka_count": 89,
+    "data_url": "data/saami/chapters/saami_ang_15_sika.js",
+    "tags": [
+      "सिक",
+      "विरह",
+      "तड़प",
+      "प्रेम",
+      "सद्गुरु",
+      "part-2"
+    ]
   }
 ];
