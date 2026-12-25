@@ -73,4 +73,7 @@ BATCH_MODULES: list[str] = [
     "gurmukh_be_01_24",
     "gurmukh_be_25_42",
     "gurmukh_be_43_60",
+    "ishwar_alif_01_21",
+    "ishwar_alif_22_be_12",
+    "ishwar_be_13_34",
 ]

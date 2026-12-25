@@ -254,5 +254,27 @@ window.SAAMI_MANIFEST = [
       "निर्वाण",
       "अद्वैत"
     ]
+  },
+  {
+    "uid": "saami_ang_13_ishwar_mahima",
+    "poet": "saami",
+    "genre": "ishwar_mahima",
+    "genre_label": "ईश्वर महिमा (अलिफ़/बे)",
+    "id": 13,
+    "title": "ईश्वर महिमा प्रकरण: बाज़ीगर की लीला, शह-रग सामीप्य एवं सर्वव्यापी अद्वैत",
+    "theme": "ईश्वर की अनंत महिमा, नागर नट लीला, ख़ालिक़-ख़लक़ अभेद, निर्गुण-सगुण एकता और नूर-महल (भाग 1, अलिफ़/बे — सम्पूर्ण)",
+    "theme_en": "Glory of the Divine, the Cosmic Player's Market, Creator-Creation Oneness, Nirguna-Saguna Unity & the Palace of Light (Part 1, Alif/Be — Complete)",
+    "first_line": "अचारे इसरारु, थियो खियालीअ जे खियाल में,",
+    "sloka_count": 68,
+    "data_url": "data/saami/chapters/saami_ang_13_ishwar_mahima.js",
+    "tags": [
+      "ईश्वर",
+      "महिमा",
+      "बाज़ीगर",
+      "नागर-नट",
+      "अद्वैत",
+      "सर्वव्यापी",
+      "part-1"
+    ]
   }
 ];
