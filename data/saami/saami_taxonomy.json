@@ -164,9 +164,9 @@
       "part": 1,
       "label_hi": "उपदेश (अलिफ़/बे)",
       "label_en": "Upadesh (Spiritual Instruction)",
-      "pdf_start": null,
+      "pdf_start": 443,
       "pdf_end": 508,
-      "status": "planned"
+      "status": "in_progress"
     },
     {
       "order": 12,

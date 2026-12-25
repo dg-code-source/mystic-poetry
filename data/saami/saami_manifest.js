@@ -276,5 +276,27 @@ window.SAAMI_MANIFEST = [
       "सर्वव्यापी",
       "part-1"
     ]
+  },
+  {
+    "uid": "saami_ang_14_upadesh",
+    "poet": "saami",
+    "genre": "upadesh",
+    "genre_label": "उपदेश (अलिफ़/बे)",
+    "id": 14,
+    "title": "उपदेश प्रकरण: एक सूत्र वेद-क़ुरआन, इश्क़-अक़्ल के दो पंख एवं सत्य-साधना",
+    "theme": "वेद-पुराण-क़ुरआन एकता, प्रेम और विवेक का संतुलन, गुरु-नाविक और निर्मल आचरण (भाग 1, अलिफ़ #1–18 प्रगति पर)",
+    "theme_en": "One Thread in Vedas-Puranas-Quran, Twin Wings of Love & Reason, Guru as Boatman & Sincere Practice (Part 1, Alif #1–18 in progress)",
+    "first_line": "अजाइब उपदेसु, सामी ॾिनो सतिगुरुअ,",
+    "sloka_count": 54,
+    "data_url": "data/saami/chapters/saami_ang_14_upadesh.js",
+    "tags": [
+      "उपदेश",
+      "विवेक",
+      "इश्क़",
+      "अक़्ल",
+      "एकता",
+      "सद्गुरु",
+      "part-1"
+    ]
   }
 ];

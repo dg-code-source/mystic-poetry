@@ -2,8 +2,8 @@
   "schema_version": "1.1",
   "primary_source_id": "san_0570",
   "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
-  "total_chapters": 13,
-  "total_slokas": 1250,
+  "total_chapters": 14,
+  "total_slokas": 1304,
   "chapters": [
     {
       "uid": "saami_ang_01_maya",
@@ -49312,6 +49312,2152 @@
           "poetic_en": "Keep your conviction steady on the living One alone,\nProvider of each creature's bread on every hearth and stone.\nOne spotless sky inside and out, unhidden, clear, and near—\nJust peel the lid from longing's eye and see the sun appear.",
           "explanation_hi": "सर्वपालक अल्लाह पर अटूट सिदक़ और निर्मल दृष्टि से साधक उसे सूरज की तरह प्रत्यक्ष देख लेता है।",
           "explanation_en": "Steady trust in the universal Provider opens the eye to God shining unmistakably like the sun."
+        }
+      ]
+    },
+    {
+      "uid": "saami_ang_14_upadesh",
+      "genre": "upadesh",
+      "genre_label": "उपदेश (अलिफ़/बे)",
+      "id": 14,
+      "title": "उपदेश प्रकरण: एक सूत्र वेद-क़ुरआन, इश्क़-अक़्ल के दो पंख एवं सत्य-साधना",
+      "theme": "वेद-पुराण-क़ुरआन एकता, प्रेम और विवेक का संतुलन, गुरु-नाविक और निर्मल आचरण (भाग 1, अलिफ़ #1–18 प्रगति पर)",
+      "theme_en": "One Thread in Vedas-Puranas-Quran, Twin Wings of Love & Reason, Guru as Boatman & Sincere Practice (Part 1, Alif #1–18 in progress)",
+      "tags": [
+        "उपदेश",
+        "विवेक",
+        "इश्क़",
+        "अक़्ल",
+        "एकता",
+        "सद्गुरु",
+        "part-1"
+      ],
+      "source_ref": "san_0570 Part 1 (Vol. 2), book pp. 223–228 (PDF pp. 443–448): Upadesh Alif #1–18",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (उपदेश अलिफ़ #1–18, प्रगति पर)\n1. **एक सूत्र और नूर-महल (#1–4)**: सद्गुरु का अद्भुत उपदेश नूर-महल में प्रवेश कराकर सब कलह मिटा देता है (#1); वेद, पुराण और क़ुरआन में एक ही सूत पिरोया है—आकाश की तरह सर्वत्र वही साक्षी चेतन है (#2)।\n2. **इश्क़ और अक़्ल के दो पंख (#5–12)**: प्रेम और विवेक पक्षी के दो समान पंख हैं जो अनंत आकाश में पहुँचाते हैं (#5, #10); अविद्या की गहरी नदी को बाहरी कर्मों के तिनके नहीं, सद्गुरु जैसा निडर मल्लाह पार लगाता है (#7)।\n3. **पाखंड-त्याग और न्याय-दरबार (#13–18)**: प्रियतम को देखने के लिए झूठे भेष व चालाक सराफ़ी छोड़ सरल-निष्काम भाव से सत्संग में जुड़ना आवश्यक है (#14), क्योंकि अंततः प्रभु के न्याय-दरबार में छल नहीं चलता (#18)।",
+      "slokas": [
+        {
+          "uid": "saami_upadesh_alif_001",
+          "sloka_num": 1,
+          "orig_sloka_num": 1,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 223,
+          "pdf_page": 443,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.223 (PDF p.443), Upadesh (Alif) #1",
+          "variants_note": "opens Chapter 14 (Upadesh)! clean scan on san_0570.pdf p.443; footnote 1 glosses झगड़ो/अशांति",
+          "lines_dev": [
+            "अजाइब उपदेसु, सामी ॾिनो सतिगुरुअ,",
+            "नूर महल निरबाण में, परचे कियो परवेसु,",
+            "मिटियो कलहु क्लेसु, सभु घटि ॾिठा सुपिरीन।"
+          ],
+          "lines_roman": [
+            "ajāiba upadesu, sāmī ɗino satigurua,",
+            "nūra mahala nirabāṇa meṁ, parace kiyo paravesu,",
+            "miṭiyo kalahu klesu, sabhu ghaṭi ɗiṭhā supirīna."
+          ],
+          "hi": [
+            "सामी कहते हैं, सद्गुरु ने बड़ा अद्भुत और विस्मयकारी उपदेश दिया,",
+            "जिसने निर्वाण के नूर-महल में प्रत्यक्ष प्रवेश करवा दिया;",
+            "सारा कलह और क्लेश मिट गया और हर घट में प्रियतम ही दिखाई दिया!"
+          ],
+          "en": [
+            "The True Guru offered a wondrous teaching, says Saami,",
+            "Opening a direct door straight into Nirvana's Palace of Light;",
+            "Every quarrel and ache vanished—every heart revealed the Beloved!"
+          ],
+          "poetic_hi": "अचरज दिया उपदेश वह, सतगुरु सामी जान,\nनूर-महल निरबाण में, पैठे सहज-सुजान;\nकलह-क्लेश सब मिट गए, घट-घट लखा सुपीर!",
+          "poetic_en": "A startling word the Guru spoke, straight home inside the ear,\nOpening Nirvana's glowing hall with not a padlock near.\nAll friction melted into quiet—every chest showed the Friend.",
+          "explanation_hi": "सद्गुरु के एक अचूक उपदेश से भीतरी कलह समाप्त होकर हर प्राणी में प्रियतम के दर्शन होते हैं।",
+          "explanation_en": "One piercing lesson from the Guru ushers you into light and shows the Beloved in all."
+        },
+        {
+          "uid": "saami_upadesh_alif_002",
+          "sloka_num": 2,
+          "orig_sloka_num": 2,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 223,
+          "pdf_page": 443,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.223 (PDF p.443), Upadesh (Alif) #2",
+          "variants_note": "famous Vedas-Puranas-Quran one-thread sloka on san_0570.pdf p.443; clean scan w/ footnotes 2-4",
+          "lines_dev": [
+            "वेद पुरान क़ुरान को, सभिनी में हिकु सूतु,",
+            "समुझे ॾिसु सामी चए, लाई मनु मज़बूतु,",
+            "जिअं आकासु घटनि में, तिअं सभु में साखी पूतु,",
+            "को आतम रत अवधूतु, समुझे हिन सुखन खे।"
+          ],
+          "lines_roman": [
+            "veda purāṇa qurāna ko, sabhinī meṁ hiku sūtu,",
+            "samujhe ɗisu sāmī cae, lāī manu mazabūtu,",
+            "jiaṁ ākāsu ghaṭani meṁ, tiaṁ sabhu meṁ sākhī pūtu,",
+            "ko ātama rata avadhūtu, samujhe hina sukhana khe."
+          ],
+          "hi": [
+            "वेद, पुराण और क़ुरआन — इन सभी धर्मग्रंथों में एक ही धागा पिरोया हुआ है,",
+            "सामी कहते हैं, मन को मज़बूती से टिकाकर ज़रा समझपूर्वक तो देख;",
+            "जैसे अलग-अलग घड़ों में एक ही आकाश समाया है, वैसे ही सबमें एक शुद्ध साक्षी चेतन है—",
+            "कोई आत्म-रत अवधूत ही इस गहरे वचन का सच्चा मर्म समझ पाता है!"
+          ],
+          "en": [
+            "Vedas, Puranas, and the Quran all share a single thread,",
+            "Steady your mind and examine it yourself, says Saami;",
+            "Just as one open sky fills every clay jar, one pure Witness fills all—",
+            "Only a Self-steeped mystic catches the truth inside this line!"
+          ],
+          "poetic_hi": "वेद-पुराण-क़ुरआन में, सब में इक ही सूत,\nसामी समझ लगाय मन, कर भीतर मज़बूत;\nज्यों आकाश घट बीच है, त्यों साखी सब माहिं—\nआतम-रत अवधूत ही, समझे यह सुखनाहिं!",
+          "poetic_en": "Veda, Purana, and Quran stitch down one single seam;\nSteady the mind and look right through, says Saami, past the dream.\nAs one wide sky fills every pot, one Witness fills us all—\nOnly a soul steeped deep in Self answers this simple call.",
+          "explanation_hi": "सभी पवित्र ग्रंथ एक ही अद्वैत सूत्र में गुँथे हैं—जैसे अलग-अलग घड़ों के भीतर आकाश एक ही है।",
+          "explanation_en": "Scriptures wear different bindings but weave one thread: a single sky inside every vessel."
+        },
+        {
+          "uid": "saami_upadesh_alif_003",
+          "sloka_num": 3,
+          "orig_sloka_num": 3,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 223,
+          "pdf_page": 443,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.223 (PDF p.443), Upadesh (Alif) #3",
+          "variants_note": "clean scan on san_0570.pdf p.443; footnotes gloss आभास/परमात्मा",
+          "lines_dev": [
+            "अथे सभु आभासु, जगतु हे जगदीस जो,",
+            "जिअं सूरजु चंदर में, सामी सदा परकासु,",
+            "करे ॾिसु कलिपत री, नैननि मंझि निवासु,",
+            "त चेतन चिदाकासु, हाज़िर ॾिसीन हथि ते।"
+          ],
+          "lines_roman": [
+            "athe sabhu ābhāsu, jagatu he jagadīsa jo,",
+            "jiaṁ sūraju caṁdara meṁ, sāmī sadā parakāsu,",
+            "kare ɗisu kalipata rī, nainani maṁjhi nivāsu,",
+            "ta cetana cidākāsu, hāzira ɗisīna hathi te."
+          ],
+          "hi": [
+            "यह पूरा जगत वास्तव में जगदीश का एक अस्थायी आभास मात्र है,",
+            "सामी कहते हैं, जैसे चाँद में सूरज का उजाला सदा प्रतिबिंबित रहता है;",
+            "ज़रा कल्पना छोड़कर अपनी आँखों के भीतर के निवास को देख—",
+            "तो चेतन चिदाकाश तुझे हथेली पर रखे रत्न-सा प्रत्यक्ष दिखाई देगा!"
+          ],
+          "en": [
+            "This whole cosmos is merely a shimmer of the World-Lord,",
+            "Like the sun's own light shining forever on the moon, says Saami;",
+            "Peel away fantasy and glance straight inside the seeing eye—",
+            "Pure conscious sky sits visible right upon your palm!"
+          ],
+          "poetic_hi": "जगत-आभास सब जान ले, उस जगदीश-प्रकाश,\nज्यों सूरज का नूर है, चाँद बीच आवास;\nकल्पना छोड़ नैनन में लख, सामी सत्य-सुवास—\nहाज़िर दिखे हथेली पर, चेतन चिदाकाश!",
+          "poetic_en": "This bustling earth is just a gleam thrown from the Lord of All,\nThe way the sun's own brilliance lets the moonlight gently fall.\nDrop make-believe and check the lamp parked right inside the eye—\nBright on your palm sits conscious sky, says Saami, clear and nigh.",
+          "explanation_hi": "चंद्रमा में सूर्य-प्रकाश की भाँति यह जगत चेतन के आभास से चमकता है; कल्पना हटते ही सत्य प्रत्यक्ष दिखता है।",
+          "explanation_en": "World reflects Awareness as moon reflects sun; drop fantasy and pure sky gleams on your hand."
+        },
+        {
+          "uid": "saami_upadesh_alif_004",
+          "sloka_num": 4,
+          "orig_sloka_num": 4,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 224,
+          "pdf_page": 444,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.224 (PDF p.444), Upadesh (Alif) #4",
+          "variants_note": "clean scan on san_0570.pdf p.444; waking-from-dream analogy",
+          "lines_dev": [
+            "अविद्या रोगु असारु, गियान वराइ न लहे,",
+            "जिअं जाॻणे बिना न ठले, सुपने जो वहवारु,",
+            "समुझे ॾिसु सामी चए, तूं करे सुदु विचारु,",
+            "अहो साधन सारु, संत ॾसींदा सिक सां।"
+          ],
+          "lines_roman": [
+            "avidiyā rogu asāru, giyāna varāi n lahe,",
+            "jiaṁ jāɠaṇe binā n ṭhale, supane jo vahavāru,",
+            "samujhe ɗisu sāmī cae, tūṁ kare sudu vicāru,",
+            "aho sādhana sāru, saṁta ɗasīṁdā sika sāṁ."
+          ],
+          "hi": [
+            "अविद्या का यह असार रोग सच्चे ज्ञान को अपनाए बिना दूर नहीं होता,",
+            "जैसे नींद से जागे बिना सपने का कारोबार कभी समाप्त नहीं होता;",
+            "सामी कहते हैं, तू शुद्ध विचार के साथ इस बात को भली-भाँति समझकर देख—",
+            "संतजन बड़े प्रेम से यही सरल और सर्वोपरि उपाय समझाते हैं!"
+          ],
+          "en": [
+            "The hollow sickness of ignorance never fades without wisdom,",
+            "Just as dream-business refuses to stop until you actually wake up;",
+            "Think it through with clean clarity and see yourself, says Saami—",
+            "That is the core remedy saints share warmly out of love!"
+          ],
+          "poetic_hi": "अविद्या रोग असार है, ज्ञान बिना न जाए,\nज्यों जागे बिन सपने का, धंधा न थम पाए;\nशुद्ध विचार कर देख ले, सामी साँच-निबाह—\nसंत यही साधन कहें, प्रेम-सहित मन चाह!",
+          "poetic_en": "Ignorance lingers like an ache until real insight breaks,\nJust as dream-ledgers keep their spin until the dreamer wakes.\nApply clean thought and check the cure, says Saami, plain and mild—\nThe loving remedy saints offer every wandering child.",
+          "explanation_hi": "स्वप्न जैसे जागने पर ही टूटता है, वैसे ही अविद्या का रोग कोरी बातों से नहीं, शुद्ध ज्ञान-विचार से जाता है।",
+          "explanation_en": "Dreams stop only upon waking; pure discerning insight is the only cure for ignorance."
+        },
+        {
+          "uid": "saami_upadesh_alif_005",
+          "sloka_num": 5,
+          "orig_sloka_num": 5,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 224,
+          "pdf_page": 444,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.224 (PDF p.444), Upadesh (Alif) #5",
+          "variants_note": "famous Love-and-Reason twin-wings sloka on san_0570.pdf p.444; clean scan",
+          "lines_dev": [
+            "इश्क़ु अक़लु आहिनि, बिई पर पखीअ जा,",
+            "अनीत जे आकास में, गुरगम पहुंचाईनि,",
+            "दरसनु सार सरूप जो, लिनु सां लखाईनि,",
+            "ममत मिटाईनि, सामी सभु अंदर जी।"
+          ],
+          "lines_roman": [
+            "iśqu aqalu āhini, biī para pakhīa jā,",
+            "anīta je ākāsa meṁ, guragama pahuṁcāīni,",
+            "darasanu sāra sarūpa jo, linu sāṁ lakhāīni,",
+            "mamata miṭāīni, sāmī sabhu aṁdara jī."
+          ],
+          "hi": [
+            "प्रेम (इश्क़) और विवेक (अक़्ल) — ये दोनों ही पक्षी के दो समान पंख हैं,",
+            "जो गुरुगम के सहारे साधक को अखंड सत्य के ऊँचे आकाश में पहुँचाते हैं;",
+            "वे गहरी लगन के साथ उसे सार-स्वरूप का प्रत्यक्ष दर्शन करवा देते हैं—",
+            "और, सामी कहते हैं, भीतर की सारी ममता और आसक्ति को मिटा डालते हैं!"
+          ],
+          "en": [
+            "Love and Reason are the two matching wings of a single bird,",
+            "Lifting the seeker under Guru-wisdom into the undivided sky;",
+            "Through steady longing, they unveil the vision of pure Being—",
+            "And wipe every shred of clinging right out of the heart, says Saami!"
+          ],
+          "poetic_hi": "इश्क़ और अक़्ल हैं दोनों, पंछी के दो पंख,\nगुरगम अखंड गगन चढ़ाएँ, उड़ते सहज निशंक;\nलगन-सहित दरशन दिखाएँ, निज-सरूप-अधार—\nममता सारी मिटा दें, सामी हृदय-मझार!",
+          "poetic_en": "Love and Reason form two wings upon one flying breast,\nRiding Guru-wisdom high into the boundless crest.\nSteady longing bares the view of what is truly real—\nBrushing clinging clean away, says Saami, light to feel.",
+          "explanation_hi": "भक्ति (इश्क़) और ज्ञान (अक़्ल) परस्पर विरोधी नहीं, बल्कि अखंड आकाश में उड़ने के दो पूरक पंख हैं।",
+          "explanation_en": "Heart and intellect never fight on the mystic path; together they lift the soul like two wings."
+        },
+        {
+          "uid": "saami_upadesh_alif_006",
+          "sloka_num": 6,
+          "orig_sloka_num": 6,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 224,
+          "pdf_page": 444,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.224 (PDF p.444), Upadesh (Alif) #6",
+          "variants_note": "clean scan on san_0570.pdf p.444; footnote 1 glosses बिआ/अन्य",
+          "lines_dev": [
+            "हिया छॾु हिरसु, कूड़ो माया मोह जो,",
+            "ग़ली वेंदु गार में, अहो खियालु किरसु,",
+            "सुतह सुदु सरूप खे, गुरगम जाॻी ॾिसु,",
+            "जंहिंमें सारी विसु, उपजी निपजी लीन थी।"
+          ],
+          "lines_roman": [
+            "hiyā chaɗu hirasu, kūṛo māyā moha jo,",
+            "ġalī veṁdu gāra meṁ, aho khiyālu kirasu,",
+            "sutaha sudu sarūpa khe, guragama jāɠī ɗisu,",
+            "jaṁhiṁmeṁ sārī visu, upajī nipajī līna thī."
+          ],
+          "hi": [
+            "अरे! माया और मोह का यह झूठा लालच और हवस छोड़ दे,",
+            "वरना यह ओछा ख़्याल तुझे संसार के कीचड़ में घसीट ले जाएगा;",
+            "गुरुगम से जागकर अपने स्वयं-सिद्ध शुद्ध स्वरूप को देख—",
+            "जिसमें यह पूरा विश्व पैदा होता, पलता और फिर लीन हो जाता है!"
+          ],
+          "en": [
+            "Drop this hollow craving tied to maya and clinging!",
+            "That petty chasing will drag you straight into the mud;",
+            "Wake up through Guru-wisdom and behold your own clean Being—",
+            "Inside which this whole cosmos sprouts, grows, and folds away!"
+          ],
+          "poetic_hi": "छोड़ हवस यह झूठी, माया-मोह की डोर,\nकीचड़ बीच गिराएगी, मन की ओछी भोर;\nगुरगम जाग सरूप लख, शुद्ध स्वतः उजास—\nजिसमें उपजे-निपजे विश्व, लीन होय निज-पास!",
+          "poetic_en": "Let go that shiny appetite tied fast to worldly mud,\nBefore small chasing pulls you down beneath the murky flood.\nWake up in Guru-light and see your spotless native ground—\nWhere worlds burst out, endure awhile, and melt back home unbound.",
+          "explanation_hi": "मायावी लोभ कीचड़ में फँसाता है; गुरुगम से शुद्ध स्वरूप को पहचानते ही सारा विश्व उसमें लीन दिखता है।",
+          "explanation_en": "Greed sinks the mind into mud; awakening shows the whole universe rising and folding in Being."
+        },
+        {
+          "uid": "saami_upadesh_alif_007",
+          "sloka_num": 7,
+          "orig_sloka_num": 7,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 225,
+          "pdf_page": 445,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.225 (PDF p.445), Upadesh (Alif) #7",
+          "variants_note": "clean scan on san_0570.pdf p.445; footnotes gloss अथाह/चप्पू",
+          "lines_dev": [
+            "अविदिया जो दरियाहु, कख करम लंघाईनि कीनकी,",
+            "तार वहे लख तार सां, अथ हूंदो असगाहु,",
+            "सामी बेड़ी सच जी, चपू करे विसाहु,",
+            "त सतिगुरु मरदु मलाहु, पारि लंघाए पल में।"
+          ],
+          "lines_roman": [
+            "avidiyā jo dariyāhu, kakha karama laṁghāīni kīnakī,",
+            "tāra vahe lakha tāra sāṁ, atha hūṁdo asagāhu,",
+            "sāmī beṛī saca jī, capū kare visāhu,",
+            "ta satiguru maradu malāhu, pāri laṁghāe pala meṁ."
+          ],
+          "hi": [
+            "अविद्या का यह दरिया बड़ा विशाल है—तिनके जैसे कोरे कर्म इसे पार नहीं करा सकते,",
+            "इसकी धार लाखों प्रचंड लहरों से भरी और बिल्कुल अथाह है;",
+            "सामी कहते हैं, सच्चाई की नाव और विश्वास का चप्पू बना ले—",
+            "तो सद्गुरु जैसा निडर मल्लाह तुझे एक ही पल में पार उतार देगा!"
+          ],
+          "en": [
+            "Ignorance's river runs wide—straw-thin rituals never carry you across;",
+            "Its furious current rushes deep, fathomless, and untamed;",
+            "Build truth as your hull and trust as your sturdy oar, says Saami—",
+            "And the fearless Guru-boatman ferries you over in one breath!"
+          ],
+          "poetic_hi": "अविद्या दरिया गहरा, करम-तिनके न पार,\nलाख लहर संग बह रही, अति अथाह यह धार;\nसत्य-बेड़ी विश्वास-चप्पू, सामी रख सँभाल—\nसतगुरु मरद मल्लाह बन, पार करें तत्काल!",
+          "poetic_en": "Straw-thin rituals never cross dark ignorance's tide,\nA roaring, bottomless current sweeping far and wide.\nCarve your boat from truth and trust for oar, says Saami, clear—\nThe Guru-captain shoots you past in half a blink right here.",
+          "explanation_hi": "अविद्या का भवसागर बाहरी कर्मकांड से नहीं, सत्य-विश्वास की नाव और सद्गुरु-नाविक से पल में पार होता है।",
+          "explanation_en": "Empty rituals snap in deep current; truth, trust, and a brave Guru-pilot land you across instantly."
+        },
+        {
+          "uid": "saami_upadesh_alif_008",
+          "sloka_num": 8,
+          "orig_sloka_num": 8,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 225,
+          "pdf_page": 445,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.225 (PDF p.445), Upadesh (Alif) #8",
+          "variants_note": "clean high-res scan on san_0570.pdf p.445",
+          "lines_dev": [
+            "लखो लहिर वहे, अथे अविद्या सिंधु जो,",
+            "पुठी ॾेई पाण खे, सामी सूरु न सह,",
+            "पुछु तनिनि कों प्रेम सां, पारि लंघण जो भउ,",
+            "अथ ते पहर अलहु, रहे जिनि जी रूह में।"
+          ],
+          "lines_roman": [
+            "lakho lahira vahe, athe avidiyā siṁdhu jo,",
+            "puṭhī ɗeī pāṇa khe, sāmī sūru n saha,",
+            "puchu tanini koṁ prema sāṁ, pāri laṁghaṇa jo bhau,",
+            "atha te pahara alahu, rahe jini jī rūha meṁ."
+          ],
+          "hi": [
+            "अविद्या के इस सागर में लाखों भयानक लहरें लगातार उठती-बहती हैं,",
+            "सामी कहते हैं, अपने-आप से पीठ फेरकर अब व्यर्थ के दुख मत सह;",
+            "जाकर प्रेमपूर्वक उन संतों से पार उतरने का भेद पूछ ले—",
+            "जिनकी आत्मा में आठों पहर स्वयं अल्लाह (प्रभु) का निवास रहता है!"
+          ],
+          "en": [
+            "A hundred thousand billows surge across ignorance's sea;",
+            "Stop turning your back on yourself to swallow needless pain, says Saami;",
+            "Go ask lovingly of those who know the way to cross—",
+            "The ones inside whose spirit God abides every watch of day!"
+          ],
+          "poetic_hi": "अविद्या सिंधु में बह रही, लाख लहर घनघोर,\nपीठ न दे निज-आप खे, सामी सह म झकोर;\nपूछ प्रेम से पार-भेद, जिन में रब-निवास—\nआठों पहर अलह बसे, उनकी रूह के पास!",
+          "poetic_en": "A lakh of crashing breakers roll down ignorance's shore;\nDon't turn your back upon yourself and swallow sorrow more.\nAsk lovingly how crossed-over travelers steer the bay—\nThe ones whose souls house God Himself through every watch of day.",
+          "explanation_hi": "अविद्या के कष्टों का उत्तर आत्म-विमुख होने में नहीं, बल्कि ईश्वर-मय संतों के सत्संग में मिलता है।",
+          "explanation_en": "Stop fleeing yourself; consult saints whose spirits stay lit with God round the clock."
+        },
+        {
+          "uid": "saami_upadesh_alif_009",
+          "sloka_num": 9,
+          "orig_sloka_num": 9,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 225,
+          "pdf_page": 445,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.225 (PDF p.445), Upadesh (Alif) #9",
+          "variants_note": "clean high-res scan on san_0570.pdf p.445",
+          "lines_dev": [
+            "अविद्या जलु अपारु, करमु कटाए कीनकी,",
+            "मनी पांहिंजो पाल्हमी, तो बुडे सभु संसारु,",
+            "समुझे लहु सामी चए, तोनि साखी सिरजणहारु,",
+            "माणुक जनमु अवतारु, मोटी ईंदु कीनकी।"
+          ],
+          "lines_roman": [
+            "avidiyā jalu apāru, karamu kaṭāe kīnakī,",
+            "manī pāṁhiṁjo pālahamī, to buḍe sabhu saṁsāru,",
+            "samujhe lahu sāmī cae, toni sākhī sirajaṇahāru,",
+            "māṇuka janamu avatāru, moṭī īṁdu kīnakī."
+          ],
+          "hi": [
+            "अविद्या का जल असीम है और बाहरी कर्म इसे कभी काट नहीं सकते,",
+            "मैं-मैं की ज़िद और अहं में फँसकर सारा संसार डूबता जा रहा है;",
+            "सामी कहते हैं, समझकर उस साक्षी सृजनहार को पहचान ले—",
+            "क्योंकि यह अमूल्य मनुष्य-जन्म बार-बार लौटकर नहीं आने वाला!"
+          ],
+          "en": [
+            "Ignorance's water runs endless—surface deeds won't trim it back;",
+            "Caught inside stubborn 'mine and me,' the whole crowd sinks;",
+            "Wake up and know the Witness-Maker right now, says Saami—",
+            "This rare human birth will never come circling back again!"
+          ],
+          "poetic_hi": "अविद्या-जल अपार है, करम न काटे पाय,\n'मैं-मैं' हठ में पड़ जगत, सारा डूबा जाय;\nसामी समझ सृजनहार खे, साखी ले पहचान—\nमाणुक जन्म अमोल है, लौट न आवे आन!",
+          "poetic_en": "Wide lies ignorance's sea—mere busywork won't part it;\nClinging to stubborn 'me and mine,' whole towns dive right to start it.\nKnow the Witness-Maker clearly while the lamp stays bright—\nThis human birth won't knock again once faded out of sight.",
+          "explanation_hi": "मनुष्य जन्म अमूल्य और दुर्लभ है; अहंकार छोड़कर साक्षी स्रष्टा की पहचान कर लेना ही जीवन की सार्थकता है।",
+          "explanation_en": "Do not gamble this one rare human life on ego; awaken to the Witness-Creator now."
+        },
+        {
+          "uid": "saami_upadesh_alif_010",
+          "sloka_num": 10,
+          "orig_sloka_num": 10,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 226,
+          "pdf_page": 446,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.226 (PDF p.446), Upadesh (Alif) #10",
+          "variants_note": "clean scan on san_0570.pdf p.446; echoes #5 on Love & Reason",
+          "lines_dev": [
+            "इश्क़ु ऐं अक़लु, बिई साधन सम जा,",
+            "साधी लहु सामी चए, आतम पदु अमलु,",
+            "नाहक़ु रोह म रुलु, मूरख मन जे भाउ तूं।"
+          ],
+          "lines_roman": [
+            "iśqu aiṁ aqalu, biī sādhana sama jā,",
+            "sādhī lahu sāmī cae, ātama padu amalu,",
+            "nāhaqu roha ma rulu, mūrakha mana je bhāu tūṁ."
+          ],
+          "hi": [
+            "प्रेम (इश्क़) और विवेक (अक़्ल) — ये दोनों ही समान स्तर के सच्चे साधन हैं,",
+            "सामी कहते हैं, इन्हें साधकर तू उस अमल आत्म-पद को प्राप्त कर ले;",
+            "अरे मूर्ख! अपने मन की तरंगों में फँसकर व्यर्थ ही भटकना बंद कर!"
+          ],
+          "en": [
+            "Love and Reason stand as twin equal means upon the path;",
+            "Master them both and claim the spotless station of the Self, says Saami;",
+            "Stop wandering lost for nothing inside the foolish mind's whims!"
+          ],
+          "poetic_hi": "इश्क़ और अक़्ल हैं दोनों, इक-से साधन जान,\nसाध उसे सामी कहे, पा आतम-पद मान;\nनाहक राह न रुल कभी, मूरख मन की चाल!",
+          "poetic_en": "Love and clear intelligence weigh equal as two tools;\nMaster both to claim pure Self, says Saami—leave the fools\nWho roam astray through desert sands obeying shifting moods.",
+          "explanation_hi": "प्रेम और तर्क का संतुलन ही आत्म-साक्षात्कार का सीधा मार्ग है; केवल मनमानी से भटकाव होता है।",
+          "explanation_en": "Keep heart and reason evenly paired; whimsical thinking only strands you in the wilderness."
+        },
+        {
+          "uid": "saami_upadesh_alif_011",
+          "sloka_num": 11,
+          "orig_sloka_num": 11,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 226,
+          "pdf_page": 446,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.226 (PDF p.446), Upadesh (Alif) #11",
+          "variants_note": "clean scan on san_0570.pdf p.446; footnotes note variant readings",
+          "lines_dev": [
+            "आहे सदेही आहे, नाहि कॾहीं न चवान,",
+            "ऐनु पसी थी ऐन खे, पसु झती मुंहं पाए,",
+            "मूरत महबूबन जी, लनू लनू मंझि लकाए,",
+            "त सामी कल संदाए, सघे करेई सुपिरियान।"
+          ],
+          "lines_roman": [
+            "āhe sadehī āhe, nāhi kaɗhīṁ n cavāna,",
+            "ainu pasī thī aina khe, pasu jhatī muṁha pāe,",
+            "mūrata mahabūbani jī, lanū lanū maṁjhi lakāe,",
+            "ta sāmī kala saṁdāe, saghe kareī supiriyāna."
+          ],
+          "hi": [
+            "वह परमात्मा सदा मौजूद ही है — मैं कभी यह न कहूँ कि वह नहीं है,",
+            "उस साक्षात तत्व को प्रत्यक्ष देखते हुए भीतर की ओर झुककर झाँक देख;",
+            "प्रियतम की मूरत तेरे एक-एक रोम के भीतर छिपी हुई है—",
+            "सामी कहते हैं, तभी तुझे प्रियतम की कला और पूरा परिचय हो सकेगा!"
+          ],
+          "en": [
+            "He is forever present—never let me mutter that He is absent!",
+            "Peep straight inside and see the Real directly as the Real;",
+            "The Beloved's portrait hides woven through every single hair—",
+            "Then you can truly catch His secret art, says Saami!"
+          ],
+          "poetic_hi": "सदैव हाज़िर है वही, 'नाहिं' कभी न बोल,\nऐन देख ऐन में, भीतर झाँकी खोल;\nमूरत महबूब की बसी, रोम-रोम के माहिं—\nसामी तब कल संदी, पीतम लखे निजाहिं!",
+          "poetic_en": "He stays right here continuously—never call Him gone;\nLean inside to see the Real where Real has always shone.\nThe Lover's portrait hides tucked through every living pore—\nCatch that quiet craft, says Saami, home forevermore.",
+          "explanation_hi": "ईश्वर कहीं अनुपस्थित नहीं; वह प्रत्येक रोम में विद्यमान है—अभाव-दृष्टि छोड़ भीतर झाँकने की देरी है।",
+          "explanation_en": "Never doubt Presence; peek inside your own pores where the Beloved's likeness waits."
+        },
+        {
+          "uid": "saami_upadesh_alif_012",
+          "sloka_num": 12,
+          "orig_sloka_num": 12,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 226,
+          "pdf_page": 446,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.226 (PDF p.446), Upadesh (Alif) #12",
+          "variants_note": "clean high-res scan on san_0570.pdf p.446",
+          "lines_dev": [
+            "कूड़ा करम न करि, मूरख मन जे भाउ तूं,",
+            "अथे अविद्या सिंधु जी, डाढी लोभ लहरि,",
+            "वचनु सापुरसनि जो, जाॻी हिरदे धरि,",
+            "त हाज़िरु ॾिसीन हरि, सामी चए सभु में।"
+          ],
+          "lines_roman": [
+            "kūṛā karama n kari, mūrakha mana je bhāu tūṁ,",
+            "athe avidiyā siṁdhu jī, ḍāḍhī lobha lahari,",
+            "vacanu sāpurasani jo, jāɠī hirade dhari,",
+            "ta hāziru ɗisīna hari, sāmī cae sabhu meṁ."
+          ],
+          "hi": [
+            "अरे मूर्ख! अपने मन की उमंगों में पड़कर झूठे और पाखंडी कर्म मत कर,",
+            "अविद्या के इस सागर में लोभ की लहर बड़ी प्रबल और ख़तरनाक है;",
+            "जागकर सत्पुरुषों का सच्चा वचन अपने हृदय में धारण कर ले—",
+            "तो, सामी कहते हैं, तुझे हर एक प्राणी में हरि साक्षात उपस्थित दिखाई देंगे!"
+          ],
+          "en": [
+            "Stop staging hollow deeds to please a foolish mind!",
+            "Greed whips up fierce, treacherous waves on ignorance's sea;",
+            "Wake up and hold true sages' counsel firm inside the heart—",
+            "And you will see Hari standing visibly in everyone, says Saami!"
+          ],
+          "poetic_hi": "कूड़े करम न कर कभी, मूरख मन की चाह,\nलोभ-लहर अति कठिन है, अविद्या-सिंधु प्रवाह;\nसत्पुरुषों के वचन को, जाग हृदय धर लेय—\nसामी हाज़िर दिखे हरि, सकल घटों में गेय!",
+          "poetic_en": "Quit piling fake routines just to humor restless whim;\nGreed's tall breakers pound the shore where ignorant waters brim.\nWake up and tuck the sages' word straight in your waiting chest—\nAnd Hari gleams out visibly, says Saami, every guest.",
+          "explanation_hi": "लोभ से प्रेरित झूठे कर्म छोड़कर सत्पुरुषों की वाणी हृदय में धारण करने से सर्वत्र हरि दिखते हैं।",
+          "explanation_en": "Refuse greedy performances; take sage counsel to heart and Hari gleams in every face."
+        },
+        {
+          "uid": "saami_upadesh_alif_013",
+          "sloka_num": 13,
+          "orig_sloka_num": 13,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 227,
+          "pdf_page": 447,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.227 (PDF p.447), Upadesh (Alif) #13",
+          "variants_note": "clean scan on san_0570.pdf p.447; strong warning against wasting human life",
+          "lines_dev": [
+            "मूरख कोह फसीन, तूं भुली माया मोह में,",
+            "बाणीअ चई ॿुधु तुंहिंजी, वदे कंहिं कसी,",
+            "जाॻी ॾिसु तंहिं ॾीए खे, जो विदिमानु वसे,",
+            "मतां काल्ह ॾसे, पियो कंहिं को परे।"
+          ],
+          "lines_roman": [
+            "mūrakha koha phasīna, tūṁ bhulī māyā moha meṁ,",
+            "bāṇīa caī ɓudhu tuṁhiṁjī, vade kaṁhiṁ kasī,",
+            "jāɠī ɗisu taṁhiṁ ɗīe khe, jo vidimānu vase,",
+            "matāṁ kālha ɗase, piyo kaṁhiṁ ko pare."
+          ],
+          "hi": [
+            "अरे मूर्ख! तू माया और मोह में भूलकर व्यर्थ क्यों फँसा जा रहा है?",
+            "तेरे भले की यह वाणी सुन ले, कोई बड़ा साधक ही इसे कसौटी पर कसता है;",
+            "जागकर उस भीतर जलते दीपक को देख जो सदा विद्यमान रहता है—",
+            "ऐसा न हो कि कल कोई देखे तो कहे वह तो कहीं दूर छूट गया!"
+          ],
+          "en": [
+            "Fool, why stay tangled up forgetting yourself in maya's web?",
+            "Hear this plain advice—only a brave soul tests it straight;",
+            "Wake up and behold that living lamp forever glowing inside—",
+            "Lest tomorrow finds you cast aside far from home!"
+          ],
+          "poetic_hi": "मूरख क्यों फँसता रहा, माया-मोह भुलाय,\nवाणी सुन परख ज़रा, बड़ा वही अपनाय;\nजाग देख उस दीये को, जो सदा ही पास—\nकल को कोई न कह उठे, दूर पड़ा निराश!",
+          "poetic_en": "Why stay snared inside illusion's web, distracted and asleep?\nListen sharp—the noble heart puts this clean test deep.\nWake up and greet the inner lamp burning steady right inside,\nBefore tomorrow finds your chance drifted far and wide.",
+          "explanation_hi": "समय रहते भीतर के अविनाशी दीपक को पहचान लेना चाहिए, वरना अवसर हाथ से फिसल जाता है।",
+          "explanation_en": "Spot the living lamp inside today before carelessness turns opportunity into regret."
+        },
+        {
+          "uid": "saami_upadesh_alif_014",
+          "sloka_num": 14,
+          "orig_sloka_num": 14,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 227,
+          "pdf_page": 447,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.227 (PDF p.447), Upadesh (Alif) #14",
+          "variants_note": "clean scan on san_0570.pdf p.447; warns against fake religious disguise & cleverness",
+          "lines_dev": [
+            "कूड़ा भेख म पा, पसण कारण पिरीअ जे,",
+            "अखियूं पाक सराफ़ थी, तूं हुनरु कीम हला,",
+            "मिली साध संगति सां, सामी चाह चका,",
+            "अची भोलो भाउ, त सहजे मिलनी सुपिरियान।"
+          ],
+          "lines_roman": [
+            "kūṛā bhekha ma pā, pasaṇa kāraṇa pirīa je,",
+            "akhiyūṁ pāka sarāfa thī, tūṁ hunaru kīma halā,",
+            "milī sādha saṁgati sāṁ, sāmī cāha cakā,",
+            "acī bholo bhāu, ta sahaje milanī supiriyāna."
+          ],
+          "hi": [
+            "प्रियतम का दर्शन पाने के लिए तू झूठे धार्मिक भेष मत धारण कर,",
+            "अपनी आँखों को पाक सराफ़ की तरह शुद्ध रख, चालाकी के हुनर मत चला;",
+            "सामी कहते हैं, साधु-संगत में मिलकर प्रेम की प्यास जगा—",
+            "और निष्कपट भोले भाव से आ, तभी प्रियतम सहज ही मिल जाएँगे!"
+          ],
+          "en": [
+            "Do not dress up in fake costumes hoping to spot the Beloved;",
+            "Keep your eyes clean like an honest jeweler—skip clever tricks;",
+            "Join good company and taste pure longing, says Saami—",
+            "Come with childlike innocence and the Beloved meets you easily!"
+          ],
+          "poetic_hi": "कूड़े भेख न धार तू, पीतम-दरस के काज,\nपाक सराफ़ आँख रख, छोड़ हुनर की लाज;\nसाधु-संग मिल सामी कहे, प्यास-स्वाद ले जान—\nभोला भाव लगावते, सहज मिलें भगवान!",
+          "poetic_en": "Skip fake robes and painted marks to hunt the Beloved's door;\nKeep clean eyes like an honest jeweler—leave slick tricks on the floor.\nSit among true saints to sip warm longing's honest cup—\nCome simple-hearted and the Friend rises easily up.",
+          "explanation_hi": "दिखावा और चालाकी नहीं, निष्कपट सरल भाव और सत्संग ही प्रियतम से सहज मिलन कराते हैं।",
+          "explanation_en": "Drop costumes and cunning; simple honesty in good company meets the Beloved effortlessly."
+        },
+        {
+          "uid": "saami_upadesh_alif_015",
+          "sloka_num": 15,
+          "orig_sloka_num": 15,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 227,
+          "pdf_page": 447,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.227 (PDF p.447), Upadesh (Alif) #15",
+          "variants_note": "clean scan on san_0570.pdf p.447; footnotes gloss हाज़िर/प्यार",
+          "lines_dev": [
+            "कूड़ो मोहु म करि, मतां लहरि मंझि लुरही वञीन,",
+            "नाना खियाल फना करे, हिकु खियालु ख़सम जो धरि,",
+            "बिना भजन हरि, अथे बिआ सभु बंधन जीअ जा।"
+          ],
+          "lines_roman": [
+            "kūṛo mohu ma kari, matāṁ lahara maṁjhi lurahī vañīna,",
+            "nānā khiyāla phanā kare, hiku khiyālu ḵẖasama jo dhari,",
+            "binā bhajana hari, athe biā sabhu baṁdhana jīa jā."
+          ],
+          "hi": [
+            "झूठे मोह-ममता के बंधन मत बाँध, कहीं भव-लहर में बह न जाए,",
+            "सारे इधर-उधर के विचार मिटाकर केवल एक स्वामी का ध्यान धारण कर;",
+            "हरि-भजन के सिवाय बाक़ी सब कुछ जीव के लिए केवल बेड़ियाँ हैं!"
+          ],
+          "en": [
+            "Avoid fake attachments lest the current sweep you downstream;",
+            "Melt countless stray thoughts down and hold one thought of the Lord;",
+            "Without remembering Hari, everything else is just chains for the soul!"
+          ],
+          "poetic_hi": "झूठा मोह न पाल रे, लहर बहा न ले जाय,\nनाना ख़्याल मिटाकर, एक ख़सम ध्यान लगाय;\nहरि-भजन बिन सब कुछ, केवल बंधन-फाँस!",
+          "poetic_en": "Don't court false ties before the rushing current sweeps you free;\nLet scattered thoughts dissolve into one steady Lord-decree.\nWithout Hari's remembrance, every extra tie turns chain.",
+          "explanation_hi": "अनेक विचारों को समेटकर एक ईश्वर-स्मरण में लगाना ही बंधन से छूटने का एकमात्र उपाय है।",
+          "explanation_en": "Trading scattered cravings for one steady remembrance snaps every extra chain."
+        },
+        {
+          "uid": "saami_upadesh_alif_016",
+          "sloka_num": 16,
+          "orig_sloka_num": 16,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 228,
+          "pdf_page": 448,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.228 (PDF p.448), Upadesh (Alif) #16",
+          "variants_note": "clean scan on san_0570.pdf p.448; footnote 1 glosses दुख/अज्ञान",
+          "lines_dev": [
+            "कूड़ा लेखा म लिखु, मूरख मन जे भाउ तूं,",
+            "अविद्या जे आज़ार जो, अथे लिखण लिखु,",
+            "जाॻी कॾु अंदर मूं, सभु विचारी विखु,",
+            "थी गुरुअ जो सिखु, त सीतलु थिएं सामी चए।"
+          ],
+          "lines_roman": [
+            "kūṛā lekhā ma likhu, mūrakha mana je bhāu tūṁ,",
+            "avidiyā je āzāra jo, athe likhaṇa likhu,",
+            "jāɠī kaɗu aṁdara mūṁ, sabhu vicārī vikhu,",
+            "thī gurua jo sikhu, ta sītalu thieṁ sāmī cae."
+          ],
+          "hi": [
+            "अरे मूर्ख! मन के झूठे हिसाब-किताब अब लिखना बंद कर,",
+            "क्योंकि वह तो मानो अविद्या के रोग को ही पक्का लिखना है;",
+            "जागकर विवेक के साथ अंदर से सारा ज़हर निकाल फेंक—",
+            "और सद्गुरु का सच्चा शिष्य बन जा, तभी तू शीतल-शांत होगा, सामी कहते हैं!"
+          ],
+          "en": [
+            "Quit keeping fake ledgers just to humor a foolish mind;",
+            "Writing them only records the sickness of ignorance deeper;",
+            "Wake up, think clearly, and purge every poison from within—",
+            "Become a true student of the Guru and grow cool and calm, says Saami!"
+          ],
+          "poetic_hi": "झूठे लेखे मत लिखो, मूरख मन के छंद,\nअविद्या रोग बढ़ाने का, यह उलटा अनुबंध;\nविवेक जाग विष काढ़ दे, अंतर से तत्काल—\nगुरु-शिष्य बन शीतल हो, सामी सहज-निहाल!",
+          "poetic_en": "Toss out those phony ledgers kept for restless ego's score—\nEach entry only scribes ignorance deeper to the core.\nWake up and flush the poison out with calm discerning wit;\nTurn Guru-student, cool and clear, says Saami, glad to sit.",
+          "explanation_hi": "व्यर्थ के लाभ-हानि के विचार अविद्या बढ़ाते हैं; गुरु-शिष्य बनकर विष निकालने पर ही मन शीतल होता है।",
+          "explanation_en": "Ego's bookkeeping poisons the mind; discipleship flushes it out for true coolness."
+        },
+        {
+          "uid": "saami_upadesh_alif_017",
+          "sloka_num": 17,
+          "orig_sloka_num": 17,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 228,
+          "pdf_page": 448,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.228 (PDF p.448), Upadesh (Alif) #17",
+          "variants_note": "clean scan on san_0570.pdf p.448; warns against arrogant dispute with genuine mystics",
+          "lines_dev": [
+            "करि न कोह किनी, दावो दरदवंदनि सां,",
+            "जिनिखे लख अलख जी, पूरण पुरख ॾिनी,",
+            "चढ़ी वेना चउडोल में, चका सभु चिनी,",
+            "तनिनि कों भीख बनी, सामी चए रतु सार जी।"
+          ],
+          "lines_roman": [
+            "kari n koha kinī, dāvo daradavaṁdani sāṁ,",
+            "jinikhe lakha alakha jī, pūraṇa purakha ɗinī,",
+            "caṛhī venā cauḍola meṁ, cakā sabhu cinī,",
+            "tanini koṁ bhīkha banī, sāmī cae ratu sāra jī."
+          ],
+          "hi": [
+            "हृदय में प्रेम-दर्द रखने वाले सच्चे संतों से कभी अहंकारपूर्ण दावा या विवाद मत कर,",
+            "जिन्हें पूर्ण पुरुष ने स्वयं अलख की सच्ची पहचान दे दी है;",
+            "वे तो सब व्यर्थ चक्कर चुन-काटकर ज्ञान की पालकी पर चढ़ चुके हैं—",
+            "सामी कहते हैं, उनसे केवल सार-सत्य की भीख माँगना ही कल्याणकारी है!"
+          ],
+          "en": [
+            "Never stage proud arguments against tender-hearted mystics,",
+            "To whom the Complete One directly unveiled the Imperceptible;",
+            "Sorting through every snag, they already climbed freedom's palanquin—",
+            "Beg humbly from them for the red essence of Truth, says Saami!"
+          ],
+          "poetic_hi": "दरदवंद संतों से कभी, रख न दावा-क्रोध,\nपूरण पुरख जिन्हें दिया, अलख-सत्य का बोध;\nसब चक्कर चुन पालकी, चढ़े गगन के पार—\nउनसे भीख माँग सामी, प्रेम-रत्त की सार!",
+          "poetic_en": "Never trade proud verdicts against lovers steeped in grace,\nWhom the Complete One blessed to glimpse the Unseen face-to-face.\nThey cleared the snags and rode right up in freedom's royal chair—\nHold out your bowl and beg from them the crimson essence there.",
+          "explanation_hi": "सच्चे अनुभवी संतों से तर्क-वितर्क नहीं, बल्कि विनम्र होकर सत्य-सार की याचना करनी चाहिए।",
+          "explanation_en": "Skip proud debate with realized souls; ask humbly for a scrap of their living truth."
+        },
+        {
+          "uid": "saami_upadesh_alif_018",
+          "sloka_num": 18,
+          "orig_sloka_num": 18,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 228,
+          "pdf_page": 448,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.228 (PDF p.448), Upadesh (Alif) #18",
+          "variants_note": "clean scan on san_0570.pdf p.448; tears-of-blood accountability motif",
+          "lines_dev": [
+            "कोह करें वलु छलु, तूं मूरख मन जे भाउ तूं,",
+            "दोसाणी दरबार में, थींदु सभु अदलु,",
+            "रुंदनि रतु अखिन मूं, पातो पांहिंजो फलु,",
+            "सामी समुझे हलु, ॾिखिआ वनी गुर जी।"
+          ],
+          "lines_roman": [
+            "koha kareṁ valu chalu, tūṁ mūrakha mana je bhāu tūṁ,",
+            "dosāṇī darabāra meṁ, thīṁdu sabhu adalu,",
+            "ruṁdani ratu akhina mūṁ, pāto pāṁhiṁjo phalu,",
+            "sāmī samujhe halu, ɗikhiā vanī gura jī."
+          ],
+          "hi": [
+            "अरे मूर्ख! अपने मन की उमंगों में पड़कर क्यों टेढ़ापन और छल करता है?",
+            "उस स्वामी के सच्चे दरबार में एक दिन पूर्ण न्याय होकर रहेगा;",
+            "वहाँ अपने कर्मों का फल पाते हुए लोग आँखों से ख़ून के आँसू रोते हैं—",
+            "सामी कहते हैं, समझदारी से चल और सद्गुरु की दीक्षा को जीवन में बसा ले!"
+          ],
+          "en": [
+            "Fool, why keep weaving crooked tricks to please your mind?",
+            "Inside the Beloved's court, full exact justice will be served;",
+            "Reaping their own harvest, deceivers weep tears of blood—",
+            "Walk wisely and carry the Guru's teaching close, says Saami!"
+          ],
+          "poetic_hi": "क्यों करता वल-छल सदा, मूरख मन की चाल,\nसाहिब के दरबार में, अदल होय तत्काल;\nरक्त-आँसू रोएँ नयन, पाकर अपना काम—\nसामी समझ चल गुरु-दीक्षा, धर हृदय अभिराम!",
+          "poetic_en": "Why practice crooked turns just to amuse a stubborn whim?\nInside the Beloved's court, true justice cuts down trim.\nDeceivers reap their own reward and cry straight tears of red—\nWalk wisely with the Guru's vow, says Saami, clear ahead.",
+          "explanation_hi": "छल-कपट का अंत न्याय-दरबार में पछतावा है; सच्ची समझदारी गुरु-दीक्षा के अनुसार सरल आचरण में है।",
+          "explanation_en": "Deception ends in tears before honest justice; live cleanly under the Guru's teaching."
+        },
+        {
+          "uid": "saami_upadesh_alif_019",
+          "sloka_num": 19,
+          "orig_sloka_num": 19,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 229,
+          "pdf_page": 449,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.229 (PDF p.449), Upadesh (Alif) #19",
+          "variants_note": "clean high-res scan on san_0570.pdf p.449",
+          "lines_dev": [
+            "कोह करें हई हई, मूरख मन जे भाउ तूं,",
+            "जगतु सभु जूठो अथे, करे ॾिसु अलिथी,",
+            "जिअं लहरि समुंद्र जी, रूपु धरे थी ले,",
+            "तिअं साखीअ री शे, सामी अथे कानका।"
+          ],
+          "lines_roman": [
+            "koha kareṁ haī haī, mūrakha mana je bhāu tūṁ,",
+            "jagatu sabhu jūṭho athe, kare ɗisu alithī,",
+            "jiaṁ lahara samuṁdra jī, rūpu dhare thī le,",
+            "tiaṁ sākhīa rī śe, sāmī athe kānakā."
+          ],
+          "hi": [
+            "अरे मूर्ख! अपने मन की उमंग में पड़कर क्यों हाय-हाय करता रहता है?",
+            "निर्लिप्त होकर देख तो यह सारा जगत वास्तव में झूठा और अस्थायी है;",
+            "जैसे समुद्र की लहर पल भर को रूप धरती और फिर उसी में लीन हो जाती है—",
+            "सामी कहते हैं, वैसे ही उस साक्षी तत्व के बिना कोई अन्य चीज़ कहीं नहीं है!"
+          ],
+          "en": [
+            "Fool, why keep shouting alas and alack to humor the mind?",
+            "Step clear of clinging and see this whole world is empty show;",
+            "Just as a sea-wave takes a brief shape and melts back down—",
+            "Apart from the Witness, nothing exists at all, says Saami!"
+          ],
+          "poetic_hi": "क्यों करता तू हाय-हाय, मूरख मन के साथ,\nनिर्लेप देख झूठा जगत, टिकता न कोई नाथ;\nज्यों लहर समुंद्र की उठ, उसी बीच लय होय—\nसाखी बिन सामी कहीं, वस्तु न दूजी कोय!",
+          "poetic_en": "Why cry alas and wring your hands for restless ego's play?\nStep clear and see this flashy world won't last beyond the day.\nA wave pops out of open sea and folds right back inside—\nWithout the Witness, nothing else, says Saami, can abide.",
+          "explanation_hi": "जैसे लहर समुद्र से भिन्न नहीं, वैसे ही साक्षी के सिवा किसी अन्य वस्तु का स्वतंत्र अस्तित्व नहीं।",
+          "explanation_en": "Just as waves never leave the sea, nothing has real footing apart from the Witness."
+        },
+        {
+          "uid": "saami_upadesh_alif_020",
+          "sloka_num": 20,
+          "orig_sloka_num": 20,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 229,
+          "pdf_page": 449,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.229 (PDF p.449), Upadesh (Alif) #20",
+          "variants_note": "clean scan on san_0570.pdf p.449; footnote 1 glosses छल/कपट",
+          "lines_dev": [
+            "कपट मंझि ग़फ़ी, रोलि न पांहिंजो पाण खे,",
+            "मोटी ईंदअ कीनकी, अहड़ी मौज मथी,",
+            "मिली वञु महबूब सां, दिलि मूं कॾी दुइ,",
+            "मतां कालु कही, अची वझेई औचती।"
+          ],
+          "lines_roman": [
+            "kapaṭa maṁjhi ġafī, roli n pāṁhiṁjo pāṇa khe,",
+            "moṭī īṁdaa kīnakī, ahaṛī mauja mathī,",
+            "milī vañu mahabūba sāṁ, dili mūṁ kaɗī dui,",
+            "matāṁ kālu kahī, acī vajheī aucatī."
+          ],
+          "hi": [
+            "कपट और छल में गुम होकर अपनी आत्मा को व्यर्थ बर्बाद मत कर,",
+            "ऐसी अद्भुत और अमूल्य जीवन-मौज फिर लौटकर नहीं आने वाली;",
+            "दिल से सारा द्वैत और परायापन निकालकर प्रियतम से अभी मिल जा—",
+            "ऐसा न हो कि काल अचानक आ टपके और तुझे दबोच ले!"
+          ],
+          "en": [
+            "Do not squander yourself wandering lost inside deceit!",
+            "A rare, bright chance like this life will never swing back around;",
+            "Clear division out of your heart and meet the Beloved right now—",
+            "Before Death ambushes you completely without warning!"
+          ],
+          "poetic_hi": "कपट बीच भूला पड़ा, निज-आप को न रोल,\nलौट न आवेगी कभी, ऐसी मौज अमोल;\nदुइ हटा महबूब मिल, अभी हृदय संवार—\nकाल कहीं अचानक न, झपट करे संहार!",
+          "poetic_en": "Don't toss your whole life in the mud of cunning and deceit;\nNo second wave of joy like this will ever hit your street.\nFlush split-mind out and meet the Friend while daylight still is red—\nBefore Death springs out unannounced and strikes the hour dead.",
+          "explanation_hi": "कपट में समय नष्ट करने से पहले ही द्वैत मिटाकर प्रियतम से मिल लेना चाहिए, क्योंकि काल अचानक आता है।",
+          "explanation_en": "Drop deceit and duality today; Death waits for no calendar and strikes without notice."
+        },
+        {
+          "uid": "saami_upadesh_alif_021",
+          "sloka_num": 21,
+          "orig_sloka_num": 21,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 229,
+          "pdf_page": 449,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.229 (PDF p.449), Upadesh (Alif) #21",
+          "variants_note": "clean high-res scan on san_0570.pdf p.449",
+          "lines_dev": [
+            "कही करम कोटु, कंहिं सां करु जीअरो,",
+            "ॼाणी मउतु मथी ते, मदाईअ कों मउटु,",
+            "पेही वञु परम दे, ग़हू नग़ेतु कोली घोटु,",
+            "त फिरे तोखे क़ौतु, जम जगाती न ॾिए।"
+          ],
+          "lines_roman": [
+            "kahī karama koṭu, kaṁhiṁ sāṁ karu jīaro,",
+            "ʝāṇī mautu mathī te, madāīa koṁ mauṭu,",
+            "pehī vañu parama de, ġahū naġetu kolī ghoṭu,",
+            "ta phire tokhe qautu, jama jagātī n ɗie."
+          ],
+          "hi": [
+            "अपने कर्मों का भारी क़िला छोड़कर किसी के संग व्यर्थ अहं मत पाल,",
+            "यह जान ले कि मृत्यु सिर पर खड़ी है और घमंडी का अंत निश्चित है;",
+            "परम सत्ता के भीतर पैठकर उस प्रियतम दूल्हे की सच्ची लगन पकड़ ले—",
+            "तो यमराज जैसा चुंगी-वसूलने वाला तुझे रोक या दंडित नहीं कर सकेगा!"
+          ],
+          "en": [
+            "Break out of karma's fortress and stop picking proud fights!",
+            "Know Death hovers right overhead to humble every braggart;",
+            "Step straight inside the Supreme to greet the Bridegroom cleanly—",
+            "And Death's toll-collector will never charge you a single tax!"
+          ],
+          "poetic_hi": "करम-कोटु तज जीवड़ा, किससे धरे गुमान,\nमौत खड़ी है शीश पर, मद मिटे अभिमान;\nपरम पैठ मिल घोट से, पकड़ सच्ची प्रीत—\nजम जगाती न छू सके, रहे सदा तू जीत!",
+          "poetic_en": "Step clear of karma's stone-walled fort and quit proud rivalry;\nDeath hovers right above your hair to flatten vanity.\nWalk straight inside to meet the Groom in fearless bridal grace—\nAnd Death's toll-keeper drops his pen and lets you pass the place.",
+          "explanation_hi": "अहं और कर्म-क़िले से निकलकर परम प्रियतम में मिल जाने पर यम-दूत कोई बंधन या दंड नहीं लगा सकते।",
+          "explanation_en": "Entering the Bridegroom's house frees the soul from paying tolls to Death's collector."
+        },
+        {
+          "uid": "saami_upadesh_alif_022",
+          "sloka_num": 22,
+          "orig_sloka_num": 22,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 230,
+          "pdf_page": 450,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.230 (PDF p.450), Upadesh (Alif) #22",
+          "variants_note": "clean scan on san_0570.pdf p.450; footnotes gloss sowing/harvesting grain",
+          "lines_dev": [
+            "गणतियूं कोह ग़नीन, तूं मूरख पांहिंजे मन में,",
+            "घटि वधि थींदअ कीनकी, तोड़े मुंहनि ते हथ हणीन,",
+            "बीजीअ जी बाणीअ चए, सेको बार कटीन,",
+            "जे तोखे वाक वणी, त अस्थिर रहु अंदर में।"
+          ],
+          "lines_roman": [
+            "gaṇatiyūṁ koha ġanīna, tūṁ mūrakha pāṁhiṁje mana meṁ,",
+            "ghaṭi vadhi thīṁdaa kīnakī, toṛe muṁhani te hatha haṇīna,",
+            "bījīa jī bāṇīa cae, seko bāra kaṭīna,",
+            "je tokhe vāka vaṇī, ta asthira rahu aṁdara meṁ."
+          ],
+          "hi": [
+            "अरे मूर्ख! तू अपने मन में क्यों इतनी चिंताएँ और गिनतियाँ गिनता रहता है?",
+            "चाहे माथा पीट-पीटकर हाथ मारता रहे, न कुछ घटने वाला है न बढ़ने वाला;",
+            "वाणी कहती है कि जैसा बीज बोया है ठीक वैसी ही फ़सल काटनी पड़ेगी—",
+            "यदि तुझे यह बात भाती है तो अपने भीतर शांत और अडिग होकर बैठ!"
+          ],
+          "en": [
+            "Fool, why keep tallying endless frets inside your head?",
+            "Beating your forehead changes neither profit nor loss one inch;",
+            "Just as the seed was planted, that very crop gets reaped—",
+            "If you trust that plain word, sit steady and calm within!"
+          ],
+          "poetic_hi": "क्यों गिनता है गिनतियाँ, मूरख मन के माहिं,\nघट-बढ़ कुछ न हो सके, सिर-हाथ पीट भुलाहिं;\nजो बोया सो काटिहें, वाणी कहे यथार्थ—\nभावे तो अस्थिर रहु, अंतर शुद्ध-समर्थ!",
+          "poetic_en": "Quit pacing through an anxious ledger tucked inside your brain;\nSlapping your brow won't trim a loss or stretch a single gain.\nWhatever grain went in the ground is just the crop you'll take—\nIf that rings true, sit calm inside and rest completely awake.",
+          "explanation_hi": "व्यर्थ चिंता से भाग्य नहीं बदलता; कर्म-नियम पर विश्वास रखकर भीतर शांत व स्थिर रहना चाहिए।",
+          "explanation_en": "Fretting changes zero outcomes; honor what you sow and keep quiet inner balance."
+        },
+        {
+          "uid": "saami_upadesh_alif_023",
+          "sloka_num": 23,
+          "orig_sloka_num": 23,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 230,
+          "pdf_page": 450,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.230 (PDF p.450), Upadesh (Alif) #23",
+          "variants_note": "clean high-res scan on san_0570.pdf p.450",
+          "lines_dev": [
+            "ग़ैरत गंडु न वझु, मूरख मेड़े घर में,",
+            "जनमनि जे जंजाल जो, इहा बियाई अथे बीजु,",
+            "समझे करि सामी चए, तूं दातरि कों धीरजु,",
+            "त सिर ते साखी सिजु, परघटु थेए पाणेही।"
+          ],
+          "lines_roman": [
+            "ġairata gaṁḍu n vajhu, mūrakha meṛe ghara meṁ,",
+            "janamani je jaṁjāla jo, ihā biyāī athe bīju,",
+            "samajhe kari sāmī cae, tūṁ dātari koṁ dhīraju,",
+            "ta sira te sākhī siju, paraghaṭu thee pāṇehī."
+          ],
+          "hi": [
+            "अरे मूर्ख! अपने घर में ईर्ष्या और पराएपन की गाँठ बाँधकर मत रख,",
+            "यही द्वैत-भाव अनंत जन्मों के जंजाल का असली बीज है;",
+            "सामी कहते हैं, तू समझदारी से दाता पर धैर्य और भरोसा रख—",
+            "तो तेरे सिर पर साक्षी का सूरज अपने-आप ही चमक उठेगा!"
+          ],
+          "en": [
+            "Fool, stop tying knots of jealousy and division inside your house!",
+            "That very split is the seed behind tangled rounds of birth;",
+            "Keep wise patience and trust in the Giver, says Saami—",
+            "And the Witness-sun will blaze out overhead all by itself!"
+          ],
+          "poetic_hi": "ग़ैरत-गाँठ न बाँध रे, मूरख घर के बीच,\nजन्म-जंजाल का बीज है, यही द्वैत की कीच;\nसामी समझ दाता तको, धर धीरज भरपूर—\nसिर पर साखी-सूर्य स्वयं, चमके सहज-सुहूर!",
+          "poetic_en": "Quit knotting pride and envy tight inside your living hall;\nThat very split breeds endless births and tangles up us all.\nHold steady trust and patient poise, says Saami, clear and mild—\nThe Witness-sun climbs overhead on its own, undefiled.",
+          "explanation_hi": "पराएपन और ईर्ष्या-भाव ही पुनर्जन्म के जंजाल का बीज है; धैर्य से उसे मिटाते ही ज्ञान-सूर्य उगता है।",
+          "explanation_en": "Envy and division plant the seeds of trouble; patience reveals the Witness-sun overhead."
+        },
+        {
+          "uid": "saami_upadesh_alif_024",
+          "sloka_num": 24,
+          "orig_sloka_num": 24,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 230,
+          "pdf_page": 450,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.230 (PDF p.450), Upadesh (Alif) #24",
+          "variants_note": "clean high-res scan on san_0570.pdf p.450",
+          "lines_dev": [
+            "ग़रबिनि कोह ग़ुमान, मूरख माया दाम कों,",
+            "विआ पतीनंदा केतिरा, मुंहन ते हथ हणी,",
+            "तूं भी नींदीनि कानका, कौड़ी साणु खणी,",
+            "सारु संभारे धणी, त सुखी थिएं सामी चए।"
+          ],
+          "lines_roman": [
+            "ġarabini koha ġumāna, mūrakha māyā dāma koṁ,",
+            "viā patīnaṁdā ketirā, muṁhana te hatha haṇī,",
+            "tūṁ bhī nīṁdīna kānakā, kauṛī sāṇu khaṇī,",
+            "sāru saṁbhāre dhaṇī, ta sukhī thieṁ sāmī cae."
+          ],
+          "hi": [
+            "अरे मूर्ख! माया और दौलत पर गर्व व घमंड क्यों करता है?",
+            "कितने ही लोग सिर-माथा पीटते हुए यहाँ से ख़ाली हाथ चले गए;",
+            "तू भी अपने साथ एक फूटी कौड़ी भी नहीं ले जा पाएगा—",
+            "सामी कहते हैं, बस उस सार-स्वरूप स्वामी को सँभाल ले, तभी सच्चा सुख मिलेगा!"
+          ],
+          "en": [
+            "Fool, why strut around proud over maya and coins?",
+            "So many left empty-handed slapping their foreheads in regret;",
+            "You will not carry away even one cracked cowrie shell—",
+            "Hold fast to the True Master and live in real peace, says Saami!"
+          ],
+          "poetic_hi": "माया-दाम गुमान क्यों, मूरख धरे विचार,\nमाथ पीट कितने गए, छोड़ सकल भंडार;\nइक कौड़ी भी संग न ले, जाए कभी कोय—\nधणी सार सँभाल सामी, सच्चा सुख तब होय!",
+          "poetic_en": "Why puff your chest with hollow pride over glittering coin?\nHow many left here slapping brow, stripped bare of all they'd join!\nYou won't sneak past with one cracked shell when closing bell is rung—\nHold tight the Master's core, says Saami, calm and free of tongue.",
+          "explanation_hi": "धन-संपत्ति से एक कौड़ी भी साथ नहीं जाती; केवल परमात्मा का स्मरण ही स्थायी सुख देता है।",
+          "explanation_en": "Not one shell crosses the exit gate; resting in the true Master brings lasting ease."
+        },
+        {
+          "uid": "saami_upadesh_alif_025",
+          "sloka_num": 25,
+          "orig_sloka_num": 25,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 231,
+          "pdf_page": 451,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.231 (PDF p.451), Upadesh (Alif) #25",
+          "variants_note": "clean high-res scan on san_0570.pdf p.451",
+          "lines_dev": [
+            "चरी कोह चईन, थी दरि दरि हालु हबीब जो,",
+            "जे तोखे पियास पसण जी, त दंदा कीम दईन,",
+            "सामी सुपिरीन सां, छॾी नाहु नेहें,",
+            "पांहिंजे मंझि पशीन, त लहीं सुखु सुहाॻ जो।"
+          ],
+          "lines_roman": [
+            "carī koha caīna, thī dari dari hālu habība jo,",
+            "je tokhe piyāsa pasaṇa jī, ta daṁdā kīma daīna,",
+            "sāmī supirīna sāṁ, chaɗī nāhu neheṁ,",
+            "pāṁhiṁje maṁjhi paśīna, ta lahīṁ sukhu suhāɠa jo."
+          ],
+          "hi": [
+            "अरे बावली! दर-दर भटककर प्रियतम का हाल क्यों पूछती फिरती है?",
+            "अगर तुझे उसके दर्शन की सच्ची प्यास है तो व्यर्थ बातें व झगड़े मत कर;",
+            "सामी कहते हैं, झूठे नाते छोड़कर अपने असली प्रियतम से प्रेम जोड़—",
+            "और अपने भीतर ही झाँक देख, तभी तुझे सच्चे सुहाग का सुख मिलेगा!"
+          ],
+          "en": [
+            "Wild heart, why run door-to-door asking news of the Beloved?",
+            "If you really thirst to see Him, stop trading noisy chatter;",
+            "Drop hollow attachments and tie love to the true Friend, says Saami—",
+            "Look right inside yourself and taste the joy of sacred marriage!"
+          ],
+          "poetic_hi": "पगली दर-दर क्यों फिरे, पूछे हाल हबीब,\nप्यास दरस की हो अगर, झगड़ा न कर रकीब;\nझूठा नेह छोड़ सुपीर से, जोड़ सामी प्रीत—\nअंतर पैठ निहार ले, सुहाग-सुख की जीत!",
+          "poetic_en": "Restless heart, quit knocking round to ask where Love has gone;\nIf real thirst burns to see His face, stop rambling on and on.\nDrop hollow pulls and bind your love straight to the Friend inside—\nPeek in your own chest, says Saami, joyful as a bride.",
+          "explanation_hi": "प्रियतम का पता बाहर दर-दर पूछने की नहीं, बल्कि भीतर झाँककर सुहाग-सुख पाने की बात है।",
+          "explanation_en": "Stop canvassing doorways for gossip about the Friend; real union opens inside your own chest."
+        },
+        {
+          "uid": "saami_upadesh_alif_026",
+          "sloka_num": 26,
+          "orig_sloka_num": 26,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 231,
+          "pdf_page": 451,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.231 (PDF p.451), Upadesh (Alif) #26",
+          "variants_note": "clean scan on san_0570.pdf p.451; footnote * notes L3 variant",
+          "lines_dev": [
+            "चरिया छॾु चवणु, दमु मारी वहु दम भरा,",
+            "सहजे करि सामी चए, साखीअ जो सुमरणु,",
+            "कॾी वञु कलपित रे, तूं महबति साणु मकणु,",
+            "भउ नकणु ऐं भुषणु, अथे करमु कुतनि जो।"
+          ],
+          "lines_roman": [
+            "cariyā chaɗu cavaṇu, damu mārī vahu dama bharā,",
+            "sahaje kari sāmī cae, sākhīa jo sumaraṇu,",
+            "kaɗī vañu kalapita re, tūṁ mahabati sāṇu makaṇu,",
+            "bhau nakaṇu aiṁ bhukhaṇu, athe karamu kutani jo."
+          ],
+          "hi": [
+            "अरे बावले! व्यर्थ बोलना छोड़ और साँस रोककर (मौन हो) भीतर स्थिर बैठ,",
+            "सामी कहते हैं, सहज भाव से उस साक्षी परमात्मा का सुमिरन कर;",
+            "कल्पना के बिना प्रेम से भीतर की सारी मलिनता निकाल बाहर कर—",
+            "वरना इधर-उधर भय से भागना और भौंकना तो केवल कुत्तों की आदत है!"
+          ],
+          "en": [
+            "Restless soul, hush your talking and sit calmly with steady breath!",
+            "Remember the Witness effortlessly and gently, says Saami;",
+            "Cleanse fantasy away with loving care from deep inside—",
+            "Dashing around barking in fear belongs only to stray dogs!"
+          ],
+          "poetic_hi": "पगले बकना छोड़ दे, दम साध बैठ मौन,\nसामी सहज सुमिरन करे, साखी बिना न कौन;\nकलपित काट महब्बत से, कर दिल साफ-समान—\nडर कर भौंकना-भागना, यह कुत्तों की आन!",
+          "poetic_en": "Hush your chatter, steady breath, and settle down in peace;\nRecall the Witness quietly so anxious storms can cease.\nWith loving hands clear fantasy straight out the inner door—\nBarking and bolting round in fear is just what stray hounds do more.",
+          "explanation_hi": "व्यर्थ बकवास और भय छोड़कर शांत-सहज सुमिरन करने से ही मानव-जीवन की गरिमा सधती है।",
+          "explanation_en": "Quiet breath and gentle remembrance replace barking fear with dignified stillness."
+        },
+        {
+          "uid": "saami_upadesh_alif_027",
+          "sloka_num": 27,
+          "orig_sloka_num": 27,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 231,
+          "pdf_page": 451,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.231 (PDF p.451), Upadesh (Alif) #27",
+          "variants_note": "clean scan on san_0570.pdf p.451; footnotes gloss काथों/भटकना",
+          "lines_dev": [
+            "संसो हिकु पिओ, अची मुंहिंजे जीअ में,",
+            "सामी चए ही सतिगुरु, काथों जगतु थियो,",
+            "बनी ॾेई पाणखे, साखीअ सिदु कियो,",
+            "आहे कीन बिओ, जल बिबुओ जल रे।"
+          ],
+          "lines_roman": [
+            "saṁso hiku pio, acī muṁhiṁje jīa meṁ,",
+            "sāmī cae hī satiguru, kāthoṁ jagatu thiyo,",
+            "banī ɗeī pāṇakhe, sākhīa sidu kiyo,",
+            "āhe kīna bio, jala bibuo jala re."
+          ],
+          "hi": [
+            "मेरे मन में आकर बस एक ही शंका और प्रश्न उठ खड़ा हुआ—",
+            "सामी कहते हैं, यदि सब कुछ सद्गुरु ही है तो यह जगत फिर कहाँ से आ गया?",
+            "तभी स्वयं के भीतर झुककर साक्षी ने यह सत्य सिद्ध कर दिया—",
+            "कि कुछ दूसरा है ही नहीं; यह तो पानी के भीतर पानी का ही बुलबुला है!"
+          ],
+          "en": [
+            "A single stubborn question stepped straight into my heart:",
+            "'If the True Guru is all, says Saami, where did this world come from?'",
+            "Folding inward, the Witness proved the answer clean and plain—",
+            "Nothing second exists at all: just water-bubble inside water!"
+          ],
+          "poetic_hi": "एकै संशय उठ पड़ा, सामी जीअ मझार,\nयदि सब सतगुरु है तो फिर, कहाँ से यह संसार;\nआपा देख साक्षी कहा, सुन ले सत्य-उपाय—\nदूजा कुछ भी है नहीं, जल-बुल्ला जल माहिं!",
+          "poetic_en": "One single question wandered straight inside my listening breast:\n'If True Guru fills everything, where sprouted all the rest?'\nTurning inward, the Witness answered plain as morning sky—\nNo second thing exists: just bubble inside sea rolled by.",
+          "explanation_hi": "जगत कहाँ से आया?—इस परम प्रश्न का उत्तर है कि वह ब्रह्म से भिन्न कोई दूसरी चीज़ नहीं, जल में बुलबुला मात्र है।",
+          "explanation_en": "No separate world ever stood apart from the Guru—only bubble shimmering inside its own water."
+        },
+        {
+          "uid": "saami_upadesh_alif_028",
+          "sloka_num": 28,
+          "orig_sloka_num": 28,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 232,
+          "pdf_page": 452,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.232 (PDF p.452), Upadesh (Alif) #28",
+          "variants_note": "clean high-res scan on san_0570.pdf p.452; boatload-scattering simile",
+          "lines_dev": [
+            "जिअं बेड़ीअ जो पूरु, तिअं लोक कुटुंब जा,",
+            "जनिनि मनिया पांहिंजा, सी थिआ चकनाचूरु,",
+            "समुझे पति सामी चए, तूं अविद्या जो अंकूरु,",
+            "साबितु रखु मूरु, मतां शाहु पुछेई लेखड़ो।"
+          ],
+          "lines_roman": [
+            "jiaṁ beṛīa jo pūru, tiaṁ loka kuṭuṁba jā,",
+            "janini maniyā pāṁhiṁjā, sī thiā cakanācūru,",
+            "samujhe pati sāmī cae, tūṁ avidiyā jo aṁkūru,",
+            "sābitu rakhu mūru, matāṁ śāhu pucheī lekhaṛo."
+          ],
+          "hi": [
+            "जैसे नाव में कुछ देर को इकट्ठे हुए यात्री फिर बिछड़ जाते हैं, वैसे ही घर-परिवार के लोग हैं,",
+            "जिन्हें तूने पक्का अपना मान रखा था, वे सब चकनाचूर होकर बिखर गए;",
+            "सामी कहते हैं, समझकर अविद्या के इस अंकुर को पहचान ले—",
+            "और अपनी असली पूँजी सुरक्षित रख, कहीं बादशाह हिसाब न माँग बैठे!"
+          ],
+          "en": [
+            "Like passengers sharing one ferry, kin and crowd ride briefly together;",
+            "Every tie you claimed as permanent shatters into dust;",
+            "Recognize the sprouting root of ignorance cleanly, says Saami—",
+            "Guard your real capital intact before the King asks for the tally!"
+          ],
+          "poetic_hi": "नैया पूर समान है, लोक-कुटुंब का मेल,\nजिनको माना आपणा, चकनाचूर सो खेल;\nअविद्या अंकुर चीन्ह ले, सामी समझ सुजान—\nमूल-पूँजी साबत रखो, शाह पूछे परमान!",
+          "poetic_en": "Family and crowds are ferry riders parting at the bank;\nAll you claimed as permanently yours crumbles rank on rank.\nSpot ignorance's little sprout before it grows too tall—\nKeep your capital intact before the Sovereign makes the call.",
+          "explanation_hi": "परिवार नाव के यात्रियों जैसा अस्थायी मेल है; सच्ची आत्म-पूँजी सँभालकर रखनी चाहिए।",
+          "explanation_en": "Kindred meet briefly like ferry passengers; guard your true inner capital for the audit."
+        },
+        {
+          "uid": "saami_upadesh_alif_029",
+          "sloka_num": 29,
+          "orig_sloka_num": 29,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 232,
+          "pdf_page": 452,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.232 (PDF p.452), Upadesh (Alif) #29",
+          "variants_note": "clean scan on san_0570.pdf p.452; footnote 1 glosses जगत",
+          "lines_dev": [
+            "छॾी हठु हठी, मिली वञु महबूब सां,",
+            "फ़तो करि फ़ुरसत खे, वेंदअ ॾींहुं लही,",
+            "जाॻी जगु सुपने जो, सामी करि सही,",
+            "मतां पोए रही, होएं वसि वेरिनि जी।"
+          ],
+          "lines_roman": [
+            "chaɗī haṭhu haṭhī, milī vañu mahabūba sāṁ,",
+            "fato kari furasata khe, veṁdaa ɗīṁhuṁ lahī,",
+            "jāɠī jagu supane jo, sāmī kari sahī,",
+            "matāṁ poe rahī, hoeṁ vasi verini jī."
+          ],
+          "hi": [
+            "अरे ज़िद्दी मन! अपनी झूठी ज़िद छोड़ और प्रियतम से मिल जा,",
+            "यह जो फ़ुरसत का समय मिला है इसका पूरा लाभ उठा ले, वरना दिन ढल जाएगा;",
+            "सामी कहते हैं, जागकर इस जगत को एक सपना मानकर ठीक समझ ले—",
+            "ऐसा न हो कि बाद में पछताते हुए तू शत्रुओं (विकारों) के वश में जा पड़े!"
+          ],
+          "en": [
+            "Stubborn mind, drop your pride and go meet the Beloved!",
+            "Seize this open window now before the daylight slips away;",
+            "Wake up and see this world is only a dream, says Saami—",
+            "Lest you linger behind and fall into your enemies' hands!"
+          ],
+          "poetic_hi": "हठ छोड़े मन हठी रे, मिल जा महबूब साथ,\nफ़ुरसत-बेला साध ले, दिन न ढले अनाथ;\nजाग जगत सपने लखा, सामी सत्य-अधार—\nपीछे रह न वश पड़े, बैरी-काम-विकार!",
+          "poetic_en": "Let go stubborn pride and hurry toward the Beloved's door;\nGrab this breathing space before the daylight drops once more.\nWake up and mark this whole wide world a dream, says Saami, clear—\nBefore inner enemies catch you lingering idly here.",
+          "explanation_hi": "ज़िद छोड़ इस वर्तमान अवसर का सदुपयोग कर लेना चाहिए, वरना बाद में विकार हावी हो जाते हैं।",
+          "explanation_en": "Drop stubbornness while grace grants free time; delaying hands control to inner foes."
+        },
+        {
+          "uid": "saami_upadesh_alif_030",
+          "sloka_num": 30,
+          "orig_sloka_num": 30,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 232,
+          "pdf_page": 452,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.232 (PDF p.452), Upadesh (Alif) #30",
+          "variants_note": "clean high-res scan on san_0570.pdf p.452; bridal adornment motif",
+          "lines_dev": [
+            "हठी हठु निवारि, मतां ॾिसीन दुख दुहाॻ जा,",
+            "छॾी खियालु ख़लक़ जो, घरि पांहिंजे में घारि,",
+            "करि सींगारु मिलण जो, पुछी जेडियूं चारि,",
+            "त दोसु अची दरबारि, ॾिए सुखु सुहाॻ जो।"
+          ],
+          "lines_roman": [
+            "haṭhī haṭhu nivāri, matāṁ ɗisīna dukha duhāɠa jā,",
+            "chaɗī khiyālu ḵẖalaqa jo, ghari pāṁhiṁje meṁ ghāri,",
+            "kari sīṁgāru milaṇa jo, puchī jeḍiyūṁ cāri,",
+            "ta dosu acī darabāri, ɗie sukhu suhāɠa jo."
+          ],
+          "hi": [
+            "अरे हठी मन! अपनी ज़िद छोड़, वरना दुहागिन (विरह-पीड़ा) के दुख झेलने पड़ेंगे,",
+            "दुनिया-ख़लक़ की चिंता छोड़ और चुपचाप अपने ही घर (अंतर्मन) में बैठ जा;",
+            "चार समझदार सहेलियों (संतों) से पूछकर प्रियतम-मिलन का शृंगार सजा—",
+            "तब प्रियतम स्वयं तेरे द्वार आकर तुझे अखंड सुहाग का सुख देंगे!"
+          ],
+          "en": [
+            "Obstinate heart, drop your pride lest you taste the grief of abandonment;",
+            "Leave the crowd's opinions alone and rest quiet in your own home;",
+            "Ask four wise friends how to dress yourself for the meeting—",
+            "Then the Friend steps to your gate granting blessed union's joy!"
+          ],
+          "poetic_hi": "हठ छोड़ दे दुहाग-दुख, कहीं न होवे पास,\nख़लक़-ख़याल निकाल घर, निज-अंतर कर वास;\nसखियाँ चार पूछ सजाय, मिलन का शृंगार—\nदिलबर आए द्वार आप, देवे सुहाग-बहार!",
+          "poetic_en": "Drop pride before abandonment delivers bitter ache;\nLet worldly chatter drift outside and stay calm for your sake.\nAsk four wise companions how a bride adorns her frame—\nThen to your gate the Lover walks to crown you in His name.",
+          "explanation_hi": "लोक-चिंता छोड़ संतों के मार्गदर्शन में अंतःकरण का शृंगार करने पर प्रियतम स्वयं द्वार आते हैं।",
+          "explanation_en": "Quiet self-adornment learned from good friends invites the Beloved straight to your doorstep."
+        },
+        {
+          "uid": "saami_upadesh_alif_031",
+          "sloka_num": 31,
+          "orig_sloka_num": 31,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 233,
+          "pdf_page": 453,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.233 (PDF p.453), Upadesh (Alif) #31",
+          "variants_note": "clean scan on san_0570.pdf p.453; servant-of-servants motif",
+          "lines_dev": [
+            "हठी हठु विञाइ, साझर समुझी पांहिंजो,",
+            "दासनि जी दासी थी, सेवा सभु कमाए,",
+            "पाणिआ चई बियाईअ रे, चितु चरणनि सां लाए,",
+            "पिरिनि खे परचाए, मतां रुनाई रही वञीन।"
+          ],
+          "lines_roman": [
+            "haṭhī haṭhu viñāi, sājhara samujhī pāṁhiṁjo,",
+            "dāsani jī dāsī thī, sevā sabhu kamāe,",
+            "pāṇiā caī biyāīa re, citu caraṇani sāṁ lāe,",
+            "pirini khe paracāe, matāṁ runāī rahī vañīna."
+          ],
+          "hi": [
+            "अरे ज़िद्दी! सुबह होते ही (समय रहते) समझकर अपनी अकड़ गँवा दे,",
+            "सेवकों की भी सेविका बनकर सच्ची सेवा की पूँजी कमा ले;",
+            "द्वैत की भावना हटाकर अपना चित्त प्रियतम के चरणों से जोड़ दे—",
+            "और समय रहते अपने पिया को रिझा ले, कहीं रोते ही न रह जाना पड़े!"
+          ],
+          "en": [
+            "Stubborn mind, wake early and shed your stiff pride!",
+            "Become the servant of servants and earn real merit through care;",
+            "Let division go and rest your thoughts at the Beloved's feet—",
+            "Win Him over now lest you sit weeping when it is too late!"
+          ],
+          "poetic_hi": "हठ छोड़ सवेरे समझ, अपनी बिधि-पहचान,\nदासनि दासी बन कमा, सेवा-धन परवान;\nदुइ हटा चित चरण धर, सामी पिया रिझाय—\nकहीं पीछे पछतावते, आँसू न बह जाय!",
+          "poetic_en": "Drop pride at daybreak while your eyes can still read plain;\nServe the servants' servants to earn genuine gain.\nClear duality away and hold His feet in view—\nPlease the Friend today before lone tears fall over you.",
+          "explanation_hi": "समय रहते अहं त्याग, संतों की सेवा और समर्पण ही जीवन की सच्ची कमाई है।",
+          "explanation_en": "Humility expressed as servant-of-servants service earns the Beloved's quiet favor."
+        },
+        {
+          "uid": "saami_upadesh_alif_032",
+          "sloka_num": 32,
+          "orig_sloka_num": 32,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 233,
+          "pdf_page": 453,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.233 (PDF p.453), Upadesh (Alif) #32",
+          "variants_note": "clean high-res scan on san_0570.pdf p.453; worm-in-filth karma simile",
+          "lines_dev": [
+            "जेको दुखाए, संतन सापुरसनि खे,",
+            "सो कीतो पांहिंजो पाणेहीं, जनमनि मंझि पाए,",
+            "जिअं कीड़ो गंद में, नितु लथी खाए,",
+            "साधू छॾाए, त सामी छुटे दुख कों।"
+          ],
+          "lines_roman": [
+            "jeko dukhāe, saṁtana sāpurasani khe,",
+            "so kīto pāṁhiṁjo pāṇehīṁ, janamani maṁjhi pāe,",
+            "jiaṁ kīṛo gaṁda meṁ, nitu lathī khāe,",
+            "sādhū chaɗāe, ta sāmī chuṭe dukha koṁ."
+          ],
+          "hi": [
+            "जो कोई सच्चे संतों और सत्पुरुषों को दुख पहुँचाता है,",
+            "वह जन्म-जन्मांतर अपने ही किए का कड़वा फल स्वयं भोगता रहता है;",
+            "जैसे कीड़ा गंदगी में रहकर नित्य अपमान और घिनौनापन खाता है—",
+            "सामी कहते हैं, केवल वही साधु कृपा करके छुड़ाएँ तभी दुख से छुटकारा मिलता है!"
+          ],
+          "en": [
+            "Whoever brings harm upon true saints and upright sages,",
+            "Reaps their own harvest across round after round of birth;",
+            "Like a worm trapped inside filth chewing daily bitterness—",
+            "Only a saint's mercy can free them from that pain, says Saami!"
+          ],
+          "poetic_hi": "संत-सत्पुरुषों को कभी, जो जन देवे दुख,\nअपना कीता आप ही, भोगत जनम-विमुख;\nगंद बीच कीड़ा ज्यों, नित खाए संताप—\nसाधु छुड़ाएँ सामी तब, मिटे सभी दुख-ताप!",
+          "poetic_en": "Whoever strikes or injures true saints upon their lane,\nEats the crop they sowed themselves through cycles steeped in pain.\nLike worm curled deep in muck chewing bitter daily grief—\nOnly a saint's compassionate hand brings effortless relief.",
+          "explanation_hi": "संतों का अपमान स्वयं अपने पतन का कारण है; उनकी क्षमा और कृपा से ही दुख कटता है।",
+          "explanation_en": "Cruelty toward saints rebounds cleanly on the doer; only grace lifts the soul out."
+        },
+        {
+          "uid": "saami_upadesh_alif_033",
+          "sloka_num": 33,
+          "orig_sloka_num": 33,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 233,
+          "pdf_page": 453,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.233 (PDF p.453), Upadesh (Alif) #33",
+          "variants_note": "clean scan on san_0570.pdf p.453; footnote 1 identifies सेवड़ा as Jain ascetic sect",
+          "lines_dev": [
+            "जोगी संन्यासी, बैरागी पाणिअ घणा,",
+            "नाना भेख जगत में, सेवड़ा उदासी,",
+            "तिनिनि में को हिकड़ो, दरसन जो पियासी,",
+            "जंहिंजो फंदु फासी, सामी कटियो सतिगुरुअ।"
+          ],
+          "lines_roman": [
+            "jogī sanyāsī, bairāgī pāṇia ghaṇā,",
+            "nānā bhekha jagata meṁ, sevaṛā udāsī,",
+            "tinini meṁ ko hikaṛo, darasana jo piyāsī,",
+            "jaṁhiṁjo phaṁdu phāsī, sāmī kaṭiyo satigurua."
+          ],
+          "hi": [
+            "जगत में जोगी, संन्यासी, बैरागी और अनेक भेषधारी बहुत फिरते हैं,",
+            "नाना संप्रदायों में जैन सेवड़े और उदासी साधु भी बहुत मिल जाएँगे;",
+            "पर उनमें कोई एक-आध ही सच्चा दर्शन का प्यासा होता है—",
+            "सामी कहते हैं, जिसके बंधन और फाँसी सद्गुरु ने सचमुच काट दिए हों!"
+          ],
+          "en": [
+            "Yogis, monks, and renunciants crowd the earth in heaps,",
+            "Wearing countless sects' robes—Jain Sevadas and Udasis too;",
+            "Yet among them all, only one rare soul truly thirsts for Vision—",
+            "The one whose noose the True Guru snapped clean, says Saami!"
+          ],
+          "poetic_hi": "जोगी-संन्यासी-बैरागी, फिरें जगत में खूब,\nनाना भेख सेवड़ा-उदासी, पहनें रंग अनूप;\nउनमें कोई इक-आध ही, दरस का पियासा—\nसतगुरु काटी फाँसी उसकी, सामी पूरन-आसा!",
+          "poetic_en": "Yogis, monks, and wanderers walk by in endless lines,\nJain ascetics, Udasis wearing every sect's designs.\nAmong that crowd, just one rare throat truly burns to see—\nWhose iron noose the Guru sliced, says Saami, clean and free.",
+          "explanation_hi": "भेष और संप्रदाय अनेक हैं, परंतु सच्चा साधक वही विरला है जिसे दर्शन की प्यास हो और गुरु ने बंधन काटे हों।",
+          "explanation_en": "Orders and robes abound; real thirst for Vision plus a Guru's liberating cut remain rare."
+        },
+        {
+          "uid": "saami_upadesh_alif_034",
+          "sloka_num": 34,
+          "orig_sloka_num": 34,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 234,
+          "pdf_page": 454,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.234 (PDF p.454), Upadesh (Alif) #34",
+          "variants_note": "clean high-res scan on san_0570.pdf p.454; sharp Vedanta logic",
+          "lines_dev": [
+            "जे तूं जाणी जीअ, त जुड़ियो रहु जगदीस सां,",
+            "जे देही मनी पाण खे, त मरी मिटी थीअ,",
+            "जे तूं आहीं आतमा, त कॾु संसे जो सीउ,",
+            "सामी परचे पीउ, जिअं थिएं राम रसु।"
+          ],
+          "lines_roman": [
+            "je tūṁ jāṇī jīa, ta juṛiyo rahu jagadīsa sāṁ,",
+            "je dehī manī pāṇa khe, ta marī miṭī thīa,",
+            "je tūṁ āhīṁ ātamā, ta kaɗu saṁse jo sīu,",
+            "sāmī parace pīu, jiaṁ thieṁ rāma rasu."
+          ],
+          "hi": [
+            "यदि तू स्वयं को जीव समझता है तो फिर जगदीश से सदा जुड़ा रह,",
+            "यदि तू खुद को केवल यह देह मानता है तो मरकर मिट्टी हो जा;",
+            "और यदि तू स्वयं को शुद्ध आत्मा मानता है तो संदेह का सारा शीत-भ्रम निकाल दे—",
+            "सामी कहते हैं, उस परम प्रिय से मिलकर तू स्वयं राम-रस बन जा!"
+          ],
+          "en": [
+            "If you think you are a soul, stay joined to the Lord of Worlds;",
+            "If you think you are just this body, die and turn into dust;",
+            "If you know you are pure Self, drop the chill of every doubt—",
+            "Meet the Beloved directly and turn into Ram-nectar, says Saami!"
+          ],
+          "poetic_hi": "जीव समझ तो जुड़ रहा, जगदीश के ही साथ,\nदेह माने तो मिट्टी हो, मर जायगी अनाथ;\nआत्मा है तो काढ़ दे, सब संशय की सीत—\nसामी मिल पीयूष से, हो राम-रस अतीत!",
+          "poetic_en": "Think you're a soul? Stay fastened to the Master of the earth;\nThink you're flesh? Return to dust and forfeit all your worth.\nKnow you're Self? Shake off the frost of every lingering doubt—\nEmbrace the Friend until you taste pure Ram-nectar throughout.",
+          "explanation_hi": "जीव-भाव में भक्ति, देह-भाव में नश्वरता, और आत्म-भाव में संशय-रहित राम-रस—यही तीन दृष्टियों का स्पष्ट निर्णय है।",
+          "explanation_en": "Soul calls for devotion, flesh ends in dust, and Self leaves zero doubt—becoming Ram-nectar."
+        },
+        {
+          "uid": "saami_upadesh_alif_035",
+          "sloka_num": 35,
+          "orig_sloka_num": 35,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 234,
+          "pdf_page": 454,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.234 (PDF p.454), Upadesh (Alif) #35",
+          "variants_note": "clean scan on san_0570.pdf p.454; bridal union inside the palace",
+          "lines_dev": [
+            "दरि दरि कीम निहारि, चरी चेतनु वर खे,",
+            "अथे मंझि महल जी, तूं अविद्या परमु निवारि,",
+            "करि सींगारु मिलण जो, पुछी जेडियूं चारि,",
+            "ग़जी घोटु कंवारु, सामी माणे सेज सुख।"
+          ],
+          "lines_roman": [
+            "dari dari kīma nihāri, carī cetanu vara khe,",
+            "athe maṁjhi mahala jī, tūṁ avidiyā paramu nivāri,",
+            "kari sīṁgāru milaṇa jo, puchī jeḍiyūṁ cāri,",
+            "ġajī ghoṭu kaṁvāru, sāmī māṇe seja sukha."
+          ],
+          "hi": [
+            "अरे बावली! अपने चेतन वर को बाहर दरवाज़े-दरवाज़े मत खोजती फिर,",
+            "वह तो इसी महल के भीतर बैठा है — बस तू अविद्या का भ्रम हटा दे;",
+            "चार समझदार सखियों (संतों) से पूछकर मिलन का शृंगार कर—",
+            "और, सामी कहते हैं, वह नित्य-नूतन दूल्हा तुझे अपनी सेज का अखंड सुख देगा!"
+          ],
+          "en": [
+            "Wild bride, quit scanning door after door for your living Groom!",
+            "He waits right inside this palace—just clear ignorance's fog;",
+            "Ask four wise friends how to deck yourself for the meeting—",
+            "Meet the ever-fresh Bridegroom and revel on His bed, says Saami!"
+          ],
+          "poetic_hi": "दर-दर पगली क्या तके, चेतन वर की बाट,\nइसी महल के बीच है, अविद्या-भ्रम को काट;\nचार सखियाँ पूछ सजा, मिलन-शृंगार सुजान—\nसामी मिल वर-कँवार संग, माणे सेज महान!",
+          "poetic_en": "Quit scanning lane by lane for the Groom of pure daylight;\nHe stays inside this very house—just sweep away the blight.\nAsk four wise friends to dress your hair for union without end—\nAnd share the bed of joy, says Saami, with your ageless Friend.",
+          "explanation_hi": "भीतर बैठे चेतन वर से मिलन हेतु बाहर भटकना छोड़ अविद्या मिटानी होती है।",
+          "explanation_en": "Clear ignorance's fog and dress within; your Groom has waited inside the palace all along."
+        },
+        {
+          "uid": "saami_upadesh_alif_036",
+          "sloka_num": 36,
+          "orig_sloka_num": 36,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 234,
+          "pdf_page": 454,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.234 (PDF p.454), Upadesh (Alif) #36",
+          "variants_note": "clean scan on san_0570.pdf p.454; footnotes gloss भेद/अहंकार",
+          "lines_dev": [
+            "देहीअ मंझी देउ, अथे देहीअ देहु में,",
+            "समुझे ॾिसु सामी चए, तूं गुरगम अहो भेउ,",
+            "त अविद्या जो अहंमेउ, मिटी वञेई मन मूं।"
+          ],
+          "lines_roman": [
+            "dehīa maṁjhī deu, athe dehīa dehu meṁ,",
+            "samujhe ɗisu sāmī cae, tūṁ guragama aho bheu,",
+            "ta avidiyā jo ahaṁmeu, miṭī vañeī mana mūṁ."
+          ],
+          "hi": [
+            "इस देह के भीतर ही स्वयं देव (ईश्वर) बसता है और इस शरीर में वह प्रत्यक्ष है,",
+            "सामी कहते हैं, तू गुरुगम का यह सूक्ष्म रहस्य समझकर देख ले;",
+            "तभी अविद्या से पैदा हुआ सारा अहंकार तेरे मन से स्वतः मिट जाएगा!"
+          ],
+          "en": [
+            "God dwells right inside this body—present in the very frame!",
+            "Grasp this subtle Guru-secret directly for yourself, says Saami;",
+            "And the stubborn pride born of ignorance melts clean off the mind!"
+          ],
+          "poetic_hi": "देही बीच है देव रे, देही बीच निहार,\nगुरगम का यह भेद सुन, सामी ले उच्चार;\nअविद्या का अहंकार सब, मिट जाए तत्काल!",
+          "poetic_en": "The God you seek lives inside this clay—right here inside the chest;\nTake home the Guru's quiet clue and put it to the test.\nThen pride born from ignorance melts softly out of sight.",
+          "explanation_hi": "परमात्मा शरीर से बाहर नहीं, इसी के भीतर विद्यमान है—इस ज्ञान से अहंकार तत्काल मिटता है।",
+          "explanation_en": "Knowing the Divine dwells right inside the body dissolves ego's proud shell instantly."
+        },
+        {
+          "uid": "saami_upadesh_alif_037",
+          "sloka_num": 37,
+          "orig_sloka_num": 37,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 235,
+          "pdf_page": 455,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.235 (PDF p.455), Upadesh (Alif) #37",
+          "variants_note": "clean high-res scan on san_0570.pdf p.455; rope-snake illusion",
+          "lines_dev": [
+            "नाहक़ु मनु न हारि, नांगु ॾिसी लोड़ीअ में,",
+            "कलिपत कॾी जीअ मूं, तूं निरमलु नैन निहारि,",
+            "पांहिंजो पाणु संभारि, त सामी मिलें सरूप खे।"
+          ],
+          "lines_roman": [
+            "nāhaqu manu n hāri, nāṁgu ɗisī loṛīa meṁ,",
+            "kalipata kaɗī jīa mūṁ, tūṁ niramalu naina nihāri,",
+            "pāṁhiṁjo pāṇu saṁbhāri, ta sāmī mileṁ sarūpa khe."
+          ],
+          "hi": [
+            "रस्सी में साँप देखकर व्यर्थ ही अपना मन और हिम्मत मत हार,",
+            "अपने जीव से कल्पना निकालकर निर्मल आँखों से ज़रा साफ़-साफ़ देख;",
+            "स्वयं अपने-आपको सँभाल ले — सामी कहते हैं, तभी तू अपने स्वरूप से मिल जाएगा!"
+          ],
+          "en": [
+            "Do not lose heart for nothing mistaking a coiled rope for a snake;",
+            "Clear imagination out of your mind and look with clean eyes;",
+            "Gather yourself back home and meet your own true Being, says Saami!"
+          ],
+          "poetic_hi": "नाहक मन न हार रे, रस्सी देख म साँप,\nकलपित काढ़ निर्मल नयन, देख साफ सब आप;\nसंभाल स्वयं सामी मिलो, निज-सरूप-आलाप!",
+          "poetic_en": "Don't lose your nerve mistaking a dry rope for a viper's bite;\nSweep fancy from your heart and look straight in with honest sight.\nCollect yourself, says Saami—meet your own unbroken face.",
+          "explanation_hi": "भ्रम से रस्सी को साँप मानने की घबराहट निर्मल दृष्टि आते ही मिटकर आत्म-दर्शन बनती है।",
+          "explanation_en": "Fear vanishes the instant clean sight sees the rope for what it always was."
+        },
+        {
+          "uid": "saami_upadesh_alif_038",
+          "sloka_num": 38,
+          "orig_sloka_num": 38,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 235,
+          "pdf_page": 455,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.235 (PDF p.455), Upadesh (Alif) #38",
+          "variants_note": "clean high-res scan on san_0570.pdf p.455",
+          "lines_dev": [
+            "सामी तूं समुझाइ, गुरगम पांहिंजो पाण खे,",
+            "पाणी सुखु सरूप जो, दरि दरि कीम भुलाए,",
+            "मतां मन जे भाउ, वही वञीं वह में।"
+          ],
+          "lines_roman": [
+            "sāmī tūṁ samujhāi, guragama pāṁhiṁjo pāṇa khe,",
+            "pāṇī sukhu sarūpa jo, dari dari kīma bhulāe,",
+            "matāṁ mana je bhāu, vahī vañīṁ vaha meṁ."
+          ],
+          "hi": [
+            "सामी कहते हैं, तू गुरुगम के सहारे अपने-आपको भली-भाँति समझा ले,",
+            "निज-स्वरूप का सुख पाने के लिए दर-दर भटकना और भूलना छोड़ दे;",
+            "ऐसा न हो कि मन की मौज के पीछे बहकर तू इस भव-धारा में ही बह जाए!"
+          ],
+          "en": [
+            "Teach yourself cleanly through Guru-wisdom, says Saami;",
+            "Stop wandering door-to-door missing the bliss of pure Being;",
+            "Lest drifting after fickle moods sweeps you right downstream!"
+          ],
+          "poetic_hi": "सामी आप समझाइ ले, गुरगम अपनी रीत,\nदर-दर भूल भटक नहीं, निज-सुख की यह जीत;\nमन की चाल बहा न दे, भव-धारा विपरीत!",
+          "poetic_en": "Coach your own heart squarely with the Guru's steady cue;\nQuit trailing door to door for joy that lives right under you,\nBefore a fickle mood sweeps all your footing down the tide.",
+          "explanation_hi": "भीतर स्थित स्वरूप-सुख को छोड़कर बाहर भटकने से मन भव-प्रवाह में बह जाता है।",
+          "explanation_en": "Chasing moods door-to-door drifts you past the simple joy already inside."
+        },
+        {
+          "uid": "saami_upadesh_alif_039",
+          "sloka_num": 39,
+          "orig_sloka_num": 39,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 235,
+          "pdf_page": 455,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.235 (PDF p.455), Upadesh (Alif) #39",
+          "variants_note": "clean high-res scan on san_0570.pdf p.455",
+          "lines_dev": [
+            "नकी आलु न सलु, सामी सिक पिरीन जी,",
+            "नकी धारी बलु खे, नकी थीअ निबलु,",
+            "अण हूंदे अविद्या जो, तूं विचूं कॾु खललु,",
+            "अठी पहर अचलु, जुड़ियो रहु जगदीस सां।"
+          ],
+          "lines_roman": [
+            "nakī ālu n salu, sāmī sika pirīna jī,",
+            "nakī dhārī balu khe, nakī thīa nibalu,",
+            "aṇa hūṁde avidiyā jo, tūṁ vicūṁ kaɗu khalalu,",
+            "aṭhī pahara acalu, juṛiyo rahu jagadīsa sāṁ."
+          ],
+          "hi": [
+            "सामी कहते हैं, प्रियतम की सच्ची लगन के बिना कोई जड़ या फल (औलाद/दुनियावी लाभ) काम नहीं आता,",
+            "न अपनी ताक़त पर घमंड कर और न बिल्कुल कमज़ोर पड़कर हिम्मत हार;",
+            "अपने भीतर से इस अवास्तविक अविद्या की सारी हलचल निकाल फेंक—",
+            "और आठों पहर अचल होकर एकमात्र जगदीश से जुड़ा रह!"
+          ],
+          "en": [
+            "Without love for the Beloved, neither kin nor worldly crop avails, says Saami;",
+            "Do not strut in brute strength nor collapse faint and helpless;",
+            "Clear the phantom clutter of ignorance straight out from within—",
+            "And stay steadily joined to the Lord of Worlds every watch of day!"
+          ],
+          "poetic_hi": "न की कुल न छल टिके, सामी प्रीत-विहीन,\nन बल-दर्प दिखा कभी, न हो निर्बल-दीन;\nअसत् अविद्या काढ़ दे, अंतर सकल ख़लल—\nआठों पहर जगदीश संग, जुड़ा रहे तू अचल!",
+          "poetic_en": "Without love for the Friend, no clan or crop amounts to much;\nSkip bragging on your strength, yet never drop to timid crutch.\nSweep phantom ignorance clean out of every corner's space—\nStay bound unmoved to the World-Lord round all eight watches' pace.",
+          "explanation_hi": "बल-दर्प और दीनता दोनों से ऊपर उठ, अविद्या का शोर मिटाकर आठों पहर ईश्वर में स्थिर रहना चाहिए।",
+          "explanation_en": "Avoid both pride and despair; clear ignorant noise and remain steadily anchored in God."
+        },
+        {
+          "uid": "saami_upadesh_alif_040",
+          "sloka_num": 40,
+          "orig_sloka_num": 40,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 236,
+          "pdf_page": 456,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.236 (PDF p.456), Upadesh (Alif) #40",
+          "variants_note": "clean high-res scan on san_0570.pdf p.456; pair with #41",
+          "lines_dev": [
+            "नकी कथि गियानु, नकी धारिजु मोन खे,",
+            "नकी घुमु घरनि में, नकी धरि धियानु,",
+            "समुझे रे सामी चए, अथे सभु ईमानु,",
+            "पाणी पदु निरबाणु, तूं मिली महाजननि सां।"
+          ],
+          "lines_roman": [
+            "nakī kathi giyānu, nakī dhāriju mona khe,",
+            "nakī ghumu gharani meṁ, nakī dhari dhiyānu,",
+            "samujhe re sāmī cae, athe sabhu īmānu,",
+            "pāṇī padu nirabāṇu, tūṁ milī mahājanani sāṁ."
+          ],
+          "hi": [
+            "न तो कोरा ज्ञान बघार और न ही दिखावे का मौन धारण कर,",
+            "न घर-घर भटकता फिर और न ही नक़ली ध्यान लगाकर बैठ;",
+            "सामी कहते हैं, ज़रा समझ ले — सच्चा विश्वास (ईमान) ही सब कुछ है—",
+            "और महापुरुषों से मिलकर तू उस परम निर्वाण-पद को प्राप्त कर ले!"
+          ],
+          "en": [
+            "Neither spout book-knowledge nor put on a stiff vow of silence;",
+            "Neither roam house to house nor stage forced meditation poses;",
+            "Understand cleanly, says Saami—genuine faith holds everything—",
+            "Join truly great souls and receive the quiet seat of Nirvana!"
+          ],
+          "poetic_hi": "न कोरा ज्ञान बघार तू, न मौन-व्रत दिखाव,\nन घर-घर घूम भटक रे, न ध्यान-पाखंड लगाव;\nसामी समझ यही सार है, सच्चा एक ईमान—\nमहाजनन संग मिल पाए, अमल परम-निर्वाण!",
+          "poetic_en": "Quit lecturing on wisdom, quit putting silence on for show,\nQuit tramping house to house or striking trances none can know.\nReal trust is the whole secret, says Saami, plain and straight—\nMeet noble saints and step right through Nirvana's quiet gate.",
+          "explanation_hi": "बौद्धिक बड़बोलेपन, हठ-मौन और पाखंडी ध्यान से परे सच्ची श्रद्धा और संत-संग ही निर्वाण देता है।",
+          "explanation_en": "Skip performed silence and showy trance; honest faith beside great souls opens liberation."
+        },
+        {
+          "uid": "saami_upadesh_alif_041",
+          "sloka_num": 41,
+          "orig_sloka_num": 41,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 236,
+          "pdf_page": 456,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.236 (PDF p.456), Upadesh (Alif) #41",
+          "variants_note": "clean high-res scan on san_0570.pdf p.456; middle-way stillness",
+          "lines_dev": [
+            "नकी गुदड़ पा, नकी खाउ न भुख मरु,",
+            "नकी सुमु न जाॻु खे, नकी चुपु ॻाल्हाइ,",
+            "जिते तूं मां नांहि का, लोड़ी लहु सा जाइ,",
+            "त सामी बोले भाउ, सुतह मिलनी सुपिरीन।"
+          ],
+          "lines_roman": [
+            "nakī gudaṛa pā, nakī khāu n bhukha maru,",
+            "nakī sumu n jāɠu khe, nakī cupu ɠālhāi,",
+            "jite tūṁ māṁ nāṁhi kā, loṛī lahu sā jāi,",
+            "ta sāmī bole bhāu, sutaha milanī supirīna."
+          ],
+          "hi": [
+            "न तो दिखावे के लिए गुदड़ी ओढ़, न अति भोग कर और न ही भूखों मर,",
+            "न तो दिन-रात सोता रह और न ज़बरदस्ती जागने या चुप रहने का ढोंग रच;",
+            "बस उस ठौर को खोज ले जहाँ 'तू' और 'मैं' का नामोनिशान नहीं रहता—",
+            "सामी कहते हैं, वहाँ प्रेम-भाव से बोलते ही प्रियतम सहज ही मिल जाएँगे!"
+          ],
+          "en": [
+            "Neither don patched rags, nor gorge, nor starve yourself to death;",
+            "Neither sleep life away nor force stiff vigils and mute vows;",
+            "Seek out the one place where 'you' and 'I' cease to exist—",
+            "And there, speaking in love, the Beloved meets you effortlessly, says Saami!"
+          ],
+          "poetic_hi": "न गुदड़ी पहन न भूख मर, न अति भोग बढ़ाव,\nन सोता रह न हठ-जाग, न मौन-रट दिखाव;\nजहाँ न 'तू' न 'मैं' रहे, खोज वही बस ठौर—\nप्रेम-बोल सामी कहे, सहज मिलें सिरमौर!",
+          "poetic_en": "Skip beggar rags, skip stuffing, skip starving till you sway,\nSkip endless sleep, forced vigils, and rehearsed silent play.\nFind that clean ground where 'you' and 'I' evaporate from sight—\nSpeak warmly there, says Saami, and the Friend greets you outright.",
+          "explanation_hi": "सामी का मध्यम मार्ग: अति भोग व अति तप दोनों छोड़ 'तू-मैं' से मुक्त भूमि में सहज मिलन।",
+          "explanation_en": "Walk the middle way past indulgence and torture straight to where 'you' and 'I' drop."
+        },
+        {
+          "uid": "saami_upadesh_alif_042",
+          "sloka_num": 42,
+          "orig_sloka_num": 42,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 236,
+          "pdf_page": 456,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.236 (PDF p.456), Upadesh (Alif) #42",
+          "variants_note": "clean high-res scan on san_0570.pdf p.456; sharp critique of idol-worship over living Consciousness",
+          "lines_dev": [
+            "पूजीं कोह पथरु, तूं चरिया चेतन खे छॾी,",
+            "जंहिं साधनि सिध किआ, तंहिंजी करि नज़रि,",
+            "साखी बोली सभु में, तो वियापकु चराचरु,",
+            "सामी अजरु अमरु, छॾी पूज म पिंड खे।"
+          ],
+          "lines_roman": [
+            "pūjīṁ koha patharu, tūṁ cariyā cetana khe chaɗī,",
+            "jaṁhiṁ sādhani sidha kiā, taṁhiṁjī kari nazari,",
+            "sākhī bolī sabhu meṁ, to viyāpaku carācaru,",
+            "sāmī ajaru amaru, chaɗī pūja ma piṁḍa khe."
+          ],
+          "hi": [
+            "अरे बावले! जीवंत चेतन को छोड़कर तू जड़ पत्थर की पूजा क्यों करता फिरता है?",
+            "जिसे सच्चे साधकों ने सिद्ध किया, उसी पर अपनी दृष्टि टिकाकर देख;",
+            "वह साक्षी सबके भीतर बोलता है और चर-अचर में सर्वत्र व्याप्त है—",
+            "सामी कहते हैं, वह अजर-अमर है; उसे छोड़कर केवल शरीर या मूर्ति की पूजा मत कर!"
+          ],
+          "en": [
+            "Wild heart, why bow to dead stone while ignoring living Awareness?",
+            "Fix your sight on the very One whom realized sages proved!",
+            "That Witness speaks inside everyone and fills moving and still alike—",
+            "Ageless and undying, says Saami—never abandon Him to worship clay!"
+          ],
+          "poetic_hi": "पत्थर पूजे बावरे, चेतन आपा त्याग,\nसाधुओं ने सिद्ध किया, उस पर दृष्टि लाग;\nसाखी बोले चर-अचर, व्यापक सब घट-माहिं—\nअजर-अमर सामी तज, पूजे पिंड मुसाहिं!",
+          "poetic_en": "Why bow before cold quarry stone while skipping living Light?\nLook straight where proven seekers fixed their clear and steady sight.\nThe Witness speaks in moving things and quiet rocks the same—\nAgeless, undying, never left to serve a mortal frame.",
+          "explanation_hi": "कबीर की तरह सामी भी जड़ मूर्ति-पूजा से ऊपर उठकर सर्वव्यापी जीवंत चेतन की उपासना पर बल देते हैं।",
+          "explanation_en": "Echoing Kabir, Saami turns worship away from dead stone toward living, everywhere-present Awareness."
+        },
+        {
+          "uid": "saami_upadesh_alif_043",
+          "sloka_num": 43,
+          "orig_sloka_num": 43,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 237,
+          "pdf_page": 457,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.237 (PDF p.457), Upadesh (Alif) #43",
+          "variants_note": "clean scan on san_0570.pdf p.457; footnote 1 glosses दही-जामण (curd starter)",
+          "lines_dev": [
+            "कंहिं कीन खटी, भगति गुर विसाह रे,",
+            "करम धरम मत मोह में, वता जीअ वही,",
+            "समझे ॾिसु सामी चए, तूं करे संद सही,",
+            "जमी किअं दही, साखीअ सनियाणा रे।"
+          ],
+          "lines_roman": [
+            "kaṁhiṁ kīna khaṭī, bhagati gura visāha re,",
+            "karama dharama mata moha meṁ, vatā jīa vahī,",
+            "samajhe ɗisu sāmī cae, tūṁ kare saṁda sahī,",
+            "jamī kiaṁ dahī, sākhīa saniyāṇā re."
+          ],
+          "hi": [
+            "गुरु में अटूट विश्वास के बिना किसी ने भी सच्ची भक्ति नहीं कमाई,",
+            "कोरे कर्म-धर्म और मतों के मोह में पड़कर जीव व्यर्थ ही बहते रहे;",
+            "सामी कहते हैं, ज़रा समझकर सही मर्म को जान ले—",
+            "भला दही के जामण (साक्षी-बोध) के बिना दूध कभी जमता है क्या?"
+          ],
+          "en": [
+            "Nobody ever won real devotion without trusting the Guru;",
+            "Stranded in rites, sects, and clinging, souls just drift along;",
+            "Understand the sharp point squarely, says Saami—",
+            "How could milk ever set into curd without the living starter?"
+          ],
+          "poetic_hi": "गुर-विश्वास बिना कभी, भक्ति न कोई पाय,\nकरम-धरम-मत-मोह में, जीउ रहा बह जाय;\nसामी समझ सच संद को, देख मन में धार—\nदही बिना जामण जमे, कहो किअं संसार!",
+          "poetic_en": "Without true trust inside the Guru, devotion gains no root;\nRitual sects and clinging only keep souls drifting mute.\nCatch the straight lesson, says Saami, before your chance is done—\nNo bowl of milk turns firm into curd without the starter spun.",
+          "explanation_hi": "जैसे दूध को जमाने हेतु जामण आवश्यक है, वैसे ही कर्म-धर्म को सार्थक करने हेतु गुरु-विश्वास रूपी साक्षी-बोध आवश्यक है।",
+          "explanation_en": "Like yogurt starter setting milk, Guru-trust transforms dry ritual into living devotion."
+        },
+        {
+          "uid": "saami_upadesh_alif_044",
+          "sloka_num": 44,
+          "orig_sloka_num": 44,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 237,
+          "pdf_page": 457,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.237 (PDF p.457), Upadesh (Alif) #44",
+          "variants_note": "clean scan on san_0570.pdf p.457; footnote 2 glosses बोई/फ़सल",
+          "lines_dev": [
+            "पांदु पलइ पाई, सेको बीजिओ पांहिंजो,",
+            "इहा राह असल जी, छॾे नाकरु नाहीं,",
+            "सतिगुरु पांहिंजी सिक खे, सामी समुझाई,",
+            "जाॻाई लाही, अविद्या फास गिचीअ मूं।"
+          ],
+          "lines_roman": [
+            "pāṁdu palai pāī, seko bījio pāṁhiṁjo,",
+            "ihā rāha asala jī, chaɗe nākaru nāhīṁ,",
+            "satiguru pāṁhiṁjī sika khe, sāmī samujhāī,",
+            "jāɠāī lāhī, avidiyā phāsa gicīa mūṁ."
+          ],
+          "hi": [
+            "अपने आँचल में सँभालकर जो कुछ तूने बोया वही तेरी अपनी फ़सल है,",
+            "असली मार्ग यही है — अकर्मण्य या आलसी होकर इसे मत छोड़;",
+            "सामी कहते हैं, सच्ची लगन वाले को सद्गुरु स्वयं समझाते हैं—",
+            "और जगाकर गले में पड़ी अविद्या की फाँसी उतार फेंकते हैं!"
+          ],
+          "en": [
+            "Gather your own harvest carefully in the hem of your shawl—you reap what you sowed!",
+            "That is the honest road; refuse to shrug it off with excuses;",
+            "To sincere longing, the True Guru explains everything plainly, says Saami—",
+            "Waking you up to slip ignorance's noose right off your neck!"
+          ],
+          "poetic_hi": "पांदु पल्लै जो बोया, काट वही निज-खेत,\nअसली राह यह छोड़ मत, बिन नाकरु-अचेत;\nसिक-वंत को सतगुरु सदा, सामी दें समझाय—\nजाग गले अविद्या-फंदा, तुरंत दें लहाय!",
+          "poetic_en": "Hold out your shawl to gather straight the exact grain you threw—\nNo lazy shrugging bends the road that actually rings true.\nFor faithful longing, the Guru speaks plain as morning light,\nAnd wakes you up to slip the noose off cleanly from your throat.",
+          "explanation_hi": "अपने कर्मों का उत्तरदायित्व स्वीकार कर लगन रखने पर सद्गुरु गले से अविद्या का फंदा उतार देते हैं।",
+          "explanation_en": "Owning your sowing and keeping real longing invites the Guru to lift ignorance's noose."
+        },
+        {
+          "uid": "saami_upadesh_alif_045",
+          "sloka_num": 45,
+          "orig_sloka_num": 45,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 237,
+          "pdf_page": 457,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.237 (PDF p.457), Upadesh (Alif) #45",
+          "variants_note": "clean scan on san_0570.pdf p.457; footnote 3-4 gloss बुलबुले (bubbles)",
+          "lines_dev": [
+            "पाणी लकाई बूंद खे, सा बूंद रूप पाणी,",
+            "पाणी अथे पपोड़ा, पपोड़ा पाणी,",
+            "सूखम संद पिरीन जी, कंहिं जाणाई जाणी,",
+            "मौज लनी माणे, घड़ी लंघिया जे घेहर कों।"
+          ],
+          "lines_roman": [
+            "pāṇī lakāī būṁda khe, sā būṁda rūpa pāṇī,",
+            "pāṇī athe papoṛā, papoṛā pāṇī,",
+            "sūkhama saṁda pirīna jī, kaṁhiṁ jāṇāī jāṇī,",
+            "mauja lanī māṇe, ghaṛī laṁghiyā je ghehara koṁ."
+          ],
+          "hi": [
+            "पानी ने ही अपने भीतर बूँद को छिपा रखा है और वह बूँद भी वास्तव में पानी का ही रूप है,",
+            "पानी ही बुलबुले (पपोड़े) बन जाता है और बुलबुले फिर पानी ही हैं;",
+            "प्रियतम के इस अति सूक्ष्म रहस्य को किसी ज्ञाता ने ही ठीक पहचाना है—",
+            "और जो इस गहराई को पार कर गए वे सदा आनंद की मौज भोगते रहते हैं!"
+          ],
+          "en": [
+            "Water hides the drop inside itself, and that drop is pure water;",
+            "Water becomes the shimmering bubble, and the bubble stays water;",
+            "Only a rare knowing soul grasps this subtle twist of the Beloved—",
+            "Those who cross that deep moment revel in gladness forever!"
+          ],
+          "poetic_hi": "पाणी बूँद छिपा रखे, बूँद रूप सब नीर,\nपाणी ही बुलबुला बना, बुलबुला जल गंभीर;\nसूक्ष्म संद पीतम तणी, विरले लखी अछूत—\nघड़ी लाँघ मौजें करें, गए गहराई पूत!",
+          "poetic_en": "The ocean tucks each drop inside; each drop stays pure sea-flow;\nWater puffs into bubbles, and back to sea they go.\nRare is the eye that sees the Lover's subtle twist unfold—\nOnce past that deep split-second, joy turns endless to behold.",
+          "explanation_hi": "जैसे पानी, बूँद और बुलबुले अभिन्न हैं, वैसे ही जीव और परमात्मा में केवल रूप-नाम का अंतर है।",
+          "explanation_en": "Drop, bubble, and ocean never separate; seeing that subtle oneness unlocks lasting joy."
+        },
+        {
+          "uid": "saami_upadesh_alif_046",
+          "sloka_num": 46,
+          "orig_sloka_num": 46,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 238,
+          "pdf_page": 458,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.238 (PDF p.458), Upadesh (Alif) #46",
+          "variants_note": "clean high-res scan on san_0570.pdf p.458",
+          "lines_dev": [
+            "करे भाउ भगति, सामी तरु संसारु तूं,",
+            "बेड़ी करि विसाह जी, चपो महबति मति,",
+            "सतिगुरु पुरखु मलाहु करि, पतणु कॾु कुमति,",
+            "साखी जाणी सभु, त पहुंचें पारि परम कों।"
+          ],
+          "lines_roman": [
+            "kare bhāu bhagati, sāmī taru saṁsāru tūṁ,",
+            "beṛī kari visāha jī, capo mahabati mati,",
+            "satiguru purakhu malāhu kari, pataṇu kaɗu kumati,",
+            "sākhī jāṇī sabhu, ta pahuṁceṁ pāri parama koṁ."
+          ],
+          "hi": [
+            "सामी कहते हैं, प्रेम-भाव और सच्ची भक्ति करके तू इस संसार से तर जा,",
+            "विश्वास की नाव बना ले और प्रेम व विवेक के चप्पू हाथ में थाम ले;",
+            "परम पुरुष सद्गुरु को अपना मल्लाह बना और दुर्मति को घाट से बाहर निकाल दे—",
+            "सब कुछ में एक साक्षी को पहचान, तभी तू उस परम पार किनारे पहुँच जाएगा!"
+          ],
+          "en": [
+            "Cross safely past the world through loving devotion, says Saami;",
+            "Carve your hull out of trust, with love and clear wit as your oars;",
+            "Let the True Guru captain your boat and toss dull pride off the dock—",
+            "Know one Witness everywhere and step ashore on the supreme bank!"
+          ],
+          "poetic_hi": "भाव-भगति से तर जा तू, सामी यह संसार,\nबेड़ी रच विश्वास की, प्रेम-मति पतवार;\nसतगुरु को मल्लाह कर, कुमति घाट से काट—\nसाखी लख सब ओर में, पहुँचे परम के बाट!",
+          "poetic_en": "Ride warm devotion straight across this ocean, says Saami;\nBuild trust into a sturdy hull, pull love and wit for oars.\nHand the rudder to the Guru, push dull pride off the pier—\nSee one Witness everywhere and land on Heaven's shore.",
+          "explanation_hi": "विश्वास की नाव, प्रेम-विवेक के चप्पू और सद्गुरु-मल्लाह से भवसागर सहज ही पार होता है।",
+          "explanation_en": "Trust, love, reason, and a True Guru at the tiller carry any seeker safely across."
+        },
+        {
+          "uid": "saami_upadesh_alif_047",
+          "sloka_num": 47,
+          "orig_sloka_num": 47,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 238,
+          "pdf_page": 458,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.238 (PDF p.458), Upadesh (Alif) #47",
+          "variants_note": "clean scan on san_0570.pdf p.458; footnotes note variants",
+          "lines_dev": [
+            "पूरण पुरख चियो, वचनु हिकु विसराम जो,",
+            "सामी ॼाणु कूड़ु सभु, कलिपत जो कियो,",
+            "जिअं सुखु सपने जो, जाॻणे कीन रहियो,",
+            "साखी तहियो तहियो, अथे आदि जुगादि जो।"
+          ],
+          "lines_roman": [
+            "pūraṇa purakha ciyo, vacanu hiku visarāma jo,",
+            "sāmī ʝāṇu kūṛu sabhu, kalipata jo kiyo,",
+            "jiaṁ sukhu sapane jo, jāɠaṇe kīna rahiyo,",
+            "sākhī tahiyo tahiyo, athe ādi jugādi jo."
+          ],
+          "hi": [
+            "पूर्ण पुरुष (सद्गुरु) ने परम विश्राम का बस एक ही अमूल्य वचन कह दिया:",
+            "सामी कहते हैं, इस कल्पना से रचे पूरे प्रसार को झूठा जान ले;",
+            "जैसे सपने का सुख जागने पर तनिक भी नहीं टिकता—",
+            "वैसा ही केवल एक साक्षी तत्व ही आदि और जुगादि से ज्यों-का-त्यों विद्यमान है!"
+          ],
+          "en": [
+            "The Complete Master offered one single sentence of deep rest:",
+            "Recognize every projected show as untrue, says Saami;",
+            "Just as dream-pleasures leave zero trace the second you awake—",
+            "Only the unchanged Witness stands across all ages without end!"
+          ],
+          "poetic_hi": "पूरण पुरख ने कह दिया, इक वचन विश्राम,\nसामी झूठा जान सब, कलपित का सब काम;\nज्यों सपने का सुख गया, जागते क्षण माहिं—\nसाखी वही आदि-जुगादि, अचल रहा निजाहिं!",
+          "poetic_en": "One sentence of pure rest dropped from the finished Master's lips:\nCall every painted fiction false as shifting moonlight slips.\nThe way dream-pleasures vanish clean the blink you wake at dawn—\nOnly the Witness stays intact from age to age rolled on.",
+          "explanation_hi": "जागने पर स्वप्न-सुख नहीं बचता; केवल आदि-जुगादि साक्षी ही एकमात्र स्थायी विश्राम है।",
+          "explanation_en": "Dreams dissolve upon waking; only the ageless Witness remains unchanged across all time."
+        },
+        {
+          "uid": "saami_upadesh_alif_048",
+          "sloka_num": 48,
+          "orig_sloka_num": 48,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 238,
+          "pdf_page": 458,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.238 (PDF p.458), Upadesh (Alif) #48",
+          "variants_note": "clean high-res scan on san_0570.pdf p.458",
+          "lines_dev": [
+            "पिरिनि वसनि पारि, मन बुद वाणीअ करम कों,",
+            "हेडी होड़े हथिड़ा, मूरख अंध न मारि,",
+            "पेही पांहिंजे घर में, गुरगम ॾीयो बारि,",
+            "हीरो जनमु न हारि, सामी चए समुझु रे।"
+          ],
+          "lines_roman": [
+            "pirini vasani pāri, mana buda vāṇīa karama koṁ,",
+            "heḍī hoṛe hathiṛā, mūrakha aṁdha n māri,",
+            "pehī pāṁhiṁje ghara meṁ, guragama ɗīyo bāri,",
+            "hīro janamu n hāri, sāmī cae samujhu re."
+          ],
+          "hi": [
+            "प्रियतम तो मन, बुद्धि, वाणी और बाहरी कर्मों से भी बहुत पार बसता है,",
+            "अरे मूर्ख अंधे! व्यर्थ की ज़िद से हाथ-पैर पीटना बंद कर;",
+            "अपने ही घर के भीतर प्रवेश कर गुरुगम का दीपक जला ले—",
+            "सामी कहते हैं, समझ जा और हीरे जैसा यह अमूल्य मनुष्य-जन्म मत गँवा!"
+          ],
+          "en": [
+            "The Beloved dwells past mind, intellect, speech, and surface deeds;",
+            "Blind fool, quit waving your hands wildly in stubborn fuss;",
+            "Step straight inside your own house and strike the Guru's lamp—",
+            "Wake up and do not gamble away this diamond birth, says Saami!"
+          ],
+          "poetic_hi": "पीतम बसें बहुत ही पार, मन-बुधि-वाणी-करम,\nहाथ-पैर न मार अंधा, छोड़ हठ का भरम;\nनिज-घर पैठ जला ले, गुरगम दीपक-ज्योति—\nहीरा जन्म न हार सामी, समझ अमोलक मोती!",
+          "poetic_en": "The Friend lives past loud talk, smart wit, and restless hand-thrown chores;\nStop flailing blindly in the dark behind your own front doors.\nStep home inside yourself and light the Guru's steady spark—\nDon't toss a diamond birth away, says Saami, in the dark.",
+          "explanation_hi": "बाहरी हाथ-पैर मारने के बजाय अपने घर में गुरुगम का दीपक जलाकर इस हीरा-जन्म को सार्थक करो।",
+          "explanation_en": "Quit flailing outside; strike the Guru's lamp indoors and protect this diamond life."
+        },
+        {
+          "uid": "saami_upadesh_alif_049",
+          "sloka_num": 49,
+          "orig_sloka_num": 49,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 239,
+          "pdf_page": 459,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.239 (PDF p.459), Upadesh (Alif) #49",
+          "variants_note": "clean high-res scan on san_0570.pdf p.459",
+          "lines_dev": [
+            "छॾी वरु वकरु, जे खटीं बिरु बिओनि ॾे,",
+            "त सहजे सुपिरीन जो, सामी लहें तरु,",
+            "मोटी तोखे मड़ु, जमु जगाती न करे।"
+          ],
+          "lines_roman": [
+            "chaɗī varu vakaru, je khaṭīṁ biru bioni ɗe,",
+            "ta sahaje supirīna jo, sāmī laheṁ taru,",
+            "moṭī tokhe maṛu, jamu jagātī n kare."
+          ],
+          "hi": [
+            "यदि तू टेढ़ापन और झूठा दिखावा छोड़कर दूसरों की भलाई और सेवा कमाए,",
+            "तो, सामी कहते हैं, तुझे सहज ही अपने प्रियतम की असली थाह मिल जाएगी;",
+            "और लौटकर फिर कभी यमराज का चुंगी-वसूलने वाला तुझे रोक नहीं पाएगा!"
+          ],
+          "en": [
+            "Drop crookedness and spend yourself doing honest good for others,",
+            "And you will easily fathom the Beloved's depth, says Saami;",
+            "Then Death's toll-collector will never halt or tax you again!"
+          ],
+          "poetic_hi": "छोड़ टेढ़-कपट चाल, सब को देवे सुख-धार,\nसहजे सुपिरीन की, सामी पावे थाह अपार;\nलौट न रोके जम-जगाती, पार उतर बेरोक!",
+          "poetic_en": "Ditch crooked angles and build kindness everywhere you tread,\nYou'll sound the Friend's calm depth, says Saami, easily ahead.\nAnd Death's stern toll-clerk drops the gate without a single fee.",
+          "explanation_hi": "सरलता और परोपकार से प्रियतम की सहज अनुभूति होती है और यम-दंड का भय समाप्त होता है।",
+          "explanation_en": "Straight dealing and generosity open effortless closeness to God beyond Death's toll."
+        },
+        {
+          "uid": "saami_upadesh_alif_050",
+          "sloka_num": 50,
+          "orig_sloka_num": 50,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 239,
+          "pdf_page": 459,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.239 (PDF p.459), Upadesh (Alif) #50",
+          "variants_note": "clean scan on san_0570.pdf p.459; footnote 1 glosses भयानक डंशन वाली",
+          "lines_dev": [
+            "बाणीअ बध म लहु, कूड़ा माया मोह जा,",
+            "कटी खांधाई कंध में, इहा डाइणि दांह आ,",
+            "छॾी बोलियूं पाण, जाॻी ॾिसु जगदीस खे।"
+          ],
+          "lines_roman": [
+            "bāṇīa badha ma lahu, kūṛā māyā moha jā,",
+            "kaṭī khāṁdāī kaṁdha meṁ, ihā ḍāiṇi dāṁha ā,",
+            "chaɗī boliyūṁ pāṇa, jāɠī ɗisu jagadīsa khe."
+          ],
+          "hi": [
+            "झूठी माया और मोह के इन बाहरी वचनों में बँधकर मत फँस,",
+            "यह डंशन मारने वाली डायन गर्दन में काटकर तुझे खा जाएगी;",
+            "अपनी व्यर्थ बकवास छोड़ और जागकर साक्षात जगदीश को देख!"
+          ],
+          "en": [
+            "Do not let hollow promises of maya and clinging tie you up;",
+            "That biting witch will slice right into your neck and swallow you;",
+            "Drop idle chatter, wake up, and look straight at the Lord of Worlds!"
+          ],
+          "poetic_hi": "माया-मोह झूठे वचन, बँध मत रे तू आज,\nडायन यह काटे गला, खाए सकल समाज;\nछोड़ बोलियाँ जागकर, देख जगदीश सुजान!",
+          "poetic_en": "Refuse to knot yourself inside false clinging's honeyed pitch;\nShe bites straight at the throat and swallows whole, that hungry witch.\nHush idle chatter, wake right up, and greet the World-Lord plain.",
+          "explanation_hi": "मायावी मोह मीठी बातों से बाँधकर जीवन निगल जाता है; वाणी संयमित रख जागना ही बचाव है।",
+          "explanation_en": "Flattering maya devours from the throat; hush loose talk and awaken directly to God."
+        },
+        {
+          "uid": "saami_upadesh_alif_051",
+          "sloka_num": 51,
+          "orig_sloka_num": 51,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 239,
+          "pdf_page": 459,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.239 (PDF p.459), Upadesh (Alif) #51",
+          "variants_note": "clean high-res scan on san_0570.pdf p.459",
+          "lines_dev": [
+            "बेहद कीन हले, सामी हद जे जीअ सां,",
+            "ममता जी मन कों, वके पाण भली,",
+            "जग में जगु जहड़ो थी, बिना चाह चले,",
+            "तंहिंखे ॻाल्ह फले, जंहिंखे सिक सरूप जी।"
+          ],
+          "lines_roman": [
+            "behada kīna hale, sāmī hada je jīa sāṁ,",
+            "mamatā jī mana koṁ, vake pāṇa bhalī,",
+            "jaga meṁ jagu jahaṛo thī, binā cāha cale,",
+            "taṁhiṁkhe ɠālha phale, jaṁhiṁkhe sika sarūpa jī."
+          ],
+          "hi": [
+            "सामी कहते हैं, सीमित दायरों में बँधे जीव के बस की बात उस असीम राह पर चलना नहीं,",
+            "जो भलाई से स्वयं को मन की ममता के फंदे से छुड़ाकर बेच दे;",
+            "वह संसार में आम आदमी जैसा रहकर भी बिना किसी लालसा के चलता है—",
+            "और सच्ची बात उसी के जीवन में फलती है जिसे अपने स्वरूप की पक्की लगन हो!"
+          ],
+          "en": [
+            "Small, fenced-in souls never walk the boundless road, says Saami;",
+            "Better to let go of clinging right out of your own free mind;",
+            "Living ordinary in the world yet moving free of craving—",
+            "Wisdom bears fruit only in the heart longing for pure Being!"
+          ],
+          "poetic_hi": "बेहद राह चले नहीं, सीमित मन के संग,\nममता तज मन-मूल से, होवे शुद्ध उमंग;\nजग में जग जैसा रहे, बिना चाह निःसंग—\nबात उसी के फल धरे, जिसे सरूप-तरंग!",
+          "poetic_en": "Fenced minds can't stride the boundless road that stretches out ahead;\nShed clinging cleanly from the root and travel light instead.\nWalk plain among the worldly crowd with zero craving left—\nTruth blossoms only where the heart aches pure for Being's gift.",
+          "explanation_hi": "सीमित मन और ममता के पार निःस्पृह जीवन जीने वाले के भीतर ही सच्चे ज्ञान का फल लगता है।",
+          "explanation_en": "Bounded minds miss the Infinite; plain living free of craving ripens true longing into fruit."
+        },
+        {
+          "uid": "saami_upadesh_alif_052",
+          "sloka_num": 52,
+          "orig_sloka_num": 52,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 240,
+          "pdf_page": 460,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.240 (PDF p.460), Upadesh (Alif) #52",
+          "variants_note": "clean scan on san_0570.pdf p.460; classic Shah Latif Sasui-Punhun / Kech-Makran echo",
+          "lines_dev": [
+            "विरची मुंद म विहु, काह त केचन खे मिलीन,",
+            "साझरुई सामी चवे, चली छपरनि बिहु,",
+            "डोरेंदनि जो डेहु, वेननि खे वारी वरे।"
+          ],
+          "lines_roman": [
+            "viracī muṁda ma vihu, kāha ta kecana khe milīna,",
+            "sājharuī sāmī cave, calī chaparani bihu,",
+            "ḍoreṁdani jo ḍehu, venani khe vārī vare."
+          ],
+          "hi": [
+            "अरे थकी सहेली! निराश होकर बैठी मत रह, आगे दौड़ ताकि केच के प्रियतम से मिल सके,",
+            "सामी कहते हैं, सुबह सवेरे ही कठिन पहाड़ी दर्रों को लाँघती चल;",
+            "क्योंकि सच्चे खोजियों का देश उन्हीं को मिलता है जो लगातार चलते हुए बाधाओं को मोड़ देते हैं!"
+          ],
+          "en": [
+            "Weary woman, do not quit and slump down—push on to reach Kech!",
+            "Set out at daybreak climbing past steep mountain crags, says Saami;",
+            "The land of true seekers rewards the ones who keep moving until trails yield!"
+          ],
+          "poetic_hi": "थक कर मत बैठो सखी, दौड़ मिले जो केच,\nसामी सवेरे चल पड़े, कठिन छप्पर न पेच;\nखोजियों का वह देश है, चलते रहें सचेत!",
+          "poetic_en": "Don't slump down spent along the trail—press on till Kech appears!\nClimb craggy passes sharp at dawn past weariness and fears.\nSeekers' own homeland opens wide for feet that refuse to quit.",
+          "explanation_hi": "शाह लतीफ़ की ससुई-पुन्नू गाथा की गूँज: निराशा छोड़ सवेरे ही साधन-पहाड़ लाँघने वाले को ही लक्ष्य मिलता है।",
+          "explanation_en": "Echoing Sasui's desert trek to Kech, Saami tells weary seekers to rise at dawn and keep climbing."
+        },
+        {
+          "uid": "saami_upadesh_alif_053",
+          "sloka_num": 53,
+          "orig_sloka_num": 53,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 240,
+          "pdf_page": 460,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.240 (PDF p.460), Upadesh (Alif) #53",
+          "variants_note": "clean scan on san_0570.pdf p.460; footnotes 1-3 gloss तलाव/किनारो/स्नान कर",
+          "lines_dev": [
+            "सौ सरा मंझि सरीर, जंहिं मूं वहनि वहर केतिरा,",
+            "तरसु त नाउ पसी करे, लहें लकी तीर,",
+            "त पाणी पिरीन पर जो, अथे सूझी मंझि सरीर,",
+            "उरिन परिन पर जी, सामी छॾु उकीर,",
+            "तंहिं नाहज मंझि नीर, जिते पाणी पथु नाहि को।"
+          ],
+          "lines_roman": [
+            "sau sarā maṁjhi sarīra, jaṁhiṁ mūṁ vahani vahara ketirā,",
+            "tarasu ta nāu pasī kare, laheṁ lakī tīra,",
+            "ta pāṇī pirīna para jo, athe sūjhī maṁjhi sarīra,",
+            "urina parina para jī, sāmī chaɗu ukīra,",
+            "taṁhiṁ nāhaja maṁjhi nīra, jite pāṇī pathu nāhi ko."
+          ],
+          "hi": [
+            "इसी शरीर के भीतर सैकड़ों सरोवर हैं जिनमें अनगिनत धाराएँ बहती रहती हैं,",
+            "थोड़ा ठहरकर अपनी नाव को देख — तुझे सही किनारा साफ़ समझ में आ जाएगा;",
+            "क्योंकि प्रियतम का पावन जल इसी शरीर के भीतर मौजूद है;",
+            "सामी कहते हैं, इस पार या उस पार भटकने की ललक अब छोड़ दे—",
+            "और उस निर्मल जल में स्नान कर जहाँ कीचड़ या सूखा-गीलापन है ही नहीं!"
+          ],
+          "en": [
+            "A hundred lakes rest inside this body where countless channels run;",
+            "Pause and examine your own hull so you spot the right bank cleanly;",
+            "The Beloved's true water gleams right here inside your frame;",
+            "Give up restless aching for this shore or that, says Saami—",
+            "And bathe inside that spotless tide where wet and clay don't exist!"
+          ],
+          "poetic_hi": "सौ सरोवर देह बीच, बहें धारा अपार,\nठहर देख अपनी नाव तू, पा ले सच्चा पार;\nपीतम-जल निज-देह में, खोज भीतर की ओर—\nइस पार उस पार की, सामी छोड़ हिलोर,\nउस जल में स्नान कर, न कीच न कोई छोर!",
+          "poetic_en": "A hundred lakes sit in this chest with streams of rushing grace;\nPause, check your boat, and recognize the shoreline of your place.\nThe Lover's water shimmers clear right inside bone and skin—\nDrop longing for some distant bank, says Saami, step within,\nAnd bathe where neither mud nor shore divides where seas begin.",
+          "explanation_hi": "बाहरी तीर्थों के बजाय शरीर के भीतर के सरोवर में स्नान ही अद्वैत शुद्धता प्रदान करता है।",
+          "explanation_en": "Skip distant banks; bathe in the spotless lake inside the body beyond mud and shoreline."
+        },
+        {
+          "uid": "saami_upadesh_alif_054",
+          "sloka_num": 54,
+          "orig_sloka_num": 54,
+          "sub_section": "Upadesh (Alif)",
+          "book_page": 240,
+          "pdf_page": 460,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.240 (PDF p.460), Upadesh (Alif) #54",
+          "variants_note": "clean high-res scan on san_0570.pdf p.460; single-letter literacy vs endless pages",
+          "lines_dev": [
+            "हरफ़ु अथे हिकड़ो, पना कोह पढ़ीं,",
+            "पाई मुंहुं मरेहीअ में, तूं उंहिं साणु अड़ीं,",
+            "तां चाड़ही तंहिं चढ़ीं, मोटीं मूरु न कॾहीं।"
+          ],
+          "lines_roman": [
+            "harafu athe hikaṛo, panā koha paṛhīṁ,",
+            "pāī muṁhuṁ marehīa meṁ, tūṁ uṁhiṁ sāṇu aṛīṁ,",
+            "tāṁ cāṛahī taṁhiṁ caṛhīṁ, moṭīṁ mūru n kaɗhīṁ."
+          ],
+          "hi": [
+            "असली अक्षर तो केवल एक ही है — भला तू इतने सारे पन्ने क्यों पढ़ता रहता है?",
+            "अपना मुँह भीतर की ओर मोड़कर तू बस उसी एक अक्षर से अड़कर जुड़ जा;",
+            "फिर उसी की ऊँचाई पर चढ़ जा — उसके बाद तू कभी भी नीचे नहीं लौटेगा!"
+          ],
+          "en": [
+            "There is only one single real letter—why keep flipping endless pages?",
+            "Turn your face inward and lock stubbornly onto that one letter alone;",
+            "Climb straight up upon it and you will never fall back down again!"
+          ],
+          "poetic_hi": "इक हरफ़ ही सत्य है, पन्ने क्यों पढ़ जाय,\nमुँह मोड़ भीतर अड़ जा, उसी एक को ध्याय;\nउसी चढ़न पर चढ़ गया, फिर लौटे न भुलाय!",
+          "poetic_en": "Just one true letter does the work—why chew through mountains of pages?\nTurn inward, lock tight onto it, past cleverness and cages.\nClimb straight up on that single stroke and never slide back down.",
+          "explanation_hi": "अनगिनत पोथियों का भार छोड़ एक ही परम अक्षर पर टिक जाने से पुनरागमन समाप्त हो जाता है।",
+          "explanation_en": "Trading endless books for one living letter lifts the seeker clear for good."
         }
       ]
     }
