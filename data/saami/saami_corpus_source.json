@@ -3,7 +3,7 @@
   "primary_source_id": "san_0570",
   "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
   "total_chapters": 12,
-  "total_slokas": 1123,
+  "total_slokas": 1182,
   "chapters": [
     {
       "uid": "saami_ang_01_maya",
@@ -36303,11 +36303,11 @@
     {
       "uid": "saami_ang_12_gurmukh",
       "genre": "gurmukh",
-      "genre_label": "गुरमुख (Gurmukh)",
+      "genre_label": "गुरमुख (अलिफ़/बे)",
       "id": 12,
-      "title": "गुरमुख (अलिफ़) — The Guru-Centered Seeker",
-      "theme": "गुरु-ज्ञान, पांच विकार-विजय, बेगमपुरा, निर्वाण-नगाड़ा व सुई-पाहू अभेद (भाग 1, 24 प्रमाणित श्लोक)",
-      "theme_en": "Guru-Wisdom, Victory over the Five Foes, Begampura, Nirvana's Drum & Needle-Eye Oneness (Part 1, 24 verified slokas)",
+      "title": "गुरमुख प्रकरण: गुरु-विवेक, बेगमपुरा, ऐन-अल-हक़ एवं सहज अद्वैत",
+      "theme": "गुरु-ज्ञान, विकार-विजय, बेगमपुरा, राम-नगर, ऐन-अल-हक़ व जगत-जानी अभेद (भाग 1, अलिफ़ 206 + बे 59 — सम्पूर्ण)",
+      "theme_en": "Guru-Wisdom, Begampura, Ram-Nagar, Ain-al-Haq & World-Beloved Non-Duality (Part 1, Alif 206 + Be 59 — Complete)",
       "tags": [
         "गुरमुख",
         "गुरु",
@@ -36316,8 +36316,8 @@
         "निर्वाण",
         "अद्वैत"
       ],
-      "source_ref": "san_0570 Part 1 (Vol. 2), book pp. 105–112 (PDF pp. 325–332): Gurmukh Alif #1–24",
-      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (गुरमुख अलिफ़, 24 प्रमाणित श्लोक)\n1. **गुरु-गम और आत्म-सिंहासन (#1–9)**: वेदांती वादों और कोरी विद्वत्ता के पार गुरमुख भीतर गगन में आसन लगाता है (#2), महल की खिड़की से प्रिय को झाँकता है (#8), और शब्दाडंबर छोड़कर सुरति को स्वरूप में लीन कर लेता है (#9)।\n2. **पाँचों दूतों पर विजय और बेगमपुरा (#10–19)**: कामादि पाँच दूतों को जीतकर गुरमुख 'बेहद बेगमपुरा' का राज करता है (#11), दावानल-सी जलती दुनिया से शीतल निकल आता है (#16, #19), और निर्लेप खिड़की खोल देता है (#18)।\n3. **निर्वाण-नगाड़ा और सुई-पाहू अभेद (#20–24)**: पंडिताई का ढोंग छोड़ गुरमुख निर्वाण का नगाड़ा बजाता है (#20) और गुरु-प्रेम में ऐसी लाली पाता है कि बीच में सुई के नाके जितना अंतर भी नहीं बचता (#23)।",
+      "source_ref": "san_0570 Part 1 (Vol. 2), book pp. 105–197 (PDF pp. 325–417): Gurmukh Alif #1–217 (11 faded deferred) & Be #1–60 (#50 print doublet noted) — 265 verified slokas",
+      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (गुरमुख अलिफ़ व बे — 265 प्रमाणित श्लोक, सम्पूर्ण)\n1. **गुरु-गम, अनहद व बेगमपुरा (अलिफ़ #1–217)**: पोथियों के वादों के पार गुरमुख भीतर गगन में आसन लगाता है, पाँचों दूतों को जीतकर 'बेहद बेगमपुरा' में बसता है (अलिफ़ #11, #121, #176), राग रामकली व दीपक सुनता है, अनलहक की साखी देता है (#55) और मन की लगाम सद्गुरु को सौंपता है (#217)।\n2. **अशरीक एकता, रज्जु-सर्प व एक अक्षर (बे #1–42)**: परमात्मा के कोई साझीदार न होने का तौहीद-अद्वैत सेतु (#6), राम-नगर व बेगमपुरा (#9, #16), रस्सी-साँप का दीपक-निरसन (#20), केवल एक अक्षर का बोध (#23), मोहन की बंसी (#24) तथा नमक की डली की तरह जल में घुलकर आत्म-बोध (#42)।\n3. **गृहस्थ गुरमुख, ऐन-अल-हक़ व समापन (बे #43–60)**: विनम्रता की गदा (#44–48), मेहराण में मस्त गृहस्थ (#49, #51), राज-जोग समता (#52), निर्भय 'ऐन-अल-हक़' उद्घोष (#59) और अंत में चालाकी व नादानी दोनों को सरिता में बहाकर जगत और जानी को एक ही देखने का अद्वैत शिखर (#60)।",
       "slokas": [
         {
           "uid": "saami_gurmukh_alif_001",
@@ -44238,6 +44238,2358 @@
           "poetic_en": "How could I calculate the fortune of a humble friend,\nWho hands the reins of his own mind straight to the Guru's end?\nLeaving scattered tunes behind to lock onto the One—\nCalmly closing Gurmukh Alif, says Saami, bright as sun.",
           "explanation_hi": "'गुरमुख (अलिफ़)' का सुंदर समापन: मन की लगाम सद्गुरु के हाथ में सौंपते ही अनेक राग छूटकर एक अलख बचता है।",
           "explanation_en": "Closing Gurmukh Alif: hand mind's reins to the Guru and scattered desires simplify into One."
+        },
+        {
+          "uid": "saami_gurmukh_be_001",
+          "sloka_num": 218,
+          "orig_sloka_num": 1,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 178,
+          "pdf_page": 398,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.178 (PDF p.398), Gurmukh (Be) #1",
+          "variants_note": "opens Gurmukh (Be)! clean high-res scan on san_0570.pdf p.398",
+          "lines_dev": [
+            "गुर सिखीअ जी गति, चई वञे न मुंह सां,",
+            "पुछी ॾिसु तनिनि कों, रखी जन रहति,",
+            "माणिनि मौज मुकति जी, मेटी ममता मति,",
+            "जागरत में सुखपति, सदा रहनि सामी चए।"
+          ],
+          "lines_roman": [
+            "gura sikhīa jī gati, caī vañe n muṁha sāṁ,",
+            "puchī ɗisu tanini koṁ, rakhī jana rahati,",
+            "māṇini mauja mukati jī, meṭī mamatā mati,",
+            "jāgarata meṁ sukhapati, sadā rahani sāmī cae."
+          ],
+          "hi": [
+            "गुरु-शिष्य परंपरा की सच्ची स्थिति केवल मुँह से नहीं कही जा सकती,",
+            "जाकर उन संतों से पूछ देखो जिन्होंने उसे अपने आचरण और रहनी में सँभाला है;",
+            "ममता की बुद्धि मिटाकर वे मुक्ति की सहज मौज भोगते रहते हैं—",
+            "और, सामी कहते हैं, जाग्रत अवस्था में सदा आनंद-स्वामी के संग रहते हैं!"
+          ],
+          "en": [
+            "The true state of Guru-learning can never be summed up by mouth;",
+            "Go ask those who actually live it out inside daily conduct—",
+            "Wiping clinging away, they revel in freedom's easy gladness,",
+            "Abiding forever awake in the Lord of Joy, says Saami!"
+          ],
+          "poetic_hi": "गुर-सिखिया की गति कभी, मुँह से कही न जाए,\nपूछो उन संतों से जो, रहनी बीच निभाएँ;\nममता मिटाकर मौज करें, मुक्ति की अचल धार—\nजाग्रत सुखपति संग सामी, रहें सदा उदार!",
+          "poetic_en": "No tongue finishes spelling out the Guru-student's art;\nGo ask the quiet ones who live it squarely in the heart.\nClinging cleared away, they taste easy freedom's grace—\nWide awake in joy's own Lord, says Saami, face to face.",
+          "explanation_hi": "गुरु-शिष्य की रहनी व्याख्या से नहीं, बल्कि मुक्ति-मग्न साधु के प्रत्यक्ष जीवन से समझी जाती है।",
+          "explanation_en": "True discipleship refuses lip-service; verify it in lives free of clinging and awake in joy."
+        },
+        {
+          "uid": "saami_gurmukh_be_002",
+          "sloka_num": 219,
+          "orig_sloka_num": 2,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 178,
+          "pdf_page": 398,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.178 (PDF p.398), Gurmukh (Be) #2",
+          "variants_note": "clean high-res scan on san_0570.pdf p.398",
+          "lines_dev": [
+            "गुर सिखीअ जी संधा, लखी वञे न लिनु री,",
+            "पुछी ॾिसु तनिनि कों, जे पुहता उंहिं हंध,",
+            "लंघिया पारि समुंद कों, बिना बेड़ीअ बंध,",
+            "कपरी कलिपति कंध, सामी मिलिया सरूप सां।"
+          ],
+          "lines_roman": [
+            "gura sikhīa jī saṁdhā, lakhī vañe n linu rī,",
+            "puchī ɗisu tanini koṁ, je puhatā uṁhiṁ haṁdha,",
+            "laṁghiyā pāri samuṁda koṁ, binā beṛīa baṁdha,",
+            "kaparī kalipati kaṁdha, sāmī miliyā sarūpa sāṁ."
+          ],
+          "hi": [
+            "गहरी लगन के बिना गुरु-शिक्षा का सूक्ष्म रहस्य समझ में नहीं आता,",
+            "जाकर उनसे पूछो जो सचमुच उस परम ठौर तक पहुँच चुके हैं;",
+            "बिना किसी नाव या रस्सी के ही वे भवसागर के पार उतर गए—",
+            "और कल्पना की दीवार गिराकर, सामी कहते हैं, सीधे अपने स्वरूप से मिल गए!"
+          ],
+          "en": [
+            "Without deep love nobody spots the subtle hinge of Guru-learning;",
+            "Ask those travelers who truly reached that final landing—",
+            "Crossing the wide ocean without boat or mooring rope,",
+            "They knocked down illusion's wall to meet pure Being, says Saami!"
+          ],
+          "poetic_hi": "गुर-सिखिया का भेद न दिखे, बिन सच्ची लगन-आग,\nपूछो उनसे जो पहुँचे, उस ठौर महाभाग;\nबिन बेड़ी-रस्सी उतर गए, भवसागर के पार—\nकल्पना की दीवार ढहा, सामी मिले सरूप-द्वार!",
+          "poetic_en": "Without fierce longing nobody sees the Guru's subtle seam;\nAsk the pilgrims who arrived straight past the roaring stream—\nCrossing wide sea waters without boat or knotted rope,\nToppling illusion's wall, says Saami, inside pure Being's scope.",
+          "explanation_hi": "सच्ची लगन हो तो बिना बाहरी नाव-रस्सी के भी कल्पना की दीवार गिरते ही स्वरूप मिल जाता है।",
+          "explanation_en": "Steady love crosses wide waters boat-free, knocking illusion's wall cleanly aside."
+        },
+        {
+          "uid": "saami_gurmukh_be_003",
+          "sloka_num": 220,
+          "orig_sloka_num": 3,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 178,
+          "pdf_page": 398,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.178 (PDF p.398), Gurmukh (Be) #3",
+          "variants_note": "clean high-res scan on san_0570.pdf p.398; footnotes gloss mel, lalich, badlo",
+          "lines_dev": [
+            "सची सराफ़ी, सतिगुर ॾिनी सिक खे,",
+            "पेही ॾिनाइनि पाण में, सामी सम साफ़ी,",
+            "कटी सभ कलिपना, मिलकु काई माफ़ी,",
+            "तमअ तलाफ़ी, कंहिं सां करे कीनकी।"
+          ],
+          "lines_roman": [
+            "sacī sarāfī, satigura ɗinī sika khe,",
+            "pehī ɗināini pāṇa meṁ, sāmī sama sāfī,",
+            "kaṭī sabha kalipanā, milaku kāī māfī,",
+            "tamaa talāfī, kaṁhiṁ sāṁ kare kīnakī."
+          ],
+          "hi": [
+            "सद्गुरु ने सच्चे प्रेमी को सोने की असली परख (सच्ची सराफ़ी) सिखा दी,",
+            "सामी कहते हैं, उसके भीतर ही समदर्शी निर्मलता भर दी;",
+            "सारी कल्पना काटकर स्वामित्व की काई और अहंकार से मुक्त कर दिया—",
+            "और अब वह किसी के साथ भी लालच या सौदेबाज़ी-बदले की चाह नहीं रखता!"
+          ],
+          "en": [
+            "The true Guru taught eager longing the craft of honest gold-assaying,",
+            "Pouring clear, even cleanliness right inside the heart, says Saami;",
+            "Slicing illusion clean and pardoning possession's mossy pride—",
+            "He plays zero greedy bargaining or payback with anyone!"
+          ],
+          "poetic_hi": "सच्ची सराफ़ी दे दी गुरु ने, प्रेमी को आज,\nभीतर भर दी समता-साफ़ी, सामी सुख का राज;\nकल्पना काटी मिली माफ़ी, छूटा माल-अभिमान—\nलालच-बदला न रखे किसी से, निर्मल एक समान!",
+          "poetic_en": "Honest gold-testing came straight from the Guru's steady hand,\nFlooding even clarity inside, says Saami, calm and grand.\nFantasy cut, pride's mossy claim washed off completely clean—\nNo greedy payback games survive anywhere he's seen.",
+          "explanation_hi": "गुरु की सराफ़ी खरा-खोटा परखना सिखाकर बदले या लालच की सारी गणना मिटा देती है।",
+          "explanation_en": "True spiritual assaying washes away pride and ends greedy quid-pro-quo."
+        },
+        {
+          "uid": "saami_gurmukh_be_004",
+          "sloka_num": 221,
+          "orig_sloka_num": 4,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 179,
+          "pdf_page": 399,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.179 (PDF p.399), Gurmukh (Be) #4",
+          "variants_note": "clean high-res scan on san_0570.pdf p.399; footnotes gloss farikh=free, balak=innocent child",
+          "lines_dev": [
+            "अंधो जीउ अहमक़ु, सचु सुञाणे कीनकी,",
+            "ॾेही जाणी पाण खे, भोगे नितु नरकु,",
+            "विरलो को गुरमुखु रहे, क़ुरनी कों फ़ारक़ु,",
+            "बाणिया थी बालकु, वरते सभि वहवार में।"
+          ],
+          "lines_roman": [
+            "aṁdho jīu ahamaqu, sacu suñāṇe kīnakī,",
+            "ɗehī jāṇī pāṇa khe, bhoge nitu naraku,",
+            "viralo ko guramukhu rahe, quranī koṁ fāraqu,",
+            "bāṇiyā thī bālaku, varate sabhi vahavāra meṁ."
+          ],
+          "hi": [
+            "अंधा और मूर्ख जीव सच्चे तत्व को नहीं पहचान पाता,",
+            "अपने आपको केवल देह मानकर वह रोज़ाना दुखों का नर्क भोगता रहता है;",
+            "कोई विरला गुरमुख ही चिंता-झंझट से आज़ाद (फ़ारिग़) रह पाता है—",
+            "और अबोध बालक जैसा निष्कपट बनकर संसार के सारे व्यवहार करता है!"
+          ],
+          "en": [
+            "The blind, foolish soul fails to recognize plain Truth,",
+            "Taking itself for mere flesh and roasting in daily hell;",
+            "Only a rare Gurmukh walks untangled and free of anxious strain—",
+            "Moving through everyday dealings innocent as a small child!"
+          ],
+          "poetic_hi": "अंधा-अहमक़ जीव कभी, सच न सके पहचान,\nदेह मानकर खुद को, भोगे नर्क-निदान;\nविरला गुरमुख मुक्त रहे, झंझट से बेफ़िक्र—\nसरल बालक बन चले, जग-व्यवहार सुशीर!",
+          "poetic_en": "Blind foolishness misses the plainest Truth in view,\nMistaking flesh for Self to cook in daily hell anew.\nOne rare Gurmukh walks unbothered, free of every net—\nPlaying daily business plain like a child without a debt.",
+          "explanation_hi": "देह-अभिमान ही नित्य नर्क है; सच्चा ज्ञानी बालक जैसी सरलता से हर कामकाज निभाता है।",
+          "explanation_en": "Body-pride breeds daily hell; the Gurmukh moves through errands simple as a child."
+        },
+        {
+          "uid": "saami_gurmukh_be_005",
+          "sloka_num": 222,
+          "orig_sloka_num": 5,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 179,
+          "pdf_page": 399,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.179 (PDF p.399), Gurmukh (Be) #5",
+          "variants_note": "clean high-res scan on san_0570.pdf p.399",
+          "lines_dev": [
+            "अलखु अदालती, करे अदालत अलिथी,",
+            "समुझे को सामी चए, माहिलु महब्बती,",
+            "जंहिंखे ॾिनी सतिगुरुअ, सच जी रहति रती,",
+            "मेटी मन मती, वरती वेद विचार सां।"
+          ],
+          "lines_roman": [
+            "alakhu adālatī, kare adālata alithī,",
+            "samujhe ko sāmī cae, māhilu mahabbatī,",
+            "jaṁhiṁkhe ɗinī satigurua, saca jī rahati ratī,",
+            "meṭī mana matī, varatī veda vicāra sāṁ."
+          ],
+          "hi": [
+            "वह अलख प्रभु स्वयं सबसे निष्पक्ष न्यायाधीश है और निर्लेप न्याय करता है,",
+            "सामी कहते हैं, कोई प्रेम में रँगा हुआ साधक ही इसे समझ पाता है—",
+            "जिसे सद्गुरु ने सत्य की रहनी और रंग दे दिया हो,",
+            "और जिसने मनमानी मति मिटाकर वेद-विचार से जीवन जिया हो!"
+          ],
+          "en": [
+            "The Unseen Judge Himself runs an utterly impartial court;",
+            "Only a lover immersed deep in love grasps it, says Saami—",
+            "One gifted Truth's dyed conduct by the true Guru,",
+            "Wiping self-willed habits away to live by clear inquiry!"
+          ],
+          "poetic_hi": "अलख अदालती न्याय करे, निर्लेप अचल विचार,\nसामी कोई आशिक़ बूझे, प्रेम में जो हर बार;\nसद्गुरु ने दी सत्य-रहनी, रंग में दिया भिगोय—\nमनमानी मति त्याग चला, वेद-विवेक संजोय!",
+          "poetic_en": "The Unseen Magistrate judges straight without a hidden fee,\nRead only by the lover steeped deep in constancy.\nGiven Truth's bright dyed conduct straight from a Guru's grace—\nDropping self-will to walk clear, says Saami, in every place.",
+          "explanation_hi": "अलख का न्याय पूर्णतः निर्लेप है; उसे वही समझता है जो मनमानी छोड़ विवेक से चले।",
+          "explanation_en": "God's spotless justice reveals itself to those who drop self-will for clear inquiry."
+        },
+        {
+          "uid": "saami_gurmukh_be_006",
+          "sloka_num": 223,
+          "orig_sloka_num": 6,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 179,
+          "pdf_page": 399,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.179 (PDF p.399), Gurmukh (Be) #6",
+          "variants_note": "clean high-res scan on san_0570.pdf p.399; Tawhid/Advaita bridge!",
+          "lines_dev": [
+            "सामी चए शरीकु, आहे कोन अल्लाह जो,",
+            "कियो सिक सचीअ सां, तालिबनि तहक़ीक़ु,",
+            "चढ़िया ऐन अर्श ते, थी बेहद बारीकु,",
+            "नैननि कों नज़ीकु, सुतह ॾिसनि सुपिरिनि।"
+          ],
+          "lines_roman": [
+            "sāmī cae śarīku, āhe kona allāha jo,",
+            "kiyo sika sacīa sāṁ, tālibani tahaqīqu,",
+            "caṛhiyā aina arśa te, thī behada bārīku,",
+            "nainani koṁ nazīku, sutaha ɗisani supirini."
+          ],
+          "hi": [
+            "सामी कहते हैं, उस एक अल्लाह-परमात्मा का कोई दूसरा साझीदार (शरीक) नहीं है,",
+            "सच्चे खोजियों ने पूरी तड़प के साथ इस सत्य की गहरी जाँच-पड़ताल की है;",
+            "अत्यंत सूक्ष्म होकर वे सीधे परम सिंहासन (अर्श) पर जा चढ़े—",
+            "और अब अपनी आँखों से भी अधिक निकट सहज ही प्रियतम को निहारते हैं!"
+          ],
+          "en": [
+            "Allah has zero partner or second anywhere, says Saami—",
+            "Earnest seekers tested and verified this with honest longing;",
+            "Growing infinitely subtle, they ascended to the very Throne—",
+            "Beholding the Beloved effortlessly nearer than their own eyes!"
+          ],
+          "poetic_hi": "सामी कहें शरीक नहीं, अल्लाह के संग कोय,\nतालिब सच्ची सिक से, तहक़ीक़ करें सुजोय;\nबेहद सूक्ष्म हो चढ़ गए, अर्श-शिखर उस पार—\nनैनों से भी पास लखें, सहज प्रिय-दीदार!",
+          "poetic_en": "Zero partner shares the throne with Allah, says Saami plain;\nHonest seekers checked it deep through longing's quiet flame.\nFiner than a ray, they climbed straight to the highest Seat—\nCloser than their own two eyes the Friend shines sweet.",
+          "explanation_hi": "सामी का अद्वैत-तौहीद संगम: जब कोई साझीदार नहीं बचता, तभी अर्श पर आँखों से भी पास दर्शन होता है।",
+          "explanation_en": "Saami unites Tawhid and Advaita: with zero 'second', the Beloved shines closer than your eyes."
+        },
+        {
+          "uid": "saami_gurmukh_be_007",
+          "sloka_num": 224,
+          "orig_sloka_num": 7,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 180,
+          "pdf_page": 400,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.180 (PDF p.400), Gurmukh (Be) #7",
+          "variants_note": "clean high-res scan on san_0570.pdf p.400",
+          "lines_dev": [
+            "सामी सभेई, संत लकाइनि समता,",
+            "विरले कंहिं गुरमुख खे, सची सुध पेई,",
+            "पाण ॾिनो जंहिं पाण में, टिका टपी ॾेई,",
+            "लोक परलोक बिई, लंघे लाल गुलाल थिया।"
+          ],
+          "lines_roman": [
+            "sāmī sabheī, saṁta lakāini samatā,",
+            "virale kaṁhiṁ guramukha khe, sacī sudha peī,",
+            "pāṇa ɗino jaṁhiṁ pāṇa meṁ, ṭikā ṭapī ɗeī,",
+            "loka pariloka biī, laṁghe lāla gulāla thiyā."
+          ],
+          "hi": [
+            "सामी कहते हैं, सभी सच्चे संत समान रूप से समता की ही राह दिखाते हैं,",
+            "पर किसी विरले गुरमुख को ही इसकी सच्ची समझ लग पाती है;",
+            "सब छोटे पड़ाव लाँघकर जिसने अपने आप को अपने ही आप में सौंप दिया—",
+            "वह इस लोक और परलोक दोनों को पार कर लाल-गुलाल सा आनंदमय चमक उठा!"
+          ],
+          "en": [
+            "Every true saint teaches pure evenness to all, says Saami,",
+            "Yet only a rare Gurmukh catches the genuine news;",
+            "Leaping past small halts to surrender himself into himself—",
+            "Crossing both this world and the next, he glows radiant crimson!"
+          ],
+          "poetic_hi": "सभी संत दिखाते सामी, समता की ही राह,\nविरले गुरमुख को मिली, सच्ची सुध-अथाह;\nपड़ाव लाँघ निज आप में, आप दिया जो वार—\nलोक-परलोक पार हो, चमका लाल गुलाल अपार!",
+          "poetic_en": "All real saints point equally to one calm level plane;\nOne rare Gurmukh hears the signal ring clear past brain.\nHopping minor stops to fold himself straight in himself—\nPast earth and heaven both, he blooms bright crimson on the shelf.",
+          "explanation_hi": "छोटे पड़ाव लाँघकर अपने आप में समाने से लोक-परलोक दोनों पार हो जाते हैं।",
+          "explanation_en": "Skipping minor detours to fold into oneself crosses both worlds glowing bright."
+        },
+        {
+          "uid": "saami_gurmukh_be_008",
+          "sloka_num": 225,
+          "orig_sloka_num": 8,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 180,
+          "pdf_page": 400,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.180 (PDF p.400), Gurmukh (Be) #8",
+          "variants_note": "clean high-res scan on san_0570.pdf p.400",
+          "lines_dev": [
+            "सुपिरियान जो पेरु, संत लकाइनि सभि खे,",
+            "घरी पांहिंजे घर मूं, कंहिं गुरमुख लधो घेहुरु,",
+            "विन्यो अलिप लख ते, थी निरपखु निरवेरु,",
+            "सामी जिअं सुमेरु, करे कान कल्पना।"
+          ],
+          "lines_roman": [
+            "supiriyāna jo peru, saṁta lakāini sabhi khe,",
+            "gharī pāṁhiṁje ghara mūṁ, kaṁhiṁ guramukha ladho ghehuru,",
+            "vinyo alipa lakha te, thī nirapakhu niraveru,",
+            "sāmī jiaṁ sumeru, kare kāna kalapanā."
+          ],
+          "hi": [
+            "संत सबको प्रियतम के चरण-चिह्न और मार्ग दिखाते रहते हैं,",
+            "पर किसी विरले गुरमुख ने ही अपने घर के भीतर वह गहरा भेद खोजा;",
+            "निष्पक्ष और वैर-रहित होकर वह निर्लेप अलख के शिखर तक पहुँच गया—",
+            "और, सामी कहते हैं, सुमेरु पर्वत की तरह अचल होकर अब कोई कल्पना नहीं करता!"
+          ],
+          "en": [
+            "Saints mark out the Beloved's footprints open for everyone;",
+            "Yet one rare Gurmukh traced that deep secret right inside his home—",
+            "Turning impartial and free of grudge atop the stainless peak,",
+            "Unmoved as Mount Meru, spinning zero fantasy, says Saami!"
+          ],
+          "poetic_hi": "प्रियतम के चरण-चिह्न सब, संत दिखाएँ साफ़,\nविरले गुरमुख घर खोजा, गहरा भेद निष्पाप;\nनिष्पक्ष और निर्वैर हो, पहुँचा अलिप-विचार—\nसुमेरु-सा अचल सामी, कल्पना न एक बार!",
+          "poetic_en": "Saints map the Beloved's track right past your garden gate;\nOne rare Gurmukh hunts it deep indoors before it's late.\nUnbiased and free of grudges on the spotless crest—\nRock-still like Mount Meru, says Saami, unimpressed.",
+          "explanation_hi": "निष्पक्ष और वैर-मुक्त होकर घर-भीतर मिला आत्म-ज्ञान सुमेरु पर्वत जैसा अडिग बनाता है।",
+          "explanation_en": "Finding the Beloved indoors leaves you grudge-free and steady as Mount Meru."
+        },
+        {
+          "uid": "saami_gurmukh_be_009",
+          "sloka_num": 226,
+          "orig_sloka_num": 9,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 180,
+          "pdf_page": 400,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.180 (PDF p.400), Gurmukh (Be) #9",
+          "variants_note": "clean high-res scan on san_0570.pdf p.400; footnote 1 notes variant thuri",
+          "lines_dev": [
+            "राम नगर जो राहु, संत लकाइनि सभि खे,",
+            "पुहतो को बिरह सती, दरदवंदु दानाहु,",
+            "रखियो जंहिं रहसि सां, वचन ते विसाहु,",
+            "ऐन अलिप अचाहु, सामी रहे सियार में।"
+          ],
+          "lines_roman": [
+            "rāma nagara jo rāhu, saṁta lakāini sabhi khe,",
+            "puhato ko biraha satī, daradavaṁdu dānāhu,",
+            "rakhiyo jaṁhiṁ rahasi sāṁ, vacana te visāhu,",
+            "aina alipa acāhu, sāmī rahe siyāra meṁ."
+          ],
+          "hi": [
+            "संत सबको 'राम-नगर' की सीधी राह दिखाते हैं,",
+            "पर पहुँचता वही है जिसके भीतर सच्चा विरह, सहानुभूति और विवेक हो;",
+            "जिसने गहरी ललक के साथ गुरु-वचन पर पूरा भरोसा रखा—",
+            "सामी कहते हैं, वह निर्लेप और चाहत-रहित होकर सदा जाग्रत होश में जीता है!"
+          ],
+          "en": [
+            "Saints draw the plain map leading straight to Ram's own City (Ram-Nagar);",
+            "Yet only the tender, wise, longing soul truly arrives—",
+            "Holding loving trust in every word the teacher spoke,",
+            "Utterly spotless, desireless, and wide awake, says Saami!"
+          ],
+          "poetic_hi": "राम-नगर का सीधा पथ, संत दिखाएँ नित्य,\nपहुँचे वही जो विरह-सती, दर्दवंद और चित्त;\nप्रेम-भरोसे वचन माना, सामी अलिप अचाह—\nसदा जाग्रत होश रहे, निर्भय और बेपरवाह!",
+          "poetic_en": "Saints draw the open highway straight to Ram's bright town;\nOnly tender longing hearts walk it all the way down.\nKeeping warm trust inside the Word without a selfish want—\nStainless, awake, says Saami, calm inside the haunt.",
+          "explanation_hi": "राम-नगर केवल नक़्शे से नहीं, करुणा, विरह और वचन-विश्वास से पाया जाता है।",
+          "explanation_en": "Ram's City opens to compassion, honest longing, and steady trust in the Word."
+        },
+        {
+          "uid": "saami_gurmukh_be_010",
+          "sloka_num": 227,
+          "orig_sloka_num": 10,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 181,
+          "pdf_page": 401,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.181 (PDF p.401), Gurmukh (Be) #10",
+          "variants_note": "clean high-res scan on san_0570.pdf p.401; footnote 1 glosses patu=wastu",
+          "lines_dev": [
+            "हरिजन ॾसी हटु, दारूं ॾिअनि दरद जो,",
+            "समुझी करे को सूरमो, प्रीत सचीअ सां पटु,",
+            "कटी सभ कलिपना, सामी थियो समरथु,",
+            "कथे कीन अकथु, इस्थिति रहे अनंद में।"
+          ],
+          "lines_roman": [
+            "harijana ɗasī haṭu, dārūṁ ɗiani darada jo,",
+            "samujhī kare ko sūramo, prīta sacīa sāṁ paṭu,",
+            "kaṭī sabha kalipanā, sāmī thiyo samarathu,",
+            "kathe kīna akathu, isthiti rahe anaṁda meṁ."
+          ],
+          "hi": [
+            "हरि-भक्त अपनी औषधि-दुकान (हाट) खोलकर भव-पीड़ा की सच्ची दवा बाँटते हैं,",
+            "कोई शूरवीर ही समझदारी और सच्ची प्रीति से वह अनमोल सौदा लेता है;",
+            "सारी कल्पना काटकर, सामी कहते हैं, वह पूरी तरह समर्थ हो जाता है—",
+            "और अकथनीय को मुँह से बके बिना सदा आनंद में स्थिर टिका रहता है!"
+          ],
+          "en": [
+            "God's devotees point out the apothecary dispensing real medicine for pain;",
+            "Only a bold hero buys that remedy with honest love;",
+            "Slicing illusion clean, he stands wholly capable, says Saami—",
+            "Never babbling the Unspeakable, anchored calmly in joy!"
+          ],
+          "poetic_hi": "हरिजन हाट दिखाते हैं, दर्द की सच्ची दवा,\nशूरवीर समझ प्रीत से, लेवे वह अचल नशा;\nकल्पना काट समर्थ बने, सामी न कहे अकथ—\nसदा आनंद स्थिर रहे, सहज सरल यह पथ!",
+          "poetic_en": "God's friends keep open a clean shop curing inner ache;\nOne bold soul steps up in love to grab the dose it takes.\nCutting fantasy, standing whole, leaving silence unbroken—\nAnchored calm in steady bliss, says Saami, unspoken.",
+          "explanation_hi": "हरिजनों की दवा लेते ही कल्पना कटती है और अकथ अनुभव आनंदमय मौन बन जाता है।",
+          "explanation_en": "Real medicine from devotees cuts illusion and leaves joy quietly unspoken."
+        },
+        {
+          "uid": "saami_gurmukh_be_011",
+          "sloka_num": 228,
+          "orig_sloka_num": 11,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 181,
+          "pdf_page": 401,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.181 (PDF p.401), Gurmukh (Be) #11",
+          "variants_note": "clean high-res scan on san_0570.pdf p.401; footnote notes variant wisari",
+          "lines_dev": [
+            "अॻोती बारी, लख लकाइनि अलिथी,",
+            "समुझे को सामी चए, आतम अधिकारी,",
+            "जाॻी जंहिं जगत जी, पती विसारी,",
+            "बेहद जी बारी, पती विन्यो पाकु थी।"
+          ],
+          "lines_roman": [
+            "ag̱otī bārī, lakha lakāini alithī,",
+            "samujhe ko sāmī cae, ātama adhikārī,",
+            "jāg̱ī jaṁhiṁ jagata jī, patī visārī,",
+            "behada jī bārī, patī vinyo pāku thī."
+          ],
+          "hi": [
+            "निर्लेप संत सबसे आगे खुलने वाली अंतःकरण की खिड़की की झलक दिखाते हैं,",
+            "सामी कहते हैं, कोई योग्य आत्म-अधिकारी ही इसे समझ पाता है;",
+            "जिसने जागकर संसार की सारी नकली प्रतिष्ठा और आस भुला दी—",
+            "वह शुद्ध और निर्मल होकर सीधे उस असीम धाम की खिड़की से जा लगा!"
+          ],
+          "en": [
+            "Unstained sages point straight to the forward inner window;",
+            "Only a fit seeker of the Self truly grasps it, says Saami—",
+            "Waking to forget the world's petty credit and clinging,",
+            "He steps out spotless straight through the casement of the Boundless!"
+          ],
+          "poetic_hi": "आगे वाली बारी का, संत दें अलिप इशारा,\nसामी बूझे अधिकारी, आतम-खोजी प्यारा;\nजागकर जग की प्रतिष्ठा, जिसने दी है बिसार—\nशुद्ध हो पहुँचा बेहद द्वारे, खुला अनंत संसार!",
+          "poetic_en": "Spotless sages point ahead to the bright front inner pane;\nOnly a ready Self-seeker sees past worldly gain.\nForgetting town-built honors once eyes click wide awake—\nClean and light, says Saami, boundless casements open break.",
+          "explanation_hi": "संसार की प्रतिष्ठा भुलाने पर ही असीम आनंद की अगली खिड़की खुलती है।",
+          "explanation_en": "Forgetting worldly honors clears the spotless window opening into the Boundless."
+        },
+        {
+          "uid": "saami_gurmukh_be_012",
+          "sloka_num": 229,
+          "orig_sloka_num": 12,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 181,
+          "pdf_page": 401,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.181 (PDF p.401), Gurmukh (Be) #12",
+          "variants_note": "clean high-res scan on san_0570.pdf p.401; footnotes gloss wastu, dhirajwan",
+          "lines_dev": [
+            "जेको भिक करे, दरदवंदनि जी दर ते,",
+            "तंहिंखे सिक समुझ सां, ॾिअनि भंडार भरी,",
+            "वही अलिप तख़त ते, धीर सुधो धरी,",
+            "सामी ॾिसी ठरी, अंदर बाहर आतमा।"
+          ],
+          "lines_roman": [
+            "jeko bhika kare, daradavaṁdani jī dara te,",
+            "taṁhiṁkhe sika samujha sāṁ, ɗiani bhaṁḍāra bharī,",
+            "vahī alipa takhata te, dhīra sudho dharī,",
+            "sāmī ɗisī ṭharī, aṁdara bāhara ātamā."
+          ],
+          "hi": [
+            "जो कोई करुणावान संतों के द्वार पर विनम्रता से याचना करता है,",
+            "उसे वे प्रेम और समझ के साथ आनंद के पूरे भंडार भरकर दे देते हैं;",
+            "अटल धैर्य धारण करके वह निर्लेप राजसिंहासन पर बैठ जाता है—",
+            "और, सामी कहते हैं, भीतर-बाहर एक ही आत्मा देखकर परम शीतल हो जाता है!"
+          ],
+          "en": [
+            "Whoever stands humbly begging at the door of compassionate saints,",
+            "Receives overflowing storerooms packed with love and clear sense;",
+            "Holding steady patience, he sits upon the stainless throne—",
+            "Cooling completely as one Self shines indoors and out, says Saami!"
+          ],
+          "poetic_hi": "दर्दवंद संतों के द्वार, विनम्र हो माँगे जोय,\nसिक-समझ से भर भंडार, दें निर्मल मन धोय;\nअटल धीरज से निर्लेप तख़्त, जा बैठा सुजान—\nसामी शीतल बाहर-भीतर, आतम एक समान!",
+          "poetic_en": "Wait humble at the threshold where tender sages dwell,\nAnd they fill whole barns with love and clarity as well.\nPoised on the stainless throne with unshakeable patience calm—\nOne Self outdoors and in cools all, says Saami, like balm.",
+          "explanation_hi": "करुणावान संतों की देहली पर विनम्रता से जाने वाले को प्रेम-समझ के अक्षय भंडार मिलते हैं।",
+          "explanation_en": "Humility at compassionate doors fills whole storehouses of love and calm vision."
+        },
+        {
+          "uid": "saami_gurmukh_be_013",
+          "sloka_num": 230,
+          "orig_sloka_num": 13,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 182,
+          "pdf_page": 402,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.182 (PDF p.402), Gurmukh (Be) #13",
+          "variants_note": "clean high-res scan on san_0570.pdf p.402; footnotes gloss ukati=speaker, saroto=listener",
+          "lines_dev": [
+            "उकतीअ खे सरोतो, सियाणे सिञाको मिलियो,",
+            "तिन्ही बेहद बुध सां, प्रिम हारु पोतो,",
+            "पाई चढ़िया चित ते, चुसतु बधी चोलो,",
+            "काइनि न गोतो, सामी चए संसार में।"
+          ],
+          "lines_roman": [
+            "ukatīa khe saroto, siyāṇe siñāko miliyo,",
+            "tinhī behada budha sāṁ, prima hāru poto,",
+            "pāī caṛhiyā cita te, cusatu badhī colo,",
+            "kāini n goto, sāmī cae saṁsāra meṁ."
+          ],
+          "hi": [
+            "जब सच्चे वक्ता को समझदार श्रोता और सच्चा पारखी मिल जाता है,",
+            "तो वे दोनों असीम विवेक से प्रेम का सुंदर हार गूँथ देते हैं;",
+            "आत्म-संयम का चुस्त चोला पहनकर वे चित्त की ऊँचाई पर चढ़ जाते हैं—",
+            "और, सामी कहते हैं, संसार के सागर में कभी गोता खाकर नहीं डूबते!"
+          ],
+          "en": [
+            "When an honest speaker finds a sharp, perceptive listener,",
+            "Together with boundless wit they string love's bright garland;",
+            "Cinched snug in a clean tunic, climbing steady above the mind—",
+            "They never swallow water or drown in this world, says Saami!"
+          ],
+          "poetic_hi": "सच्चे वक्ता को मिल गया, चतुर सुजान श्रोता,\nअसीम बुद्धि से प्रेम-हार, दोनों ने मिल पोता;\nचुस्त चोला बाँध चित्त चढ़े, संयम के ही साथ—\nसामी कभी न गोता खाएँ, जग-समुंद के माथ!",
+          "poetic_en": "Match an honest speaker to an ear that listens right,\nAnd boundless wisdom strings a wreath of glowing love and light.\nBuckled snug in steady dress atop the mind's calm ridge—\nThey never sink inside this town, says Saami, off the bridge.",
+          "explanation_hi": "जहाँ सच्चे गुरु और जाग्रत शिष्य का मेल हो, वहाँ प्रेम का हार बनता है और डूबने का भय मिटता है।",
+          "explanation_en": "Speaker and listener in harmony weave love's garland and rise clean past drowning."
+        },
+        {
+          "uid": "saami_gurmukh_be_014",
+          "sloka_num": 231,
+          "orig_sloka_num": 14,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 182,
+          "pdf_page": 402,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.182 (PDF p.402), Gurmukh (Be) #14",
+          "variants_note": "clean high-res scan on san_0570.pdf p.402",
+          "lines_dev": [
+            "पियो सागरु पारी, लहरियूं मारे लोभ जूं,",
+            "सामी तंहिं में समुझ री, वही वस सारी,",
+            "लंघे चढ़ियो लख ते, को आतम अधिकारी,",
+            "ममता संहारी, पहुंचाई थी पद में।"
+          ],
+          "lines_roman": [
+            "piyo sāgaru pārī, lahariyūṁ māre lobha jūṁ,",
+            "sāmī taṁhiṁ meṁ samujha rī, vahī vasa sārī,",
+            "laṁghe caṛhiyo lakha te, ko ātama adhikārī,",
+            "mamatā saṁhārī, pahuṁcāī thī pada meṁ."
+          ],
+          "hi": [
+            "यह गहरा संसार-सागर लोभ की भयानक लहरें मारता फैला है,",
+            "सामी कहते हैं, बिना समझ के सारी बस्ती उसी में बहती चली जाती है;",
+            "कोई योग्य आत्म-अधिकारी ही उसे लाँघकर अलख पर चढ़ पाता है—",
+            "और ममता को नष्ट कर सीधे परम पद पर पहुँच जाता है!"
+          ],
+          "en": [
+            "The wide ocean slaps ferocious waves of greed against the shore;",
+            "Without insight the whole neighborhood floats downstream, says Saami;",
+            "Only a fit friend of the Self crosses onto the Unseen—",
+            "Slaying clinging cleanly to land in the highest state!"
+          ],
+          "poetic_hi": "लोभ की लहरें उछालता, यह गहरा संसार,\nबिन समझ सारी बस्ती बहे, सामी बारंबार;\nआतम-अधिकारी चढ़ गया, अलख शिखर उस पार—\nममता मार पहुँच गया, पूरन पद-दरबार!",
+          "poetic_en": "Greed kicks wild whitecaps straight across this restless bay;\nWithout clear sight the entire crowd drifts helplessly away.\nOne ready Self-seeker scales the ridge past foam and roar—\nCutting clinging clean, says Saami, home on the high shore.",
+          "explanation_hi": "लोभ की लहरों से बचने का एक ही उपाय है: समझदारी से ममता का संहार।",
+          "explanation_en": "Insight slays clinging and carries a fit seeker dry above greed's towering waves."
+        },
+        {
+          "uid": "saami_gurmukh_be_015",
+          "sloka_num": 232,
+          "orig_sloka_num": 15,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 182,
+          "pdf_page": 402,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.182 (PDF p.402), Gurmukh (Be) #15",
+          "variants_note": "clean high-res scan on san_0570.pdf p.402",
+          "lines_dev": [
+            "रची सभ रहंदी, ख़लक़ ख़ाम ख़ियाल में,",
+            "सति जाणे सुपने जी, बिना नीर नदी,",
+            "विरले कंहिं गुरमुख लधी, किरपा साणु कंधी,",
+            "मेटी चंॻी मंदी, सामी जुड़ियो सरूप सां।"
+          ],
+          "lines_roman": [
+            "racī sabha rahaṁdī, khalaqa khāma khiyāla meṁ,",
+            "sati jāṇe supane jī, binā nīra nadī,",
+            "virale kaṁhiṁ guramukha ladhī, kirapā sāṇu kaṁdhī,",
+            "meṭī caṁg̱ī maṁdī, sāmī juṛiyo sarūpa sāṁ."
+          ],
+          "hi": [
+            "सारी सृष्टि कच्चे ख़यालों और अटकलों में ही उलझी रहती है,",
+            "सपने में बहती बिना पानी की नदी को भी सच मान बैठती है;",
+            "किसी विरले गुरमुख ने ही कृपा से सुरक्षित किनारा पा लिया—",
+            "और अच्छे-बुरे का भेद मिटाकर, सामी कहते हैं, अपने स्वरूप से जुड़ गया!"
+          ],
+          "en": [
+            "Nearly everyone lingers stuck inside half-baked daydreams,",
+            "Treating a dry dream-river as rushing water;",
+            "One rare Gurmukh grabbed safe bank by gentle grace—",
+            "Wiping 'good' and 'bad' labels off to join pure Being, says Saami!"
+          ],
+          "poetic_hi": "कच्चे ख़यालों में उलझी, सारी सृष्टि आज,\nबिन पानी सपना-नदी को, माने सच्चा राज;\nविरले गुरमुख कृपा से, पाया सुरक्षित तीर—\nभला-बुरा मिटा सामी जुड़ा, निज सरूप गंभीर!",
+          "poetic_en": "Crowds stay tangled deep inside half-baked daydream haze,\nSwearing a waterless dream-creek floods past their own gaze.\nOne rare Gurmukh caught solid shore by steady grace alone—\nDropping 'good' and 'bad', says Saami, back in Being's zone.",
+          "explanation_hi": "बिना पानी की स्वप्न-नदी को सच मानने से निकलकर अच्छे-बुरे का भेद मिटना ही मुक्ति है।",
+          "explanation_en": "Stepping past the dry dream-river dissolves judgment into calm oneness."
+        },
+        {
+          "uid": "saami_gurmukh_be_016",
+          "sloka_num": 233,
+          "orig_sloka_num": 16,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 183,
+          "pdf_page": 403,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.183 (PDF p.403), Gurmukh (Be) #16",
+          "variants_note": "clean high-res scan on san_0570.pdf p.403; 6th Begampura echo!",
+          "lines_dev": [
+            "रची सभ रही, थी ख़लक़ पांहिंजे ख़ियाल में,",
+            "विरले कंहिं गुरमुख कथी, सामी ॻाल्हि सही,",
+            "चढ़ियो अलिप अच ते, पंज ई दूत दही,",
+            "करे राजु रहे, सदा बेगमपुर जो।"
+          ],
+          "lines_roman": [
+            "racī sabha rahī, thī khalaqa pāṁhiṁje khiyāla meṁ,",
+            "virale kaṁhiṁ guramukha kathī, sāmī g̱ālhi sahī,",
+            "caṛhiyo alipa aca te, paṁja ī dūta dahī,",
+            "kare rāju rahe, sadā begamapura jo."
+          ],
+          "hi": [
+            "सारी ख़लक़त अपने ही ख़यालों के ताने-बाने में फँसी रहती है,",
+            "सामी कहते हैं, किसी विरले गुरमुख ने ही सच्ची बात कही और समझी;",
+            "पाँचों दूतों को कुचलकर वह निर्लेप ऊँचे शिखर पर चढ़ बैठा—",
+            "और अब सदा 'बेगमपुरा' (शोक-रहित धाम) का निर्भय राज करता है!"
+          ],
+          "en": [
+            "All creation stays woven deep inside its own passing notions;",
+            "Only a rare Gurmukh spoke and locked the true word, says Saami—",
+            "Crushing all five foes to climb the spotless summit,",
+            "Ruling forever inside griefless Begampura!"
+          ],
+          "poetic_hi": "अपने ही ख़यालों में फँसा, सारा जन-समुदाय,\nसामी विरले गुरमुख ने, सच्ची बात सुनाय;\nपाँचों दूत मिटा चढ़ा, निर्लेप अचल शिखर—\nसदा बेगमपुर राज करे, शोक-रहित निडर!",
+          "poetic_en": "Everyone sits tangled tight inside private daydreams;\nOne rare Gurmukh spoke straight truth past the fog, it seems.\nRouting all five foes to stand atop the stainless crest—\nForever king in Begampura, says Saami, calm and blessed.",
+          "explanation_hi": "कामादि पाँच दूत हारते ही साधक अपने ही मन में शोक-रहित बेगमपुरा बसा लेता है।",
+          "explanation_en": "Routing the five inner foes builds griefless Begampura right where you live."
+        },
+        {
+          "uid": "saami_gurmukh_be_017",
+          "sloka_num": 234,
+          "orig_sloka_num": 17,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 183,
+          "pdf_page": 403,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.183 (PDF p.403), Gurmukh (Be) #17",
+          "variants_note": "clean high-res scan on san_0570.pdf p.403",
+          "lines_dev": [
+            "संसे जगु सारो, मुंझाई मोगो कियो,",
+            "कंहिंजो हली कीनकी, चतुराई चारो,",
+            "विरलो को गुरमुखु रहे, निरपखु नियारो,",
+            "अलिप उजारो, सामी ॾिनो जंहिं सम ते।"
+          ],
+          "lines_roman": [
+            "saṁse jagu sāro, muṁjhāī mogo kiyo,",
+            "kaṁhiṁjo halī kīnakī, caturāī cāro,",
+            "viralo ko guramukhu rahe, nirapakhu niyāro,",
+            "alipa ujāro, sāmī ɗino jaṁhiṁ sama te."
+          ],
+          "hi": [
+            "संशय ने सारे संसार को उलझाकर एकदम भ्रमित और सुन्न कर दिया है,",
+            "उसके आगे किसी की कोई चतुराई या जुगत नहीं चल सकी;",
+            "कोई विरला गुरमुख ही निष्पक्ष और सबसे अलग-न्यारा रह पाता है—",
+            "सामी कहते हैं, जिसे समता में ही निर्लेप उजाला प्राप्त हो गया हो!"
+          ],
+          "en": [
+            "Doubt has tangled and bewildered the entire planet numb;",
+            "Nobody's slick cleverness or tactic ever worked against it;",
+            "Only a rare Gurmukh walks unaligned and clean apart—",
+            "Gifted spotless daylight right inside even poise, says Saami!"
+          ],
+          "poetic_hi": "संशय ने सब जगत को, उलझा कर दिया मूढ़,\nकिसी की चतुराई न चली, गहरा यह मर्म गूढ़;\nविरला गुरमुख निष्पक्ष रहे, सबसे न्यारा-साफ़—\nसमता में उजाला पाया, सामी अलिप निष्पाप!",
+          "poetic_en": "Doubt leaves the whole busy town dizzy, numb, and stuck;\nClever plans and slick tricks run flat straight out of luck.\nOne rare Gurmukh stays unaligned, spotless in the sun—\nDaylight shines inside even poise, says Saami, calm and one.",
+          "explanation_hi": "चतुराई से संशय नहीं सुलझता; केवल समता का निर्लेप प्रकाश ही निष्पक्ष जीवन देता है।",
+          "explanation_en": "Smart tactics never undo doubt; spotless light inside evenness sets you free."
+        },
+        {
+          "uid": "saami_gurmukh_be_018",
+          "sloka_num": 235,
+          "orig_sloka_num": 18,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 183,
+          "pdf_page": 403,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.183 (PDF p.403), Gurmukh (Be) #18",
+          "variants_note": "clean high-res scan on san_0570.pdf p.403",
+          "lines_dev": [
+            "माया मोही मनु, मोगो कियो माण्हुनि जो,",
+            "पवनि पउ सागर में, धारी नाना तनु,",
+            "विरले कंहिं गुरमुख लधो, अलिथी आतम धनु,",
+            "सदाईं परसनु, सामी रहे सियार में।"
+          ],
+          "lines_roman": [
+            "māyā mohī manu, mogo kiyo māṇhuni jo,",
+            "pavani pau sāgara meṁ, dhārī nānā tanu,",
+            "virale kaṁhiṁ guramukha ladho, alithī ātama dhanu,",
+            "sadāīṁ parasanu, sāmī rahe siyāra meṁ."
+          ],
+          "hi": [
+            "माया ने लोगों के मन को मोहकर एकदम बेसुध और भ्रमित कर डाला है,",
+            "अनेक शरीर धारण करते हुए वे इस भवसागर में बार-बार गिरते रहते हैं;",
+            "किसी विरले गुरमुख ने ही वह निर्लेप आत्म-धन खोज पाया—",
+            "और अब सदा प्रसन्न होकर, सामी कहते हैं, जाग्रत होश में जीता है!"
+          ],
+          "en": [
+            "Maya dazzled human minds right into foggy sleep—",
+            "Wearing body after body, falling back inside the sea;",
+            "Yet one rare Gurmukh struck stainless wealth of the Self—",
+            "Walking forever cheerful and wide awake, says Saami!"
+          ],
+          "poetic_hi": "माया ने मन मोहकर, किया जनों को मूढ़,\nनाना तन धर गिर रहे, भव-सागर के गूढ़;\nविरले गुरमुख पा लिया, अलिप आतम-धन आज—\nसदा प्रसन्न सियार में, सामी सुख का राज!",
+          "poetic_en": "Maya charmed human minds right past their own front door,\nSwapping body after body across the turning shore.\nOne rare Gurmukh uncovered stainless wealth deep inside—\nForever bright and wide awake, says Saami, satisfied.",
+          "explanation_hi": "माया के मोह में उलझे बिना आत्म-धन पाने वाला ही हर हाल में प्रसन्न और जाग्रत रहता है।",
+          "explanation_en": "Past maya's fog, stainless Self-wealth keeps one perpetually glad and awake."
+        },
+        {
+          "uid": "saami_gurmukh_be_019",
+          "sloka_num": 236,
+          "orig_sloka_num": 19,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 184,
+          "pdf_page": 404,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.184 (PDF p.404), Gurmukh (Be) #19",
+          "variants_note": "clean high-res scan on san_0570.pdf p.404",
+          "lines_dev": [
+            "माया मचाई, कूड़ी रांद कलिपत जी,",
+            "विरले कंहिं गुरमुख खे, अलिप में आई,",
+            "सामी मिली सरूप सां, ममता मिटाई,",
+            "सम थी सदाईं, माणे मौज मुकति जी।"
+          ],
+          "lines_roman": [
+            "māyā macāī, kūṛī rāṁda kalipata jī,",
+            "virale kaṁhiṁ guramukha khe, alipa meṁ āī,",
+            "sāmī milī sarūpa sāṁ, mamatā miṭāī,",
+            "sama thī sadāīṁ, māṇe mauja mukati jī."
+          ],
+          "hi": [
+            "माया ने कल्पना का यह पूरा झूठा खेल और बाज़ी रचा रखी है,",
+            "पर किसी विरले गुरमुख के भीतर निर्लेप सत्य की समझ आ गई;",
+            "सामी कहते हैं, ममता मिटाकर वह अपने असली स्वरूप से मिल बैठा—",
+            "और समभाव में स्थित होकर सदा मुक्ति की मौज भोगता है!"
+          ],
+          "en": [
+            "Maya whipped up this whole hollow puppet-game of make-believe;",
+            "Only a rare Gurmukh saw straight inside the Spotless;",
+            "Erasing clinging to reunite with pure Being, says Saami—",
+            "Even-eyed forever, he revels in freedom's effortless joy!"
+          ],
+          "poetic_hi": "माया ने फैला दिया, झूठा कल्पित खेल,\nविरले गुरमुख को मिला, निर्लेप का मेल;\nममता मिटा सरूप से, सामी जुड़ा सुजाण—\nसमरस हो सदा भोगे, मुक्ति-मौज महान!",
+          "poetic_en": "Maya staged a dizzy game of hollow make-believe;\nOne rare Gurmukh saw through the trick and pulled back up his sleeve.\nDropping clinging to meet real Being, says Saami, calm and free—\nEven-eyed, he savors liberty eternally.",
+          "explanation_hi": "जब दुनिया का तमाशा कल्पना समझ में आ जाए, तो समभाव की मुक्ति स्वतः मिल जाती है।",
+          "explanation_en": "Seeing maya's make-believe through opens even-eyed liberty automatically."
+        },
+        {
+          "uid": "saami_gurmukh_be_020",
+          "sloka_num": 237,
+          "orig_sloka_num": 20,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 184,
+          "pdf_page": 404,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.184 (PDF p.404), Gurmukh (Be) #20",
+          "variants_note": "clean high-res scan on san_0570.pdf p.404; classic rope-snake Advaita simile!",
+          "lines_dev": [
+            "ॾूरूं ॾेखाई, सइकी नांग लोड़ीअ जो,",
+            "सामी सघे कोनको, पेरु अॻे पाई,",
+            "विरले कंहिं गुरमुख ॾिठो, ॾियो जॻाई,",
+            "संसो मिटाई, सुम्हियो सुखपति सेज ते।"
+          ],
+          "lines_roman": [
+            "ɗūrūṁ ɗekhāī, saikī nāṁga loṛīa jo,",
+            "sāmī saghe konako, peru ag̱e pāī,",
+            "virale kaṁhiṁ guramukha ɗiṭho, ɗiyo jag̱āī,",
+            "saṁso miṭāī, sumhiyo sukhapati seja te."
+          ],
+          "hi": [
+            "जैसे दूर से कोई रस्सी साँप जैसी दिखकर भारी भय पैदा कर देती है,",
+            "सामी कहते हैं, उसके डर से कोई आगे क़दम ही नहीं रख पाता;",
+            "पर किसी विरले गुरमुख ने विवेक का दीपक जलाकर उसे पास से देख लिया—",
+            "और सारा संशय मिटाकर आनंद-स्वामी की सेज पर सुख से सो गया!"
+          ],
+          "en": [
+            "From afar, the fake rope-snake puts a scare in everybody's chest—",
+            "So nobody dares take even one step forward, says Saami;",
+            "Yet one rare Gurmukh struck a bright lamp and took a close look—",
+            "Wiping doubt away to rest calm on the Lord of Joy's bed!"
+          ],
+          "poetic_hi": "दूर से रस्सी साँप दिखा, डरा सब संसार,\nसामी कोई आगे न रखे, डर से अपना पाँव;\nविरले गुरमुख दीप जला, पास देखा जब हाल—\nसंशय मिटाकर सो गया, सुखपति-सेज निहाल!",
+          "poetic_en": "A rope coiled like a cobra freezes crowds far down the road;\nNobody dares step closer to check the phantom load.\nOne rare Gurmukh lit a lamp and walked right up to see—\nDoubt dead, says Saami, sleeping easy on joy's bed totally free.",
+          "explanation_hi": "वेदांत का अमर रज्जु-सर्प दृष्टांत: संसार के भय से लड़ने नहीं, विवेक का दीया जलाने की ज़रूरत है।",
+          "explanation_en": "Classic rope-snake image: you never fight illusion—just strike a lamp and take a close look."
+        },
+        {
+          "uid": "saami_gurmukh_be_021",
+          "sloka_num": 238,
+          "orig_sloka_num": 21,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 184,
+          "pdf_page": 404,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.184 (PDF p.404), Gurmukh (Be) #21",
+          "variants_note": "clean high-res scan on san_0570.pdf p.404; footnote 1 glosses asat=behad",
+          "lines_dev": [
+            "माया मंझि मुकति, विरलो को गुरमुखु रहे,",
+            "जंहिंखे ॾसी सतिगुरुअ, जुड़नी जी जुगति,",
+            "ॾिई कढी कलिप खे, चेतनु कियाइनि चित,",
+            "अलिप सुख असत, सामी पाई सम थियो।"
+          ],
+          "lines_roman": [
+            "māyā maṁjhi mukati, viralo ko guramukhu rahe,",
+            "jaṁhiṁkhe ɗasī satigurua, juṛanī jī jugati,",
+            "ɗiī kaḍhī kalipa khe, cetanu kiyāini cita,",
+            "alipa sukha asata, sāmī pāī sama thiyo."
+          ],
+          "hi": [
+            "माया के बीच रहते हुए भी कोई विरला गुरमुख ही मुक्त रह पाता है,",
+            "जिसे सद्गुरु ने अपने आप से जुड़ने की सच्ची युक्ति दिखा दी हो;",
+            "कल्पना को निकालकर उसने अपने चित्त को पूर्ण चेतन बना लिया—",
+            "और असीम निर्लेप सुख पाकर, सामी कहते हैं, वह समभाव में एकरस हो गया!"
+          ],
+          "en": [
+            "Free right inside maya's market stands only a rare Gurmukh—",
+            "Shown the real knack of union by the true Guru;",
+            "Evicting fantasy to wake the whole mind alert—",
+            "Claiming boundless stainless joy, he turned even-eyed, says Saami!"
+          ],
+          "poetic_hi": "माया बीच भी मुक्त रहे, विरला गुरमुख कोय,\nसद्गुरु ने दी युक्ति जोड़, निर्मल चेतन होय;\nकल्पना हटा जाग गया, भीतर असीम सुख-सागर—\nसामी समरस एक हुआ, मिटे सभी आडंबर!",
+          "poetic_en": "Free right inside maya's noise stands one rare Gurmukh calm,\nShown union's simplest knack inside the Guru's steady palm.\nSweeping fantasy clear out to wake full Consciousness—\nClaiming boundless joy, says Saami, balanced and unblessed by less.",
+          "explanation_hi": "सच्ची मुक्ति दुनिया से भागने में नहीं, गुरु की युक्ति से चित्त को चेतन बनाने में है।",
+          "explanation_en": "Real freedom arrives right inside daily life when fantasy clears out of awakened mind."
+        },
+        {
+          "uid": "saami_gurmukh_be_022",
+          "sloka_num": 239,
+          "orig_sloka_num": 22,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 185,
+          "pdf_page": 405,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.185 (PDF p.405), Gurmukh (Be) #22",
+          "variants_note": "clean high-res scan on san_0570.pdf p.405",
+          "lines_dev": [
+            "घोड़ो पलाणी, सभुको दौड़े दह दिसा,",
+            "सति जाणे संसार खे, चाईं नितु चाणी,",
+            "सामी बधो साध संगि, गुरमुखि घरि आणी,",
+            "मौज मिली माणी, पाण वराई पाण में।"
+          ],
+          "lines_roman": [
+            "ghoṛo palāṇī, sabhuko dauṛe daha disā,",
+            "sati jāṇe saṁsāra khe, cāīṁ nitu cāṇī,",
+            "sāmī badho sādha saṁgi, guramukhi ghari āṇī,",
+            "mauja milī māṇī, pāṇa varāī pāṇa meṁ."
+          ],
+          "hi": [
+            "मन का घोड़ा कसकर हर कोई दसों दिशाओं में दौड़ता फिरता है,",
+            "संसार को सच मानकर रोज़ाना लालसा के पीछे भागता रहता है;",
+            "सामी कहते हैं, गुरमुख ने साधु-संगति में उसे लाकर अपने घर में बाँध लिया—",
+            "और अपने ही आप में लौटकर सदा आनंद की मौज भोगता है!"
+          ],
+          "en": [
+            "Saddling up the mind's horse, everyone gallops down ten roads—",
+            "Treating the world as solid fact and chasing fresh desires daily;",
+            "Yet the Gurmukh led it home to hitch beside good saints, says Saami—",
+            "Enjoying easy gladness folded squarely back inside himself!"
+          ],
+          "poetic_hi": "घोड़ा मन का कस सभी, दौड़ें दसों दिश आज,\nसंसार को सच मान लें, चाहत की ही बाज़;\nगुरमुख साधू-संग में, घर ला बाँधे सामी—\nअपने आप समाय के, मौज करे सुख-धामी!",
+          "poetic_en": "Everyone saddles up the mind and gallops east and west,\nChasing solid-looking dreams that never stop to rest.\nThe Gurmukh walked that horse straight home beside good saints to tie—\nDrinking calm joy in himself, says Saami, under open sky.",
+          "explanation_hi": "मन का घोड़ा दसों दिशाओं में दौड़ाने के बजाय घर लाकर सत्संग में बाँध देना ही शांति है।",
+          "explanation_en": "Instead of racing the mind across ten directions, hitch it calmly at home beside saints."
+        },
+        {
+          "uid": "saami_gurmukh_be_023",
+          "sloka_num": 240,
+          "orig_sloka_num": 23,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 185,
+          "pdf_page": 405,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.185 (PDF p.405), Gurmukh (Be) #23",
+          "variants_note": "clean high-res scan on san_0570.pdf p.405; classic single-letter insight!",
+          "lines_dev": [
+            "पनि मूं पढ़ी, हरफ़ु लधो जंहिं हिकड़ो,",
+            "सूमरि कीन मुंझनि जान, रातियूं ॾींहां रड़ी,",
+            "पजी परम घड़ी, सैलु करे सामी चए।"
+          ],
+          "lines_roman": [
+            "pani mūṁ paṛhī, harafu ladho jaṁhiṁ hikaṛo,",
+            "sūmari kīna muṁjhani jāna, rātiyūṁ ɗīṁhāṁ raṛī,",
+            "pajī parama ghaṛī, sailu kare sāmī cae."
+          ],
+          "hi": [
+            "अनेक पन्ने पलटकर जिसने अंततः केवल एक ही सच्चा अक्षर खोज निकाला,",
+            "वह भ्रमित मूर्खों की तरह रात-दिन रोता-झींखता नहीं फिरता—",
+            "और, सामी कहते हैं, परम घड़ी आते ही निश्चिंत होकर सहज आनंद की सैर करता है!"
+          ],
+          "en": [
+            "Whoever flipped through pages just to catch that single real letter,",
+            "No longer cries day and night like lost, tangled folk—",
+            "Arriving at the supreme hour, he strolls completely free, says Saami!"
+          ],
+          "poetic_hi": "पन्नों बीच पढ़ा वही, एक अक्षर अनमोल,\nरात-दिन रोए न उलझकर, भ्रमित-मूढ़ की पोल;\nपरम घड़ी आई सामी, निर्भय सैल अपार—\nकिताबों के भार बिन, खुला अखंड द्वार!",
+          "poetic_en": "Flip past a hundred heavy books to catch one living letter,\nAnd stop wailing night and day as if more ink made better.\nReaching the supreme bright hour, says Saami, calm and free—\nYou take a quiet open stroll in sheer simplicity.",
+          "explanation_hi": "पोथियों के ढेर से एक ही जीता-जागता अक्षर पकड़ लेना सारे रोने-भटकने का अंत है।",
+          "explanation_en": "Catching one living letter from all those pages ends restless crying in an easy stroll."
+        },
+        {
+          "uid": "saami_gurmukh_be_024",
+          "sloka_num": 241,
+          "orig_sloka_num": 24,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 185,
+          "pdf_page": 405,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.185 (PDF p.405), Gurmukh (Be) #24",
+          "variants_note": "clean high-res scan on san_0570.pdf p.405",
+          "lines_dev": [
+            "ॿुधी सो बुदवानु, मुरली मन मोहन जी,",
+            "मिटियो जंहिंजी मन मूं, सामी सभु अभिमानु,",
+            "रहे पांहिंजे हाल में, सदाईं ग़लतानु,",
+            "करे अम्रित पानु, माणे दर दरस जो।"
+          ],
+          "lines_roman": [
+            "ɓudhī so budavānu, muralī mana mohana jī,",
+            "miṭiyo jaṁhiṁjī mana mūṁ, sāmī sabhu abhimānu,",
+            "rahe pāṁhiṁje hāla meṁ, sadāīṁ g̱alatānu,",
+            "kare amrita pānu, māṇe dara darasa jo."
+          ],
+          "hi": [
+            "वह बुद्धिमान साधक मनमोहन की मधुर मुरली सुनकर धन्य हो जाता है,",
+            "सामी कहते हैं, जिसके मन से सारा अभिमान हमेशा के लिए मिट चुका हो;",
+            "वह सदा अपने सहज हाल में आनंद-विभोर होकर डूबा रहता है—",
+            "और अमृतपान करता हुआ प्रियतम के द्वार के दर्शन भोगता रहता है!"
+          ],
+          "en": [
+            "That wise seeker hears the sweet flute of Manmohan (Mind-Enchanter)—",
+            "Every speck of pride wiped cleanly out of the heart, says Saami;",
+            "Forever immersed deep inside his own calm state,",
+            "Drinking nectar, he savors direct sight right at the doorway!"
+          ],
+          "poetic_hi": "बुद्धिमान ने सुन ली, मुरली मनमोहन तान,\nमिट गया मन से सामी, सारा ही अभिमान;\nअपने हाल में मस्त रहे, ग़लतान सदा अपार—\nअमृत पिए और दर्शन ले, खुला प्रेम का द्वार!",
+          "poetic_en": "The wise ear catches the soft flute the Mind-Enchanter plays,\nOnce every grain of pride drains off into the sunlit haze.\nSteeped completely inside home, says Saami, light and clear—\nHe sips sweet nectar gazing straight upon the doorway near.",
+          "explanation_hi": "अभिमान मिटते ही भीतर मनमोहन की मुरली गूँजती है और हर साँस अमृत बन जाती है।",
+          "explanation_en": "Once pride drops off, Manmohan's flute turns every moment into nectar at the door."
+        },
+        {
+          "uid": "saami_gurmukh_be_025",
+          "sloka_num": 242,
+          "orig_sloka_num": 25,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 186,
+          "pdf_page": 406,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.186 (PDF p.406), Gurmukh (Be) #25",
+          "variants_note": "clean high-res scan on san_0570.pdf p.406",
+          "lines_dev": [
+            "युगति नाना भांति, तप तीरथ कनि साधना,",
+            "विरले कंहिं गुरमुख खे, सामी आई सांति,",
+            "जाॻी मिटियो जंहिं जीअ जो, भुलाओ भरांति,",
+            "अनीत री एकांति, कूड़ी जाणी कलपि जी।"
+          ],
+          "lines_roman": [
+            "yugati nānā bhāṁti, tapa tīratha kani sādhanā,",
+            "virale kaṁhiṁ guramukha khe, sāmī āī sāṁti,",
+            "jāɠī miṭiyo jaṁhiṁ jīa jo, bhulāo bharāṁti,",
+            "anīta rī ekāṁti, kūṛī jāṇī kalapi jī."
+          ],
+          "hi": [
+            "लोग अनेक प्रकार की युक्तियों, तप, तीर्थ और साधनाओं में लगे रहते हैं,",
+            "पर सामी कहते हैं, सच्ची शांति किसी विरले ही गुरमुख को प्राप्त हुई है;",
+            "जिसने जागकर अपने जीव का सारा भ्रम और भुलावा मिटा दिया—",
+            "और उस अखंड एकांत को जानकर इस कल्पना-जगत को झूठा मान लिया!"
+          ],
+          "en": [
+            "People practice countless methods, penances, pilgrimages, and disciplines,",
+            "Yet genuine stillness comes to only a rare Gurmukh, says Saami;",
+            "Waking up, the soul drops every stray illusion and mistake—",
+            "And tasting undivided solitude, sees this invented show as false!"
+          ],
+          "poetic_hi": "भाँति-भाँति के जोग-तप, तीरथ करें अपार,\nविरले गुरमुख को मिले, सामी शांति-अधार;\nजाग मिटा जब जीव का, सारा भ्रम-भुलाव—\nअखंड एकांत पहचान के, छोड़ा कलप-बनाव!",
+          "poetic_en": "Countless rites and pilgrimages keep busy crowds at play;\nOnly a rare Gurmukh meets real peace along the way.\nWaking drops the whole mistake, the anxious dreaming spin—\nFalsehood fades once solitude reveals the One within.",
+          "explanation_hi": "बाहरी साधनाओं की भीड़ में वास्तविक शांति केवल जागृत और कल्पना-मुक्त गुरमुख को मिलती है।",
+          "explanation_en": "Methods multiply noise; true stillness belongs to the awakened disciple who sees thought-projections through."
+        },
+        {
+          "uid": "saami_gurmukh_be_026",
+          "sloka_num": 243,
+          "orig_sloka_num": 26,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 186,
+          "pdf_page": 406,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.186 (PDF p.406), Gurmukh (Be) #26",
+          "variants_note": "clean high-res scan on san_0570.pdf p.406",
+          "lines_dev": [
+            "अचे को न वारीअ, सूरवीर संसार सां,",
+            "बिना मति मरम री, हथु हिमथ हारी,",
+            "विरलो को गुरमुख हलियो, वॾे सां विचारी,",
+            "चढ़े चौबारी, सथिल करे सामी चए।"
+          ],
+          "lines_roman": [
+            "ace ko n vārīa, sūravīra saṁsāra sāṁ,",
+            "binā mati marama rī, hathu himatha hārī,",
+            "viralo ko guramukha haliyo, vaɗe sāṁ vicārī,",
+            "caṛhe caubārī, sathila kare sāmī cae."
+          ],
+          "hi": [
+            "संसार के रण में कोई सामान्य शूरवीर अपनी बारी से नहीं उतर सकता,",
+            "मर्म की बुद्धि के बिना मनुष्य हाथ और हिम्मत दोनों हार बैठता है;",
+            "कोई विरला ही गुरमुख महान गुरु के संग विचार कर आगे बढ़ा है—",
+            "और, सामी कहते हैं, वह चौबारे (ऊँची अट्टालिका) पर चढ़कर शांत और स्थिर हो जाता है!"
+          ],
+          "en": [
+            "No ordinary hero steps safely into the world's arena;",
+            "Without insight into the secret, both grip and courage fail;",
+            "Only a rare Gurmukh walks forward reflecting with the Great One—",
+            "Ascending to the four-windowed loft to rest in calm poise, says Saami!"
+          ],
+          "poetic_hi": "सूरवीर कोई न टिके, जग की कठिन कतार,\nबिन मर्म-बुद्धि खो बैठता, हिम्मत-हाथ-विचार;\nविरला गुरमुख बढ़ चले, गुरु संग धरे विवेक—\nचौबारे चढ़ थिर हुआ, सामी लखे अनेक-एक!",
+          "poetic_en": "Bravery alone collapses fast against the worldly tide;\nGrip and nerve dissolve without the secret deep inside.\nOnly a rare Gurmukh moves, inquiring with the Wise—\nSettled in the lofty room beneath quiet inner skies.",
+          "explanation_hi": "संसार के संघर्ष पर केवल बल से नहीं, बल्कि गुरु-विवेक और मर्म-बुद्धि से ही विजय मिलती है।",
+          "explanation_en": "Willpower breaks against illusion; steady discernment guided by the Guru wins the high quiet perch."
+        },
+        {
+          "uid": "saami_gurmukh_be_027",
+          "sloka_num": 244,
+          "orig_sloka_num": 27,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 186,
+          "pdf_page": 406,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.186 (PDF p.406), Gurmukh (Be) #27",
+          "variants_note": "clean scan on san_0570.pdf p.406; printed footnote 2 glosses टुकदम",
+          "lines_dev": [
+            "दोसत जो दीदारु, सुञ रसणि जी विच में,",
+            "विरले कंहिं गुरमुख ॾिठो, टुकदम करे क़रारु,",
+            "चई सघे न मुंह सां, अनीत सुखु अपारु,",
+            "सदा मसति खुमारि, सामी रहे शियाउ में।"
+          ],
+          "lines_roman": [
+            "dosata jo dīdāru, suña rasaṇi jī vica meṁ,",
+            "virale kaṁhiṁ guramukha ɗiṭho, ṭukadama kare qarāru,",
+            "caī saghe n muṁha sāṁ, anīta sukhu apāru,",
+            "sadā masati khumāri, sāmī rahe śiyāu meṁ."
+          ],
+          "hi": [
+            "उस शून्य-रस के भीतर प्रियतम का प्रत्यक्ष दर्शन होता है,",
+            "जिसे किसी विरले ही गुरमुख ने एक क्षण ठहरकर निहारा है;",
+            "वह अपार अखंड सुख मुँह से किसी तरह कहा नहीं जा सकता—",
+            "और सामी कहते हैं, वह सदा मस्ती के खुमार में उसी परम तत्व में टिका रहता है!"
+          ],
+          "en": [
+            "The Beloved's direct vision shines inside that silent savor,",
+            "Spotted by only a rare Gurmukh who pauses for a single breath;",
+            "No mouth can utter that boundless, undivided delight—",
+            "Drunk in sweet intoxication, he stays in Real Substance, says Saami!"
+          ],
+          "poetic_hi": "शून्य-रस के बीच में, दिखे प्रीत-दीदार,\nविरले गुरमुख थम लखा, इक-पल साध क़रार;\nकहा न जाए मुँह कभी, असीम सुख की रीत—\nसदा खुमारी में रमा, सामी सत्य-समीप!",
+          "poetic_en": "Inside the empty savor glows the Friend's unhidden face,\nCaught by a rare Gurmukh who holds still for a breath's space.\nNo lip can frame that endless joy, too huge for any rhyme—\nHe keeps the quiet afterglow, says Saami, past all time.",
+          "explanation_hi": "एक क्षण के सच्चे मौन-ठहराव में मिला प्रियतम-दर्शन शब्द से परे अखंड मस्ती दे जाता है।",
+          "explanation_en": "One steady breath of quiet unveils a joy beyond speech that lingers as effortless intoxication."
+        },
+        {
+          "uid": "saami_gurmukh_be_028",
+          "sloka_num": 245,
+          "orig_sloka_num": 28,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 187,
+          "pdf_page": 407,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.187 (PDF p.407), Gurmukh (Be) #28",
+          "variants_note": "clean high-res scan on san_0570.pdf p.407",
+          "lines_dev": [
+            "आसा मंझि निरासु, विरलो को गुरमुख रहे,",
+            "जो ॾई चढ़ियो चित ते, करे अनन अभियासु,",
+            "जिते तूं मां नांहि का, न को ठाकुरु दासु,",
+            "चेतन चिदाकासु, सत सिदि सामी चए।"
+          ],
+          "lines_roman": [
+            "āsā maṁjhi nirāsu, viralo ko guramukha rahe,",
+            "jo ɗaī caṛhiyo cita te, kare anana abhiyāsu,",
+            "jite tūṁ māṁ nāṁhi kā, n ko ṭhākuru dāsu,",
+            "cetana cidākāsu, sata sidi sāmī cae."
+          ],
+          "hi": [
+            "आशाओं के बीच रहकर भी कोई विरला गुरमुख निराश (निर्लिप्त) रहता है,",
+            "जो मन पर चढ़कर अनन्य एकनिष्ठ अभ्यास करता है;",
+            "जहाँ न कोई 'तू' है न 'मैं', और न कोई स्वामी या दास बचता है—",
+            "सामी कहते हैं, वहाँ केवल सच्चा-सिद्ध चेतन चिदाकाश शेष रहता है!"
+          ],
+          "en": [
+            "Even surrounded by hopes, only a rare Gurmukh stays unattached,",
+            "Climbing above thought to practice undivided, single-pointed focus;",
+            "Where neither 'you' nor 'I' survives, nor master nor servant—",
+            "Only pure conscious sky remains, real and perfected, says Saami!"
+          ],
+          "poetic_hi": "आशाओं के बीच भी, रहे निरास-विराग,\nचित्त चढ़े अनन्य अभ्यास में, विरला गुरमुख जाग;\nजहाँ न 'तू' न 'मैं' रहा, स्वामी-दास न भेस—\nचेतन केवल चिदाकाश, सामी सत-उपदेश!",
+          "poetic_en": "Amid a world of wanting, one rare soul keeps free of thirst,\nOutgrowing shifting thoughts to put unbroken seeing first.\nWhere 'you' and 'I' dissolve away with lord and servant's name—\nPure conscious sky alone stays real, says Saami, calm and same.",
+          "explanation_hi": "पूर्ण अद्वैत में कर्ता-कर्म और स्वामी-दास का द्वैत मिटकर शुद्ध चिदाकाश ही बचता है।",
+          "explanation_en": "True detachment lives right inside hope, dissolving every split into one sky of awareness."
+        },
+        {
+          "uid": "saami_gurmukh_be_029",
+          "sloka_num": 246,
+          "orig_sloka_num": 29,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 187,
+          "pdf_page": 407,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.187 (PDF p.407), Gurmukh (Be) #29",
+          "variants_note": "clean high-res scan on san_0570.pdf p.407",
+          "lines_dev": [
+            "विरलो को चेलो, समझे गियानु गुरूअ जो,",
+            "भरी हणे जो भरम खे, ग़नीमी ग़लीलो,",
+            "सामी करे सरूप सां, ममता री मेलो,",
+            "अंतरि अकेलो, बाहरि तूं मां में रहे।"
+          ],
+          "lines_roman": [
+            "viralo ko celo, samajhe giyānu gurūa jo,",
+            "bharī haṇe jo bharama khe, ġanīmī ġalīlo,",
+            "sāmī kare sarūpa sāṁ, mamatā rī melo,",
+            "aṁtari akelo, bāhari tūṁ māṁ meṁ rahe."
+          ],
+          "hi": [
+            "कोई विरला ही शिष्य गुरु के सच्चे ज्ञान को समझता है,",
+            "जो शत्रु की तरह भर-भर कर भ्रम पर गोला दाग देता है;",
+            "सामी कहते हैं, वह ममता का मेल (मैल) हटाकर अपने स्वरूप से मिलन करता है—",
+            "भीतर अकेला अद्वैत रहता है, पर बाहर सहज 'तू-मैं' के व्यवहार में चलता है!"
+          ],
+          "en": [
+            "Only a rare disciple really grasps the Guru's knowledge,",
+            "Loading and firing a warrior's shot straight into delusion;",
+            "Clearing away clinging's gather to unite with pure Being, says Saami—",
+            "Alone as One inside, while moving smoothly through 'you' and 'I' outside!"
+          ],
+          "poetic_hi": "विरला चेला लख सके, सतगुरु-ज्ञान की रीत,\nशत्रु जान भ्रम पर तने, तोप-गोला कर जीत;\nममता तज सरूप मिला, सामी रखे यह भेद—\nअंतर एक अकेला है, बाहर जगत-सहेद!",
+          "poetic_en": "Rare is the student who receives the Guru's sharp decree,\nAnd fires a bold decisive round through doubt and fantasy.\nShedding clinging to embrace his own true Self, he plays—\nOne solitary whole within, two-toned in outer ways.",
+          "explanation_hi": "सच्चा शिष्य भीतर अद्वैत में अडिग रहकर बाहर लोक-व्यवहार बिना आसक्ति के निभाता है।",
+          "explanation_en": "Fierce clarity smashes doubt inside, freeing the sage to act effortlessly in the social world."
+        },
+        {
+          "uid": "saami_gurmukh_be_030",
+          "sloka_num": 247,
+          "orig_sloka_num": 30,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 187,
+          "pdf_page": 407,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.187 (PDF p.407), Gurmukh (Be) #30",
+          "variants_note": "clean high-res scan on san_0570.pdf p.407",
+          "lines_dev": [
+            "विरलो को ॼाणे, गुर सिखीअ जी गति खे,",
+            "जो मोड़े मन पवण खे, अंतरगति आणे,",
+            "सत सिदि सरूप सां, मौज मिली माणे,",
+            "सुमे पति ताणे, सामी सांति सराय में।"
+          ],
+          "lines_roman": [
+            "viralo ko ʝāṇe, gura sikhīa jī gati khe,",
+            "jo moṛe mana pavaṇa khe, aṁtaragati āṇe,",
+            "sata sidi sarūpa sāṁ, mauja milī māṇe,",
+            "sume pati tāṇe, sāmī sāṁti sarāya meṁ."
+          ],
+          "hi": [
+            "कोई विरला ही गुरु-शिष्य परंपरा की गहरी गति को जानता है,",
+            "जो मन और प्राण-पवन को मोड़कर अंतर्मुख ले आता है;",
+            "वह सच्चे-सिद्ध स्वरूप से मिलकर सहज आनंद की मौज भोगता है—",
+            "और, सामी कहते हैं, शांति की सराय में मान-मर्यादा की चादर तानकर निश्चिंत सोता है!"
+          ],
+          "en": [
+            "Only a rare one knows the true arc of Guru-learning,",
+            "Turning both mind and breath back inward to their source;",
+            "Meeting real, perfected Being, he revels in effortless joy—",
+            "And sleeps wrapped in honor inside the inn of peace, says Saami!"
+          ],
+          "poetic_hi": "विरला जाने गुर-सिखिया, की यह गहरी चाल,\nमन-पवन अंतर मोड़ ले, सँभाले आत्म-थाल;\nसत्य-सरूप में मौज करे, मिटे जगत का भार—\nशांति-सराय चादर तने, सामी निश्चिंत-द्वार!",
+          "poetic_en": "Rare is the traveler who reads how Guru-training goes,\nReining mind and wandering breath back toward where stillness flows.\nHe tastes unbroken gladness with his own authentic face—\nTucked snugly in the inn of peace, says Saami, safe in grace.",
+          "explanation_hi": "प्राण और मन को अंतर्मुखी करके आत्म-स्वरूप में मिल जाने से संसार की दौड़ थम जाती है।",
+          "explanation_en": "Turning breath and thought inward brings effortless rest inside the quiet inn of Being."
+        },
+        {
+          "uid": "saami_gurmukh_be_031",
+          "sloka_num": 248,
+          "orig_sloka_num": 31,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 188,
+          "pdf_page": 408,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.188 (PDF p.408), Gurmukh (Be) #31",
+          "variants_note": "clean high-res scan on san_0570.pdf p.408; parallel refrain with #32",
+          "lines_dev": [
+            "विरले कंहिं वचनु, मञियो साधू जन जो,",
+            "कियाईं वसि विसाह सां, परचे मनु पवणु,",
+            "घटि वधि वाणीअ वाच खे, कलपी ॾेई न कनु,",
+            "परमेसरु पूरणु, सामी ॾिसे सभ में।"
+          ],
+          "lines_roman": [
+            "virale kaṁhiṁ vacanu, mañiyo sādhū jana jo,",
+            "kiyāīṁ vasi visāha sāṁ, parace manu pavaṇu,",
+            "ghaṭi vadhi vāṇīa vāca khe, kalapī ɗeī n kanu,",
+            "paramesaru pūraṇu, sāmī ɗise sabha meṁ."
+          ],
+          "hi": [
+            "किसी विरले ने ही साधुजनों का सच्चा वचन शिरोधार्य किया है,",
+            "जिसने अटूट विश्वास से मन और पवन को वश कर शांत कर लिया;",
+            "अब वह कम-ज़्यादा की कल्पनात्मक बातों को ज़रा भी कान नहीं देता—",
+            "और, सामी कहते हैं, पूर्ण परमेश्वर को सब जगह समरूप देखता है!"
+          ],
+          "en": [
+            "Only a rare soul truly heeds the word of the saints,",
+            "Taming mind and breath with steady trust until they settle;",
+            "He lends no ear to invented chatter of more or less—",
+            "Seeing the whole Supreme Lord shining in everyone, says Saami!"
+          ],
+          "poetic_hi": "विरले माना साधु-वचन, जीवन के आधार,\nमन-पवन वश साधिया, विश्वास-डोरी धार;\nऊँच-नीच की कलप-कथा, सुने न कभी कान—\nसामी पूरण ईश लखे, घट-घट एक समान!",
+          "poetic_en": "Rare is the listener who obeys what truthful saints declare,\nSo trust makes restless thought and breath grow settled everywhere.\nNo ear stays open anymore to gossip's petty din—\nHe sees the whole unbounded Lord, says Saami, live within.",
+          "explanation_hi": "संतों की वाणी मानने से मन-प्राण शांत होकर व्यर्थ की बकवास से विरक्त हो जाते हैं और सर्वत्र पूर्ण ब्रह्म दिखता है।",
+          "explanation_en": "Trust in sage counsel hushes idle talk and reveals one whole Divinity inside all beings."
+        },
+        {
+          "uid": "saami_gurmukh_be_032",
+          "sloka_num": 249,
+          "orig_sloka_num": 32,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 188,
+          "pdf_page": 408,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.188 (PDF p.408), Gurmukh (Be) #32",
+          "variants_note": "clean high-res scan on san_0570.pdf p.408; parallel refrain with #31",
+          "lines_dev": [
+            "हले को हरिजनु, सूधी राह रहति जी,",
+            "लइ कियो जंहिं लख में, मोड़े पांहिंजो मनु,",
+            "घटि वधि वाणीअ वाच खे, कलपी ॾेई न कनु,",
+            "परमेसरु पूरणु, सामी ॾिसे सतिगुरू।"
+          ],
+          "lines_roman": [
+            "hale ko harijanu, sūdhī rāha rahati jī,",
+            "lai kiyo jaṁhiṁ lakha meṁ, moṛe pāṁhiṁjo manu,",
+            "ghaṭi vadhi vāṇīa vāca khe, kalapī ɗeī n kanu,",
+            "paramesaru pūraṇu, sāmī ɗise satigurū."
+          ],
+          "hi": [
+            "कोई सच्चा हरिजन ही जीवन-आचरण की सीधी राह चलता है,",
+            "जिसने अपने मन को मोड़कर उस अलख में लय कर दिया;",
+            "वह व्यर्थ के ऊँच-नीच वाले संवादों को कान नहीं देता—",
+            "और, सामी कहते हैं, पूर्ण परमेश्वर और सद्गुरु को एक ही रूप में देखता है!"
+          ],
+          "en": [
+            "A true servant of Hari walks the straight road of upright conduct,",
+            "Turning the mind back from dispersion to merge inside the One;",
+            "He shuts his ear to imagined talk of slight or excess—",
+            "Seeing the complete Lord and the True Guru as one, says Saami!"
+          ],
+          "poetic_hi": "सच्चा हरिजन वह चले, सीधी रहनी-राह,\nमन मोड़े अलख लय धरे, मिटाए जग की चाह;\nव्यर्थ वचन की कलपना, कभी न सुने कान—\nसामी पूरण ईश को, सतिगुरु लखे समान!",
+          "poetic_en": "The genuine seeker takes the plain, straight highway of right living,\nTurning the mind back home to merge beyond all petty giving.\nNo ear stays tuned to anxious noise of measuring more and less—\nGuru and whole Lord shine as one, says Saami, here to bless.",
+          "explanation_hi": "सीधी रहनी और व्यर्थ की बातों से दूरी रखकर साधक सद्गुरु को ही साक्षात पूर्ण ब्रह्म देखता है।",
+          "explanation_en": "Straight living and guarded ears mature into recognizing Guru and Supreme Being as undivided."
+        },
+        {
+          "uid": "saami_gurmukh_be_033",
+          "sloka_num": 250,
+          "orig_sloka_num": 33,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 188,
+          "pdf_page": 408,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.188 (PDF p.408), Gurmukh (Be) #33",
+          "variants_note": "clean high-res scan on san_0570.pdf p.408",
+          "lines_dev": [
+            "होको ॿुधी हुकमु, मञियो जंहिं महबूब जो,",
+            "पटी सटियो तंहिं पार कों, तमअ जो तुख़मु,",
+            "सदा रहे सामी चए, गियानि अगम में गुमु,",
+            "मुनिनि खे मालूम, मिनो सुखु मुनिनि जो।"
+          ],
+          "lines_roman": [
+            "hoko ɓudhī hukamu, mañiyo jaṁhiṁ mahabūba jo,",
+            "paṭī saṭiyo taṁhiṁ pāra koṁ, tamaa jo tuḵẖamu,",
+            "sadā rahe sāmī cae, giyāni agama meṁ gumu,",
+            "munini khe mālūma, mino sukhu munini jo."
+          ],
+          "hi": [
+            "जिसने प्रियतम की पुकार सुनकर उसके हुक्म को मान लिया,",
+            "उसने लालच का बीज जड़ से उखाड़कर दूर फेंक दिया;",
+            "सामी कहते हैं, वह सदा अगम्य ज्ञान के भीतर लीन रहता है—",
+            "मुनियों को ही वह अनोखा सुख मालूम है जो उन मनस्वी जनों को मिलता है!"
+          ],
+          "en": [
+            "Whoever hears the Beloved's call and honors that command,",
+            "Uproots the very seed of greed and flings it far away;",
+            "He abides lost inside unfathomable wisdom forever, says Saami—",
+            "Only the quiet sages know the measured bliss that sages share!"
+          ],
+          "poetic_hi": "हुक्म सुना महबूब का, जिस ने शीश झुकाय,\nलालच-बीज उखाड़ के, दूर दिया फेंकवाय;\nअगम ज्ञान में गुम रहा, सामी सदा अडिग—\nमुनिनि जानें मौन-सुख, सामी अनहद-डिग!",
+          "poetic_en": "Who hears the Lover's summons clear and honors His decree,\nPulls up the root of greed and flings it past the farthest sea.\nForever lost in boundless light, says Saami, calm and free—\nOnly the silent sages taste what silent sages see.",
+          "explanation_hi": "ईश्वरीय हुक्म स्वीकारते ही लोभ का बीज नष्ट हो जाता है और मुनियों जैसा अगम सुख प्राप्त होता है।",
+          "explanation_en": "Obedience to the inner call uproots greed completely and opens the quiet joy known only to sages."
+        },
+        {
+          "uid": "saami_gurmukh_be_034",
+          "sloka_num": 251,
+          "orig_sloka_num": 34,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 189,
+          "pdf_page": 409,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.189 (PDF p.409), Gurmukh (Be) #34",
+          "variants_note": "clean high-res scan on san_0570.pdf p.409",
+          "lines_dev": [
+            "मञियो जंहिं चियो, संतन साधुन जो,",
+            "तंहिं सुॼाॻे सूरमे, सरब तियाॻु कियो,",
+            "ॾिठाईं आकास जां, रमे रामु रहियो,",
+            "ऊन्हो अथाह मियो, सामी माणे सांति सुखु।"
+          ],
+          "lines_roman": [
+            "mañiyo jaṁhiṁ ciyo, saṁtana sādhuna jo,",
+            "taṁhiṁ suʝāɠe sūrame, saraba tiyāɠu kiyo,",
+            "ɗiṭhāīṁ ākāsa jāṁ, rame rāmu rahiyo,",
+            "ūnho athāha miyo, sāmī māṇe sāṁti sukhu."
+          ],
+          "hi": [
+            "जिसने संतों और साधुओं का कहा सच्चे मन से मान लिया,",
+            "उस जाग्रत शूरवीर ने सब प्रकार की आसक्ति का त्याग कर दिया;",
+            "उसने देखा कि आकाश की भाँति राम हर जगह रमा हुआ है—",
+            "और, सामी कहते हैं, वह गहरे-अथाह समुद्र में शांति का सुख भोगता है!"
+          ],
+          "en": [
+            "Whoever truly obeys the word of saints and seekers,",
+            "That wide-awake warrior lets go of every grasping claim;",
+            "He sees Ram pervading everywhere like the boundless sky—",
+            "And revels in calm joy inside the bottomless deep, says Saami!"
+          ],
+          "poetic_hi": "संत-साधु की बात जो, हृदय बीच धर लेय,\nउस जागे शूरवीर ने, सब तज दिया सनेह;\nगगन-समान रमा दिखे, घट-घट एकै राम—\nअथाह शांति-सुख भोगता, सामी पाया धाम!",
+          "poetic_en": "Who takes the truthful sages' word right home into the chest,\nThat wakeful hero drops each hold and lays all claims to rest.\nLike wide unbroken sky he sees the One fill every frame—\nAnd swims the deep calm sea of peace, says Saami, free of blame.",
+          "explanation_hi": "संतों के वचन मानने पर साधक आसक्ति त्यागकर आकाशवत् व्याप्त राम के गहरे शांत सागर में रमता है।",
+          "explanation_en": "Renouncing clinging under saintly guidance reveals Ram like open sky and peace like a deep sea."
+        },
+        {
+          "uid": "saami_gurmukh_be_035",
+          "sloka_num": 252,
+          "orig_sloka_num": 35,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 189,
+          "pdf_page": 409,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.189 (PDF p.409), Gurmukh (Be) #35",
+          "variants_note": "clean high-res scan on san_0570.pdf p.409",
+          "lines_dev": [
+            "चॻनि जो चउकु, मनियो जंहिं महबतीअ,",
+            "मिटियो तंहिंजे मन मूं, भुलाओ भउकु,",
+            "सुमेहिओ सुखपति सेज ते, पाणे पदु पूरणु,",
+            "सामी मासो मुणु, ॾिसे न रहति रतीअ में।"
+          ],
+          "lines_roman": [
+            "caɠani jo cauku, maniyo jaṁhiṁ mahabatīa,",
+            "miṭiyo taṁhiṁje mana mūṁ, bhulāo bhauku,",
+            "sumehiyo sukhapati seja te, pāṇe padu pūraṇu,",
+            "sāmī māso muṇu, ɗise n rahati ratīa meṁ."
+          ],
+          "hi": [
+            "जिस प्रेमी ने भले लोगों की सभा और सत्संग-चौक को सम्मान दिया,",
+            "उसके मन से सारा भ्रम और डरावना भुलावा मिट गया;",
+            "वह पूर्ण पद पाकर आनंद-स्वामी की सेज पर निश्चिंत सोता है—",
+            "और, सामी कहते हैं, वह अपनी रहनी में मासा या मन तो क्या, रत्ती भर भी अंतर नहीं रखता!"
+          ],
+          "en": [
+            "The lover who honors the gathering square of good souls,",
+            "Watches delusion and terror vanish from the mind;",
+            "Winning the complete state, he rests on the Joy-Lord's bed—",
+            "Not a gram or a speck of gap appears in conduct, says Saami!"
+          ],
+          "poetic_hi": "सत्संग-चौक भले जनन, जिस प्रेमी सिर धार,\nमिटा हृदय का भरम-भय, गया अंधेरा हार;\nपूर्ण-पद पा सुख-सेज पर, सोया सहज समाय—\nरत्ती-मासा भेद नहीं, सामी रहनी भाय!",
+          "poetic_en": "The lover who keeps company inside the square of grace,\nSees fear and error clear away without a single trace.\nFullness won, he lays his head on joy's own quiet bed—\nNot one grain of split divides, says Saami, done from said.",
+          "explanation_hi": "सज्जनों के संग से भय-भ्रम मिटकर ऐसी समता आती है कि कथनी और करनी में रत्ती भर भेद नहीं रहता।",
+          "explanation_en": "Good company dissolves fear so completely that inner poise and daily conduct match to the smallest grain."
+        },
+        {
+          "uid": "saami_gurmukh_be_036",
+          "sloka_num": 253,
+          "orig_sloka_num": 36,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 189,
+          "pdf_page": 409,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.189 (PDF p.409), Gurmukh (Be) #36",
+          "variants_note": "clean high-res scan on san_0570.pdf p.409",
+          "lines_dev": [
+            "वेदन जो वादी, थी न सुॼाॻो सूरमो,",
+            "सुरति साधी जंहिं साध संगि, अंतरमुखी आंदी,",
+            "सामी ॾिठाईं सरब घटि, चेतन लख चांदी,",
+            "हथबत हेकाली, सती चढ़ियो सुख पाल में।"
+          ],
+          "lines_roman": [
+            "vedana jo vādī, thī n suʝāɠo sūramo,",
+            "surati sādhī jaṁhiṁ sādha saṁgi, aṁtaramukhī āṁdī,",
+            "sāmī ɗiṭhāīṁ saraba ghaṭi, cetana lakha cāṁdī,",
+            "hathabata hekālī, satī caṛhiyo sukha pāla meṁ."
+          ],
+          "hi": [
+            "वेदों पर केवल बहस करने वाला सच्चा जाग्रत शूरवीर नहीं बन सकता,",
+            "किंतु जिसने साधु-संग में सुरति साधकर उसे अंतर्मुखी कर लिया;",
+            "सामी कहते हैं, उसने हर घट में चेतन ज्योति को लाख चाँदनी सा चमकते देखा—",
+            "और सब झगड़े एक झटके से त्यागकर वह सती की भाँति सुख के मंच पर चढ़ गया!"
+          ],
+          "en": [
+            "A mere debater of the Vedas never becomes a wakeful hero;",
+            "One who tunes attention inward inside good company—",
+            "Sees pure awareness shine like silver moonlight in all vessels, says Saami—",
+            "Tossing aside every clash, climbing courageously onto joy's own throne!"
+          ],
+          "poetic_hi": "वेद-वाद में रमा रहे, सो न जागे सूर,\nसाधु-संग अंतर मुड़े, सुरति बहे भरपूर;\nघट-घट चेतन चाँदनी, लखी सामी लख-रूप—\nसब तज चढ़ा सुख-पाल पर, सती-समान अनूप!",
+          "poetic_en": "No wrangler over Vedic texts becomes a wakeful knight;\nGood company bends focus in toward quiet inner sight.\nLike silver moonlight awareness shines in every shape and frame—\nBold as a martyr, he mounts joy's throne, says Saami, past all claim.",
+          "explanation_hi": "शास्त्र-तर्क के बजाय सत्संग और अंतर्मुखी सुरति से ही सर्वत्र चेतन-प्रकाश का अनुभव होता है।",
+          "explanation_en": "Debating scriptures keeps mind shallow; inner attention in saintly company reveals the silver light within all."
+        },
+        {
+          "uid": "saami_gurmukh_be_037",
+          "sloka_num": 254,
+          "orig_sloka_num": 37,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 190,
+          "pdf_page": 410,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.190 (PDF p.410), Gurmukh (Be) #37",
+          "variants_note": "clean high-res scan on san_0570.pdf p.410",
+          "lines_dev": [
+            "महबतीअ मेड़ी, सुरति रखी गुर शबद में,",
+            "लिथाईं निरति लॻर ॾेई, वहति सचीअ रेढ़ी,",
+            "जिते दोसत दरस जो, खेपु वॾो खेड़ी,",
+            "वेही मंझि बेड़ी, सभु सथिलु करे सामी चए।"
+          ],
+          "lines_roman": [
+            "mahabatīa meṛī, surati rakhī gura śabada meṁ,",
+            "lithāīṁ nirati laɠara ɗeī, vahati sacīa reṛhī,",
+            "jite dosata darasa jo, khepu vaɗo kheṛī,",
+            "vehī maṁjhi beṛī, sabhu sathilu kare sāmī cae."
+          ],
+          "hi": [
+            "प्रेमी साधक ने अपना ध्यान और सुरति गुरु-शब्द की ऊँची अटारी में टिका दिया,",
+            "और अचल निरति का लंगर डालकर सत्य की धारा के पार उतर गया;",
+            "जहाँ प्रियतम के दर्शन का विशाल व्यापार और खेप लगती है—",
+            "सामी कहते हैं, वह नाव में बैठकर सहज ही सब कार्य स्थिर व सिद्ध कर लेता है!"
+          ],
+          "en": [
+            "The loving disciple keeps attention lodged in the Guru-Word,",
+            "Dropping focus's steady anchor to glide across truth's stream;",
+            "Where the grand cargo of the Beloved's vision waits—",
+            "Seated calmly in the boat, he settles everything, says Saami!"
+          ],
+          "poetic_hi": "प्रेमी सुरति टिका दिया, गुरु-शब्द की मेड़,\nनिरति-लंगर डारि के, तर गया सची-रेड़;\nजहाँ प्रीत-दरस का बड़ा, लगता खेप-बजार—\nनैया बैठा सामी कहे, थिर किए सकल विचार!",
+          "poetic_en": "Love lodges focus safely high inside the Guru's Word,\nAnchoring deep beneath the tide while truth's own flow is heard.\nWhere vision of the Friend arrives like cargo from afar—\nCalm in the boat, he stills the world, says Saami, free of scar.",
+          "explanation_hi": "गुरु-शब्द रूपी लंगर के सहारे भव-धारा में बैठने पर दर्शन का अमूल्य सौदा सहज ही सिद्ध हो जाता है।",
+          "explanation_en": "Anchored in the Guru-Word, the soul sails calmly through life's current to receive the Beloved's vision."
+        },
+        {
+          "uid": "saami_gurmukh_be_038",
+          "sloka_num": 255,
+          "orig_sloka_num": 38,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 190,
+          "pdf_page": 410,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.190 (PDF p.410), Gurmukh (Be) #38",
+          "variants_note": "clean high-res scan on san_0570.pdf p.410",
+          "lines_dev": [
+            "अॾो विच विचाउ, कहणी रहणी पाण में,",
+            "विरले कंहिं गुरमुख करे, सामी बिओ समाउ,",
+            "जाॻी कियाईं जग जो, अते अनंता भाउ,",
+            "ॼाणे दिलबरु दाइमु, पासे थी न बीअ कों।"
+          ],
+          "lines_roman": [
+            "aɗo vica vicāu, kahaṇī rahaṇī pāṇa meṁ,",
+            "virale kaṁhiṁ guramukha kare, sāmī bio samāu,",
+            "jāɠī kiyāīṁ jaga jo, ate anaṁtā bhāu,",
+            "ʝāṇe dilabaru dāimu, pāse thī n bīa koṁ."
+          ],
+          "hi": [
+            "लोगों की कथनी और करनी के बीच बड़ी खाई और फाँक खड़ी रहती है,",
+            "किंतु, सामी कहते हैं, कोई विरला गुरमुख बिल्कुल दूसरा ही समाँ रचता है;",
+            "वह जागकर अनंत भाव के संग पूरे जगत से ऊपर उठ जाता है—",
+            "और प्रियतम को सदा मौजूद जानकर किसी अन्य के पक्ष में नहीं झुकता!"
+          ],
+          "en": [
+            "A stubborn wall splits people's words from how they actually live,",
+            "Yet only a rare Gurmukh opens another realm, says Saami;",
+            "Awake, he honors the boundless Presence beyond the world—",
+            "Knowing the Beloved is always near, turning aside to no other!"
+          ],
+          "poetic_hi": "कहनी-रहनी बीच में, पड़ा बहुत-सा भेद,\nविरले गुरमुख रच दिया, सामी अलग सहेद;\nजग से जाग अनंत में, जोड़ा सच्चा भाव—\nदिलबर सदा हाज़िर लखा, दूजे न झुका नाव!",
+          "poetic_en": "Between loud talk and daily life, a wide gulf often stays;\nOnly a rare Gurmukh builds, says Saami, cleaner ways.\nWide awake to endless Truth, he sees no second power—\nKnowing the Friend stays present here through every waking hour.",
+          "explanation_hi": "कथनी और करनी के अंतर को मिटाकर केवल अद्वैत प्रियतम की निरंतर उपस्थिति में जीना ही गुरमुख की पहचान है।",
+          "explanation_en": "Closing the gap between speech and life means never leaning away from the ever-present Beloved."
+        },
+        {
+          "uid": "saami_gurmukh_be_039",
+          "sloka_num": 256,
+          "orig_sloka_num": 39,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 190,
+          "pdf_page": 410,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.190 (PDF p.410), Gurmukh (Be) #39",
+          "variants_note": "clean high-res scan on san_0570.pdf p.410",
+          "lines_dev": [
+            "मोनसी सरबंगी, साधू जन संसार में,",
+            "जंहिंखे ॾिनी सतिगुरूअ, सामी रमिज़ रंगी,",
+            "पई पीआरी परपर रसु, मिटे तलब तंगी,",
+            "सदा सिआणु संगी, ॾिसे अनीत आतमा।"
+          ],
+          "lines_roman": [
+            "monasī sarabaṁgī, sādhū jana saṁsāra meṁ,",
+            "jaṁhiṁkhe ɗinī satigurūa, sāmī ramiza raṁgī,",
+            "paī pīārī parapara rasu, miṭe talaba taṁgī,",
+            "sadā siyāṇu saṁgī, ɗise anīta ātamā."
+          ],
+          "hi": [
+            "संसार में मौनी और सर्व-व्यापी साधुजन धन्य हैं,",
+            "जिन्हें, सामी कहते हैं, सद्गुरु ने प्रेम-रस में रँगा हुआ सूक्ष्म संकेत दे दिया;",
+            "उन्हें लबालब भर-भर कर अमृत-रस पिलाया गया जिससे सारी तलब और तंगी मिट गई—",
+            "वे सदा विवेकी संगी बनकर एक अखंड आत्मा को ही देखते हैं!"
+          ],
+          "en": [
+            "Blessed in the world are silent, all-embracing sages,",
+            "To whom the True Guru gave a color-bright secret hint, says Saami;",
+            "Filled to the brim with nectar-drafts, all craving and lack dissolve—",
+            "Wise companions forever, they see only one undivided Self!"
+          ],
+          "poetic_hi": "मौन-रमे सर्वंगी साधु, जग में आए संत,\nसतगुरु दीनी रंग-रमिज़, सामी भेंट अनंत;\nलबालब रस पिला दिया, मिटी तलब की पीर—\nअखंड आत्मा संग रहें, सदा विवेकी धीर!",
+          "poetic_en": "Quiet, all-embracing saints move softly through the street;\nThe Guru flashed a glowing sign where truth and color meet.\nBrimming cups of nectar quench the narrow pinch of need—\nWise friends of one unbroken Self in every thought and deed.",
+          "explanation_hi": "सद्गुरु के सूक्ष्म संकेत से भीतर जब पूर्ण तृप्ति का रस भरता है तो हर अभाव मिट जाता है।",
+          "explanation_en": "One luminous hint from the Guru fills the heart to overflowing and ends craving forever."
+        },
+        {
+          "uid": "saami_gurmukh_be_040",
+          "sloka_num": 257,
+          "orig_sloka_num": 40,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 191,
+          "pdf_page": 411,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.191 (PDF p.411), Gurmukh (Be) #40",
+          "variants_note": "clean scan on san_0570.pdf p.411; printed footnote 1 glosses तुरंग = horse",
+          "lines_dev": [
+            "जेको सीक सिके, सामी सचारण कों,",
+            "कूड़ा सो कलपित जा, लेखा कीन लिखे,",
+            "पुहुची प्रेम नगर में, चढ़े तुरंग तके,",
+            "पारख थी परखे, अंदर बाहर आतमा।"
+          ],
+          "lines_roman": [
+            "jeko sīka sike, sāmī sacāraṇa koṁ,",
+            "kūṛā so kalapita jā, lekhā kīna likhe,",
+            "puhucī prema nagara meṁ, caṛhe turaṁga take,",
+            "pārakha thī parakhe, aṁdara bāhara ātamā."
+          ],
+          "hi": [
+            "सामी कहते हैं, जो कोई उस सत्य-स्वरूप को पाने की सच्ची लगन रखता है,",
+            "वह इस कल्पना के झूठे हिसाब-किताब बिल्कुल नहीं लिखता;",
+            "वह घोड़े पर सवार होकर लक्ष्य साधता हुआ प्रेम-नगर में पहुँचता है—",
+            "और सच्चा पारखी बनकर भीतर और बाहर एक ही आत्मा को परखता है!"
+          ],
+          "en": [
+            "Whoever longs sincerely for the True One, says Saami,",
+            "Stops keeping fake accounts of imagined gain and loss;",
+            "Mounting the swift horse, aiming straight, reaching Love-City—",
+            "He becomes an assayer, testing one Self inside and out!"
+          ],
+          "poetic_hi": "सच्ची लगन लगावे जो, सामी सत के काज,\nकूड़े कलपित लेख का, रखे न कोई ब्याज;\nतुरंग चढ़ प्रेम-नगर पहुँचा, साधा सीधा तीर—\nपारख बन परखे वही, एक आत्मा धीर!",
+          "poetic_en": "Whoever truly aches for Truth throws ledgers to the breeze,\nRefusing fake arithmetic of phantom gains and fees.\nMounting his horse, aiming straight for Love's own shining town—\nHe tests one Self within, without, and wears the jeweler's crown.",
+          "explanation_hi": "सत्य की खोज में झूठे सांसारिक हिसाब छोड़कर प्रेम-नगर में एक ही आत्मा की परख की जाती है।",
+          "explanation_en": "Drop imaginary bookkeeping; ride straight to Love-City and recognize the one Self everywhere."
+        },
+        {
+          "uid": "saami_gurmukh_be_041",
+          "sloka_num": 258,
+          "orig_sloka_num": 41,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 191,
+          "pdf_page": 411,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.191 (PDF p.411), Gurmukh (Be) #41",
+          "variants_note": "clean high-res scan on san_0570.pdf p.411",
+          "lines_dev": [
+            "जंहिंखे आतम गियानु, सामी ॾिनो सतिगुरूअ,",
+            "कियो सम सागर में, उलटी तंहिं इसनानु,",
+            "ममता मिटाई मन जी, थियो निरमल निरबाणु,",
+            "ॼाणे सभु जहानु, चमतकारु चेतन जो।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁkhe ātama giyānu, sāmī ɗino satigurūa,",
+            "kiyo sama sāgara meṁ, ulaṭī taṁhiṁ isanānu,",
+            "mamatā miṭāī mana jī, thiyo niramala nirabāṇu,",
+            "ʝāṇe sabhu jahānu, camatakāru cetana jo."
+          ],
+          "hi": [
+            "सामी कहते हैं, जिसे सद्गुरु ने सच्चा आत्मज्ञान प्रदान कर दिया,",
+            "उसने समता के सागर में अंतर्मुखी (उलटकर) स्नान कर लिया;",
+            "मन की सारी ममता मिटाकर वह निर्मल और निर्वाण-रूप हो गया—",
+            "और अब पूरे संसार को चेतन का अद्भुत चमत्कार मात्र जानता है!"
+          ],
+          "en": [
+            "Whoever receives self-knowledge from the True Guru, says Saami,",
+            "Bathes by turning inward inside the ocean of equanimity;",
+            "Scrubbing clinging from the mind, growing spotless and free—",
+            "He knows this whole world as a radiant play of consciousness!"
+          ],
+          "poetic_hi": "सतिगुरु ने जिसको दिया, सामी आतम-ज्ञान,\nसम-सागर में उलटकर, उसने किया स्नान;\nममता धो निर्मल हुआ, पायो परम-निर्वाण—\nचेतन का चमत्कार सब, लखा वही सुजान!",
+          "poetic_en": "To whom the Guru hands the lamp of clear self-seeing light,\nTurns inward for a silent bath in even oceans bright.\nClinging rinsed, he stands unbound in cloudless crystal peace—\nAnd reads the cosmos as a flash of awareness's release.",
+          "explanation_hi": "बाहरी तीर्थ नहीं, अंतर्मुखी समता-स्नान से मन निर्मल होकर समस्त जगत को चैतन्य का चमत्कार जानता है।",
+          "explanation_en": "Turning inward bathes the soul in equanimity, revealing the universe as pure awareness at play."
+        },
+        {
+          "uid": "saami_gurmukh_be_042",
+          "sloka_num": 259,
+          "orig_sloka_num": 42,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 191,
+          "pdf_page": 411,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.191 (PDF p.411), Gurmukh (Be) #42",
+          "variants_note": "clean high-res scan on san_0570.pdf p.411; salt-dissolving-in-water simile",
+          "lines_dev": [
+            "जंहिंखे खबर करे, पेई पद अगम जी,",
+            "सहजे विआ सामी चए, तंहिं जा तप तरे,",
+            "सुमेहिओ सुखपति सेज ते, सती भरम परे,",
+            "जिअँ ॻरो ॻरी, पाणी ॼाणे पाण खे।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁkhe khabara kare, peī pada agama jī,",
+            "sahaje viā sāmī cae, taṁhiṁ jā tapa tare,",
+            "sumehiyo sukhapati seja te, satī bharama pare,",
+            "jiaṁ ɠaro ɠarī, pāṇī ʝāṇe pāṇa khe."
+          ],
+          "hi": [
+            "जिसे उस अगम्य परम पद की सीधी खबर मिल गई,",
+            "सामी कहते हैं, उसके सारे तप और क्लेश सहज ही तर गए (पूर्ण हो गए);",
+            "सारे भ्रम दूर फेंककर वह आनंद-स्वामी की सेज पर विश्राम करता है—",
+            "जैसे डली (नमक/बर्फ़) घुलकर पानी बन जाए तो पानी स्वयं अपने को पहचान ले!"
+          ],
+          "en": [
+            "Once news of that unreachable station strikes directly home,",
+            "Every austerity completes itself effortlessly, says Saami;",
+            "Tossing illusion past the door, resting on Joy's own bed—",
+            "Just as a lump dissolves until water knows itself as water!"
+          ],
+          "poetic_hi": "अगम पद की खबर जब, हृदय बीच जा पहुँची,\nसामी सहज ही तर गए, तप-साधना की कुंजी;\nभ्रम दूर फेंक सुख-सेज पर, सोया अचल निशंक—\nज्यों डली घुली जल में मिले, पानी लखे निज-अंक!",
+          "poetic_en": "Once tidings of the boundless place ring squarely through the heart,\nAll heavy penances dissolve and finish from the start.\nErrors pitched across the wall, he rests on joy's own throne—\nLike salt undone until the sea recalls it is its own.",
+          "explanation_hi": "जैसे घुलने पर डली अलग नहीं बचती और जल स्वयं को जानता है, वैसे ही आत्म-बोध में सब तप सहज पूर्ण होते हैं।",
+          "explanation_en": "Self-knowledge dissolves separation just as melted salt leaves water knowing only itself."
+        },
+        {
+          "uid": "saami_gurmukh_be_043",
+          "sloka_num": 260,
+          "orig_sloka_num": 43,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 192,
+          "pdf_page": 412,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.192 (PDF p.412), Gurmukh (Be) #43",
+          "variants_note": "clean high-res scan on san_0570.pdf p.412",
+          "lines_dev": [
+            "जंहिंखे पउरु पके, पारि लंघायो पाणीअ,",
+            "पाए सुखु सरूप जो, बिआ तरकनि तके,",
+            "मसतकि ते मणि मरम जी, जगमगाटि झलके,",
+            "सामी सदा ॾिसे, उघाड़नि खे अनीत।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁkhe pauru pake, pāri laṁghāyo pāṇīa,",
+            "pāe sukhu sarūpa jo, biā tarakani take,",
+            "masataki te maṇi marama jī, jagamagāṭi jhalake,",
+            "sāmī sadā ɗise, ughāṛani khe anīta."
+          ],
+          "hi": [
+            "जिसकी तैरने की कला पक गई, पानी स्वयं उसे पार लगा देता है,",
+            "वह स्वरूप का सुख पाता है जबकि दूसरे तर्क-कुतर्क करते ही रह जाते हैं;",
+            "उसके मस्तक पर मर्म की मणि झलमलाती हुई चमकती रहती है—",
+            "और, सामी कहते हैं, वह उन जागृत-अनावृत आँखों से सदा अखंड तत्व को देखता है!"
+          ],
+          "en": [
+            "Once someone's swimming ripens well, the water carries them over;",
+            "They taste the joy of pure Being while others argue on the shore;",
+            "The jewel of insight flashes gleaming across their very brow—",
+            "To naked, open eyes, the undivided shines forever, says Saami!"
+          ],
+          "poetic_hi": "पक्की हुई जिसकी पैराई, जल पार लगावे आप,\nपाए सुख-सरूप को, दूजे तर्कें ताप;\nमस्तक मर्म-मणि चमके, जगमग झलक अनंत—\nखुली आँख सामी दिखे, अखंड-रूप सुदंत!",
+          "poetic_en": "When swimming ripens sure and true, the river lifts you clear;\nYou taste your own true joy while critics keep debating here.\nAcross the brow insight's bright gem flashes calm and stark—\nTo open eyes the boundless shines, says Saami, past all dark.",
+          "explanation_hi": "जिसका अभ्यास परिपक्व है उसे प्रवाह स्वयं पार लगाता है और उसके मस्तक पर विवेक-मणि झलकती है।",
+          "explanation_en": "Ripe practice lets the current carry you across while insight gleams plainly on the forehead."
+        },
+        {
+          "uid": "saami_gurmukh_be_044",
+          "sloka_num": 261,
+          "orig_sloka_num": 44,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 192,
+          "pdf_page": 412,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.192 (PDF p.412), Gurmukh (Be) #44",
+          "variants_note": "clean scan on san_0570.pdf p.412; footnote 1 glosses मुदइनि = enemies",
+          "lines_dev": [
+            "कनियों जंहिं ढको, गुरगम गरीबीअ जो,",
+            "मारे तंहिं मुदइनि खे, महा मसाणु मुको,",
+            "सुमेहिओ सुखपति सेज ते, पाए चित चउको,",
+            "सारो साधु ॾिसो, सामी ॾिसे सराय में।"
+          ],
+          "lines_roman": [
+            "kaniyoṁ jaṁhiṁ ḍhako, guragama garībīa jo,",
+            "māre taṁhiṁ mudaini khe, mahā masāṇu muko,",
+            "sumehiyo sukhapati seja te, pāe cita cauko,",
+            "sāro sādhu ɗiso, sāmī ɗise sarāya meṁ."
+          ],
+          "hi": [
+            "जिसने गुरुगम की दी हुई गरीबी (विनम्रता) का प्रहार धारण कर लिया,",
+            "उसने अपने शत्रुओं (विकारों) को मारकर महा-शमशान में पहुँचा दिया;",
+            "वह चित्त की चार-चौकड़ी शुद्धता पाकर आनंद-स्वामी की सेज पर सोता है—",
+            "और सामी कहते हैं, इस जगत-सराय में ऐसे पूरे साधु को साफ़ देखा जा सकता है!"
+          ],
+          "en": [
+            "Who lifts the sturdy blow of Guru-taught humility,",
+            "Strikes down every inner foe and sends them to the burning ground;",
+            "Winning four-square clarity, he sleeps on Joy's own bed—",
+            "Behold that finished sage alive inside this worldly inn, says Saami!"
+          ],
+          "poetic_hi": "गुरगम वाली गरीबी का, जिसने धरा प्रहार,\nशत्रु मार मसान दिए, भीतर के विकार;\nचित्त चौका पा सुख-सेज पर, सोया सहज समाय—\nपूरा साधु सामी दिखे, जग की इस सराय!",
+          "poetic_en": "Who wields the quiet strike of deep Guru-taught humility,\nFlattens every inner foe and sets the courtyard free.\nFour-square in calm, he lays his head on joy's own quiet bed—\nSee that whole saint in this brief inn, says Saami, live ahead.",
+          "explanation_hi": "विनम्रता ही सबसे बड़ा शस्त्र है जिससे काम-क्रोध रूपी शत्रु परास्त होकर चित्त निश्शंक विश्राम पाता है।",
+          "explanation_en": "Humility acts as the fiercest weapon, clearing inner enemies for total peace in this fleeting inn."
+        },
+        {
+          "uid": "saami_gurmukh_be_045",
+          "sloka_num": 262,
+          "orig_sloka_num": 45,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 192,
+          "pdf_page": 412,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.192 (PDF p.412), Gurmukh (Be) #45",
+          "variants_note": "clean high-res scan on san_0570.pdf p.412; pair with #44",
+          "lines_dev": [
+            "कनियों जंहिं ढको, गुरगम गरीबीअ जो,",
+            "मारे तंहिं मुदइनि खे, महा मसाणु मुको,",
+            "सामी वेनो साफु थी, पाए चित चउको,",
+            "हथ में करे हठु, माणे मौज दरस जी।"
+          ],
+          "lines_roman": [
+            "kaniyoṁ jaṁhiṁ ḍhako, guragama garībīa jo,",
+            "māre taṁhiṁ mudaini khe, mahā masāṇu muko,",
+            "sāmī veno sāphu thī, pāe cita cauko,",
+            "hatha meṁ kare haṭhu, māṇe mauja darasa jī."
+          ],
+          "hi": [
+            "जिसने गुरुगम की विनम्रता का प्रहार अपने जीवन में अपना लिया,",
+            "उसने विकार-शत्रुओं को मारकर महा-शमशान की राह दिखा दी;",
+            "सामी कहते हैं, वह चित्त की चौपड़ साफ़ कर पूर्ण निर्मल हो गया—",
+            "और हाथ में दृढ़ निश्चय थामे अब प्रियतम के दर्शन की मौज भोगता है!"
+          ],
+          "en": [
+            "Who carries the sturdy stroke of Guru-taught humility,",
+            "Sends every inner enemy straight to the cremation ground;",
+            "Swept spotless, winning four-square poise, says Saami—",
+            "Firm resolve in hand, he revels in the joy of direct Vision!"
+          ],
+          "poetic_hi": "गुरगम की गरीबी-ढका, जिसने सिर पर धार,\nमुदई मार मसान पहुँचे, मिटा सकल अँधियार;\nसाफ हुआ मन चौका पा, सामी रहे निसंग—\nहाथ में धरे दृढ़ हठ को, लूटे दरस-उमंग!",
+          "poetic_en": "Armed with humility's straight blow, taught by the Guru's hand,\nHe sweeps each rival ghost away into the ash-strewn land.\nScrubbed clean and squared in steady mind, says Saami, bright and free—\nWith firm grip held, he drinks the joy of Vision endlessly.",
+          "explanation_hi": "शत्रुओं के अंत से शुद्ध हुआ चित्त दृढ़ संकल्प के बल पर दर्शन-आनंद में मग्न रहता है।",
+          "explanation_en": "Spotless poise and quiet resolve let the disciple bask continuously in direct Vision."
+        },
+        {
+          "uid": "saami_gurmukh_be_046",
+          "sloka_num": 263,
+          "orig_sloka_num": 46,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 193,
+          "pdf_page": 413,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.193 (PDF p.413), Gurmukh (Be) #46",
+          "variants_note": "clean high-res scan on san_0570.pdf p.413; triplet #46-48",
+          "lines_dev": [
+            "कंनि जंहिं गदा, गुरगम गरीबीअ जी,",
+            "जेती तंहिं जतन री, वेरी सभु वदा,",
+            "जाॻी कियाईं जम सां, अनीत अदा,",
+            "सामी रहे सदा, पाणु वराई पाण में।"
+          ],
+          "lines_roman": [
+            "kaṁni jaṁhiṁ gadā, guragama garībīa jī,",
+            "jetī taṁhiṁ jatana rī, verī sabhu vadā,",
+            "jāɠī kiyāīṁ jama sāṁ, anīta adā,",
+            "sāmī rahe sadā, pāṇu varāī pāṇa meṁ."
+          ],
+          "hi": [
+            "जिसने गुरुगम की गरीबी (विनम्रता) की गदा अपने कंधे पर धारण कर ली,",
+            "उसके सबल यत्न से सारे विरोधी और विकार परास्त हो गए;",
+            "उसने जागकर यमराज से भी अखंड अभय का व्यवहार साध लिया—",
+            "और, सामी कहते हैं, वह सदा अपने आपको अपने स्वरूप में ही लीन किए रहता है!"
+          ],
+          "en": [
+            "Who shoulders the mace of Guru-taught humility,",
+            "Wins through sure effort while every foe lies humbled;",
+            "Awake, he answers Death itself with undivided grace—",
+            "Turning the self back into Self forever, says Saami!"
+          ],
+          "poetic_hi": "गुरगम की गरीबी-गदा, कंधे जिसने धार,\nजतन-जीत सब शत्रु गए, हुई विजय अपार;\nजाग यमों के सामने, साध लिया अखंड—\nसामी अपने आप में, लीन रहा निस्पंद!",
+          "poetic_en": "Who shoulders humility's quiet mace from the Guru's steady store,\nSubdues each rival easily and wins the inner war.\nAwake, he meets even Death itself with calm unbroken style—\nFolded straight back into Self, says Saami, all the while.",
+          "explanation_hi": "विनम्रता की गदा अहंकार को जीतकर साधक को यम-भय से भी मुक्त कर आत्म-लीन बनाती है।",
+          "explanation_en": "Humility vanquishes every foe, meeting even mortality with unbroken poise in the Self."
+        },
+        {
+          "uid": "saami_gurmukh_be_047",
+          "sloka_num": 264,
+          "orig_sloka_num": 47,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 193,
+          "pdf_page": 413,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.193 (PDF p.413), Gurmukh (Be) #47",
+          "variants_note": "clean high-res scan on san_0570.pdf p.413; triplet #46-48",
+          "lines_dev": [
+            "कंनि जंहिं गदा, गुरगम गरीबीअ जी,",
+            "जेती तंहिं जतन री, वेरी सभु वदा,",
+            "परचिंता कों पाक थी, बोले प्रेम पदा,",
+            "सामी रहे सदा, सुञ वसत जी विच में।"
+          ],
+          "lines_roman": [
+            "kaṁni jaṁhiṁ gadā, guragama garībīa jī,",
+            "jetī taṁhiṁ jatana rī, verī sabhu vadā,",
+            "paraciṁtā koṁ pāka thī, bole prema padā,",
+            "sāmī rahe sadā, suña vasata jī vica meṁ."
+          ],
+          "hi": [
+            "जिसने गुरुगम की विनम्रता की गदा कंधे पर धारण कर ली,",
+            "उसने अपने साधना-यत्न से सारे विरोधियों को वश कर लिया;",
+            "अब दूसरों की चिंता से बिल्कुल पाक होकर वह प्रेम के ही पद बोलता है—",
+            "और, सामी कहते हैं, सदा शून्य-वस्तु (परम तत्व) के भीतर ही निवास करता है!"
+          ],
+          "en": [
+            "Who shoulders the mace of Guru-taught humility,",
+            "Conquers every adversary through disciplined care;",
+            "Clean of worrying over others, he speaks only lines of love—",
+            "Abiding forever inside that silent Real Substance, says Saami!"
+          ],
+          "poetic_hi": "कंधे धरी गरीबी-गदा, गुरगम दीनी डोर,\nजतन-शक्ति सब शत्रु थमे, हुआ शमन घनघोर;\nपरचिंता से पाक हो, गावे प्रेम के पात—\nशून्य-वस्तु में सामी रमे, आठों पहर प्रभात!",
+          "poetic_en": "Humility's firm mace on shoulder, Guru's steady grace,\nEvery rival yields before his quiet, even pace.\nFree of brooding over others, he speaks sweet songs of love—\nHoused inside the silent Real, says Saami, clear above.",
+          "explanation_hi": "दूसरों की व्यर्थ चिंता से मुक्त विनम्र साधक केवल प्रेम-वाणी बोलता और शून्य-तत्व में रहता है।",
+          "explanation_en": "Dropping anxious fixation on others opens the voice to love and steadies the heart in silence."
+        },
+        {
+          "uid": "saami_gurmukh_be_048",
+          "sloka_num": 265,
+          "orig_sloka_num": 48,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 193,
+          "pdf_page": 413,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.193 (PDF p.413), Gurmukh (Be) #48",
+          "variants_note": "clean high-res scan on san_0570.pdf p.413; triplet #46-48",
+          "lines_dev": [
+            "कंनि जंहिं गदा, गुरगम गरीबीअ जी,",
+            "जेती तंहिं जतन री, वेरी सभु वदा,",
+            "गाईंदो वठे गोठ में, पुछे प्रेम पदा,",
+            "सामी रसे सदा, पाणु वराई पाण में।"
+          ],
+          "lines_roman": [
+            "kaṁni jaṁhiṁ gadā, guragama garībīa jī,",
+            "jetī taṁhiṁ jatana rī, verī sabhu vadā,",
+            "gāīṁdo vaṭhe goṭha meṁ, puche prema padā,",
+            "sāmī rase sadā, pāṇu varāī pāṇa meṁ."
+          ],
+          "hi": [
+            "जिसने गुरुगम की विनम्रता की गदा अपने कंधे पर उठा रखी है,",
+            "उसके यत्न से समस्त शत्रु और द्वंद्व शांत हो चुके हैं;",
+            "वह अपने गाँव और बस्ती में प्रेम के पद गाता और पूछता फिरता है—",
+            "और, सामी कहते हैं, अपने को अपने में समेटकर सदा आनंदित रहता है!"
+          ],
+          "en": [
+            "Who carries the mace of Guru-taught humility,",
+            "Sees every enemy bow down before steady effort;",
+            "He sings and asks of love's own verses right across the village—",
+            "Delighting forever, folded back inside the Self, says Saami!"
+          ],
+          "poetic_hi": "गुरगम-गरीबी गदा धरे, साधे निश्चय-बान,\nशत्रु सारे जीत लिए, मिटा सभी अभिमान;\nगाँव-बस्ती गाए फिरे, पूछे प्रेम के गीत—\nअपने में सिमटा सामी, रसे सदा रसमतीत!",
+          "poetic_en": "Bearing the mace of humble grace, steady in every stride,\nAll noisy rivals fall asleep beside the vanquished pride.\nRight through the village lane he sings and asks of love's own art—\nRichly pleased inside the Self, says Saami, whole at heart.",
+          "explanation_hi": "सच्चा विनम्र साधक जगत से भागने के बजाय गाँव-बस्ती में प्रेम बांटता हुआ भीतर से आत्म-लीन रहता है।",
+          "explanation_en": "True humility neither flees nor boasts; it sings of love right inside the village while resting in Self."
+        },
+        {
+          "uid": "saami_gurmukh_be_049",
+          "sloka_num": 266,
+          "orig_sloka_num": 49,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 194,
+          "pdf_page": 414,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.194 (PDF p.414), Gurmukh (Be) #49",
+          "variants_note": "clean scan on san_0570.pdf p.414; #50 on same page is a near-identical print doublet (चित ते / लाल जी vs चित में / लअल जी) and footnote 1 glosses आभा = झलक",
+          "lines_dev": [
+            "गुरमुख गरसती, मसति रहे महराण में,",
+            "चढ़े जंहिंजे चित में, महबति जी मसती,",
+            "सूखमु थियो सामी चए, मारे मन हसती,",
+            "ॼाणी सुञ वसती, आभा अनीत लअल जी।"
+          ],
+          "lines_roman": [
+            "guramukha garasatī, masati rahe maharāṇa meṁ,",
+            "caṛhe jaṁhiṁje cita meṁ, mahabati jī masatī,",
+            "sūkhamu thiyo sāmī cae, māre mana hasatī,",
+            "ʝāṇī suña vasatī, ābhā anīta laala jī."
+          ],
+          "hi": [
+            "गृहस्थ होकर भी गुरमुख सदा मेहराण (अनंत सागर) में मस्त रहता है,",
+            "जिसके चित्त पर सच्ची महब्बत की खुमारी चढ़ी रहती है;",
+            "सामी कहते हैं, वह मन के अहंकारी हाथी को मारकर सूक्ष्म हो गया—",
+            "और शून्य-बस्ती में उस अखंड लाल (माणिक्य) की झलक को पहचान लिया!"
+          ],
+          "en": [
+            "Even as a householder, the Gurmukh stays drunk in Mihran's ocean,",
+            "His heart lifted high on pure love's intoxication;",
+            "Slaying the wild elephant of mind, he grows subtle, says Saami—",
+            "Recognizing inside silent space the boundless ruby's flash!"
+          ],
+          "poetic_hi": "गृहस्थ होकर गुरमुख मस्त, रहे महराण के नीर,\nचित्त चढ़ी महब्बत की, गहरी लहर गंभीर;\nमन-हाथी मारा सामी, सूक्ष्म हुई पहचान—\nशून्य-बस्ती में लख लिया, अखंड लाल की शान!",
+          "poetic_en": "Householder still, the Gurmukh swims the roaring Mihran tide,\nLifted on love's pure rapture burning steadily inside.\nDown goes the roaring elephant of mind, and thin he grows—\nWhere in the empty town the timeless ruby softly glows.",
+          "explanation_hi": "गृहस्थ-जीवन बाधक नहीं; मन-हाथी को वश में करने वाला साधक भीतर शून्य में अखंड माणिक्य की झलक पाता है।",
+          "explanation_en": "Household life cannot confine the Gurmukh who tames mind's elephant and spots the ruby's gleam inside stillness."
+        },
+        {
+          "uid": "saami_gurmukh_be_051",
+          "sloka_num": 267,
+          "orig_sloka_num": 51,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 194,
+          "pdf_page": 414,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.194 (PDF p.414), Gurmukh (Be) #51",
+          "variants_note": "clean scan on san_0570.pdf p.414; footnote || glosses अजगैबी = from the Unseen",
+          "lines_dev": [
+            "गुरमुख गरसती, पासे थी न बीअ कों,",
+            "जंहिंखे अजगैबी चढ़े, महबति जी मसती,",
+            "सूखमु थियो सामी चए, मारे मन हसती,",
+            "ॼाणी सुञ वसती, आभा अनीत लअल जी।"
+          ],
+          "lines_roman": [
+            "guramukha garasatī, pāse thī n bīa koṁ,",
+            "jaṁhiṁkhe ajagaibī caṛhe, mahabati jī masatī,",
+            "sūkhamu thiyo sāmī cae, māre mana hasatī,",
+            "ʝāṇī suña vasatī, ābhā anīta laala jī."
+          ],
+          "hi": [
+            "सच्चा गृहस्थ गुरमुख कभी किसी दूसरे की तरफ़ नहीं मुड़ता,",
+            "जिस पर अदृश्य (अज़ग़ैबी) लोक से महब्बत की मस्ती बरस पड़ी हो;",
+            "सामी कहते हैं, वह मन के मतवाले हाथी को मारकर सूक्ष्म हो गया—",
+            "और शून्य के नगर में अखंड रत्न की झलक का साक्षात्कार कर बैठा!"
+          ],
+          "en": [
+            "The householder Gurmukh never drifts aside toward another,",
+            "When intoxication of pure love pours down from the Unseen;",
+            "Subduing mind's huge elephant, he turns subtle, says Saami—",
+            "Spotting inside the empty town the timeless ruby's shine!"
+          ],
+          "poetic_hi": "गृहस्थ गुरमुख नहीं मुड़े, कभी दूसरे द्वार,\nअज़ग़ैबी महब्बत चढ़ी, उस पर अनंत-धार;\nमन-हाथी को साध लिया, सूक्ष्म बना सुजान—\nशून्य-नगर झलके सदा, सामी लाल-निशान!",
+          "poetic_en": "No second idol turns the householder Gurmukh from his lane,\nOnce love from the Unseen descends like wild unbroken rain.\nMind's lumbering beast is tamed away; he passes clean and bright—\nTo mark inside the empty town the timeless ruby's light.",
+          "explanation_hi": "अदृश्य सत्ता की कृपा से चढ़ा प्रेम-रंग गृहस्थ को एकाग्र रखकर सूक्ष्म आत्म-दर्शन कराता है।",
+          "explanation_en": "Grace from the Unseen steadies the householder's gaze exclusively upon the inner jewel."
+        },
+        {
+          "uid": "saami_gurmukh_be_052",
+          "sloka_num": 268,
+          "orig_sloka_num": 52,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 195,
+          "pdf_page": 415,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.195 (PDF p.415), Gurmukh (Be) #52",
+          "variants_note": "3-line triplet; clean high-res scan on san_0570.pdf p.415",
+          "lines_dev": [
+            "राज जोगु बिइ, गुरमुख ॼाणे सम सदा,",
+            "जंहिंखे सार सरूप जी, सामी सधि पेई,",
+            "संसा सिपेई, मेटी वेनो महल में।"
+          ],
+          "lines_roman": [
+            "rāja jogu bii, guramukha ʝāṇe sama sadā,",
+            "jaṁhiṁkhe sāra sarūpa jī, sāmī sadhi peī,",
+            "saṁsā sipeī, meṭī veno mahala meṁ."
+          ],
+          "hi": [
+            "गुरमुख राज और योग — दोनों अवस्थाओं को सदा समान मानता है,",
+            "जिसे, सामी कहते हैं, अपने सार-स्वरूप की सच्ची सुधि आ गई हो;",
+            "वह अपने सारे संशय मिटाकर परम आत्म-महल में प्रवेश कर जाता है!"
+          ],
+          "en": [
+            "Both kingship and yoga look exactly the same to a Gurmukh,",
+            "Once memory of essential Being awakens inside, says Saami;",
+            "Wiping away every single doubt, he walks straight into the Palace!"
+          ],
+          "poetic_hi": "राज और जोग दोनों को, गुरमुख लखे समान,\nसामी जिसको आ गई, निज-सरूप पहचान;\nसारे संशय मिटाकर, पहुँचा महल मझार!",
+          "poetic_en": "A crown and monk's robe weigh the same in steady Gurmukh sight;\nOnce Self-remembrance wakes, says Saami, calm and clear as light,\nAll stubborn doubts dissolve away before the Palace door.",
+          "explanation_hi": "आत्म-सुधि जागने पर वैभव (राज) और वैराग्य (योग) दोनों में कोई ऊँच-नीच नहीं रहता।",
+          "explanation_en": "Once essential Being is remembered, worldly rule and renunciation carry equal stillness."
+        },
+        {
+          "uid": "saami_gurmukh_be_053",
+          "sloka_num": 269,
+          "orig_sloka_num": 53,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 195,
+          "pdf_page": 415,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.195 (PDF p.415), Gurmukh (Be) #53",
+          "variants_note": "clean high-res scan on san_0570.pdf p.415",
+          "lines_dev": [
+            "भटीअ ते हसवारु, सदा रहे को सूरमो,",
+            "जंहिंखे ॾिनी सतिगुरूअ, अनीत मति अपारु,",
+            "बिहे ॾिठाईं पाण में, दोसत जो दीदारु,",
+            "ॼाणे सभु संसारु, सुपने जो सामी चए।"
+          ],
+          "lines_roman": [
+            "bhaṭīa te hasavāru, sadā rahe ko sūramo,",
+            "jaṁhiṁkhe ɗinī satigurūa, anīta mati apāru,",
+            "bihe ɗiṭhāīṁ pāṇa meṁ, dosata jo dīdāru,",
+            "ʝāṇe sabhu saṁsāru, supane jo sāmī cae."
+          ],
+          "hi": [
+            "ऊँचे टीले (भट्टी/रण-मंच) पर कोई शूरवीर सदा सवारी किए रहता है,",
+            "जिसे सद्गुरु ने असीम और अखंड बुद्धि प्रदान कर दी हो;",
+            "वह अपने भीतर ही बैठकर प्रियतम का प्रत्यक्ष दीदार करता है—",
+            "और, सामी कहते हैं, इस पूरे संसार को केवल एक सपना मानता है!"
+          ],
+          "en": [
+            "High upon the ridge, a fearless rider keeps his saddle,",
+            "Given boundless, undivided vision by the True Guru;",
+            "Sitting still inside himself, he gazes on the Friend—",
+            "Knowing this whole bustling world is only a dream, says Saami!"
+          ],
+          "poetic_hi": "ऊँचे टीले चढ़ सदा, रहे वीर असवार,\nसतिगुरु दीनी बुद्धि उसे, अखंड और अपार;\nबैठ निज-घट देख लिया, प्रियतम का दीदार—\nसपने जैसा जगत सब, सामी लखे विचार!",
+          "poetic_en": "High on the desert ridge a rider keeps his reins in hand,\nBlessed by the Guru with a mind no fence can ever span.\nResting quietly inside, he greets the Lover's gleam—\nSeeing this whole spinning world, says Saami, as a dream.",
+          "explanation_hi": "गुरु-दत्त अखंड विवेक का योद्धा अपने भीतर प्रियतम को देखता है और संसार को स्वप्नवत् जानता है।",
+          "explanation_en": "Elevated by Guru-wisdom, the hero sees the Beloved within and treats the world like a passing dream."
+        },
+        {
+          "uid": "saami_gurmukh_be_054",
+          "sloka_num": 270,
+          "orig_sloka_num": 54,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 195,
+          "pdf_page": 415,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.195 (PDF p.415), Gurmukh (Be) #54",
+          "variants_note": "clean high-res scan on san_0570.pdf p.415",
+          "lines_dev": [
+            "तंहिंखे खबर करे, पेई पद अगम जी,",
+            "जंहिं ॾिखिआ दाति गुरूअ जी, हिरदे मंझि धरे,",
+            "कटी सटियाईं सर तों, सामी भरम भरे,",
+            "सत सिदि तरी, सुमेहिओ सुखपति सेज ते।"
+          ],
+          "lines_roman": [
+            "taṁhiṁkhe khabara kare, peī pada agama jī,",
+            "jaṁhiṁ ɗikhiā dāti gurūa jī, hirade maṁjhi dhare,",
+            "kaṭī saṭiyāīṁ sara toṁ, sāmī bharama bhare,",
+            "sata sidi tarī, sumehiyo sukhapati seja te."
+          ],
+          "hi": [
+            "अगम्य परम पद की सीधी खबर उसी को प्राप्त होती है,",
+            "जिसने गुरु की दीक्षा और दात को अपने हृदय में सँजोकर रख लिया;",
+            "सामी कहते हैं, उसने भरम से भरे सारे बोझ सिर से काटकर फेंक दिए—",
+            "और सत्य-सिद्धि पार उतरकर आनंद-स्वामी की सेज पर विश्राम किया!"
+          ],
+          "en": [
+            "Tidings of the unreachable station arrive directly to one",
+            "Who treasures the Guru's initiation-gift deep inside the heart;",
+            "He slices off and pitches illusion's load right off his head, says Saami—",
+            "Crossing cleanly into Truth to sleep on Joy's own bed!"
+          ],
+          "poetic_hi": "अगम पद की खबर मिले, केवल उस ही जीव,\nगुरु-दीक्षा दिल में धरे, सींच सदा सद-नीव;\nभरम-भार सिर काटकर, सामी दिया उछाल—\nसत-सिदि तर सुख-सेज पर, सोया परम-निहाल!",
+          "poetic_en": "News of that far, unreachable home comes straight into the chest\nThat guards the Guru's living gift as its one sacred guest.\nSlicing illusion off the crown, says Saami, bold and clear—\nHe crosses into real repose with Joy forever near.",
+          "explanation_hi": "गुरु-दीक्षा को हृदय में धारण करने से भ्रम का बोझ हटता है और जीवन आनंद-शय्या पर विश्राम पाता है।",
+          "explanation_en": "Guarding the Guru's gift inside the heart sheds delusion's burden and opens unbroken rest."
+        },
+        {
+          "uid": "saami_gurmukh_be_055",
+          "sloka_num": 271,
+          "orig_sloka_num": 55,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 196,
+          "pdf_page": 416,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.196 (PDF p.416), Gurmukh (Be) #55",
+          "variants_note": "clean high-res scan on san_0570.pdf p.416",
+          "lines_dev": [
+            "ॼाणियो कीन चकी, दरि दरि दीवाननि जां,",
+            "ॾिखिआ दाति गुरूअ जी, महकम मनि रखी,",
+            "अंदर बाहर आतमा, सामी सम लखी,",
+            "चेतन रसु चखी, लनू लनू लाल गुलाल थी।"
+          ],
+          "lines_roman": [
+            "ʝāṇiyo kīna cakī, dari dari dīvānani jāṁ,",
+            "ɗikhiā dāti gurūa jī, mahakama mani rakhī,",
+            "aṁdara bāhara ātamā, sāmī sama lakhī,",
+            "cetana rasu cakhī, lanū lanū lāla gulāla thī."
+          ],
+          "hi": [
+            "जिसने दर-दर राजाओं और दरबारियों की चक्की का धक्का बिल्कुल नहीं चखा,",
+            "और गुरु की दीक्षा-दात को अपने मन में मज़बूती से थामे रखा;",
+            "सामी कहते हैं, उसने भीतर और बाहर एक ही सम आत्मा को पहचान लिया—",
+            "और चेतन-रस चखकर उसका रोम-रोम लाल-गुलाल के रंग में रँग गया!"
+          ],
+          "en": [
+            "Never begging door-to-door beneath the grind of worldly courts,",
+            "Holding the Guru's initiation-gift tightly in the mind;",
+            "He saw the same Self shining inside and out, says Saami—",
+            "Tasting pure awareness until every hair turned crimson red!"
+          ],
+          "poetic_hi": "दर-दर की चक्की तजी, राज-दरबार की दौड़,\nगुरु-दीक्षा दृढ़ मन रखी, सामी निश्चय-छोर;\nभीतर-बाहर एक ही, आत्मा लखी समान—\nचेतन-रस चख रोम-रोम, रंग गया लाल गुलान!",
+          "poetic_en": "No begging round the lords' cold doors, no grinding courtly round;\nHe kept the Guru's steady gift intact on inner ground.\nOne single Self inside, without, shines evenly to view—\nAwareness tasted till each pore blazed deep vermilion hue.",
+          "explanation_hi": "संसार के दरबारों की जी-हुजूरी छोड़कर गुरु-दीक्षा संभालने वाले का रोम-रोम आत्म-रस में रँग जाता है।",
+          "explanation_en": "Refusing flattery at worldly courts preserves the inner gift until every pore glows with consciousness."
+        },
+        {
+          "uid": "saami_gurmukh_be_056",
+          "sloka_num": 272,
+          "orig_sloka_num": 56,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 196,
+          "pdf_page": 416,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.196 (PDF p.416), Gurmukh (Be) #56",
+          "variants_note": "clean high-res scan on san_0570.pdf p.416",
+          "lines_dev": [
+            "दउलति दरद वंदी, सतिगुरु ॾिनी सिक खे,",
+            "सभु घटि ॾिसे सुपिरीन, छॾे खुद-पसंदी,",
+            "कंहिंखे चवे कीनकी, मुंह सां चॻी मंदी,",
+            "हरदम हथ बंधी, सेवा करे सामी चए।"
+          ],
+          "lines_roman": [
+            "daulati darada vaṁdī, satiguru ɗinī sika khe,",
+            "sabhu ghaṭi ɗise supirīna, chaɗe khuda-pasaṁdī,",
+            "kaṁhiṁkhe cave kīnakī, muṁha sāṁ caɠī maṁdī,",
+            "haradama hatha baṁdhī, sevā kare sāmī cae."
+          ],
+          "hi": [
+            "सद्गुरु ने प्रेम और लगन के बदले उसे करुणा-दर्द की सच्ची दौलत दे दी,",
+            "अब वह आत्म-प्रशंसा त्यागकर हर घट में अपने प्रियतम को देखता है;",
+            "वह अपने मुँह से किसी को भी अच्छी या बुरी कड़वी बात नहीं कहता—",
+            "और, सामी कहते हैं, हरदम हाथ जोड़कर सबकी सेवा करता रहता है!"
+          ],
+          "en": [
+            "To true longing, the Guru hands the wealth of tender compassion,",
+            "Dropping self-conceit to spot the Beloved in every frame;",
+            "He never lets a sharp or judgmental word cross his lips—",
+            "Hands folded every single moment in quiet service, says Saami!"
+          ],
+          "poetic_hi": "सतिगुरु ने सिक-लगन को, दी करुणा की धरोहर,\nख़ुद-पसंदी छोड़ लखा, घट-घट पीतम-मोहर;\nभला-बुरा मुख से नहीं, बोले कड़वी बात—\nहरदम कर जोड़े खड़ा, सामी सेवा साथ!",
+          "poetic_en": "For faithful longing, the Guru pays a coin of tender ache;\nPride drops away when every heart reveals the Lover's make.\nNo lip lets slip a careless slight or verdict on a soul—\nWith folded hands in constant care, says Saami, calm and whole.",
+          "explanation_hi": "सच्चा प्रेम अहंकार मिटाकर करुणा, मधुर वाणी और निरंतर निःस्वार्थ सेवा के रूप में प्रकट होता है।",
+          "explanation_en": "Genuine spiritual wealth shows up as humility, guarded speech, and tireless folded-hand service."
+        },
+        {
+          "uid": "saami_gurmukh_be_057",
+          "sloka_num": 273,
+          "orig_sloka_num": 57,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 196,
+          "pdf_page": 416,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.196 (PDF p.416), Gurmukh (Be) #57",
+          "variants_note": "clean high-res scan on san_0570.pdf p.416",
+          "lines_dev": [
+            "दरसियो दउलतिवंदु, रही उदारु अंदर में,",
+            "समझे जंहिं सामी चए, ताणीअ पेंते तंदु,",
+            "माणे नित मरम सां, अनंद जो आनंदु,",
+            "जिअँ मिसरीअ जो कंदु, सभ जो मुंह मिठो करे।"
+          ],
+          "lines_roman": [
+            "darasiyo daulativaṁdu, rahī udāru aṁdara meṁ,",
+            "samajhe jaṁhiṁ sāmī cae, tāṇīa peṁte taṁdu,",
+            "māṇe nita marama sāṁ, anaṁda jo anaṁdu,",
+            "jiaṁ misarīa jo kaṁdu, sabha jo muṁha miṭho kare."
+          ],
+          "hi": [
+            "वह दर्शन-संपन्न साधक भीतर से उदार और निःस्पृह बना रहता है,",
+            "जिसने, सामी कहते हैं, संसार के ताने-बाने के भीतर एक ही सूत्र को समझ लिया;",
+            "वह विवेक-मर्म के साथ नित्य परम आनंद का आनंद भोगता है—",
+            "जैसे मिश्री की डली सहज ही हर किसी का मुँह मीठा कर देती है!"
+          ],
+          "en": [
+            "Rich with Vision, he stays wide-hearted and free inside,",
+            "Understanding the single thread running through warp and weft, says Saami;",
+            "With quiet insight he drinks forever the joy inside all joy—",
+            "Just as rock-sugar sweetens the mouth of everyone it meets!"
+          ],
+          "poetic_hi": "दरस-धनी रहता सदा, अंतर से उदार,\nताना-बाना बीच में, समझा इक ही तार;\nमर्म-सहित नित भोगता, आनंद का आनंद—\nमिसरी की डली भाँति ही, मीठा करे सकल छंद!",
+          "poetic_en": "Wealthy with Vision, open-hearted, easy in his grace,\nHe sees one thread run through the loom of time and shifting place.\nWith quiet insight he drinks deep the bliss inside all bliss—\nLike crystal sugar sweetening every tongue without amiss.",
+          "explanation_hi": "जगत के ताने-बाने में एक सूत्र देखने वाला ज्ञानी मिश्री की तरह सबके जीवन में मधुरता घोलता है।",
+          "explanation_en": "Knowing one thread weaves the entire cosmos turns a sage into rock-sugar sweetening every encounter."
+        },
+        {
+          "uid": "saami_gurmukh_be_058",
+          "sloka_num": 274,
+          "orig_sloka_num": 58,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 197,
+          "pdf_page": 417,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.197 (PDF p.417), Gurmukh (Be) #58",
+          "variants_note": "clean scan on san_0570.pdf p.417; footnote 1 glosses काधो = tasty food",
+          "lines_dev": [
+            "सरंदीअ कों टालो, विरलो को गुरमुख करे,",
+            "काधो जंहिं कमिआ सां, निजु निरभो निवालो,",
+            "सती वधाए सरब गति, कलपित कसालो,",
+            "सम सीतल सुकालो, सामी रहे शियाउ में।"
+          ],
+          "lines_roman": [
+            "saraṁdīa koṁ ṭālo, viralo ko guramukha kare,",
+            "kādho jaṁhiṁ kamiā sāṁ, niju nirabho nivālo,",
+            "satī vadhāe saraba gati, kalapita kasālo,",
+            "sama sītala sukālo, sāmī rahe śiyāu meṁ."
+          ],
+          "hi": [
+            "साधन-संपन्नता और वैभव को कोई विरला ही गुरमुख ठुकरा सकता है,",
+            "जिसने शुद्ध कमाई से अपना निर्भय निवाला खाया है;",
+            "सत्य-मार्ग से ही वह सर्व-गति बढ़ाता है और कल्पना के झंझटों से पार जाता है—",
+            "और, सामी कहते हैं, सम, शीतल और सुकाल-भाव में परम तत्व के संग रहता है!"
+          ],
+          "en": [
+            "Only a rare Gurmukh pushes aside abundance and ease,",
+            "Eating only the fearless morsel earned by honest hands;",
+            "Growing in truth beyond imagined struggle and strain—",
+            "Cool, even, and abundant inside Real Substance, says Saami!"
+          ],
+          "poetic_hi": "संपदा का लोभ भी, विरला गुरमुख टाल,\nनेक-कमाई निर्भय खाए, सादा निवाला थाल;\nसत्य चल बढ़ाए सरब गति, कलपित क्लेश मिटाय—\nसम-शीतल सुकाल में, सामी रहे समाय!",
+          "poetic_en": "Rare is the Gurmukh who waves wealth and easy pomp away,\nDining on fearless bread earned straight by honest work each day.\nTrue living lifts him past the grind of phantom grief and strain—\nCool, balanced, rich inside the Real, says Saami, clear as rain.",
+          "explanation_hi": "वैभव की अपेक्षा ईमानदारी का सादा निवाला और सम-शीतल चित्त ही साधक को सच्चा सुकाल देता है।",
+          "explanation_en": "Refusing luxury for honest bread cools restlessness and grants true inward abundance."
+        },
+        {
+          "uid": "saami_gurmukh_be_059",
+          "sloka_num": 275,
+          "orig_sloka_num": 59,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 197,
+          "pdf_page": 417,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.197 (PDF p.417), Gurmukh (Be) #59",
+          "variants_note": "clean high-res scan on san_0570.pdf p.417; invokes Ain-al-Haq",
+          "lines_dev": [
+            "पाड़े कियो परख, मुरशिद ख़ास मुरीद खे,",
+            "रखे न राईअ जेतिरो, तमअ सां तअलुकु,",
+            "पांहिंजी अखिअनि पाण खे, ॾिसे थियो लाशकु,",
+            "हरदम ऐन-अल-हक़ु, बानीअ बोले बल सां।"
+          ],
+          "lines_roman": [
+            "pāṛe kiyo parakha, murashida ḵẖāsa murīda khe,",
+            "rakhe n rāīa jetiro, tamaa sāṁ taaluku,",
+            "pāṁhiṁjī akhiani pāṇa khe, ɗise thiyo lāśaku,",
+            "haradama aina-ala-haqu, bānīa bole bala sāṁ."
+          ],
+          "hi": [
+            "सच्चे मुर्शिद ने अपने ख़ास मुरीद को परखकर पूर्ण रूप से पक्का कर दिया,",
+            "जिसने लालच से राई के दाने बराबर भी संबंध नहीं रखा;",
+            "अपनी ही आँखों से स्वयं को देखकर वह पूर्णतः निःसंशय (ला-शक) हो गया—",
+            "और अब हरदम पूरे बल के साथ 'ऐन-अल-हक़' (मैं वही सत्य हूँ) की वाणी बोलता है!"
+          ],
+          "en": [
+            "The true Master tested his chosen disciple thoroughly,",
+            "Keeping not even a mustard-seed tie to greed;",
+            "Seeing himself with his own eyes, he grew free of every doubt—",
+            "Speaking 'Ain-al-Haq' (the very Truth) with steady strength each breath!"
+          ],
+          "poetic_hi": "मुर्शिद परखकर पक्का किया, अपने ख़ास मुरीद,\nराई जितना लोभ भी, रखा न मन की दीद;\nनिज-आँखों निज को लखा, मिटा सभी संदेह—\n'ऐन-अल-हक़' हरदम बोले, निडर-निशंक-सनेह!",
+          "poetic_en": "The Master tried his chosen student straight down to the bone;\nNo mustard-seed of clinging greed survived to call its own.\nSeeing himself with open eyes, all nagging doubts fell flat—\nHe cries 'Very Truth!' each living breath, unafraid of what.",
+          "explanation_hi": "लोभ से राई भर भी नाता न रखकर आत्म-साक्षात्कार करने वाला साधक निर्भय 'ऐन-अल-हक़' का साक्षी बनता है।",
+          "explanation_en": "Testing away the last grain of greed turns the seeker into a fearless witness of Truth itself."
+        },
+        {
+          "uid": "saami_gurmukh_be_060",
+          "sloka_num": 276,
+          "orig_sloka_num": 60,
+          "sub_section": "Gurmukh (Be)",
+          "book_page": 197,
+          "pdf_page": 417,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.197 (PDF p.417), Gurmukh (Be) #60",
+          "variants_note": "closes Chapter 12 (Gurmukh)! clean high-res scan on san_0570.pdf p.417",
+          "lines_dev": [
+            "सो गुरमुख गियानी, सो जोॻेसरु जग में,",
+            "जंहिं सामी ॻाल्ह सही कई, हिकड़ी हक़ानी,",
+            "जगत ॾिसे जानीअ में, जगत में जानी,",
+            "सिआणप नादानी, सटी वेनो सर ते।"
+          ],
+          "lines_roman": [
+            "so guramukha giyānī, so joɠesaru jaga meṁ,",
+            "jaṁhiṁ sāmī ɠālha sahī kaī, hikaṛī haqānī,",
+            "jagata ɗise jānīa meṁ, jagata meṁ jānī,",
+            "siyāṇapa nādānī, saṭī veno sara te."
+          ],
+          "hi": [
+            "वही सच्चा गुरमुख ज्ञानी है और वही जगत में सबसे बड़ा योगेश्वर है,",
+            "जिसने, सामी कहते हैं, एक ही परम सत्य की बात ठीक-ठीक समझ ली;",
+            "वह पूरे जगत को प्रियतम में देखता है और प्रियतम को पूरे जगत में—",
+            "और अपनी चतुराई तथा नादानी दोनों को एक साथ सरोवर/दरिया में फेंक देता है!"
+          ],
+          "en": [
+            "That one is the wise Gurmukh, the supreme yogi in the world,",
+            "Who grasped the one single word of Truth cleanly, says Saami;",
+            "Seeing the cosmos inside the Beloved and the Beloved in the cosmos—",
+            "Tossing cleverness and foolishness together straight into the stream!"
+          ],
+          "poetic_hi": "वही गुरमुख ज्ञानी बड़ा, वही योगेश्वर जान,\nजिसने इक हक़-बात की, सामी की पहचान;\nजग देखे जानी बीच में, जानी जगत मझार—\nचतुराई और मूर्खता, फेंकी सरिता-धार!",
+          "poetic_en": "Call that one sage and master yogi across the entire earth,\nWho caught the single word of Truth that proves all living worth.\nThe world lives in the Lover's heart, the Lover in the world—\nBoth wit and folly swept away, into the river hurled.",
+          "explanation_hi": "जगत और प्रियतम को परस्पर एक ही देख लेने पर चालाकी और मूर्खता दोनों के द्वंद्व नदी में बह जाते हैं।",
+          "explanation_en": "Seeing world and Beloved inside one another releases both cleverness and folly into the river."
         }
       ]
     }
