@@ -3,7 +3,7 @@
   "primary_source_id": "san_0570",
   "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
   "total_chapters": 14,
-  "total_slokas": 1443,
+  "total_slokas": 1518,
   "chapters": [
     {
       "uid": "saami_ang_01_maya",
@@ -6594,9 +6594,9 @@
       "genre": "bhakti",
       "genre_label": "भगती",
       "id": 3,
-      "title": "भगती प्रकरण 1: भगति पदु पारिया, सामी अथेई सभु खों",
-      "theme": "निष्काम भक्ति, समता और आत्म-समर्पण (भाग 2, श्लोक 1–10)",
-      "theme_en": "Selfless Devotion, Equality and Surrender (Part 2, Slokas 1–10)",
+      "title": "भगती (Bhakti — Devotion)",
+      "theme": "प्रेम-भक्ति, समर्पण, गुरु-कृपा, समदृष्टि और अद्वैत अनुभूति के 85 प्रमाणित श्लोक।",
+      "theme_en": "85 authenticated slokas on heartfelt devotion, surrender, Guru's grace, equal vision, and non-dual realization.",
       "tags": [
         "bhakti",
         "devotion",
@@ -6605,8 +6605,8 @@
         "satguru",
         "part-2"
       ],
-      "source_ref": "san_0570 Part 2, book pp. 1–4 (PDF pp. 510–513), Bhakti #1–10",
-      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (भगती प्रकरण, श्लोक 1–10)\n1. **अहं-नाश और भक्ति की श्रेष्ठता**: श्लोक 1–3 स्पष्ट करते हैं कि भक्ति सबसे ऊँचा पद है, क्योंकि इसमें 'ममता' और 'ख़ुदी' (अहंकार) मिटकर अज्ञान का अंधेरा दूर होता है और जीव संसार में रहकर भी कमल के पत्ते की भाँति निर्लिप्त रहता है।\n2. **जाति-निरपेक्ष संत-परंपरा**: श्लोक 4 ऐतिहासिक दृष्टि से अत्यंत महत्त्वपूर्ण है—सामी ने रविदास (चमार), कबीर (जुलाहा), दादू (पिंजारा) और सैण (नाई) का सम्मानपूर्वक स्मरण कर सिद्ध किया है कि सच्ची भक्ति से ऊँच-नीच सभी तर गए।\n3. **शास्त्र-ज्ञान बनाम अनुभव-भक्ति**: श्लोक 5–9 वेदों, पुराणों और गीता के शुष्क पाठ की अपेक्षा हृदय की प्रेममयी भक्ति को सर्वोच्च मानते हैं। श्लोक 10 में भक्ति को बिना बीज उगने वाले वट-वृक्ष (कड़वक/वट) की तरह अखंड बताया गया है।",
+      "source_ref": "san_0570 Part 2 (book pp.1-29, PDF pp.510-538): Bhakti (Alif) #1-30 & Bhakti (Be) #1-57 (#39 doublet noted, #48 faded deferred)",
+      "commentary": "Complete Bhakti ang from san_0570 Part 2 (pp.510-538): 30 Alif slokas and 55 distinct proofed Be slokas (print #39 noted as a doublet of #38; #48 on p.535 deferred due to faded L3 ink). Visually proofed from high-resolution scans with fresh original Hindi/English literal lines, Kabir-style poetic stanzas, and bilingual explanations.",
       "slokas": [
         {
           "uid": "saami_bhakti_001",
@@ -6983,6 +6983,2938 @@
           "poetic_en": "Even a speck of bhakti sown inside a trusting breast\nSpreads like a mighty banyan tree, unseen in root yet blessed.\nA ceaseless lamp of longing lights the chambers deep within,\nWhere Death's dark sudden blow can strike no more, nor enter in.",
           "explanation_hi": "सामी अद्भुत उपमा देते हैं—जैसे बिना किसी दिखते बीज से विशाल वट-वृक्ष उग आता है, वैसे ही भक्ति का नन्हा-सा कण भीतर बढ़ते-बढ़ते संपूर्ण चेतना को छा लेता है और साधक मृत्यु-भय से मुक्त हो जाता है।",
           "explanation_en": "Like a great banyan expanding seemingly without a visible seed, even a tiny spark of devotion fills the inner life with fearless awareness where the shock of Death loses its hold."
+        },
+        {
+          "uid": "saami_bhakti_alif_011",
+          "sloka_num": 11,
+          "orig_sloka_num": 11,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 4,
+          "pdf_page": 513,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.4 (PDF p.513), Bhakti (Alif) #11",
+          "variants_note": "Part 2 (Bhago Biyo) Bhakti (Alif) #11",
+          "lines_dev": [
+            "भाउ भगति जी पंग, पीती जिन परतीति सां,",
+            "से ॾेई कंधि कलिप खे, सामी थिया सरबंग,",
+            "वेना अठई तखत ते, तंग ते रखी तंग,",
+            "रातियां ॾीहां रंग, मिली कनि महबूब सां।"
+          ],
+          "lines_roman": [
+            "bhāu bhagati jī paṁga, pītī jina paratīti sāṁ,",
+            "se ɗeī kaṁdhi kalipa khe, sāmī thiyā sarabaṁga,",
+            "venā aṭhaī takhata te, taṁga te rakhī taṁga,",
+            "rātiyāṁ ɗīhāṁ raṁga, milī kani mahabūba sāṁ."
+          ],
+          "hi": [
+            "जिन्होंने विश्वास के साथ प्रेम-भक्ति का नशा पी लिया,",
+            "वे कल्पना को पीठ दिखाकर, सामी कहते हैं, पूर्ण रूप से उसी में लीन हो गए;",
+            "आठों पहर आत्मिक तख़्त पर पैर पर पैर धरे निश्चिंत बैठे रहकर,",
+            "वे रात-दिन प्रियतम के संग मिलकर आनंद-रंग मनाते हैं।"
+          ],
+          "en": [
+            "Those who drank the intoxicating draught of loving devotion with trust,",
+            "Turned their backs on imagination and became, says Saami, wholly absorbed;",
+            "Seated at ease on the inner throne all eight watches, leg resting over leg,",
+            "Night and day they celebrate in union with the Beloved."
+          ],
+          "poetic_hi": "भाव-भक्ति की मस्ती जिनने परतीति संग पी ली,\nकलिप-भरम को पीठ दिखाकर वे हो गए पूरे साध-संगी;\nतख़्त पे पैर पे पैर रखे आठों पहर मस्त हैं—\nसामी! रात-दिन महबूब संग रचाएँ प्रेम की रंग-रलियों वाली होली।",
+          "poetic_en": "They sipped devotion's bracing cup in quiet, steady trust,\nAnd left imagined fancies back behind them in the dust.\nAcross the inner throne they sit, legs crossed, unhurried, free—\nDay and night with their Beloved in unbroken revelry.",
+          "explanation_hi": "भक्ति की मस्ती को राजा जैसी बेफ़िक्री के रूपक से दिखाया है: भीतर के सिंहासन पर निश्चिंत आसन और रात-दिन प्रियतम का सान्निध्य।",
+          "explanation_en": "True devotion brings royal ease: seated unbothered on the inner throne, night and day in unbroken companionship."
+        },
+        {
+          "uid": "saami_bhakti_alif_012",
+          "sloka_num": 12,
+          "orig_sloka_num": 12,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 4,
+          "pdf_page": 513,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.4 (PDF p.513), Bhakti (Alif) #12",
+          "variants_note": "Part 2 Bhakti (Alif) #12",
+          "lines_dev": [
+            "भाउ भगति जी पंग, पीती जिन परतीति सां,",
+            "से सामी पद सती, थिया महबती मलंग,",
+            "सुम्हियां सुखपति सेज ते, तंग ते रखी तंग,",
+            "रातियूं ॾीहां रंग, मिली कनि महबूब सां।"
+          ],
+          "lines_roman": [
+            "bhāu bhagati jī paṁga, pītī jina paratīti sāṁ,",
+            "se sāmī pada satī, thiyā mahabatī malaṁga,",
+            "sumhiyāṁ sukhapati seja te, taṁga te rakhī taṁga,",
+            "rātiyūṁ ɗīhāṁ raṁga, milī kani mahabūba sāṁ."
+          ],
+          "hi": [
+            "जिन्होंने श्रद्धा सहित भाव-भक्ति का प्याला पी लिया,",
+            "वे सामी कहते हैं, सत्य-पद में स्थित प्रेमी फ़क़ीर (मलंग) हो गए;",
+            "आनंद-शय्या पर निश्चिंत पैर पर पैर धरे सोते हुए,",
+            "वे रात-दिन प्रियतम के संग मिलकर प्रेम का रंग मनाते हैं।"
+          ],
+          "en": [
+            "Those who drank the nectar-draught of heartfelt devotion with faith,",
+            "Became, says Saami, ecstatic mendicants steadfast in the true state;",
+            "Resting on the couch of sovereign peace with leg crossed over leg,",
+            "Night and day they share the bliss of union with the Beloved."
+          ],
+          "poetic_hi": "जिसने पिया भक्ति-प्याला सच की परतीति धर,\nवह बन गया प्रेमी मलंग, सत्य-पद में ठहरकर;\nसुख की सेज पर पैर पसार निश्चिंत सोए सामी—\nरात-दिन महबूब संग रमे, न कोई चिंता, न डर।",
+          "poetic_en": "Who drinks the wine of tender bhakti with unshaken grace,\nBecomes a carefree lover rooted in the truthful place.\nStretched out on contentment's couch, legs crossed without a sigh—\nThey keep unbroken festival with the Beloved nigh.",
+          "explanation_hi": "'महबती मलंग'—सामी भक्ति के आनंद को दरवेश की निश्चिंत फकीरी से जोड़ते हैं, जहाँ कोई सांसारिक डर नहीं बचता।",
+          "explanation_en": "Saami calls the seasoned devotee a 'mahabati malang'—a love-drunk dervish sleeping worry-free in peace."
+        },
+        {
+          "uid": "saami_bhakti_alif_013",
+          "sloka_num": 13,
+          "orig_sloka_num": 13,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 5,
+          "pdf_page": 514,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.5 (PDF p.514), Bhakti (Alif) #13",
+          "variants_note": "fn.1 वराए = बिना (कान्सवाए); fn.2 बोध = ज्ञान, समझ; fn.3 अलिमानु = वुमान, ख़्याली गुण; fn.4 निरबाणु = इच्छा-रहित; app. 'में (को)'",
+          "lines_dev": [
+            "भगति वराए गिआनु, जीअं मूली आब रे,",
+            "बोधु वराए न मिटी, अविदिया जो आपिमानु,",
+            "समुझी ॾिसु सामी चए, कढी सभु अलिमानु,",
+            "निरमलु पदु निरबाणु, हाजिरु ॾिसें हथ ते।"
+          ],
+          "lines_roman": [
+            "bhagati varāe giānu, jīaṁ mūlī āba re,",
+            "bodhu varāe na miṭī, avidiyā jo āpimānu,",
+            "samujhī ɗisu sāmī cae, kaḍhī sabhu alimānu,",
+            "nirmalu padu nirbāṇu, hājiru ɗiseṁ hatha te."
+          ],
+          "hi": [
+            "भक्ति के बिना ज्ञान वैसा ही रूखा है जैसे पानी के बिना मूली;",
+            "और ज्ञान-बोध के बिना अविद्या का अहंकार कभी नहीं मिटता।",
+            "सामी कहते हैं, सभी मनगढ़ंत ख़्यालों को हटाकर समझ से देख—",
+            "तब तुझे वह निर्मल निर्वाण-पद अपनी हथेली पर ही प्रत्यक्ष दिखाई देगा।"
+          ],
+          "en": [
+            "Knowledge without devotion is dry as a radish without water;",
+            "Yet without awakening, ignorance's pride never dissolves.",
+            "Look with understanding, says Saami, clearing away all mental fancies—",
+            "And you will see the pure state of liberation right upon your palm."
+          ],
+          "poetic_hi": "बिन भक्ति ज्ञान सूखा है, जैसे बिन जल मूली जान,\nबिन बोध के मिटता नहीं अविद्या का अभिमान;\nमन के सारे वहम निकाल, समझ जगा तू सामी—\nतेरी हथेली पर ही रखा है निर्मल पद निरबाण।",
+          "poetic_en": "Dry lore without devotion wilts like radishes sans rain,\nWhile zeal without awakening leaves ignorance's stain.\nSweep every daydream from the mind and look with steady sight—\nPure liberation rests right on your open palm in light.",
+          "explanation_hi": "भक्ति और ज्ञान एक-दूसरे के पूरक हैं—एक के बिना दूसरा अधूरा रहता है; दोनों मिलें तो मुक्ति हथेली के आंवले जैसी प्रत्यक्ष है।",
+          "explanation_en": "Devotion and knowledge balance each other like water and seed; together they put awakening right in your hand."
+        },
+        {
+          "uid": "saami_bhakti_alif_014",
+          "sloka_num": 14,
+          "orig_sloka_num": 14,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 5,
+          "pdf_page": 514,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.5 (PDF p.514), Bhakti (Alif) #14",
+          "variants_note": "fn.5 खुशबूअ (for गंधु)",
+          "lines_dev": [
+            "भगति मंझि भगवंतु, जीअं गंधु फुलन में,",
+            "करोड़न मां को हिकड़ो, समुझे संतु महंतु,",
+            "जो कलिपत कढी जीअ मां, सामी थियो बलबंतु,",
+            "जंहिंजो आदि न अंतु, सो ॾियो ॾिनाईं ॾेह में।"
+          ],
+          "lines_roman": [
+            "bhagati maṁjhi bhagavaṁtu, jīaṁ gaṁdhu phulana meṁ,",
+            "karoṛana māṁ ko hikaṛo, samujhe saṁtu mahaṁtu,",
+            "jo kalipata kaḍhī jīa māṁ, sāmī thiyo balabaṁtu,",
+            "jaṁhiṁjo ādi na aṁtu, so ɗiyo ɗināīṁ ɗeha meṁ."
+          ],
+          "hi": [
+            "भक्ति के भीतर भगवान वैसे ही बसे हैं जैसे फूलों में सुगंध;",
+            "करोड़ों में कोई एक संत-महंत ही इस भेद को समझ पाता है।",
+            "जिसने अपने जी से कल्पना निकाल दी, सामी कहते हैं, वही बलवान बना—",
+            "और जिसका न आदि है न अंत, उसी का दीपक उसके तन-देश में जल उठा।"
+          ],
+          "en": [
+            "God dwells inside devotion just as fragrance hides inside a flower;",
+            "One rare saint or master among millions perceives this truth.",
+            "Who cast imagination from the heart grew mighty, says Saami—",
+            "The Beginningless, Endless One lit a lamp right within that body."
+          ],
+          "poetic_hi": "फूलों में ज्यों खुशबू बसी, भक्ति में भगवंत,\nकरोड़ों में इक विरला जाने, कोई संत-महंत;\nमन की कल्पना छोड़ जो सामी बना बलवंत—\nउसके तन में जला दिया उसने जिसका आदि न अंत।",
+          "poetic_en": "Inside devotion hides the Lord, like perfume in a rose,\nYet scarcely one among ten million understands or knows.\nWho drove out fancy grew in strength, says Saami, calm and free—\nThe Endless lit a living lamp inside that clay body.",
+          "explanation_hi": "फूल-सुगंध की उपमा बताती है कि ईश्वर भक्ति से कोई बाहर की अलग वस्तु नहीं, बल्कि उसका अंतर्निहित प्राण है।",
+          "explanation_en": "Like scent in a blossom, the Divine isn't separate from sincere devotion—it is its living core."
+        },
+        {
+          "uid": "saami_bhakti_alif_015",
+          "sloka_num": 15,
+          "orig_sloka_num": 15,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 5,
+          "pdf_page": 514,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.5 (PDF p.514), Bhakti (Alif) #15",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "भगति बिझाए, सहसी जन सीतल किया,",
+            "सामी मिलिया सरूप सां, लिव सची लाए,",
+            "ममता मिटाए, पीअनि पियारिन प्रेम रसु।"
+          ],
+          "lines_roman": [
+            "bhagati bijhāe, sahasī jana sītala kiyā,",
+            "sāmī miliyā sarūpa sāṁ, liva sacī lāe,",
+            "mamatā miṭāe, pīani piyārina prema rasu."
+          ],
+          "hi": [
+            "भक्ति ने भीतर की तपिश बुझाकर हज़ारों जनों को शीतल कर दिया;",
+            "सच्ची लौ लगाकर, सामी कहते हैं, वे अपने निज-स्वरूप से मिल गए,",
+            "और ममता मिटाकर वे स्वयं प्रेम-रस पीते हैं तथा दूसरों को भी पिलाते हैं।"
+          ],
+          "en": [
+            "Devotion quenched the inner fire and cooled thousands of souls;",
+            "Fixing true absorption, says Saami, they met their own true Form;",
+            "Erasing possessiveness, they drink the nectar of love and offer it to others."
+          ],
+          "poetic_hi": "भक्ति ने आग बुझाकर हज़ारों मन शीतल किए,\nसच्ची लौ लगा सामी अपने निज-स्वरूप मिले;\nममता सारी मेट के, खुद पीएँ औ सबको दें—\nप्रेम-रस की धारा बहती उनके निर्मल हृदय से।",
+          "poetic_en": "Devotion quenched the fevered blaze and cooled a thousand souls,\nBy steady longing, Saami says, they reached their truest goals.\nWith mine-and-thine dissolved away, they drink love's quiet spring—\nAnd pour its soothing sweetness out for every living thing.",
+          "explanation_hi": "सच्ची भक्ति केवल स्वयं को शांत नहीं करती, बल्कि ममता मिटाकर प्रेम-रस को चारों ओर बाँटने का सामर्थ्य देती है।",
+          "explanation_en": "Real bhakti cools inner turmoil and overflows naturally into selfless sharing of love."
+        },
+        {
+          "uid": "saami_bhakti_alif_016",
+          "sloka_num": 16,
+          "orig_sloka_num": 16,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 6,
+          "pdf_page": 515,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.6 (PDF p.515), Bhakti (Alif) #16",
+          "variants_note": "fn.1 चप्पू = ॻन/ओलू (oar); fn.2 मलाह = बेड़ी हलाअण वारो (boatman)",
+          "lines_dev": [
+            "करि भाउ भगति, सामी तरु संसारु तूं,",
+            "बेड़ी करि विसाह जी, चप्पू महब्बत मति,",
+            "सतगुरु पूरु मलाहु करि, पतणु कढु कुमति,",
+            "साखी ॼाणी सति, त पहुचीं पारि भरम खों।"
+          ],
+          "lines_roman": [
+            "kari bhāu bhagati, sāmī taru saṁsāru tūṁ,",
+            "beṛī kari visāha jī, cappū mahabbata mati,",
+            "sataguru pūru malāhu kari, pataṇu kaḍhu kumati,",
+            "sākhī ñāṇī sati, ta pahucīṁ pāri bharama khoṁ."
+          ],
+          "hi": [
+            "सामी कहते हैं, प्रेम-भक्ति करके तू इस संसार-सागर को पार कर ले:",
+            "भरोसे की नाव बना और प्रेम-मति का चप्पू पकड़;",
+            "पूर्ण सतगुरु को केवट रखकर कुमति को घाट से निकाल बाहर कर,",
+            "और सत्य-साक्षी को जानकर भरम के उस पार पहुँच जा।"
+          ],
+          "en": [
+            "Cross this world-ocean, says Saami, through heartfelt devotion:",
+            "Build a boat of trust and take loving wisdom for your oar;",
+            "Make the perfect Guru your boatman and sweep folly off the landing,",
+            "Know the truthful Witness, and you will reach past doubt's far shore."
+          ],
+          "poetic_hi": "भाव-भक्ति से सामी, भव-सागर जा तू तर,\nनाव बना विसाह की, चप्पू प्रेम का धर;\nपूरा सतगुरु मल्लाह हो, कुमति को दे उतार—\nसच्चा साखी जान ले, तो भरम के हो जाए पार।",
+          "poetic_en": "Sail across this restless sea with heartfelt bhakti, friend,\nCarve your boat from steady trust, let love-struck reason bend.\nPut the perfect Guru on helm, toss folly off the dock—\nKnow the Witness standing true, and clear delusion's rock.",
+          "explanation_hi": "नाव (विश्वास), चप्पू (प्रेम-बुद्धि), और मल्लाह (सद्गुरु)—भक्ति-मार्ग का पूरा रूपक एक ही श्लोक में।",
+          "explanation_en": "A crisp maritime allegory: boat of faith, oar of love, Guru as captain, leaving folly at the pier."
+        },
+        {
+          "uid": "saami_bhakti_alif_017",
+          "sloka_num": 17,
+          "orig_sloka_num": 17,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 6,
+          "pdf_page": 515,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.6 (PDF p.515), Bhakti (Alif) #17",
+          "variants_note": "Part 2 Bhakti (Alif) #17",
+          "lines_dev": [
+            "भाॻोती भगत, पासी थीनि न बीअ खों,",
+            "जन खे ॾिनी सतगुरूअ, अलही इशारत,",
+            "पीअनि पीआरिन ब्रह्म रसु, मेटी मोह ममत,",
+            "जाग्रत में सुखपति, सदा रहनि सामी चए।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, pāsī thīni na bīa khoṁ,",
+            "jana khe ɗinī satagurūa, alahī iśārata,",
+            "pīani pīārina brahma rasu, meṭī moha mamata,",
+            "jāgrata meṁ sukhapati, sadā rahani sāmī cae."
+          ],
+          "hi": [
+            "भाग्यशाली भक्त कभी किसी दूसरे के सामने झुककर भटकते नहीं;",
+            "उन्हें सतगुरु ने असीम ईश्वरीय संकेत दे दिया है।",
+            "वे मोह-ममता मिटाकर ब्रह्म-रस पीते और पिलाते हैं,",
+            "सामी कहते हैं, वे जागृत अवस्था में भी सदा सुख-सम्राट बने रहते हैं।"
+          ],
+          "en": [
+            "Blessed devotees never drift sideways chasing anything else;",
+            "The true Guru gave them a subtle, divine inward sign.",
+            "Erasing attachment and 'mine,' they drink and share Brahman's nectar—",
+            "Living always, says Saami, as sovereigns of peace right in waking life."
+          ],
+          "poetic_hi": "बड़भागी भगत कभी न भटके दूजी ओर,\nजिसको दिया सतगुरु ने उस अलही इक संकेत की डोर;\nमोह-ममता मेट के, पीता-पिलाता ब्रह्म-रस—\nसामी! जागते भी सुखपति रहे, बँधा न काल-विवश।",
+          "poetic_en": "Fortunate devotees never turn toward a second door,\nThe Guru dropped a secret sign that guides them to the core.\nWith mine and longing wiped away, they share the nectar free—\nKings of joy, says Saami, while awake in history.",
+          "explanation_hi": "सद्गुरु के एक इशारे से भटकन समाप्त होती है और भक्त जागते-सोते आनंद का राजा बन जाता है।",
+          "explanation_en": "One genuine clue from the Guru stops wandering and crowns the seeker with waking serenity."
+        },
+        {
+          "uid": "saami_bhakti_alif_018",
+          "sloka_num": 18,
+          "orig_sloka_num": 18,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 6,
+          "pdf_page": 515,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.6 (PDF p.515), Bhakti (Alif) #18",
+          "variants_note": "Part 2 Bhakti (Alif) #18",
+          "lines_dev": [
+            "भाॻोती भगत, पासी थीनि न बीअ खों,",
+            "जन खे ॾिनी सतगुरूअ, सामी मति महबति,",
+            "भगत ॾिसनि जालीअ में, जानी मंझि जगत,",
+            "कटी सभ कामत, अस्थित थिया आकास जां।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, pāsī thīni na bīa khoṁ,",
+            "jana khe ɗinī satagurūa, sāmī mati mahabati,",
+            "bhagata ɗisani jālīa meṁ, jānī maṁjhi jagata,",
+            "kaṭī sabha kāmata, asthita thiyā ākāsa jāṁ."
+          ],
+          "hi": [
+            "वे धन्य भक्त फिर किसी दूसरी राह की ओर नहीं जाते,",
+            "जिन्हें सतगुरु ने, सामी कहते हैं, प्रेममयी प्रज्ञा दे दी है।",
+            "वे भक्त इस जगत की झरोखे-सी जाली में ही अपने प्रियतम को देखते हैं,",
+            "और सब कामनाएँ काटकर आकाश की भाँति अचल-अलिप्त हो जाते हैं।"
+          ],
+          "en": [
+            "Those blessed devotees never lean aside toward anything else,",
+            "To whom the Guru granted, says Saami, love-filled understanding.",
+            "Through the lattice of this world they gaze upon their Beloved,",
+            "Cutting every craving away to grow vast and still as the sky."
+          ],
+          "poetic_hi": "धन्य भगत फिर कभी न डोले दूजे रस्ते पास,\nजिन्हें सतगुरु ने दिया सामी प्रेम-मती प्रकाश;\nजग की जाली के आर-पार दिखें प्रीतम साफ़—\nसारी कामना कट गई, अचल हुए ज्यों आकाश।",
+          "poetic_en": "Blessed devotees refuse to turn toward a lesser track,\nThe Guru gave them loving wit that keeps no curtain back.\nBehind the world's thin latticework they spy the Friend close by—\nEvery craving snipped away, steady as the sky.",
+          "explanation_hi": "'जालीअ में जानी'—संसार बाधक दीवार नहीं, झरोखा है जिसमें से प्रेम-भरी दृष्टि को प्रियतम दिख जाता है।",
+          "explanation_en": "For a loving eye, the world stops being a prison wall and turns into latticework revealing the Beloved."
+        },
+        {
+          "uid": "saami_bhakti_alif_019",
+          "sloka_num": 19,
+          "orig_sloka_num": 19,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 7,
+          "pdf_page": 516,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.7 (PDF p.516), Bhakti (Alif) #19",
+          "variants_note": "fn.1 चींतीअ = किटिली (ant); fn.2 कुंजर = हाथी (elephant)",
+          "lines_dev": [
+            "जेको भगति करे, सामी सदा प्रीति सां,",
+            "अविदिया पंड मथे तों, लाहे हेठि धरे,",
+            "चींतीअ अऊं कुंजर में, साखी ॾिसी ठरे,",
+            "तंहिं खों पेरु परे, कॾहीं थियां कीनकी।"
+          ],
+          "lines_roman": [
+            "jeko bhagati kare, sāmī sadā prīti sāṁ,",
+            "avidiyā paṁḍa mathe toṁ, lāhe heṭhi dhare,",
+            "cīṁtīa aūṁ kuṁjara meṁ, sākhī ɗisī ṭhare,",
+            "taṁhiṁ khoṁ peru pare, kaɗhīṁ thiyāṁ kīnakī."
+          ],
+          "hi": [
+            "जो कोई सदा प्रीति के साथ भक्ति करता है, सामी कहते हैं,",
+            "वह अविद्या की भारी गठरी अपने सिर से उतारकर नीचे रख देता है;",
+            "वह चींटी और हाथी—दोनों में एक ही साक्षी को देखकर शीतल होता है,",
+            "और उससे एक क़दम भी कभी दूर नहीं हटता।"
+          ],
+          "en": [
+            "Whoever practices devotion with abiding love, says Saami,",
+            "Lifts the heavy bundle of ignorance off the head and sets it down;",
+            "Seeing the single Witness inside both ant and elephant, the heart grows cool—",
+            "Never stepping even a single foot away from that Truth."
+          ],
+          "poetic_hi": "जो सामी सदा प्रीति संग भक्ति को सँभाले,\nअविद्या की गठरी सिर से उतार नीचे डाले;\nचींटी और हाथी में एक ही साखी देख ठरे—\nएक क़दम भी दूर न होवे, पग-पग संग चले।",
+          "poetic_en": "Who walks the road of bhakti with a steady, loving grace,\nSets down ignorance's heavy sack and slows the frantic pace.\nIn tiny ant and elephant one Witness brings release—\nNot a single step apart from that unbroken peace.",
+          "explanation_hi": "सिर का बोझ उतारना अज्ञान का त्याग है, और चींटी-हाथी समदर्शिता सच्ची भक्ति की पहचान।",
+          "explanation_en": "Setting down ignorance lightens the head; honoring the same Witness in ant and elephant proves real devotion."
+        },
+        {
+          "uid": "saami_bhakti_alif_020",
+          "sloka_num": 20,
+          "orig_sloka_num": 20,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 7,
+          "pdf_page": 516,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.7 (PDF p.516), Bhakti (Alif) #20",
+          "variants_note": "Part 2 Bhakti (Alif) #20; L3 lūṁ/nūṁ phrasing checked from scan",
+          "lines_dev": [
+            "भगति भोली भाउ, कई जंहिं करतार जी,",
+            "अची तंहिंसां ओचती, सामी थियो सहाउ,",
+            "लूं पी ॾिसी तनि खे, लिव सचायी लाउ,",
+            "विचूं भरम वियाउ, त माणे दुर दरस जा।"
+          ],
+          "lines_roman": [
+            "bhagati bholī bhāu, kaī jaṁhiṁ karatāra jī,",
+            "acī taṁhiṁsāṁ ocatī, sāmī thiyo sahāu,",
+            "lūṁ pī ɗisī tani khe, liva sacāyī lāu,",
+            "vicūṁ bharama viyāu, ta māṇe dura darasa jā."
+          ],
+          "hi": [
+            "जिसने सीधे-सच्चे भोले भाव से कर्तार की भक्ति की,",
+            "अचानक आकर, सामी कहते हैं, प्रभु स्वयं उसके सहायक बन गए;",
+            "रोम-रोम से उन्हीं को देख और सच्ची लौ लगा—",
+            "बीच का भरम दूर हटा, ताकि दर्शन के अमूल्य मोती पा सके।"
+          ],
+          "en": [
+            "Whoever worships the Creator with simple, guileless devotion,",
+            "Finds, says Saami, the Lord arriving suddenly as helper;",
+            "Gazing at Them through every pore with true absorption—",
+            "Sweep doubt from the middle and harvest the pearls of vision."
+          ],
+          "poetic_hi": "भोले सच्चे भाव से जिसने की करतार की भगती,\nआप सहायक हो गए सामी, आ पहुँची कृपा अचानक;\nरोम-रोम में वही समाएँ, लग जाए सच्ची लौ—\nबीच से भरम हटा दे, चुन दरस के मोती अनगिनत।",
+          "poetic_en": "Who serves the Maker simply with an open, honest heart,\nFinds grace arriving suddenly to take the seeker's part.\nLet every pore behold that Light in deep fidelity—\nSweep doubt aside and claim the pearls of clear epiphany.",
+          "explanation_hi": "'भोली भाउ'—पाखंड और चतुराई से रहित सरल समर्पण ही ईश्वर को तुरंत खींच लाता है।",
+          "explanation_en": "Guileless simplicity draws divine help faster than elaborate cleverness ever could."
+        },
+        {
+          "uid": "saami_bhakti_alif_021",
+          "sloka_num": 21,
+          "orig_sloka_num": 21,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 7,
+          "pdf_page": 516,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.7 (PDF p.516), Bhakti (Alif) #21",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "संतनि ॻाल्ह चई, नाना भाउ भगति जी,",
+            "सामी सिक सचीअ सां, कंहिं विरली जन कई,",
+            "पांहिंजी मंझि पई, सुखु लधाइन सम जो।"
+          ],
+          "lines_roman": [
+            "saṁtani ɠālha caī, nānā bhāu bhagati jī,",
+            "sāmī sika sacīa sāṁ, kaṁhiṁ viralī jana kaī,",
+            "pāṁhiṁjī maṁjhi paī, sukhu ladhāina sama jo."
+          ],
+          "hi": [
+            "संतों ने भक्ति के अनेक भावों और रूपों की बात कही है,",
+            "पर सच्ची तड़प के साथ, सामी कहते हैं, कोई विरला ही उसे करता है;",
+            "उसी विरले ने अपने भीतर उतरकर समता का परम सुख पा लिया।"
+          ],
+          "en": [
+            "Saints have spoken of many forms and moods of devotion,",
+            "Yet with true longing, says Saami, only a rare seeker practices it;",
+            "Stepping into their own core, they discovered the joy of equanimity."
+          ],
+          "poetic_hi": "संतों ने तो कह दिए भक्ति के नाना भेद,\nसामी! सच्ची सिक संग निभाए कोई विरला एक;\nजो पैठा अपने भीतर ही, भेद-भाव सब खो—\nपा लिया उसने आनंद परम, समता वाला नेक।",
+          "poetic_en": "The saints described a hundred ways devotion may unfold,\nYet scarcely one pursues it with a longing pure and bold.\nThat rare soul stepped inside itself, beyond both praise and sting—\nAnd found the quiet luxury that equal vision brings.",
+          "explanation_hi": "शास्त्र अनेक भेद गिना सकते हैं, पर सच्ची तड़प से भीतर उतरने वाला ही समभाव के सुख को चखता है।",
+          "explanation_en": "Talks enumerate styles of devotion, but only genuine inward yearning yields equanimity."
+        },
+        {
+          "uid": "saami_bhakti_alif_022",
+          "sloka_num": 22,
+          "orig_sloka_num": 22,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 8,
+          "pdf_page": 517,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.8 (PDF p.517), Bhakti (Alif) #22",
+          "variants_note": "Part 2 Bhakti (Alif) #22",
+          "lines_dev": [
+            "भाॻोती भगत, माणिन सुखु सरूप जो,",
+            "समुझी जन सामी चए, अलिही इशारत,",
+            "चढ़िया चेतन चित ते, कटी सभ कलिपत,",
+            "ऐनु अभेद अद्वैत, बाणी बोलिनि बेहद जी।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, māṇina sukhu sarūpa jo,",
+            "samujhī jana sāmī cae, alihī iśārata,",
+            "caṛhiyā cetana cita te, kaṭī sabha kalipata,",
+            "ainu abheda advaita, bāṇī bolini behada jī."
+          ],
+          "hi": [
+            "धन्य भक्त अपने निज-स्वरूप के आनंद का रसास्वादन करते हैं;",
+            "सामी कहते हैं, ईश्वरीय इशारे को भली-भाँति समझकर,",
+            "वे चेतन-चित्त की ऊँचाई पर चढ़ जाते हैं और सब कल्पनाएँ कट जाती हैं—",
+            "उनकी वाणी से असीम, अभेद अद्वैत का ही स्वर बहता है।"
+          ],
+          "en": [
+            "Blessed devotees relish the joy of their own true nature;",
+            "Understanding the divine hint, says Saami,",
+            "They ascend to luminous awareness with all illusions cut away—",
+            "Speaking the boundless word of undivided non-duality."
+          ],
+          "poetic_hi": "धन्य भगत निज-रूप का सुख सदा ही माणें,\nअलही इक इशारे को सामी भली पहचानें;\nचढ़ चेतन के शिखर पे, काट सब कल्पना-जाल—\nबोली बोलें बेहद वाली, अद्वैत अभेद बेमिसाल।",
+          "poetic_en": "Fortunate lovers savor peace inside their native grace,\nReading the subtle heavenly sign across time's open face.\nThey climb awareness' quiet peak and slice each myth in two—\nTheir speech rings boundless, undivided, crystalline, and true.",
+          "explanation_hi": "ईश्वर का संकेत समझ लेने पर वाणी स्वतः असीम अद्वैत की हो जाती है।",
+          "explanation_en": "Once the subtle inner clue clicks, even ordinary speech echoes boundless oneness."
+        },
+        {
+          "uid": "saami_bhakti_alif_023",
+          "sloka_num": 23,
+          "orig_sloka_num": 23,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 8,
+          "pdf_page": 517,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.8 (PDF p.517), Bhakti (Alif) #23",
+          "variants_note": "Part 2 Bhakti (Alif) #23",
+          "lines_dev": [
+            "भाॻोती भगत, पासी थीनि न बीअ खों,",
+            "जन खे ॾिनी सतगुरूअ, सची मति महबति,",
+            "ॾिसनि नितु देहीअ में, मधुर मूरति,",
+            "कटी सभ कलिपत, सामी माणिन सांत सुखु।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, pāsī thīni na bīa khoṁ,",
+            "jana khe ɗinī satagurūa, sacī mati mahabati,",
+            "ɗisani nitu dehīa meṁ, madhura mūrati,",
+            "kaṭī sabha kalipata, sāmī māṇina sāṁta sukhu."
+          ],
+          "hi": [
+            "भाग्यशाली भक्त फिर किसी दूसरे आश्रय की ओर नहीं जाते,",
+            "जिन्हें सतगुरु ने सच्ची प्रेम-मति प्रदान की है;",
+            "वे नित्य इस देह के भीतर ही मधुर मूरत का दर्शन करते हैं,",
+            "और सब कल्पनाएँ काटकर, सामी कहते हैं, शांत सुख का भोग करते हैं।"
+          ],
+          "en": [
+            "Blessed devotees never drift toward any second shore,",
+            "Whom the Guru gifted with true, love-steeped intelligence;",
+            "Daily they behold the sweet Image inside this very body—",
+            "Slicing all illusion, says Saami, they live in quiet bliss."
+          ],
+          "poetic_hi": "बड़भागी भगत न भटकें दूजे आसरे पार,\nजिन्हें सतगुरु से मिला प्रेम-मती उपहार;\nनित निज देही भीतर ही दिखती मधुर मूरत—\nकाट कल्पना सामी पावें शांत सुख अपार।",
+          "poetic_en": "No second refuge tempts the soul whom love has made complete,\nThe Guru poured clear wisdom down, affectionate and sweet.\nWithin the body day by day a gracious Form shines bright—\nIllusion cut away, says Saami, calm in quiet light.",
+          "explanation_hi": "'नितु देहीअ में मधुर मूरति'—बाहर खोजने के बजाय अपने ही भीतर के सामी-स्वरूप का नित्य दर्शन।",
+          "explanation_en": "Instead of chasing faraway idols, devotees behold the sweet Presence daily right indoors."
+        },
+        {
+          "uid": "saami_bhakti_alif_024",
+          "sloka_num": 24,
+          "orig_sloka_num": 24,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 8,
+          "pdf_page": 517,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.8 (PDF p.517), Bhakti (Alif) #24",
+          "variants_note": "fn.1 अपिरितु = बेपरवाह, प्यारो (unattached, carefree)",
+          "lines_dev": [
+            "भाॻोती भगत, पासी थीनि न बीअ खों,",
+            "मिटियो जंहिंजे मन मां, सामी मोह ममत,",
+            "वरती वेदि वीचार सां, ऐनु अभेद अपिरितु,",
+            "राई ऐं परबतु, सम ॼाणी सामी चए।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, pāsī thīni na bīa khoṁ,",
+            "miṭiyo jaṁhiṁje mana māṁ, sāmī moha mamata,",
+            "varatī vedi vīcāra sāṁ, ainu abheda apiritu,",
+            "rāī eṁ parabatu, sama ñāṇī sāmī cae."
+          ],
+          "hi": [
+            "भाग्यशाली भक्त कभी किसी दूसरे मोह की तरफ़ नहीं मुड़ते,",
+            "जिनके मन से, सामी कहते हैं, मोह और ममता पूरी तरह मिट गए;",
+            "वेद-विचार के द्वारा वे अद्वैत, अभेद और बेपरवाह स्थिति में जीते हैं—",
+            "राई और पर्वत दोनों को वे एक-समान जानते हैं।"
+          ],
+          "en": [
+            "Blessed devotees never swerve aside toward a second lure,",
+            "Whose minds, says Saami, have erased attachment and 'mine';",
+            "Through Vedic inquiry they dwell undivided, unattached, serene—",
+            "Knowing a mustard seed and a mountain to be wholly equal."
+          ],
+          "poetic_hi": "धन्य भगत दूजी दिशा में कतई न जावें,\nजिनके मन से मोह-ममता जड़ से मिट जावें;\nवेद-विचार संग बरतें वे अद्वैत बेपरवाह—\nराई और पर्वत दोनों सामी इक-सा पावें।",
+          "poetic_en": "The blessed heart avoids the tug of every lesser bait,\nFor clinging and possessiveness have vanished from its gate.\nSteeped in inquiry, fearless, free, and utterly serene—\nA mustard seed and mountain stand as equals on its screen.",
+          "explanation_hi": "'राई ऐं परबतु सम'—छोटे-बड़े का सांसारिक भेदभाव मिटने पर ही सच्ची समदृष्टि उत्पन्न होती है।",
+          "explanation_en": "Equanimity is unmistakable once a speck of mustard seed weighs the same as a mountain peak."
+        },
+        {
+          "uid": "saami_bhakti_alif_025",
+          "sloka_num": 25,
+          "orig_sloka_num": 25,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 9,
+          "pdf_page": 518,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.9 (PDF p.518), Bhakti (Alif) #25",
+          "variants_note": "fn.1 अपिरितु = बेपरवाह, न्यारो",
+          "lines_dev": [
+            "जीअं हरियो दरखतु, छाया फल फूल सुखु ॾेई,",
+            "तीअं सभ कारज करे, भाॻोती भगत,",
+            "रखे न रतीअ जेतरी, माया मोह ममत,",
+            "ऐनु अभेद अपिरितु, सामी रहे सियाउ में।"
+          ],
+          "lines_roman": [
+            "jīaṁ hariyo darakhatu, chāyā phala phūla sukhu ɗeī,",
+            "tīaṁ sabha kāraja kare, bhāɠotī bhagata,",
+            "rakhe na ratīa jetarī, māyā moha mamata,",
+            "ainu abheda apiritu, sāmī rahe siyāu meṁ."
+          ],
+          "hi": [
+            "जैसे हरा-भरा वृक्ष निस्वार्थ छाया, फल और फूल देकर सबको सुख देता है,",
+            "वैसे ही भाग्यशाली भक्त संसार के सभी काम करता है;",
+            "पर मन में रत्ती भर भी माया, मोह या ममता नहीं रखता—",
+            "सामी कहते हैं, वह अभेद और न्यारा होकर सदा शीतलता में रहता है।"
+          ],
+          "en": [
+            "Just as a green tree gives shade, fruit, and blossoms for others' joy,",
+            "So the blessed devotee performs every duty in the world;",
+            "Keeping not a grain of illusion, clinging, or possessiveness—",
+            "Undivided and unattached, says Saami, resting always in cool peace."
+          ],
+          "poetic_hi": "हरा-भरा ज्यों दरख़्त, छाया-फल-फूल सब दे,\nयों ही भाॻोती भगत, जग के सारे कारज करे;\nमाया-मोह-ममता का रत्ती भी दाग न रखे—\nअभेद और न्यारा सामी शीतल छाँव में रहे।",
+          "poetic_en": "As some green tree gives shade and fruit and blossoms without fee,\nSo works the blessed devotee in wide generosity.\nNot one red grain of clinging clings to heart or open hand—\nCool, unattached, and whole, says Saami, rooted in the land.",
+          "explanation_hi": "पेड़ जैसा निस्वार्थ कर्म: देना भरपूर, पर बदले में कोई ममता या स्वामित्व न रखना।",
+          "explanation_en": "Like a shade tree, the realized lover serves generously while keeping zero claim of ownership."
+        },
+        {
+          "uid": "saami_bhakti_alif_026",
+          "sloka_num": 26,
+          "orig_sloka_num": 26,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 9,
+          "pdf_page": 518,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.9 (PDF p.518), Bhakti (Alif) #26",
+          "variants_note": "Part 2 Bhakti (Alif) #26",
+          "lines_dev": [
+            "भाॻोती भगत, रखे छिपे कीनकी,",
+            "ॾिठो जंहिं देहीअ में, अनीअ आतम ततु,",
+            "माणे मौज मुकति जी, मेटी सभ ममत,",
+            "राई ऐं परबतु, सम ॼाणी सामी चए।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, rakhe chipe kīnakī,",
+            "ɗiṭho jaṁhiṁ dehīa meṁ, anīa ātama tatu,",
+            "māṇe mauja mukati jī, meṭī sabha mamata,",
+            "rāī eṁ parabatu, sama ñāṇī sāmī cae."
+          ],
+          "hi": [
+            "धन्य भक्त मन में कोई छल या दुराव छिपाकर नहीं रखते;",
+            "उन्हें इसी देह के भीतर अद्वितीय आत्म-तत्व के दर्शन हो गए हैं।",
+            "वे समस्त ममता मिटाकर मुक्ति की मौज भोगते हैं,",
+            "और राई तथा पर्वत दोनों को, सामी कहते हैं, एक समान जानते हैं।"
+          ],
+          "en": [
+            "Blessed devotees keep nothing hidden or disguised within;",
+            "Right inside this body they have seen the matchless essence of Self.",
+            "Erasing every 'mine,' they enjoy the buoyant wave of liberation—",
+            "Knowing mustard seed and mountain, says Saami, as one and the same."
+          ],
+          "poetic_hi": "धन्य भगत कुछ दुराव मन में रखत नाहीं,\nदेख लिया देही में ही अनीत आतम साँईं;\nममता मिटा के मुक्त की मौज सदा ही माणें—\nराई और पर्वत दोनों सामी इक-सा जाणें।",
+          "poetic_en": "The blessed hold no hidden mask, no secret sleight of mind,\nWithin this very flesh the matchless Self is clearly signed.\nAll clinging cleared, they ride the tide of fearless liberty—\nTo them a mustard seed and cliff weigh equal, wholly free.",
+          "explanation_hi": "भीतर आत्मा का सीधा अनुभव होते ही सारे छल-कपट और ऊँच-नीच के पैमाने झर जाते हैं।",
+          "explanation_en": "Seeing the Self indoors dissolves both secrecy and every false scale of big and small."
+        },
+        {
+          "uid": "saami_bhakti_alif_027",
+          "sloka_num": 27,
+          "orig_sloka_num": 27,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 9,
+          "pdf_page": 518,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.9 (PDF p.518), Bhakti (Alif) #27",
+          "variants_note": "Part 2 Bhakti (Alif) #27",
+          "lines_dev": [
+            "भगतन खों भगवानु, पलक पराहों न थिये,",
+            "अंदर बाहर सरवगति, ॾेई दरसनु दानु,",
+            "कटी कोट जनम जो, अंदर जो अभिमानु,",
+            "पाए पदु निरबाणु, सामी माणिन सांत सुखु।"
+          ],
+          "lines_roman": [
+            "bhagatana khoṁ bhagavānu, palaka parāhoṁ na thiye,",
+            "aṁdara bāhara saravagati, ɗeī darasanu dānu,",
+            "kaṭī koṭa janama jo, aṁdara jo abhimānu,",
+            "pāe padu nirbāṇu, sāmī māṇina sāṁta sukhu."
+          ],
+          "hi": [
+            "भगवान अपने भक्तों से एक पलक भर के लिए भी दूर नहीं होते;",
+            "अंदर-बाहर सर्वव्यापी होकर वे सदा अपने दर्शन का दान देते हैं।",
+            "वे करोड़ों जन्मों का भीतरी अहंकार काट डालते हैं—",
+            "और भक्त निर्वाण-पद पाकर, सामी कहते हैं, शांत सुख का अनुभव करते हैं।"
+          ],
+          "en": [
+            "Not for a single blink is God distant from the devotees;",
+            "All-pervading inside and out, the Lord grants constant vision.",
+            "Slicing away the inner pride built over countless births,",
+            "They gain the state of release, says Saami, enjoying tranquil peace."
+          ],
+          "poetic_hi": "भगवान अपने भगत से पलक भी दूर न होए,\nभीतर-बाहर सरवगत, दरस दान नित देए;\nकाट दे कोटि जनम का भीतर का अभिमान—\nसामी माणें शांत सुख, पाकर पद निरबान।",
+          "poetic_en": "Not for a blink does God withdraw from any faithful soul,\nInside and out, all-filling, giving sight that makes them whole.\nThe pride of countless lifetimes snaps in one forgiving gleam—\nThey reach release, says Saami, calm inside peace's stream.",
+          "explanation_hi": "भक्त को भगवान को कहीं दूर से बुलाना नहीं पड़ता—वह तो पलक भर को भी आँखों से ओझल नहीं होता।",
+          "explanation_en": "God is never absent even for an eyelash blink; vision burns away lifetimes of pride."
+        },
+        {
+          "uid": "saami_bhakti_alif_028",
+          "sloka_num": 28,
+          "orig_sloka_num": 28,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 10,
+          "pdf_page": 519,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.10 (PDF p.519), Bhakti (Alif) #28",
+          "variants_note": "Part 2 Bhakti (Alif) #28",
+          "lines_dev": [
+            "भगतन खों भगवानु, पलक पराहों न थिये,",
+            "करे तिनखे सरबगति, ॾेई दरसनु दानु,",
+            "मिटियो तंहिंजे मन मां, देहीअ जो अभिमानु,",
+            "पाए पदु निरबाणु, सामी माणिन सहजु सुखु।"
+          ],
+          "lines_roman": [
+            "bhagatana khoṁ bhagavānu, palaka parāhoṁ na thiye,",
+            "kare tinakhe sarabagati, ɗeī darasanu dānu,",
+            "miṭiyo taṁhiṁje mana māṁ, dehīa jo abhimānu,",
+            "pāe padu nirbāṇu, sāmī māṇina sahaju sukhu."
+          ],
+          "hi": [
+            "भगवान अपने भक्तों से एक पल के लिए भी अलग नहीं होते;",
+            "अपने दर्शन का दान देकर वे उन्हें भी सर्वव्यापी बना देते हैं।",
+            "उनके मन से देह का सारा अहंकार मिट जाता है—",
+            "और वे निर्वाण-पद पाकर, सामी कहते हैं, सहज सुख भोगते हैं।"
+          ],
+          "en": [
+            "Not for a single instant does God part from the devotees;",
+            "By granting vision's gift, the Lord renders them all-pervading too.",
+            "Pride in the physical frame dissolves out of the mind—",
+            "Attaining liberation, says Saami, they live in effortless joy."
+          ],
+          "poetic_hi": "इक पल को भी दूर न होवे भगतन से भगवान,\nदरस दान से कर दे तिनको सरबगत समान;\nदेह का मान-अहं मिटे, मन हो निर्मल-स्वच्छ—\nपा निरबान सहज सुख माणें सामी सदा प्रत्यक्ष।",
+          "poetic_en": "Never a moment far away stands God from loving kin,\nBy giving sight, the Infinite expands them from within.\nAll clinging to this mortal shell dissolves without a scar—\nThey gain release, says Saami, glad beneath a natural star.",
+          "explanation_hi": "'करे तिनखे सरबगति'—ईश्वर का दर्शन भक्त को केवल देखनहार नहीं, बल्कि उसी व्यापक सत्ता में एकाकार कर देता है।",
+          "explanation_en": "True vision doesn't keep devotee and God separate—it widens the heart into all-pervading presence."
+        },
+        {
+          "uid": "saami_bhakti_alif_029",
+          "sloka_num": 29,
+          "orig_sloka_num": 29,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 10,
+          "pdf_page": 519,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.10 (PDF p.519), Bhakti (Alif) #29",
+          "variants_note": "fn.1 cross-ref: 'ॾिसो म्हाॻु सफु ४६ भाॻो पहिरियों' (see Part 1 p.46 note on food/kheer/sagu)",
+          "lines_dev": [
+            "भगतन खों भगवंतु, पासी थीए कीनकी,",
+            "खाए खिचड़ी, खीरु, सागु, कलां ऐं पत,",
+            "सामी सभ में सारु, जिन ॼातो आतम ततु,",
+            "रखे न मनि ममत, ॼाणी रूप सरूप जा।"
+          ],
+          "lines_roman": [
+            "bhagatana khoṁ bhagavaṁtu, pāsī thīe kīnakī,",
+            "khāe khicaṛī, khīru, sāgu, kalāṁ eṁ pata,",
+            "sāmī sabha meṁ sāru, jina ñāto ātama tatu,",
+            "rakhe na mani mamata, ñāṇī rūpa sarūpa jā."
+          ],
+          "hi": [
+            "भक्तों से भगवान कभी अलग नहीं होते;",
+            "भले ही भक्त सादी खिचड़ी, खीर, साग, चने या पत्ते खाएँ।",
+            "सामी कहते हैं, जिन्होंने सबके भीतर आत्म-तत्व रूप सार को पहचान लिया,",
+            "वे रूप और स्वरूप को एक जानकर मन में कोई ममता नहीं रखते।"
+          ],
+          "en": [
+            "God never parts sideways from true devotees;",
+            "Whether they eat humble khichri, milk-rice, greens, chickpeas, or leaves.",
+            "Those who recognized the Self's essence in all, says Saami,",
+            "Keep zero clinging in the mind, knowing every form as the one Form."
+          ],
+          "poetic_hi": "भगतन से भगवंत कभी भी दूर होत नाहीं,\nखिचड़ी, खीर या साग-पत्ता खावें चाहे कहीं;\nसामी! जिन जाना आतम-तत्त सबका सार—\nममता मिटा के देखें इक स्वरूप अपार।",
+          "poetic_en": "No distance parts the Lord from those who hold true love inside,\nOn khichri, greens, or modest leaves they sit quite satisfied.\nWho knows the Self as core of all, says Saami, calm and free—\nDrops clinging and beholds one Form across diversity.",
+          "explanation_hi": "सादा भोजन (खिचड़ी-साग) या राजसी खीर—ईश्वर की समीपता भोजन या वेश पर नहीं, आत्म-तत्व के ज्ञान पर निर्भर है।",
+          "explanation_en": "God cares nothing for fancy menus—plain khichri or greens suit a heart rooted in the Self."
+        },
+        {
+          "uid": "saami_bhakti_alif_030",
+          "sloka_num": 30,
+          "orig_sloka_num": 30,
+          "sub_section": "Bhakti (Alif)",
+          "book_page": 10,
+          "pdf_page": 519,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.10 (PDF p.519), Bhakti (Alif) #30",
+          "variants_note": "Part 2 Bhakti (Alif) #30 finale! Closes Alif section before Bhakti (Be) p.520",
+          "lines_dev": [
+            "भगतन हथि भगवानु, कीअं वकामी वसि थियो,",
+            "सामी चए सतगुरूअ, परची ॾेई परमानु,",
+            "कियाऊं सिक सचीअ सां, तनु मनु धनु कुरबानु,",
+            "पाए पदु निरबाणु, माहिजु थिया महराण में।"
+          ],
+          "lines_roman": [
+            "bhagatana hathi bhagavānu, kīaṁ vakāmī vasi thiyo,",
+            "sāmī cae satagurūa, paracī ɗeī paramānu,",
+            "kiyāūṁ sika sacīa sāṁ, tanu manu dhanu kurabānu,",
+            "pāe padu nirbāṇu, māhiju thiyā maharāṇa meṁ."
+          ],
+          "hi": [
+            "भगवान भक्तों के हाथों बिककर कैसे उनके वश में हो गए?",
+            "सामी कहते हैं, सतगुरु ने प्रत्यक्ष प्रमाण देकर यह भेद खोला:",
+            "उन्होंने सच्ची तड़प के साथ अपना तन, मन और धन क़ुरबान कर दिया—",
+            "और निर्वाण-पद पाकर वे सागर (महराण) में समाकर स्वयं सागर हो गए!"
+          ],
+          "en": [
+            "How did God become sold into the hands of devotees, bound by their love?",
+            "The true Guru revealed the proof directly, says Saami:",
+            "With genuine longing they sacrificed body, mind, and wealth—",
+            "Winning release, they merged wholly into the boundless ocean (Mihran)!"
+          ],
+          "poetic_hi": "भगवान कैसे बिक गए भक्तों के हाथों वश में?\nसतगुरु ने परतीति से यह भेद बताया सच में:\nसच्ची सिक संग कर दिया तन-मन-धन क़ुरबान—\nसामी पा निरबान पद, जा मिले बीच महराण।",
+          "poetic_en": "How did the Lord yield willingly to devotees' embrace?\nThe Guru showed the living proof of that astonishing grace:\nWith honest longing they gave up mind, body, purse, and pride—\nWon freedom, and dissolved inside the mighty Mihran tide!",
+          "explanation_hi": "भक्ति (अलिफ़) का समापन: प्रेम से तन-मन-धन न्यौछावर करने पर भगवान स्वयं भक्त के वश में आ जाते हैं।",
+          "explanation_en": "Closing Bhakti (Alif): total surrender wins the Divine over so completely that drop and ocean merge."
+        },
+        {
+          "uid": "saami_bhakti_be_001",
+          "sloka_num": 31,
+          "orig_sloka_num": 1,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 11,
+          "pdf_page": 520,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.11 (PDF p.520), Bhakti (Be) #1",
+          "variants_note": "Part 2 Bhakti (Be) #1",
+          "lines_dev": [
+            "ठाकुरु विकाणो, सामी हथि संतन जे,",
+            "पासी रखियाईं प्रीति सां, मंदाई माणो,",
+            "सेवा करे सेवकु थी, परचे सभ पाणो,",
+            "लिखी लुआणो, भंवर जां भगति ते।"
+          ],
+          "lines_roman": [
+            "ṭhākuru vikāṇo, sāmī hathi saṁtana je,",
+            "pāsī rakhiyāīṁ prīti sāṁ, maṁdāī māṇo,",
+            "sevā kare sevaku thī, parace sabha pāṇo,",
+            "likhī luāṇo, bhaṁvara jāṁ bhagati te."
+          ],
+          "hi": [
+            "सामी कहते हैं, प्रभु संतों के हाथों में बिक चुके हैं;",
+            "प्रेम के वश होकर उन्होंने अपना बड़प्पन और मान एक ओर रख दिया।",
+            "वे स्वयं सेवक बनकर सेवा करते हैं और सबको सहज ही प्रसन्न करते हैं,",
+            "तथा भौंरे की तरह भक्ति की सुगंध पर सदा मंडराते-लुभाते रहते हैं।"
+          ],
+          "en": [
+            "The Lord has been sold into the hands of the saints, says Saami;",
+            "Out of tender love He set aside all grandeur and pride.",
+            "Serving humbly like a servant, He pleases every heart—",
+            "Drawn irresistibly to devotion like a bumblebee to nectar."
+          ],
+          "poetic_hi": "संतन के हाथों बिक गए सामी स्वयं ही ठाकुर-राम,\nप्रीत खातिर एक तरफ़ रख दिया अपना सारा मान;\nसेवक बनकर सेवा करें, सबको रीझें नित ही—\nभँवरे ज्यों भक्ति के रस पर मंडराते सुबह-शाम।",
+          "poetic_en": "Into the gentle hands of saints the Sovereign Lord is sold,\nFor love He lays aside His crown, His splendor, and His gold.\nHe plays the humble servant's part to cheer each trusting guest—\nAnd hovers like a honeybee on bhakti's open breast.",
+          "explanation_hi": "'ठाकुरु विकाणो'—ईश्वर ज्ञान की ऊँची बहसों से नहीं, बल्कि संतों के निस्वार्थ प्रेम के हाथों बिककर सेवक बन जाते हैं।",
+          "explanation_en": "No clever debate buys God; humble devotion wins the Sovereign over like a bee drawn to pollen."
+        },
+        {
+          "uid": "saami_bhakti_be_002",
+          "sloka_num": 32,
+          "orig_sloka_num": 2,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 11,
+          "pdf_page": 520,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.11 (PDF p.520), Bhakti (Be) #2",
+          "variants_note": "Part 2 Bhakti (Be) #2; Raga Bilaval & Basant",
+          "lines_dev": [
+            "जंहिंजो आदि न अंतु, तोल मोलु न माप का,",
+            "सो परची थियो पांहीं, भगतन वसि भगवंतु,",
+            "सामी जन सोघो रखियो, ॻिआनि सचीअ गुरमंतु,",
+            "बिलावलु बसंतु, ॻाईंदा वतनि गोठ में।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁjo ādi na aṁtu, tola molu na māpa kā,",
+            "so paracī thiyo pāṁhīṁ, bhagatana vasi bhagavaṁtu,",
+            "sāmī jana sogho rakhiyo, ɠiāni sacīa guramaṁtu,",
+            "bilāvalu basantu, ɠāīṁdā vatani goṭha meṁ."
+          ],
+          "hi": [
+            "जिसका न आदि है न अंत, न कोई तौल, मोल या माप है,",
+            "वही भगवान प्रसन्न होकर स्वयं भक्तों के वश में आ गए।",
+            "सामी कहते हैं, जिन्होंने सच्चे ज्ञान और गुरुमंत्र को संभालकर रखा,",
+            "वे अपने घर-गाँव में बिलावल और बसंत राग गाते हुए आनंद में विचरते हैं।"
+          ],
+          "en": [
+            "The One without beginning or end, beyond weight, price, or measure,",
+            "Became pleased and yielded freely into the devotees' keeping.",
+            "Those who held the Guru's true mantra carefully, says Saami,",
+            "Roam their village happily singing Raga Bilaval and spring-song Basant."
+          ],
+          "poetic_hi": "जिसका आदि न अंत कोई, मोल-तोल न माप,\nवही भगवंत भक्तन के वश रीझ के आए आप;\nजिनने सामी गुरुमंतर हिया में लिया सँभाल—\nगाते फिरें गाँव में राग बिलावल-बसंत कमाल।",
+          "poetic_en": "Beyond beginning, end, or scale, untagged by coin or weight,\nThat Lord grows pleased and yields Himself inside a lover's gate.\nWho guards the Guru's steady word, says Saami, calm and free—\nWalks homeward singing Bilaval and springtime melody.",
+          "explanation_hi": "बिलावल प्रातःकालीन उल्लास का राग है और बसंत नवजीवन का—भक्त का पूरा जीवन ही प्रभात और वसंत बन जाता है।",
+          "explanation_en": "Bilaval is morning joy and Basant is spring renewal—loving devotion turns everyday life into song."
+        },
+        {
+          "uid": "saami_bhakti_be_003",
+          "sloka_num": 33,
+          "orig_sloka_num": 3,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 11,
+          "pdf_page": 520,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.11 (PDF p.520), Bhakti (Be) #3",
+          "variants_note": "fn.1 मंतर; fn.2 अबूझ (incomprehensible); fn.3 घरु (house/abode); Narada voice",
+          "lines_dev": [
+            "भगत पियारा ॼाणु, नारद माखी सभ खों,",
+            "जनि मुंहींजी नांवटी, ॾिनो पांहिंजो पाणु,",
+            "संसो कढी जीअ मां, सम रहनि सभ साणु,",
+            "पूरी तनि जो पाणु, सामी छॾियां कीनकी।"
+          ],
+          "lines_roman": [
+            "bhagata piyārā ñāṇu, nārada mākhī sabha khoṁ,",
+            "jani muṁhīṁjī nāṁvaṭī, ɗino pāṁhiṁjo pāṇu,",
+            "saṁso kaḍhī jīa māṁ, sama rahani sabha sāṇu,",
+            "pūrī tani jo pāṇu, sāmī chaɗiyāṁ kīnakī."
+          ],
+          "hi": [
+            "नारद से प्रभु कहते हैं: भक्त मुझे सबसे अधिक प्यारे हैं—यह जान ले,",
+            "जिन्होंने मेरे नाम की धुन में अपना आपा तक समर्पित कर दिया।",
+            "वे मन से संदेह निकालकर सबके साथ समभाव से रहते हैं,",
+            "सामी कहते हैं, उनका घर-संसार (आवश्यकताएँ) पूरा करने में मैं कभी पीछे नहीं हटता।"
+          ],
+          "en": [
+            "Know, O Narada, that devotees are dearest to Me of all—",
+            "They offered up their very selves for My Name's quiet spell.",
+            "Casting doubt out of the heart, they stay even with everyone;",
+            "I never abandon fulfilling their needs and refuge, says Saami."
+          ],
+          "poetic_hi": "नारद जानो भक्त ही मुझे सबसे अधिक पियार,\nमेरी नाम-लगन पे जिनने वार दिया संसार;\nसंसो काट जो सम रहें सबके संग समान—\nउनका घर पूरा करूँ सामी, छोड़ूँ नहीं निधान।",
+          "poetic_en": "Know, Narada, my devotees stand dearest to My heart,\nThey laid their very selves aside to keep My Name apart.\nWith doubt expelled, they greet each soul in calm equality—\nI tend their household every day and keep them safe with Me.",
+          "explanation_hi": "नारद-भक्ति-सूत्र और गीता की परंपरा में यह श्लोक ईश्वर के अपने मुख से भक्तों के प्रति आश्वासन सुनाता है।",
+          "explanation_en": "Echoing Narada Bhakti Sutra and the Gita, the Lord personally pledges care for the egoless devotee."
+        },
+        {
+          "uid": "saami_bhakti_be_004",
+          "sloka_num": 34,
+          "orig_sloka_num": 4,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 12,
+          "pdf_page": 521,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.12 (PDF p.521), Bhakti (Be) #4",
+          "variants_note": "fn.1 ओत-प्रोत (woven through warp and woof); Narada voice",
+          "lines_dev": [
+            "ॾिसी जीउ ठरे, नारद निज भगतन खे,",
+            "मां धारियां धियानु तंहिंजो, जो मुंहींजो धियानु धरे,",
+            "ओत प्रोत ॼाणी करे, थियां कीन परे,",
+            "सामी कीन सरे, बिना भगति आहार जी।"
+          ],
+          "lines_roman": [
+            "ɗisī jīu ṭhare, nārada nija bhagatana khe,",
+            "māṁ dhāriyāṁ dhiyānu taṁhiṁjo, jo muṁhīṁjo dhiyānu dhare,",
+            "ota prota ñāṇī kare, thiyāṁ kīna pare,",
+            "sāmī kīna sare, binā bhagati āhāra jī."
+          ],
+          "hi": [
+            "हे नारद, अपने भक्तों को देखकर मेरा हृदय शीतल हो जाता है;",
+            "जो मेरा ध्यान धरता है, मैं स्वयं उसका ध्यान रखता हूँ।",
+            "उनसे ओत-प्रोत (तने-बाने की तरह एकाकार) होकर मैं कभी दूर नहीं होता,",
+            "सामी कहते हैं, मुझे भी भक्ति के भोजन के बिना चैन नहीं पड़ता।"
+          ],
+          "en": [
+            "Seeing My devotees cools My heart, O Narada;",
+            "I keep my focus on whoever holds steady focus on Me.",
+            "Woven into them like warp and woof, I never move away—",
+            "Without the nourishment of devotion, says Saami, even I cannot do."
+          ],
+          "poetic_hi": "नारद निज भक्तन को देख जीअ मोरा ठरे,\nमैं ध्याता हूँ उसी को जो मेरा ध्यान धरे;\nओत-प्रोत हो संग बसूँ, दूर न होवें पास—\nभक्ति-भोजन बिन सामी मेरी भी न मिटे प्यास।",
+          "poetic_en": "My heart grows cool, O Narada, whenever lovers appear,\nI think upon the faithful mind that holds My memory near.\nWoven as warp and weft together, nothing moves us wide—\nEven I stay hungry till devotion feeds inside.",
+          "explanation_hi": "'बिना भगति आहार जी'—प्रेम एकतरफ़ा नहीं है; जैसे भक्त को प्रभु की प्यास है, वैसे ही प्रभु को भी भक्ति की भूख होती है।",
+          "explanation_en": "Love runs both ways: Saami pictures the Infinite Himself living on the nourishment of sincere bhakti."
+        },
+        {
+          "uid": "saami_bhakti_be_005",
+          "sloka_num": 35,
+          "orig_sloka_num": 5,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 12,
+          "pdf_page": 521,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.12 (PDF p.521), Bhakti (Be) #5",
+          "variants_note": "Part 2 Bhakti (Be) #5; Narada voice",
+          "lines_dev": [
+            "ॼाणिज शुद्ध सरूपु, नारद निज भगतन खे,",
+            "तारण कारण संसार जे, धारियुं इहो रूपु,",
+            "सामी वचनु अनूपु, सति चवां तो मसत सां।"
+          ],
+          "lines_roman": [
+            "ñāṇija śuddha sarūpu, nārada nija bhagatana khe,",
+            "tāraṇa kāraṇa saṁsāra je, dhāriyuṁ iho rūpu,",
+            "sāmī vacanu anūpu, sati cavāṁ to masata sāṁ."
+          ],
+          "hi": [
+            "हे नारद, अपने सच्चे भक्तों को मेरा ही शुद्ध स्वरूप जानो;",
+            "संसार को तारने के लिए ही उन्होंने यह मानव-रूप धारण किया है।",
+            "सामी कहते हैं, यह अनुपम वचन मैं मस्ती के साथ एकदम सत्य कह रहा हूँ।"
+          ],
+          "en": [
+            "Know My true devotees, O Narada, to be the pure Form itself;",
+            "They put on this bodily guise solely to carry the world across.",
+            "This matchless word, says Saami, I tell you joyfully as plain truth."
+          ],
+          "poetic_hi": "नारद जानो भक्त ही हैं मेरा शुद्ध सरूप,\nजग तारण के कारण धारे यह मानव रूप;\nअनुपम बचन है सामी, कहूँ मैं मस्त हो साँच—\nभक्त-प्रभु इक जोत हैं, तनिक भी नाही आँच।",
+          "poetic_en": "Take every true devotee, Narada, for pure Reality,\nThey wore this mortal garment just to ferry souls across the sea.\nI speak this matchless promise with ecstatic certainty—\nLover and Beloved shine in plain identity.",
+          "explanation_hi": "तीन पंक्तियों का गूढ़ वचन: भक्त केवल उपासक नहीं, बल्कि संसार के उद्धार हेतु प्रकट शुद्ध चेतना के रूप हैं।",
+          "explanation_en": "A crisp 3-line statement honoring saints and lovers as living doorways of redemption."
+        },
+        {
+          "uid": "saami_bhakti_be_006",
+          "sloka_num": 36,
+          "orig_sloka_num": 6,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 12,
+          "pdf_page": 521,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.12 (PDF p.521), Bhakti (Be) #6",
+          "variants_note": "fn.1 पलो = चंगी तरह मिली, ताॼी थी; fn.2 रलो = हिरदे में रोलो; fn.3 कलो = लीको वारी छॾियाईं",
+          "lines_dev": [
+            "भाॻोती पलो, सामी घुरनि सजो,",
+            "रखिनि न रतीअ जेतरी, रिदै मंझि रलो,",
+            "जागी हनियाऊं जगत जी, लिखी अते कलो,",
+            "करी पाकु पलो, सन्मुख थिया सरूप जे।"
+          ],
+          "lines_roman": [
+            "bhāɠotī palo, sāmī ghurani sajo,",
+            "rakhini na ratīa jetarī, ridai maṁjhi ralo,",
+            "jāgī haniyāūṁ jagata jī, likhī ate kalo,",
+            "karī pāku palo, sanmukha thiyā sarūpa je."
+          ],
+          "hi": [
+            "सामी कहते हैं, भाग्यशाली साधकों का पहलू सदा सच के साथ बँधा रहता है,",
+            "वे हृदय के भीतर रत्ती भर भी मैल या खलबली नहीं रखते।",
+            "जागकर उन्होंने संसार के सारे पुराने हिसाब-किताब पर लकीर फेर दी,",
+            "और अपना दामन पवित्र कर वे निज-स्वरूप के ठीक सन्मुख खड़े हो गए।"
+          ],
+          "en": [
+            "Blessed lovers keep their hem clean and wholly tuned to truth, says Saami;",
+            "Leaving not a single grain of unrest inside the heart.",
+            "Awakening, they drew a bold line crossing out the world's accounts—",
+            "And purifying their robe, stood face to face before the true Form."
+          ],
+          "poetic_hi": "धन्य भगत का पल्लू सदा सच से रहे बँधा,\nमन में रत्ती भर न रखें जग वाला कुछ झगड़ा;\nजाग के फेर दी लकीर जगत के सारे लेखे पे—\nसाफ़ पाक पल्ला कर सामी आए सरूप सन्मुखे।",
+          "poetic_en": "The blessed keep their garment's hem swept free of every stain,\nNot one red speck of static lingers in the heart's domain.\nAwake, they drew one slashing line through worldly ledgers old—\nStood cleanly facing their true Form, fearless, bright, and bold.",
+          "explanation_hi": "'लिखी अते कलो'—जाग्रत व्यक्ति पुराने राग-द्वेष के बहीखातों को खारिज करके निर्मल हृदय से सत्य के सामने खड़ा होता है।",
+          "explanation_en": "Waking up means drawing a clean line across old grudges and facing Truth with an uncluttered heart."
+        },
+        {
+          "uid": "saami_bhakti_be_007",
+          "sloka_num": 37,
+          "orig_sloka_num": 7,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 13,
+          "pdf_page": 522,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.13 (PDF p.522), Bhakti (Be) #7",
+          "variants_note": "Part 2 Bhakti (Be) #7",
+          "lines_dev": [
+            "भाॻोती भजनु, हरदम करनि हिकड़ो,",
+            "जंहिंमें तूं मां नाहि का, तको माया मनु,",
+            "ॾिसनि देह अभिमान रे, परमेश्वरु पूरनु,",
+            "सदा मस्त मग्नु, सामी रहनि सियाउ में।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhajanu, haradama karani hikaṛo,",
+            "jaṁhiṁmeṁ tūṁ māṁ nāhi kā, tako māyā manu,",
+            "ɗisani deha abhimāna re, parameśvaru pūraṇu,",
+            "sadā masta magnu, sāmī rahani siyāu meṁ."
+          ],
+          "hi": [
+            "भाग्यशाली भक्त हर पल बस एक ही भजन करते हैं,",
+            "जिसमें न 'मैं-तू' का भेद रहता है, न माया और मन की खींचतान।",
+            "देह के अभिमान से रहित होकर वे पूर्ण परमेश्वर के दर्शन करते हैं,",
+            "और सामी कहते हैं, सदा मस्त-मग्न होकर शीतलता में निवास करते हैं।"
+          ],
+          "en": [
+            "Fortunate seekers practice one unbroken song at every breath,",
+            "With zero 'you' or 'me,' and free of maya's restless mind.",
+            "Stripped of bodily pride, they gaze upon the Full Supreme—",
+            "Living always drunk on quiet joy, says Saami, in cool repose."
+          ],
+          "poetic_hi": "धन्य भगत हर साँस इक ही भजन में रत रहें,\nजहाँ न 'तू-मैं' भेद कोई, न माया-मन की लय;\nदेह-अभिमान बिन देख लें परमेश्वर पूरण—\nमस्त-मगन सामी सदा शीतल छाँव में बसें।",
+          "poetic_en": "The blessed hum one ceaseless chant through every breath they draw,\nWhere 'I' and 'you' dissolve past maya's restless, grasping law.\nUnburdened of bodily pride, they see the Whole complete—\nImmersed in glad serenity, says Saami, cool and sweet.",
+          "explanation_hi": "सच्चा भजन केवल माला जपना नहीं, वह अवस्था है जहाँ 'तू' और 'मैं' की दीवार गिर जाए।",
+          "explanation_en": "True bhajan isn't noise on beads—it is the silence where 'you' and 'I' dissolve."
+        },
+        {
+          "uid": "saami_bhakti_be_008",
+          "sloka_num": 38,
+          "orig_sloka_num": 8,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 13,
+          "pdf_page": 522,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.13 (PDF p.522), Bhakti (Be) #8",
+          "variants_note": "Part 2 Bhakti (Be) #8",
+          "lines_dev": [
+            "भगत भाॻोती, बोली मिठो मोहणो,",
+            "जंहिंखे ॾिनी सतगुरूअ, सामी गिआन गती,",
+            "ॾिसी देह अभिमान रे, परतख परमाण पती,",
+            "जीअं लोई रंग रती, तीअं रतो रहे रंग में।"
+          ],
+          "lines_roman": [
+            "bhagata bhāɠotī, bolī miṭho mohaṇo,",
+            "jaṁhiṁkhe ɗinī satagurūa, sāmī giāna gatī,",
+            "ɗisī deha abhimāna re, paratakha paramāṇa patī,",
+            "jīaṁ loī raṁga ratī, tīaṁ rato rahe raṁga meṁ."
+          ],
+          "hi": [
+            "वे भाग्यशाली भक्त मीठी और मनमोहक वाणी बोलने वाले होते हैं,",
+            "जिन्हें सतगुरु ने, सामी कहते हैं, ज्ञान की उत्तम गति प्रदान की।",
+            "देह के अभिमान से परे वे प्रत्यक्ष प्रमाण-रूप स्वामी को देखते हैं—",
+            "और जैसे लाल रंग में रँगी लोई (कंबल), वैसे ही वे प्रेम-रंग में रँगे रहते हैं।"
+          ],
+          "en": [
+            "Blessed devotees speak sweetly with a gentle, winning voice,",
+            "Granted the steady stride of wisdom by the Guru, says Saami.",
+            "Past bodily conceit they see the living Lord directly—",
+            "Steeped through and through in joy like a wool blanket dyed crimson."
+          ],
+          "poetic_hi": "धन्य भगत की बोली मीठी, मन को मोहे सदा,\nजिसे सतगुरु से मिला सामी ज्ञान का सच्चा पदा;\nदेह-मान बिन देख ले प्रत्यक्ष प्रभु का संग—\nजैसे लाल रँगी लोई, वैसे रता रहे रंग में।",
+          "poetic_en": "The blessed speak in honeyed tones that soften every ear,\nThe Guru's steady wisdom lit their inward compass clear.\nBeyond bodily pride they greet the Lord right face to face—\nSoaked deep like crimson wool inside that everlasting grace.",
+          "explanation_hi": "'लोई रंग रती'—ऊपर से पोता गया रंग उतर जाता है, पर ऊनी लोई के रेशों में रचा रंग कभी नहीं छूटता।",
+          "explanation_en": "Painted surfaces chip quickly, while dye boiled into raw wool becomes permanent."
+        },
+        {
+          "uid": "saami_bhakti_be_009",
+          "sloka_num": 39,
+          "orig_sloka_num": 9,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 13,
+          "pdf_page": 522,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.13 (PDF p.522), Bhakti (Be) #9",
+          "variants_note": "fn.1 कलाल = शराब कढी पीआरन वारा (wine-distiller)",
+          "lines_dev": [
+            "हरि भगतन जी चाल, नियारी नाना भरम खों,",
+            "अंदर सियाणा सूरमा, बाहर हाल बेहाल,",
+            "सरणि आए सिकनि जे, सामी कनि प्रितपाल,",
+            "करिपा सां कलाल, पीअनि पीआरिन राम रसु।"
+          ],
+          "lines_roman": [
+            "hari bhagatana jī cāla, niyārī nānā bharama khoṁ,",
+            "aṁdara siyāṇā sūramā, bāhara hāla behāla,",
+            "saraṇi āe sikani je, sāmī kani pritapāla,",
+            "karipā sāṁ kalāla, pīani pīārina rāma rasu."
+          ],
+          "hi": [
+            "हरि-भक्तों की चाल दुनिया के अनेक भरमों से एकदम निराली होती है;",
+            "भीतर से वे बड़े सयाने और शूरवीर होते हैं, पर बाहर से सरल-बेहाल दीखते हैं।",
+            "जो कोई तड़प के साथ उनकी शरण आता है, सामी कहते हैं, वे उसका पालन करते हैं—",
+            "और कलाल (मद-वितरक) की तरह कृपा से राम-रस पीते और पिलाते हैं।"
+          ],
+          "en": [
+            "The gait of God's devotees differs wholly from worldly illusion;",
+            "Wise and valiant inside, outwardly unassuming and ragged.",
+            "Whoever comes yearning for refuge, says Saami, they shelter kindly—",
+            "Like generous vintners, sipping and pouring out Ram's nectar."
+          ],
+          "poetic_hi": "हरि-भक्तन की चाल निराली, सब भरमों से पार,\nअंदर सयाने सूरमे, बाहर दीखें बेहाल;\nशरण पड़े जो सिक संग, सामी करें प्रतिपाल—\nराम-रस पीवें और पिलावें, कृपा के सच्चे कलाल।",
+          "poetic_en": "God's lovers walk a quirky path beyond each common snare,\nSharp heroes underneath, yet outwardly stripped clean and bare.\nWhoever seeks their door in tears receives a steady shield—\nThey drink and pour Ram's nectar like true vintners of the field.",
+          "explanation_hi": "दिखावा करने वालों के ठीक उलट: भक्त भीतर से सिंह जैसा दृढ़ और बाहर से बिल्कुल सहज होता है।",
+          "explanation_en": "Inside, lions of courage; outside, disarming simplicity serving Ram's wine to the thirsty."
+        },
+        {
+          "uid": "saami_bhakti_be_010",
+          "sloka_num": 40,
+          "orig_sloka_num": 10,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 14,
+          "pdf_page": 523,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.14 (PDF p.523), Bhakti (Be) #10",
+          "variants_note": "fn.1 सूरमा; fn.2 दो-ब-दो (face to face); fn.3 लश्कर (army); fn.4 मस्त",
+          "lines_dev": [
+            "हरिजनु कीन हटे, प्रेम प्रीति विसाह खों,",
+            "सूरमो जां सन्मुख लड़े, संसो सभु सटे,",
+            "मारे नाना दल खे, कलिपत सभ कटे,",
+            "सहजी सोव कटे, सामी मन मवास खों।"
+          ],
+          "lines_roman": [
+            "harijanu kīna haṭe, prema prīti visāha khoṁ,",
+            "sūramo jāṁ sanmukha laṛe, saṁso sabhu saṭe,",
+            "māre nānā dala khe, kalipata sabha kaṭe,",
+            "sahajī sova kaṭe, sāmī mana mavāsa khoṁ."
+          ],
+          "hi": [
+            "हरिजन प्रेम, प्रीति और विश्वास के मार्ग से कभी पीछे नहीं हटता;",
+            "शूरवीर की तरह आमने-सामने लड़कर वह सारा संदेह दूर फेंक देता है।",
+            "वह मन की अनेक सेनाओं को परास्त कर सभी कल्पनाएँ काट डालता है,",
+            "और सामी कहते हैं, सहज ही मदमस्त मन रूपी गढ़ (मवास) को जीत लेता है।"
+          ],
+          "en": [
+            "God's servant never retreats from love, affection, and trust;",
+            "Fighting face to face like a warrior, they toss aside all doubt.",
+            "Routing the mind's many legions and slicing every fantasy,",
+            "They easily subdue, says Saami, the stubborn stronghold of the mind."
+          ],
+          "poetic_hi": "हरिजन प्रेम-परतीति के पथ से कदे न हटे,\nशूरवीर ज्यों सन्मुख लड़े, सारा संसो झट सटे;\nकाट कल्पना-दल सारे, ले सहज ही जीत—\nमस्त मन के किले को सामी कर दे भय-रहीत।",
+          "poetic_en": "God's servant never backs away from love and steady faith,\nLike some bold soldier, facing doubt, they shatter every wraith.\nThe phantom armies scatter fast, illusions split in two—\nThey take the rebel fortress of the mind, says Saami, through.",
+          "explanation_hi": "आध्यात्मिक वीरता का युद्ध बाहर किसी और से नहीं, अपने ही चंचल मन की सेनाओं से लड़ा जाता है।",
+          "explanation_en": "Real heroism fights face to face against doubt and the runaway armies of one's own mind."
+        },
+        {
+          "uid": "saami_bhakti_be_011",
+          "sloka_num": 41,
+          "orig_sloka_num": 11,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 14,
+          "pdf_page": 523,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.14 (PDF p.523), Bhakti (Be) #11",
+          "variants_note": "fn.5 बाग़ खिजाँ = वीरान; fn.6 अर्ज़; fn.7 दाप/धप (hope); fn.8 पसंद पोआं",
+          "lines_dev": [
+            "ॾिसी बाग खिजाँ, आराणीअ अरदास की,",
+            "खाविंद बुधु बांहें जूं, आहे भरियूं अरजां,",
+            "अठई पहर अंदर में, तो तुंहींजी दाव दजां,",
+            "सामी तॾी सज्जण, जॾहीं परची करें पांहिंजो।"
+          ],
+          "lines_roman": [
+            "ɗisī bāga khijāṁ, ārāṇīa aradāsa kī,",
+            "khāviṁda budhu bāṁheṁ jūṁ, āhe bhariyūṁ arajāṁ,",
+            "aṭhaī pahara aṁdara meṁ, to tuṁhīṁjī dāva dajāṁ,",
+            "sāmī taɗī sajjaṇa, jaɗhīṁ paracī kareṁ pāṁhiṁjo."
+          ],
+          "hi": [
+            "उपवन को पतझड़ में मुरझाया देख माली (साधक) ने यह अरदास की:",
+            "हे स्वामी! अपनी सेविका की आर्त पुकार और प्रार्थना सुन लो;",
+            "आठों पहर मेरे भीतर बस तुम्हारा ही आसरा और तड़प जल रही है—",
+            "सामी कहते हैं, मुझे तभी चैन (भलाई) मिले जब तू रीझकर मुझे अपना बना ले!"
+          ],
+          "en": [
+            "Seeing the garden turning dry in autumn, the gardener pleaded:",
+            "Master, hear Your servant's prayer rising from aching sighs!",
+            "Across all eight watches inside, my lone hope burns only for You—",
+            "I prosper only, says Saami, when You turn kindly and claim me as Yours!"
+          ],
+          "poetic_hi": "पतझड़ में उजड़ा बाग देख, आराणी ने की अरदास,\nख़ाविंद सुन लो दासी की, भरी आह भरी आस;\nआठों पहर भीतर मेरे बस तेरी ही इक चाह—\nसामी तब ही सँवरूँ जब तू रीझ पकड़े बाँह।",
+          "poetic_en": "Seeing the garden bleached by autumn, the keeper raised a cry:\nO Master, hear Your servant's plea, each whispered tear and sigh.\nThrough all eight watches in my breast only Your hope burns on—\nI blossom only when You smile and call this wanderer home.",
+          "explanation_hi": "भक्त का सबसे विनम्र स्वर: सूखे बगीचे में माली की तरह बिना किसी दंभ के प्रभु से अपना लेने की प्रार्थना।",
+          "explanation_en": "Like a gardener begging rain for a parched orchard, humility opens the heart straight to grace."
+        },
+        {
+          "uid": "saami_bhakti_be_012",
+          "sloka_num": 42,
+          "orig_sloka_num": 12,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 14,
+          "pdf_page": 523,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.14 (PDF p.523), Bhakti (Be) #12",
+          "variants_note": "Part 2 Bhakti (Be) #12",
+          "lines_dev": [
+            "लूं लूं जापु जपिनि, मिली भगत भगवंत जा,",
+            "तनि तापनि जी ताप में, सामी कीन अचनि,",
+            "भेडु कढी भरपूर थी, कलिपत कंधि कचिनि,",
+            "सदा रगे रचनि, मिली करे महबूब सां।"
+          ],
+          "lines_roman": [
+            "lūṁ lūṁ jāpu japini, milī bhagata bhagavaṁta jā,",
+            "tani tāpani jī tāpa meṁ, sāmī kīna acani,",
+            "bheḍu kaḍhī bharapūra thī, kalipata kaṁdhi kacini,",
+            "sadā rage racani, milī kare mahabūba sāṁ."
+          ],
+          "hi": [
+            "भगवान के भक्त मिलकर रोम-रोम से अजपा-जाप करते रहते हैं;",
+            "सामी कहते हैं, वे दैहिक-मानसिक तीनों तापों की आँच में कभी नहीं आते।",
+            "अंतर का भेद मिटाकर वे पूर्ण हो जाते हैं और कल्पनाओं की दीवारें ढह जाती हैं,",
+            "वे सदा प्रियतम से मिलकर उन्हीं के प्रेम-रंग में रचे-बसे रहते हैं।"
+          ],
+          "en": [
+            "Gathered together, God's devotees hum the Name through every pore;",
+            "They never step inside the scorch of the threefold worldly fevers, says Saami.",
+            "Pulling out duality, they stand full as imagined walls crumble—",
+            "Steeped forever in union, glowing with the Beloved's hue."
+          ],
+          "poetic_hi": "रोम-रोम से जाप जपें मिल भगत भगवंत के,\nतीन ताप की आँच में सामी वे कतई न आएँ;\nभेद निकाल भरपूर हुए, कल्पनाएँ सब ढह गईं—\nमहबूब संग मिल सदा उसी के रंग में रच जाएँ।",
+          "poetic_en": "Through every pore the lovers hum the Name in quiet choir,\nUntouched, says Saami, by the scorch of threefold earthly fire.\nDivision cleared, they stand complete while phantom walls give way—\nForever tinted by the Friend inside unbroken day.",
+          "explanation_hi": "तीन ताप (आध्यात्मिक, आधिदैविक, आधिभौतिक) वहीं तक सताते हैं जहाँ तक मन में भेद और कल्पना बनी रहती है।",
+          "explanation_en": "When prayer saturates every pore, even the three classic fevers of existence lose their grip."
+        },
+        {
+          "uid": "saami_bhakti_be_013",
+          "sloka_num": 43,
+          "orig_sloka_num": 13,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 15,
+          "pdf_page": 524,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.15 (PDF p.524), Bhakti (Be) #13",
+          "variants_note": "Part 2 Bhakti (Be) #13",
+          "lines_dev": [
+            "लूं लूं जापु जपे, बिना भेद भरम जे,",
+            "कलिपत कढी जीअ जी, अविदिया पाड़ पटे,",
+            "साखी ॾिसी सभ में, कंहिं सां कीन तपे,",
+            "सामी सदा टपे, पुनी पांहिंजे शश जे।"
+          ],
+          "lines_roman": [
+            "lūṁ lūṁ jāpu jape, binā bheda bharama je,",
+            "kalipata kaḍhī jīa jī, avidiyā pāṛa paṭe,",
+            "sākhī ɗisī sabha meṁ, kaṁhiṁ sāṁ kīna tape,",
+            "sāmī sadā ṭape, punī pāṁhiṁje śaśa je."
+          ],
+          "hi": [
+            "जो बिना भेद और भरम के रोम-रोम से जाप करता है,",
+            "वह मन से कल्पना निकालकर अविद्या की जड़ ही उखाड़ फेंकता है।",
+            "सबमें एक ही साक्षी को देखकर वह किसी पर क्रोध से नहीं तपता,",
+            "सामी कहते हैं, वह सदा अपने शीतल आत्म-चंद्रमा की पुण्य छाया में तृप्त रहता है।"
+          ],
+          "en": [
+            "Who chants through every pore, clean of duality and doubt,",
+            "Pulls fantasy out of the heart and uproots ignorance completely.",
+            "Seeing the single Witness in all, they flare in anger at no one—",
+            "Living serene, says Saami, under their own inner moon's cool light."
+          ],
+          "poetic_hi": "बिन भेद-भरम जो रोम-रोम जाप जपे नित,\nकलिप निकाले जी से, उखाड़े अविद्या की जड़;\nसबमें साखी देख के किसी से न तपे कदे—\nसामी शीतल आत्म-चंद की छाँव में रहे सदा मद।",
+          "poetic_en": "Who breathes the Name through every pore, untroubled by deceit,\nExtracts all fantasy and rips out ignorance's root.\nOne Witness seen in every face leaves anger out of room—\nForever cool, says Saami, underneath the inner moon.",
+          "explanation_hi": "भीतर समदृष्टि जगे तो क्रोध (तपिश) बुझता है और आत्मा का चंद्रमा शीतल शांति बरसाता है।",
+          "explanation_en": "Realizing the same Witness everywhere cools anger into tranquil moonlight."
+        },
+        {
+          "uid": "saami_bhakti_be_014",
+          "sloka_num": 44,
+          "orig_sloka_num": 14,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 15,
+          "pdf_page": 524,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.15 (PDF p.524), Bhakti (Be) #14",
+          "variants_note": "apparatus: 'जंहिंखे (गिया)', 'तंहिंखे (गिया)'",
+          "lines_dev": [
+            "भगति ॾिनी भगवान, जन खे परची पांहिंजी,",
+            "तन सामी सभई किया, जप तप दान इस्नान,",
+            "राज भोग सुख सरग जे, इच्छा रखिनि कान,",
+            "रहनि मंझि जहान, सदा अलेप कंवल जां।"
+          ],
+          "lines_roman": [
+            "bhagati ɗinī bhagavāna, jana khe paracī pāṁhiṁjī,",
+            "tana sāmī sabhaī kiyā, japa tapa dāna isnāna,",
+            "rāja bhoga sukha saraga je, icchā rakhini kāna,",
+            "rahani maṁjhi jahāna, sadā alepa kaṁvala jāṁ."
+          ],
+          "hi": [
+            "प्रसन्न होकर भगवान ने जिन जनों को अपनी भक्ति प्रदान की,",
+            "सामी कहते हैं, उन्होंने मानो सभी जप, तप, दान और तीर्थ-स्नान पूरे कर लिए।",
+            "वे राज-पाट, भोग या स्वर्ग के सुखों की तनिक भी इच्छा नहीं रखते,",
+            "और संसार में रहते हुए भी सदा कमल के पत्ते की तरह अलिप्त रहते हैं।"
+          ],
+          "en": [
+            "To whom God gladly granted devotion out of free grace,",
+            "Have already fulfilled, says Saami, all chanting, penance, charity, and sacred baths.",
+            "Harboring no wish for thrones, luxuries, or heavenly comforts,",
+            "They live inside the world spotless as a lotus leaf."
+          ],
+          "poetic_hi": "रीझ के जिनको भगति प्रभु ने आप दई,\nसामी जप-तप-दान-स्नान सब पूरे हो गए तहीं;\nराज-भोग औ सरग सुख की तनिक न इच्छा धरें—\nजग भीतर भी कमल के पत्ते ज्यों अलेप रहें।",
+          "poetic_en": "To whom the Lord has gladly poured devotion's quiet grace,\nAll penance, gifts, and pilgrimage are summed in that embrace.\nNo throne or shiny paradise attracts a lingering stare—\nThey ride the pond like lotus leaves, unspotted everywhere.",
+          "explanation_hi": "सच्ची भक्ति में सभी बाह्य कर्मकांड स्वतः समा जाते हैं—भक्त स्वर्ग की भी कामना नहीं करता।",
+          "explanation_en": "Sincere bhakti completes every outer ritual at once and leaves heaven-chasing behind."
+        },
+        {
+          "uid": "saami_bhakti_be_015",
+          "sloka_num": 45,
+          "orig_sloka_num": 15,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 15,
+          "pdf_page": 524,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.15 (PDF p.524), Bhakti (Be) #15",
+          "variants_note": "Part 2 Bhakti (Be) #15",
+          "lines_dev": [
+            "भगति ॾिनी भगवान, जंहिंखे परची पांहिंजी,",
+            "तंहिं सामी सभई किया, जप तप दान इस्नान,",
+            "जनम मरण सुख दुख जे, कलिपत रखी कान,",
+            "इअं वेद पुराण, चवनि वेद विचार सां।"
+          ],
+          "lines_roman": [
+            "bhagati ɗinī bhagavāna, jaṁhiṁkhe paracī pāṁhiṁjī,",
+            "taṁhiṁ sāmī sabhaī kiyā, japa tapa dāna isnāna,",
+            "janama maraṇa sukha dukha je, kalipata rakhī kāna,",
+            "iaṁ veda purāṇa, cavani veda vicāra sāṁ."
+          ],
+          "hi": [
+            "प्रभु ने प्रसन्न होकर जिसे अपनी भक्ति का वरदान दिया,",
+            "सामी कहते हैं, उसने सारे जप, तप, दान और स्नान साध लिए।",
+            "वह जन्म-मरण और सुख-दुख के सभी मानसिक भ्रम छोड़ देता है—",
+            "वेद और पुराण भी यही बात गहन तत्व-विचार सहित कहते हैं।"
+          ],
+          "en": [
+            "Whoever gladly received devotion directly from God,",
+            "Has fulfilled, says Saami, every chant, austerity, gift, and ritual bath.",
+            "Keeping zero mental fiction about birth, death, pleasure, or pain—",
+            "This very truth the Vedas and Puranas declare with clear reflection."
+          ],
+          "poetic_hi": "रीझ के प्रभु ने जिसको भक्ति का दान दिया,\nसामी जप-तप-दान-स्नान सब उसने साध लिया;\nजनम-मरण औ सुख-दुख की कल्पना रही न कोय—\nवेद-पुरान विचार कर यही साखी कहें दोय।",
+          "poetic_en": "Who won devotion freely from the smiling Lord of grace,\nHas finished every penance, vow, and bath in one embrace.\nBirth, death, delight, and sorrow lose their painted fantasy—\nVeda and Purana join to vouch this clarity.",
+          "explanation_hi": "भक्ति केवल भावुकता नहीं; वह वेद-पुराण के ज्ञान की तरह जन्म-मरण के भ्रम को भी मिटा देती है।",
+          "explanation_en": "Genuine devotion pairs directly with Vedantic inquiry to shatter birth-and-death illusions."
+        },
+        {
+          "uid": "saami_bhakti_be_016",
+          "sloka_num": 46,
+          "orig_sloka_num": 16,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 16,
+          "pdf_page": 525,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.16 (PDF p.525), Bhakti (Be) #16",
+          "variants_note": "Part 2 Bhakti (Be) #16",
+          "lines_dev": [
+            "भगति ॾिनी भगवान, जन खे परची पांहिंजी,",
+            "से पीअनि पीआरिन प्रेम रसु, नेही निरअभिमान,",
+            "सामी साध संगति रे, बी सुध रखिनि कान,",
+            "रहनि मंझि जहान, सदा नियारा नभ जां।"
+          ],
+          "lines_roman": [
+            "bhagati ɗinī bhagavāna, jana khe paracī pāṁhiṁjī,",
+            "se pīani pīārina prema rasu, nehī niraabhimāna,",
+            "sāmī sādha saṁgati re, bī sudha rakhini kāna,",
+            "rahani maṁjhi jahāna, sadā niyārā nabha jāṁ."
+          ],
+          "hi": [
+            "जिन्हें भगवान ने रीझकर अपनी भक्ति सौंप दी,",
+            "वे निरभिमानी प्रेमी सदा प्रेम-रस पीते और पिलाते रहते हैं।",
+            "सामी कहते हैं, साधु-संगत के बिना उन्हें किसी और चीज़ की सुध नहीं रहती,",
+            "और वे संसार में रहकर भी आकाश की तरह सदा न्यारे-अलिप्त रहते हैं।"
+          ],
+          "en": [
+            "Those whom God gladly blessed with devotion,",
+            "Humble lovers, sip and share the sweetness of love.",
+            "Beyond good company, says Saami, they hold no other craving—",
+            "Dwelling inside the world detached and clear as the open sky."
+          ],
+          "poetic_hi": "रीझ के जिनको भगति प्रभु ने आप दई,\nनिरभिमानी नेही वे प्रेम-रस पीवें-पिलावें नित ही;\nसाधु-संगति बिन सामी दूजी सुध न रखें कोय—\nजग में बसते पर आकाश ज्यों न्यारे ही होय।",
+          "poetic_en": "Whom God has warmly handed the bright jewel of devotion,\nHumble friends, they drink and pass love's quiet potion.\nNo craving stirs outside good company, says Saami, bold and high—\nThey live within the city yet detached as open sky.",
+          "explanation_hi": "'नियारा नभ जां'—आकाश हर चीज़ को अपने भीतर समेटता है फिर भी किसी से मैला नहीं होता।",
+          "explanation_en": "Sky holds clouds, smoke, and birds without getting stained—that is the saint's poise in the world."
+        },
+        {
+          "uid": "saami_bhakti_be_017",
+          "sloka_num": 47,
+          "orig_sloka_num": 17,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 16,
+          "pdf_page": 525,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.16 (PDF p.525), Bhakti (Be) #17",
+          "variants_note": "Part 2 Bhakti (Be) #17",
+          "lines_dev": [
+            "भगति ॾिनी भगवान, जन खे परची पांहिंजी,",
+            "सामी तनि संतन जी, मुशकिल थिए आसान,",
+            "काया माया कुल जी, कलिपत रखिनि कान,",
+            "रहनि मंझि जहान, सदा अलेप आकाश जां।"
+          ],
+          "lines_roman": [
+            "bhagati ɗinī bhagavāna, jana khe paracī pāṁhiṁjī,",
+            "sāmī tani saṁtana jī, muśakila thie āsāna,",
+            "kāyā māyā kula jī, kalipata rakhini kāna,",
+            "rahani maṁjhi jahāna, sadā alepa ākāśa jāṁ."
+          ],
+          "hi": [
+            "भगवान ने प्रसन्न होकर जिन्हें अपनी भक्ति प्रदान की,",
+            "सामी कहते हैं, उन संतों की हर कठिन घड़ी सहज ही आसान हो जाती है।",
+            "वे काया, माया और कुल-वंश के किसी भी भ्रम को मन में नहीं रखते,",
+            "और संसार में रहते हुए भी आकाश की तरह सदा अलेप बने रहते हैं।"
+          ],
+          "en": [
+            "Those whom God joyfully graced with devotion,",
+            "Find every knotted hardship turning effortless, says Saami.",
+            "Keeping zero illusion about body, wealth, or family pride,",
+            "They live inside the world untouched as the spotless sky."
+          ],
+          "poetic_hi": "रीझ के जिनको भगति स्वयं दई भगवान,\nसामी उन संतन की मुश्किल हो जाए आसान;\nकाया, माया, कुल-गौरव का भ्रम न रखत कोय—\nजग में रह के भी आकाश ज्यों सदा अलेप होय।",
+          "poetic_en": "Whom God has warmly blessed with devotion's steady light,\nEvery tangled crisis smooths and opens in their sight.\nFree of body, clan, and maya's borrowed pedigree—\nThey move across the world unstained as sky above the sea.",
+          "explanation_hi": "काया, माया और कुल का झूठा अभिमान हटते ही जीवन की बड़ी से बड़ी कठिनाई हल्की हो जाती है।",
+          "explanation_en": "Drop illusions around body, money, and pedigree—hard knots unravel almost by themselves."
+        },
+        {
+          "uid": "saami_bhakti_be_018",
+          "sloka_num": 48,
+          "orig_sloka_num": 18,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 16,
+          "pdf_page": 525,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.16 (PDF p.525), Bhakti (Be) #18",
+          "variants_note": "Part 2 Bhakti (Be) #18",
+          "lines_dev": [
+            "भगति ॾिनी भगवान, जन खे परची पांहिंजी,",
+            "सहजे थिया सामी चए, से नेही निरबाण,",
+            "जनम मरण दुख सुख जी, कलिपत करिनि कान,",
+            "रहनि मंझि जहान, सदा अलेप आकाश जां।"
+          ],
+          "lines_roman": [
+            "bhagati ɗinī bhagavāna, jana khe paracī pāṁhiṁjī,",
+            "sahaje thiyā sāmī cae, se nehī nirabāṇa,",
+            "janama maraṇa dukha sukha jī, kalipata karini kāna,",
+            "rahani maṁjhi jahāna, sadā alepa ākāśa jāṁ."
+          ],
+          "hi": [
+            "भगवान ने प्रसन्न होकर जिन जनों को अपनी भक्ति दे दी,",
+            "वे प्रेमी सहज ही, सामी कहते हैं, निर्वाण-पद को प्राप्त हो गए।",
+            "वे जन्म-मरण और दुख-सुख की कोई भी झूठी कल्पना नहीं करते,",
+            "और जगत के भीतर रहते हुए भी आकाश की तरह सदा अलेप रहते हैं।"
+          ],
+          "en": [
+            "Those whom God freely gifted with devotion,",
+            "Became lovers effortlessly liberated, says Saami.",
+            "Fabricating no worries over birth, death, grief, or gain,",
+            "They dwell inside the world pure and untouched as the sky."
+          ],
+          "poetic_hi": "रीझ के प्रभु ने जिनको भक्ति अपनी देई,\nसहज ही निरबान हुए सामी वे सच्चे नेही;\nजनम-मरण औ दुख-सुख की कलिप करें न मान—\nजग में बसते सदा अलेप ज्यों निर्मल आसमान।",
+          "poetic_en": "To whom the Lord has smiled and passed devotion's quiet key,\nThey step into release with ease, affectionate and free.\nUntangled from imagined woes of birth, decay, and sigh—\nThey walk through noisy crowds untouched as clear, unclouded sky.",
+          "explanation_hi": "मुक्ति के लिए जंगल भागना आवश्यक नहीं—संसार में रहते हुए कल्पना-शून्य होना ही आकाशवत् अलिप्तता है।",
+          "explanation_en": "Liberation doesn't require hiding in caves; releasing mental fictions gives sky-like freedom right here."
+        },
+        {
+          "uid": "saami_bhakti_be_019",
+          "sloka_num": 49,
+          "orig_sloka_num": 19,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 17,
+          "pdf_page": 526,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.17 (PDF p.526), Bhakti (Be) #19",
+          "variants_note": "Part 2 Bhakti (Be) #19",
+          "lines_dev": [
+            "भाॻोती भगत, पासी थीनि न बीअ खों,",
+            "जन खे ॾिनी सतगुरूअ, मध भरी महब्बत,",
+            "सामी माणिन सहज सुखु, कटी सभ कलिपत,",
+            "रहनि मंझि जगत, सदा अलेप आकाश जां।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, pāsī thīni na bīa khoṁ,",
+            "jana khe ɗinī satagurūa, madha bharī mahabbata,",
+            "sāmī māṇina sahaju sukhu, kaṭī sabha kalipata,",
+            "rahani maṁjhi jagata, sadā alepa ākāśa jāṁ."
+          ],
+          "hi": [
+            "भाग्यशाली भक्त फिर किसी दूसरे द्वार की ओर नहीं भटकते,",
+            "जिन्हें सतगुरु ने मधुर मस्ती से भरी प्रेम-भक्ति प्रदान की।",
+            "सब कल्पनाएँ काटकर, सामी कहते हैं, वे सहज सुख का आनंद भोगते हैं,",
+            "और इस जगत में रहते हुए भी आकाश की भाँति सदा अलिप्त रहते हैं।"
+          ],
+          "en": [
+            "Blessed devotees never turn aside toward a second door,",
+            "Whom the Guru gave love brimming like sweet nectar-wine.",
+            "Slicing all illusion, says Saami, they live in natural joy—",
+            "Dwelling in the world untouched as the vast open sky."
+          ],
+          "poetic_hi": "धन्य भगत न मुड़ते कभी दूजे द्वारे पास,\nजिन्हें सतगुरु से मिली मधुरी प्रेम-मिठास;\nसारी कल्पना काट के सामी माणें सहज सुख—\nजग में अलेप आकाश ज्यों, तनिक न आवत दुख।",
+          "poetic_en": "No rival lure can bend the heart once love is steeped in wine,\nThe Guru poured a honeyed cup that keeps the spirit fine.\nAll fantasies trimmed clean away, ease greets each morning eye—\nLiving right among us all, unstained as open sky.",
+          "explanation_hi": "'मध भरी महब्बत'—प्रेम कोई सूखी साधना नहीं, बल्कि सद्गुरु से प्राप्त मधुर जीवन-रस है।",
+          "explanation_en": "Saami calls the Guru's gift 'honey-filled love'—bhakti as sweetness, never grim austerity."
+        },
+        {
+          "uid": "saami_bhakti_be_020",
+          "sloka_num": 50,
+          "orig_sloka_num": 20,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 17,
+          "pdf_page": 526,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.17 (PDF p.526), Bhakti (Be) #20",
+          "variants_note": "Part 2 Bhakti (Be) #20; Gorakh, Narada, Dattatreya witness",
+          "lines_dev": [
+            "भाॻोती भगत, पासी थीनि न बीअ खों,",
+            "सहजे जन जी सतगुरूअ, कटी सभ कलिपत,",
+            "सदा रहनि सामी चए, जाग्रत में सुखपति,",
+            "गोरख नारद दत्त, साख ॾेनि सुख देव जी।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, pāsī thīni na bīa khoṁ,",
+            "sahaje jana jī satagurūa, kaṭī sabha kalipata,",
+            "sadā rahani sāmī cae, jāgrata meṁ sukhapati,",
+            "gorakha nārada datta, sākha ɗeni sukha deva jī."
+          ],
+          "hi": [
+            "भाग्यशाली भक्त कभी किसी दूसरे रास्ते की ओर नहीं जाते,",
+            "सतगुरु ने सहज ही जिनकी सभी कल्पनाएँ काट दी हैं।",
+            "सामी कहते हैं, वे जागते हुए भी सदा सुख के स्वामी बनकर रहते हैं—",
+            "गोरखनाथ, नारद और दत्तात्रेय स्वयं सुखदेव के इस पद की साक्षी देते हैं।"
+          ],
+          "en": [
+            "Blessed devotees never turn aside toward a second path,",
+            "Whose every fantasy the true Guru effortlessly sliced away.",
+            "Even wide awake they stay sovereigns of peace, says Saami—",
+            "Gorakh, Narada, and Dattatreya all bear witness alongside Shukadeva."
+          ],
+          "poetic_hi": "धन्य भगत दूजी डगर कतई न मोड़ें पाँव,\nसतगुरु ने सहज काट दिए सब कल्पना के घाव;\nजागृत में सुखपति रहें, सामी अटल प्रमाण—\nगोरख, नारद, दत्त संग सुखदेव दें साखी-ज्ञान।",
+          "poetic_en": "The blessed keep their footsteps off each secondary trail,\nThe Guru trimmed illusion cleanly down without a veil.\nAwake right here as kings of calm, says Saami, clear and grand—\nGorakh, Narada, Dattatreya, and Shukadeva witness stand.",
+          "explanation_hi": "नाथ (गोरख), भक्ति (नारद), अवधूत (दत्तात्रेय) और वेदांत (शुकदेव)—चारों धाराएँ एक ही सहज सुख की साक्षी हैं।",
+          "explanation_en": "Nath yoga, Narada bhakti, Avadhut freedom, and Vedanta all sign the same witness statement."
+        },
+        {
+          "uid": "saami_bhakti_be_021",
+          "sloka_num": 51,
+          "orig_sloka_num": 21,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 17,
+          "pdf_page": 526,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.17 (PDF p.526), Bhakti (Be) #21",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "सांईंअ जो पियारो, सांईंअ सां मिली रहे,",
+            "सही कियाईं सुख जो, चेतन चौबारो,",
+            "परची पसारे, सभु कढियाईं जीअ मां।"
+          ],
+          "lines_roman": [
+            "sāṁīṁa jo piyāro, sāṁīṁa sāṁ milī rahe,",
+            "sahī kiyāīṁ sukha jo, cetana caubāro,",
+            "paracī pasāre, sabhu kaḍhiyāīṁ jīa māṁ."
+          ],
+          "hi": [
+            "स्वामी का प्यारा भक्त सदा अपने स्वामी से मिलकर रहता है;",
+            "उसने अपने भीतर सुख और चेतना के ऊँचे चौबारे को पहचान लिया है,",
+            "और प्रभु से रीझकर अपने जी का सारा बोझ-विकार बाहर निकाल दिया है।"
+          ],
+          "en": [
+            "The Master's darling stays forever united with the Master;",
+            "They recognized the sunlit upper room of conscious joy within,",
+            "And spreading glad trust wide, cleared every knot out of the heart."
+          ],
+          "poetic_hi": "साँईं का प्यारा सदा साँईं के संग ही रहे,\nचेतन के चौबारे वाला सुख उसने पहचाना है;\nरीझ के फैलाई ख़ुशी, सामी मन का मैल हटा—\nभीतर का सारा बोझ अब एक पल में ठिकाना है।",
+          "poetic_en": "The Master's favorite never strays outside the Master's view,\nThey found the upper terrace built of bliss, awake and true.\nGlad ease unfurled across the mind, every knot swept clear—\nNothing heavy lingers once the sunny loft is near.",
+          "explanation_hi": "'चेतन चौबारो'—सामान्य भूतल की चिंताओं से ऊपर उठकर चेतना के हवादार अटारी-कक्ष में बसना।",
+          "explanation_en": "Climbing past ground-floor anxiety into the breezy rooftop room of awareness."
+        },
+        {
+          "uid": "saami_bhakti_be_022",
+          "sloka_num": 52,
+          "orig_sloka_num": 22,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 18,
+          "pdf_page": 527,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.18 (PDF p.527), Bhakti (Be) #22",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "कठी भगति भलनि, ममत विञाई मन जी,",
+            "अनीं सुखु अंदर जो, कंहिंखे कीन सलनि,",
+            "बिना चाह चलनि, जग में जॻ जेहड़ा थी।"
+          ],
+          "lines_roman": [
+            "kaṭhī bhagati bhalani, mamata viñāī mana jī,",
+            "anīṁ sukhu aṁdara jo, kaṁhiṁkhe kīna salani,",
+            "binā cāha calani, jaga meṁ jaɠa jehaṛā thī."
+          ],
+          "hi": [
+            "भले साधकों ने भक्ति की कठिन साधना करके मन की ममता गँवा दी;",
+            "अपने भीतर के अपार सुख की वे किसी से डींग या चर्चा नहीं करते।",
+            "संसार में वे बिना किसी चाह के सामान्य लोगों जैसे ही सहज होकर चलते हैं।"
+          ],
+          "en": [
+            "Good souls practiced quiet devotion and shed possessiveness from the mind;",
+            "They never brag about or broadcast the inner joy they hold.",
+            "Free of craving, they walk through the world just like ordinary folk."
+          ],
+          "poetic_hi": "सच्ची भक्ति साध भले, ममता मन की गँवाई,\nभीतर के अनोखे सुख की किसे खबर न सुनाई;\nबिना चाह जग में चलें आम लोगों के समान—\nदिखावा नहीं, शांत चाल में छिपा सच्चा ज्ञान।",
+          "poetic_en": "Good seekers worked devotion deep until all clinging fled,\nYet never dropped a boast about the joy inside their head.\nWithout a wish they walk the street in ordinary grace—\nNo halo worn for show, just ease across an honest face.",
+          "explanation_hi": "सच्ची उपलब्धि शोर नहीं मचाती—आध्यात्मिक प्रौढ़ता की सबसे सुंदर कसौटी सहज साधारणता है।",
+          "explanation_en": "Real attainment hates publicity; quiet ordinariness is its surest signature."
+        },
+        {
+          "uid": "saami_bhakti_be_023",
+          "sloka_num": 53,
+          "orig_sloka_num": 23,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 18,
+          "pdf_page": 527,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.18 (PDF p.527), Bhakti (Be) #23",
+          "variants_note": "Part 2 Bhakti (Be) #23",
+          "lines_dev": [
+            "भगतु भाॻोती, करोड़न में को हिकड़ो,",
+            "जंहिंखे ॾिनी सतगुरूअ, गहिरी गिआन गती,",
+            "सुखी थियो सामी चए, पाए पुराण पती,",
+            "जीअं लोई रंग रती, तीअं रतो रहे रंग में।"
+          ],
+          "lines_roman": [
+            "bhagatu bhāɠotī, karoṛana meṁ ko hikaṛo,",
+            "jaṁhiṁkhe ɗinī satagurūa, gahirī giāna gatī,",
+            "sukhī thiyo sāmī cae, pāe purāṇa patī,",
+            "jīaṁ loī raṁga ratī, tīaṁ rato rahe raṁga meṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक ही ऐसा भाग्यशाली भक्त होता है,",
+            "जिसे सतगुरु ने ज्ञान की गहरी गति प्रदान की हो।",
+            "सामी कहते हैं, वह सनातन प्रभु को पाकर परम सुखी हो गया—",
+            "और रंग में रँगी ऊनी लोई की तरह सदा उसी प्रेम-रंग में डूबा रहता है।"
+          ],
+          "en": [
+            "Scarcely one blessed devotee appears among ten million,",
+            "Granted deep movement in wisdom by the true Guru.",
+            "Finding the ancient Lord, says Saami, that heart grew wholly glad—",
+            "Soaked in joy just as a wool shawl drinks its lasting dye."
+          ],
+          "poetic_hi": "करोड़ों में इक भाॻोती भगत ऐसा कोई होय,\nजिसको दीनी सतगुरु ने ज्ञान की गहरी सोय;\nपुरातन पती पा सुखी हुआ सामी सब संग—\nरँगी लोई ज्यों सदा रचा उसी गहरे रंग।",
+          "poetic_en": "One blessed lover stands alone among a million more,\nShown wisdom's deep velocity straight through the Guru's door.\nMeeting the timeless Lord brought peace, says Saami, pure and strong—\nLike wool steeped fast in crimson dye that lasts its whole life long.",
+          "explanation_hi": "लाखों में एक विरला भक्त ही गहराई से उतरकर सनातन रंग को स्थायी बना पाता है।",
+          "explanation_en": "Depth is rare: once wisdom dyes the fibers, the color outlasts weather and time."
+        },
+        {
+          "uid": "saami_bhakti_be_024",
+          "sloka_num": 54,
+          "orig_sloka_num": 24,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 18,
+          "pdf_page": 527,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.18 (PDF p.527), Bhakti (Be) #24",
+          "variants_note": "Part 2 Bhakti (Be) #24",
+          "lines_dev": [
+            "भगतु भाॻोती, करोड़न में को हिकड़ो,",
+            "ॾिठो जंहिं अखिन सां, परलकु पुराण पती,",
+            "जाची कीन जहान जा, सामी साध सती,",
+            "जीअं लोई रंग रती, तीअं रतो रहे रंग में।"
+          ],
+          "lines_roman": [
+            "bhagatu bhāɠotī, karoṛana meṁ ko hikaṛo,",
+            "ɗiṭho jaṁhiṁ akhina sāṁ, paralaku purāṇa patī,",
+            "jācī kīna jahāna jā, sāmī sādha satī,",
+            "jīaṁ loī raṁga ratī, tīaṁ rato rahe raṁga meṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक भाग्यशाली भक्त होता है,",
+            "जिसने अपनी आँखों से उस अलक्ष्य सनातन स्वामी के दर्शन कर लिए।",
+            "सामी कहते हैं, वह सत्यनिष्ठ साधु फिर जगत से कुछ भी नहीं माँगता—",
+            "और रँगी लोई की भाँति सदा प्रेम-रंग में रँगा रहता है।"
+          ],
+          "en": [
+            "Only one blessed devotee stands out among ten million,",
+            "Who beheld with open eyes the unseen, timeless Lord.",
+            "That truthful saint begs nothing more from the world, says Saami—",
+            "Steeped forever in bliss like a wool shawl dyed deep."
+          ],
+          "poetic_hi": "करोड़ों में इक धन्य भगत, जो अपनी आँखों देख ले,\nउस अलख पुरातन साँईं को मन के भीतर टेक ले;\nजगत से फिर कुछ भी न माँगे सामी साध सती—\nरँगी लोई ज्यों रता रहे उसी इक रंग की मती।",
+          "poetic_en": "One blessed lover shines amid ten million passersby,\nWho saw the unseen Ancient One right with an open eye.\nNo beggar's hand stays held toward crowds, says Saami, proud and free—\nDyed deep like crimson woolen cloth in lasting ecstasy.",
+          "explanation_hi": "'जाची कीन जहान जा'—प्रत्यक्ष अनुभव के बाद जगत के सामने हाथ फैलाने की सारी लालसा मिट जाती है।",
+          "explanation_en": "Once your own eyes see the Source, you stop begging the marketplace for scraps."
+        },
+        {
+          "uid": "saami_bhakti_be_025",
+          "sloka_num": 55,
+          "orig_sloka_num": 25,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 19,
+          "pdf_page": 528,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.19 (PDF p.528), Bhakti (Be) #25",
+          "variants_note": "Part 2 Bhakti (Be) #25",
+          "lines_dev": [
+            "भगतु भाॻोती, करोड़न में को हिकड़ो,",
+            "साधी जंहिं सुध कढी, सामी सुरति सती,",
+            "ॾिनाईं अमीद थी, परलकु पुराण पती,",
+            "जीअं लोई रंग रती, तीअं रतो रहे रंग में।"
+          ],
+          "lines_roman": [
+            "bhagatu bhāɠotī, karoṛana meṁ ko hikaṛo,",
+            "sādhī jaṁhiṁ sudha kaḍhī, sāmī surati satī,",
+            "ɗināīṁ amīda thī, paralaku purāṇa patī,",
+            "jīaṁ loī raṁga ratī, tīaṁ rato rahe raṁga meṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक भाग्यशाली भक्त होता है,",
+            "जिसने, सामी कहते हैं, अपनी सुरति को साधकर सत्य में एकाग्र कर लिया।",
+            "निराश संसार में भी वही सनातन-अलक्ष्य स्वामी उसके लिए आशा का प्रकाश बने,",
+            "और वह रँगी हुई लोई की तरह सदा उसी के रंग में रँगा रहता है।"
+          ],
+          "en": [
+            "One blessed devotee appears among ten million,",
+            "Who tuned attention upward and drew back worldly memory, says Saami.",
+            "The unseen Ancient Lord appeared as living hope within—",
+            "Steeped steadily like wool dyed crimson through every fiber."
+          ],
+          "poetic_hi": "करोड़ों में इक धन्य भगत, जो सुरति अपनी साध ले,\nबाहर की सब सुध मिटा, भीतर सच आराध ले;\nसामी अलख पुरातन पती ही बनें सच्ची आस—\nलोई ज्यों रचा रंग में रहे सदा उन्हीं के पास।",
+          "poetic_en": "One rare devotee rises from ten million wandering feet,\nWho gathered scattered focus back to silence, pure and sweet.\nThe timeless Unseen dawned as hope right in the inward breast—\nDyed fast like scarlet wool that holds its hue through every test.",
+          "explanation_hi": "'सुध कढी'—बाहर की बिखरी स्मृतियाँ समेटकर सुरति को सत्य में स्थिर करना ही आशा का द्वार खोलता है।",
+          "explanation_en": "Gathering stray attention inward invites hope that external luck could never promise."
+        },
+        {
+          "uid": "saami_bhakti_be_026",
+          "sloka_num": 56,
+          "orig_sloka_num": 26,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 19,
+          "pdf_page": 528,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.19 (PDF p.528), Bhakti (Be) #26",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "भगतु भाॻोती, करोड़न में को हिकड़ो,",
+            "जंहिं परची ॾिठो प्रेम सां, सामी पुराण पती,",
+            "जीअं लोई रंग रती, तीअं रतो रहे रंग में।"
+          ],
+          "lines_roman": [
+            "bhagatu bhāɠotī, karoṛana meṁ ko hikaṛo,",
+            "jaṁhiṁ paracī ɗiṭho prema sāṁ, sāmī purāṇa patī,",
+            "jīaṁ loī raṁga ratī, tīaṁ rato rahe raṁga meṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक ही धन्य भक्त होता है,",
+            "जिसने, सामी कहते हैं, रीझकर प्रेम से उस सनातन स्वामी को देखा,",
+            "और ऊनी लोई में पक्के रंग की तरह वह सदा उसी प्रेम-रंग में रँगा रहता है।"
+          ],
+          "en": [
+            "Only one blessed devotee is found among ten million,",
+            "Who gazed with joyful love upon the ancient Lord, says Saami—",
+            "Remaining saturated in bliss like a wool shawl dyed fast."
+          ],
+          "poetic_hi": "करोड़ों में इक धन्य भगत, जो रीझ देखे प्रेम से,\nसामी उस पुरातन पती को पहचाने अचल नेम से;\nलोई ज्यों पक्का रंग पकड़े, कभी न उतरत जो—\nवैसे सदा ही मगन रहे, छूटे न दूजा मोह।",
+          "poetic_en": "Scarcely one blessed soul stands out across ten million faces,\nWho looked in glad affection where the ancient Lord embraces.\nLike scarlet boiled through woolen thread so washing leaves no fade—\nThey dwell inside that glowing hue unhurried and unafraid.",
+          "explanation_hi": "छोटा सा तीन पंक्तियों का सार: प्रेम की प्रसन्न दृष्टि से देखा गया सत्य फिर कभी फीका नहीं पड़ता।",
+          "explanation_en": "Three tight lines: once affection catches sight of the Timeless, the dye never washes out."
+        },
+        {
+          "uid": "saami_bhakti_be_027",
+          "sloka_num": 57,
+          "orig_sloka_num": 27,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 19,
+          "pdf_page": 528,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.19 (PDF p.528), Bhakti (Be) #27",
+          "variants_note": "Part 2 Bhakti (Be) #27",
+          "lines_dev": [
+            "भाॻोती भगतु, करोड़न में को हिकड़ो,",
+            "मिटियो जंहिंजे मन मां, सामी ममता मतु,",
+            "अंदर बाहर नभ जां, ॾिसी साखी सतु,",
+            "वारी वीनो कतु, जीअंदे पांहिंजो जम सां।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagatu, karoṛana meṁ ko hikaṛo,",
+            "miṭiyo jaṁhiṁje mana māṁ, sāmī mamatā matu,",
+            "aṁdara bāhara nabha jāṁ, ɗisī sākhī satu,",
+            "vārī vīno katu, jīaṁde pāṁhiṁjo jama sāṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक भाग्यशाली भक्त होता है,",
+            "जिसके मन से, सामी कहते हैं, ममता और मद मिट गए।",
+            "वह आकाश के समान अंदर-बाहर सत्य-साक्षी को ही देखता है,",
+            "और जीते-जी ही मृत्यु-यम से अपना नाता-हिसाब काट फेंकता है।"
+          ],
+          "en": [
+            "Scarcely one blessed devotee is found among ten million,",
+            "Whose mind erased possessiveness and intoxication of ego, says Saami.",
+            "Seeing the true Witness inside and out like boundless sky,",
+            "They cut off all debt to Death while still alive."
+          ],
+          "poetic_hi": "करोड़ों में इक धन्य भगत, ममता-मद मेट दे,\nअंदर-बाहर आकाश ज्यों साखी-सच समेट ले;\nसामी जीते-जी उसने काट दिया यम का पाश—\nबँधता न काया-जाल में, बसता सदा प्रकाश।",
+          "poetic_en": "One blessed lover out of millions washes pride away,\nAnd sees one Witness filling sky inside and out all day.\nWhile still alive they severed every tether tied to Death—\nWalking free of Yama's book at every easy breath.",
+          "explanation_hi": "'जीअंदे पांहिंजो जम सां वारी वीनो कतु'—अहं की मृत्यु होते ही शारीरिक मृत्यु का भय स्वयं समाप्त हो जाता है।",
+          "explanation_en": "Settle accounts with ego while breathing, and Death loses every claim on your peace."
+        },
+        {
+          "uid": "saami_bhakti_be_028",
+          "sloka_num": 58,
+          "orig_sloka_num": 28,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 20,
+          "pdf_page": 529,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.20 (PDF p.529), Bhakti (Be) #28",
+          "variants_note": "Part 2 Bhakti (Be) #28; Gorakh, Narada, Dattatreya",
+          "lines_dev": [
+            "भाॻोती भगतु, करोड़न में को हिकड़ो,",
+            "जागी जंहिं जगत जो, वारियो कालो कतु,",
+            "सामी मिलियो सरूप सां, मेटी सभ ममत,",
+            "गोरख नारद दत्त, साख ॾेनि सभ सुख जी।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagatu, karoṛana meṁ ko hikaṛo,",
+            "jāgī jaṁhiṁ jagata jo, vāriyo kālo katu,",
+            "sāmī miliyo sarūpa sāṁ, meṭī sabha mamata,",
+            "gorakha nārada datta, sākha ɗeni sabha sukha jī."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक भाग्यशाली भक्त होता है,",
+            "जिसने जागकर संसार के काले बंधन-लेखे को उलट-काट दिया।",
+            "सामी कहते हैं, समस्त ममता मिटाकर वह निज-स्वरूप से मिल गया—",
+            "इस परम सुख की साक्षी स्वयं गोरख, नारद और दत्तात्रेय देते हैं।"
+          ],
+          "en": [
+            "One blessed devotee rises among ten million,",
+            "Who woke and struck off the dark worldly ledger line.",
+            "Erasing all clinging, says Saami, they united with true Form—",
+            "Gorakh, Narada, and Dattatreya vouch for this complete joy."
+          ],
+          "poetic_hi": "करोड़ों में इक धन्य भगत, जाग के काला लेख काटा,\nसामी सब ममता मिटा, निज-रूप से किया नाता;\nइस अटल महासुख की साखी कौन बतावे आज—\nगोरख, नारद, दत्त खड़े बन संतन सिरताज।",
+          "poetic_en": "One rare devotee woke in time and wiped the black ink clean,\nReleased all clinging, met the Form, and grew serene.\nIf you ask who certifies this bliss beyond all lack—\nGorakh, Narada, Dattatreya echo right back.",
+          "explanation_hi": "फिर से वही त्रिमुनि-साक्षी (गोरख, नारद, दत्त): सच्ची जागृति हर परंपरा में एक ही सुख पर पहुँचती है।",
+          "explanation_en": "Again Gorakh, Narada, and Dattatreya confirm: awakening lands on one shared bliss."
+        },
+        {
+          "uid": "saami_bhakti_be_029",
+          "sloka_num": 59,
+          "orig_sloka_num": 29,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 20,
+          "pdf_page": 529,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.20 (PDF p.529), Bhakti (Be) #29",
+          "variants_note": "Part 2 Bhakti (Be) #29",
+          "lines_dev": [
+            "भाॻोती भगत, कई जंहिं गुर गिआन सां,",
+            "मिटियो तंहिंजे मन मां, सहजे ममत मति,",
+            "वरती वेद विचार सां, रंगीली रहति,",
+            "जाग्रत में सुखपति, सदा रहे सामी चए।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, kaī jaṁhiṁ gura giāna sāṁ,",
+            "miṭiyo taṁhiṁje mana māṁ, sahaje mamata mati,",
+            "varatī veda vicāra sāṁ, raṁgīlī rahati,",
+            "jāgrata meṁ sukhapati, sadā rahe sāmī cae."
+          ],
+          "hi": [
+            "जिन भाग्यशाली भक्तों ने गुरु-ज्ञान के साथ भक्ति की,",
+            "उनके मन से 'मेरे-तेरे' की ममता-मति सहज ही मिट गई।",
+            "वेद-विचार के संग वे बड़े ही उल्लासमय ढंग से जीवन बिताते हैं,",
+            "और सामी कहते हैं, जागृत अवस्था में भी सदा सुख के राजा बने रहते हैं।"
+          ],
+          "en": [
+            "Blessed devotees who walked devotion beside Guru's wisdom,",
+            "Watched possessive thinking fade smoothly from the mind.",
+            "Living cheerfully alongside Vedic inquiry—",
+            "They rule waking life as sovereigns of peace, says Saami."
+          ],
+          "poetic_hi": "धन्य भगत जिन गुरु-ज्ञान संग भक्ति अपनाई,\nसहज ही उनके मन से गई ममता की चतुराई;\nवेद-विचार संग मस्त रहे, रंगीली हो गई चाल—\nसामी जागते सुखपति हैं, छुए न काल-जंजाल।",
+          "poetic_en": "The blessed wed devotion tight to Guru's steady sight,\nAnd watch possessive schemes evaporate before the light.\nWith bright inquiry day by day, a vivid life unfolds—\nAwake as kings of quiet joy, says Saami, free of holds.",
+          "explanation_hi": "'रंगीली रहति'—सामी की भक्ति नीरस वैराग्य नहीं, बल्कि ज्ञान के साथ उल्लासपूर्ण जीवन-शैली है।",
+          "explanation_en": "Not grim asceticism—'rangili rahati' describes a vibrant, joyful lifestyle lit by insight."
+        },
+        {
+          "uid": "saami_bhakti_be_030",
+          "sloka_num": 60,
+          "orig_sloka_num": 30,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 20,
+          "pdf_page": 529,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.20 (PDF p.529), Bhakti (Be) #30",
+          "variants_note": "Part 2 Bhakti (Be) #30",
+          "lines_dev": [
+            "भाॻोती भगत, विरलो को गुरमुखु करे,",
+            "कढी जंहिं अंदर मां, सामी ममता मति,",
+            "चींतीअ अऊं कुंजर में, साखी ॾिसी सति,",
+            "रातियूं ॾीहां रति, रहे पुरख अगम सां।"
+          ],
+          "lines_roman": [
+            "bhāɠotī bhagata, viralo ko guramukhu kare,",
+            "kaḍhī jaṁhiṁ aṁdara māṁ, sāmī mamatā mati,",
+            "cīṁtīa aūṁ kuṁjara meṁ, sākhī ɗisī sati,",
+            "rātiyūṁ ɗīhāṁ rati, rahe purakha agama sāṁ."
+          ],
+          "hi": [
+            "ऐसी धन्य भक्ति कोई विरला गुरुमुख ही कर पाता है,",
+            "जिसने भीतर से, सामी कहते हैं, ममता की बुद्धि निकाल दी हो।",
+            "चींटी और हाथी—सबमें एक ही सत्य-साक्षी को देखकर,",
+            "वह रात-दिन उस अगम्य परम पुरुष के प्रेम में रमा रहता है।"
+          ],
+          "en": [
+            "Only a rare Guru-guided seeker performs such blessed devotion,",
+            "Pulling possessive thinking out from deep inside, says Saami.",
+            "Seeing the true Witness equally inside ant and elephant,",
+            "Night and day they stay absorbed in the Unfathomable One."
+          ],
+          "poetic_hi": "धन्य भक्ति कोई विरला ही गुरुमुख करे महान,\nजिसने अंदर से मिटा दिया ममता-अभिमान;\nचींटी औ हाथी में देखे एक ही साखी साँच—\nरात-दिन अगम पुरुष संग रता रहे बिन आँच।",
+          "poetic_en": "Only a rare Guru-turned soul achieves such glowing grace,\nExtracting clinging from the root inside the secret place.\nOne Witness seen in ant and beast keeps vision whole and true—\nDay and night steeped deep in the Unfathomable view.",
+          "explanation_hi": "ममता बाहर और चींटी-हाथी में समता भीतर—यही गुरुमुख की रात-दिन चलने वाली अखंड भक्ति है।",
+          "explanation_en": "Empty out 'mine,' honor ant and elephant alike, and day-and-night union follows naturally."
+        },
+        {
+          "uid": "saami_bhakti_be_031",
+          "sloka_num": 61,
+          "orig_sloka_num": 31,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 21,
+          "pdf_page": 530,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.21 (PDF p.530), Bhakti (Be) #31",
+          "variants_note": "fn.1 अजरु पदु जरे = अटक वंस मंजिल में दाखिल थी, आतम पद हासिल करे",
+          "lines_dev": [
+            "करोड़न मंझि करे, को निरमल भगति सरूप जी,",
+            "कलिपत सभ अंदर जी, कढी धियानु धरे,",
+            "साखी सम सही करे, अजरु पदु जरे,",
+            "पलक न थीए परे, सामी सुमिरिन खों।"
+          ],
+          "lines_roman": [
+            "karoṛana maṁjhi kare, ko niramala bhagati sarūpa jī,",
+            "kalipata sabha aṁdara jī, kaḍhī dhiyānu dhare,",
+            "sākhī sama sahī kare, ajaru padu jare,",
+            "palaka na thīe pare, sāmī sumirina khoṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक ही निज-स्वरूप की निर्मल भक्ति करता है;",
+            "वह भीतर की सभी कल्पनाएँ निकालकर शुद्ध ध्यान लगाता है।",
+            "समदर्शी साक्षी को पहचानकर वह अजर-अमर पद में प्रवेश पाता है,",
+            "और सामी कहते हैं, एक पलक के लिए भी सुमिरन से अलग नहीं होता।"
+          ],
+          "en": [
+            "One among millions practices pure devotion to true Form;",
+            "Clearing every inner fantasy, they fix steady meditation.",
+            "Knowing the equal Witness, they attain the undecaying state—",
+            "Never stepping a blink away from remembrance, says Saami."
+          ],
+          "poetic_hi": "करोड़ों में कोइ एक करे निर्मल भगति स्वरूप,\nकलिप निकाले भीतर से, धरे ध्यान अनूप;\nसाखी सम पहचान के पा ले अजर निवास—\nपलक न छूटे सुमिरन सामी, हर दम उन्हीं के पास।",
+          "poetic_en": "One in ten million keeps devotion spotless, pure, and bare,\nClearing all inner fantasies to hold attention there.\nThe equal Witness grasped at last unlocks the ageless seat—\nNot for a blink does memory drop, says Saami, calm and sweet.",
+          "explanation_hi": "'अजरु पदु'—वह आत्म-स्थिति जिसे न बुढ़ापा लगता है, न समय की धूल छू सकती है।",
+          "explanation_en": "'Ajaru padu' is the ageless inner stance untouched by wear, calendar, or decay."
+        },
+        {
+          "uid": "saami_bhakti_be_032",
+          "sloka_num": 62,
+          "orig_sloka_num": 32,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 21,
+          "pdf_page": 530,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.21 (PDF p.530), Bhakti (Be) #32",
+          "variants_note": "Part 2 Bhakti (Be) #32",
+          "lines_dev": [
+            "विरलो जनु करे, को भगति अभेद भरम रे,",
+            "जंहिंते पूरो सतगुरू, परची हथु धरे,",
+            "सामी ॾिसी ठरे, पांहिंजी अखिन पाण खे।"
+          ],
+          "lines_roman": [
+            "viralo janu kare, ko bhagati abheda bharama re,",
+            "jaṁhiṁte pūro satagurū, paracī hathu dhare,",
+            "sāmī ɗisī ṭhare, pāṁhiṁjī akhina pāṇa khe."
+          ],
+          "hi": [
+            "कोई विरला ही भरम से रहित अभेद भक्ति कर पाता है;",
+            "उसी पर प्रसन्न होकर पूर्ण सतगुरु अपना वरदहस्त रख देते हैं।",
+            "सामी कहते हैं, तब वह अपनी ही आँखों से स्वयं को देखकर शीतल हो जाता है!"
+          ],
+          "en": [
+            "Only a rare soul practices undivided devotion free of doubt;",
+            "Pleased with them, the perfect Guru lays a blessing hand upon their head.",
+            "Beholding their own true Self with their own eyes, says Saami, they grow wholly cool!"
+          ],
+          "poetic_hi": "विरला कोइ करे भगति अभेद और भरम से पार,\nजिस पर पूरा सतगुरु रीझ धर दे हाथ अपार;\nसामी अपनी आँख से आपे निज-रूप निहार—\nशीतल हो जाए मन-हृदय, छूट जाए संसार।",
+          "poetic_en": "Only a rare soul walks devotion free of rift and fright,\nOn whom the perfect Guru lays a warm hand full of light.\nWith their own eyes they see themselves, says Saami, plain and clear—\nAnd cool contentment floods the breast with nothing left to fear.",
+          "explanation_hi": "गुरु का स्पर्श कोई बाहर का चमत्कार नहीं दिखाता—वह हमें अपनी ही आँखों से अपना स्वरूप देखना सिखाता है।",
+          "explanation_en": "The Guru's hand never performs stage tricks—it opens your own eyes to your true Self."
+        },
+        {
+          "uid": "saami_bhakti_be_033",
+          "sloka_num": 63,
+          "orig_sloka_num": 33,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 21,
+          "pdf_page": 530,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.21 (PDF p.530), Bhakti (Be) #33",
+          "variants_note": "Part 2 Bhakti (Be) #33; merchant allegory",
+          "lines_dev": [
+            "विरलो वापारी, सौदो करे सच जो,",
+            "भरे खेप खिम्या सां, भगति जी यारी,",
+            "सामी लोक परलोक जी, सुध रखी सारी,",
+            "करे तिजारी, सन्मुख थिये शाहन जे।"
+          ],
+          "lines_roman": [
+            "viralo vāpārī, saudo kare saca jo,",
+            "bhare khepa khimyā sāṁ, bhagati jī yārī,",
+            "sāmī loka paraloka jī, sudha rakhī sārī,",
+            "kare tijārī, sanmukha thiye śāhana je."
+          ],
+          "hi": [
+            "कोई विरला व्यापारी ही सत्य का सौदा करता है;",
+            "वह क्षमा और भक्ति की मित्रता से अपना जहाज़-माल लादता है।",
+            "सामी कहते हैं, लोक और परलोक दोनों की पूरी समझ रखते हुए,",
+            "वह सच्चा व्यापार करता है और शाहों के शाह के सामने जाकर खड़ा होता है।"
+          ],
+          "en": [
+            "Only a rare merchant strikes a genuine deal in truth;",
+            "Loading cargo with patience and friendship toward devotion.",
+            "Keeping clear sense of both this world and the next, says Saami,",
+            "They trade honorably and stand proud before the King of merchants."
+          ],
+          "poetic_hi": "विरला कोई वापारी करे सच का सच्चा मोल,\nखेप भरे क्षमा-भगति की, प्रेम के मीठे बोल;\nलोक और परलोक की सामी सुध रख सारी—\nशाहों के सन्मुख खड़ा रहे निर्भय यह व्यापारी।",
+          "poetic_en": "One rare trader in the bazaar deals purely in true stock,\nPacking patience and devotion tight before leaving dock.\nClear about both worlds, says Saami, honest through and through—\nThey stand upright before the King with ledgers shining true.",
+          "explanation_hi": "व्यापार के रूपक में अध्यात्म: क्षमा और भक्ति की खेप लेकर चलोगे तो किसी अदालत में झुकना नहीं पड़ेगा।",
+          "explanation_en": "Trading in patience and love leaves your ledger spotless before every court."
+        },
+        {
+          "uid": "saami_bhakti_be_034",
+          "sloka_num": 64,
+          "orig_sloka_num": 34,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 22,
+          "pdf_page": 531,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.22 (PDF p.531), Bhakti (Be) #34",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "विरलो जनु करे, को भगति अभेद अलख जी,",
+            "जंहिं ते पूरो सतगुरू, परची हथु धरे,",
+            "पलक न थीए परे, सामी तंहिंखों सुपिरिन।"
+          ],
+          "lines_roman": [
+            "viralo janu kare, ko bhagati abheda alakha jī,",
+            "jaṁhiṁ te pūro satagurū, paracī hathu dhare,",
+            "palaka na thīe pare, sāmī taṁhiṁkhoṁ supirina."
+          ],
+          "hi": [
+            "कोई विरला ही उस अलक्ष्य की अभेद भक्ति कर पाता है;",
+            "जिस पर पूर्ण सतगुरु रीझकर अपना हाथ रख देते हैं,",
+            "सामी कहते हैं, प्रियतम फिर एक पलक के लिए भी उससे दूर नहीं होते।"
+          ],
+          "en": [
+            "Only a rare soul practices undivided devotion to the Unseen;",
+            "On whom the perfect Guru gladly places a blessing hand—",
+            "Not for a single blink, says Saami, does the Beloved ever part from them."
+          ],
+          "poetic_hi": "विरला कोइ करे अभेद भगति अलख पियार,\nजिस पर पूरा सतगुरु धर दे हाथ उदार;\nसामी फिर तो पलक भर न दूर होवें साँईं—\nहिय में बसें सुपिरिन, छोड़ें नहीं कदाहीं।",
+          "poetic_en": "Rare is the heart that loves the Unseen free of seam or split,\nOn whom the perfect Guru rests a warm hand brightly lit.\nNot for one blink, says Saami, does the Beloved drift away—\nAbiding inside every breath to stay and stay and stay.",
+          "explanation_hi": "तीन पंक्तियों का आश्वासन: अभेद भक्ति और गुरु-कृपा जुड़ने पर प्रियतम आँख से ओझल होना ही भूल जाते हैं।",
+          "explanation_en": "Undivided devotion plus the Guru's grace turns separation into an impossibility."
+        },
+        {
+          "uid": "saami_bhakti_be_035",
+          "sloka_num": 65,
+          "orig_sloka_num": 35,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 22,
+          "pdf_page": 531,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.22 (PDF p.531), Bhakti (Be) #35",
+          "variants_note": "fn.1 पतणु = पार लंघण जो महसूलु (ferry toll); app. 'जन लंघे को विरलो (को)'",
+          "lines_dev": [
+            "विरलो जनु वियो, को लंघी पारि समुंड खों,",
+            "जंहिंखे मरद मलाह जो, सामी संगु थियो,",
+            "तनु मनु सिक सचीअ सां, पतणु पिरित कियो,",
+            "छॾी ॼाण भमो, चटी भगति जहाज में।"
+          ],
+          "lines_roman": [
+            "viralo janu viyo, ko laṁghī pāri samuṁḍa khoṁ,",
+            "jaṁhiṁkhe marada malāha jo, sāmī saṁgu thiyo,",
+            "tanu manu sika sacīa sāṁ, pataṇu pirita kiyom,",
+            "chaɗī ñāṇa bhamo, caṭī bhagati jahāja meṁ."
+          ],
+          "hi": [
+            "कोई विरला ही इस भव-सागर को लाँघकर उस पार पहुँच पाता है;",
+            "जिसे, सामी कहते हैं, एक निर्भीक मल्लाह (सद्गुरु) का संग मिल गया।",
+            "सच्ची तड़प से तन और मन को ही प्रेम-घाट का शुल्क (कर) चुका दिया—",
+            "और कोरे ज्ञान का भ्रम छोड़कर वह भक्ति के जहाज़ पर चढ़ बैठा।"
+          ],
+          "en": [
+            "Only a rare soul crossed all the way past the vast sea;",
+            "The one granted company of the fearless boatman, says Saami.",
+            "With honest longing they paid the ferry toll in body and mind of love—",
+            "Dropping proud book-learning's illusion to board the ship of devotion."
+          ],
+          "poetic_hi": "विरला कोई उतर गया भव-सागर के पार,\nजिसे मिला सामी उस मरद मल्लाह का साथ;\nसच्ची सिक संग तन-मन दिया पत्तण कर चुका—\nजानी का भ्रम छोड़ चढ़ा भक्ति-जहाज़ चला।",
+          "poetic_en": "Few ever clear the roaring sea and touch the further shore—\nOnly who rode beside the bold sea-captain through the roar.\nThey paid the toll with heart and flesh in love's sincere currency,\nDitched clever doubts, and stepped aboard devotion's argosy.",
+          "explanation_hi": "संसार पार करने के लिए कोरी पांडित्य-चतुराई ('ॼाण भमो') बोझ है; सच्ची कीमत तन-मन का समर्पण है।",
+          "explanation_en": "Clever theories sink at the dock; sincere surrender pays the fare onto the ship of bhakti."
+        },
+        {
+          "uid": "saami_bhakti_be_036",
+          "sloka_num": 66,
+          "orig_sloka_num": 36,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 22,
+          "pdf_page": 531,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.22 (PDF p.531), Bhakti (Be) #36",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "भगति अभेद करे, जेको सिक सचीअ सां,",
+            "सामी तंहिंखों सुपिरिन, पलक न थीए परे,",
+            "अठई पहर बरे, महान मशाल अंदर में।"
+          ],
+          "lines_roman": [
+            "bhagati abheda kare, jeko sika sacīa sāṁ,",
+            "sāmī taṁhiṁkhoṁ supirina, palaka na thīe pare,",
+            "aṭhaī pahara bare, mahāna maśāla aṁdara meṁ."
+          ],
+          "hi": [
+            "जो कोई सच्ची तड़प के साथ अभेद भक्ति करता है,",
+            "सामी कहते हैं, प्रियतम एक पलक के लिए भी उससे अलग नहीं होते—",
+            "और उसके अंतर में आठों पहर एक विशाल मशाल जगमगाती रहती है।"
+          ],
+          "en": [
+            "Whoever practices undivided devotion with sincere longing,",
+            "Finds the Beloved not a blink away, says Saami—",
+            "While inside, across all eight watches, a great torch blazes bright."
+          ],
+          "poetic_hi": "जो भी करे अभेद भगति सच्ची सिक के संग,\nसामी पलक न दूर हों प्रीतम अपने रंग;\nभीतर आठों पहर जले ज्ञान-प्रेम मशाल—\nकभी न छाए रात फिर, मिट जाए सब काल।",
+          "poetic_en": "Who offers undivided love with longing sharp and bright,\nKeeps the Beloved closer than a single blink of sight.\nAcross all eight watches indoors a mighty torch stays lit—\nNo shadow finds a corner left where gloom could ever sit.",
+          "explanation_hi": "'महान मशाल'—अखंड प्रेम कोई छोटा टिमटिमाता दिया नहीं, आठों पहर जलने वाली प्रचंड अंतर-ज्योति है।",
+          "explanation_en": "Not a flickering match—true longing lights a blazing inner torch that burns all twenty-four hours."
+        },
+        {
+          "uid": "saami_bhakti_be_037",
+          "sloka_num": 67,
+          "orig_sloka_num": 37,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 23,
+          "pdf_page": 532,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.23 (PDF p.532), Bhakti (Be) #37",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "अना भगति करे, अठई पहर अजीब जी,",
+            "साखी सम ॼाणी करे, सभ सां भाउ धरे,",
+            "सामी अजरु जरे, त सन्मुख ॾिसे सुपिरिन।"
+          ],
+          "lines_roman": [
+            "anā bhagati kare, aṭhaī pahara ajība jī,",
+            "sākhī sama ñāṇī kare, sabha sāṁ bhāu dhare,",
+            "sāmī ajaru jare, ta sanmukha ɗise supirina."
+          ],
+          "hi": [
+            "जो आठों पहर उस अद्भुत प्रभु की अन्य-शून्य (अनन्य) भक्ति करता है,",
+            "और साक्षी को सर्वत्र समान जानकर सबसे प्रेमभाव रखता है,",
+            "सामी कहते हैं, वह अजर पद को पाकर प्रियतम का प्रत्यक्ष साक्षात्कार करता है।"
+          ],
+          "en": [
+            "Who practices ceaseless, undivided devotion to the Wondrous One,",
+            "Holding love for all while seeing the equal Witness everywhere—",
+            "Attaining the ageless state, says Saami, sees the Beloved face to face."
+          ],
+          "poetic_hi": "आठों पहर अनन्य भगति जो उस अद्भुत की धरे,\nसाखी सम सबको जान के सब संग प्यार करे;\nसामी पा ले अजर पद, टूटे सब तन-पाश—\nसन्मुख दीखे सुपिरिन, खुले परम प्रकाश।",
+          "poetic_en": "Who serves the Wondrous One alone through every turning hour,\nAnd greets each soul with open warmth inside one Witness' power,\nEnters the ageless state, says Saami, stripped of fear and trace—\nAnd meets the smiling Beloved directly face to face.",
+          "explanation_hi": "'अना' (अनन्य) भक्ति और सर्वत्र समभाव एक साथ चलते हैं: एक ही प्रभु सबसे प्रेम करने की आँख देता है।",
+          "explanation_en": "Exclusive love for the One paradoxically widens affection to include everyone alike."
+        },
+        {
+          "uid": "saami_bhakti_be_038",
+          "sloka_num": 68,
+          "orig_sloka_num": 38,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 23,
+          "pdf_page": 532,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.23 (PDF p.532), Bhakti (Be) #38",
+          "variants_note": "fn.1 अखंड; fn.2 छटियो (spread/sown); fn.3 धरती; fn.4 न्यारो; print #39 is a near-identical doublet swapping 'सामी'/'रीझी' in L1-L2 (omitted to avoid duplication)",
+          "lines_dev": [
+            "सामी जंहिं राधो, भगति बीजु भुइं में,",
+            "रीझी तंहिं तदरूप थी, अमरित फलु खाधो,",
+            "रहे विदेही देह में, अभा जां अलाधो,",
+            "घाटो ऐं वाधो, कूड़ो ॼाणे कलिपत जो।"
+          ],
+          "lines_roman": [
+            "sāmī jaṁhiṁ rādho, bhagati bīju bhuiṁ meṁ,",
+            "rījhī taṁhiṁ tadarūpa thī, amarita phalu khādho,",
+            "rahe videhī deha meṁ, abhā jāṁ alādho,",
+            "ghāṭo eṁ vādho, kūṛo ñāṇe kalipata jo."
+          ],
+          "hi": [
+            "सामी कहते हैं, जिसने हृदय की धरती में भक्ति का बीज बोया,",
+            "उसने प्रसन्न होकर उसी स्वरूप में एक हो अमृत-फल चख लिया।",
+            "वह देह में रहते हुए भी विदेही होकर आकाश की तरह न्यारा रहता है,",
+            "और संसार के लाभ-हानि को कल्पना का झूठा खेल जानता है।"
+          ],
+          "en": [
+            "Whoever planted devotion's seed in the soil of the heart, says Saami,",
+            "Delighted and merged into that very Form, tasting immortal fruit.",
+            "Living bodiless right inside a body, detached like the sky—",
+            "They recognize worldly gain and loss as hollow imaginary play."
+          ],
+          "poetic_hi": "सामी जिन हृदय-धरती में भक्ति-बीज बो दिया,\nरीझ के तदरूप हो, अमृत फल चख लिया;\nदेह में विदेही रहे ज्यों नभ से न्यारा ताज—\nघाटा-बढ़ा सब झूठ जाने, कलिपत का साज।",
+          "poetic_en": "Who tucked devotion's living seed deep in the heart's dark bed,\nMerged joyfully with Form itself and ate immortal bread.\nUnbound inside the flesh, detached as sky above the lane—\nThey laugh at phantom ledgers counting worldly loss and gain.",
+          "explanation_hi": "'घाटो ऐं वाधो कूड़ो'—अमृत फल चख लेने के बाद सांसारिक नफ़ा-नुक़सान महज़ स्वप्न का उतार-चढ़ाव लगता है।",
+          "explanation_en": "Once immortal fruit hits your tongue, market booms and slumps look like cardboard theater."
+        },
+        {
+          "uid": "saami_bhakti_be_040",
+          "sloka_num": 69,
+          "orig_sloka_num": 40,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 24,
+          "pdf_page": 533,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.24 (PDF p.533), Bhakti (Be) #40",
+          "variants_note": "Part 2 Bhakti (Be) #40",
+          "lines_dev": [
+            "चमियो कीन छपे, सूरजु जां संसार में,",
+            "कढी जंहिं कृपा सां, कलिपत सभ खपे,",
+            "भ्याईअ रे बापणु छॾे, जागी रामु जपे,",
+            "गारी मंझि गमे, तान पी रहे अलेप आकाश जां।"
+          ],
+          "lines_roman": [
+            "camiyo kīna chape, sūraju jāṁ saṁsāra meṁ,",
+            "kaḍhī jaṁhiṁ kṛpā sāṁ, kalipata sabha khape,",
+            "bhyāīa re bāpaṇu chaɗe, jāgī rāmu jape,",
+            "gārī maṁjhi game, tāna pī rahe alepa ākāśa jāṁ."
+          ],
+          "hi": [
+            "संसार में चमकता सूर्य भला कैसे छिप सकता है?",
+            "प्रभु की कृपा से जिसने सारी कल्पनाएँ मिटा दीं,",
+            "वह भय और पराएपन को छोड़कर जागते हुए राम का जाप करता है—",
+            "और भीड़-भाड़ या निंदा के बीच भी आकाश की तरह अलिप्त बना रहता है।"
+          ],
+          "en": [
+            "How can a blazing sun stay hidden in the world?",
+            "By grace, every imagined fiction has dissolved away;",
+            "Dropping fear and duality, awake they chant Ram's Name—",
+            "Remaining untouched as the open sky even amid clamor and slander."
+          ],
+          "poetic_hi": "सूरज ज्यों चमक गया जो, कैसे जगत में छिपा रहे?\nकृपा से जिसने कलिप खपाई, सामी अचल खड़ा रहे;\nभय और परायापन छोड़ के जागी राम जपे—\nगाली-भीड़ बीच भी वह आकाश ज्यों अलेप रहे।",
+          "poetic_en": "How could the rising morning sun hide out beneath a hat?\nWhen grace consumes illusion's noise, truth simply stays as that.\nPast fear and otherness, awake, they hum the Name of Ram—\nUnstained as open sky amidst the jostle and the storm.",
+          "explanation_hi": "भीतर का प्रकाश छिपाना नहीं पड़ता; जब भय छूटता है तो निंदा-स्तुति दोनों के बीच आकाशवत् शांति रहती है।",
+          "explanation_en": "Inner sunlight never hides—and blame or noise rolls past it like clouds across blue sky."
+        },
+        {
+          "uid": "saami_bhakti_be_041",
+          "sloka_num": 70,
+          "orig_sloka_num": 41,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 24,
+          "pdf_page": 533,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.24 (PDF p.533), Bhakti (Be) #41",
+          "variants_note": "Part 2 Bhakti (Be) #41",
+          "lines_dev": [
+            "नारायण जे नाम जो, धरियो जन धियानु,",
+            "कोरे कसी कढियो, तनि अंदर मां अभिमानु,",
+            "सामी रहनि साफ सदा, पाए गुर गिआनु,",
+            "लधमिकी भगवानु, मालिमु मंझेंथी थियो।"
+          ],
+          "lines_roman": [
+            "nārāyaṇa je nāma jo, dhariyo jana dhiyānu,",
+            "kore kasī kaḍhiyo, tani aṁdara māṁ abhimānu,",
+            "sāmī rahani sāpha sadā, pāe gura giānu,",
+            "ladhamikī bhagavānu, mālimu maṁjheṁthī thiyo."
+          ],
+          "hi": [
+            "जिन जनों ने नारायण के नाम का सच्चा ध्यान धारण किया,",
+            "उन्होंने भीतर से अहंकार को कसकर खुरच-निकाल बाहर किया।",
+            "सामी कहते हैं, गुरु-ज्ञान पाकर वे सदा साफ़-निर्मल रहते हैं—",
+            "और भीतर ही भगवान को पाकर प्रत्यक्ष जान जाते हैं।"
+          ],
+          "en": [
+            "Those who fixed their focus firmly on Narayana's Name,",
+            "Scoured and pulled pride firmly out from inside themselves.",
+            "Receiving Guru's wisdom, says Saami, they stay spotless forever—",
+            "Discovering God known clearly right inside their own breast."
+          ],
+          "poetic_hi": "नारायण के नाम का जिन जन धरा धियान,\nखुरच-निकाल दिया भीतर से कसके अभिमान;\nसामी गुरु-ज्ञान पाके निर्मल रहे सदेव—\nभीतर ही पहचान लिया स्वयं ही मालिक-देव।",
+          "poetic_en": "Who held attention steady on the Name of Narayana,\nScraped ego firmly by the root out of the hidden barn.\nLit clean by Guru's wisdom, says Saami, crystal bright—\nThey recognized the Sovereign known inside their very light.",
+          "explanation_hi": "'कोरे कसी कढियो'—जंग लगे बर्तन की तरह अहंकार को भी लगन से रगड़कर साफ़ करना पड़ता है।",
+          "explanation_en": "Stubborn ego is like rust on brass—steady remembrance scours it clean until God shines through."
+        },
+        {
+          "uid": "saami_bhakti_be_042",
+          "sloka_num": 71,
+          "orig_sloka_num": 42,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 24,
+          "pdf_page": 533,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.24 (PDF p.533), Bhakti (Be) #42",
+          "variants_note": "fn.1 जत (camel-drivers/herders); fn.2 पाओली (low-caste/shudra weavers); classic caste-erasing bhakti list",
+          "lines_dev": [
+            "जनी लिव लाई, से सभ लाल गुलाल थिया,",
+            "जत, बिचारा, पाओली, मोची, खती, नाई,",
+            "चढ़िया अणी अज ते, विञाई वाई,",
+            "सामी सदाई, माणिन दुर दरस जा।"
+          ],
+          "lines_roman": [
+            "janī liva lāī, se sabha lāla gulāla thiyā,",
+            "jata, bicārā, pāolī, mocī, khatī, nāī,",
+            "caṛhiyā aṇī aja te, viñāī vāī,",
+            "sāmī sadāī, māṇina dura darasa jā."
+          ],
+          "hi": [
+            "जिन-जिन ने प्रभु से सच्ची लौ लगाई, वे सब लाल-गुलाल (अनमोल माणिक) हो गए!",
+            "जत, बेचारे, जुलाहे (पाओली), मोची, धोबी और नाई—",
+            "सभी ने व्यर्थ बकवास छोड़ आज ही अध्यात्म के शिखर पर चढ़ाई कर दी,",
+            "और सामी कहते हैं, वे सदा प्रभु-दर्शन के मोती भोग रहे हैं!"
+          ],
+          "en": [
+            "All who fixed true longing turned into glowing rubies!",
+            "Camel-herders, humble laborers, weavers, cobblers, washermen, barbers—",
+            "Dropping idle chatter, today they climbed straight to the crest,",
+            "Savoring forever, says Saami, the pearls of divine vision!"
+          ],
+          "poetic_hi": "जिसने सच्ची लौ लगाई, सब लाल-गुलाल हुए,\nजत, बिचारा, पाओली, मोची, खती, नाई सब निहाल हुए;\nछोड़ के कोरी वाई, आज चोटी चढ़े अपार—\nसामी माणें सदा दरस के मोती बे-शुमार।",
+          "poetic_en": "Whoever kept true longing glowed like rubies red and bright—\nHerder, weaver, cobbler, washerman, barber stood in light.\nThey ditched empty gossip, climbed the peak without delay—\nAnd pocket pearls of vision, says Saami, day by day!",
+          "explanation_hi": "भक्ति का क्रांतिकारी उद्घोष: ऊँच-नीच या जाति नहीं, केवल सच्ची लौ मनुष्य को लाल-गुलाल (रत्न) बनाती है।",
+          "explanation_en": "A fierce egalitarian verse: sincere longing turns every working caste alike into priceless rubies."
+        },
+        {
+          "uid": "saami_bhakti_be_043",
+          "sloka_num": 72,
+          "orig_sloka_num": 43,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 25,
+          "pdf_page": 534,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.25 (PDF p.534), Bhakti (Be) #43",
+          "variants_note": "fn.1 छॾी (leaving); fn.2 दकी (pushing aside/hiding); app. 'जंहिं (को)'",
+          "lines_dev": [
+            "सामी कीन रजी, ॻाल्हियूं बुधी तुंहींजूं,",
+            "तुंहींजे कारणि सुपिरिन, ॾिनुमि सभु तजी,",
+            "मिटी लायमि मुंह खे, बुधी जग सजी,",
+            "ॾेई दरसु कढी, पाणु लखाईं कीनकी।"
+          ],
+          "lines_roman": [
+            "sāmī kīna rajī, ɠālhiyūṁ budhī tuṁhīṁjūṁ,",
+            "tuṁhīṁje kāraṇi supirina, ɗinumi sabhu tajī,",
+            "miṭī lāyami muṁha khe, budhī jaga sajī,",
+            "ɗeī darasu kaḍhī, pāṇu lakhāīṁ kīnakī."
+          ],
+          "hi": [
+            "सामी कहते हैं, तेरी ही बातें सुन-सुनकर मन फिर भी तृप्त नहीं होता;",
+            "हे प्रियतम! तेरे लिए मैंने सब कुछ त्यागकर सौंप दिया।",
+            "सारे जगत की बातों से मुँह पर मिट्टी मल ली (लज्जा छोड़ दी)—",
+            "अब तो अपना दर्शन देकर मुझे अपना आपा क्यों नहीं दिखाते?"
+          ],
+          "en": [
+            "Hearing Your tales, says Saami, this heart never grows full;",
+            "For Your sake, Beloved, I abandoned and surrendered everything.",
+            "Smearing dust across my face to care nothing for the whole world's talk—",
+            "Reveal Your vision cleanly now—why still hide Yourself?"
+          ],
+          "poetic_hi": "सामी तेरी बातें सुन जी कभी न हुआ तृप्त,\nतेरे कारण सुपिरिन सब कुछ दिया मैंने तज;\nजग की सुन मुँह मिट्टी मल छोड़ी लाज अपार—\nअब तो दरस दिखा दे, क्यों छिपा रहे सरकार?",
+          "poetic_en": "No tale of Yours, says Saami, ever satisfies this thirst,\nFor Your sake, O Beloved, I gave up the world right first.\nI wiped off pride with humble dust past gossip's hollow stare—\nNow step out clear before my eyes; why hide out anywhere?",
+          "explanation_hi": "प्रेम की मीठी उलाहना: दुनिया की लोक-लाज छोड़कर सब सौंप दिया, अब और परदा न रखो।",
+          "explanation_en": "A lover's bold complaint: after throwing shame and world away, why keep the curtain drawn?"
+        },
+        {
+          "uid": "saami_bhakti_be_044",
+          "sloka_num": 73,
+          "orig_sloka_num": 44,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 25,
+          "pdf_page": 534,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.25 (PDF p.534), Bhakti (Be) #44",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "रखी जन रजा, परची पांहिंजे पिउ सां,",
+            "से करणी खों फारिगु थिया, छॾी लोक लजा,",
+            "मिली कनि मजा, सामी शुद्ध सरूप सां।"
+          ],
+          "lines_roman": [
+            "rakhī jana rajā, paracī pāṁhiṁje piu sāṁ,",
+            "se karaṇī khoṁ phārigu thiyā, chaɗī loka lajā,",
+            "milī kani majā, sāmī śuddha sarūpa sāṁ."
+          ],
+          "hi": [
+            "जिन्होंने अपने प्रियतम से रीझकर उसकी रज़ा को सिर-माथे रखा,",
+            "वे लोक-लाज छोड़कर दिखावे के कर्मों से मुक्त हो गए।",
+            "सामी कहते हैं, वे अब शुद्ध निज-स्वरूप के संग मिलकर आनंद मनाते हैं।"
+          ],
+          "en": [
+            "Those who pleased their Beloved and accepted Divine will gladly,",
+            "Dropped worldly shame and grew free of forced, showy deeds.",
+            "United with pure true Form, says Saami, they revel in delight."
+          ],
+          "poetic_hi": "रीझ के प्रिय की रज़ा जिन्होंने सिर-माथे धर ली,\nलोक-लाज को छोड़, दिखावे से छुट्टी कर ली;\nशुद्ध सरूप के संग मिल सामी मनाएँ मौज—\nबिन बंधन के प्रेम में सदा अखंड खोज।",
+          "poetic_en": "Who gladly smiled and honored the Beloved's sovereign will,\nLeft social shame and rigid stunts behind upon the hill.\nMerged close inside pure Being, says Saami, light as air—\nThey taste quiet celebration free of every snare.",
+          "explanation_hi": "'करणी खों फारिगु'—जब प्रेम की रज़ा स्वीकार हो जाए तो बोझिल कर्मकांड का तनाव समाप्त हो जाता है।",
+          "explanation_en": "Saying yes to divine will frees you from tense, performative righteousness."
+        },
+        {
+          "uid": "saami_bhakti_be_045",
+          "sloka_num": 74,
+          "orig_sloka_num": 45,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 25,
+          "pdf_page": 534,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.25 (PDF p.534), Bhakti (Be) #45",
+          "variants_note": "3-line sloka; app. 'जंहिं (को)', 'खे (को)', 'जी (को)'",
+          "lines_dev": [
+            "ॾिठो जन दीदारु, सामी सुपिरिन जो,",
+            "चढ़ियो रहे चित जी, नैननि खे तकरारु,",
+            "अतरे नाल खुमारु, अठई पहर अखिन में।"
+          ],
+          "lines_roman": [
+            "ɗiṭho jana dīdāru, sāmī supirina jo,",
+            "caṛhiyo rahe cita jī, nainani khe takarāru,",
+            "atare nāla khumāru, aṭhaī pahara akhina meṁ."
+          ],
+          "hi": [
+            "जिन्होंने अपने प्रियतम का दीदार कर लिया, सामी कहते हैं,",
+            "उनके चित्त पर एक निराला नशा चढ़ा रहता है और आँखें पलक झपकाने से भी झगड़ती हैं।",
+            "उनकी आँखों में आठों पहर मानो इत्र-सुगंध जैसा प्रेम-खुमार छाया रहता है।"
+          ],
+          "en": [
+            "Those who caught sight of the Beloved's face, says Saami,",
+            "Wear steady rapture on the mind while eyes quarrel even with blinking;",
+            "Perfumed intoxication lingers inside their gaze all eight watches."
+          ],
+          "poetic_hi": "जिन देखा सामी सुपिरिन का अद्भुत दीदार,\nचित्त पे चढ़ा खुमार रहे, नैन करें तकरार;\nआठों पहर आँखों में इत्र-सा रहे ख़ुमार—\nपलक झपके कैसे भला जब सन्मुख हो दिलदार?",
+          "poetic_en": "Who once beheld the Beloved's living countenance, says Saami,\nCarries bright wonder while the eyes refuse to blink away.\nSweet perfume-drunk serenity fills every waking glance—\nAll twenty-four hours shining in one unbroken trance.",
+          "explanation_hi": "'अतरे नाल खुमारु'—प्रेम का नशा कड़वी मदिरा नहीं, इत्र जैसी शीतल-सुगंधित मदहोशी है।",
+          "explanation_en": "Not dizzy liquor—vision leaves eyes soaked in the cool fragrance of rosewater and perfume."
+        },
+        {
+          "uid": "saami_bhakti_be_046",
+          "sloka_num": 75,
+          "orig_sloka_num": 46,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 26,
+          "pdf_page": 535,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.26 (PDF p.535), Bhakti (Be) #46",
+          "variants_note": "Part 2 Bhakti (Be) #46",
+          "lines_dev": [
+            "जागी ॾिठो जन, सामी सुपिरिन खे,",
+            "से लखननि जे निरवार खों, पलक न पासो कनि,",
+            "तध गरमी दुख भुख अज, सरती सभ सहनि,",
+            "अठई पहर रहनि, अखियूं बधी हथड़ा।"
+          ],
+          "lines_roman": [
+            "jāgī ɗiṭho jana, sāmī supirina khe,",
+            "se lakhanani je niravāra khoṁ, palaka na pāso kani,",
+            "tadha garamī dukha bhukha aja, saratī sabha sahani,",
+            "aṭhaī pahara rahani, akhiyūṁ badhī hathaṛā."
+          ],
+          "hi": [
+            "जिन्होंने जागकर अपने प्रियतम को देख लिया, सामी कहते हैं,",
+            "वे उन सत्य-लक्षणों के निश्चय से एक पलक भी पीछे नहीं हटते।",
+            "सर्दी, गर्मी, दुख, भूख और प्यास—सब सहज धैर्य से सह लेते हैं,",
+            "और आठों पहर मानो आँखों पर हाथ जोड़े विनम्र समर्पण में रहते हैं।"
+          ],
+          "en": [
+            "Those who woke and saw the Beloved directly, says Saami,",
+            "Never swerve one blink from certainty of those sure signs.",
+            "Cold, heat, sorrow, hunger, and thirst—they endure all patiently,",
+            "Standing all eight watches with eyes lowered and palms joined in grace."
+          ],
+          "poetic_hi": "जाग के जिनने देख लिया सामी सुपिरिन पास,\nपलक भर न डोलें कभी सत्य-लखन विश्वास;\nसर्दी, गरमी, दुख-भूख सहें वे धैर्य अपार—\nआठों पहर अखियूँ झुकी, जुड़े हाथ निहार।",
+          "poetic_en": "Who woke and met the Beloved right in steady light,\nRefuse to drift a single blink away from inner sight.\nFrost, heat, hunger, thirst, and grief pass quietly as rain—\nPalms folded across every hour, steady, mild, and plain.",
+          "explanation_hi": "सच्चे दर्शन का चिह्न सर्दी-गर्मी व दुख-सुख में समता और अटूट विनम्रता है।",
+          "explanation_en": "Proof of genuine vision shows up in quiet stamina through heat, cold, hunger, and folded hands."
+        },
+        {
+          "uid": "saami_bhakti_be_047",
+          "sloka_num": 76,
+          "orig_sloka_num": 47,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 26,
+          "pdf_page": 535,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.26 (PDF p.535), Bhakti (Be) #47",
+          "variants_note": "3-line sloka",
+          "lines_dev": [
+            "ॾिनी अलख परे, मूरत महबूबन जी,",
+            "जीअण मरण दुख सुख जी, आपदा सभ टरे,",
+            "सामी जीउ ठरे, सुम्हियो सुखपति सेज ते।"
+          ],
+          "lines_roman": [
+            "ɗinī alakha pare, mūrata mahabūbana jī,",
+            "jīaṇa maraṇa dukha sukha jī, āpadā sabha ṭare,",
+            "sāmī jīu ṭhare, sumhiyo sukhapati seja te."
+          ],
+          "hi": [
+            "अलक्ष्य से परे उस प्रियतम की दिव्य मूरत जब प्रकट हो गई,",
+            "तब जीने-मरने और सुख-दुख की सारी आपदाएँ टल गईं।",
+            "सामी कहते हैं, जी शांत-शीतल होकर सुख-सम्राट की सेज पर निश्चिंत सो गया!"
+          ],
+          "en": [
+            "When the Beloved's image dawned past the invisible horizon,",
+            "Every calamity of birth, death, pleasure, and grief rolled away.",
+            "The heart cooled completely, says Saami, sleeping carefree on sovereignty's couch!"
+          ],
+          "poetic_hi": "अलख पार की मूरत जब हिय में दीनी आप,\nजनम-मरण औ सुख-दुख का मिटा सकल संताप;\nशीतल हो मन-प्राण सामी सुख से गए सोय—\nसुखपति की सेज पे अब चिंता रही न कोय।",
+          "poetic_en": "When the Beloved's radiance shone past the unseen wall,\nStorms of birth, death, grief, and gain stopped threatening at all.\nThe heart grew cool, says Saami, stretching out without a care—\nAsleep upon a royal bed with quiet everywhere.",
+          "explanation_hi": "प्रियतम का एक स्पष्ट झलक सारे द्वंद्व की आपदाओं को टालकर निश्चिंत विश्राम देता है।",
+          "explanation_en": "One steady glimpse past the curtain dismisses all storm warnings and lets the heart finally rest."
+        },
+        {
+          "uid": "saami_bhakti_be_049",
+          "sloka_num": 77,
+          "orig_sloka_num": 49,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 27,
+          "pdf_page": 536,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.27 (PDF p.536), Bhakti (Be) #49",
+          "variants_note": "Part 2 Bhakti (Be) #49 (#48 on p.535 deferred due to faded L3 ink)",
+          "lines_dev": [
+            "जंहिंखे रसु आयो, भारी भाउ भगति जो,",
+            "तंहिं मिली साध संगति सां, संसो मिटायो,",
+            "लंघी चढ़ियो लख ते, विरले वरायो,",
+            "सामी समायो, ॾिसी सभु आलम में।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁkhe rasu āyo, bhārī bhāu bhagati jo,",
+            "taṁhiṁ milī sādha saṁgati sāṁ, saṁso miṭāyo,",
+            "laṁghī caṛhiyo lakha te, virale varāyo,",
+            "sāmī samāyo, ɗisī sabhu ālama meṁ."
+          ],
+          "hi": [
+            "जिसे प्रेम-भक्ति का गहरा रस चखने को मिल गया,",
+            "उसने साधु-संगत में मिलकर अपना सारा संदेह मिटा दिया।",
+            "लाखों से पार ऊपर चढ़कर उस विरले ने लक्ष्य को पा लिया—",
+            "और सामी कहते हैं, पूरे संसार में उसी एक को देख वह स्वयं उसी में समा गया।"
+          ],
+          "en": [
+            "Who tasted the rich nectar of heartfelt devotion,",
+            "Met good company and dissolved every lingering doubt.",
+            "Crossing beyond a hundred thousand rungs, that rare soul climbed to the Goal—",
+            "Seeing the One in all the cosmos, says Saami, they merged right in."
+          ],
+          "poetic_hi": "जिसने चखा गहरा रस प्रेम-भक्ति वाला,\nसाधु-संगति में मिटा दिया संसो-भ्रम सारा;\nलाख लाँघ के चढ़ गया कोई विरला ही पार—\nसारे आलम में देख उसे सामी हुआ एकाकार।",
+          "poetic_en": "Whoever sipped the deeper draft of tender bhakti's grace,\nErased all doubt in company where kindly voices trace.\nStepping beyond a hundred thousand gates, rare winners climb—\nSee One across the cosmos, says Saami, merged past time.",
+          "explanation_hi": "भक्ति का रस जब सत्संग से जुड़ता है तो लाखों सीमाएँ पार कर सारा संसार एक ही स्वरूप में सिमट जाता है।",
+          "explanation_en": "Add good company to sincere bhakti, and one-pointed vision expands until cosmos and Self merge."
+        },
+        {
+          "uid": "saami_bhakti_be_050",
+          "sloka_num": 78,
+          "orig_sloka_num": 50,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 27,
+          "pdf_page": 536,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.27 (PDF p.536), Bhakti (Be) #50",
+          "variants_note": "apparatus: 'जंहिंजो (को)', 'बोरी भारु', 'लहरी (को)', 'हिन (को)'",
+          "lines_dev": [
+            "जिन जो मुंहु महबूब ॾे, से उरवार न पारि,",
+            "लती तन जो लखियो, जिते बेड़ी न भारि,",
+            "थड़ लहिरियूं लख तार, तनि नजरि न आयूं नैण रे।"
+          ],
+          "lines_roman": [
+            "jina jo muṁhu mahabūba ɗe, se uravāra na pāri,",
+            "latī tana jo lakhiyo, jite beṛī na bhāri,",
+            "thaṛa lahiriyūṁ lakha tāra, tani najari na āyūṁ naiṇa re."
+          ],
+          "hi": [
+            "जिनका मुख सदा अपने प्रियतम की ओर रहता है, वे न इस पार अटकते हैं न उस पार;",
+            "उन्हें वहीं की झलक मिल जाती है जहाँ न नाव की ज़रूरत है न बोझ की।",
+            "उनकी आँखों के सामने लाखों उफनती लहरों का ठौर भी कोई अस्तित्व नहीं रखता!"
+          ],
+          "en": [
+            "Whose faces turn steadily toward the Beloved belong neither to this shore nor that;",
+            "They glimpse the shoreless realm needing neither boat nor freight.",
+            "Before their gaze, even a hundred thousand towering waves vanish completely!"
+          ],
+          "poetic_hi": "जिनका मुख महबूब ओर, न इस पार न उस पार,\nपा लिया ऐसा घाट जहाँ न बेड़ी न कोई भार;\nलाखों उठती लहरें भी न तिनके आगे ठहरें—\nप्रेम-नज़र में सामी सब तरंगें एक ही लय में बहें।",
+          "poetic_en": "Whose gaze stays on the Beloved belongs to neither bank,\nThey found a place past ferryboat, freight, oar, and plank.\nA hundred thousand surging waves dissolve beneath that stare—\nNothing shakes an eye fixed deep beyond the storm out there.",
+          "explanation_hi": "'जिते बेड़ी न भारि'—परम तट वह नहीं जहाँ नाव से पहुँचे, बल्कि वह है जहाँ से नाव और लहर दोनों की चिंता खत्म हो जाए।",
+          "explanation_en": "Look solely at the Beloved, and both ferryboats and towering storms fade into backdrop."
+        },
+        {
+          "uid": "saami_bhakti_be_051",
+          "sloka_num": 79,
+          "orig_sloka_num": 51,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 27,
+          "pdf_page": 536,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.27 (PDF p.536), Bhakti (Be) #51",
+          "variants_note": "Part 2 Bhakti (Be) #51; classic patasha (sugar-drop) dissolving in water",
+          "lines_dev": [
+            "अची घरि वासो, सामी सुपिरिन कियो,",
+            "महबूबन जे मुंह खों, करियां कीअं पासो,",
+            "पाणु न रहियो पाण में, ॾिसी तमाशो,",
+            "जीअं पताशो, पाणीअ मंझि पाणी थियो।"
+          ],
+          "lines_roman": [
+            "acī ghari vāso, sāmī supirina kiyo,",
+            "mahabūbana je muṁha khoṁ, kariyāṁ kīaṁ pāso,",
+            "pāṇu na rahiyo pāṇa meṁ, ɗisī tamāśo,",
+            "jīaṁ patāśo, pāṇīa maṁjhi pāṇī thiyo."
+          ],
+          "hi": [
+            "सामी कहते हैं, प्रियतम ने स्वयं मेरे घर आकर डेरा डाल दिया;",
+            "अब मैं अपने महबूब के मुख से भला अपना मुँह कैसे फेरूँ?",
+            "यह अद्भुत तमाशा देख मेरा अपना आपा ही मुझमें न रहा—",
+            "जैसे पानी में घुलते ही बताशा स्वयं पानी ही हो जाता है!"
+          ],
+          "en": [
+            "The Beloved arrived and made a home right inside my house, says Saami;",
+            "How could I ever turn my face away from such a Beloved?",
+            "Watching this wondrous play, no separate self remained in me—",
+            "Just as a sugar-drop dissolves and turns wholly into water!"
+          ],
+          "poetic_hi": "मेरे घर ही आ बसे सामी आज मेरे दिलदार,\nकैसे मुख फेरूँ अब छोड़ ऐसा प्यार?\nतमाशा देख मेरा आपा मुझमें कहीं न रहा—\nजैसे घुलता बताशा पाणी में पाणी ही हो गया!",
+          "poetic_en": "Right inside my humble house the Friend took up a stay,\nHow could I ever tilt my face or wander off away?\nWatching this astonishing show, my 'self' slipped clean away—\nLike sugar-candy turning water inside the bright bay!",
+          "explanation_hi": "बताशा पानी में घुलकर पानी ही हो जाता है—भक्त और भगवान के एकाकार की सबसे मधुर भारतीय उपमा।",
+          "explanation_en": "Drop a sugar-puff in tea and watch separate shape vanish into sweetness: Saami's gentlest Advaita image."
+        },
+        {
+          "uid": "saami_bhakti_be_052",
+          "sloka_num": 80,
+          "orig_sloka_num": 52,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 28,
+          "pdf_page": 537,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.28 (PDF p.537), Bhakti (Be) #52",
+          "variants_note": "3-line sloka; app. 'वियो (को)', 'वेनो (को)'",
+          "lines_dev": [
+            "अगु न ॼाणुं ॼाण, न को साह बिही जो हिकड़ो,",
+            "लाई चसु चरियो करे, पोइ कढी वई पाण,",
+            "हाणे थियो लियो मंझि वठाण, पानी पांहिंजो पियो।"
+          ],
+          "lines_roman": [
+            "agu na ñāṇuṁ ñāṇa, na ko sāha bihī jo hikaṛo,",
+            "lāī casu cariyo kare, poi kaḍhī vaī pāṇa,",
+            "hāṇe thiyo liyo maṁjhi vaṭhāṇa, pānī pāṁhiṁjo piyo."
+          ],
+          "hi": [
+            "पहले न कोई ज्ञान की गुमान-भरी समझ थी, न एक क्षण बैठकर साँस लेने की ख़बर;",
+            "प्रेम की एक चिनगारी ने ऐसा बावली कर दिया कि 'मैं' को ही बाहर निकाल दिया।",
+            "अब तो वह अपने ही घर-ठिकाने (वठाण) में लीन होकर अपना ही अमृत-पानी पी रहा है!"
+          ],
+          "en": [
+            "First there was zero proud knowing, not even a single resting breath;",
+            "Then a spark of madness swept in and drove the ego out.",
+            "Now wholly absorbed inside its own abode, it drinks its own clear water!"
+          ],
+          "poetic_hi": "पहले थी न ज्ञान-समझ, न टिकने की कोइ साँस,\nप्रेम की चस ने बावला कर दूर करी सब फाँस;\nअब निज ही वठाण में लीन हो सामी आज—\nअपना पानी आप पीवे, पूरा हुआ सब काज।",
+          "poetic_en": "At first no clever knowing stirred, no pause to catch a breath,\nThen sudden love struck wild and flushed old ego out to death.\nNow tucked inside its native house, completely reconciled—\nIt drinks from its own crystal spring, quiet, whole, and mild.",
+          "explanation_hi": "'पानी पांहिंजो पियो'—बाहर की प्यास शांत होती है जब आत्मा अपने ही स्रोत से पीने लगे।",
+          "explanation_en": "No more begging wells down the road: awakening teaches you to drink straight from your own spring."
+        },
+        {
+          "uid": "saami_bhakti_be_053",
+          "sloka_num": 81,
+          "orig_sloka_num": 53,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 28,
+          "pdf_page": 537,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.28 (PDF p.537), Bhakti (Be) #53",
+          "variants_note": "fn.1 सरा = काना गाह जो किस्मु (reeds); fn.2 घुघ = मींह वस्यो (heavy rain/mist); fn.3 किरां = ओंदाही (darkness); fn.4 नांव = गोटु (village/refuge)",
+          "lines_dev": [
+            "लखीअ लधो नांव, अची दरि दोस्तन जे,",
+            "पिरिन धरियो पांहिंजो, निमाणीअ ते नांव,",
+            "सुका सरा सावा थिया, अऊं घुघ किरां,",
+            "अची तिरीस आउं, सामी सभ दुखन खों।"
+          ],
+          "lines_roman": [
+            "lakhīa ladho nāṁva, acī dari dostana je,",
+            "pirina dhariyo pāṁhiṁjo, nimāṇīa te nāṁva,",
+            "sukā sarā sāvā thiyā, aūṁ ghugha kirāṁ,",
+            "acī tirīsa āuṁ, sāmī sabha dukhana khoṁ."
+          ],
+          "hi": [
+            "प्रियतम के द्वार पर आकर इस विनीत आत्मा ने अपना सच्चा ठिकाना पा लिया;",
+            "प्रियतम ने स्वयं इस दीन-निमाणी पर अपनी कृपा का हाथ (नाम) रख दिया।",
+            "बरसते मेघों और अंधियारे के बीच सूखे सरकंडे फिर से हरे हो उठे—",
+            "सामी कहते हैं, अब मैं आकर सभी दुखों से पार तर गई!"
+          ],
+          "en": [
+            "Arriving at the Beloved's door, this humble soul found safe harbor;",
+            "The Friend bestowed His very Name upon the meek one.",
+            "Through rainclouds and dark gloom, dry withered reeds grew green again—",
+            "Now I have come and crossed clear past all sorrows, says Saami!"
+          ],
+          "poetic_hi": "दोस्तन के द्वारे आ इस दीन ने पाया ठाम,\nप्रियतम ने निमाणी पे आप धरा निज नाम;\nसूखे सरकंडे हरे हुए, बरसा कृपा का मेह—\nसामी सब दुखों से तिर गई, छूट गई सब देह।",
+          "poetic_en": "Arriving at the Beloved's door, the humble found a home,\nThe Friend inscribed His sheltering Name where barefoot wanderers roam.\nDry reeds turned green beneath soft rain across the darkened plain—\nI crossed right past all sorrows now, says Saami, free of pain.",
+          "explanation_hi": "प्रियतम की कृपा सूखे सरकंडों को फिर हरा कर देती है—सबसे निराश हृदय भी नवजीवन पा लेता है।",
+          "explanation_en": "Grace turns brown reeds emerald overnight; no heart is ever too dry for rain."
+        },
+        {
+          "uid": "saami_bhakti_be_054",
+          "sloka_num": 82,
+          "orig_sloka_num": 54,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 28,
+          "pdf_page": 537,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.28 (PDF p.537), Bhakti (Be) #54",
+          "variants_note": "3-line sloka; love-wine & Mihran ocean",
+          "lines_dev": [
+            "पियाली मंझूं प्रेम जी, दुखोथी दौलत,",
+            "पीतो जन भरि करे, से थिया मतारा मस्त,",
+            "से कचिनि कीन अखत, माहिजु थिया महराण में।"
+          ],
+          "lines_roman": [
+            "piyālī maṁjhūṁ prema jī, dukhothī daulata,",
+            "pīto jana bhari kare, se thiyā matārā masta,",
+            "se kacini kīna akhata, māhiju thiyā maharāṇa meṁ."
+          ],
+          "hi": [
+            "प्रेम के प्याले के भीतर ही अनमोल दौलत छिपी होती है;",
+            "जिन्होंने इसे भर-भरकर पिया, वे मतवाले और मस्त हो गए।",
+            "वे फिर कचहरी या लोक-कथाओं के चक्कर में नहीं फँसते—सागर (महराण) में मिलकर स्वयं सागर हो जाते हैं!"
+          ],
+          "en": [
+            "Inside the cup of love sits hidden treasure beyond price;",
+            "Those who filled and drank it deep became intoxicated with bliss.",
+            "No worldly claim binds them again—dissolved wholly into the boundless ocean (Mihran)!"
+          ],
+          "poetic_hi": "प्रेम के प्याले बीच ही सच्ची दौलत जान,\nजिन भर-भर पिया इसे, हुए मतवारे सुजान;\nदुनिया के झंझटों से सामी वे अब दूर हैं—\nमहराण सागर में समा, आनंद से भरपूर हैं।",
+          "poetic_en": "Inside love's modest earthenware sits wealth no mint can hold,\nWho filled the brim and drank it deep grew luminous and bold.\nNo petty trial holds them down, no courtroom, bell, or pen—\nDissolved inside the Mihran sea, at home for good again.",
+          "explanation_hi": "'पियाली मंझूं प्रेम जी'—तीन पंक्तियों में प्रेम की मस्ती और महासागर में विलय का सुंदर चित्र।",
+          "explanation_en": "Three compact lines: drink love's modest cup and watch your drop join the Mihran ocean."
+        },
+        {
+          "uid": "saami_bhakti_be_055",
+          "sloka_num": 83,
+          "orig_sloka_num": 55,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 29,
+          "pdf_page": 538,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.29 (PDF p.538), Bhakti (Be) #55",
+          "variants_note": "fn.1 बा-हाल (soundly, truly); fn.2 आमो (tiny speck); fn.3 निशान; fn.4 जरो (atom); app. 'तंहिंजी (को)', 'जगत (को)', 'बे-हाल (को)'",
+          "lines_dev": [
+            "बंदगी बा-हाल, करोड़न मंझूं को करे,",
+            "मिटियो जंहिंजे मन मां, सामी जग जंजालु,",
+            "रहियो न रतीअ जेतरी, हिन मथे रति रवालु,",
+            "मंझी हाल निहालु, मिली थियो महबूब सां।"
+          ],
+          "lines_roman": [
+            "baṁdagī bā-hāla, karoṛana maṁjhūṁ ko kare,",
+            "miṭiyo jaṁhiṁje mana māṁ, sāmī jaga jaṁjālu,",
+            "rahiyo na ratīa jetarī, hina mathe rati ravālu,",
+            "maṁjhī hāla nihālu, milī thiyo mahabūba sāṁ."
+          ],
+          "hi": [
+            "करोड़ों में कोई एक ही सच्चे दिल और सचेत भाव से बंदगी करता है,",
+            "जिसके मन से, सामी कहते हैं, जगत का सारा जंजाल मिट गया।",
+            "उसके भीतर रत्ती भर या अणु भर भी मैल और निशान नहीं बचता—",
+            "अपने आनंद में निहाल होकर वह सीधे प्रियतम से मिल जाता है!"
+          ],
+          "en": [
+            "Scarcely one in millions performs worship whole and true,",
+            "Whose mind has cleared away, says Saami, all the world's entanglements.",
+            "Not a grain or speck of dust remains upon that brow—",
+            "Radiant in blissful grace, they merge straight into the Beloved!"
+          ],
+          "poetic_hi": "सच्ची बंदगी बा-हाल करोड़ों में कोइ करे,\nजिसके मन से सामी जग-जंजाल मिट झरे;\nरत्ती भर भी न रहे उस पे मैल या निशान—\nहाल-निहाल हो मिले महबूब से सुजान।",
+          "poetic_en": "One soul in millions worships clean with living, open breath,\nUntangled from the market's knots and quieted of death.\nNot one red speck of clinging dust stays clinging to their crown—\nGlowing bright with blissful peace, the Beloved takes them home.",
+          "explanation_hi": "'बंदगी बा-हाल'—सिर्फ रस्म-अदायगी नहीं, बल्कि जंजाल-रहित सचेत हृदय की जीवित उपासना।",
+          "explanation_en": "'Bandagi ba-hal' contrasts living, uncluttered worship with mechanical routine."
+        },
+        {
+          "uid": "saami_bhakti_be_056",
+          "sloka_num": 84,
+          "orig_sloka_num": 56,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 29,
+          "pdf_page": 538,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.29 (PDF p.538), Bhakti (Be) #56",
+          "variants_note": "app. 'तुंहींजी (को)', 'रचियो (को)'; giant banyan tree metaphor",
+          "lines_dev": [
+            "जागीयो भगति अंकूरु, वरखा सां गुरूअ जी,",
+            "सो वधी बोड़ बिरछु थियो, दह दिसां भरपूरु,",
+            "तंहिं साखी फलु लगो, अनीह आतम सूरु,",
+            "हाजिरा हजूरु, सामी ॾिसी न रहियो।"
+          ],
+          "lines_roman": [
+            "jāgīyo bhagati aṁkūru, varakhā sāṁ gurūa jī,",
+            "so vadhī boṛa birachu thiyo, daha disāṁ bharapūru,",
+            "taṁhiṁ sākhī phalu lago, anīha ātama sūru,",
+            "hājirā hajūru, sāmī ɗisī na rahiyo."
+          ],
+          "hi": [
+            "गुरु-कृपा की वर्षा से भीतर भक्ति का अंकुर फूटकर जाग उठा,",
+            "और बढ़ते-बढ़ते दसों दिशाओं में फैला विशाल वट-वृक्ष (बोड़) बन गया।",
+            "उस पर अद्वितीय आत्म-सूर्य रूपी साक्षी-फल लगा—",
+            "तब सामी कहते हैं, प्रत्यक्ष उपस्थित प्रभु को देख कुछ और शेष ही न रहा!"
+          ],
+          "en": [
+            "By the Guru's rain, devotion's tender sprout awoke within,",
+            "Growing into a mighty banyan tree filling all ten directions.",
+            "On its branches ripened the Witness-fruit, the matchless sun of Self—",
+            "Seeing the Lord vividly present, says Saami, nothing else remained!"
+          ],
+          "poetic_hi": "गुरु-कृपा की बरखा से भक्ति-अंकुर जाग उठा,\nबढ़के बना विशाल बड़, दसों दिश में छाया घना;\nउस पे लगा साखी फल, अनुपम आतम-सूर—\nसामी हाज़िर-हज़ूर देख, मिटा हर दूर-दस्तूर।",
+          "poetic_en": "The Guru's rain woke bhakti's shoot straight through the quiet loam,\nIt swelled into a banyan filling all ten quarters home.\nIts branches bore the Witness fruit, the matchless sun inside—\nBefore the vivid Present Lord, says Saami, all else died.",
+          "explanation_hi": "गुरु की कृपा बरसात है, भक्ति का नन्हा अंकुर विशाल वट-वृक्ष बनता है और उस पर आत्म-सूर्य का फल लगता है।",
+          "explanation_en": "Rain, sprout, ten-direction banyan, solar fruit: Saami's sweeping picture of how devotion matures."
+        },
+        {
+          "uid": "saami_bhakti_be_057",
+          "sloka_num": 85,
+          "orig_sloka_num": 57,
+          "sub_section": "Bhakti (Be)",
+          "book_page": 29,
+          "pdf_page": 538,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.29 (PDF p.538), Bhakti (Be) #57",
+          "variants_note": "3-line finale; fn.5 तोॾी = राग जो किस्मु (Raga Todi); closes Bhakti chapter!",
+          "lines_dev": [
+            "कतण जी कोढी, अंतु अबोली न करे,",
+            "सामी सदाई रहे, आंगण में ओधी,",
+            "तंदु तंदु सां तोॾी, ॻाल्ह गैर कढी करे।"
+          ],
+          "lines_roman": [
+            "kataṇa jī koḍhī, aṁtu abolī na kare,",
+            "sāmī sadāī rahe, āṁgaṇa meṁ odhī,",
+            "taṁdu taṁdu sāṁ toḍī, ɠālha gaira kaḍhī kare."
+          ],
+          "hi": [
+            "सच्ची कताई करने वाली (भक्त) कभी भी काम छोड़ अबोली (अहंकार से मूक) नहीं होती;",
+            "सामी कहते हैं, वह सदा अपने आँगन में झुककर नम्रता से सूत कातती रहती है—",
+            "और पराए भेद-विचार निकालकर एक-एक तागा तोड़ी राग की तान में जोड़ती रहती है!"
+          ],
+          "en": [
+            "The eager spinner never quits or turns proudly silent,",
+            "Humbly bent in her own courtyard, says Saami, she keeps spinning—",
+            "Clearing every thought of 'other,' she weaves thread after thread in Raga Todi!"
+          ],
+          "poetic_hi": "सूत कातणे वाली सच्ची, कधी न हो उदास,\nसामी अपने आँगन में झुकी करे अभ्यास;\nगैर-भेद सब निकाल के, जोड़े इक-इक तार—\nतोड़ी राग में गाए नाम, निज चरखे की झंकार।",
+          "poetic_en": "The ardent spinner never sulks or lays her wheel away,\nBent humbly in her courtyard, she keeps spinning day by day.\nClearing out all thoughts of 'other,' fiber joins to thread—\nSinging morning Raga Todi till every knot is shed.",
+          "explanation_hi": "भक्ति अंग का मधुर समापन: चरखा कातने वाली की लगन, आँगन की विनम्रता और सुबह के तोड़ी राग की लय।",
+          "explanation_en": "Closing Bhakti: humble courtyard spinning turning each breath into morning Raga Todi."
         }
       ]
     },
