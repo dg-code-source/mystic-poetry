@@ -1,0 +1,58 @@
+{
+  "uid": "kabir_pad_example",
+  "genre": "pad",
+  "scope": "canonical_core",
+  "title": "पद: राग गौड़ी",
+  "theme": "उदाहरण विषय",
+  "theme_en": "Example theme",
+  "canonical_order": 1,
+  "lines": [
+    "उदाहरण पंक्ति एक।",
+    "उदाहरण पंक्ति दो॥",
+    "— [पद 1]"
+  ],
+  "sources": [
+    {
+      "collection": "gv_pad",
+      "ref": "Pad-Raag-Gaudi-Bhakt-Kabir-Ji.html#1",
+      "score": 1.0
+    }
+  ],
+  "compositions": [
+    {
+      "composition_id": "gv_pad_gaudi_1",
+      "order": 1,
+      "title": "गौड़ी 1",
+      "raag_key": "gaudi",
+      "pad_number": 1,
+      "source_ref": "गौड़ी 1",
+      "lines": [
+        "उदाहरण पंक्ति एक।",
+        "उदाहरण पंक्ति दो॥"
+      ],
+      "sources": [
+        {
+          "collection": "gv_pad",
+          "ref": "Pad-Raag-Gaudi-Bhakt-Kabir-Ji.html#1"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "tipani",
+      "text": "उदाहरण टिप्पणी",
+      "source_ref": "Pad-Raag-Gaudi-Bhakt-Kabir-Ji.html#1"
+    }
+  ],
+  "variants": [
+    {
+      "kind": "text_variant",
+      "text": "उदाहरण पाठांतर",
+      "source_ref": "Pad-Raag-Gaudi-Bhakt-Kabir-Ji.html#1"
+    }
+  ],
+  "legacy_uids": [
+    "kabir_pad_legacy_example"
+  ]
+}

@@ -1,0 +1,460 @@
+# -*- coding: utf-8 -*-
+"""Canonical schema, target constants, and validators for Kabir Option A.
+
+This module is the Phase 0 contract for the deterministic pipeline. Extraction,
+reconciliation, migration, and publication scripts in later phases import these
+constants and validators so every stage agrees on IDs, provenance, scope, and
+target counts.
+
+No external dependencies (stdlib only).
+"""
+
+from __future__ import annotations
+
+from typing import Any, Iterable, Mapping, MutableMapping, Sequence
+
+SCHEMA_VERSION = "1.0"
+
+# ---------------------------------------------------------------------------
+# Enumerations
+# ---------------------------------------------------------------------------
+
+WORK_GENRES = ("shabad", "salok", "doha", "ramaini", "sakhi", "pad")
+
+SCOPES = ("canonical_core", "parishisht_unique", "supplemental_popular")
+
+SOURCE_COLLECTIONS = (
+    "sggs_shabad",
+    "sggs_salok",
+    "sggs_salok_supplement",
+    "gv_pad",
+    "gv_sakhi",
+    "gv_ramaini",
+    "pad_parishisht",
+    "sakhi_parishisht",
+    "popular_doha",
+)
+
+NOTE_KINDS = (
+    "tipani",
+    "note",
+    "kha_prati",
+    "editorial",
+    "ocr",
+    "source_note",
+)
+
+VARIANT_KINDS = (
+    "text_variant",
+    "kha_prati_extra_pad",
+    "kha_prati_extra_sakhi",
+    "duplicate_note",
+    "other",
+)
+
+# ---------------------------------------------------------------------------
+# Frozen Option A targets (source baseline)
+# ---------------------------------------------------------------------------
+
+TARGET_SGGS_SHABAD_COUNT = 150
+TARGET_SGGS_SHABAD_UNNUMBERED_NUMBERS = (26,)
+
+TARGET_SGGS_SALOK_CANONICAL_COUNT = 243
+TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT = 2
+TARGET_SGGS_SALOK_TOTAL_RECORDS = 245
+
+# Canonical saloks in the Salok Kabir section attributed to other authors.
+# These remain in canonical sequence with attribution metadata but are excluded
+# from Kabir-authored counts.
+OTHER_AUTHOR_SALOKS = {
+    212: {
+        "author": "Nama",
+        "evidence": "नामा ... कहै तिलोचनु",
+        "note": "Non-Kabir author salok included in the Salok Kabir sequence.",
+    },
+    213: {
+        "author": "Nama",
+        "evidence": "नामा कहै तिलोचना",
+        "note": "Non-Kabir author salok included in the Salok Kabir sequence.",
+    },
+    220: {
+        "author": "Guru Amar Das (Mahalla 3)",
+        "evidence": "मः ३ ... नानक",
+        "note": "Mahalla 3 salok included in the Salok Kabir sequence.",
+    },
+    242: {
+        "author": "Ravidas",
+        "evidence": "सति भाखै रविदास",
+        "note": "Non-Kabir author salok included in the Salok Kabir sequence.",
+    },
+}
+
+TARGET_GV_PAD_RAAG_COUNT = 17
+TARGET_GV_MAIN_PAD_COUNT = 404  # 403 numbered across 16 raags + Suho #1
+TARGET_GV_KHA_PRATI_PAD_NOTE_COUNT = 4
+TARGET_GV_KHA_PRATI_PAD_NOTE_REFS = (
+    "gaudi:6",
+    "gaudi:42",
+    "gaudi:130",
+    "asavari:250",
+)
+
+# Canonical TOC order and per-raag main-pad counts.
+# Each raag has one grouped reader work; compositions live inside it.
+GV_PAD_RAAG_TARGETS = (
+    {"key": "gaudi", "title_hi": "राग गौड़ी", "main_count": 152, "serial_range": "1–152"},
+    {"key": "ramkali", "title_hi": "राग रामकली", "main_count": 49, "serial_range": "153–201"},
+    {"key": "asavari", "title_hi": "राग आसावरी", "main_count": 60, "serial_range": "202–261"},
+    {"key": "sorath", "title_hi": "राग सोरठि", "main_count": 38, "serial_range": "262–299"},
+    {"key": "kedaro", "title_hi": "राग केदारौ", "main_count": 20, "serial_range": "300–319"},
+    {"key": "maru", "title_hi": "राग मारू", "main_count": 3, "serial_range": "320–322"},
+    {"key": "todi", "title_hi": "राग टोड़ी", "main_count": 2, "serial_range": "323–324"},
+    {"key": "bhairun", "title_hi": "राग भैरूँ", "main_count": 37, "serial_range": "325–361"},
+    {"key": "bilawal", "title_hi": "राग बिलावल", "main_count": 12, "serial_range": "362–373"},
+    {"key": "lalit", "title_hi": "राग ललित", "main_count": 3, "serial_range": "374–376"},
+    {"key": "basant", "title_hi": "राग बसंत", "main_count": 13, "serial_range": "377–389"},
+    {"key": "mali_gaudi", "title_hi": "राग माली गौड़ी", "main_count": 3, "serial_range": "390–392"},
+    {"key": "kalyan", "title_hi": "राग कल्याण", "main_count": 1, "serial_range": "393"},
+    {"key": "sarang", "title_hi": "राग सारंग", "main_count": 2, "serial_range": "394–395"},
+    {"key": "malar", "title_hi": "राग मलार", "main_count": 2, "serial_range": "396–397"},
+    {"key": "dhanasri", "title_hi": "राग धनाश्री", "main_count": 6, "serial_range": "398–403"},
+    {"key": "suho", "title_hi": "राग सूहौ", "main_count": 1, "serial_range": "1"},
+)
+
+GV_PAD_RAAG_KEYS = tuple(item["key"] for item in GV_PAD_RAAG_TARGETS)
+
+TARGET_GV_SAKHI_ANG_COUNT = 59
+# Frozen after Phase 1 clean extraction; legacy 935 includes notes/OCR.
+TARGET_GV_MAIN_SAKHI_COUNT: int | None = None
+
+TARGET_GV_RAMAINI_COUNT = 7
+GV_RAMAINI_TARGETS = (
+    {"key": "granth_bavani", "title_hi": "ग्रंथ बावनी"},
+    {"key": "satpadi", "title_hi": "सतपदी रमैणी"},
+    {"key": "badi_ashtapadi", "title_hi": "बड़ी अष्टपदी रमैणी"},
+    {"key": "dupadi", "title_hi": "दुपदी रमैणी"},
+    {"key": "ashtapadi", "title_hi": "अष्टपदी रमैणी"},
+    {"key": "barahpadi", "title_hi": "बारहपदी रमैणी"},
+    {"key": "chaupadi", "title_hi": "चौपदी रमैणी"},
+)
+
+TARGET_PAD_PARISHISHT_COUNT = 221
+TARGET_SAKHI_PARISHISHT_COUNT = 192
+TARGET_POPULAR_DOHA_COUNT = 84
+
+
+class SchemaError(ValueError):
+    """Raised when a canonical record violates the Option A schema."""
+
+
+# ---------------------------------------------------------------------------
+# Low-level helpers
+# ---------------------------------------------------------------------------
+
+
+def _is_nonempty_str(value: Any) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _require_str(obj: Mapping[str, Any], key: str, *, where: str) -> str:
+    value = obj.get(key)
+    if not _is_nonempty_str(value):
+        raise SchemaError(f"{where}: '{key}' must be a non-empty string")
+    return value
+
+
+def _require_positive_int(obj: Mapping[str, Any], key: str, *, where: str) -> int:
+    value = obj.get(key)
+    if not isinstance(value, int) or isinstance(value, bool) or value < 1:
+        raise SchemaError(f"{where}: '{key}' must be a positive integer")
+    return value
+
+
+def _require_list(obj: Mapping[str, Any], key: str, *, where: str) -> list[Any]:
+    value = obj.get(key)
+    if not isinstance(value, list):
+        raise SchemaError(f"{where}: '{key}' must be a list")
+    return value
+
+
+def _validate_string_list(value: Any, *, where: str, field: str, nonempty: bool = False) -> list[str]:
+    if not isinstance(value, list):
+        raise SchemaError(f"{where}: '{field}' must be a list")
+    for index, item in enumerate(value):
+        if not _is_nonempty_str(item):
+            raise SchemaError(f"{where}: {field}[{index}] must be a non-empty string")
+    if nonempty and not value:
+        raise SchemaError(f"{where}: '{field}' must not be empty")
+    return value
+
+
+def _validate_optional_string_list(obj: Mapping[str, Any], key: str, *, where: str) -> None:
+    if key in obj:
+        _validate_string_list(obj[key], where=where, field=key)
+
+
+# ---------------------------------------------------------------------------
+# Record validators
+# ---------------------------------------------------------------------------
+
+
+def validate_provenance(entry: Any, *, where: str = "provenance") -> dict[str, Any]:
+    if not isinstance(entry, dict):
+        raise SchemaError(f"{where}: provenance entry must be an object")
+    collection = entry.get("collection")
+    if collection not in SOURCE_COLLECTIONS:
+        raise SchemaError(
+            f"{where}: invalid source collection {collection!r}; expected one of {SOURCE_COLLECTIONS}"
+        )
+    _require_str(entry, "ref", where=where)
+    if "score" in entry:
+        score = entry["score"]
+        if not isinstance(score, (int, float)) or isinstance(score, bool) or not (0.0 <= float(score) <= 1.0):
+            raise SchemaError(f"{where}: 'score' must be a number between 0 and 1")
+    return entry
+
+
+def validate_sources(sources: Any, *, where: str) -> list[dict[str, Any]]:
+    if not isinstance(sources, list) or not sources:
+        raise SchemaError(f"{where}: 'sources' must be a non-empty list")
+    for index, entry in enumerate(sources):
+        validate_provenance(entry, where=f"{where}.sources[{index}]")
+    return sources
+
+
+def validate_note(note: Any, *, where: str = "note") -> dict[str, Any]:
+    if not isinstance(note, dict):
+        raise SchemaError(f"{where}: note must be an object")
+    kind = note.get("kind")
+    if kind not in NOTE_KINDS:
+        raise SchemaError(f"{where}: invalid note kind {kind!r}; expected one of {NOTE_KINDS}")
+    _require_str(note, "text", where=where)
+    if "source_ref" in note:
+        _require_str(note, "source_ref", where=where)
+    return note
+
+
+def validate_notes(notes: Any, *, where: str) -> list[dict[str, Any]]:
+    if not isinstance(notes, list):
+        raise SchemaError(f"{where}: 'notes' must be a list")
+    for index, note in enumerate(notes):
+        validate_note(note, where=f"{where}.notes[{index}]")
+    return notes
+
+
+def validate_variant(variant: Any, *, where: str = "variant") -> dict[str, Any]:
+    if not isinstance(variant, dict):
+        raise SchemaError(f"{where}: variant must be an object")
+    kind = variant.get("kind")
+    if kind not in VARIANT_KINDS:
+        raise SchemaError(f"{where}: invalid variant kind {kind!r}; expected one of {VARIANT_KINDS}")
+    _require_str(variant, "text", where=where)
+    for optional in ("source_ref", "related_to", "note"):
+        if optional in variant:
+            _require_str(variant, optional, where=where)
+    return variant
+
+
+def validate_variants(variants: Any, *, where: str) -> list[dict[str, Any]]:
+    if not isinstance(variants, list):
+        raise SchemaError(f"{where}: 'variants' must be a list")
+    for index, variant in enumerate(variants):
+        validate_variant(variant, where=f"{where}.variants[{index}]")
+    return variants
+
+
+def validate_attribution(attribution: Any, *, where: str = "attribution") -> dict[str, Any]:
+    if not isinstance(attribution, dict):
+        raise SchemaError(f"{where}: attribution must be an object")
+    _require_str(attribution, "author", where=where)
+    _require_str(attribution, "evidence", where=where)
+    if "note" in attribution:
+        _require_str(attribution, "note", where=where)
+    return attribution
+
+
+def _validate_line_lengths(record: Mapping[str, Any], *, where: str) -> None:
+    lines = record.get("lines")
+    if not isinstance(lines, list):
+        return
+    for key in (
+        "hindi_gloss",
+        "english_gloss",
+        "hindi_line_translations",
+        "english_line_translations",
+    ):
+        if key in record:
+            value = record[key]
+            if not isinstance(value, list) or len(value) != len(lines):
+                raise SchemaError(f"{where}: '{key}' length must equal lines length ({len(lines)})")
+
+
+def validate_composition(
+    composition: Any,
+    *,
+    where: str = "composition",
+    seen_ids: set[str] | None = None,
+) -> dict[str, Any]:
+    if not isinstance(composition, dict):
+        raise SchemaError(f"{where}: composition must be an object")
+    composition_id = _require_str(composition, "composition_id", where=where)
+    if seen_ids is not None:
+        if composition_id in seen_ids:
+            raise SchemaError(f"{where}: duplicate composition_id {composition_id!r}")
+        seen_ids.add(composition_id)
+    _require_positive_int(composition, "order", where=where)
+    lines = composition.get("lines")
+    _validate_string_list(lines, where=where, field="lines", nonempty=True)
+    if "title" in composition:
+        _require_str(composition, "title", where=where)
+    if "source_ref" in composition:
+        _require_str(composition, "source_ref", where=where)
+    if "raag_key" in composition:
+        if composition["raag_key"] not in GV_PAD_RAAG_KEYS:
+            raise SchemaError(f"{where}: invalid raag_key {composition['raag_key']!r}")
+    if "pad_number" in composition:
+        _require_positive_int(composition, "pad_number", where=where)
+    if "sources" in composition:
+        validate_sources(composition["sources"], where=where)
+    if "notes" in composition:
+        validate_notes(composition["notes"], where=where)
+    if "variants" in composition:
+        validate_variants(composition["variants"], where=where)
+    if "attribution" in composition and composition["attribution"] is not None:
+        validate_attribution(composition["attribution"], where=f"{where}.attribution")
+    _validate_line_lengths(composition, where=where)
+    return composition
+
+
+def validate_work(work: Any, *, where: str = "work") -> dict[str, Any]:
+    if not isinstance(work, dict):
+        raise SchemaError(f"{where}: work must be an object")
+    uid = _require_str(work, "uid", where=where)
+    where = f"work[{uid}]"
+    if not uid.startswith("kabir_"):
+        raise SchemaError(f"{where}: uid must start with 'kabir_'")
+    genre = work.get("genre")
+    if genre not in WORK_GENRES:
+        raise SchemaError(f"{where}: invalid genre {genre!r}; expected one of {WORK_GENRES}")
+    scope = work.get("scope")
+    if scope not in SCOPES:
+        raise SchemaError(f"{where}: invalid scope {scope!r}; expected one of {SCOPES}")
+    _require_str(work, "title", where=where)
+    for optional in ("theme", "theme_en", "first_line", "commentary"):
+        if optional in work:
+            if not isinstance(work[optional], str):
+                raise SchemaError(f"{where}: '{optional}' must be a string")
+    lines = work.get("lines")
+    _validate_string_list(lines, where=where, field="lines", nonempty=True)
+    validate_sources(work.get("sources"), where=where)
+    _require_positive_int(work, "canonical_order", where=where)
+
+    if "notes" in work:
+        validate_notes(work["notes"], where=where)
+    if "variants" in work:
+        validate_variants(work["variants"], where=where)
+    if "attribution" in work and work["attribution"] is not None:
+        validate_attribution(work["attribution"], where=f"{where}.attribution")
+    if "legacy_uids" in work:
+        legacy = _validate_string_list(work["legacy_uids"], where=where, field="legacy_uids")
+        if len(set(legacy)) != len(legacy):
+            raise SchemaError(f"{where}: duplicate legacy_uids entries")
+        if uid in legacy:
+            raise SchemaError(f"{where}: legacy_uids must not include the canonical uid itself")
+    if "compositions" in work:
+        compositions = work["compositions"]
+        if not isinstance(compositions, list):
+            raise SchemaError(f"{where}: 'compositions' must be a list")
+        seen_ids: set[str] = set()
+        seen_orders: set[int] = set()
+        for index, composition in enumerate(compositions):
+            validate_composition(
+                composition,
+                where=f"{where}.compositions[{index}]",
+                seen_ids=seen_ids,
+            )
+            order = composition["order"]
+            if order in seen_orders:
+                raise SchemaError(f"{where}: duplicate composition order {order}")
+            seen_orders.add(order)
+
+    _validate_line_lengths(work, where=where)
+    return work
+
+
+def validate_works(works: Any) -> list[dict[str, Any]]:
+    if not isinstance(works, list):
+        raise SchemaError("works must be a list")
+    seen: set[str] = set()
+    for index, work in enumerate(works):
+        validate_work(work, where=f"work[{index}]")
+        uid = work["uid"]
+        if uid in seen:
+            raise SchemaError(f"duplicate canonical uid {uid!r}")
+        seen.add(uid)
+    return works
+
+
+def validate_legacy_uid_map(
+    mapping: Any,
+    *,
+    known_uids: Iterable[str] | None = None,
+) -> dict[str, str]:
+    """Validate legacy -> canonical UID aliases.
+
+    Many legacy UIDs may point to the same canonical work. Targets must differ
+    from their source key. If known_uids is supplied, all targets must exist.
+    """
+    if not isinstance(mapping, dict):
+        raise SchemaError("legacy_uid_map must be an object")
+    known = set(known_uids) if known_uids is not None else None
+    result: dict[str, str] = {}
+    for legacy_uid, canonical_uid in mapping.items():
+        if not _is_nonempty_str(legacy_uid):
+            raise SchemaError("legacy_uid_map: keys must be non-empty strings")
+        if not _is_nonempty_str(canonical_uid):
+            raise SchemaError(f"legacy_uid_map[{legacy_uid!r}]: target must be a non-empty string")
+        if legacy_uid == canonical_uid:
+            raise SchemaError(f"legacy_uid_map[{legacy_uid!r}]: alias must not map to itself")
+        if known is not None and canonical_uid not in known:
+            raise SchemaError(
+                f"legacy_uid_map[{legacy_uid!r}]: target {canonical_uid!r} is not a known canonical uid"
+            )
+        result[legacy_uid] = canonical_uid
+    return result
+
+
+# ---------------------------------------------------------------------------
+# Small census helpers (used by tests and later phases)
+# ---------------------------------------------------------------------------
+
+
+def target_gv_main_pad_count() -> int:
+    return sum(item["main_count"] for item in GV_PAD_RAAG_TARGETS)
+
+
+def target_sggs_salok_record_count() -> int:
+    return TARGET_SGGS_SALOK_CANONICAL_COUNT + TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT
+
+
+def validate_target_constants() -> None:
+    """Self-check the frozen target tables for arithmetic/ordering errors."""
+    if len(GV_PAD_RAAG_TARGETS) != TARGET_GV_PAD_RAAG_COUNT:
+        raise SchemaError("GV_PAD_RAAG_TARGETS count disagrees with TARGET_GV_PAD_RAAG_COUNT")
+    if len(set(GV_PAD_RAAG_KEYS)) != len(GV_PAD_RAAG_KEYS):
+        raise SchemaError("GV_PAD_RAAG_TARGETS contains duplicate keys")
+    if target_gv_main_pad_count() != TARGET_GV_MAIN_PAD_COUNT:
+        raise SchemaError(
+            f"GV_PAD_RAAG_TARGETS main counts sum to {target_gv_main_pad_count()}, "
+            f"expected {TARGET_GV_MAIN_PAD_COUNT}"
+        )
+    if len(GV_RAMAINI_TARGETS) != TARGET_GV_RAMAINI_COUNT:
+        raise SchemaError("GV_RAMAINI_TARGETS count disagrees with TARGET_GV_RAMAINI_COUNT")
+    if target_sggs_salok_record_count() != TARGET_SGGS_SALOK_TOTAL_RECORDS:
+        raise SchemaError("salok target counts disagree with TARGET_SGGS_SALOK_TOTAL_RECORDS")
+    if set(OTHER_AUTHOR_SALOKS) != {212, 213, 220, 242}:
+        raise SchemaError("OTHER_AUTHOR_SALOKS must contain exactly saloks 212, 213, 220, 242")
+    for record in list(OTHER_AUTHOR_SALOKS.values()):
+        validate_attribution(record)
+    if len(TARGET_GV_KHA_PRATI_PAD_NOTE_REFS) != TARGET_GV_KHA_PRATI_PAD_NOTE_COUNT:
+        raise SchemaError("Kha-prati note refs count disagrees with target count")
