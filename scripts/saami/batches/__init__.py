@@ -95,4 +95,10 @@ BATCH_MODULES: list[str] = [
     "sika_alif_25_47",
     "sika_alif_48_65",
     "sika_be_01_24",
+    "prema_alif_01_24",
+    "prema_alif_25_48",
+    "prema_alif_49_72",
+    "prema_alif_73_87",
+    "prema_be_01_24",
+    "prema_be_25_46",
 ]

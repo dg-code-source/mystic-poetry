@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "primary_source_id": "san_0570",
-  "total_chapters": 21,
+  "total_chapters": 22,
   "parts": {
     "1": {
       "title_hi": "भाग पहला",
@@ -192,6 +192,17 @@
     },
     {
       "order": 14,
+      "id": "prema",
+      "part": 2,
+      "label_hi": "प्रेम",
+      "label_en": "Prema (Divine Love)",
+      "pdf_start": 569,
+      "pdf_end": 613,
+      "status": "complete",
+      "notes": "COMPLETE: standalone 45-page chapter in san_0570 Part 2 (Alif #1-87 + Be #1-46; Be #44 doublet of Alif #3 omitted = 132 slokas)"
+    },
+    {
+      "order": 15,
       "id": "nehu",
       "part": 2,
       "label_hi": "नेहु",
@@ -201,7 +212,7 @@
       "status": "planned"
     },
     {
-      "order": 15,
+      "order": 16,
       "id": "mahabbat",
       "part": 2,
       "label_hi": "महब्बत",
@@ -212,7 +223,7 @@
       "status": "pilot_planned"
     },
     {
-      "order": 16,
+      "order": 17,
       "id": "ishq_ashiq",
       "part": 2,
       "label_hi": "इश्क़ / आशिक़",
@@ -222,7 +233,7 @@
       "status": "planned"
     },
     {
-      "order": 17,
+      "order": 18,
       "id": "suhagani",
       "part": 2,
       "label_hi": "सुहागणि",
@@ -233,7 +244,7 @@
       "status": "pilot_planned"
     },
     {
-      "order": 18,
+      "order": 19,
       "id": "lakhan",
       "part": 2,
       "label_hi": "लखण",
@@ -243,7 +254,7 @@
       "status": "planned"
     },
     {
-      "order": 19,
+      "order": 20,
       "id": "dardvand",
       "part": 2,
       "label_hi": "दर्दवंद",
@@ -254,7 +265,7 @@
       "status": "planned"
     },
     {
-      "order": 20,
+      "order": 21,
       "id": "avadhut",
       "part": 2,
       "label_hi": "अवधूत",
@@ -264,7 +275,7 @@
       "status": "planned"
     },
     {
-      "order": 21,
+      "order": 22,
       "id": "sant",
       "part": 2,
       "label_hi": "संत",

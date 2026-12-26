@@ -319,5 +319,26 @@ window.SAAMI_MANIFEST = [
       "सद्गुरु",
       "part-2"
     ]
+  },
+  {
+    "uid": "saami_ang_16_prema",
+    "poet": "saami",
+    "genre": "prema",
+    "genre_label": "प्रेम (अलिफ़/बे)",
+    "id": 16,
+    "title": "प्रेम (Prema — Divine Love)",
+    "theme": "ईश्वरीय प्रेम, कृष्ण-मुरली, नामदेव-कबीर-रविदास साक्षी, हीर-रांझा, बेगमपुरा और अद्वैत समर्पण के 132 प्रमाणित श्लोक।",
+    "theme_en": "132 authenticated slokas on divine love, Krishna's flute, Namdev-Kabir-Ravidas witness, Heer-Ranjha, Begampura, and union.",
+    "first_line": "आउ त पियारियां, भरी पियालो प्रेम जो,",
+    "sloka_count": 132,
+    "data_url": "data/saami/chapters/saami_ang_16_prema.js",
+    "tags": [
+      "प्रेम",
+      "मुरली",
+      "विरह",
+      "समर्पण",
+      "अद्वैत",
+      "part-2"
+    ]
   }
 ];
