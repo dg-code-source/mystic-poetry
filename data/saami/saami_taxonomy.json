@@ -240,10 +240,10 @@
       "part": 2,
       "label_hi": "सुहागणि",
       "label_en": "Suhagani (The Blessed Bride-Soul)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "notes": "PDF pp.780-781 (book pp.271-272) confirmed inside Suhagani #10-15",
-      "status": "pilot_planned"
+      "pdf_start": 777,
+      "pdf_end": 791,
+      "notes": "COMPLETE: Alif #1-32 (incl. 9 pilot #10-18) + Be #1-11 = 43 verified slokas",
+      "status": "complete"
     },
     {
       "order": 19,

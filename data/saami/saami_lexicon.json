@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "language": "Sindhi (Devanagari NFC, Unicode 5.0 implosives)",
-  "total_entries": 8668,
-  "verified_pool_coverage": "8666/8666 (100%)",
+  "total_entries": 8758,
+  "verified_pool_coverage": "8756/8756 (100%)",
   "entries": {
     "अंकूरु": {
       "roman": "aṁkūru",
@@ -1659,6 +1659,11 @@
       "hi": "आकाश, गगन",
       "en": "sky, firmament"
     },
+    "अभाॻ": {
+      "roman": "abhāɠa",
+      "hi": "अभागा, दुर्भाग्यशाली",
+      "en": "unfortunate, luckless"
+    },
     "अभाॻो": {
       "roman": "abhāɠo",
       "hi": "दुर्भाग्यशाली, दीन",
@@ -1884,6 +1889,11 @@
       "hi": "समर्पित किया, अर्पण कर दिया",
       "en": "offered, surrendered wholly"
     },
+    "अरपी": {
+      "roman": "arapī",
+      "hi": "अर्पित किया, समर्पित किया",
+      "en": "offered, surrendered"
+    },
     "अरवारु": {
       "roman": "aravāru",
       "hi": "इस ओर, निकट वाला किनारा",
@@ -2093,6 +2103,11 @@
       "roman": "aliku",
       "hi": "अलख, अदृश्य",
       "en": "Unseen, Imperceptible"
+    },
+    "अलिख": {
+      "roman": "alikha",
+      "hi": "अलख, अगोचर",
+      "en": "imperceptible, invisible Lord"
     },
     "अलिखु": {
       "roman": "alikhu",
@@ -2719,6 +2734,11 @@
       "hi": "है (लघु क्रिया रूप)",
       "en": "is"
     },
+    "आं": {
+      "roman": "āṁ",
+      "hi": "मैं (प्रथम पुरुष सर्वनाम)",
+      "en": "I, myself"
+    },
     "आंगण": {
       "roman": "āṁgaṇa",
       "hi": "आँगन, प्रांगण",
@@ -2963,6 +2983,11 @@
       "roman": "āto",
       "hi": "प्राप्त किया, स्थिर हुआ",
       "en": "attained, settled into"
+    },
+    "आत्म": {
+      "roman": "ātma",
+      "hi": "आत्मा, निज-स्वरूप",
+      "en": "Self, soul"
     },
     "आत्मा": {
       "roman": "ātmā",
@@ -3869,6 +3894,11 @@
       "hi": "अज्ञानी लोग, वे नासमझ",
       "en": "those ignorant ones"
     },
+    "उन्हिं": {
+      "roman": "unhiṁ",
+      "hi": "उनका, उनमें",
+      "en": "their, in them"
+    },
     "उन्हिअ": {
       "roman": "unhia",
       "hi": "उस प्रकाश में",
@@ -4498,6 +4528,11 @@
       "roman": "kaṁta",
       "hi": "स्वामी, प्रियतम पति",
       "en": "husband, Beloved Lord"
+    },
+    "कंति": {
+      "roman": "kaṁti",
+      "hi": "प्रियतम, पति",
+      "en": "beloved husband, Lord"
     },
     "कंतु": {
       "roman": "kaṁtu",
@@ -6189,6 +6224,11 @@
       "hi": "कुछ भी, ज़रा भी",
       "en": "anything, at all"
     },
+    "काकी": {
+      "roman": "kākī",
+      "hi": "सखी, बहन, स्त्री",
+      "en": "sister, auntie, woman"
+    },
     "काग़ज़": {
       "roman": "kāghaza",
       "hi": "कागज़, कोरा लेख",
@@ -6313,6 +6353,11 @@
       "roman": "kānu",
       "hi": "बाण, तीर (काल का बाण)",
       "en": "arrow"
+    },
+    "काने": {
+      "roman": "kāne",
+      "hi": "कोने में, एकांत में",
+      "en": "in a quiet corner, in solitude"
     },
     "कानोअण": {
       "roman": "kānoaṇa",
@@ -6483,6 +6528,11 @@
       "roman": "kālha",
       "hi": "आगामी दिन, कल",
       "en": "tomorrow"
+    },
+    "काल्हि": {
+      "roman": "kālhi",
+      "hi": "बीता हुआ कल",
+      "en": "yesterday"
     },
     "काशी": {
       "roman": "kāśī",
@@ -6879,6 +6929,11 @@
       "hi": "कुम्हार की भट्टी जैसा घोर नरक",
       "en": "Kumbhi hell (kiln pit)"
     },
+    "कुंवारी": {
+      "roman": "kuṁvārī",
+      "hi": "अविवाहित, कुँआरी",
+      "en": "unwed maiden"
+    },
     "कुअ": {
       "roman": "kua",
       "hi": "पुकार, शिखर",
@@ -6998,6 +7053,11 @@
       "roman": "kudī",
       "hi": "छलांग लगाकर, कूदकर",
       "en": "leaping across"
+    },
+    "कुदे": {
+      "roman": "kude",
+      "hi": "कूदती है, उछलती है",
+      "en": "leaps, prances"
     },
     "कुन": {
       "roman": "kuna",
@@ -8339,6 +8399,11 @@
       "hi": "मालिक, स्वामी",
       "en": "sovereign, Master"
     },
+    "खाविन्दु": {
+      "roman": "khāvindu",
+      "hi": "स्वामी, पति",
+      "en": "master, husband"
+    },
     "खास": {
       "roman": "khāsa",
       "hi": "विशेष, मुख्य",
@@ -8933,6 +8998,11 @@
       "roman": "galā",
       "hi": "बातें, चर्चा",
       "en": "talk, chatter"
+    },
+    "गलि": {
+      "roman": "gali",
+      "hi": "गले में, कंठ में",
+      "en": "around the neck"
     },
     "गली": {
       "roman": "galī",
@@ -9573,6 +9643,11 @@
       "roman": "gudī",
       "hi": "पतंग, गुड्डी (सुरति)",
       "en": "kite (of awareness)"
+    },
+    "गुदे": {
+      "roman": "gude",
+      "hi": "भीतर से, जड़ से",
+      "en": "from the core, from inside"
     },
     "गुनाहु": {
       "roman": "gunāhu",
@@ -10309,6 +10384,11 @@
       "hi": "घूमता है, चक्कर लगाता है",
       "en": "circles, wanders round"
     },
+    "घुमेर": {
+      "roman": "ghumera",
+      "hi": "अभिमान का चक्कर, घुमरी",
+      "en": "whirl of pride, dizziness"
+    },
     "घुरनि": {
       "roman": "ghurani",
       "hi": "चाहते हैं, सँवारते हैं",
@@ -10858,6 +10938,16 @@
       "roman": "cappū",
       "hi": "नाव खेने का डाँड़ा",
       "en": "oar, paddle"
+    },
+    "चब": {
+      "roman": "caba",
+      "hi": "करवट, बेचैनी से हिलना",
+      "en": "restless turning, tossing"
+    },
+    "चबेंदी": {
+      "roman": "cabeṁdī",
+      "hi": "करवटें बदलती, पछताती",
+      "en": "tossing restlessly, fretting"
     },
     "चमकु": {
       "roman": "camaku",
@@ -13224,6 +13314,11 @@
       "hi": "जुआ, दांव",
       "en": "gamble, wager"
     },
+    "जुक": {
+      "roman": "juka",
+      "hi": "झिझक, संकोच",
+      "en": "hesitation, shyness"
+    },
     "जुग": {
       "roman": "juga",
       "hi": "जोड़ी, अभेद युगल",
@@ -13993,6 +14088,11 @@
       "roman": "jhūlu",
       "hi": "हिंडोले में झूलना",
       "en": "swinging, rocking"
+    },
+    "झूले": {
+      "roman": "jhūle",
+      "hi": "झूलती है, झोंके लेती है",
+      "en": "swings, rocks gently"
     },
     "झेंगलो": {
       "roman": "jheṁgalo",
@@ -15174,6 +15274,11 @@
       "hi": "ताप, संताप, जलन",
       "en": "fever, burning torment"
     },
+    "तापन": {
+      "roman": "tāpana",
+      "hi": "तीनों ताप, संताप",
+      "en": "threefold fevers, afflictions"
+    },
     "तापनि": {
       "roman": "tāpani",
       "hi": "त्रिविध संतापों की",
@@ -15223,6 +15328,11 @@
       "roman": "tāriyāṁ",
       "hi": "पार लगा दूँ",
       "en": "I ferry across"
+    },
+    "तारियाईं": {
+      "roman": "tāriyāīṁ",
+      "hi": "तार दिया, पार उतारा",
+      "en": "ferried across, redeemed"
     },
     "तारियो": {
       "roman": "tāriyo",
@@ -16409,6 +16519,16 @@
       "hi": "खुला, उदार, विशाल",
       "en": "wide, open-hearted"
     },
+    "दरानी": {
+      "roman": "darānī",
+      "hi": "डरती हुई, भयभीत",
+      "en": "fearful, trembling"
+    },
+    "दराने": {
+      "roman": "darāne",
+      "hi": "डरी-सहमी, भय से",
+      "en": "frightened, timid"
+    },
     "दरि": {
       "roman": "dari",
       "hi": "द्वार-द्वार, दरवाज़े पर",
@@ -16423,6 +16543,11 @@
       "roman": "dariyāhu",
       "hi": "विशाल नदी, प्रवाह",
       "en": "broad river, rushing tide"
+    },
+    "दरियूं": {
+      "roman": "dariyūṁ",
+      "hi": "दरवाजे, द्वार",
+      "en": "doors, thresholds"
     },
     "दरी": {
       "roman": "darī",
@@ -17158,6 +17283,16 @@
       "roman": "duhāī",
       "hi": "राज-घोषणा, शांति-डंका",
       "en": "proclamation, royal cry"
+    },
+    "दुहाग": {
+      "roman": "duhāga",
+      "hi": "वियोग, दुर्भाग्य",
+      "en": "marital estrangement, misfortune"
+    },
+    "दुहागणि": {
+      "roman": "duhāgaṇi",
+      "hi": "विमुख या अभागिन स्त्री",
+      "en": "estranged or luckless bride"
     },
     "दुहाॻ": {
       "roman": "duhāɠa",
@@ -18673,6 +18808,11 @@
       "roman": "niraguṇu",
       "hi": "निराकार, गुणातीत ब्रह्म",
       "en": "Formless Absolute (Nirguna)"
+    },
+    "निरत": {
+      "roman": "nirata",
+      "hi": "लीन, संलग्न",
+      "en": "absorbed, devoted"
     },
     "निरति": {
       "roman": "nirati",
@@ -20279,6 +20419,11 @@
       "hi": "मनाकर, प्रसन्न करके",
       "en": "winning over, pleasing"
     },
+    "परचायो": {
+      "roman": "paracāyo",
+      "hi": "मना लिया, प्रसन्न किया",
+      "en": "won over, pleased"
+    },
     "परचि": {
       "roman": "paraci",
       "hi": "रीझकर, मिल-जुलकर",
@@ -20343,6 +20488,11 @@
       "roman": "paraṭakhu",
       "hi": "प्रत्यक्ष, साक्षात, स्पष्ट",
       "en": "manifest, plainly seen"
+    },
+    "परणी": {
+      "roman": "paraṇī",
+      "hi": "ब्याही, विवाहित",
+      "en": "wedded, married"
     },
     "परत": {
       "roman": "parata",
@@ -20984,6 +21134,11 @@
       "hi": "अपना हिस्सा, सही मोल",
       "en": "true measure, hem"
     },
+    "पवंदी": {
+      "roman": "pavaṁdī",
+      "hi": "पड़ेगी, प्राप्त होगी",
+      "en": "will fall, will attain"
+    },
     "पवंदे": {
       "roman": "pavaṁde",
       "hi": "पड़ते हुए, गिरने पर भी",
@@ -21268,6 +21423,11 @@
       "roman": "pahucaṇu",
       "hi": "पहुँचना, प्रवेश पाना",
       "en": "arriving, reaching"
+    },
+    "पहुचनि": {
+      "roman": "pahucani",
+      "hi": "पहुँचते हैं",
+      "en": "reach, arrive"
     },
     "पहुचाई": {
       "roman": "pahucāī",
@@ -21749,6 +21909,11 @@
       "hi": "ऊँचा, पार का",
       "en": "lofty, beyond"
     },
+    "पारोली": {
+      "roman": "pārolī",
+      "hi": "पहेली, ऊपरी वाक्जाल",
+      "en": "riddle, idle parable"
+    },
     "पाल": {
       "roman": "pāla",
       "hi": "मंच, ऊँचा पाट या मेड़",
@@ -21788,6 +21953,11 @@
       "roman": "pālahamī",
       "hi": "व्यर्थ की अकड़, मैंपन की ज़िद",
       "en": "stubborn 'me and mine'"
+    },
+    "पावे": {
+      "roman": "pāve",
+      "hi": "प्राप्त करे, पाए",
+      "en": "attains, finds"
     },
     "पावें": {
       "roman": "pāveṁ",
@@ -22884,6 +23054,16 @@
       "hi": "पड़ गई, लग गई, उतरी",
       "en": "struck, fell deep"
     },
+    "पेकनि": {
+      "roman": "pekani",
+      "hi": "मायके वालों से",
+      "en": "from the natal family"
+    },
+    "पेका": {
+      "roman": "pekā",
+      "hi": "मायका (यह लोक)",
+      "en": "parental home (this world)"
+    },
     "पेख": {
       "roman": "pekha",
       "hi": "देख (आज्ञार्थ)",
@@ -22958,6 +23138,11 @@
       "roman": "pehī",
       "hi": "पैठकर, भीतर झाँककर",
       "en": "penetrating, seeing through"
+    },
+    "पैई": {
+      "roman": "paī",
+      "hi": "पड़ी, आरंभ हुई",
+      "en": "fell, began"
     },
     "पैदा": {
       "roman": "paidā",
@@ -23183,6 +23368,11 @@
       "roman": "pyāra",
       "hi": "स्नेह, प्रेम",
       "en": "love, affection"
+    },
+    "प्यारी": {
+      "roman": "pyārī",
+      "hi": "प्रिय, दुलारी",
+      "en": "dear, beloved"
     },
     "प्रगटु": {
       "roman": "pragaṭu",
@@ -24019,6 +24209,16 @@
       "hi": "बाँसुरी, वेणु",
       "en": "flute"
     },
+    "बंहिन": {
+      "roman": "baṁhina",
+      "hi": "बाँहों, हथेलियों पर",
+      "en": "on the arms and hands"
+    },
+    "बई": {
+      "roman": "baī",
+      "hi": "दोनों, उभय",
+      "en": "both"
+    },
     "बक": {
       "roman": "baka",
       "hi": "कंजूस, कृपण, तुच्छ",
@@ -24083,6 +24283,11 @@
       "roman": "bagalo",
       "hi": "धोखे से ध्यान धरता जल-पक्षी",
       "en": "heron, crane"
+    },
+    "बगवंत": {
+      "roman": "bagavaṁta",
+      "hi": "भगवान, ईश्वर",
+      "en": "God, the Supreme Lord"
     },
     "बगो": {
       "roman": "bago",
@@ -24184,6 +24389,11 @@
       "hi": "उत्तम, श्रेष्ठ महिमा",
       "en": "great glory, weight"
     },
+    "बणंदी": {
+      "roman": "baṇaṁdī",
+      "hi": "बनती, शोभती है",
+      "en": "is suited, becomes fit"
+    },
     "बणियो": {
       "roman": "baṇiyo",
       "hi": "बन गया, रूप धर लिया",
@@ -24193,6 +24403,11 @@
       "roman": "baṇī",
       "hi": "बनकर, सँवरकर",
       "en": "shining, adorned"
+    },
+    "बणु": {
+      "roman": "baṇu",
+      "hi": "बन, अकड़ दिखा",
+      "en": "become, pose as"
     },
     "बणे": {
       "roman": "baṇe",
@@ -24969,6 +25184,11 @@
       "hi": "बचे हुए दो-चार दिन",
       "en": "remaining few"
     },
+    "बियूं": {
+      "roman": "biyūṁ",
+      "hi": "दूसरी, अन्य स्त्रियाँ",
+      "en": "others, other women"
+    },
     "बियो": {
       "roman": "biyo",
       "hi": "दूसरा, अन्य",
@@ -25408,6 +25628,11 @@
       "roman": "be",
       "hi": "बिना, रहित",
       "en": "without, free of"
+    },
+    "बे-अंतु": {
+      "roman": "be-aṁtu",
+      "hi": "अनंत, असीम",
+      "en": "endless, boundless"
     },
     "बे-परवाह": {
       "roman": "be-paravāha",
@@ -25924,10 +26149,20 @@
       "hi": "ऊँचे टीले पर, रेतीली चोटी पर",
       "en": "upon the ridge, high mound"
     },
+    "भट्ठीअ": {
+      "roman": "bhaṭṭhīa",
+      "hi": "भट्ठी में, अग्नि-कुंड में",
+      "en": "in the furnace"
+    },
     "भणु": {
       "roman": "bhaṇu",
       "hi": "टुकड़े, संकुचित अंश",
       "en": "fragments, shards"
+    },
+    "भतार": {
+      "roman": "bhatāra",
+      "hi": "स्वामी, पति",
+      "en": "husband, lord"
     },
     "भति": {
       "roman": "bhati",
@@ -26263,6 +26498,11 @@
       "roman": "bhāru",
       "hi": "बोझ, भार",
       "en": "weight, burden"
+    },
+    "भारे": {
+      "roman": "bhāre",
+      "hi": "भारी, महान्",
+      "en": "great, weighty"
     },
     "भारो": {
       "roman": "bhāro",
@@ -26739,6 +26979,11 @@
       "hi": "ठीक अंदर ही",
       "en": "right inside"
     },
+    "मंझींहिं": {
+      "roman": "maṁjhīṁhiṁ",
+      "hi": "भीतर ही, मध्य में",
+      "en": "right within, inside"
+    },
     "मंझूं": {
       "roman": "maṁjhūṁ",
       "hi": "के भीतर से",
@@ -26838,6 +27083,11 @@
       "roman": "mautu",
       "hi": "मरण, अंतिम काल",
       "en": "Death"
+    },
+    "मकटु": {
+      "roman": "makaṭu",
+      "hi": "दोष, कलंक, काँटा",
+      "en": "blemish, thorn of fault"
     },
     "मकणि": {
       "roman": "makaṇi",
@@ -28144,6 +28394,11 @@
       "hi": "पूर्ण लीन, घुल-मिलकर",
       "en": "wholly soaked"
     },
+    "महेश": {
+      "roman": "maheśa",
+      "hi": "शिव, महादेव",
+      "en": "Shiva, Supreme Lord"
+    },
     "महेशु": {
       "roman": "maheśu",
       "hi": "देवाधिदेव शिव, महादेव",
@@ -28203,6 +28458,11 @@
       "roman": "māṛī",
       "hi": "ऊँची अट्टालिका, महल",
       "en": "upper loft, tall pavilion"
+    },
+    "माड़ीअ": {
+      "roman": "māṛīa",
+      "hi": "अटारी, ऊपरी कक्ष में",
+      "en": "in the upper chamber"
     },
     "माण": {
       "roman": "māṇa",
@@ -29964,6 +30224,11 @@
       "hi": "मौन-व्रती, शांत-हृदय",
       "en": "quiet-tongued, silent"
     },
+    "मोम": {
+      "roman": "moma",
+      "hi": "मोम, कोमल पदार्थ",
+      "en": "wax"
+    },
     "मोर": {
       "roman": "mora",
       "hi": "मयूर पक्षी",
@@ -30944,6 +31209,11 @@
       "hi": "रात्रि, निशि, अंधकार काल",
       "en": "night"
     },
+    "रातिड़ी": {
+      "roman": "rātiṛī",
+      "hi": "छोटी या लंबी रात",
+      "en": "the night"
+    },
     "रातियां": {
       "roman": "rātiyāṁ",
       "hi": "रातें, रात भर",
@@ -31053,6 +31323,11 @@
       "roman": "rijhani",
       "hi": "प्रसन्न होते हैं, रीझते हैं",
       "en": "rejoice, are delighted"
+    },
+    "रिझाए": {
+      "roman": "rijhāe",
+      "hi": "प्रसन्न कर, मनाकर",
+      "en": "having pleased, charmed"
     },
     "रिझायो": {
       "roman": "rijhāyo",
@@ -31759,6 +32034,11 @@
       "hi": "गहरी रुचि, एकाग्र चाहत",
       "en": "steady longing, devotion"
     },
+    "लगनि": {
+      "roman": "lagani",
+      "hi": "लगन, उत्कट प्रेम",
+      "en": "yearning, devotion"
+    },
     "लग़ा": {
       "roman": "laġā",
       "hi": "लगी हुई, जुड़ाव",
@@ -32054,6 +32334,11 @@
       "hi": "लिपटी हुई",
       "en": "wrapped tight"
     },
+    "लब": {
+      "roman": "laba",
+      "hi": "जीभ, रस-स्वाद",
+      "en": "tongue, sense of taste"
+    },
     "लबाक": {
       "roman": "labāka",
       "hi": "उतावली, हड़बड़ी",
@@ -32318,6 +32603,11 @@
       "roman": "lājā",
       "hi": "लज्जा, लोक-संकोच",
       "en": "shame, embarrassment"
+    },
+    "लाड़": {
+      "roman": "lāṛa",
+      "hi": "प्यार, दुलार",
+      "en": "fondness, tenderness"
     },
     "लाड़ी": {
       "roman": "lāṛī",
@@ -32718,6 +33008,11 @@
       "roman": "luāṇo",
       "hi": "लुभाया हुआ, मोहित",
       "en": "charmed, drawn closely"
+    },
+    "लुक": {
+      "roman": "luka",
+      "hi": "लू, तप्त झोंका",
+      "en": "hot wind, scorching blast"
     },
     "लुकाई": {
       "roman": "lukāī",
@@ -33189,10 +33484,20 @@
       "hi": "लड्डू (मिठाई)",
       "en": "sweet balls, laddus"
     },
+    "लॾे": {
+      "roman": "laɗe",
+      "hi": "लादकर, प्रस्थान करे",
+      "en": "loads up, departs"
+    },
     "लॿाड़ी": {
       "roman": "laɓāṛī",
       "hi": "ढोंगी, गप्पी, झूठे",
       "en": "liars, frauds"
+    },
+    "वंगि": {
+      "roman": "vaṁgi",
+      "hi": "निर्बाध प्रवाह, धारा",
+      "en": "smooth bend, current"
     },
     "वंगी": {
       "roman": "vaṁgī",
@@ -34189,6 +34494,11 @@
       "hi": "जल्दी, शीघ्र",
       "en": "swiftly, soon"
     },
+    "वहिवार": {
+      "roman": "vahivāra",
+      "hi": "व्यवहार, संसार-काज",
+      "en": "worldly dealings, conduct"
+    },
     "वहिवाह": {
       "roman": "vahivāha",
       "hi": "प्रबल प्रवाह, तेज़ नदी-धार",
@@ -34729,6 +35039,11 @@
       "hi": "बिछड़ा हुआ, दूर पड़ा",
       "en": "separated, long-lost"
     },
+    "विछाई": {
+      "roman": "vichāī",
+      "hi": "बिछाई, सजाई",
+      "en": "spread out, laid"
+    },
     "विछुड़ी": {
       "roman": "vichuṛī",
       "hi": "बिछुड़ी हुई",
@@ -35009,6 +35324,11 @@
       "hi": "कोई विरला, दुर्लभ",
       "en": "rare, exceptional"
     },
+    "विरलीअ": {
+      "roman": "viralīa",
+      "hi": "किसी विरली ने",
+      "en": "by some rare woman"
+    },
     "विरले": {
       "roman": "virale",
       "hi": "विरले ही, कोई एक",
@@ -35259,6 +35579,11 @@
       "hi": "उम्र की बीती भोर-रात्रि",
       "en": "passing dawn"
     },
+    "विहामी": {
+      "roman": "vihāmī",
+      "hi": "बीत गई, ढल गई",
+      "en": "passed away, dawned"
+    },
     "विहार": {
       "roman": "vihāra",
       "hi": "सदाचार, जीवन-व्यवहार",
@@ -35268,6 +35593,11 @@
       "roman": "vihārāṁ",
       "hi": "सांसारिक व्यापार, कामकाज",
       "en": "worldly dealings, affairs"
+    },
+    "विहारे": {
+      "roman": "vihāre",
+      "hi": "विचरती है, समय बिताती है",
+      "en": "dwells, spends time"
     },
     "विहाली": {
       "roman": "vihālī",
@@ -36274,10 +36604,20 @@
       "hi": "सभी, सब के सब",
       "en": "all of them"
     },
+    "सईका": {
+      "roman": "saīkā",
+      "hi": "हर सखी, हर एक",
+      "en": "every companion, each one"
+    },
     "सउ": {
       "roman": "sau",
       "hi": "शत, एक सौ",
       "en": "a hundred"
+    },
+    "सउणी": {
+      "roman": "sauṇī",
+      "hi": "सौ गुनी, अत्यंत सरस",
+      "en": "hundredfold, lush"
     },
     "सक": {
       "roman": "saka",
@@ -36303,6 +36643,11 @@
       "roman": "sakiṇo",
       "hi": "रीता, ख़ाली हाथ, सूना",
       "en": "empty-handed, barren"
+    },
+    "सकी": {
+      "roman": "sakī",
+      "hi": "सकी, समर्थ हुई",
+      "en": "could, was able"
     },
     "सकुटा": {
       "roman": "sakuṭā",
@@ -36869,6 +37214,11 @@
       "hi": "प्रियतम, सुंदर आराध्य",
       "en": "Beloved, adored One"
     },
+    "सनमत": {
+      "roman": "sanamata",
+      "hi": "सद्बुद्धि, उत्तम मति",
+      "en": "good sense, right wisdom"
+    },
     "सनमति": {
       "roman": "sanamati",
       "hi": "सद्बुद्धि, निर्मल विवेक",
@@ -36903,6 +37253,11 @@
       "roman": "saniyāra",
       "hi": "एकाग्र, सधी हुई, सीधी",
       "en": "aligned, steady together"
+    },
+    "सनियारु": {
+      "roman": "saniyāru",
+      "hi": "संदेश, समाचार",
+      "en": "message, tidings"
     },
     "सनिवार": {
       "roman": "sanivāra",
@@ -37058,6 +37413,11 @@
       "roman": "sabūrī",
       "hi": "धैर्य, शांत संतोष",
       "en": "calm patience, contentment"
+    },
+    "सबूरीअ": {
+      "roman": "sabūrīa",
+      "hi": "संतोष व धैर्य की",
+      "en": "of patience and contentment"
     },
     "सबेई": {
       "roman": "sabeī",
@@ -37649,6 +38009,11 @@
       "hi": "सफल हुआ, संपन्न हो गया",
       "en": "succeeded, completed"
     },
+    "सरी": {
+      "roman": "sarī",
+      "hi": "सिद्ध हुई, संपन्न हुई",
+      "en": "accomplished, succeeded"
+    },
     "सरीअं": {
       "roman": "sarīaṁ",
       "hi": "मरते दम तक",
@@ -37804,10 +38169,20 @@
       "hi": "श्लोक-विवेक, साधु-आचरण",
       "en": "verse-insight, good conduct"
     },
+    "सवलियूं": {
+      "roman": "savaliyūṁ",
+      "hi": "सुलभ, अनुकूल, कोमल",
+      "en": "favorable, gentle"
+    },
     "सवा": {
       "roman": "savā",
       "hi": "प्रसन्न, तरोताज़ा",
       "en": "glad, fresh, green"
+    },
+    "सवादी": {
+      "roman": "savādī",
+      "hi": "स्वादिष्ट, रसमय",
+      "en": "savory, delicious"
     },
     "सवादु": {
       "roman": "savādu",
@@ -38424,6 +38799,11 @@
       "hi": "समा गए, लीन हुए",
       "en": "merged, dissolved"
     },
+    "सामाणी": {
+      "roman": "sāmāṇī",
+      "hi": "समा गई, लीन हुई",
+      "en": "merged, absorbed"
+    },
     "सामाणो": {
       "roman": "sāmāṇo",
       "hi": "विलीन, सहज समा गया",
@@ -38623,6 +39003,16 @@
       "roman": "sāhu",
       "hi": "श्वास, दम",
       "en": "breath"
+    },
+    "साहुरनि": {
+      "roman": "sāhurani",
+      "hi": "ससुराल वालों से",
+      "en": "from the in-laws' home"
+    },
+    "साहुरा": {
+      "roman": "sāhurā",
+      "hi": "ससुराल (परलोक)",
+      "en": "marital home (hereafter)"
     },
     "साहेड़िन": {
       "roman": "sāheṛina",
@@ -39064,6 +39454,11 @@
       "hi": "शृंगार, साज-सज्जा",
       "en": "adornment, finery"
     },
+    "सींगारी": {
+      "roman": "sīṁgārī",
+      "hi": "सजी-सँवरी, अलंकृत",
+      "en": "adorned, embellished"
+    },
     "सींगारु": {
       "roman": "sīṁgāru",
       "hi": "सजावट, बाह्य आभूषण",
@@ -39134,6 +39529,11 @@
       "hi": "शीतल, परम शांत",
       "en": "cool, deeply serene"
     },
+    "सीता": {
+      "roman": "sītā",
+      "hi": "सीता, श्रीराम की पत्नी",
+      "en": "Sita, consort of Ram"
+    },
     "सीने": {
       "roman": "sīne",
       "hi": "छाती, वक्षस्थल, हृदय",
@@ -39153,6 +39553,11 @@
       "roman": "sīru",
       "hi": "धारा, प्रवाह",
       "en": "current, tide"
+    },
+    "सील": {
+      "roman": "sīla",
+      "hi": "शील, शांत स्वभाव",
+      "en": "modesty, composure"
     },
     "सीलु": {
       "roman": "sīlu",
@@ -39309,6 +39714,11 @@
       "hi": "गहरी सुखद शांति",
       "en": "deep peaceful sleep"
     },
+    "सुखमति": {
+      "roman": "sukhamati",
+      "hi": "शुभ व सुखदायी बुद्धि",
+      "en": "serene good sense"
+    },
     "सुखाईंदअ": {
       "roman": "sukhāīṁdaa",
       "hi": "सुखा देंगे, रोक देंगे",
@@ -39353,6 +39763,11 @@
       "roman": "sugaṁdhī",
       "hi": "सुवासित, सुरभित",
       "en": "fragrant, sweet"
+    },
+    "सुगंधु": {
+      "roman": "sugaṁdhu",
+      "hi": "सुगंध, महक",
+      "en": "fragrance, sweet scent"
     },
     "सुगमु": {
       "roman": "sugamu",
@@ -39588,6 +40003,11 @@
       "roman": "sudhariyo",
       "hi": "सँवरा, मुक्त हुआ, पार लगा",
       "en": "set straight, redeemed"
+    },
+    "सुधा": {
+      "roman": "sudhā",
+      "hi": "अमृत, सुधा",
+      "en": "nectar, ambrosia"
     },
     "सुधि": {
       "roman": "sudhi",
@@ -40299,6 +40719,11 @@
       "hi": "वही लोग, वे ही साधक",
       "en": "those very ones"
     },
+    "सेऊनी": {
+      "roman": "seūnī",
+      "hi": "धन्य, सेविका",
+      "en": "blessed, devoted one"
+    },
     "सेकी": {
       "roman": "sekī",
       "hi": "सिखाई, राह",
@@ -40318,6 +40743,11 @@
       "roman": "seja",
       "hi": "शय्या, विश्राम-आसन",
       "en": "couch, resting bed"
+    },
+    "सेजा": {
+      "roman": "sejā",
+      "hi": "शय्या, सेज",
+      "en": "bed, couch"
     },
     "सेपकु": {
       "roman": "sepaku",
@@ -40553,6 +40983,11 @@
       "roman": "sonu",
       "hi": "स्वर्ण, कंचन, खरा सोना",
       "en": "solid gold"
+    },
+    "सोपि": {
+      "roman": "sopi",
+      "hi": "सौंपकर, अर्पण करके",
+      "en": "having entrusted, handed over"
     },
     "सोभा": {
       "roman": "sobhā",
@@ -41299,6 +41734,11 @@
       "hi": "हँसता है, मुस्कराता है",
       "en": "smiles, laughs gently"
     },
+    "हस्त": {
+      "roman": "hasta",
+      "hi": "हाथ, कर",
+      "en": "hand"
+    },
     "हहड़ो": {
       "roman": "hahaṛo",
       "hi": "ऐसा, इस भाँति का",
@@ -41844,6 +42284,11 @@
       "hi": "वह, वही",
       "en": "that One, He"
     },
+    "हून": {
+      "roman": "hūna",
+      "hi": "उसने, वह",
+      "en": "that one, he or she"
+    },
     "हूर": {
       "roman": "hūra",
       "hi": "स्वर्ग की अप्सरा",
@@ -41933,6 +42378,11 @@
       "roman": "hoṁdī",
       "hi": "होने वाली, वास्तविक",
       "en": "existing, real"
+    },
+    "होइ": {
+      "roman": "hoi",
+      "hi": "होती है, बने",
+      "en": "is, becomes"
     },
     "होई": {
       "roman": "hoī",

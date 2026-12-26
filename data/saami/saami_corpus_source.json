@@ -3,7 +3,7 @@
   "primary_source_id": "san_0570",
   "primary_source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
   "total_chapters": 18,
-  "total_slokas": 2204,
+  "total_slokas": 2238,
   "chapters": [
     {
       "uid": "saami_ang_01_maya",
@@ -15356,9 +15356,9 @@
       "genre": "suhagani",
       "genre_label": "सुहागणि",
       "id": 5,
-      "title": "सुहागणि प्रकरण 1: सुहागणि साई, कांधु जंहिंजी कंझ में",
-      "theme": "सुहागणि जीवात्मा, विनम्रता और प्रभु-मिलन (भाग 2, श्लोक 10–18)",
-      "theme_en": "The Blessed Bride-Soul, Humility and Divine Union (Part 2, Slokas 10–18)",
+      "title": "सुहागणि (Suhagani — The Blessed Bride-Soul)",
+      "theme": "अखंड सुहाग, सीता-राम निष्ठा, सात द्वारों वाली माड़ी, गंगा-गया-मक्का से परे गोद, संतोष-शृंगार और नित्य वसंत के 43 प्रमाणित श्लोक।",
+      "theme_en": "43 authenticated slokas on the blessed bride-soul: Sita's devotion to Ram, the seven-doored inner loft, henna of love, contentment's adornment, and endless spring in union.",
       "tags": [
         "suhagani",
         "bride-soul",
@@ -15367,9 +15367,365 @@
         "union",
         "part-2"
       ],
-      "source_ref": "san_0570 Part 2, book pp. 271–273 (PDF pp. 780–782), Suhagani #10–18",
-      "commentary": "### दार्शनिक एवं आध्यात्मिक विश्लेषण (सुहागणि प्रकरण, श्लोक 10–18)\n1. **अंतःकरण का सुहाग**: सामी जीवात्मा को 'सुहागणि' (सौभाग्यवती वधू) और परमात्मा को 'कांधु / कंतु / भरतार' (पति) के मधुर रूपक में चित्रित करते हैं। बाह्य शृंगार नहीं, बल्कि 'ममता की मैल' धोकर अंतर्मुखी नम्रता ही सच्चा शृंगार है।\n2. **सिंधी ऋतु-बिंब (सावण, मांग्ह, मंघर)**: श्लोक 11 में सिंध के ऋतु-चक्र (जल चढ़ने और उतरने के मास) का लोक-काव्य सौंदर्य आध्यात्मिक प्रेम की निरंतरता को व्यक्त करने के लिए पिरोया गया है।\n3. **हलीमी (विनम्रता) का हार**: श्लोक 16–18 में हजारों स्त्रियों के बाह्य शृंगार के विपरीत उस एक सुहागणि की महिमा है जिसने नम्रता का हार पहना—उसकी सेवा में ऋद्धियाँ-सिद्धियाँ दासियाँ बनकर खड़ी रहती हैं।",
+      "source_ref": "san_0570 Part 2 (book pp.268-282, PDF pp.777-791): Suhagani (Alif) #1-32 (incl. 9 pilot #10-18) & Suhagani (Be) #1-11",
+      "commentary": "Complete Suhagani chapter from san_0570 Part 2 (pp.777-791): 32 proofed Alif slokas (incl. 9 pilot #10-18) plus 11 proofed Be slokas = 43 total. Highlights include Sita holding Ram's feet (Alif #4), eternal spring (#9), cooling the threefold fever (#24), Ganga-Gaya-Mecca behind (#29), the seven-doored chest-loft (#30), love's henna & bed of contentment (Be #9), and swinging forever with the Beloved (Be #11).",
       "slokas": [
+        {
+          "uid": "saami_suhagani_001",
+          "sloka_num": 1,
+          "orig_sloka_num": 1,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 268,
+          "pdf_page": 777,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.268 (PDF p.777), Suhagani (Alif) #1",
+          "variants_note": "fn.1 putara (sons), fn.2 sāmbāho (preparation); variants 'bī (Ko.)', 'sakaṇī (Gi.)'; Part 2 Suhagani (Alif) #1",
+          "lines_dev": [
+            "सईका चके चकु, त आं सुहागणि शह जी,",
+            "ममता मिटाई मन जी, का विरली मिली हिकु,",
+            "जंहिं चड़ही सुखमति सेज ते, सामी लाई सिक,",
+            "बियूं सभु चवनि चकु, समुझ वराई सखियूं।"
+          ],
+          "lines_roman": [
+            "saīkā cake caku, ta āṁ suhāgaṇi śaha jī,",
+            "mamatā miṭāī mana jī, kā viralī milī hiku,",
+            "jaṁhiṁ caṛahī sukhamati seja te, sāmī lāī sika,",
+            "biyūṁ sabhu cavani caku, samujha varāī sakhiyūṁ."
+          ],
+          "hi": [
+            "हर कोई दावा ठोंकती है कि मैं ही उस स्वामी की सच्ची सुहागिन हूँ,",
+            "पर मन की ममता मिटाकर कोई बिरली ही उस एक में मिल पाती है,",
+            "जिसने, सामी कहते हैं, सच्ची लगन लगाकर सुख की सेज पर चढ़ना साध लिया—",
+            "बाकी सखियाँ तो केवल झूठी डींगें मारती हुई समझ की तैयारी भर करती हैं।"
+          ],
+          "en": [
+            "Every rival boasts loudly: I am the Lord's true bride!",
+            "Yet rare is the one who erases clinging and joins the One,",
+            "Ascending peace's couch, says Saami, with steady longing—",
+            "While the rest merely brag in circles about preparing."
+          ],
+          "poetic_hi": "सब कोई कहे मैं ही साईं की सुहागिन आज,\nममता मिटा विरली ही मिली उस एक काज;\nसामी लगन लगाकर चढ़ी सुखद सेज पर—\nबाकी सखियाँ कोरे दावे भरें नगर-डगर।",
+          "poetic_en": "Every woman brags aloud: I hold the Bridegroom's ring!\nYet rare is she who wipes all pride and merges with the King.\nClimbing peace's gentle couch with longing clean and true—\nWhile idle neighbors boast of plans they never carry through.",
+          "explanation_hi": "सुहागिन प्रकरण के आरंभ में सामी झूठे दावों और ममता मिटाकर प्राप्त होने वाले सच्चे सुहाग का अंतर बताते हैं।",
+          "explanation_en": "Opening Suhagani, bragging yields to the rare bride who erases clinging."
+        },
+        {
+          "uid": "saami_suhagani_002",
+          "sloka_num": 2,
+          "orig_sloka_num": 2,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 268,
+          "pdf_page": 777,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.268 (PDF p.777), Suhagani (Alif) #2",
+          "variants_note": "Part 2 Suhagani (Alif) #2",
+          "lines_dev": [
+            "विरली का माणे, सुतह सुखु सुहाग जो,",
+            "जा करे सुधा सनमत खे, अदब मंझि आणे,",
+            "अंदर बाहर सुपिरी, साणु सदा जाणे,",
+            "सुम्ही हस्त ताणे, सामी सुखमति सेज ते।"
+          ],
+          "lines_roman": [
+            "viralī kā māṇe, sutaha sukhu suhāga jo,",
+            "jā kare sudhā sanamata khe, adaba maṁjhi āṇe,",
+            "aṁdara bāhara supirī, sāṇu sadā jāṇe,",
+            "sumhī hasta tāṇe, sāmī sukhamati seja te."
+          ],
+          "hi": [
+            "कोई विरली ही सहज रूप से अखंड सुहाग का सुख भोग पाती है,",
+            "जो सद्बुद्धि और विवेक को सदा आदर-अदब के साथ अपने भीतर रखती है।",
+            "भीतर और बाहर सदैव सुंदर प्रियतम को अपने संग जानकर,",
+            "सामी कहते हैं, वह सुख की सेज पर हाथ पसारकर निश्चिंत सोती है।"
+          ],
+          "en": [
+            "Rare is the bride who savors unforced wedded joy,",
+            "Welcoming clean wisdom inside with steady reverence.",
+            "Knowing the Beloved close within and all around—",
+            "She stretches her arms easy, says Saami, on peace's bed."
+          ],
+          "poetic_hi": "विरली कोई भोगे सहज सुहाग का आराम,\nसुध-बुध को अदब संग रखे भीतर आठों याम;\nभीतर-बाहर प्रीतम को सदा मान कर संग—\nसुख-सेज पर हाथ पसार सोवे निज रंग।",
+          "poetic_en": "Rare is she who tastes unforced the bliss of being wed,\nGreeting clear discernment humbly inside heart and head.\nFeeling the Beloved close indoors and out alike—\nShe stretches peacefully asleep where quiet blessings strike.",
+          "explanation_hi": "सद्बुद्धि के आदर और सर्वव्यापक प्रियतम के बोध से जीवन निश्चिंत विश्राम बन जाता है।",
+          "explanation_en": "Honoring discernment and constant Presence lets the bride rest completely at ease."
+        },
+        {
+          "uid": "saami_suhagani_003",
+          "sloka_num": 3,
+          "orig_sloka_num": 3,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 268,
+          "pdf_page": 777,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.268 (PDF p.777), Suhagani (Alif) #3",
+          "variants_note": "Part 2 Suhagani (Alif) #3; parental home & in-laws",
+          "lines_dev": [
+            "जंहिं मनु ॾेई, पोइ रिझायो पांहिंजो,",
+            "सा सहजी सुहागणि थी, पिरिनि गलि पेई,",
+            "मननि साणु मोम जी, सवलियूं सेई,",
+            "तारियाईं बई, सामी पेका साहुरा।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁ manu ɗeī, poi rijhāyo pāṁhiṁjo,",
+            "sā sahajī suhāgaṇi thī, pirini gali peī,",
+            "manani sāṇu moma jī, savaliyūṁ seī,",
+            "tāriyāīṁ baī, sāmī pekā sāhurā."
+          ],
+          "hi": [
+            "जिसने अपना पूरा मन सौंपकर प्रियतम को प्रसन्न कर लिया,",
+            "वह सहज ही सच्ची सुहागिन होकर प्रियतम के गले लग गई।",
+            "मोम की भाँति कोमल मन रखकर वह सब अनुकूल साध गई—",
+            "सामी कहते हैं, उसने अपना मायका (यह लोक) और ससुराल (परलोक) दोनों तार दिए।"
+          ],
+          "en": [
+            "Giving her whole heart first to delight the Beloved,",
+            "She turned effortlessly His bride, embraced around His neck.",
+            "Keeping her heart soft as wax, bending smoothly with grace—",
+            "She saved both parents' home and in-laws' house, says Saami."
+          ],
+          "poetic_hi": "मन सौंपकर जिसने प्रीतम लिया रिझाय,\nसहज सुहागिन बन लगी पिरि के गले समाय;\nमोम-सा कोमल मन रखकर साध लिए सब काज—\nमायका-ससुराल दोनों तारे सामी आज।",
+          "poetic_en": "Offering her heart to charm the Friend first of all,\nEffortlessly His bride, she rested where His garlands fall.\nGentle as warm wax, turning every corner sweet—\nShe honored both parental house and in-laws' home complete.",
+          "explanation_hi": "'पेका साहुरा'—सद्गृहस्थ और आध्यात्मिक दोनों लोकों को तारने वाली कोमलता ही सच्चा सुहाग है।",
+          "explanation_en": "A wax-soft heart graces both earthly birth-home and the eternal shore alike."
+        },
+        {
+          "uid": "saami_suhagani_004",
+          "sloka_num": 4,
+          "orig_sloka_num": 4,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 269,
+          "pdf_page": 778,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.269 (PDF p.778), Suhagani (Alif) #4",
+          "variants_note": "fn.1 gharu (home); variants 'ṭhābolī (Ko.)', 'sahaji (Ko.)'; Part 2 Suhagani (Alif) #4; Sita & Ram",
+          "lines_dev": [
+            "पारोली परे, मूरख थी न महेश कों,",
+            "सीता सदाईं राम जा, हिरदे चरण धरी,",
+            "नेणनि सुरति सरूप सां, जुड़ी जतन करी,",
+            "लधी कारजु सरी, सेऊनी सामी चए।"
+          ],
+          "lines_roman": [
+            "pārolī pare, mūrakha thī na maheśa koṁ,",
+            "sītā sadāīṁ rāma jā, hirade caraṇa dharī,",
+            "neṇani surati sarūpa sāṁ, juṛī jatana karī,",
+            "ladhī kāraju sarī, seūnī sāmī cae."
+          ],
+          "hi": [
+            "जो व्यर्थ की पहेलियों से परे रहती है, वह कभी मूर्ख बनकर शिव-तत्व से विमुख नहीं होती,",
+            "जैसे माता सीता ने सदैव श्रीराम के चरण अपने हृदय में धारण किए।",
+            "नयनों और सुरति को यत्नपूर्वक प्रियतम के स्वरूप से जोड़कर—",
+            "सामी कहते हैं, उसने अपना सारा कार्य सिद्ध कर लिया और वही धन्य हुई।"
+          ],
+          "en": [
+            "Far beyond idle riddles, never straying foolishly from grace,",
+            "Like Sita holding Ram's bright feet forever in her heart,",
+            "Linking sight and awareness faithfully unto the Form—",
+            "She brought every duty home complete, says Saami."
+          ],
+          "poetic_hi": "पहेलियों से परे रहे न भूले मूल-निधान,\nसीता-सम राम-चरण धरे हृदय सम्मान;\nनैन-सुरति यत्न संग स्वरूप से ले जोड़—\nसामी पूरा काज सधे न रहे कोई मोड़।",
+          "poetic_en": "Stepping clear of barren riddles, never losing sight,\nLike Sita cradling Ram's own feet inside her heart upright,\nWeaving eyes and steady focus smoothly with the Form—\nHer task arrives completely whole beyond the passing storm.",
+          "explanation_hi": "सीताजी की एकनिष्ठ राम-भक्ति का उल्लेख कर सामी सुहागिन-भाव की सर्वोच्च मर्यादा दिखाते हैं।",
+          "explanation_en": "Invoking Sita's unwavering devotion to Ram seals the ideal of the faithful bride-soul."
+        },
+        {
+          "uid": "saami_suhagani_005",
+          "sloka_num": 5,
+          "orig_sloka_num": 5,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 269,
+          "pdf_page": 778,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.269 (PDF p.778), Suhagani (Alif) #5",
+          "variants_note": "Part 2 Suhagani (Alif) #5",
+          "lines_dev": [
+            "सामी साई जाण, सुहागणि सजन जी,",
+            "जंहिं परचायो पिरिनि खे, अरपी पांहिंजो पाणु,",
+            "संसै री सेवा करे, सिक सबूरीअ साणु,",
+            "पूरे तंहिंजो पाणु, खाविन्दु खाली न करे।"
+          ],
+          "lines_roman": [
+            "sāmī sāī jāṇa, suhāgaṇi sajana jī,",
+            "jaṁhiṁ paracāyo pirini khe, arapī pāṁhiṁjo pāṇu,",
+            "saṁsai rī sevā kare, sika sabūrīa sāṇu,",
+            "pūre taṁhiṁjo pāṇu, khāviṁdu khālī na kare."
+          ],
+          "hi": [
+            "सामी कहते हैं, उसी को प्रियतम की सच्ची सुहागिन मानो,",
+            "जिसने स्वयं को अर्पित करके अपने प्रीतम को मना लिया।",
+            "बिना किसी संशय के जो लगन और धैर्य (सबूरी) के साथ सेवा करती है,",
+            "उसका स्वामी कभी भी उसकी झोली खाली नहीं छोड़ता, सदैव पूर्ण कर देता है।"
+          ],
+          "en": [
+            "Know her alone, says Saami, as the Beloved's real bride,",
+            "Who won the Friend completely by offering up herself.",
+            "Serving free of doubt, dressed in longing and patience—",
+            "Her Lord fulfills her fully and never leaves her empty."
+          ],
+          "poetic_hi": "उसी को सामी मानो सच्ची सुहागिन यार,\nआप अर्पण कर प्रीतम को रिझाया एक बार;\nसंशय बिन सेवा करे लगन-सबूरी साथ—\nख़ाविंद कभी न खाली रखे भरे दोनों हाथ।",
+          "poetic_en": "Count her alone the true bride, says Saami, plain and clear,\nWho gave herself entirely to please the Beloved dear.\nServing doubt-free with deep longing and patient steady grace—\nThe Lord fills up her hands and never leaves an empty place.",
+          "explanation_hi": "'सिक सबूरीअ साणु'—लगन और धैर्य के साथ की गई निःसंशय सेवा कभी निष्फल नहीं जाती।",
+          "explanation_en": "Doubt-free service paired with patience is never left empty-handed."
+        },
+        {
+          "uid": "saami_suhagani_006",
+          "sloka_num": 6,
+          "orig_sloka_num": 6,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 269,
+          "pdf_page": 778,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.269 (PDF p.778), Suhagani (Alif) #6",
+          "variants_note": "Part 2 Suhagani (Alif) #6",
+          "lines_dev": [
+            "बगवंत खे पाणे, आं सुहागणि सा चवां,",
+            "रखे निरत नैणनि में, निरखी निमाणी,",
+            "साहुरनि अते पेकनि में, सहजे सियाणी,",
+            "सा राणिनि जी राणी, सामी माणे सेज सुखु।"
+          ],
+          "lines_roman": [
+            "bagavaṁta khe pāṇe, āṁ suhāgaṇi sā cavāṁ,",
+            "rakhe nirata naiṇani meṁ, nirakhī nimāṇī,",
+            "sāhurani ate pekanī meṁ, sahaje siyāṇī,",
+            "sā rāṇini jī rāṇī, sāmī māṇe seja sukhu."
+          ],
+          "hi": [
+            "जो केवल भगवान को ही अपना माने, मैं उसी को सच्ची सुहागिन कहता हूँ,",
+            "विनम्र होकर जो अपनी आँखों में सदैव उसी का दर्शन टिकाए रखती है।",
+            "ससुराल और मायके—दोनों घरों में जो सहज और समझदार व्यवहार रखती है,",
+            "वह रानियों की भी रानी है और, सामी कहते हैं, सुख की सेज भोगती है।"
+          ],
+          "en": [
+            "Call her the true bride who honors God alone,",
+            "Keeping humble gaze fixed cleanly inside both eyes.",
+            "Graceful and wise at both her parents' home and her Lord's—",
+            "Queen of all queens, says Saami, she rests on bliss's couch."
+          ],
+          "poetic_hi": "भगवंत को जो माने मैं कहूं सुहागिन सोय,\nविनम्र नैनों बीच निहारती निरखत होय;\nससुराल-मायके दोनों सहज सयानी जान—\nरानियों की रानी सामी सुख-सेज निधान।",
+          "poetic_en": "Call her true bride who sets the Lord above all else,\nKeeping humble watchful eyes anchored clean inside herself.\nWise both in her birth-home and beside the Bridegroom's hall—\nQueen of queens, says Saami, resting blest past recall.",
+          "explanation_hi": "विनम्रता और लौकिक-आध्यात्मिक संतुलन साधने वाली आत्मा 'रानियों की रानी' बनती है।",
+          "explanation_en": "Humility and balance between both homes crown the soul as queen of queens."
+        },
+        {
+          "uid": "saami_suhagani_007",
+          "sloka_num": 7,
+          "orig_sloka_num": 7,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 270,
+          "pdf_page": 779,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.270 (PDF p.779), Suhagani (Alif) #7",
+          "variants_note": "Part 2 Suhagani (Alif) #7",
+          "lines_dev": [
+            "बगवंत खे पाणे, तंहिंसां दावा नाहि का,",
+            "सामी मिली तंहिंखे, सतु परदो लाही,",
+            "पाणे सुखु सुहाग जो, कली ऐं काने,",
+            "संसो मिटाई, झूले झरोखन में।"
+          ],
+          "lines_roman": [
+            "bagavaṁta khe pāṇe, taṁhiṁsāṁ dāvā nāhi kā,",
+            "sāmī milī taṁhiṁkhe, satu parado lāhī,",
+            "pāṇe sukhu suhāga jo, kalī aiṁ kāne,",
+            "saṁso miṭāī, jhūle jharokhana meṁ."
+          ],
+          "hi": [
+            "जो केवल भगवान को अपना पति मानती है, उससे किसी का कोई विवाद या दावा नहीं चलता,",
+            "सामी कहते हैं, वह सत्य की राह पर पर्दा हटाकर प्रभु से जा मिली।",
+            "अपने एकांत कोने में अखंड सुहाग का सुख पाकर,",
+            "सारे संशय मिटाते हुए वह ऊँचे झरोखों में आनंद से झूलती है।"
+          ],
+          "en": [
+            "No rival claim touches her who takes God as her own,",
+            "Lifting the veil of truth, says Saami, she met Him straight.",
+            "Finding wedded bliss inside her quiet corner nook—",
+            "Clearing every doubt, she sways inside high balcony windows."
+          ],
+          "poetic_hi": "भगवंत को जो वरे उस पर न चले कोई दावा,\nसामी परदा उतार मिली उसे सच का बढ़ावा;\nएकांत कोने में पाया अखंड सुहाग-रंग—\nसंशय मिटा झरोखों झूले प्रीतम के संग।",
+          "poetic_en": "No rival lays a claim on her who chooses God alone,\nDropping the veil, she meets Him straight upon His quiet throne.\nSavoring wedded peace inside her private sunlit room—\nDoubts swept clear, she gently swings high past earthly gloom.",
+          "explanation_hi": "संसार के सारे दावे समाप्त होने पर साधिका ऊँचे झरोखों में निर्भय झूलती है।",
+          "explanation_en": "Choosing God alone ends rival claims and lifts the soul to high serene windows."
+        },
+        {
+          "uid": "saami_suhagani_008",
+          "sloka_num": 8,
+          "orig_sloka_num": 8,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 270,
+          "pdf_page": 779,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.270 (PDF p.779), Suhagani (Alif) #8",
+          "variants_note": "fn.2 pati (husband/Lord); Part 2 Suhagani (Alif) #8",
+          "lines_dev": [
+            "जा शह खे रिझाए, मां सुहागणि सा चवां,",
+            "अथे वेही आज्ञा में, आज्ञा में काल्हि,",
+            "कॾी पाणु अदब सां, रहे लिव लाई,",
+            "सहजी सा पाए, सामी सुखु सुहाग जो।"
+          ],
+          "lines_roman": [
+            "jā śaha khe rijhāe, māṁ suhāgaṇi sā cavāṁ,",
+            "athe vehī ājñā meṁ, ājñā meṁ kālhi,",
+            "kaɗī pāṇu adaba sāṁ, rahe liva lāī,",
+            "sahajī sā pāe, sāmī sukhu suhāga jo."
+          ],
+          "hi": [
+            "जो अपने स्वामी को प्रसन्न कर ले, मैं उसी को सच्ची सुहागिन कहता हूँ,",
+            "आज भी वह प्रभु की आज्ञा में रहती है और कल भी उसी आज्ञा में बैठी थी।",
+            "विनम्रता से अपने अहं को निकालकर वह सदा लिव लगाए रखती है—",
+            "सामी कहते हैं, उसे सहज ही अखंड सुहाग का सुख मिल जाता है।"
+          ],
+          "en": [
+            "Call her true bride who charms her sovereign Lord,",
+            "Dwelling under His will today just as yesterday.",
+            "Pulling ego out with reverence, holding longing straight—",
+            "Effortlessly, says Saami, she wins lasting wedded joy."
+          ],
+          "poetic_hi": "जो शह को रिझाए वही सुहागिन कहलाए,\nआज और कल सदा प्रभु की आज्ञा निभाए;\nअदब संग अहं निकाल जोड़े रहे लिव-धार—\nसामी सहज ही पा जाए सुख सुहाग अपार।",
+          "poetic_en": "Count her true bride whose heart delights the sovereign King,\nAbiding gently in His will through everything.\nRemoving pride in reverence to keep devotion true—\nEffortless wedded happiness dawns fresh and ever new.",
+          "explanation_hi": "हर दिन (कल और आज) अहं हटाकर प्रभु-आज्ञा में रहना ही सहज सुहाग की कुंजी है।",
+          "explanation_en": "Steady humility under divine will across yesterday and today wins effortless joy."
+        },
+        {
+          "uid": "saami_suhagani_009",
+          "sloka_num": 9,
+          "orig_sloka_num": 9,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 270,
+          "pdf_page": 779,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.270 (PDF p.779), Suhagani (Alif) #9",
+          "variants_note": "Part 2 Suhagani (Alif) #9; eternal spring",
+          "lines_dev": [
+            "जंहिं रिझायो कंतु, आं सुहागणि सा चवां,",
+            "चड़ही सुखमति सेज ते, खेले नितु बसंतु,",
+            "पाए सुखु बे-अंतु, सामी सले कीनकी।"
+          ],
+          "lines_roman": [
+            "jaṁhiṁ rijhāyo kaṁtu, āṁ suhāgaṇi sā cavāṁ,",
+            "caṛahī sukhamati seja te, khele nitu basaṁtu,",
+            "pāe sukhu be-aṁtu, sāmī sale kīnakī."
+          ],
+          "hi": [
+            "जिसने अपने प्रियतम पति को प्रसन्न कर लिया, मैं उसी को सच्ची सुहागिन मानता हूँ,",
+            "सुख की सेज पर चढ़कर वह मानो नित्य वसंत का उत्सव खेलती है।",
+            "सामी कहते हैं, वह अनंत सुख पाती है और उसका भेद किसी को नहीं सुनाती।"
+          ],
+          "en": [
+            "Call her the true bride who won her Lord's glad heart,",
+            "Climbing onto peace's bed, she plays eternal spring.",
+            "Receiving endless joy, says Saami, she whispers not a word."
+          ],
+          "poetic_hi": "जिसने रिझा लिया कंत को वही सुहागिन संत,\nसुख-सेज पर चढ़कर खेले नित नूतन बसंत;\nसामी पाए बेअंत सुख कहे न किसी के पास—\nभीतर ही महकता रहे सदा सुहाग-विलास।",
+          "poetic_en": "Call her true bride who gladdened the Husband's willing heart,\nResting on peace's couch where spring will never part.\nReceiving boundless joy, says Saami, silent as a rose—\nShe keeps the garden's fragrance where no gossip blows.",
+          "explanation_hi": "'खेले नितु बसंतु'—सच्चे सुहाग में जीवन की हर ऋतु नित्य वसंत बन जाती है।",
+          "explanation_en": "True union turns every season of life into an unbroken, quiet spring."
+        },
         {
           "uid": "saami_suhagani_010",
           "sloka_num": 10,
@@ -15707,6 +16063,986 @@
           "poetic_en": "Winning her Lord, she stands supreme—the queen above all queens;\nSplendor and honor crown her path in quiet, boundless scenes.\nPowers and treasures attend her steps like handmaids in her hall,\nAnd the Beloved's tender gaze rests on her over all.",
           "explanation_hi": "जो आत्मा केवल स्वामी को पा लेती है, उसे किसी छोटी सिद्धि या शक्ति की याचना नहीं करनी पड़ती—सारी ऋद्धियाँ और सिद्धियाँ स्वयं दासी बनकर उसके पीछे चलती हैं और प्रियतम कृपा-दृष्टि से उसे निहारते हैं।",
           "explanation_en": "When the soul attains the Lord alone, nothing lesser needs chasing: spiritual powers and treasures attend like handmaids, while the Beloved watches over her with tender grace."
+        },
+        {
+          "uid": "saami_suhagani_alif_019",
+          "sloka_num": 19,
+          "orig_sloka_num": 19,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 274,
+          "pdf_page": 783,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.274 (PDF p.783), Suhagani (Alif) #19",
+          "variants_note": "Part 2 Suhagani (Alif) #19",
+          "lines_dev": [
+            "सुहागणि सींगारु, करे कीन कलपित जा,",
+            "परची पांहिंजे पीअ सां, लाई जंहिं लिव तार,",
+            "अठई पहर अंदर में, सामी रखी सनियारु,",
+            "भोगे भोग अपार, तां भी रहे अलेपु आकास जान।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sīṁgāru, kare kīna kalapita jā,",
+            "paracī pāṁhiṁje pīa sāṁ, lāī jaṁhiṁ liva tāra,",
+            "aṭhaī pahara aṁdara meṁ, sāmī rakhī saniyāru,",
+            "bhoge bhoga apāra, tāṁ bhī rahe alepu ākāsa jāna."
+          ],
+          "hi": [
+            "सच्ची सुहागिन कल्पना के बनावटी शृंगार नहीं करती,",
+            "अपने प्रियतम से मिलकर उसने प्रेम की अटूट तार जोड़ ली है।",
+            "सामी कहते हैं, आठों पहर वह भीतर ही सच्चा स्नेह संजोए रखती है—",
+            "अपार सुख भोगकर भी वह आकाश की तरह सदैव निर्लेप रहती है।"
+          ],
+          "en": [
+            "The true bride wears no borrowed ornaments spun of daydream,",
+            "Reconciled with her Lord, she keeps longing's unbroken wire.",
+            "Tending inner warmth all eight watches, says Saami—",
+            "Even tasting boundless joy, she stays unstained like sky."
+          ],
+          "poetic_hi": "सुहागिन न करे कभी बनावटी सिंगार,\nप्रीतम संग जुड़कर जोड़ी लिव की अखंड तार;\nआठों पहर भीतर सामी रखे सच्चा अनुराग—\nभोगे सुख अपार फिर भी अलिप्त ज्यों आकास।",
+          "poetic_en": "No true bride decorates herself in hollow fantasy,\nLinked straight to the Beloved through longing pure and free.\nWarm inside all eight watches, says Saami, she stays—\nUnstained through endless joy like sky in open space.",
+          "explanation_hi": "सच्चा शृंगार बाहरी आभूषण नहीं, बल्कि आठों पहर की अंतरंग लिव और आकाश-सी निर्लेपता है।",
+          "explanation_en": "True bridal ornament is unbroken inner longing joined to sky-like detachment."
+        },
+        {
+          "uid": "saami_suhagani_alif_020",
+          "sloka_num": 20,
+          "orig_sloka_num": 20,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 274,
+          "pdf_page": 783,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.274 (PDF p.783), Suhagani (Alif) #20",
+          "variants_note": "Part 2 Suhagani (Alif) #20; 3-line sloka",
+          "lines_dev": [
+            "सा राणिनि जी राणी, जंहिं लधो सुखु सुहाग जो,",
+            "साहुरनि ऐं पेकनि में, सहजी सियाणी,",
+            "सामी शह पाणी, सा पलक पराहूं न थीए।"
+          ],
+          "lines_roman": [
+            "sā rāṇini jī rāṇī, jaṁhiṁ ladho sukhu suhāga jo,",
+            "sāhurani aiṁ pekanī meṁ, sahajī siyāṇī,",
+            "sāmī śaha pāṇī, sā palaka parāhūṁ na thīe."
+          ],
+          "hi": [
+            "वही रानियों की रानी है जिसने अखंड सुहाग का सच्चा सुख पा लिया,",
+            "ससुराल और मायके दोनों में वह सहज और समझदार रहती है।",
+            "सामी कहते हैं, वह अपने स्वामी को पाकर एक पल के लिए भी दूर नहीं होती।"
+          ],
+          "en": [
+            "She reigns as queen of queens who claimed true wedded joy,",
+            "Poised and wise across both birth-home and in-laws' roof.",
+            "Winning her Lord, says Saami, she never blinks away."
+          ],
+          "poetic_hi": "रानियों की रानी वही जिसे मिला सुहाग-सुख,\nससुराल-मायके दोनों रहे सहज न हो कोई दुख;\nसामी पाकर निज स्वामी एक पल न होवे दूर—\nहरदम छाया रहे भीतर प्रेम का सच्चा नूर।",
+          "poetic_en": "Queen over queens is she who wins true wedded rest,\nGraceful in both earthly home and the Beloved's nest.\nOnce her Lord is hers, says Saami, calm and bright—\nNever a single blink breaks off His steady sight.",
+          "explanation_hi": "जिस आत्मा ने दोनों लोक सँवार लिए, वह एक पल को भी स्वामी से पृथक नहीं होती।",
+          "explanation_en": "Grace across both worlds keeps the bride soul joined every blink to her Lord."
+        },
+        {
+          "uid": "saami_suhagani_alif_021",
+          "sloka_num": 21,
+          "orig_sloka_num": 21,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 274,
+          "pdf_page": 783,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.274 (PDF p.783), Suhagani (Alif) #21",
+          "variants_note": "Part 2 Suhagani (Alif) #21; 3-line sloka",
+          "lines_dev": [
+            "सुहागणि खे सतु, सामी ॾिनो सतगुरूअ,",
+            "जाण वञाई पांहिंजी, आज्ञा मंझि वरतु,",
+            "पावे कट मकटु, पोची रहो पिरिनि सां।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi khe satu, sāmī ɗino satagurūa,",
+            "jāṇa vañāī pāṁhiṁjī, ājñā maṁjhi varatu,",
+            "pāve kaṭa makaṭu, pocī raho pirini sāṁ."
+          ],
+          "hi": [
+            "सामी कहते हैं, सतगुरु ने सुहागिन को सत्य का यह सार दे दिया—",
+            "अपनी चतुरई भुलाकर सदा प्रभु की आज्ञा के अनुसार चल।",
+            "ताकि सारे दोष-काँटे कट जाएं और तू सदैव प्रियतम के संग पहुँची रहे।"
+          ],
+          "en": [
+            "The true Guru handed the bride this essence of truth, says Saami:",
+            "Drop your cleverness and move softly inside His command.",
+            "Every thorn drops clean away, keeping you close beside the Friend."
+          ],
+          "poetic_hi": "सुहागिन को सतगुरु ने सामी दिया सत्य-सार,\nचतुराई भुला आज्ञा में कर पूरा व्यवहार;\nसब कांटे-कपट कट जाएं मिले प्रीतम-पास—\nहरदम बनी रहे सदा सुखमय सुहाग-आस।",
+          "poetic_en": "The Guru left one jewel of truth inside the bride's warm hand:\nForget proud cleverness and walk beneath His plain command.\nPrickly thorns and knots fall clear before the shining door—\nArriving safe beside the Beloved forevermore.",
+          "explanation_hi": "चतुराई छोड़ प्रभु-आज्ञा में चलना ही सुहागिन का सबसे सरल गुरु-मंत्र है।",
+          "explanation_en": "Trading cleverness for humble obedience carries the bride safely to the Beloved."
+        },
+        {
+          "uid": "saami_suhagani_alif_022",
+          "sloka_num": 22,
+          "orig_sloka_num": 22,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 275,
+          "pdf_page": 784,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.275 (PDF p.784), Suhagani (Alif) #22",
+          "variants_note": "Part 2 Suhagani (Alif) #22",
+          "lines_dev": [
+            "संसो कोहु करे, सुहागणि दुक सुक जो,",
+            "खाविंदु जंहिंजे कछ में, पलक न थीए परे,",
+            "रखी लिव नैणनि में, सामी सदा तरे,",
+            "मंझींहिं तारि तरी, ॿी लहर न लोड़े तंहिंखे।"
+          ],
+          "lines_roman": [
+            "saṁso kohu kare, suhāgaṇi duka suka jo,",
+            "khāviṁdu jaṁhiṁje kacha meṁ, palaka na thīe pare,",
+            "rakhī liva naiṇani meṁ, sāmī sadā tare,",
+            "maṁjhīṁhiṁ tāri tarī, ɓī lahara na loṛe taṁhiṁkhe."
+          ],
+          "hi": [
+            "अरे, सच्ची सुहागिन दुःख और सुख का संशय भला क्यों करे?",
+            "जब उसका स्वामी स्वयं उसके आलिंगन में है और एक पल भी दूर नहीं होता।",
+            "आँखों में प्रेम-लिव टिकाकर, सामी कहते हैं, वह सदैव पार उतर जाती है—",
+            "गहरी धार तैर चुकने पर अब कोई दूसरी लहर उसे बहा नहीं सकती।"
+          ],
+          "en": [
+            "Why should the true bride fret over fortune's joy or grief,",
+            "When her Lord lies close in her embrace, never one blink away?",
+            "Keeping longing inside her eyes, says Saami, she crosses safe—",
+            "No stray wave can ever sweep her off the farther shore."
+          ],
+          "poetic_hi": "संशय क्यों करे सुहागिन दुख-सुख की बात,\nखाविंद जिसके पास है न दूर एक भी रात;\nनैनों बीच लिव धर सामी पार उतर जाए—\nधार तैर चुकी उसे कोई लहर न फिर बहाए।",
+          "poetic_en": "Why fret over joy or sorrow once the Bridegroom holds you tight,\nNever shifting one short blink through daylight or through night?\nKeeping steady longing bright, she swims the deepest tide—\nNo second wave can tug her back from the peaceful side.",
+          "explanation_hi": "प्रियतम के आलिंगन में रहने वाली सुहागिन को भव-सागर की कोई लहर फिर भयभीत नहीं करती।",
+          "explanation_en": "Held close in the Beloved's embrace, no wave of fortune can disturb her peace."
+        },
+        {
+          "uid": "saami_suhagani_alif_023",
+          "sloka_num": 23,
+          "orig_sloka_num": 23,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 275,
+          "pdf_page": 784,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.275 (PDF p.784), Suhagani (Alif) #23",
+          "variants_note": "fn.1 bhāgyavān (Ko.), fn.3 pāni (Ko.); Part 2 Suhagani (Alif) #23",
+          "lines_dev": [
+            "अदब री अभाॻ, कनि सींगारु सरीर जो,",
+            "सोपि सुपीरिनि खे, कहिं विरलीअ ॾिनी वाॻ,",
+            "अची जाॻिया जंहिंजा, सामी भारे भाॻ,",
+            "छॾी नाना राॻ, माणे सुखु सुहाग जो।"
+          ],
+          "lines_roman": [
+            "adaba rī abhāɠa, kani sīṁgāru sarīra jo,",
+            "sopi supīrini khe, kahiṁ viralīa ɗinī vāɠa,",
+            "acī jāɠiyā jaṁhiṁjā, sāmī bhāre bhāɠa,",
+            "chaɗī nānā rāɠa, māṇe sukhu suhāga jo."
+          ],
+          "hi": [
+            "अदब और विनम्रता से रहित अभागिनें केवल बाहरी देह का शृंगार करती हैं,",
+            "पर किसी विरली ने ही अपने जीवन की बागडोर सुंदर प्रियतम को सौंप दी।",
+            "सामी कहते हैं, उसी के महान सौभाग्य जाग उठे—",
+            "नाना सांसारिक राग-मोह छोड़कर वह अखंड सुहाग का सुख भोगती है।"
+          ],
+          "en": [
+            "Unfortunate ones lacking reverence merely dress the outer flesh,",
+            "Yet one rare bride placed her reins straight in the Beloved's hand.",
+            "Her great fortune woke at last, says Saami—",
+            "Leaving scattered attachments to enjoy true wedded joy."
+          ],
+          "poetic_hi": "अदब बिना अभागिन करे बस देह-सिंगार,\nविरली ने ही सौंप दी प्रियतम को निज डोर;\nसामी जागे भाग्य उसके अनोखे और महान—\nनाना राग छोड़ भोगे अखंड सुहाग-वितान।",
+          "poetic_en": "Without quiet reverence, fools only paint the outer skin,\nWhile one rare bride handed the reins straight to the Lord within.\nHer brightest fortune opened wide, says Saami, fresh and clear—\nDropping scattered pulls to relish wedded comfort here.",
+          "explanation_hi": "'सुपिरी खे ॾिनी वाॻ'—असली सौभाग्य बाहरी साज-सज्जा में नहीं, जीवन की बागडोर प्रभु को सौंपने में है।",
+          "explanation_en": "Handing life's reins to the Beloved wakes the only fortune that lasts."
+        },
+        {
+          "uid": "saami_suhagani_alif_024",
+          "sloka_num": 24,
+          "orig_sloka_num": 24,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 275,
+          "pdf_page": 784,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.275 (PDF p.784), Suhagani (Alif) #24",
+          "variants_note": "Part 2 Suhagani (Alif) #24; cooling the three fevers",
+          "lines_dev": [
+            "हुई तात तती, तंहिंखे परची सीतलु कियो,",
+            "तपति तीनि तापन जी, रही न हिक रती,",
+            "जाण वञाई पांहिंजी, महब्बत मंझि मती,",
+            "पाई भरम पती, सामी लॾे लाड़ में।"
+          ],
+          "lines_roman": [
+            "huī tāta tatī, taṁhiṁkhe paracī sītalu kiyo,",
+            "tapati tīni tāpana jī, rahī na hika ratī,",
+            "jāṇa vañāī pāṁhiṁjī, mahabbata maṁjhi matī,",
+            "pāī bharama patī, sāmī laɗe lāṛa meṁ."
+          ],
+          "hi": [
+            "जो आत्मा विरह-ताप से बहुत तपी हुई थी, उसे प्रियतम ने पहचानकर शीतल कर दिया,",
+            "अब तीनों तापों (दैहिक, दैविक, भौतिक) की जलन रत्ती भर भी नहीं बची।",
+            "अपनी चतुरई खोकर वह प्रेम के आनंद में पूर्ण डूब गई—",
+            "सारे भ्रम मिटाकर, सामी कहते हैं, वह दुलार-स्नेह में आनंद से झूलती है।"
+          ],
+          "en": [
+            "Scorched fiercely by fever, she grew cool once reconciled with Him,",
+            "Not a speck of the threefold burning ache stayed left behind.",
+            "Losing self-conceit, steeped deeply in love's sweetness—",
+            "Clearing illusion off, says Saami, she sways in tender care."
+          ],
+          "poetic_hi": "विरह-ताप से तपी हुई वह परख शीतल होय,\nतीनों तापों की जलन रत्ती भर न रह सोय;\nचतुराई भुला प्रेम में पूरी डूब गई—\nसामी भरम मिटा लाड़ में सुख से झूल गई।",
+          "poetic_en": "Once fevered hot with longing, closeness cooled her thoroughly,\nNot one spark of life's three fires remained to trouble free.\nDropping clever claims, wholly bathed in loving grace—\nMist cleared off, says Saami, she sways inside His warm embrace.",
+          "explanation_hi": "'तीनि तापन'—दैहिक, दैविक और भौतिक तीनों संताप प्रियतम की शीतल दृष्टि से शांत हो जाते हैं।",
+          "explanation_en": "Reconciliation with the Beloved cools all three classical fevers of existence."
+        },
+        {
+          "uid": "saami_suhagani_alif_025",
+          "sloka_num": 25,
+          "orig_sloka_num": 25,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 276,
+          "pdf_page": 785,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.276 (PDF p.785), Suhagani (Alif) #25",
+          "variants_note": "Part 2 Suhagani (Alif) #25; 3-line sloka",
+          "lines_dev": [
+            "मुठी पाणु म बणु, मतां ॾिसें दुखु दुहाग जो,",
+            "पोइ भाअ भट्ठीअ में, सामी महब्बत मणु,",
+            "त सहजी सुहागणि, होइ कंति परची।"
+          ],
+          "lines_roman": [
+            "muṭhī pāṇu ma baṇu, matāṁ ɗiseṁ dukhu duhāga jo,",
+            "poi bhāa bhaṭṭhīa meṁ, sāmī mahabbata maṇu,",
+            "ta sahajī suhāgaṇi, hoi kaṁti paracī."
+          ],
+          "hi": [
+            "ओ भोली, व्यर्थ ही अपनी अकड़ मत बना, कहीं दुहाग (वियोग) का दुःख न देखना पड़े,",
+            "सामी कहते हैं, अपने मन को प्रेम की भट्टी की आँच में डालकर गला दे,",
+            "तभी सहज ही तू अपने स्वामी को मनाकर सच्ची सुहागिन बन सकेगी।"
+          ],
+          "en": [
+            "Foolish bride, stop puffing up—lest you taste abandonment's grief!",
+            "Melt your heart-gold, says Saami, inside love's hot furnace,",
+            "And effortlessly you will win the Husband as His true bride."
+          ],
+          "poetic_hi": "भोली झूठी अकड़ न रख, कहीं दुख दुहाग न आए,\nसामी प्रेम की भट्टी में मन को खूब गलाए;\nतब सहज ही सुहागिन बन प्रीतम ले रिझाय—\nअखंड सुहाग मिल सके अहं जब मिट जाए।",
+          "poetic_en": "Simple heart, drop stubborn pride lest widowhood draw near—\nToss the mind in love's hot kiln until it runs bright clear.\nThen effortlessly, says Saami, the Groom welcomes you in—\nClaiming you His faithful bride once ego burns thin.",
+          "explanation_hi": "अहं की अकड़ दुहाग (वियोग) देती है; प्रेम की भट्टी में गलने पर ही अखंड सुहाग मिलता है।",
+          "explanation_en": "Melting ego inside love's kiln turns fear of abandonment into effortless union."
+        },
+        {
+          "uid": "saami_suhagani_alif_026",
+          "sloka_num": 26,
+          "orig_sloka_num": 26,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 276,
+          "pdf_page": 785,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.276 (PDF p.785), Suhagani (Alif) #26",
+          "variants_note": "Part 2 Suhagani (Alif) #26; 3-line sloka",
+          "lines_dev": [
+            "पिरिनि री पैई, दुहागणि दुखन में,",
+            "सामी सुहागणि जा, विया संसा सभेई,",
+            "तंहिंखे पुछे केही, सजनु जंहिंजे कछ में।"
+          ],
+          "lines_roman": [
+            "pirini rī paī, duhāgaṇi dukhana meṁ,",
+            "sāmī suhāgaṇi jā, viyā saṁsā sabheī,",
+            "taṁhiṁkhe puche kehī, sajaṇu jaṁhiṁje kacha meṁ."
+          ],
+          "hi": [
+            "प्रियतम के बिना अभागिन दुहागिन सदा दुःखों में पड़ी रहती है,",
+            "जबकि, सामी कहते हैं, सच्ची सुहागिन के सारे संशय दूर हो चुके हैं।",
+            "भला उसकी कमी कौन पूछ सकता है जिसका सजन स्वयं उसकी गोद में हो?"
+          ],
+          "en": [
+            "Without the Beloved, the forsaken bride tumbles into grief,",
+            "While every doubt, says Saami, fled far from the true bride.",
+            "Who dares question her fortune when the Friend lies in her arms?"
+          ],
+          "poetic_hi": "प्रीतम बिन दुहागिन रहे दुखों के बंधन,\nसामी सुहागिन के मिटे संशय और सब तन;\nकौन पूछे क्या कमी जब सजन गले लग सोय—\nअटल सौभाग्य खिल गया न कोई चिंता होय।",
+          "poetic_en": "Apart from Him, the lonely one lies tangled deep in pain,\nWhile every doubt slips cleanly off the true bride's golden chain.\nWhat lack can touch a soul held safely in the Friend's embrace?\nNo rival grief can darken such unbroken quiet grace.",
+          "explanation_hi": "जहाँ प्रियतम स्वयं हृदय की गोद में हो, वहाँ किसी संशय या अभाव का कोई स्थान नहीं बचता।",
+          "explanation_en": "Held inside the Beloved's embrace, neither doubt nor lack can ever linger."
+        },
+        {
+          "uid": "saami_suhagani_alif_027",
+          "sloka_num": 27,
+          "orig_sloka_num": 27,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 276,
+          "pdf_page": 785,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.276 (PDF p.785), Suhagani (Alif) #27",
+          "variants_note": "fn.1 ghaṭṭā/pharuṇā; variant 'pāṁhiṁjī (Ko.)'; Part 2 Suhagani (Alif) #27",
+          "lines_dev": [
+            "दुहागणि खे दुखु, दर दराने केतरा,",
+            "सजनु जंहिंजे कछ में, तंहिंखे दुखु न भुख,",
+            "नकी साड़े पारो, नकी लॻे लुक,",
+            "सभु मिटाई जुक, सन्मुख ॾिसी सुपिरी।"
+          ],
+          "lines_roman": [
+            "duhāgaṇi khe dukhu, dara darāne ketarā,",
+            "sajaṇu jaṁhiṁje kacha meṁ, taṁhiṁkhe dukhu na bhukha,",
+            "nakī sāṛe pāro, nakī laɠe luka,",
+            "sabhu miṭāī juka, sanmukha ɗisī suparī."
+          ],
+          "hi": [
+            "दुहागिन को तो दर-दर भटकते हुए अनेक दुःख उठाने पड़ते हैं,",
+            "पर जिसका सजन स्वयं उसके साथ हो, उसे न कोई दुःख है न भूख।",
+            "न उसे कड़ाके की सर्दी जलाती है और न गरम लू सताती है—",
+            "सारी झिझक मिटाकर वह सुंदर प्रियतम को सदा प्रत्यक्ष सन्मुख देखती है।"
+          ],
+          "en": [
+            "The parted bride endures countless sorrows door to door,",
+            "Yet she who holds the Friend feels neither ache nor hunger.",
+            "No frost can burn her skin, no blistering wind can scorch—",
+            "Dropping all fear, she sees the Beloved face to face."
+          ],
+          "poetic_hi": "दुहागिन दर-दर दुख सहे पाती न आराम,\nसजन संग जिसके उसे न दुख न भूख का काम;\nन पाला जलाए कभी न लगे गरम लू-धार—\nसारी झिझक मिटाकर सन्मुख देखे यार।",
+          "poetic_en": "Stray misery stalks the parted bride from door to dusty door,\nWhile she who holds the Friend feels hunger, frost, or heat no more.\nNo winter chill can bite her, no blazing wind can sear—\nClearing timidity away, His living face stands clear.",
+          "explanation_hi": "'नकी साड़े पारो, नकी लॻे लुक'—प्रियतम के सान्निध्य में सर्दी-गरमी और भूख-दुःख दोनों अपना बल खो देते हैं।",
+          "explanation_en": "In the Beloved's arms, frost and desert wind lose their sting alike."
+        },
+        {
+          "uid": "saami_suhagani_alif_028",
+          "sloka_num": 28,
+          "orig_sloka_num": 28,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 277,
+          "pdf_page": 786,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.277 (PDF p.786), Suhagani (Alif) #28",
+          "variants_note": "Part 2 Suhagani (Alif) #28; 3-line sloka",
+          "lines_dev": [
+            "पिरिनि हथु रखी, निमाणी निहालु कई,",
+            "परची कियाऊं पांहिंजी, सुहागणि सखी,",
+            "आत्म रसु चखी, सामी लधो लालु थी।"
+          ],
+          "lines_roman": [
+            "pirini hathu rakhī, nimāṇī nihālu kaī,",
+            "paracī kiyāūṁ pāṁhiṁjī, suhāgaṇi sakhī,",
+            "ātama rasu cakhī, sāmī ladho lālu thī."
+          ],
+          "hi": [
+            "प्रियतम ने स्वयं अपना वरद-हस्त रखकर उस विनम्र आत्मा को निहाल कर दिया,",
+            "सखी की तरह अपनाकर उसे अपनी सच्ची सुहागिन बना लिया।",
+            "आत्म-रस चखकर, सामी कहते हैं, वह अनमोल लाल पाकर स्वयं लाल हो गई।"
+          ],
+          "en": [
+            "Resting His hand upon her head, the Beloved made the humble rich,",
+            "Reconciling her straight into His own true bride and friend.",
+            "Tasting the Self's nectar, says Saami, she won the ruby red."
+          ],
+          "poetic_hi": "प्रीतम ने हाथ रख किया निमाणी को निहाल,\nपरख सखी सुहागिन बना मिटाया सब मलाल;\nआत्म-रस चखकर सामी पा लिया अनोखा लाल—\nरोम-रोम लाल हुआ निखरा जीवन-हाल।",
+          "poetic_en": "One gentle hand upon her brow turned humble poverty rich,\nWelcoming her beside Himself without a single hitch.\nSipping the Self's own nectar sweet, says Saami, bright she shone—\nGlowing like the priceless ruby claimed as all her own.",
+          "explanation_hi": "प्रियतम का कृपा-हस्त विनम्र साधिका को आत्म-रस का अमूल्य लाल बना देता है।",
+          "explanation_en": "Grace's touch lifts the humble bride straight into ruby-red realization."
+        },
+        {
+          "uid": "saami_suhagani_alif_029",
+          "sloka_num": 29,
+          "orig_sloka_num": 29,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 277,
+          "pdf_page": 786,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.277 (PDF p.786), Suhagani (Alif) #29",
+          "variants_note": "Part 2 Suhagani (Alif) #29; Ganga-Gaya-Mecca behind",
+          "lines_dev": [
+            "परची जंहिं पको, लधो पेरु पिरिनि जो,",
+            "सो रही पांहिंजे हाल में, रातियूं ॾींह तको,",
+            "पाए सुम्हियो कछ में, सामी यारु पको,",
+            "गंगा गया मको, पवनि कीन पलिन जा।"
+          ],
+          "lines_roman": [
+            "paracī jaṁhiṁ pako, ladho peru pirini jo,",
+            "so rahī pāṁhiṁje hāla meṁ, rātiyūṁ ɗīṁha tako,",
+            "pāe sumhiyo kacha meṁ, sāmī yāru pako,",
+            "gaṁgā gayā mako, pavani kīna palina jā."
+          ],
+          "hi": [
+            "जिस सुहागिन ने पक्के विश्वास से प्रियतम का पदचिह्न पा लिया,",
+            "वह रात-दिन उसी का ध्यान धरते हुए अपने सहज हाल में रहती है।",
+            "सामी कहते हैं, अपने पक्के यार को गोद में पाकर वह निश्चिंत सो गई—",
+            "अब उसके लिए गंगा, गया और मक्का भी बहुत पीछे छूट जाते हैं।"
+          ],
+          "en": [
+            "Once she traced with certainty the Beloved's steady track,",
+            "Day and night she rested watching cleanly in her state.",
+            "Sleeping safe in the steadfast Friend's embrace, says Saami—",
+            "Ganga, Gaya, and Mecca fall far behind her heels."
+          ],
+          "poetic_hi": "पक्का परख लिया जिसने प्रीतम का पग-द्वार,\nरात-दिन निज हाल में रहे वही एकतार;\nगोद में सामी पक्के यार को ले सो गई शांत—\nगंगा गया और मक्का सब पीछे पड़े नितांत।",
+          "poetic_en": "Once certain of the Beloved's footprint on the floor,\nShe kept her quiet gaze intact behind her peaceful door.\nAsleep inside the steady Friend's embrace, says Saami—\nGanga, Gaya, and Mecca lie far back across the sea.",
+          "explanation_hi": "'गंगा गया मको'—बाहरी तीर्थों से ऊपर प्रियतम की अंतरंग गोद में प्राप्त शांति ही सच्चा तीर्थ है।",
+          "explanation_en": "Ganga, Gaya, and Mecca all recede before rest in the Beloved's own arms."
+        },
+        {
+          "uid": "saami_suhagani_alif_030",
+          "sloka_num": 30,
+          "orig_sloka_num": 30,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 277,
+          "pdf_page": 786,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.277 (PDF p.786), Suhagani (Alif) #30",
+          "variants_note": "Part 2 Suhagani (Alif) #30; seven doors of the heart-palace",
+          "lines_dev": [
+            "माड़ीअ सत दरियूं, सीने में ॾिसु सोजहरो,",
+            "वेनो तंहिं महल में, खाविन्दु ॾेई दरियूं,",
+            "उन्हिं खिलवत खास में, के पहुचनि प्रेम परियूं,",
+            "सामी रहनि तरियूं, पाए सुखु सुहाग जो।"
+          ],
+          "lines_roman": [
+            "māṛīa sata dariyūṁ, sīne meṁ ɗisu sojaharo,",
+            "veno taṁhiṁ mahala meṁ, khāviṁdu ɗeī dariyūṁ,",
+            "unhiṁ khilavata khāsa meṁ, ke pahucani prema pariyūṁ,",
+            "sāmī rahani tariyūṁ, pāe sukhu suhāga jo."
+          ],
+          "hi": [
+            "ऊँची अट्टालिका के सात दरवाज़े हैं—जरा अपने ही सीने में उस उजाले को देख!",
+            "उसी महल के भीतर स्वयं स्वामी द्वार पर विराजमान है।",
+            "उस ख़ास एकांत कक्ष में कुछ विरली प्रेम-परी जैसी सुहागिनें ही पहुँचती हैं,",
+            "और, सामी कहते हैं, अखंड सुहाग का सुख पाकर सदा के लिए तर जाती हैं।"
+          ],
+          "en": [
+            "Seven doors crown the tall pavilion—look inside your chest for light!",
+            "Right inside that palace waits the Lord granting entry.",
+            "Only a few love-angels ever reach that intimate chamber—",
+            "Winning wedded bliss, says Saami, saved forevermore."
+          ],
+          "poetic_hi": "सात द्वार हैं माड़ी के, सीने में देख उजास,\nउसी महल के बीच बैठा स्वामी खुद ही पास;\nखास एकांत में पहुंच सकीं कुछ प्रेम-परी सुजान—\nसामी तर गईं वे सब पाकर सुहाग-निधान।",
+          "poetic_en": "Seven doors open in the loft—spot the lantern in your chest!\nInside that palace sits the Lord welcoming each blessed guest.\nScarce a few bright angels of love step through that private room—\nClaiming lasting wedded joy beyond all mortal gloom.",
+          "explanation_hi": "'माड़ीअ सत दरियूं'—हृदय के भीतर सात द्वारों वाले प्रकाश-महल में ही प्रभु का विशेष एकांत कक्ष है।",
+          "explanation_en": "The seven-doored inner loft houses the quiet radiance where love's angels gather."
+        },
+        {
+          "uid": "saami_suhagani_alif_031",
+          "sloka_num": 31,
+          "orig_sloka_num": 31,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 278,
+          "pdf_page": 787,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.278 (PDF p.787), Suhagani (Alif) #31",
+          "variants_note": "Part 2 Suhagani (Alif) #31",
+          "lines_dev": [
+            "दुहागणि पेई, दर दरानी दुख में,",
+            "चब चबेंदी रातिड़ी, विहामी वई,",
+            "सामी सुहागणि खे, आहे पति केही,",
+            "जंहिं तनु मनु धनु ॾेई, वरु रिझायो पांहिंजो।"
+          ],
+          "lines_roman": [
+            "duhāgaṇi peī, dara darānī dukha meṁ,",
+            "caba cabeṁdī rātiṛī, vihāmī vaī,",
+            "sāmī suhāgaṇi khe, āhe pati kehī,",
+            "jaṁhiṁ tanu manu dhanu ɗeī, varu rijhāyo pāṁhiṁjo."
+          ],
+          "hi": [
+            "दुहागिन तो दर-दर भटकते हुए दुःखों में पड़ी रही,",
+            "करवटें बदलते और पछताते हुए उसकी सारी रात बीत गई।",
+            "पर, सामी कहते हैं, सच्ची सुहागिन की कैसी अनुपम लाज और मान है—",
+            "जिसने तन, मन और धन अर्पित करके अपने स्वामी को रिझा लिया।"
+          ],
+          "en": [
+            "The forsaken bride lingered door to door in sorrow,",
+            "Tossing sleeplessly until the whole dark night slipped past.",
+            "Yet how bright shines the honor of the true bride, says Saami—",
+            "Who gave body, mind, and wealth to win her Husband's smile."
+          ],
+          "poetic_hi": "दुहागिन दर-दर दुख में रोती रही निराश,\nकरवट बदलते रात बीती हुई न भोर-प्रकाश;\nसामी सच्ची सुहागिन की कैसी निराली शान—\nतन-मन-धन सौंप रिझाया अपना पति महान।",
+          "poetic_en": "Wandered door to dusty door, the lonely bride wept through,\nTurning sleeplessly till dark faded into morning dew.\nHow radiant stands the honor of the bride who gave her all—\nBody, mind, and fortune traded for the Beloved's call.",
+          "explanation_hi": "बिना समर्पण के जीवन की रात पछतावे में कटती है; तन-मन-धन अर्पण ही सच्ची प्रतिष्ठा है।",
+          "explanation_en": "Giving frame, mind, and wealth turns sleepless waiting into honored union."
+        },
+        {
+          "uid": "saami_suhagani_alif_032",
+          "sloka_num": 32,
+          "orig_sloka_num": 32,
+          "sub_section": "Suhagani (Alif)",
+          "book_page": 278,
+          "pdf_page": 787,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.278 (PDF p.787), Suhagani (Alif) #32",
+          "variants_note": "Part 2 Suhagani (Alif) #32; closes Suhagani (Alif)!",
+          "lines_dev": [
+            "सकी कोन सकी, पुछे सुखु सुहाग जो,",
+            "मुशिकनि कुशिकनि कीनकी, नेड़ी रमज़ रखी,",
+            "सामी सिक सचीअ सां, सारी लख लकी,",
+            "चाणी जंहिं चखी, ॻाल्हि न बुझे तंहिं कों।"
+          ],
+          "lines_roman": [
+            "sakī kona sakī, puche sukhu suhāga jo,",
+            "muśikani kuśikani kīnakī, neṛī ramaja rakhī,",
+            "sāmī sika sacīa sāṁ, sārī lakha lakī,",
+            "cāṇī jaṁhiṁ cakhī, ɠālhi na bujhe taṁhiṁ koṁ."
+          ],
+          "hi": [
+            "कोई भी सांसारिक सखी-संबंधी सच्चे सुहाग के सुख को नहीं जान-पूछ पाता,",
+            "न उसमें कोई शिकायत होती है, न झगड़ा—वह तो केवल निकट का गुप्त रहस्य है।",
+            "सामी कहते हैं, सच्ची लगन से उस अनंत को पूरी तरह परखकर,",
+            "जिसने उसका स्वाद चख लिया, वह फिर शब्दों की चर्चा में नहीं उलझती।"
+          ],
+          "en": [
+            "No outside companion can measure true wedded joy,",
+            "Holding neither gripe nor strain—only a close, hushed secret.",
+            "Tracking the Unseen cleanly with honest longing, says Saami—",
+            "Once she has tasted it firsthand, chatter fades away."
+          ],
+          "poetic_hi": "सगी-सखी कोई भी न पूछे सुहाग का स्वाद,\nशिकवा कुछ न भीतर बस गुप्त प्रेम की याद;\nसामी सच्ची लगन से लखकर देखा अनंत—\nजिसने चखा वह रस फिर बात न करे अनंत।",
+          "poetic_en": "No neighbor woman guesses the taste of wedded peace,\nFree of gripes, holding only hushed closeness without cease.\nSeeking out the Unseen straight with honest longing's light—\nOnce tasted on the tongue, mere chatter fades from sight.",
+          "explanation_hi": "'चाणी जंहिं चखी'—सुहाग का सुख पूछने-बखानने से नहीं, प्रत्यक्ष चखने से ही जाना जाता है।",
+          "explanation_en": "Closing Suhagani (Alif), true bliss is tasted directly, past all idle talk."
+        },
+        {
+          "uid": "saami_suhagani_be_001",
+          "sloka_num": 33,
+          "orig_sloka_num": 1,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 279,
+          "pdf_page": 788,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.279 (PDF p.788), Suhagani (Be) #1",
+          "variants_note": "Part 2 Suhagani (Be) #1",
+          "lines_dev": [
+            "परणी कोन कुंवारी, पुछे सुखु सुहाग जो,",
+            "हून मुशकी ॾिनो मरम सां, बेहद ॾसु यारी,",
+            "परणी पवंदी पाणहीं, सामी सुधि सारी,",
+            "खिलवत जी खुआरी, बणंदी नाहि बाज़ार में।"
+          ],
+          "lines_roman": [
+            "paraṇī kona kuṁvārī, puche sukhu suhāga jo,",
+            "hūna muśakī ɗino marama sāṁ, behada ɗasu yārī,",
+            "paraṇī pavaṁdī pāṇahīṁ, sāmī sudhi sārī,",
+            "khilavata jī khuārī, baṇaṁdī nāhi bājāra meṁ."
+          ],
+          "hi": [
+            "एक कुँवारी सखी ने विवाहिता सुहागिन से सुहाग का सुख पूछा,",
+            "उसने मुस्कुराते हुए मर्म से उस असीम मिलन का हल्का संकेत दे दिया।",
+            "सामी कहते हैं, जब स्वयं विवाह होगा तो सारी सुध अपने आप मिल जाएगी—",
+            "एकांत कक्ष के मधुर अनुभव का बखान खुले बाज़ार में नहीं हो सकता।"
+          ],
+          "en": [
+            "An unwed maiden asked a married bride about wedded bliss;",
+            "Smiling softly, she dropped a gentle hint of boundless love.",
+            "Once wed yourself, says Saami, you will know the whole outright—",
+            "Private chamber secrets never belong shouted in the bazaar."
+          ],
+          "poetic_hi": "कुँवारी ने विवाहिता से पूछा सुहाग का सार,\nमुस्कराकर मर्म संग दिया अनंत इशार;\nसामी जब खुद ब्याही तो पूरी सुध हो जाय—\nएकांत का आनंद कभी बाजार में न कहाय।",
+          "poetic_en": "A maiden asked a married friend to paint the joy of grace;\nOne quiet smile gave half a hint across her shining face.\nYou'll know the whole once wed yourself, says Saami, plain and true—\nPrivate joys aren't hawked aloud where noisy markets queue.",
+          "explanation_hi": "आत्मानुभव को बाज़ार में शब्दों से नहीं बेचा जा सकता; वह तो स्वयं जीने पर ही जाना जाता है।",
+          "explanation_en": "Just as private joy evades market talk, spiritual union is known only firsthand."
+        },
+        {
+          "uid": "saami_suhagani_be_002",
+          "sloka_num": 34,
+          "orig_sloka_num": 2,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 279,
+          "pdf_page": 788,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.279 (PDF p.788), Suhagani (Be) #2",
+          "variants_note": "Part 2 Suhagani (Be) #2",
+          "lines_dev": [
+            "सुहागणि सींगारु, कियो सम संतोख जो,",
+            "चड़ही सुखमति सेज ते, पीती नितु पियारु,",
+            "कहिंखे सले कीनकी, सामी चए सुखु सारु,",
+            "रखी लोकां चारु, वरते विधि विचार सां।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sīṁgāru, kiyo sama saṁtokha jo,",
+            "caṛahī sukhamati seja te, pītī nitu piyāru,",
+            "kahiṁkhe sale kīnakī, sāmī cae sukhu sāru,",
+            "rakhī lokāṁ cāru, varate vidhi vicāra sāṁ."
+          ],
+          "hi": [
+            "सच्ची सुहागिन ने समता और संतोष का शृंगार धारण कर लिया,",
+            "सुख की सेज पर चढ़कर वह नित्य प्रेम-रस का पान करती है।",
+            "सामी कहते हैं, अपने इस सार-सुख का भेद वह किसी से नहीं कहती,",
+            "और लोक-मर्यादा का सम्मान रखते हुए विवेक व विचार से व्यवहार करती है।"
+          ],
+          "en": [
+            "The true bride adorned herself in balance and contentment,",
+            "Climbing peace's bed, she drinks love's sweetness every day.",
+            "Keeping this essential joy unspoken, says Saami—",
+            "Respecting plain decency, she acts with calm discernment."
+          ],
+          "poetic_hi": "सुहागिन ने पहन लिया सम-संतोष सिंगार,\nसुख-सेज पर चढ़ पिए नित्य प्रेम की धार;\nसार-सुख का भेद कभी कहे न किसी के पास—\nलोक-रीत भी साध चले विवेक-विचार ख़ास।",
+          "poetic_en": "She dressed herself in even poise and quiet contentment's gold,\nSipping love's bright honey daily where calm pillows fold.\nNever broadcasting aloud the essence she has known—\nHonoring plain manners with clear wisdom of her own.",
+          "explanation_hi": "'सम संतोख' का शृंगार और विवेकयुक्त लोक-व्यवहार—अंदर से मुक्त और बाहर से मर्यादित जीवन।",
+          "explanation_en": "Adorned in contentment, the bride lives freely inside and thoughtfully outdoors."
+        },
+        {
+          "uid": "saami_suhagani_be_003",
+          "sloka_num": 35,
+          "orig_sloka_num": 3,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 279,
+          "pdf_page": 788,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.279 (PDF p.788), Suhagani (Be) #3",
+          "variants_note": "fn.1 loka maryādā (social propriety); Part 2 Suhagani (Be) #3",
+          "lines_dev": [
+            "सुहागणि सची, पासे थिए न बीअ कों,",
+            "सुम्ही सुखमति सेज ते, छॾी कलप कची,",
+            "वरती सम संतोख सां, सामी रंगि रची,",
+            "अलिख मंझि अची, आदरु पाए अण खटियो।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sacī, pāse thie na bīa koṁ,",
+            "sumhī sukhamati seja te, chaɗī kalapa kacī,",
+            "varatī sama saṁtokha sāṁ, sāmī raṁgi racī,",
+            "alikha maṁjhi acī, ādaru pāe aṇa khaṭiyo."
+          ],
+          "hi": [
+            "सच्ची सुहागिन कभी भी किसी दूसरे की ओर नहीं मुड़ती,",
+            "कच्ची कल्पना छोड़कर वह सुख-शांति की सेज पर विश्राम करती है।",
+            "सामी कहते हैं, समता और संतोष में रँगकर आचरण करते हुए,",
+            "अगम्य अनंत में पहुँचकर वह बिना माँगे अक्षय सम्मान पाती है।"
+          ],
+          "en": [
+            "The faithful bride never steps aside toward another,",
+            "Leaving raw daydream behind to sleep on peace's couch.",
+            "Steeped in love, moving in balance and contentment, says Saami—",
+            "Inside the Unwritten One she receives unearned honor."
+          ],
+          "poetic_hi": "सच्ची सुहागिन कभी न जाए दूजी किसी राह,\nकच्ची कल्पना त्याग सोवे सुख-सेज की छांह;\nसम-संतोष में रँगी सामी साधे सहज चाल—\nअलख बीच आ मिले उसे अनखटा आदर-माल।",
+          "poetic_en": "No true bride drifts off chasing any rival face,\nDropping raw imagining to rest inside His grace.\nDyed in even poise and quiet peace, says Saami, light—\nStepping into the Unwritten earns honor bright.",
+          "explanation_hi": "'आदरु अण खटियो'—समता और संतोष से जीने वाले को बिना प्रयास अनंत सम्मान मिलता है।",
+          "explanation_en": "Entering the Unwritten with contentment brings quiet, unstrained honor."
+        },
+        {
+          "uid": "saami_suhagani_be_004",
+          "sloka_num": 36,
+          "orig_sloka_num": 4,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 280,
+          "pdf_page": 789,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.280 (PDF p.789), Suhagani (Be) #4",
+          "variants_note": "Part 2 Suhagani (Be) #4",
+          "lines_dev": [
+            "सुहागणि सची, पासे थिए न बीअ कों,",
+            "सुम्ही सुखमति सेज ते, मेटी कलप कची,",
+            "सुतह सिध सामी चए, वही वंगि वची,",
+            "अति फलु पची, सुगंधु सवादी सउणी।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sacī, pāse thie na bīa koṁ,",
+            "sumhī sukhamati seja te, meṭī kalapa kacī,",
+            "sutaha sidha sāmī cae, vahī vaṁgi vacī,",
+            "ati phalu pacī, sugaṁdhu savādī sauṇī."
+          ],
+          "hi": [
+            "सच्ची सुहागिन किसी अन्य की ओर मुँह नहीं मोड़ती,",
+            "कच्ची कल्पना को मिटाकर वह सुख की सेज पर विश्राम करती है।",
+            "सामी कहते हैं, स्वतः सिद्ध मार्ग में निष्कंटक बहते हुए,",
+            "उसका प्रेम-फल पककर अत्यंत सुगंधित, मधुर और सैकड़ों गुना रसमय हो जाता है।"
+          ],
+          "en": [
+            "The faithful bride never turns away toward another,",
+            "Clearing half-baked fantasies to sleep on peace's couch.",
+            "Flowing effortlessly down the straight road, says Saami—",
+            "Her fruit ripens fragrant, honey-sweet, a hundredfold rich."
+          ],
+          "poetic_hi": "सच्ची सुहागिन कभी न भटके दूजी ओर,\nकच्ची कल्पना मिट सोवे शांति-सेज की भोर;\nसहज-सिद्ध धार में सामी बहकर जाए पार—\nफल पके सुगंधित मीठा सौ-गुना रसदार।",
+          "poetic_en": "No genuine bride ever glances toward a rival lane,\nWiping raw daydreams out to sleep past every strain.\nGliding smoothly on the effortless stream, says Saami—\nHer fruit matures fragrant and sweet a hundredfold.",
+          "explanation_hi": "कच्ची कल्पना मिटते ही साधना का फल सुगंधित और सौ-गुना मीठा होकर पकता है।",
+          "explanation_en": "Erasing shallow daydreams ripens devotion's fruit into hundredfold fragrance."
+        },
+        {
+          "uid": "saami_suhagani_be_005",
+          "sloka_num": 37,
+          "orig_sloka_num": 5,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 280,
+          "pdf_page": 789,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.280 (PDF p.789), Suhagani (Be) #5",
+          "variants_note": "Part 2 Suhagani (Be) #5",
+          "lines_dev": [
+            "लाड़ी पीअ पियारी, पासे थिए न बीअ कों,",
+            "जंहिंखे सिक सुहाग जी, पेई सुधि सारी,",
+            "कहिंखे सले कीनकी, बेहद सुखु यारी,",
+            "लब जान नियारी, वरे सभु वहिवार में।"
+          ],
+          "lines_roman": [
+            "lāṛī pīa piyārī, pāse thie na bīa koṁ,",
+            "jaṁhiṁkhe sika suhāga jī, peī sudhi sārī,",
+            "kahiṁkhe sale kīnakī, behada sukhu yārī,",
+            "laba jāna niyārī, vare sabhu vahivāra meṁ."
+          ],
+          "hi": [
+            "प्रियतम की दुलारी नववधू किसी दूसरे की ओर नहीं देखती,",
+            "जिसे सुहाग की चाहत लगी उसने सारा सत्य जान लिया।",
+            "उस असीम सुख और मैत्री का भेद वह किसी पर प्रकट नहीं करती,",
+            "और सब व्यवहारों के बीच भी जीभ-स्वाद की तरह सबसे निराली व निर्लिप्त रहती है।"
+          ],
+          "en": [
+            "The Beloved's cherished bride never glances toward a rival,",
+            "Longing for wedded grace awakened all she needed to know.",
+            "She keeps that boundless friendship hushed from passing ears—",
+            "Distinct and light like a honeyed drop amid all daily chores."
+          ],
+          "poetic_hi": "प्रिय की दुलारी लाड़ी न मुड़े किसी और द्वार,\nसुहाग-चाह से पा गई पूरी सुध का सार;\nबेहद सुख-यारी कभी कहे न किसी से खोल—\nसकल व्यवहार बीच निराली रहे अमोल।",
+          "poetic_en": "His cherished bride refuses every rival calling near,\nLonging for union woke full knowing crisp and clear.\nGuarding boundless friendship silently inside her breast—\nShe moves distinctly light amid each daily worldly test.",
+          "explanation_hi": "संसार के सारे व्यवहार निभाते हुए भी सुहागिन आत्मा सबसे निराली और शांत बनी रहती है।",
+          "explanation_en": "Amid ordinary duties, the bride stays inwardly distinct and unstained."
+        },
+        {
+          "uid": "saami_suhagani_be_006",
+          "sloka_num": 38,
+          "orig_sloka_num": 6,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 280,
+          "pdf_page": 789,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.280 (PDF p.789), Suhagani (Be) #6",
+          "variants_note": "fn.1 ḍaṁbha/pākhaṁḍa (hypocrisy); Part 2 Suhagani (Be) #6",
+          "lines_dev": [
+            "सामी प्यारी, निरमल नारि भतार खे,",
+            "हाजुरु रहे हुकम में, सच साणु सींगारी,",
+            "करे न कतर जेतरी, दंभ सां ॾेखारी,",
+            "सामी सुखु सारी, माणे सेज भतार जो।"
+          ],
+          "lines_roman": [
+            "sāmī pyārī, niramala nāri bhatāra khe,",
+            "hājuru rahe hukama meṁ, saca sāṇu sīṁgārī,",
+            "kare na katara jetarī, daṁbha sāṁ ɗekhārī,",
+            "sāmī sukhu sārī, māṇe seja bhatāra jo."
+          ],
+          "hi": [
+            "सामी कहते हैं, निर्मल नारी अपने पति की अत्यंत प्यारी होती है,",
+            "सत्य से शृंगार करके वह सदैव उसी के हुक्म में उपस्थित रहती है।",
+            "दिखावे और पाखंड का वह रत्ती भर भी आडंबर नहीं करती—",
+            "और पति की सुखद सेज पर संपूर्ण आनंद का भोग करती है।"
+          ],
+          "en": [
+            "Spotless and dear to her Lord, says Saami, walks the true bride,",
+            "Adorned in honesty, standing ready under His command.",
+            "Not a single speck of hypocrisy or show marks her walk—",
+            "Resting wholly blest upon her Husband's quiet bed."
+          ],
+          "poetic_hi": "निर्मल नारी भतार की होती सबसे प्यारी,\nसच के गहने पहन हुकम में हाज़िर न्यारी;\nरत्ती भर भी दंभ-दिखावा करे न कभी कोई—\nसामी सुख-सेज पर निश्चिंत सदा ही सोई।",
+          "poetic_en": "Spotless and precious to her Lord, the true bride stands in grace,\nDressed in honesty beneath the guidance of His face.\nNot a grain of hollow show or posing mars her stride—\nSavoring calm contentment closely at her Husband's side.",
+          "explanation_hi": "'सच साणु सींगारी'—सच्चाई का शृंगार और पाखंड-रहित सादगी ही पति को सबसे प्रिय है।",
+          "explanation_en": "Honesty without hypocrisy is the only ornament the Bridegroom loves."
+        },
+        {
+          "uid": "saami_suhagani_be_007",
+          "sloka_num": 39,
+          "orig_sloka_num": 7,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 281,
+          "pdf_page": 790,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.281 (PDF p.790), Suhagani (Be) #7",
+          "variants_note": "Part 2 Suhagani (Be) #7",
+          "lines_dev": [
+            "साई सुहागणि जाणु, जंहिंखे भउ भतार जो,",
+            "रखे न राईअ जेतरी, मन में ममता माणु,",
+            "सुम्ही सुखमति सेज ते, अरपी पांहिंजो पाणु,",
+            "सिदकु सबूरीअ साणु, सामी सभु सेवा करे।"
+          ],
+          "lines_roman": [
+            "sāī suhāgaṇi jāṇu, jaṁhiṁkhe bhau bhatāra jo,",
+            "rakhe na rāīa jetarī, mana meṁ mamatā māṇu,",
+            "sumhī sukhamati seja te, arapī pāṁhiṁjo pāṇu,",
+            "sidaku sabūrīa sāṇu, sāmī sabhu sevā kare."
+          ],
+          "hi": [
+            "उसी को सच्ची सुहागिन जानो जिसके मन में अपने स्वामी का प्रेममय आदर-भय हो,",
+            "जो मन में राई बराबर भी ममता या अभिमान नहीं रखती।",
+            "अपना सब कुछ अर्पित करके वह सुख की सेज पर विश्राम करती है,",
+            "और, सामी कहते हैं, निष्ठा व धैर्य (सबूरी) के साथ सभी सेवा करती है।"
+          ],
+          "en": [
+            "Know her the true bride who carries reverence for her Lord,",
+            "Keeping not a mustard-seed of pride or clinging in her heart.",
+            "Offering herself outright, she rests on peace's couch—",
+            "Serving everything, says Saami, with faith and patience."
+          ],
+          "poetic_hi": "उसी को सुहागिन जानो जिसमें भतार-अदब होय,\nराई बराबर ममता-मान न मन में धर सोय;\nखुद को अर्पण कर सोवे सुख-सेज आराम—\nसामी सिदक-सबूरी संग करे सब सेवा-काम।",
+          "poetic_en": "Count her true bride who holds her Lord in tender awe,\nZero mustard-seeds of pride inside her quiet law.\nGiving herself cleanly up to rest upon peace's floor—\nServing with honest trust and patience behind every door.",
+          "explanation_hi": "निष्ठा ('सिदकु') और धैर्य ('सबूरी') सहित की गई निरभिमानी सेवा सुहागिन का मूल धर्म है।",
+          "explanation_en": "Honest devotion and patience sustain egoless service day after day."
+        },
+        {
+          "uid": "saami_suhagani_be_008",
+          "sloka_num": 40,
+          "orig_sloka_num": 8,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 281,
+          "pdf_page": 790,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.281 (PDF p.790), Suhagani (Be) #8",
+          "variants_note": "Part 2 Suhagani (Be) #8",
+          "lines_dev": [
+            "सुहागणि साई, माणे सुखु सुहाग जो,",
+            "सामी जंहिं सेजा चड़ही, लिव सची लाई,",
+            "रखी सम संतोख सां, सन्मुख सदाईं,",
+            "वाई वधाई, करे न कतर जेतरी।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sāī, māṇe sukhu suhāga jo,",
+            "sāmī jaṁhiṁ sejā caṛahī, liva sacī lāī,",
+            "rakhī sama saṁtokha sāṁ, sanmukha sadāīṁ,",
+            "vāī vadhāī, kare na katara jetarī."
+          ],
+          "hi": [
+            "वही सच्ची सुहागिन अखंड सुहाग का सुख भोगती है,",
+            "जिसने, सामी कहते हैं, सच्ची लिव लगाकर मिलन की सेज पर कदम रखा।",
+            "समता और संतोष रखकर वह सदैव प्रियतम के सन्मुख रहती है—",
+            "और ज़रा भी व्यर्थ बड़बड़ या डींग नहीं मारती।"
+          ],
+          "en": [
+            "Only she savors true wedded joy, says Saami,",
+            "Who climbed the couch with honest, unwavering longing.",
+            "Anchored evenly in contentment right before His face—",
+            "She lets not a single speck of boasting slip her lips."
+          ],
+          "poetic_hi": "वही सुहागिन पाए सच्चे सुहाग का मान,\nलिव लगाकर सेज चढ़ी सामी सहज-समान;\nसम-संतोष धर हरदम सन्मुख रहे विनीत—\nबढ़-चढ़कर न बोले कभी रत्ती भर विपरीत।",
+          "poetic_en": "She alone enjoys the peace that true devotion brings,\nMounting the couch with steady love past all fleeting things.\nPoised evenly right face to face in calm serenity—\nZero bragging ever breaks that quiet dignity.",
+          "explanation_hi": "प्रियतम के सन्मुख स्थित संतुष्ट आत्मा में आत्म-प्रशंसा की कोई इच्छा शेष नहीं रहती।",
+          "explanation_en": "Quiet poise before the Beloved leaves no appetite for boasting."
+        },
+        {
+          "uid": "saami_suhagani_be_009",
+          "sloka_num": 41,
+          "orig_sloka_num": 9,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 281,
+          "pdf_page": 790,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.281 (PDF p.790), Suhagani (Be) #9",
+          "variants_note": "Part 2 Suhagani (Be) #9; henna of love & bed of contentment",
+          "lines_dev": [
+            "सुहागणि साई, माणे सुखु सुहाग जो,",
+            "मेहंदी बंहिन महब्बत जी, लगनि खे लाई,",
+            "सेजा सील संतोख जी, विधि सां विछाई,",
+            "सा सामी सदाईं, खाविन्दु विहारे कछ में।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi sāī, māṇe sukhu suhāga jo,",
+            "mehaṁdī baṁhina mahabbata jī, lagani khe lāī,",
+            "sejā sīla saṁtokha jī, vidhi sāṁ vichāī,",
+            "sā sāmī sadāīṁ, khāviṁdu vihāre kacha meṁ."
+          ],
+          "hi": [
+            "वही सच्ची सुहागिन अखंड सुहाग का सुख भोगती है,",
+            "जिसने अपने हाथों-बाहों पर प्रेम की मेहंदी रचा ली।",
+            "शील और संतोष की शय्या जिसने विधिपूर्वक सजाकर बिछाई—",
+            "सामी कहते हैं, वह सदा अपने स्वामी को अपने आलिंगन में बसाए रहती है।"
+          ],
+          "en": [
+            "She truly savors lasting wedded bliss,",
+            "Who painted love's bright henna across both arms and palms,",
+            "Spreading the bed neatly with virtue and contentment—",
+            "Keeping the Lord, says Saami, forever inside her embrace."
+          ],
+          "poetic_hi": "वही सुहागिन भोगे अखंड सुहाग का सुख,\nप्रेम-मेहंदी बांहों रचा मिटाए जग के दुख;\nशील और संतोष की सेज बिछाई विधि के साथ—\nसामी हरदम गले लगाए बैठी स्वामी-नाथ।",
+          "poetic_en": "She tastes the gentle happiness of marriage without end,\nHenna of love across her palms waiting for the Friend.\nSmoothing the bed with modesty and quiet contentment neat—\nShe holds her Lord forever close in rest complete.",
+          "explanation_hi": "प्रेम की मेहंदी और शील-संतोष की सेज—अंदरूनी गुण ही सबसे सुंदर आध्यात्मिक सज्जा हैं।",
+          "explanation_en": "Love's henna and a bed spread with virtue invite unending closeness."
+        },
+        {
+          "uid": "saami_suhagani_be_010",
+          "sloka_num": 42,
+          "orig_sloka_num": 10,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 282,
+          "pdf_page": 791,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.282 (PDF p.791), Suhagani (Be) #10",
+          "variants_note": "Part 2 Suhagani (Be) #10",
+          "lines_dev": [
+            "सुहागणि सियाणी, सेवा करे सच जी,",
+            "तोड़े भेद भरम खे, पूरणु खे पाणे,",
+            "चड़ही सुखमति सेज ते, थी राणिनि जी राणी,",
+            "सामी सामाणी, रहे समता सुख में।"
+          ],
+          "lines_roman": [
+            "suhāgaṇi siyāṇī, sevā kare saca jī,",
+            "toṛe bheda bharama khe, pūraṇu khe pāṇe,",
+            "caṛahī sukhamati seja te, thī rāṇini jī rāṇī,",
+            "sāmī sāmāṇī, rahe samatā sukha meṁ."
+          ],
+          "hi": [
+            "समझदार सुहागिन सदैव सत्य की ही सेवा करती है,",
+            "भेद और भ्रम को तोड़कर वह केवल पूर्ण प्रभु को अपना मानती है।",
+            "सुख की सेज पर चढ़कर वह रानियों की भी रानी बन जाती है,",
+            "और, सामी कहते हैं, समता के सुख में सदा समाई रहती है।"
+          ],
+          "en": [
+            "The wise bride bends all service toward living Truth,",
+            "Breaking splits and doubts apart to honor the Whole alone.",
+            "Climbing peace's bed, she rises queen of queens—",
+            "Dissolved forever, says Saami, inside equanimity's calm."
+          ],
+          "poetic_hi": "सयानी सुहागिन सदा सच की सेवा करे,\nभेद-भरम सब तोड़ एक पूर्ण को ही वरे;\nसुख-सेज चढ़कर बनी रानियों की भी राणी—\nसामी समता-सुख में सदा रही समाणी।",
+          "poetic_en": "The wise bride turns her service straight to Truth alone,\nCracking splits and doubts to greet the Whole upon His throne.\nRising onto peace's couch, queen above every queen—\nDissolved inside an even joy steady and serene.",
+          "explanation_hi": "भेद-भ्रम तोड़ने वाली सत्य-सेवा ही समता के सर्वोच्च सुख में विलीन कराती है।",
+          "explanation_en": "Serving Truth past illusion crowns the bride inside equanimity's calm."
+        },
+        {
+          "uid": "saami_suhagani_be_011",
+          "sloka_num": 43,
+          "orig_sloka_num": 11,
+          "sub_section": "Suhagani (Be)",
+          "book_page": 282,
+          "pdf_page": 791,
+          "source_id": "san_0570",
+          "source_sha256": "2eff461ca6bc84c4a0aebb0dcedd1c78f3a704448e4fdc7905f84dcfdd951508",
+          "source_ref": "san_0570 book p.282 (PDF p.791), Suhagani (Be) #11",
+          "variants_note": "Part 2 Suhagani (Be) #11; closes Suhagani chapter!",
+          "lines_dev": [
+            "काकी कोहु कुदे, करे सींगारु सुहाग री,",
+            "छॾी सील संतोख खे, बियाईअ मंझि बुडे,",
+            "ॾिसी सा तदरूप खे, जंहिं घुमेर कॾी गुदे,",
+            "सामी सदा लॾे, प्रेम हिंदोरी पीअ सां।"
+          ],
+          "lines_roman": [
+            "kākī kohu kude, kare sīṁgāru suhāga rī,",
+            "chaɗī sīla saṁtokha khe, biyāīa maṁjhi buḍe,",
+            "ɗisī sā tadarūpa khe, jaṁhiṁ ghumera kaɗī gude,",
+            "sāmī sadā laɗe, prema hiṁdorī pīa sāṁ."
+          ],
+          "hi": [
+            "अरे काकी, भला सच्चे सुहाग के बिना व्यर्थ शृंगार करके क्यों उछल-कूद रही है?",
+            "शील और संतोष छोड़कर कोई द्वैत के गहरे पानी में क्यों डूबती है?",
+            "जिसने भीतर का अभिमान-चक्कर निकालकर उस तद्रूप प्रभु को देख लिया,",
+            "सामी कहते हैं, वह सदा अपने प्रियतम संग प्रेम के झूले में झूलती है।"
+          ],
+          "en": [
+            "Why leap about dressing up without real wedded grace,",
+            "Dropping virtue and contentment to sink in twoness' pool?",
+            "Once she shakes dizzy pride loose and beholds the very Form—",
+            "Forever, says Saami, she swings on love's swing with the Friend."
+          ],
+          "poetic_hi": "क्यों कूदे बिना सुहाग तू करके झूठा शृंगार,\nशील-संतोष त्याग डूब रही द्वैत-धार;\nजिसने घुमेर निकाल देखा वही तद्रूप राय—\nसामी प्रेम-हिंडोले झूले प्रीतम संग सदा।",
+          "poetic_en": "Why prance in bright attire stripped of marriage's true grace,\nTossing peace away to drown in twoness' muddy place?\nOnce pride's dizzy whirl stops spinning, Form stands plain—\nSwinging on love's gentle swing beside Him once again.",
+          "explanation_hi": "'सुहागणि' के समापन पर सामी बाहरी शृंगार पर तद्रूप-दर्शन और प्रेम-हिंडोले की झूलन को विजयी घोषित करते हैं।",
+          "explanation_en": "Closing Suhagani, swinging forever with the Beloved outshines hollow outer finery."
         }
       ]
     },
