@@ -101,4 +101,9 @@ BATCH_MODULES: list[str] = [
     "prema_alif_73_87",
     "prema_be_01_24",
     "prema_be_25_46",
+    "nehu_alif_01_24",
+    "nehu_alif_25_48",
+    "nehu_alif_49_62",
+    "nehu_be_01_19",
+    "nehu_be_20_37",
 ]

@@ -340,5 +340,26 @@ window.SAAMI_MANIFEST = [
       "अद्वैत",
       "part-2"
     ]
+  },
+  {
+    "uid": "saami_ang_17_nehu",
+    "poet": "saami",
+    "genre": "nehu",
+    "genre_label": "नेहु / नेही (अलिफ़/बे)",
+    "id": 17,
+    "title": "नेहु / नेही (Nehu — The Loving One)",
+    "theme": "सच्चे प्रेमी (नेही), नेह की लंगोटी-समता सोटी, शून्य समाधि, बेगमपुरा और गोपाल-मुरली के 99 प्रमाणित श्लोक।",
+    "theme_en": "99 authenticated slokas on the true lover (Nehi), love's loincloth & staff of equanimity, Shunya Samadhi, Begampura, and Gopal's flute.",
+    "first_line": "नेहु बिना नादान, वेदु पढ़ी वादी थिया,",
+    "sloka_count": 99,
+    "data_url": "data/saami/chapters/saami_ang_17_nehu.js",
+    "tags": [
+      "नेहु",
+      "नेही",
+      "प्रेम",
+      "विरह",
+      "नारायण",
+      "part-2"
+    ]
   }
 ];
