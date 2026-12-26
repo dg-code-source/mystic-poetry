@@ -229,9 +229,10 @@
       "part": 2,
       "label_hi": "इश्क़ / आशिक़",
       "label_en": "Ishq and Ashiq (Love and Lover)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "status": "planned"
+      "pdf_start": 695,
+      "pdf_end": 776,
+      "notes": "COMPLETE: Ishq (Alif #1-67 + Be #1-20 = 87) + Ashiq (Alif #1-122 excl. faded #49-51 p.741 + Be #1-32 = 151) = 238 verified slokas",
+      "status": "complete"
     },
     {
       "order": 18,

@@ -361,5 +361,26 @@ window.SAAMI_MANIFEST = [
       "नारायण",
       "part-2"
     ]
+  },
+  {
+    "uid": "saami_ang_18_ishq_ashiq",
+    "poet": "saami",
+    "genre": "ishq_ashiq",
+    "genre_label": "इश्क़ / आशिक़ (Ishq / Ashiq)",
+    "id": 18,
+    "title": "इश्क़ / आशिक़ (Ishq & Ashiq — Love and the Lover)",
+    "theme": "इश्क़-अक्ल अद्वैत, ससी, दीमक-काठ, तख़्त-ए-ताऊस, मल्हार देश, बेगमपुरा, 'अखिन मंझि अखियूं', ढोल या समाधि के 238 प्रमाणित श्लोक।",
+    "theme_en": "238 authenticated slokas on Ishq & Ashiq: love-reason unity, Sasui, Peacock Throne, Begampura, 'eyes inside eyes', 'beat the drum or rest in samadhi', and fearless non-dual surrender.",
+    "first_line": "परची ॾिनो पहो, मुरशिद खास मुरीद खे,",
+    "sloka_count": 238,
+    "data_url": "data/saami/chapters/saami_ang_18_ishq_ashiq.js",
+    "tags": [
+      "ishq",
+      "ashiq",
+      "love",
+      "lover",
+      "advaita",
+      "part-2"
+    ]
   }
 ];

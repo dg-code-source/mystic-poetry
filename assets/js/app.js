@@ -450,7 +450,7 @@
     // Header adjustments
     el.headerEmblem.textContent = '✨';
     el.headerMainTitle.textContent = 'रहस्यवादी काव्य महाकोश';
-    el.headerSubTitle.textContent = `Mystic Poetry Archive • ${(window.MYSTIC_POETS_HUB?.total_compositions || 1690).toLocaleString('en-US')} Masterpieces`;
+    el.headerSubTitle.textContent = `Mystic Poetry Archive • ${(window.MYSTIC_POETS_HUB?.total_compositions || 1691).toLocaleString('en-US')} Masterpieces`;
     el.navHubBtn.style.display = 'none';
     el.poetSwitcherBtn.style.display = 'none';
     el.sidebarToggleBtn.style.display = 'none';
