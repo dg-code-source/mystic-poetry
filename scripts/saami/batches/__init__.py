@@ -106,4 +106,12 @@ BATCH_MODULES: list[str] = [
     "nehu_alif_49_62",
     "nehu_be_01_19",
     "nehu_be_20_37",
+    "mahabbat_alif_01_06",
+    "mahabbat_alif_17_32",
+    "mahabbat_alif_33_48",
+    "mahabbat_alif_49_72",
+    "mahabbat_alif_73_96",
+    "mahabbat_alif_97_108",
+    "mahabbat_be_01_17",
+    "mahabbat_be_18_33",
 ]

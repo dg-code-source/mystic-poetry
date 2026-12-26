@@ -218,10 +218,10 @@
       "part": 2,
       "label_hi": "महब्बत",
       "label_en": "Mahabbat (Divine Love)",
-      "pdf_start": null,
-      "pdf_end": null,
-      "notes": "PDF pp.650-651 (book pp.141-142) confirmed inside Mahabbat #7-12",
-      "status": "pilot_planned"
+      "pdf_start": 648,
+      "pdf_end": 694,
+      "notes": "COMPLETE: Alif #1-108 (excl. faded #42/#54 deferred to Phase 6.1; incl. 10 pilot #7-16) + Be #1-33 (excl. doublet #23) = 138 verified slokas",
+      "status": "complete"
     },
     {
       "order": 17,
