@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 1 in progress (`2/9` steps; `6/42` total); 1.2 complete
+- **Overall state:** Phase 1 in progress (`3/9` steps; `7/42` total); 1.3 complete
 - **Current phase:** Phase 1 — Deterministic source extraction
-- **Current step:** `1.2` SGGS salok extraction complete; next `1.3` Granthavali pads extraction
-- **Step status:** `1.1`–`1.2` `[x]` done; `1.3`–`1.9` `[ ]` pending
-- **Next action:** execute `1.3` Granthavali pads extraction (17 raags TOC order, 404 main + 4 Kha-prati notes, Suho reconstruction)
+- **Current step:** `1.3` Granthavali pads extraction complete; next `1.4` Granthavali sakhis extraction
+- **Step status:** `1.1`–`1.3` `[x]` done; `1.4`–`1.9` `[ ]` pending
+- **Next action:** execute `1.4` Granthavali sakhis extraction (59 angs in TOC order, clean main couplets, notes/variants/OCR separated, freeze main count)
 - **Blockers:** none
 - **Last updated:** 2026-12-27
-- **Working tree note:** Phase 1.1 files uncommitted awaiting Phase 1 checkpoint; published data/content untouched
+- **Working tree note:** Phase 1.3 changes committed and pushed to `origin/main`; published data/content untouched; next step 1.4 pending
 
 ### Pause / Resume Protocol
 
@@ -38,13 +38,13 @@
 | Phase | Done | Total | State |
 |---|---:|---:|---|
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
-| Phase 1 — Source extraction | 2 | 9 | In progress (1.1–1.2 done) |
+| Phase 1 — Source extraction | 3 | 9 | In progress (1.1–1.3 done) |
 | Phase 2 — Reconciliation & census | 0 | 4 | Pending |
 | Phase 3 — Curated content migration/completion | 0 | 11 | Pending |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **6** | **42** | **In progress** |
+| **Total** | **7** | **42** | **In progress** |
 
 ---
 
@@ -88,7 +88,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 - [x] **1.1** SGGS shabads extraction: 150 entries including unnumbered #26; source order and end-marker metadata; tests.
 - [x] **1.2** SGGS saloks extraction: 243 canonical markers, 4 author attributions, 2 appended extras isolated, final note stripped; tests.
-- [ ] **1.3** Granthavali pads extraction: 17 raags in TOC order, 404 main pads (incl. full Suho), 4 Kha-prati notes separated, Gauri `।144॥` handled; tests.
+- [x] **1.3** Granthavali pads extraction: 17 raags in TOC order, 404 main pads (incl. full Suho), 4 Kha-prati notes separated, Gauri `।144॥` handled; tests.
 - [ ] **1.4** Granthavali sakhis extraction: 59 angs in TOC order, clean main couplets, notes/variants/OCR separated, main count frozen; tests.
 - [ ] **1.5** Granthavali Ramainis extraction: 7 non-cumulative sections (Granth Bavani + 6 named), Suho excluded; tests.
 - [ ] **1.6** Parishisht extraction: PP 221 numbered pads + SP 192 numbered entries with notes preserved; tests.
@@ -153,3 +153,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-27 | 1.1 | Done | Added `scripts/kabir/canonical/extract_sources.py` and `scripts/kabir/canonical/tests/test_extract_sggs_shabads.py`; generated `data/kabir/canonical/raw/sggs_shabads.json` → 150 records in source order, #26 unnumbered with recovered title `गज साढे तै तै धोतीआ तिहरे पाइनि तग` and end marker `॥४॥२॥476॥` `[4,2,476]`, #150 final note stripped to structured `source_note`, end markers parsed for all records, source SHA-256 frozen. `python3 -m unittest discover -s scripts/kabir/canonical/tests -p 'test_*.py' -v` → 27 tests OK (expected failures=3); `python3 -m py_compile ...` exit 0; `git diff --check` exit 0; published data/content unchanged. |
 | 2026-12-27 | workflow | Updated | User directive: do not pause per step; commit and push each completed step (`1.1`, `1.2`, …) and continue within the phase, pausing only at phase completion/checkpoint; same for all phases. |
 | 2026-12-27 | 1.2 | Done | Extended `extract_sources.py` with SGGS salok extraction and added `test_extract_sggs_saloks.py`; generated `sggs_saloks.json` → 245 records: 243 canonical in order with markers 1–243, 6 interspersed source headings attached to saloks 209/210/211/214/220/221, attributions on 212/213/220/242, 2 appended `सलोक कबीर` extras isolated as `outside_canonical` with `sggs_salok_supplement` provenance, final source note stripped to structured `source_note`. Tests 34 OK (expected failures=3); `py_compile` exit 0; `git diff --check` exit 0; published data/content untouched. |
+| 2026-12-27 | 1.3 | Done | Extended `extract_sources.py` with Granthavali pad extraction and added `test_extract_granthavali_pads.py`; generated `data/kabir/canonical/raw/granthavali_pads.json` → 404 main pads across 17 TOC-ordered raags (403 numbered serial ranges 1–403 + full 23-line Suho #1 at order 404) with 2,907 main lines accounted once; 4 Kha-prati extra-pad variants isolated (`gaudi:6`, `gaudi:42`, `gaudi:130`, `asavari:250`); 29 source notes separated (28 `kha_prati`, 1 `tipani`); Gauri frontmatter preserved; Gauri #144 `।144॥` and Dhanasri #403 `॥403॥` parsed; Suho cross-checked against Ramaini page and 36-line truncated appended Ramaini excluded; 19 source hashes recorded (TOC + 17 pads + Ramaini). Focused 9 tests OK; full suite 43 OK (expected failures=3); `py_compile` / `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged. |
