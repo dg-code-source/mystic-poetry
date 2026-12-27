@@ -23,11 +23,15 @@ HTML_DIR = ROOT / "data" / "kabir" / "raw" / "html"
 RAW_DIR = ROOT / "data" / "kabir" / "canonical" / "raw"
 
 SGGS_SHABAD_SOURCE = "HindiShabadBhagatKabir.html"
+SGGS_SALOK_SOURCE = "HindiSalokBhagatKabir.html"
 
 DEV_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 HEADING_NUMBER_RE = re.compile(r"^([0-9०-९]+)\s*\.\s*(.+)$")
 END_MARKER_RE = re.compile(r"((?:[।॥]\s*[0-9०-९]+\s*)+[।॥]?)\s*$")
 SOURCE_NOTE_RE = re.compile(r"^[\(（]?\s*(?:नोट|टिप्पणी)\s*[:=]")
+SALOK_HEADING_RE = re.compile(
+    r"^(?:(?:महला|मः)\s+[0-9०-९]+\s*॥|सलोक कबीर\s*॥)$"
+)
 
 
 class ExtractionError(RuntimeError):
@@ -195,10 +199,162 @@ def extract_sggs_shabads() -> dict[str, Any]:
     )
 
 
+def extract_sggs_saloks() -> dict[str, Any]:
+    filename = SGGS_SALOK_SOURCE
+    fragment = read_left_fragment(filename)
+    heading_match = re.search(r"<h3[^>]*>.*?</h3>", fragment, re.S | re.I)
+    if not heading_match:
+        raise ExtractionError(f"{filename}: missing source heading")
+    body_lines = fragment_lines(fragment[heading_match.end():])
+
+    canonical_records: list[dict[str, Any]] = []
+    supplement_records: list[dict[str, Any]] = []
+    pending_headings: list[str] = []
+    pending_notes: list[dict[str, Any]] = []
+    final_notes: list[dict[str, Any]] = []
+
+    def next_record_slot() -> tuple[str, int]:
+        if len(canonical_records) < schema.TARGET_SGGS_SALOK_CANONICAL_COUNT:
+            return "canonical", len(canonical_records) + 1
+        return "supplement", len(supplement_records) + 1
+
+    index = 0
+    while index < len(body_lines):
+        line = body_lines[index]
+        if SALOK_HEADING_RE.match(line):
+            pending_headings.append(line)
+            index += 1
+            continue
+        if SOURCE_NOTE_RE.match(line):
+            note = {
+                "kind": "source_note",
+                "text": line,
+                "source_ref": f"{filename}#note-{index + 1}",
+            }
+            if index == len(body_lines) - 1:
+                final_notes.append(note)
+            else:
+                pending_notes.append(note)
+            index += 1
+            continue
+        if index + 1 >= len(body_lines):
+            raise ExtractionError(f"{filename}: trailing unpaired verse line {line!r}")
+        first_line = line
+        second_line = body_lines[index + 1]
+        if SALOK_HEADING_RE.match(second_line) or SOURCE_NOTE_RE.match(second_line):
+            raise ExtractionError(f"{filename}: salok does not end with a marked couplet: {line!r}")
+        if index + 2 < len(body_lines):
+            upcoming = body_lines[index + 2]
+            if (
+                not SALOK_HEADING_RE.match(upcoming)
+                and not SOURCE_NOTE_RE.match(upcoming)
+                and not END_MARKER_RE.search(second_line)
+            ):
+                raise ExtractionError(f"{filename}: expected marker at line {index + 2}")
+        lines = [first_line, second_line]
+        marker = parse_end_marker(second_line)
+        if marker is None or not marker["numbers"]:
+            raise ExtractionError(f"{filename}: missing end marker on salok line {second_line!r}")
+
+        kind, ordinal = next_record_slot()
+        if kind == "canonical":
+            number = ordinal
+            if marker["numbers"] != [number]:
+                raise ExtractionError(
+                    f"{filename}: canonical salok {number} marker mismatch {marker['numbers']}"
+                )
+            source_ref = f"{filename}#{number}"
+            attribution = (
+                dict(schema.OTHER_AUTHOR_SALOKS[number])
+                if number in schema.OTHER_AUTHOR_SALOKS
+                else None
+            )
+            record: dict[str, Any] = {
+                "composition_id": f"sggs_salok_{number}",
+                "order": number,
+                "salok_number": number,
+                "canonical": True,
+                "section": "canonical",
+                "author": attribution["author"] if attribution else "Kabir",
+                "source_ref": source_ref,
+                "source_headings": pending_headings,
+                "lines": lines,
+                "end_marker": marker,
+                "sources": [{"collection": "sggs_salok", "ref": source_ref}],
+                "notes": pending_notes,
+            }
+            if attribution is not None:
+                record["attribution"] = attribution
+            canonical_records.append(record)
+        else:
+            supplement_number = ordinal
+            if marker["numbers"][0] != supplement_number:
+                raise ExtractionError(
+                    f"{filename}: supplemental salok {supplement_number} marker mismatch "
+                    f"{marker['numbers']}"
+                )
+            source_ref = f"{filename}#supplement-{supplement_number}"
+            record = {
+                "composition_id": f"sggs_salok_supplement_{supplement_number}",
+                "order": schema.TARGET_SGGS_SALOK_CANONICAL_COUNT + supplement_number,
+                "salok_number": None,
+                "supplement_number": supplement_number,
+                "canonical": False,
+                "section": "outside_canonical",
+                "author": "Kabir",
+                "source_ref": source_ref,
+                "source_headings": pending_headings,
+                "lines": lines,
+                "end_marker": marker,
+                "sources": [{"collection": "sggs_salok_supplement", "ref": source_ref}],
+                "notes": pending_notes,
+            }
+            supplement_records.append(record)
+        pending_headings = []
+        pending_notes = []
+        index += 2
+
+    if len(canonical_records) != schema.TARGET_SGGS_SALOK_CANONICAL_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_SGGS_SALOK_CANONICAL_COUNT} canonical saloks, "
+            f"found {len(canonical_records)}"
+        )
+    if len(supplement_records) != schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT} supplemental "
+            f"saloks, found {len(supplement_records)}"
+        )
+    if pending_headings or pending_notes:
+        raise ExtractionError(f"{filename}: trailing metadata was not attached")
+    if final_notes:
+        supplement_records[-1]["notes"].extend(final_notes)
+
+    records = canonical_records + supplement_records
+    for record in records:
+        schema.validate_composition(record, where=record["composition_id"])
+
+    document = build_document(
+        "sggs_salok",
+        [source_file_descriptor(f"data/kabir/raw/html/{filename}")],
+        records,
+    )
+    document["canonical_count"] = len(canonical_records)
+    document["supplemental_count"] = len(supplement_records)
+    return document
+
+
 def main() -> None:
-    document = extract_sggs_shabads()
-    write_document("sggs_shabads.json", document)
-    print(f"sggs_shabad: {document['count']} records")
+    sggs_shabads = extract_sggs_shabads()
+    write_document("sggs_shabads.json", sggs_shabads)
+    print(f"sggs_shabad: {sggs_shabads['count']} records")
+
+    sggs_saloks = extract_sggs_saloks()
+    write_document("sggs_saloks.json", sggs_saloks)
+    print(
+        f"sggs_salok: {sggs_saloks['count']} records "
+        f"({sggs_saloks['canonical_count']} canonical, "
+        f"{sggs_saloks['supplemental_count']} supplemental)"
+    )
 
 
 if __name__ == "__main__":

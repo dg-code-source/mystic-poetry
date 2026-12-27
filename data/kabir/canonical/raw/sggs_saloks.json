@@ -1,0 +1,6674 @@
+{
+  "schema_version": "1.0",
+  "collection": "sggs_salok",
+  "source_files": [
+    {
+      "path": "data/kabir/raw/html/HindiSalokBhagatKabir.html",
+      "sha256": "bb0bc4220a3c8302f8e59fec1fd33198e55718399938f10077f9a8679edf4aea",
+      "bytes": 65371
+    }
+  ],
+  "count": 245,
+  "records": [
+    {
+      "composition_id": "sggs_salok_1",
+      "order": 1,
+      "salok_number": 1,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#1",
+      "source_headings": [],
+      "lines": [
+        "कबीर मेरी सिमरनी रसना ऊपरि रामु ॥",
+        "आदि जुगादी सगल भगत ता को सुखु बिस्रामु ॥१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१॥",
+        "numbers": [
+          1
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#1"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_2",
+      "order": 2,
+      "salok_number": 2,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#2",
+      "source_headings": [],
+      "lines": [
+        "कबीर मेरी जाति कउ सभु को हसनेहारु ॥",
+        "बलिहारी इस जाति कउ जिह जपिओ सिरजनहारु ॥२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२॥",
+        "numbers": [
+          2
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#2"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_3",
+      "order": 3,
+      "salok_number": 3,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#3",
+      "source_headings": [],
+      "lines": [
+        "कबीर डगमग किआ करहि कहा डुलावहि जीउ ॥",
+        "सरब सूख को नाइको राम नाम रसु पीउ ॥३॥"
+      ],
+      "end_marker": {
+        "raw": "॥३॥",
+        "numbers": [
+          3
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#3"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_4",
+      "order": 4,
+      "salok_number": 4,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#4",
+      "source_headings": [],
+      "lines": [
+        "कबीर कंचन के कुंडल बने ऊपरि लाल जड़ाउ ॥",
+        "दीसहि दाधे कान जिउ जिन्ह मनि नाही नाउ ॥४॥"
+      ],
+      "end_marker": {
+        "raw": "॥४॥",
+        "numbers": [
+          4
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#4"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_5",
+      "order": 5,
+      "salok_number": 5,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#5",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसा एकु आधु जो जीवत मिरतकु होइ ॥",
+        "निरभै होइ कै गुन रवै जत पेखउ तत सोइ ॥५॥"
+      ],
+      "end_marker": {
+        "raw": "॥५॥",
+        "numbers": [
+          5
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#5"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_6",
+      "order": 6,
+      "salok_number": 6,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#6",
+      "source_headings": [],
+      "lines": [
+        "कबीर जा दिन हउ मूआ पाछै भइआ अनंदु ॥",
+        "मोहि मिलिओ प्रभु आपना संगी भजहि गोबिंदु ॥६॥"
+      ],
+      "end_marker": {
+        "raw": "॥६॥",
+        "numbers": [
+          6
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#6"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_7",
+      "order": 7,
+      "salok_number": 7,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#7",
+      "source_headings": [],
+      "lines": [
+        "कबीर सभ ते हम बुरे हम तजि भलो सभु कोइ ॥",
+        "जिनि ऐसा करि बूझिआ मीतु हमारा सोइ ॥७॥"
+      ],
+      "end_marker": {
+        "raw": "॥७॥",
+        "numbers": [
+          7
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#7"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_8",
+      "order": 8,
+      "salok_number": 8,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#8",
+      "source_headings": [],
+      "lines": [
+        "कबीर आई मुझहि पहि अनिक करे करि भेस ॥",
+        "हम राखे गुर आपने उनि कीनो आदेसु ॥८॥"
+      ],
+      "end_marker": {
+        "raw": "॥८॥",
+        "numbers": [
+          8
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#8"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_9",
+      "order": 9,
+      "salok_number": 9,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#9",
+      "source_headings": [],
+      "lines": [
+        "कबीर सोई मारीऐ जिह मूऐ सुखु होइ ॥",
+        "भलो भलो सभु को कहै बुरो न मानै कोइ ॥९॥"
+      ],
+      "end_marker": {
+        "raw": "॥९॥",
+        "numbers": [
+          9
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#9"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_10",
+      "order": 10,
+      "salok_number": 10,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#10",
+      "source_headings": [],
+      "lines": [
+        "कबीर राती होवहि कारीआ कारे ऊभे जंत ॥",
+        "लै फाहे उठि धावते सि जानि मारे भगवंत ॥१०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०॥",
+        "numbers": [
+          10
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#10"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_11",
+      "order": 11,
+      "salok_number": 11,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#11",
+      "source_headings": [],
+      "lines": [
+        "कबीर चंदन का बिरवा भला बेड़्हिओ ढाक पलास ॥",
+        "ओइ भी चंदनु होइ रहे बसे जु चंदन पासि ॥११॥"
+      ],
+      "end_marker": {
+        "raw": "॥११॥",
+        "numbers": [
+          11
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#11"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_12",
+      "order": 12,
+      "salok_number": 12,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#12",
+      "source_headings": [],
+      "lines": [
+        "कबीर बांसु बडाई बूडिआ इउ मत डूबहु कोइ ॥",
+        "चंदन कै निकटे बसै बांसु सुगंधु न होइ ॥१२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२॥",
+        "numbers": [
+          12
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#12"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_13",
+      "order": 13,
+      "salok_number": 13,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#13",
+      "source_headings": [],
+      "lines": [
+        "कबीर दीनु गवाइआ दुनी सिउ दुनी न चाली साथि ॥",
+        "पाइ कुहाड़ा मारिआ गाफलि अपुनै हाथि ॥१३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३॥",
+        "numbers": [
+          13
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#13"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_14",
+      "order": 14,
+      "salok_number": 14,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#14",
+      "source_headings": [],
+      "lines": [
+        "कबीर जह जह हउ फिरिओ कउतक ठाओ ठाइ ॥",
+        "इक राम सनेही बाहरा ऊजरु मेरै भांइ ॥१४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४॥",
+        "numbers": [
+          14
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#14"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_15",
+      "order": 15,
+      "salok_number": 15,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#15",
+      "source_headings": [],
+      "lines": [
+        "कबीर संतन की झुंगीआ भली भठि कुसती गाउ ॥",
+        "आगि लगउ तिह धउलहर जिह नाही हरि को नाउ ॥१५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५॥",
+        "numbers": [
+          15
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#15"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_16",
+      "order": 16,
+      "salok_number": 16,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#16",
+      "source_headings": [],
+      "lines": [
+        "कबीर संत मूए किआ रोईऐ जो अपुने ग्रिहि जाइ ॥",
+        "रोवहु साकत बापुरे जु हाटै हाट बिकाइ ॥१६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६॥",
+        "numbers": [
+          16
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#16"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_17",
+      "order": 17,
+      "salok_number": 17,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#17",
+      "source_headings": [],
+      "lines": [
+        "कबीर साकतु ऐसा है जैसी लसन की खानि ॥",
+        "कोने बैठे खाईऐ परगट होइ निदानि ॥१७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७॥",
+        "numbers": [
+          17
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#17"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_18",
+      "order": 18,
+      "salok_number": 18,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#18",
+      "source_headings": [],
+      "lines": [
+        "कबीर माइआ डोलनी पवनु झकोलनहारु ॥",
+        "संतहु माखनु खाइआ छाछि पीऐ संसारु ॥१८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८॥",
+        "numbers": [
+          18
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#18"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_19",
+      "order": 19,
+      "salok_number": 19,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#19",
+      "source_headings": [],
+      "lines": [
+        "कबीर माइआ डोलनी पवनु वहै हिव धार ॥",
+        "जिनि बिलोइआ तिनि खाइआ अवर बिलोवनहार ॥१९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९॥",
+        "numbers": [
+          19
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#19"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_20",
+      "order": 20,
+      "salok_number": 20,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#20",
+      "source_headings": [],
+      "lines": [
+        "कबीर माइआ चोरटी मुसि मुसि लावै हाटि ॥",
+        "एकु कबीरा ना मुसै जिनि कीनी बारह बाट ॥२०॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०॥",
+        "numbers": [
+          20
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#20"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_21",
+      "order": 21,
+      "salok_number": 21,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#21",
+      "source_headings": [],
+      "lines": [
+        "कबीर सूखु न एंह जुगि करहि जु बहुतै मीत ॥",
+        "जो चितु राखहि एक सिउ ते सुखु पावहि नीत ॥२१॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१॥",
+        "numbers": [
+          21
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#21"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_22",
+      "order": 22,
+      "salok_number": 22,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#22",
+      "source_headings": [],
+      "lines": [
+        "कबीर जिसु मरने ते जगु डरै मेरे मनि आनंदु ॥",
+        "मरने ही ते पाईऐ पूरनु परमानंदु ॥२२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२॥",
+        "numbers": [
+          22
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#22"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_23",
+      "order": 23,
+      "salok_number": 23,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#23",
+      "source_headings": [],
+      "lines": [
+        "राम पदारथु पाइ कै कबीरा गांठि न खोल्ह ॥",
+        "नही पटणु नही पारखू नही गाहकु नही मोलु ॥२३॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३॥",
+        "numbers": [
+          23
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#23"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_24",
+      "order": 24,
+      "salok_number": 24,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#24",
+      "source_headings": [],
+      "lines": [
+        "कबीर ता सिउ प्रीति करि जा को ठाकुरु रामु ॥",
+        "पंडित राजे भूपती आवहि कउने काम ॥२४॥"
+      ],
+      "end_marker": {
+        "raw": "॥२४॥",
+        "numbers": [
+          24
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#24"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_25",
+      "order": 25,
+      "salok_number": 25,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#25",
+      "source_headings": [],
+      "lines": [
+        "कबीर प्रीति इक सिउ कीए आन दुबिधा जाइ ॥",
+        "भावै लांबे केस करु भावै घररि मुडाइ ॥२५॥"
+      ],
+      "end_marker": {
+        "raw": "॥२५॥",
+        "numbers": [
+          25
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#25"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_26",
+      "order": 26,
+      "salok_number": 26,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#26",
+      "source_headings": [],
+      "lines": [
+        "कबीर जगु काजल की कोठरी अंध परे तिस माहि ॥",
+        "हउ बलिहारी तिन कउ पैसि जु नीकसि जाहि ॥२६॥"
+      ],
+      "end_marker": {
+        "raw": "॥२६॥",
+        "numbers": [
+          26
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#26"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_27",
+      "order": 27,
+      "salok_number": 27,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#27",
+      "source_headings": [],
+      "lines": [
+        "कबीर इहु तनु जाइगा सकहु त लेहु बहोरि ॥",
+        "नांगे पावहु ते गए जिन के लाख करोरि ॥२७॥"
+      ],
+      "end_marker": {
+        "raw": "॥२७॥",
+        "numbers": [
+          27
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#27"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_28",
+      "order": 28,
+      "salok_number": 28,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#28",
+      "source_headings": [],
+      "lines": [
+        "कबीर इहु तनु जाइगा कवनै मारगि लाइ ॥",
+        "कै संगति करि साध की कै हरि के गुन गाइ ॥२८॥"
+      ],
+      "end_marker": {
+        "raw": "॥२८॥",
+        "numbers": [
+          28
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#28"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_29",
+      "order": 29,
+      "salok_number": 29,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#29",
+      "source_headings": [],
+      "lines": [
+        "कबीर मरता मरता जगु मूआ मरि भी न जानिआ कोइ ॥",
+        "ऐसे मरने जो मरै बहुरि न मरना होइ ॥२९॥"
+      ],
+      "end_marker": {
+        "raw": "॥२९॥",
+        "numbers": [
+          29
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#29"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_30",
+      "order": 30,
+      "salok_number": 30,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#30",
+      "source_headings": [],
+      "lines": [
+        "कबीर मानस जनमु दुल्मभु है होइ न बारै बार ॥",
+        "जिउ बन फल पाके भुइ गिरहि बहुरि न लागहि डार ॥३०॥"
+      ],
+      "end_marker": {
+        "raw": "॥३०॥",
+        "numbers": [
+          30
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#30"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_31",
+      "order": 31,
+      "salok_number": 31,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#31",
+      "source_headings": [],
+      "lines": [
+        "कबीरा तुही कबीरु तू तेरो नाउ कबीरु ॥",
+        "राम रतनु तब पाईऐ जउ पहिले तजहि सरीरु ॥३१॥"
+      ],
+      "end_marker": {
+        "raw": "॥३१॥",
+        "numbers": [
+          31
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#31"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_32",
+      "order": 32,
+      "salok_number": 32,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#32",
+      "source_headings": [],
+      "lines": [
+        "कबीर झंखु न झंखीऐ तुमरो कहिओ न होइ ॥",
+        "करम करीम जु करि रहे मेटि न साकै कोइ ॥३२॥"
+      ],
+      "end_marker": {
+        "raw": "॥३२॥",
+        "numbers": [
+          32
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#32"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_33",
+      "order": 33,
+      "salok_number": 33,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#33",
+      "source_headings": [],
+      "lines": [
+        "कबीर कसउटी राम की झूठा टिकै न कोइ ॥",
+        "राम कसउटी सो सहै जो मरि जीवा होइ ॥३३॥"
+      ],
+      "end_marker": {
+        "raw": "॥३३॥",
+        "numbers": [
+          33
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#33"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_34",
+      "order": 34,
+      "salok_number": 34,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#34",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऊजल पहिरहि कापरे पान सुपारी खाहि ॥",
+        "एकस हरि के नाम बिनु बाधे जम पुरि जांहि ॥३४॥"
+      ],
+      "end_marker": {
+        "raw": "॥३४॥",
+        "numbers": [
+          34
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#34"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_35",
+      "order": 35,
+      "salok_number": 35,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#35",
+      "source_headings": [],
+      "lines": [
+        "कबीर बेड़ा जरजरा फूटे छेंक हजार ॥",
+        "हरूए हरूए तिरि गए डूबे जिन सिर भार ॥३५॥"
+      ],
+      "end_marker": {
+        "raw": "॥३५॥",
+        "numbers": [
+          35
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#35"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_36",
+      "order": 36,
+      "salok_number": 36,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#36",
+      "source_headings": [],
+      "lines": [
+        "कबीर हाड जरे जिउ लाकरी केस जरे जिउ घासु ॥",
+        "इहु जगु जरता देखि कै भइओ कबीरु उदासु ॥३६॥"
+      ],
+      "end_marker": {
+        "raw": "॥३६॥",
+        "numbers": [
+          36
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#36"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_37",
+      "order": 37,
+      "salok_number": 37,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#37",
+      "source_headings": [],
+      "lines": [
+        "कबीर गरबु न कीजीऐ चाम लपेटे हाड ॥",
+        "हैवर ऊपरि छत्र तर ते फुनि धरनी गाड ॥३७॥"
+      ],
+      "end_marker": {
+        "raw": "॥३७॥",
+        "numbers": [
+          37
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#37"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_38",
+      "order": 38,
+      "salok_number": 38,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#38",
+      "source_headings": [],
+      "lines": [
+        "कबीर गरबु न कीजीऐ ऊचा देखि अवासु ॥",
+        "आजु काल्हि भुइ लेटणा ऊपरि जामै घासु ॥३८॥"
+      ],
+      "end_marker": {
+        "raw": "॥३८॥",
+        "numbers": [
+          38
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#38"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_39",
+      "order": 39,
+      "salok_number": 39,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#39",
+      "source_headings": [],
+      "lines": [
+        "कबीर गरबु न कीजीऐ रंकु न हसीऐ कोइ ॥",
+        "अजहु सु नाउ समुंद्र महि किआ जानउ किआ होइ ॥३९॥"
+      ],
+      "end_marker": {
+        "raw": "॥३९॥",
+        "numbers": [
+          39
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#39"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_40",
+      "order": 40,
+      "salok_number": 40,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#40",
+      "source_headings": [],
+      "lines": [
+        "कबीर गरबु न कीजीऐ देही देखि सुरंग ॥",
+        "आजु काल्हि तजि जाहुगे जिउ कांचुरी भुयंग ॥४०॥"
+      ],
+      "end_marker": {
+        "raw": "॥४०॥",
+        "numbers": [
+          40
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#40"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_41",
+      "order": 41,
+      "salok_number": 41,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#41",
+      "source_headings": [],
+      "lines": [
+        "कबीर लूटना है त लूटि लै राम नाम है लूटि ॥",
+        "फिरि पाछै पछुताहुगे प्रान जाहिंगे छूटि ॥४१॥"
+      ],
+      "end_marker": {
+        "raw": "॥४१॥",
+        "numbers": [
+          41
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#41"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_42",
+      "order": 42,
+      "salok_number": 42,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#42",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसा कोई न जनमिओ अपनै घरि लावै आगि ॥",
+        "पांचउ लरिका जारि कै रहै राम लिव लागि ॥४२॥"
+      ],
+      "end_marker": {
+        "raw": "॥४२॥",
+        "numbers": [
+          42
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#42"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_43",
+      "order": 43,
+      "salok_number": 43,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#43",
+      "source_headings": [],
+      "lines": [
+        "को है लरिका बेचई लरिकी बेचै कोइ ॥",
+        "साझा करै कबीर सिउ हरि संगि बनजु करेइ ॥४३॥"
+      ],
+      "end_marker": {
+        "raw": "॥४३॥",
+        "numbers": [
+          43
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#43"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_44",
+      "order": 44,
+      "salok_number": 44,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#44",
+      "source_headings": [],
+      "lines": [
+        "कबीर इह चेतावनी मत सहसा रहि जाइ ॥",
+        "पाछै भोग जु भोगवे तिन को गुड़ु लै खाहि ॥४४॥"
+      ],
+      "end_marker": {
+        "raw": "॥४४॥",
+        "numbers": [
+          44
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#44"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_45",
+      "order": 45,
+      "salok_number": 45,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#45",
+      "source_headings": [],
+      "lines": [
+        "कबीर मै जानिओ पड़िबो भलो पड़िबे सिउ भल जोगु ॥",
+        "भगति न छाडउ राम की भावै निंदउ लोगु ॥४५॥"
+      ],
+      "end_marker": {
+        "raw": "॥४५॥",
+        "numbers": [
+          45
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#45"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_46",
+      "order": 46,
+      "salok_number": 46,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#46",
+      "source_headings": [],
+      "lines": [
+        "कबीर लोगु कि निंदै बपुड़ा जिह मनि नाही गिआनु ॥",
+        "राम कबीरा रवि रहे अवर तजे सभ काम ॥४६॥"
+      ],
+      "end_marker": {
+        "raw": "॥४६॥",
+        "numbers": [
+          46
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#46"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_47",
+      "order": 47,
+      "salok_number": 47,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#47",
+      "source_headings": [],
+      "lines": [
+        "कबीर परदेसी कै घाघरै चहु दिसि लागी आगि ॥",
+        "खिंथा जलि कोइला भई तागे आंच न लाग ॥४७॥"
+      ],
+      "end_marker": {
+        "raw": "॥४७॥",
+        "numbers": [
+          47
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#47"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_48",
+      "order": 48,
+      "salok_number": 48,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#48",
+      "source_headings": [],
+      "lines": [
+        "कबीर खिंथा जलि कोइला भई खापरु फूट मफूट ॥",
+        "जोगी बपुड़ा खेलिओ आसनि रही बिभूति ॥४८॥"
+      ],
+      "end_marker": {
+        "raw": "॥४८॥",
+        "numbers": [
+          48
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#48"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_49",
+      "order": 49,
+      "salok_number": 49,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#49",
+      "source_headings": [],
+      "lines": [
+        "कबीर थोरै जलि माछुली झीवरि मेलिओ जालु ॥",
+        "इह टोघनै न छूटसहि फिरि करि समुंदु सम्हालि ॥४९॥"
+      ],
+      "end_marker": {
+        "raw": "॥४९॥",
+        "numbers": [
+          49
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#49"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_50",
+      "order": 50,
+      "salok_number": 50,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#50",
+      "source_headings": [],
+      "lines": [
+        "कबीर समुंदु न छोडीऐ जउ अति खारो होइ ॥",
+        "पोखरि पोखरि ढूढते भलो न कहिहै कोइ ॥५०॥"
+      ],
+      "end_marker": {
+        "raw": "॥५०॥",
+        "numbers": [
+          50
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#50"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_51",
+      "order": 51,
+      "salok_number": 51,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#51",
+      "source_headings": [],
+      "lines": [
+        "कबीर निगुसांएं बहि गए थांघी नाही कोइ ॥",
+        "दीन गरीबी आपुनी करते होइ सु होइ ॥५१॥"
+      ],
+      "end_marker": {
+        "raw": "॥५१॥",
+        "numbers": [
+          51
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#51"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_52",
+      "order": 52,
+      "salok_number": 52,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#52",
+      "source_headings": [],
+      "lines": [
+        "कबीर बैसनउ की कूकरि भली साकत की बुरी माइ ॥",
+        "ओह नित सुनै हरि नाम जसु उह पाप बिसाहन जाइ ॥५२॥"
+      ],
+      "end_marker": {
+        "raw": "॥५२॥",
+        "numbers": [
+          52
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#52"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_53",
+      "order": 53,
+      "salok_number": 53,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#53",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरना दूबला इहु हरीआरा तालु ॥",
+        "लाख अहेरी एकु जीउ केता बंचउ कालु ॥५३॥"
+      ],
+      "end_marker": {
+        "raw": "॥५३॥",
+        "numbers": [
+          53
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#53"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_54",
+      "order": 54,
+      "salok_number": 54,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#54",
+      "source_headings": [],
+      "lines": [
+        "कबीर गंगा तीर जु घरु करहि पीवहि निरमल नीरु ॥",
+        "बिनु हरि भगति न मुकति होइ इउ कहि रमे कबीर ॥५४॥"
+      ],
+      "end_marker": {
+        "raw": "॥५४॥",
+        "numbers": [
+          54
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#54"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_55",
+      "order": 55,
+      "salok_number": 55,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#55",
+      "source_headings": [],
+      "lines": [
+        "कबीर मनु निरमलु भइआ जैसा गंगा नीरु ॥",
+        "पाछै लागो हरि फिरै कहत कबीर कबीर ॥५५॥"
+      ],
+      "end_marker": {
+        "raw": "॥५५॥",
+        "numbers": [
+          55
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#55"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_56",
+      "order": 56,
+      "salok_number": 56,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#56",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरदी पीअरी चूंनां ऊजल भाइ ॥",
+        "राम सनेही तउ मिलै दोनउ बरन गवाइ ॥५६॥"
+      ],
+      "end_marker": {
+        "raw": "॥५६॥",
+        "numbers": [
+          56
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#56"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_57",
+      "order": 57,
+      "salok_number": 57,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#57",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरदी पीरतनु हरै चून चिहनु न रहाइ ॥",
+        "बलिहारी इह प्रीति कउ जिह जाति बरनु कुलु जाइ ॥५७॥"
+      ],
+      "end_marker": {
+        "raw": "॥५७॥",
+        "numbers": [
+          57
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#57"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_58",
+      "order": 58,
+      "salok_number": 58,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#58",
+      "source_headings": [],
+      "lines": [
+        "कबीर मुकति दुआरा संकुरा राई दसएं भाइ ॥",
+        "मनु तउ मैगलु होइ रहिओ निकसो किउ कै जाइ ॥५८॥"
+      ],
+      "end_marker": {
+        "raw": "॥५८॥",
+        "numbers": [
+          58
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#58"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_59",
+      "order": 59,
+      "salok_number": 59,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#59",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसा सतिगुरु जे मिलै तुठा करे पसाउ ॥",
+        "मुकति दुआरा मोकला सहजे आवउ जाउ ॥५९॥"
+      ],
+      "end_marker": {
+        "raw": "॥५९॥",
+        "numbers": [
+          59
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#59"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_60",
+      "order": 60,
+      "salok_number": 60,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#60",
+      "source_headings": [],
+      "lines": [
+        "कबीर ना मोहि छानि न छापरी ना मोहि घरु नही गाउ ॥",
+        "मत हरि पूछै कउनु है मेरे जाति न नाउ ॥६०॥"
+      ],
+      "end_marker": {
+        "raw": "॥६०॥",
+        "numbers": [
+          60
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#60"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_61",
+      "order": 61,
+      "salok_number": 61,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#61",
+      "source_headings": [],
+      "lines": [
+        "कबीर मुहि मरने का चाउ है मरउ त हरि कै दुआर ॥",
+        "मत हरि पूछै कउनु है परा हमारै बार ॥६१॥"
+      ],
+      "end_marker": {
+        "raw": "॥६१॥",
+        "numbers": [
+          61
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#61"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_62",
+      "order": 62,
+      "salok_number": 62,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#62",
+      "source_headings": [],
+      "lines": [
+        "कबीर ना हम कीआ न करहिगे ना करि सकै सरीरु ॥",
+        "किआ जानउ किछु हरि कीआ भइओ कबीरु कबीरु ॥६२॥"
+      ],
+      "end_marker": {
+        "raw": "॥६२॥",
+        "numbers": [
+          62
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#62"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_63",
+      "order": 63,
+      "salok_number": 63,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#63",
+      "source_headings": [],
+      "lines": [
+        "कबीर सुपनै हू बरड़ाइ कै जिह मुखि निकसै रामु ॥",
+        "ता के पग की पानही मेरे तन को चामु ॥६३॥"
+      ],
+      "end_marker": {
+        "raw": "॥६३॥",
+        "numbers": [
+          63
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#63"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_64",
+      "order": 64,
+      "salok_number": 64,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#64",
+      "source_headings": [],
+      "lines": [
+        "कबीर माटी के हम पूतरे मानसु राखिओ नाउ ॥",
+        "चारि दिवस के पाहुने बड बड रूंधहि ठाउ ॥६४॥"
+      ],
+      "end_marker": {
+        "raw": "॥६४॥",
+        "numbers": [
+          64
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#64"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_65",
+      "order": 65,
+      "salok_number": 65,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#65",
+      "source_headings": [],
+      "lines": [
+        "कबीर महिदी करि घालिआ आपु पीसाइ पीसाइ ॥",
+        "तै सह बात न पूछीऐ कबहु न लाई पाइ ॥६५॥"
+      ],
+      "end_marker": {
+        "raw": "॥६५॥",
+        "numbers": [
+          65
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#65"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_66",
+      "order": 66,
+      "salok_number": 66,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#66",
+      "source_headings": [],
+      "lines": [
+        "कबीर जिह दरि आवत जातिअहु हटकै नाही कोइ ॥",
+        "सो दरु कैसे छोडीऐ जो दरु ऐसा होइ ॥६६॥"
+      ],
+      "end_marker": {
+        "raw": "॥६६॥",
+        "numbers": [
+          66
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#66"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_67",
+      "order": 67,
+      "salok_number": 67,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#67",
+      "source_headings": [],
+      "lines": [
+        "कबीर डूबा था पै उबरिओ गुन की लहरि झबकि ॥",
+        "जब देखिओ बेड़ा जरजरा तब उतरि परिओ हउ फरकि ॥६७॥"
+      ],
+      "end_marker": {
+        "raw": "॥६७॥",
+        "numbers": [
+          67
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#67"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_68",
+      "order": 68,
+      "salok_number": 68,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#68",
+      "source_headings": [],
+      "lines": [
+        "कबीर पापी भगति न भावई हरि पूजा न सुहाइ ॥",
+        "माखी चंदनु परहरै जह बिगंध तह जाइ ॥६८॥"
+      ],
+      "end_marker": {
+        "raw": "॥६८॥",
+        "numbers": [
+          68
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#68"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_69",
+      "order": 69,
+      "salok_number": 69,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#69",
+      "source_headings": [],
+      "lines": [
+        "कबीर बैदु मूआ रोगी मूआ मूआ सभु संसारु ॥",
+        "एकु कबीरा ना मूआ जिह नाही रोवनहारु ॥६९॥"
+      ],
+      "end_marker": {
+        "raw": "॥६९॥",
+        "numbers": [
+          69
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#69"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_70",
+      "order": 70,
+      "salok_number": 70,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#70",
+      "source_headings": [],
+      "lines": [
+        "कबीर रामु न धिआइओ मोटी लागी खोरि ॥",
+        "काइआ हांडी काठ की ना ओह चर्है बहोरि ॥७०॥"
+      ],
+      "end_marker": {
+        "raw": "॥७०॥",
+        "numbers": [
+          70
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#70"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_71",
+      "order": 71,
+      "salok_number": 71,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#71",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसी होइ परी मन को भावतु कीनु ॥",
+        "मरने ते किआ डरपना जब हाथि सिधउरा लीन ॥७१॥"
+      ],
+      "end_marker": {
+        "raw": "॥७१॥",
+        "numbers": [
+          71
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#71"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_72",
+      "order": 72,
+      "salok_number": 72,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#72",
+      "source_headings": [],
+      "lines": [
+        "कबीर रस को गांडो चूसीऐ गुन कउ मरीऐ रोइ ॥",
+        "अवगुनीआरे मानसै भलो न कहिहै कोइ ॥७२॥"
+      ],
+      "end_marker": {
+        "raw": "॥७२॥",
+        "numbers": [
+          72
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#72"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_73",
+      "order": 73,
+      "salok_number": 73,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#73",
+      "source_headings": [],
+      "lines": [
+        "कबीर गागरि जल भरी आजु काल्हि जैहै फूटि ॥",
+        "गुरु जु न चेतहि आपनो अध माझि लीजहिगे लूटि ॥७३॥"
+      ],
+      "end_marker": {
+        "raw": "॥७३॥",
+        "numbers": [
+          73
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#73"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_74",
+      "order": 74,
+      "salok_number": 74,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#74",
+      "source_headings": [],
+      "lines": [
+        "कबीर कूकरु राम को मुतीआ मेरो नाउ ॥",
+        "गले हमारे जेवरी जह खिंचै तह जाउ ॥७४॥"
+      ],
+      "end_marker": {
+        "raw": "॥७४॥",
+        "numbers": [
+          74
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#74"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_75",
+      "order": 75,
+      "salok_number": 75,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#75",
+      "source_headings": [],
+      "lines": [
+        "कबीर जपनी काठ की किआ दिखलावहि लोइ ॥",
+        "हिरदै रामु न चेतही इह जपनी किआ होइ ॥७५॥"
+      ],
+      "end_marker": {
+        "raw": "॥७५॥",
+        "numbers": [
+          75
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#75"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_76",
+      "order": 76,
+      "salok_number": 76,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#76",
+      "source_headings": [],
+      "lines": [
+        "कबीर बिरहु भुयंगमु मनि बसै मंतु न मानै कोइ ॥",
+        "राम बिओगी ना जीऐ जीऐ त बउरा होइ ॥७६॥"
+      ],
+      "end_marker": {
+        "raw": "॥७६॥",
+        "numbers": [
+          76
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#76"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_77",
+      "order": 77,
+      "salok_number": 77,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#77",
+      "source_headings": [],
+      "lines": [
+        "कबीर पारस चंदनै तिन्ह है एक सुगंध ॥",
+        "तिह मिलि तेऊ ऊतम भए लोह काठ निरगंध ॥७७॥"
+      ],
+      "end_marker": {
+        "raw": "॥७७॥",
+        "numbers": [
+          77
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#77"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_78",
+      "order": 78,
+      "salok_number": 78,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#78",
+      "source_headings": [],
+      "lines": [
+        "कबीर जम का ठेंगा बुरा है ओहु नही सहिआ जाइ ॥",
+        "एकु जु साधू मोहि मिलिओ तिन्हि लीआ अंचलि लाइ ॥७८॥"
+      ],
+      "end_marker": {
+        "raw": "॥७८॥",
+        "numbers": [
+          78
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#78"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_79",
+      "order": 79,
+      "salok_number": 79,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#79",
+      "source_headings": [],
+      "lines": [
+        "कबीर बैदु कहै हउ ही भला दारू मेरै वसि ॥",
+        "इह तउ बसतु गुपाल की जब भावै लेइ खसि ॥७९॥"
+      ],
+      "end_marker": {
+        "raw": "॥७९॥",
+        "numbers": [
+          79
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#79"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_80",
+      "order": 80,
+      "salok_number": 80,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#80",
+      "source_headings": [],
+      "lines": [
+        "कबीर नउबति आपनी दिन दस लेहु बजाइ ॥",
+        "नदी नाव संजोग जिउ बहुरि न मिलहै आइ ॥८०॥"
+      ],
+      "end_marker": {
+        "raw": "॥८०॥",
+        "numbers": [
+          80
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#80"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_81",
+      "order": 81,
+      "salok_number": 81,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#81",
+      "source_headings": [],
+      "lines": [
+        "कबीर सात समुंदहि मसु करउ कलम करउ बनराइ ॥",
+        "बसुधा कागदु जउ करउ हरि जसु लिखनु न जाइ ॥८१॥"
+      ],
+      "end_marker": {
+        "raw": "॥८१॥",
+        "numbers": [
+          81
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#81"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_82",
+      "order": 82,
+      "salok_number": 82,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#82",
+      "source_headings": [],
+      "lines": [
+        "कबीर जाति जुलाहा किआ करै हिरदै बसे गुपाल ॥",
+        "कबीर रमईआ कंठि मिलु चूकहि सरब जंजाल ॥८२॥"
+      ],
+      "end_marker": {
+        "raw": "॥८२॥",
+        "numbers": [
+          82
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#82"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_83",
+      "order": 83,
+      "salok_number": 83,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#83",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसा को नही मंदरु देइ जराइ ॥",
+        "पांचउ लरिके मारि कै रहै राम लिउ लाइ ॥८३॥"
+      ],
+      "end_marker": {
+        "raw": "॥८३॥",
+        "numbers": [
+          83
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#83"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_84",
+      "order": 84,
+      "salok_number": 84,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#84",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसा को नही इहु तनु देवै फूकि ॥",
+        "अंधा लोगु न जानई रहिओ कबीरा कूकि ॥८४॥"
+      ],
+      "end_marker": {
+        "raw": "॥८४॥",
+        "numbers": [
+          84
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#84"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_85",
+      "order": 85,
+      "salok_number": 85,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#85",
+      "source_headings": [],
+      "lines": [
+        "कबीर सती पुकारै चिह चड़ी सुनु हो बीर मसान ॥",
+        "लोगु सबाइआ चलि गइओ हम तुम कामु निदान ॥८५॥"
+      ],
+      "end_marker": {
+        "raw": "॥८५॥",
+        "numbers": [
+          85
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#85"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_86",
+      "order": 86,
+      "salok_number": 86,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#86",
+      "source_headings": [],
+      "lines": [
+        "कबीर मनु पंखी भइओ उडि उडि दह दिस जाइ ॥",
+        "जो जैसी संगति मिलै सो तैसो फलु खाइ ॥८६॥"
+      ],
+      "end_marker": {
+        "raw": "॥८६॥",
+        "numbers": [
+          86
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#86"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_87",
+      "order": 87,
+      "salok_number": 87,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#87",
+      "source_headings": [],
+      "lines": [
+        "कबीर जा कउ खोजते पाइओ सोई ठउरु ॥",
+        "सोई फिरि कै तू भइआ जा कउ कहता अउरु ॥८७॥"
+      ],
+      "end_marker": {
+        "raw": "॥८७॥",
+        "numbers": [
+          87
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#87"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_88",
+      "order": 88,
+      "salok_number": 88,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#88",
+      "source_headings": [],
+      "lines": [
+        "कबीर मारी मरउ कुसंग की केले निकटि जु बेरि ॥",
+        "उह झूलै उह चीरीऐ साकत संगु न हेरि ॥८८॥"
+      ],
+      "end_marker": {
+        "raw": "॥८८॥",
+        "numbers": [
+          88
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#88"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_89",
+      "order": 89,
+      "salok_number": 89,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#89",
+      "source_headings": [],
+      "lines": [
+        "कबीर भार पराई सिरि चरै चलिओ चाहै बाट ॥",
+        "अपने भारहि ना डरै आगै अउघट घाट ॥८९॥"
+      ],
+      "end_marker": {
+        "raw": "॥८९॥",
+        "numbers": [
+          89
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#89"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_90",
+      "order": 90,
+      "salok_number": 90,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#90",
+      "source_headings": [],
+      "lines": [
+        "कबीर बन की दाधी लाकरी ठाढी करै पुकार ॥",
+        "मति बसि परउ लुहार के जारै दूजी बार ॥९०॥"
+      ],
+      "end_marker": {
+        "raw": "॥९०॥",
+        "numbers": [
+          90
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#90"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_91",
+      "order": 91,
+      "salok_number": 91,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#91",
+      "source_headings": [],
+      "lines": [
+        "कबीर एक मरंते दुइ मूए दोइ मरंतह चारि ॥",
+        "चारि मरंतह छह मूए चारि पुरख दुइ नारि ॥९१॥"
+      ],
+      "end_marker": {
+        "raw": "॥९१॥",
+        "numbers": [
+          91
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#91"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_92",
+      "order": 92,
+      "salok_number": 92,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#92",
+      "source_headings": [],
+      "lines": [
+        "कबीर देखि देखि जगु ढूंढिआ कहूं न पाइआ ठउरु ॥",
+        "जिनि हरि का नामु न चेतिओ कहा भुलाने अउर ॥९२॥"
+      ],
+      "end_marker": {
+        "raw": "॥९२॥",
+        "numbers": [
+          92
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#92"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_93",
+      "order": 93,
+      "salok_number": 93,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#93",
+      "source_headings": [],
+      "lines": [
+        "कबीर संगति करीऐ साध की अंति करै निरबाहु ॥",
+        "साकत संगु न कीजीऐ जा ते होइ बिनाहु ॥९३॥"
+      ],
+      "end_marker": {
+        "raw": "॥९३॥",
+        "numbers": [
+          93
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#93"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_94",
+      "order": 94,
+      "salok_number": 94,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#94",
+      "source_headings": [],
+      "lines": [
+        "कबीर जग महि चेतिओ जानि कै जग महि रहिओ समाइ ॥",
+        "जिन हरि का नामु न चेतिओ बादहि जनमें आइ ॥९४॥"
+      ],
+      "end_marker": {
+        "raw": "॥९४॥",
+        "numbers": [
+          94
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#94"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_95",
+      "order": 95,
+      "salok_number": 95,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#95",
+      "source_headings": [],
+      "lines": [
+        "कबीर आसा करीऐ राम की अवरै आस निरास ॥",
+        "नरकि परहि ते मानई जो हरि नाम उदास ॥९५॥"
+      ],
+      "end_marker": {
+        "raw": "॥९५॥",
+        "numbers": [
+          95
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#95"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_96",
+      "order": 96,
+      "salok_number": 96,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#96",
+      "source_headings": [],
+      "lines": [
+        "कबीर सिख साखा बहुते कीए केसो कीओ न मीतु ॥",
+        "चाले थे हरि मिलन कउ बीचै अटकिओ चीतु ॥९६॥"
+      ],
+      "end_marker": {
+        "raw": "॥९६॥",
+        "numbers": [
+          96
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#96"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_97",
+      "order": 97,
+      "salok_number": 97,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#97",
+      "source_headings": [],
+      "lines": [
+        "कबीर कारनु बपुरा किआ करै जउ रामु न करै सहाइ ॥",
+        "जिह जिह डाली पगु धरउ सोई मुरि मुरि जाइ ॥९७॥"
+      ],
+      "end_marker": {
+        "raw": "॥९७॥",
+        "numbers": [
+          97
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#97"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_98",
+      "order": 98,
+      "salok_number": 98,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#98",
+      "source_headings": [],
+      "lines": [
+        "कबीर अवरह कउ उपदेसते मुख मै परि है रेतु ॥",
+        "रासि बिरानी राखते खाया घर का खेतु ॥९८॥"
+      ],
+      "end_marker": {
+        "raw": "॥९८॥",
+        "numbers": [
+          98
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#98"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_99",
+      "order": 99,
+      "salok_number": 99,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#99",
+      "source_headings": [],
+      "lines": [
+        "कबीर साधू की संगति रहउ जउ की भूसी खाउ ॥",
+        "होनहारु सो होइहै साकत संगि न जाउ ॥९९॥"
+      ],
+      "end_marker": {
+        "raw": "॥९९॥",
+        "numbers": [
+          99
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#99"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_100",
+      "order": 100,
+      "salok_number": 100,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#100",
+      "source_headings": [],
+      "lines": [
+        "कबीर संगति साध की दिन दिन दूना हेतु ॥",
+        "साकत कारी कांबरी धोए होइ न सेतु ॥१००॥"
+      ],
+      "end_marker": {
+        "raw": "॥१००॥",
+        "numbers": [
+          100
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#100"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_101",
+      "order": 101,
+      "salok_number": 101,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#101",
+      "source_headings": [],
+      "lines": [
+        "कबीर मनु मूंडिआ नही केस मुंडाए कांइ ॥",
+        "जो किछु कीआ सो मन कीआ मूंडा मूंडु अजांइ ॥१०१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०१॥",
+        "numbers": [
+          101
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#101"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_102",
+      "order": 102,
+      "salok_number": 102,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#102",
+      "source_headings": [],
+      "lines": [
+        "कबीर रामु न छोडीऐ तनु धनु जाइ त जाउ ॥",
+        "चरन कमल चितु बेधिआ रामहि नामि समाउ ॥१०२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०२॥",
+        "numbers": [
+          102
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#102"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_103",
+      "order": 103,
+      "salok_number": 103,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#103",
+      "source_headings": [],
+      "lines": [
+        "कबीर जो हम जंतु बजावते टूटि गईं सभ तार ॥",
+        "जंतु बिचारा किआ करै चले बजावनहार ॥१०३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०३॥",
+        "numbers": [
+          103
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#103"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_104",
+      "order": 104,
+      "salok_number": 104,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#104",
+      "source_headings": [],
+      "lines": [
+        "कबीर माइ मूंडउ तिह गुरू की जा ते भरमु न जाइ ॥",
+        "आप डुबे चहु बेद महि चेले दीए बहाइ ॥१०४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०४॥",
+        "numbers": [
+          104
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#104"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_105",
+      "order": 105,
+      "salok_number": 105,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#105",
+      "source_headings": [],
+      "lines": [
+        "कबीर जेते पाप कीए राखे तलै दुराइ ॥",
+        "परगट भए निदान सभ जब पूछे धरम राइ ॥१०५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०५॥",
+        "numbers": [
+          105
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#105"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_106",
+      "order": 106,
+      "salok_number": 106,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#106",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरि का सिमरनु छाडि कै पालिओ बहुतु कुट्मबु ॥",
+        "धंधा करता रहि गइआ भाई रहिआ न बंधु ॥१०६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०६॥",
+        "numbers": [
+          106
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#106"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_107",
+      "order": 107,
+      "salok_number": 107,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#107",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरि का सिमरनु छाडि कै राति जगावन जाइ ॥",
+        "सरपनि होइ कै अउतरै जाए अपुने खाइ ॥१०७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०७॥",
+        "numbers": [
+          107
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#107"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_108",
+      "order": 108,
+      "salok_number": 108,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#108",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरि का सिमरनु छाडि कै अहोई राखै नारि ॥",
+        "गदही होइ कै अउतरै भारु सहै मन चारि ॥१०८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०८॥",
+        "numbers": [
+          108
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#108"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_109",
+      "order": 109,
+      "salok_number": 109,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#109",
+      "source_headings": [],
+      "lines": [
+        "कबीर चतुराई अति घनी हरि जपि हिरदै माहि ॥",
+        "सूरी ऊपरि खेलना गिरै त ठाहर नाहि ॥१०९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१०९॥",
+        "numbers": [
+          109
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#109"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_110",
+      "order": 110,
+      "salok_number": 110,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#110",
+      "source_headings": [],
+      "lines": [
+        "कबीर सोई मुखु धंनि है जा मुखि कहीऐ रामु ॥",
+        "देही किस की बापुरी पवित्रु होइगो ग्रामु ॥११०॥"
+      ],
+      "end_marker": {
+        "raw": "॥११०॥",
+        "numbers": [
+          110
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#110"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_111",
+      "order": 111,
+      "salok_number": 111,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#111",
+      "source_headings": [],
+      "lines": [
+        "कबीर सोई कुल भली जा कुल हरि को दासु ॥",
+        "जिह कुल दासु न ऊपजै सो कुल ढाकु पलासु ॥१११॥"
+      ],
+      "end_marker": {
+        "raw": "॥१११॥",
+        "numbers": [
+          111
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#111"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_112",
+      "order": 112,
+      "salok_number": 112,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#112",
+      "source_headings": [],
+      "lines": [
+        "कबीर है गइ बाहन सघन घन लाख धजा फहराहि ॥",
+        "इआ सुख ते भिख्या भली जउ हरि सिमरत दिन जाहि ॥११२॥"
+      ],
+      "end_marker": {
+        "raw": "॥११२॥",
+        "numbers": [
+          112
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#112"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_113",
+      "order": 113,
+      "salok_number": 113,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#113",
+      "source_headings": [],
+      "lines": [
+        "कबीर सभु जगु हउ फिरिओ मांदलु कंध चढाइ ॥",
+        "कोई काहू को नही सभ देखी ठोकि बजाइ ॥११३॥"
+      ],
+      "end_marker": {
+        "raw": "॥११३॥",
+        "numbers": [
+          113
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#113"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_114",
+      "order": 114,
+      "salok_number": 114,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#114",
+      "source_headings": [],
+      "lines": [
+        "मारगि मोती बीथरे अंधा निकसिओ आइ ॥",
+        "जोति बिना जगदीस की जगतु उलंघे जाइ ॥११४॥"
+      ],
+      "end_marker": {
+        "raw": "॥११४॥",
+        "numbers": [
+          114
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#114"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_115",
+      "order": 115,
+      "salok_number": 115,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#115",
+      "source_headings": [],
+      "lines": [
+        "बूडा बंसु कबीर का उपजिओ पूतु कमालु ॥",
+        "हरि का सिमरनु छाडि कै घरि ले आया मालु ॥११५॥"
+      ],
+      "end_marker": {
+        "raw": "॥११५॥",
+        "numbers": [
+          115
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#115"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_116",
+      "order": 116,
+      "salok_number": 116,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#116",
+      "source_headings": [],
+      "lines": [
+        "कबीर साधू कउ मिलने जाईऐ साथि न लीजै कोइ ॥",
+        "पाछै पाउ न दीजीऐ आगै होइ सु होइ ॥११६॥"
+      ],
+      "end_marker": {
+        "raw": "॥११६॥",
+        "numbers": [
+          116
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#116"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_117",
+      "order": 117,
+      "salok_number": 117,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#117",
+      "source_headings": [],
+      "lines": [
+        "कबीर जगु बाधिओ जिह जेवरी तिह मत बंधहु कबीर ॥",
+        "जैहहि आटा लोन जिउ सोन समानि सरीरु ॥११७॥"
+      ],
+      "end_marker": {
+        "raw": "॥११७॥",
+        "numbers": [
+          117
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#117"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_118",
+      "order": 118,
+      "salok_number": 118,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#118",
+      "source_headings": [],
+      "lines": [
+        "कबीर हंसु उडिओ तनु गाडिओ सोझाई सैनाह ॥",
+        "अजहू जीउ न छोडई रंकाई नैनाह ॥११८॥"
+      ],
+      "end_marker": {
+        "raw": "॥११८॥",
+        "numbers": [
+          118
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#118"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_119",
+      "order": 119,
+      "salok_number": 119,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#119",
+      "source_headings": [],
+      "lines": [
+        "कबीर नैन निहारउ तुझ कउ स्रवन सुनउ तुअ नाउ ॥",
+        "बैन उचरउ तुअ नाम जी चरन कमल रिद ठाउ ॥११९॥"
+      ],
+      "end_marker": {
+        "raw": "॥११९॥",
+        "numbers": [
+          119
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#119"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_120",
+      "order": 120,
+      "salok_number": 120,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#120",
+      "source_headings": [],
+      "lines": [
+        "कबीर सुरग नरक ते मै रहिओ सतिगुर के परसादि ॥",
+        "चरन कमल की मउज महि रहउ अंति अरु आदि ॥१२०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२०॥",
+        "numbers": [
+          120
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#120"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_121",
+      "order": 121,
+      "salok_number": 121,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#121",
+      "source_headings": [],
+      "lines": [
+        "कबीर चरन कमल की मउज को कहि कैसे उनमान ॥",
+        "कहिबे कउ सोभा नही देखा ही परवानु ॥१२१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२१॥",
+        "numbers": [
+          121
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#121"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_122",
+      "order": 122,
+      "salok_number": 122,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#122",
+      "source_headings": [],
+      "lines": [
+        "कबीर देखि कै किह कहउ कहे न को पतीआइ ॥",
+        "हरि जैसा तैसा उही रहउ हरखि गुन गाइ ॥१२२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२२॥",
+        "numbers": [
+          122
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#122"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_123",
+      "order": 123,
+      "salok_number": 123,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#123",
+      "source_headings": [],
+      "lines": [
+        "कबीर चुगै चितारै भी चुगै चुगि चुगि चितारे ॥",
+        "जैसे बचरहि कूंज मन माइआ ममता रे ॥१२३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२३॥",
+        "numbers": [
+          123
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#123"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_124",
+      "order": 124,
+      "salok_number": 124,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#124",
+      "source_headings": [],
+      "lines": [
+        "कबीर अम्बर घनहरु छाइआ बरखि भरे सर ताल ॥",
+        "चात्रिक जिउ तरसत रहै तिन को कउनु हवालु ॥१२४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२४॥",
+        "numbers": [
+          124
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#124"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_125",
+      "order": 125,
+      "salok_number": 125,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#125",
+      "source_headings": [],
+      "lines": [
+        "कबीर चकई जउ निसि बीछुरै आइ मिलै परभाति ॥",
+        "जो नर बिछुरे राम सिउ ना दिन मिले न राति ॥१२५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२५॥",
+        "numbers": [
+          125
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#125"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_126",
+      "order": 126,
+      "salok_number": 126,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#126",
+      "source_headings": [],
+      "lines": [
+        "कबीर रैनाइर बिछोरिआ रहु रे संख मझूरि ॥",
+        "देवल देवल धाहड़ी देसहि उगवत सूर ॥१२६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२६॥",
+        "numbers": [
+          126
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#126"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_127",
+      "order": 127,
+      "salok_number": 127,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#127",
+      "source_headings": [],
+      "lines": [
+        "कबीर सूता किआ करहि जागु रोइ भै दुख ॥",
+        "जा का बासा गोर महि सो किउ सोवै सुख ॥१२७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२७॥",
+        "numbers": [
+          127
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#127"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_128",
+      "order": 128,
+      "salok_number": 128,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#128",
+      "source_headings": [],
+      "lines": [
+        "कबीर सूता किआ करहि उठि कि न जपहि मुरारि ॥",
+        "इक दिन सोवनु होइगो लांबे गोड पसारि ॥१२८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२८॥",
+        "numbers": [
+          128
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#128"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_129",
+      "order": 129,
+      "salok_number": 129,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#129",
+      "source_headings": [],
+      "lines": [
+        "कबीर सूता किआ करहि बैठा रहु अरु जागु ॥",
+        "जा के संग ते बीछुरा ता ही के संगि लागु ॥१२९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१२९॥",
+        "numbers": [
+          129
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#129"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_130",
+      "order": 130,
+      "salok_number": 130,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#130",
+      "source_headings": [],
+      "lines": [
+        "कबीर संत की गैल न छोडीऐ मारगि लागा जाउ ॥",
+        "पेखत ही पुंनीत होइ भेटत जपीऐ नाउ ॥१३०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३०॥",
+        "numbers": [
+          130
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#130"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_131",
+      "order": 131,
+      "salok_number": 131,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#131",
+      "source_headings": [],
+      "lines": [
+        "कबीर साकत संगु न कीजीऐ दूरहि जाईऐ भागि ॥",
+        "बासनु कारो परसीऐ तउ कछु लागै दागु ॥१३१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३१॥",
+        "numbers": [
+          131
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#131"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_132",
+      "order": 132,
+      "salok_number": 132,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#132",
+      "source_headings": [],
+      "lines": [
+        "कबीरा रामु न चेतिओ जरा पहूंचिओ आइ ॥",
+        "लागी मंदिर दुआर ते अब किआ काढिआ जाइ ॥१३२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३२॥",
+        "numbers": [
+          132
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#132"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_133",
+      "order": 133,
+      "salok_number": 133,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#133",
+      "source_headings": [],
+      "lines": [
+        "कबीर कारनु सो भइओ जो कीनो करतारि ॥",
+        "तिसु बिनु दूसरु को नही एकै सिरजनहारु ॥१३३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३३॥",
+        "numbers": [
+          133
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#133"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_134",
+      "order": 134,
+      "salok_number": 134,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#134",
+      "source_headings": [],
+      "lines": [
+        "कबीर फल लागे फलनि पाकनि लागे आंब ॥",
+        "जाइ पहूचहि खसम कउ जउ बीचि न खाही कांब ॥१३४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३४॥",
+        "numbers": [
+          134
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#134"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_135",
+      "order": 135,
+      "salok_number": 135,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#135",
+      "source_headings": [],
+      "lines": [
+        "कबीर ठाकुरु पूजहि मोलि ले मनहठि तीरथ जाहि ॥",
+        "देखा देखी स्वांगु धरि भूले भटका खाहि ॥१३५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३५॥",
+        "numbers": [
+          135
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#135"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_136",
+      "order": 136,
+      "salok_number": 136,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#136",
+      "source_headings": [],
+      "lines": [
+        "कबीर पाहनु परमेसुरु कीआ पूजै सभु संसारु ॥",
+        "इस भरवासे जो रहे बूडे काली धार ॥१३६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३६॥",
+        "numbers": [
+          136
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#136"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_137",
+      "order": 137,
+      "salok_number": 137,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#137",
+      "source_headings": [],
+      "lines": [
+        "कबीर कागद की ओबरी मसु के करम कपाट ॥",
+        "पाहन बोरी पिरथमी पंडित पाड़ी बाट ॥१३७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३७॥",
+        "numbers": [
+          137
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#137"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_138",
+      "order": 138,
+      "salok_number": 138,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#138",
+      "source_headings": [],
+      "lines": [
+        "कबीर कालि करंता अबहि करु अब करता सुइ ताल ॥",
+        "पाछै कछू न होइगा जउ सिर परि आवै कालु ॥१३८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३८॥",
+        "numbers": [
+          138
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#138"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_139",
+      "order": 139,
+      "salok_number": 139,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#139",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसा जंतु इकु देखिआ जैसी धोई लाख ॥",
+        "दीसै चंचलु बहु गुना मति हीना नापाक ॥१३९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१३९॥",
+        "numbers": [
+          139
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#139"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_140",
+      "order": 140,
+      "salok_number": 140,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#140",
+      "source_headings": [],
+      "lines": [
+        "कबीर मेरी बुधि कउ जमु न करै तिसकार ॥",
+        "जिनि इहु जमूआ सिरजिआ सु जपिआ परविदगार ॥१४०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४०॥",
+        "numbers": [
+          140
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#140"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_141",
+      "order": 141,
+      "salok_number": 141,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#141",
+      "source_headings": [],
+      "lines": [
+        "कबीरु कसतूरी भइआ भवर भए सभ दास ॥",
+        "जिउ जिउ भगति कबीर की तिउ तिउ राम निवास ॥१४१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४१॥",
+        "numbers": [
+          141
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#141"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_142",
+      "order": 142,
+      "salok_number": 142,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#142",
+      "source_headings": [],
+      "lines": [
+        "कबीर गहगचि परिओ कुट्मब कै कांठै रहि गइओ रामु ॥",
+        "आइ परे धरम राइ के बीचहि धूमा धाम ॥१४२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४२॥",
+        "numbers": [
+          142
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#142"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_143",
+      "order": 143,
+      "salok_number": 143,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#143",
+      "source_headings": [],
+      "lines": [
+        "कबीर साकत ते सूकर भला राखै आछा गाउ ॥",
+        "उहु साकतु बपुरा मरि गइआ कोइ न लैहै नाउ ॥१४३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४३॥",
+        "numbers": [
+          143
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#143"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_144",
+      "order": 144,
+      "salok_number": 144,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#144",
+      "source_headings": [],
+      "lines": [
+        "कबीर कउडी कउडी जोरि कै जोरे लाख करोरि ॥",
+        "चलती बार न कछु मिलिओ लई लंगोटी तोरि ॥१४४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४४॥",
+        "numbers": [
+          144
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#144"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_145",
+      "order": 145,
+      "salok_number": 145,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#145",
+      "source_headings": [],
+      "lines": [
+        "कबीर बैसनो हूआ त किआ भइआ माला मेलीं चारि ॥",
+        "बाहरि कंचनु बारहा भीतरि भरी भंगार ॥१४५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४५॥",
+        "numbers": [
+          145
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#145"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_146",
+      "order": 146,
+      "salok_number": 146,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#146",
+      "source_headings": [],
+      "lines": [
+        "कबीर रोड़ा होइ रहु बाट का तजि मन का अभिमानु ॥",
+        "ऐसा कोई दासु होइ ताहि मिलै भगवानु ॥१४६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४६॥",
+        "numbers": [
+          146
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#146"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_147",
+      "order": 147,
+      "salok_number": 147,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#147",
+      "source_headings": [],
+      "lines": [
+        "कबीर रोड़ा हूआ त किआ भइआ पंथी कउ दुखु देइ ॥",
+        "ऐसा तेरा दासु है जिउ धरनी महि खेह ॥१४७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४७॥",
+        "numbers": [
+          147
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#147"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_148",
+      "order": 148,
+      "salok_number": 148,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#148",
+      "source_headings": [],
+      "lines": [
+        "कबीर खेह हूई तउ किआ भइआ जउ उडि लागै अंग ॥",
+        "हरि जनु ऐसा चाहीऐ जिउ पानी सरबंग ॥१४८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४८॥",
+        "numbers": [
+          148
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#148"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_149",
+      "order": 149,
+      "salok_number": 149,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#149",
+      "source_headings": [],
+      "lines": [
+        "कबीर पानी हूआ त किआ भइआ सीरा ताता होइ ॥",
+        "हरि जनु ऐसा चाहीऐ जैसा हरि ही होइ ॥१४९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१४९॥",
+        "numbers": [
+          149
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#149"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_150",
+      "order": 150,
+      "salok_number": 150,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#150",
+      "source_headings": [],
+      "lines": [
+        "ऊच भवन कनकामनी सिखरि धजा फहराइ ॥",
+        "ता ते भली मधूकरी संतसंगि गुन गाइ ॥१५०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५०॥",
+        "numbers": [
+          150
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#150"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_151",
+      "order": 151,
+      "salok_number": 151,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#151",
+      "source_headings": [],
+      "lines": [
+        "कबीर पाटन ते ऊजरु भला राम भगत जिह ठाइ ॥",
+        "राम सनेही बाहरा जम पुरु मेरे भांइ ॥१५१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५१॥",
+        "numbers": [
+          151
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#151"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_152",
+      "order": 152,
+      "salok_number": 152,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#152",
+      "source_headings": [],
+      "lines": [
+        "कबीर गंग जमुन के अंतरे सहज सुंन के घाट ॥",
+        "तहा कबीरै मटु कीआ खोजत मुनि जन बाट ॥१५२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५२॥",
+        "numbers": [
+          152
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#152"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_153",
+      "order": 153,
+      "salok_number": 153,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#153",
+      "source_headings": [],
+      "lines": [
+        "कबीर जैसी उपजी पेड ते जउ तैसी निबहै ओड़ि ॥",
+        "हीरा किस का बापुरा पुजहि न रतन करोड़ि ॥१५३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५३॥",
+        "numbers": [
+          153
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#153"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_154",
+      "order": 154,
+      "salok_number": 154,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#154",
+      "source_headings": [],
+      "lines": [
+        "कबीरा एकु अच्मभउ देखिओ हीरा हाट बिकाइ ॥",
+        "बनजनहारे बाहरा कउडी बदलै जाइ ॥१५४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५४॥",
+        "numbers": [
+          154
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#154"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_155",
+      "order": 155,
+      "salok_number": 155,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#155",
+      "source_headings": [],
+      "lines": [
+        "कबीरा जहा गिआनु तह धरमु है जहा झूठु तह पापु ॥",
+        "जहा लोभु तह कालु है जहा खिमा तह आपि ॥१५५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५५॥",
+        "numbers": [
+          155
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#155"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_156",
+      "order": 156,
+      "salok_number": 156,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#156",
+      "source_headings": [],
+      "lines": [
+        "कबीर माइआ तजी त किआ भइआ जउ मानु तजिआ नही जाइ ॥",
+        "मान मुनी मुनिवर गले मानु सभै कउ खाइ ॥१५६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५६॥",
+        "numbers": [
+          156
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#156"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_157",
+      "order": 157,
+      "salok_number": 157,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#157",
+      "source_headings": [],
+      "lines": [
+        "कबीर साचा सतिगुरु मै मिलिआ सबदु जु बाहिआ एकु ॥",
+        "लागत ही भुइ मिलि गइआ परिआ कलेजे छेकु ॥१५७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५७॥",
+        "numbers": [
+          157
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#157"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_158",
+      "order": 158,
+      "salok_number": 158,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#158",
+      "source_headings": [],
+      "lines": [
+        "कबीर साचा सतिगुरु किआ करै जउ सिखा महि चूक ॥",
+        "अंधे एक न लागई जिउ बांसु बजाईऐ फूक ॥१५८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५८॥",
+        "numbers": [
+          158
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#158"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_159",
+      "order": 159,
+      "salok_number": 159,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#159",
+      "source_headings": [],
+      "lines": [
+        "कबीर है गै बाहन सघन घन छत्रपती की नारि ॥",
+        "तासु पटंतर ना पुजै हरि जन की पनिहारि ॥१५९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१५९॥",
+        "numbers": [
+          159
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#159"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_160",
+      "order": 160,
+      "salok_number": 160,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#160",
+      "source_headings": [],
+      "lines": [
+        "कबीर न्रिप नारी किउ निंदीऐ किउ हरि चेरी कउ मानु ॥",
+        "ओह मांग सवारै बिखै कउ ओह सिमरै हरि नामु ॥१६०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६०॥",
+        "numbers": [
+          160
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#160"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_161",
+      "order": 161,
+      "salok_number": 161,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#161",
+      "source_headings": [],
+      "lines": [
+        "कबीर थूनी पाई थिति भई सतिगुर बंधी धीर ॥",
+        "कबीर हीरा बनजिआ मान सरोवर तीर ॥१६१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६१॥",
+        "numbers": [
+          161
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#161"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_162",
+      "order": 162,
+      "salok_number": 162,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#162",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरि हीरा जन जउहरी ले कै मांडै हाट ॥",
+        "जब ही पाईअहि पारखू तब हीरन की साट ॥१६२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६२॥",
+        "numbers": [
+          162
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#162"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_163",
+      "order": 163,
+      "salok_number": 163,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#163",
+      "source_headings": [],
+      "lines": [
+        "कबीर काम परे हरि सिमरीऐ ऐसा सिमरहु नित ॥",
+        "अमरा पुर बासा करहु हरि गइआ बहोरै बित ॥१६३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६३॥",
+        "numbers": [
+          163
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#163"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_164",
+      "order": 164,
+      "salok_number": 164,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#164",
+      "source_headings": [],
+      "lines": [
+        "कबीर सेवा कउ दुइ भले एकु संतु इकु रामु ॥",
+        "रामु जु दाता मुकति को संतु जपावै नामु ॥१६४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६४॥",
+        "numbers": [
+          164
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#164"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_165",
+      "order": 165,
+      "salok_number": 165,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#165",
+      "source_headings": [],
+      "lines": [
+        "कबीर जिह मारगि पंडित गए पाछै परी बहीर ॥",
+        "इक अवघट घाटी राम की तिह चड़ि रहिओ कबीर ॥१६५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६५॥",
+        "numbers": [
+          165
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#165"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_166",
+      "order": 166,
+      "salok_number": 166,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#166",
+      "source_headings": [],
+      "lines": [
+        "कबीर दुनीआ के दोखे मूआ चालत कुल की कानि ॥",
+        "तब कुलु किस का लाजसी जब ले धरहि मसानि ॥१६६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६६॥",
+        "numbers": [
+          166
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#166"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_167",
+      "order": 167,
+      "salok_number": 167,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#167",
+      "source_headings": [],
+      "lines": [
+        "कबीर डूबहिगो रे बापुरे बहु लोगन की कानि ॥",
+        "पारोसी के जो हूआ तू अपने भी जानु ॥१६७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६७॥",
+        "numbers": [
+          167
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#167"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_168",
+      "order": 168,
+      "salok_number": 168,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#168",
+      "source_headings": [],
+      "lines": [
+        "कबीर भली मधूकरी नाना बिधि को नाजु ॥",
+        "दावा काहू को नही बडा देसु बड राजु ॥१६८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६८॥",
+        "numbers": [
+          168
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#168"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_169",
+      "order": 169,
+      "salok_number": 169,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#169",
+      "source_headings": [],
+      "lines": [
+        "कबीर दावै दाझनु होतु है निरदावै रहै निसंक ॥",
+        "जो जनु निरदावै रहै सो गनै इंद्र सो रंक ॥१६९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१६९॥",
+        "numbers": [
+          169
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#169"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_170",
+      "order": 170,
+      "salok_number": 170,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#170",
+      "source_headings": [],
+      "lines": [
+        "कबीर पालि समुहा सरवरु भरा पी न सकै कोई नीरु ॥",
+        "भाग बडे तै पाइओ तूं भरि भरि पीउ कबीर ॥१७०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७०॥",
+        "numbers": [
+          170
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#170"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_171",
+      "order": 171,
+      "salok_number": 171,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#171",
+      "source_headings": [],
+      "lines": [
+        "कबीर परभाते तारे खिसहि तिउ इहु खिसै सरीरु ॥",
+        "ए दुइ अखर ना खिसहि सो गहि रहिओ कबीरु ॥१७१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७१॥",
+        "numbers": [
+          171
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#171"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_172",
+      "order": 172,
+      "salok_number": 172,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#172",
+      "source_headings": [],
+      "lines": [
+        "कबीर कोठी काठ की दह दिसि लागी आगि ॥",
+        "पंडित पंडित जलि मूए मूरख उबरे भागि ॥१७२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७२॥",
+        "numbers": [
+          172
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#172"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_173",
+      "order": 173,
+      "salok_number": 173,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#173",
+      "source_headings": [],
+      "lines": [
+        "कबीर संसा दूरि करु कागद देह बिहाइ ॥",
+        "बावन अखर सोधि कै हरि चरनी चितु लाइ ॥१७३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७३॥",
+        "numbers": [
+          173
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#173"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_174",
+      "order": 174,
+      "salok_number": 174,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#174",
+      "source_headings": [],
+      "lines": [
+        "कबीर संतु न छाडै संतई जउ कोटिक मिलहि असंत ॥",
+        "मलिआगरु भुयंगम बेढिओ त सीतलता न तजंत ॥१७४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७४॥",
+        "numbers": [
+          174
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#174"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_175",
+      "order": 175,
+      "salok_number": 175,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#175",
+      "source_headings": [],
+      "lines": [
+        "कबीर मनु सीतलु भइआ पाइआ ब्रहम गिआनु ॥",
+        "जिनि जुआला जगु जारिआ सु जन के उदक समानि ॥१७५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७५॥",
+        "numbers": [
+          175
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#175"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_176",
+      "order": 176,
+      "salok_number": 176,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#176",
+      "source_headings": [],
+      "lines": [
+        "कबीर सारी सिरजनहार की जानै नाही कोइ ॥",
+        "कै जानै आपन धनी कै दासु दीवानी होइ ॥१७६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७६॥",
+        "numbers": [
+          176
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#176"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_177",
+      "order": 177,
+      "salok_number": 177,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#177",
+      "source_headings": [],
+      "lines": [
+        "कबीर भली भई जो भउ परिआ दिसा गईं सभ भूलि ॥",
+        "ओरा गरि पानी भइआ जाइ मिलिओ ढलि कूलि ॥१७७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७७॥",
+        "numbers": [
+          177
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#177"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_178",
+      "order": 178,
+      "salok_number": 178,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#178",
+      "source_headings": [],
+      "lines": [
+        "कबीरा धूरि सकेलि कै पुरीआ बांधी देह ॥",
+        "दिवस चारि को पेखना अंति खेह की खेह ॥१७८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७८॥",
+        "numbers": [
+          178
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#178"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_179",
+      "order": 179,
+      "salok_number": 179,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#179",
+      "source_headings": [],
+      "lines": [
+        "कबीर सूरज चांद कै उदै भई सभ देह ॥",
+        "गुर गोबिंद के बिनु मिले पलटि भई सभ खेह ॥१७९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१७९॥",
+        "numbers": [
+          179
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#179"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_180",
+      "order": 180,
+      "salok_number": 180,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#180",
+      "source_headings": [],
+      "lines": [
+        "जह अनभउ तह भै नही जह भउ तह हरि नाहि ॥",
+        "कहिओ कबीर बिचारि कै संत सुनहु मन माहि ॥१८०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८०॥",
+        "numbers": [
+          180
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#180"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_181",
+      "order": 181,
+      "salok_number": 181,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#181",
+      "source_headings": [],
+      "lines": [
+        "कबीर जिनहु किछू जानिआ नही तिन सुख नीद बिहाइ ॥",
+        "हमहु जु बूझा बूझना पूरी परी बलाइ ॥१८१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८१॥",
+        "numbers": [
+          181
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#181"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_182",
+      "order": 182,
+      "salok_number": 182,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#182",
+      "source_headings": [],
+      "lines": [
+        "कबीर मारे बहुतु पुकारिआ पीर पुकारै अउर ॥",
+        "लागी चोट मरम की रहिओ कबीरा ठउर ॥१८२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८२॥",
+        "numbers": [
+          182
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#182"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_183",
+      "order": 183,
+      "salok_number": 183,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#183",
+      "source_headings": [],
+      "lines": [
+        "कबीर चोट सुहेली सेल की लागत लेइ उसास ॥",
+        "चोट सहारै सबद की तासु गुरू मै दास ॥१८३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८३॥",
+        "numbers": [
+          183
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#183"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_184",
+      "order": 184,
+      "salok_number": 184,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#184",
+      "source_headings": [],
+      "lines": [
+        "कबीर मुलां मुनारे किआ चढहि सांई न बहरा होइ ॥",
+        "जा कारनि तूं बांग देहि दिल ही भीतरि जोइ ॥१८४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८४॥",
+        "numbers": [
+          184
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#184"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_185",
+      "order": 185,
+      "salok_number": 185,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#185",
+      "source_headings": [],
+      "lines": [
+        "सेख सबूरी बाहरा किआ हज काबे जाइ ॥",
+        "कबीर जा की दिल साबति नही ता कउ कहां खुदाइ ॥१८५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८५॥",
+        "numbers": [
+          185
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#185"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_186",
+      "order": 186,
+      "salok_number": 186,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#186",
+      "source_headings": [],
+      "lines": [
+        "कबीर अलह की करि बंदगी जिह सिमरत दुखु जाइ ॥",
+        "दिल महि सांई परगटै बुझै बलंती नांइ ॥१८६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८६॥",
+        "numbers": [
+          186
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#186"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_187",
+      "order": 187,
+      "salok_number": 187,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#187",
+      "source_headings": [],
+      "lines": [
+        "कबीर जोरी कीए जुलमु है कहता नाउ हलालु ॥",
+        "दफतरि लेखा मांगीऐ तब होइगो कउनु हवालु ॥१८७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८७॥",
+        "numbers": [
+          187
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#187"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_188",
+      "order": 188,
+      "salok_number": 188,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#188",
+      "source_headings": [],
+      "lines": [
+        "कबीर खूबु खाना खीचरी जा महि अम्रितु लोनु ॥",
+        "हेरा रोटी कारने गला कटावै कउनु ॥१८८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८८॥",
+        "numbers": [
+          188
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#188"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_189",
+      "order": 189,
+      "salok_number": 189,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#189",
+      "source_headings": [],
+      "lines": [
+        "कबीर गुरु लागा तब जानीऐ मिटै मोहु तन ताप ॥",
+        "हरख सोग दाझै नही तब हरि आपहि आपि ॥१८९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१८९॥",
+        "numbers": [
+          189
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#189"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_190",
+      "order": 190,
+      "salok_number": 190,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#190",
+      "source_headings": [],
+      "lines": [
+        "कबीर राम कहन महि भेदु है ता महि एकु बिचारु ॥",
+        "सोई रामु सभै कहहि सोई कउतकहार ॥१९०॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९०॥",
+        "numbers": [
+          190
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#190"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_191",
+      "order": 191,
+      "salok_number": 191,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#191",
+      "source_headings": [],
+      "lines": [
+        "कबीर रामै राम कहु कहिबे माहि बिबेक ॥",
+        "एकु अनेकहि मिलि गइआ एक समाना एक ॥१९१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९१॥",
+        "numbers": [
+          191
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#191"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_192",
+      "order": 192,
+      "salok_number": 192,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#192",
+      "source_headings": [],
+      "lines": [
+        "कबीर जा घर साध न सेवीअहि हरि की सेवा नाहि ॥",
+        "ते घर मरहट सारखे भूत बसहि तिन माहि ॥१९२॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९२॥",
+        "numbers": [
+          192
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#192"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_193",
+      "order": 193,
+      "salok_number": 193,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#193",
+      "source_headings": [],
+      "lines": [
+        "कबीर गूंगा हूआ बावरा बहरा हूआ कान ॥",
+        "पावहु ते पिंगुल भइआ मारिआ सतिगुर बान ॥१९३॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९३॥",
+        "numbers": [
+          193
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#193"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_194",
+      "order": 194,
+      "salok_number": 194,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#194",
+      "source_headings": [],
+      "lines": [
+        "कबीर सतिगुर सूरमे बाहिआ बानु जु एकु ॥",
+        "लागत ही भुइ गिरि परिआ परा करेजे छेकु ॥१९४॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९४॥",
+        "numbers": [
+          194
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#194"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_195",
+      "order": 195,
+      "salok_number": 195,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#195",
+      "source_headings": [],
+      "lines": [
+        "कबीर निरमल बूंद अकास की परि गई भूमि बिकार ॥",
+        "बिनु संगति इउ मांनई होइ गई भठ छार ॥१९५॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९५॥",
+        "numbers": [
+          195
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#195"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_196",
+      "order": 196,
+      "salok_number": 196,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#196",
+      "source_headings": [],
+      "lines": [
+        "कबीर निरमल बूंद अकास की लीनी भूमि मिलाइ ॥",
+        "अनिक सिआने पचि गए ना निरवारी जाइ ॥१९६॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९६॥",
+        "numbers": [
+          196
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#196"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_197",
+      "order": 197,
+      "salok_number": 197,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#197",
+      "source_headings": [],
+      "lines": [
+        "कबीर हज काबे हउ जाइ था आगै मिलिआ खुदाइ ॥",
+        "सांई मुझ सिउ लरि परिआ तुझै किन्हि फुरमाई गाइ ॥१९७॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९७॥",
+        "numbers": [
+          197
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#197"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_198",
+      "order": 198,
+      "salok_number": 198,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#198",
+      "source_headings": [],
+      "lines": [
+        "कबीर हज काबै होइ होइ गइआ केती बार कबीर ॥",
+        "सांई मुझ महि किआ खता मुखहु न बोलै पीर ॥१९८॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९८॥",
+        "numbers": [
+          198
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#198"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_199",
+      "order": 199,
+      "salok_number": 199,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#199",
+      "source_headings": [],
+      "lines": [
+        "कबीर जीअ जु मारहि जोरु करि कहते हहि जु हलालु ॥",
+        "दफतरु दई जब काढि है होइगा कउनु हवालु ॥१९९॥"
+      ],
+      "end_marker": {
+        "raw": "॥१९९॥",
+        "numbers": [
+          199
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#199"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_200",
+      "order": 200,
+      "salok_number": 200,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#200",
+      "source_headings": [],
+      "lines": [
+        "कबीर जोरु कीआ सो जुलमु है लेइ जबाबु खुदाइ ॥",
+        "दफतरि लेखा नीकसै मार मुहै मुहि खाइ ॥२००॥"
+      ],
+      "end_marker": {
+        "raw": "॥२००॥",
+        "numbers": [
+          200
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#200"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_201",
+      "order": 201,
+      "salok_number": 201,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#201",
+      "source_headings": [],
+      "lines": [
+        "कबीर लेखा देना सुहेला जउ दिल सूची होइ ॥",
+        "उसु साचे दीबान महि पला न पकरै कोइ ॥२०१॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०१॥",
+        "numbers": [
+          201
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#201"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_202",
+      "order": 202,
+      "salok_number": 202,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#202",
+      "source_headings": [],
+      "lines": [
+        "कबीर धरती अरु आकास महि दुइ तूं बरी अबध ॥",
+        "खट दरसन संसे परे अरु चउरासीह सिध ॥२०२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०२॥",
+        "numbers": [
+          202
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#202"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_203",
+      "order": 203,
+      "salok_number": 203,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#203",
+      "source_headings": [],
+      "lines": [
+        "कबीर मेरा मुझ महि किछु नही जो किछु है सो तेरा ॥",
+        "तेरा तुझ कउ सउपते किआ लागै मेरा ॥२०३॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०३॥",
+        "numbers": [
+          203
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#203"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_204",
+      "order": 204,
+      "salok_number": 204,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#204",
+      "source_headings": [],
+      "lines": [
+        "कबीर तूं तूं करता तू हूआ मुझ महि रहा न हूं ॥",
+        "जब आपा पर का मिटि गइआ जत देखउ तत तू ॥२०४॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०४॥",
+        "numbers": [
+          204
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#204"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_205",
+      "order": 205,
+      "salok_number": 205,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#205",
+      "source_headings": [],
+      "lines": [
+        "कबीर बिकारह चितवते झूठे करते आस ॥",
+        "मनोरथु कोइ न पूरिओ चाले ऊठि निरास ॥२०५॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०५॥",
+        "numbers": [
+          205
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#205"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_206",
+      "order": 206,
+      "salok_number": 206,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#206",
+      "source_headings": [],
+      "lines": [
+        "कबीर हरि का सिमरनु जो करै सो सुखीआ संसारि ॥",
+        "इत उत कतहि न डोलई जिस राखै सिरजनहार ॥२०६॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०६॥",
+        "numbers": [
+          206
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#206"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_207",
+      "order": 207,
+      "salok_number": 207,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#207",
+      "source_headings": [],
+      "lines": [
+        "कबीर घाणी पीड़ते सतिगुर लीए छडाइ ॥",
+        "परा पूरबली भावनी परगटु होई आइ ॥२०७॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०७॥",
+        "numbers": [
+          207
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#207"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_208",
+      "order": 208,
+      "salok_number": 208,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#208",
+      "source_headings": [],
+      "lines": [
+        "कबीर टालै टोलै दिनु गइआ बिआजु बढंतउ जाइ ॥",
+        "ना हरि भजिओ न खतु फटिओ कालु पहूंचो आइ ॥२०८॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०८॥",
+        "numbers": [
+          208
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#208"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_209",
+      "order": 209,
+      "salok_number": 209,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#209",
+      "source_headings": [
+        "महला ५ ॥"
+      ],
+      "lines": [
+        "कबीर कूकरु भउकना करंग पिछै उठि धाइ ॥",
+        "करमी सतिगुरु पाइआ जिनि हउ लीआ छडाइ ॥२०९॥"
+      ],
+      "end_marker": {
+        "raw": "॥२०९॥",
+        "numbers": [
+          209
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#209"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_210",
+      "order": 210,
+      "salok_number": 210,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#210",
+      "source_headings": [
+        "महला ५ ॥"
+      ],
+      "lines": [
+        "कबीर धरती साध की तसकर बैसहि गाहि ॥",
+        "धरती भारि न बिआपई उन कउ लाहू लाहि ॥२१०॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१०॥",
+        "numbers": [
+          210
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#210"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_211",
+      "order": 211,
+      "salok_number": 211,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#211",
+      "source_headings": [
+        "महला ५ ॥"
+      ],
+      "lines": [
+        "कबीर चावल कारने तुख कउ मुहली लाइ ॥",
+        "संगि कुसंगी बैसते तब पूछै धरम राइ ॥२११॥"
+      ],
+      "end_marker": {
+        "raw": "॥२११॥",
+        "numbers": [
+          211
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#211"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_212",
+      "order": 212,
+      "salok_number": 212,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Nama",
+      "source_ref": "HindiSalokBhagatKabir.html#212",
+      "source_headings": [],
+      "lines": [
+        "नामा माइआ मोहिआ कहै तिलोचनु मीत ॥",
+        "काहे छीपहु छाइलै राम न लावहु चीतु ॥२१२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१२॥",
+        "numbers": [
+          212
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#212"
+        }
+      ],
+      "notes": [],
+      "attribution": {
+        "author": "Nama",
+        "evidence": "नामा ... कहै तिलोचनु",
+        "note": "Non-Kabir author salok included in the Salok Kabir sequence."
+      }
+    },
+    {
+      "composition_id": "sggs_salok_213",
+      "order": 213,
+      "salok_number": 213,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Nama",
+      "source_ref": "HindiSalokBhagatKabir.html#213",
+      "source_headings": [],
+      "lines": [
+        "नामा कहै तिलोचना मुख ते रामु सम्हालि ॥",
+        "हाथ पाउ करि कामु सभु चीतु निरंजन नालि ॥२१३॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१३॥",
+        "numbers": [
+          213
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#213"
+        }
+      ],
+      "notes": [],
+      "attribution": {
+        "author": "Nama",
+        "evidence": "नामा कहै तिलोचना",
+        "note": "Non-Kabir author salok included in the Salok Kabir sequence."
+      }
+    },
+    {
+      "composition_id": "sggs_salok_214",
+      "order": 214,
+      "salok_number": 214,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#214",
+      "source_headings": [
+        "महला ५ ॥"
+      ],
+      "lines": [
+        "कबीरा हमरा को नही हम किस हू के नाहि ॥",
+        "जिनि इहु रचनु रचाइआ तिस ही माहि समाहि ॥२१४॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१४॥",
+        "numbers": [
+          214
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#214"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_215",
+      "order": 215,
+      "salok_number": 215,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#215",
+      "source_headings": [],
+      "lines": [
+        "कबीर कीचड़ि आटा गिरि परिआ किछू न आइओ हाथ ॥",
+        "पीसत पीसत चाबिआ सोई निबहिआ साथ ॥२१५॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१५॥",
+        "numbers": [
+          215
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#215"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_216",
+      "order": 216,
+      "salok_number": 216,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#216",
+      "source_headings": [],
+      "lines": [
+        "कबीर मनु जानै सभ बात जानत ही अउगनु करै ॥",
+        "काहे की कुसलात हाथि दीपु कूए परै ॥२१६॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१६॥",
+        "numbers": [
+          216
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#216"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_217",
+      "order": 217,
+      "salok_number": 217,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#217",
+      "source_headings": [],
+      "lines": [
+        "कबीर लागी प्रीति सुजान सिउ बरजै लोगु अजानु ॥",
+        "ता सिउ टूटी किउ बनै जा के जीअ परान ॥२१७॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१७॥",
+        "numbers": [
+          217
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#217"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_218",
+      "order": 218,
+      "salok_number": 218,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#218",
+      "source_headings": [],
+      "lines": [
+        "कबीर कोठे मंडप हेतु करि काहे मरहु सवारि ॥",
+        "कारजु साढे तीनि हथ घनी त पउने चारि ॥२१८॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१८॥",
+        "numbers": [
+          218
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#218"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_219",
+      "order": 219,
+      "salok_number": 219,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#219",
+      "source_headings": [],
+      "lines": [
+        "कबीर जो मै चितवउ ना करै किआ मेरे चितवे होइ ॥",
+        "अपना चितविआ हरि करै जो मेरे चिति न होइ ॥२१९॥"
+      ],
+      "end_marker": {
+        "raw": "॥२१९॥",
+        "numbers": [
+          219
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#219"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_220",
+      "order": 220,
+      "salok_number": 220,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Guru Amar Das (Mahalla 3)",
+      "source_ref": "HindiSalokBhagatKabir.html#220",
+      "source_headings": [
+        "मः ३ ॥"
+      ],
+      "lines": [
+        "चिंता भि आपि कराइसी अचिंतु भि आपे देइ ॥",
+        "नानक सो सालाहीऐ जि सभना सार करेइ ॥२२०॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२०॥",
+        "numbers": [
+          220
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#220"
+        }
+      ],
+      "notes": [],
+      "attribution": {
+        "author": "Guru Amar Das (Mahalla 3)",
+        "evidence": "मः ३ ... नानक",
+        "note": "Mahalla 3 salok included in the Salok Kabir sequence."
+      }
+    },
+    {
+      "composition_id": "sggs_salok_221",
+      "order": 221,
+      "salok_number": 221,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#221",
+      "source_headings": [
+        "मः ५ ॥"
+      ],
+      "lines": [
+        "कबीर रामु न चेतिओ फिरिआ लालच माहि ॥",
+        "पाप करंता मरि गइआ अउध पुनी खिन माहि ॥२२१॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२१॥",
+        "numbers": [
+          221
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#221"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_222",
+      "order": 222,
+      "salok_number": 222,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#222",
+      "source_headings": [],
+      "lines": [
+        "कबीर काइआ काची कारवी केवल काची धातु ॥",
+        "साबतु रखहि त राम भजु नाहि त बिनठी बात ॥२२२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२२॥",
+        "numbers": [
+          222
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#222"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_223",
+      "order": 223,
+      "salok_number": 223,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#223",
+      "source_headings": [],
+      "lines": [
+        "कबीर केसो केसो कूकीऐ न सोईऐ असार ॥",
+        "राति दिवस के कूकने कबहू के सुनै पुकार ॥२२३॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२३॥",
+        "numbers": [
+          223
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#223"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_224",
+      "order": 224,
+      "salok_number": 224,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#224",
+      "source_headings": [],
+      "lines": [
+        "कबीर काइआ कजली बनु भइआ मनु कुंचरु मय मंतु ॥",
+        "अंकसु ग्यानु रतनु है खेवटु बिरला संतु ॥२२४॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२४॥",
+        "numbers": [
+          224
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#224"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_225",
+      "order": 225,
+      "salok_number": 225,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#225",
+      "source_headings": [],
+      "lines": [
+        "कबीर राम रतनु मुखु कोथरी पारख आगै खोलि ॥",
+        "कोई आइ मिलैगो गाहकी लेगो महगे मोलि ॥२२५॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२५॥",
+        "numbers": [
+          225
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#225"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_226",
+      "order": 226,
+      "salok_number": 226,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#226",
+      "source_headings": [],
+      "lines": [
+        "कबीर राम नामु जानिओ नही पालिओ कटकु कुट्मबु ॥",
+        "धंधे ही महि मरि गइओ बाहरि भई न ब्मब ॥२२६॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२६॥",
+        "numbers": [
+          226
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#226"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_227",
+      "order": 227,
+      "salok_number": 227,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#227",
+      "source_headings": [],
+      "lines": [
+        "कबीर आखी केरे माटुके पलु पलु गई बिहाइ ॥",
+        "मनु जंजालु न छोडई जम दीआ दमामा आइ ॥२२७॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२७॥",
+        "numbers": [
+          227
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#227"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_228",
+      "order": 228,
+      "salok_number": 228,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#228",
+      "source_headings": [],
+      "lines": [
+        "कबीर तरवर रूपी रामु है फल रूपी बैरागु ॥",
+        "छाइआ रूपी साधु है जिनि तजिआ बादु बिबादु ॥२२८॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२८॥",
+        "numbers": [
+          228
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#228"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_229",
+      "order": 229,
+      "salok_number": 229,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#229",
+      "source_headings": [],
+      "lines": [
+        "कबीर ऐसा बीजु बोइ बारह मास फलंत ॥",
+        "सीतल छाइआ गहिर फल पंखी केल करंत ॥२२९॥"
+      ],
+      "end_marker": {
+        "raw": "॥२२९॥",
+        "numbers": [
+          229
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#229"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_230",
+      "order": 230,
+      "salok_number": 230,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#230",
+      "source_headings": [],
+      "lines": [
+        "कबीर दाता तरवरु दया फलु उपकारी जीवंत ॥",
+        "पंखी चले दिसावरी बिरखा सुफल फलंत ॥२३०॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३०॥",
+        "numbers": [
+          230
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#230"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_231",
+      "order": 231,
+      "salok_number": 231,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#231",
+      "source_headings": [],
+      "lines": [
+        "कबीर साधू संगु परापती लिखिआ होइ लिलाट ॥",
+        "मुकति पदारथु पाईऐ ठाक न अवघट घाट ॥२३१॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३१॥",
+        "numbers": [
+          231
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#231"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_232",
+      "order": 232,
+      "salok_number": 232,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#232",
+      "source_headings": [],
+      "lines": [
+        "कबीर एक घड़ी आधी घरी आधी हूं ते आध ॥",
+        "भगतन सेती गोसटे जो कीने सो लाभ ॥२३२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३२॥",
+        "numbers": [
+          232
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#232"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_233",
+      "order": 233,
+      "salok_number": 233,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#233",
+      "source_headings": [],
+      "lines": [
+        "कबीर भांग माछुली सुरा पानि जो जो प्रानी खांहि ॥",
+        "तीरथ बरत नेम कीए ते सभै रसातलि जांहि ॥२३३॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३३॥",
+        "numbers": [
+          233
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#233"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_234",
+      "order": 234,
+      "salok_number": 234,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#234",
+      "source_headings": [],
+      "lines": [
+        "नीचे लोइन करि रहउ ले साजन घट माहि ॥",
+        "सभ रस खेलउ पीअ सउ किसी लखावउ नाहि ॥२३४॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३४॥",
+        "numbers": [
+          234
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#234"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_235",
+      "order": 235,
+      "salok_number": 235,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#235",
+      "source_headings": [],
+      "lines": [
+        "आठ जाम चउसठि घरी तुअ निरखत रहै जीउ ॥",
+        "नीचे लोइन किउ करउ सभ घट देखउ पीउ ॥२३५॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३५॥",
+        "numbers": [
+          235
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#235"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_236",
+      "order": 236,
+      "salok_number": 236,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#236",
+      "source_headings": [],
+      "lines": [
+        "सुनु सखी पीअ महि जीउ बसै जीअ महि बसै कि पीउ ॥",
+        "जीउ पीउ बूझउ नही घट महि जीउ कि पीउ ॥२३६॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३६॥",
+        "numbers": [
+          236
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#236"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_237",
+      "order": 237,
+      "salok_number": 237,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#237",
+      "source_headings": [],
+      "lines": [
+        "कबीर बामनु गुरू है जगत का भगतन का गुरु नाहि ॥",
+        "अरझि उरझि कै पचि मूआ चारउ बेदहु माहि ॥२३७॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३७॥",
+        "numbers": [
+          237
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#237"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_238",
+      "order": 238,
+      "salok_number": 238,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#238",
+      "source_headings": [],
+      "lines": [
+        "हरि है खांडु रेतु महि बिखरी हाथी चुनी न जाइ ॥",
+        "कहि कबीर गुरि भली बुझाई कीटी होइ कै खाइ ॥२३८॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३८॥",
+        "numbers": [
+          238
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#238"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_239",
+      "order": 239,
+      "salok_number": 239,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#239",
+      "source_headings": [],
+      "lines": [
+        "कबीर जउ तुहि साध पिरम की सीसु काटि करि गोइ ॥",
+        "खेलत खेलत हाल करि जो किछु होइ त होइ ॥२३९॥"
+      ],
+      "end_marker": {
+        "raw": "॥२३९॥",
+        "numbers": [
+          239
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#239"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_240",
+      "order": 240,
+      "salok_number": 240,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#240",
+      "source_headings": [],
+      "lines": [
+        "कबीर जउ तुहि साध पिरम की पाके सेती खेलु ॥",
+        "काची सरसउं पेलि कै ना खलि भई न तेलु ॥२४०॥"
+      ],
+      "end_marker": {
+        "raw": "॥२४०॥",
+        "numbers": [
+          240
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#240"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_241",
+      "order": 241,
+      "salok_number": 241,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#241",
+      "source_headings": [],
+      "lines": [
+        "ढूंढत डोलहि अंध गति अरु चीनत नाही संत ॥",
+        "कहि नामा किउ पाईऐ बिनु भगतहु भगवंतु ॥२४१॥"
+      ],
+      "end_marker": {
+        "raw": "॥२४१॥",
+        "numbers": [
+          241
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#241"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_242",
+      "order": 242,
+      "salok_number": 242,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Ravidas",
+      "source_ref": "HindiSalokBhagatKabir.html#242",
+      "source_headings": [],
+      "lines": [
+        "हरि सो हीरा छाडि कै करहि आन की आस ॥",
+        "ते नर दोजक जाहिगे सति भाखै रविदास ॥२४२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२४२॥",
+        "numbers": [
+          242
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#242"
+        }
+      ],
+      "notes": [],
+      "attribution": {
+        "author": "Ravidas",
+        "evidence": "सति भाखै रविदास",
+        "note": "Non-Kabir author salok included in the Salok Kabir sequence."
+      }
+    },
+    {
+      "composition_id": "sggs_salok_243",
+      "order": 243,
+      "salok_number": 243,
+      "canonical": true,
+      "section": "canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#243",
+      "source_headings": [],
+      "lines": [
+        "कबीर जउ ग्रिहु करहि त धरमु करु नाही त करु बैरागु ॥",
+        "बैरागी बंधनु करै ता को बडो अभागु ॥२४३॥"
+      ],
+      "end_marker": {
+        "raw": "॥२४३॥",
+        "numbers": [
+          243
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok",
+          "ref": "HindiSalokBhagatKabir.html#243"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_supplement_1",
+      "order": 244,
+      "salok_number": null,
+      "supplement_number": 1,
+      "canonical": false,
+      "section": "outside_canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#supplement-1",
+      "source_headings": [
+        "सलोक कबीर ॥"
+      ],
+      "lines": [
+        "गगन दमामा बाजिओ परिओ नीसानै घाउ ॥",
+        "खेतु जु मांडिओ सूरमा अब जूझन को दाउ ॥१॥"
+      ],
+      "end_marker": {
+        "raw": "॥१॥",
+        "numbers": [
+          1
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok_supplement",
+          "ref": "HindiSalokBhagatKabir.html#supplement-1"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "composition_id": "sggs_salok_supplement_2",
+      "order": 245,
+      "salok_number": null,
+      "supplement_number": 2,
+      "canonical": false,
+      "section": "outside_canonical",
+      "author": "Kabir",
+      "source_ref": "HindiSalokBhagatKabir.html#supplement-2",
+      "source_headings": [],
+      "lines": [
+        "सूरा सो पहिचानीऐ जु लरै दीन के हेत ॥",
+        "पुरजा पुरजा कटि मरै कबहू न छाडै खेतु ॥२॥२॥"
+      ],
+      "end_marker": {
+        "raw": "॥२॥२॥",
+        "numbers": [
+          2,
+          2
+        ]
+      },
+      "sources": [
+        {
+          "collection": "sggs_salok_supplement",
+          "ref": "HindiSalokBhagatKabir.html#supplement-2"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "source_note",
+          "text": "(नोट=ये सभी सलोक/श्लोक गुरू ग्रंथ साहब में शामिल हैं)",
+          "source_ref": "HindiSalokBhagatKabir.html#note-498"
+        }
+      ]
+    }
+  ],
+  "canonical_count": 243,
+  "supplemental_count": 2
+}

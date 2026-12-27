@@ -14,11 +14,11 @@
 
 ## Current Status
 
-- **Overall state:** Phase 1 in progress (`1/9` steps; `5/42` total); 1.1 complete
+- **Overall state:** Phase 1 in progress (`2/9` steps; `6/42` total); 1.2 complete
 - **Current phase:** Phase 1 — Deterministic source extraction
-- **Current step:** `1.1` SGGS shabad extraction complete; next `1.2` SGGS saloks extraction
-- **Step status:** `1.1` `[x]` done; `1.2`–`1.9` `[ ]` pending
-- **Next action:** execute `1.2` SGGS saloks extraction (243 canonical + 4 author labels + 2 appended extras)
+- **Current step:** `1.2` SGGS salok extraction complete; next `1.3` Granthavali pads extraction
+- **Step status:** `1.1`–`1.2` `[x]` done; `1.3`–`1.9` `[ ]` pending
+- **Next action:** execute `1.3` Granthavali pads extraction (17 raags TOC order, 404 main + 4 Kha-prati notes, Suho reconstruction)
 - **Blockers:** none
 - **Last updated:** 2026-12-27
 - **Working tree note:** Phase 1.1 files uncommitted awaiting Phase 1 checkpoint; published data/content untouched
@@ -38,13 +38,13 @@
 | Phase | Done | Total | State |
 |---|---:|---:|---|
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
-| Phase 1 — Source extraction | 1 | 9 | In progress (1.1 done) |
+| Phase 1 — Source extraction | 2 | 9 | In progress (1.1–1.2 done) |
 | Phase 2 — Reconciliation & census | 0 | 4 | Pending |
 | Phase 3 — Curated content migration/completion | 0 | 11 | Pending |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **5** | **42** | **In progress** |
+| **Total** | **6** | **42** | **In progress** |
 
 ---
 
@@ -87,7 +87,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 ### Phase 1 — Deterministic source extraction
 
 - [x] **1.1** SGGS shabads extraction: 150 entries including unnumbered #26; source order and end-marker metadata; tests.
-- [ ] **1.2** SGGS saloks extraction: 243 canonical markers, 4 author attributions, 2 appended extras isolated, final note stripped; tests.
+- [x] **1.2** SGGS saloks extraction: 243 canonical markers, 4 author attributions, 2 appended extras isolated, final note stripped; tests.
 - [ ] **1.3** Granthavali pads extraction: 17 raags in TOC order, 404 main pads (incl. full Suho), 4 Kha-prati notes separated, Gauri `।144॥` handled; tests.
 - [ ] **1.4** Granthavali sakhis extraction: 59 angs in TOC order, clean main couplets, notes/variants/OCR separated, main count frozen; tests.
 - [ ] **1.5** Granthavali Ramainis extraction: 7 non-cumulative sections (Granth Bavani + 6 named), Suho excluded; tests.
@@ -152,3 +152,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-26 | 0.4 | Done | Phase 0 checkpoint: baseline/tracker, schema, and tests verified; 3 explicit expected-failure assertions document legacy gaps (149 shabads, 8 Ramainis incl. Suho, missing scope metadata). `python3 scripts/audit_all_translations.py --poet kabir --summary` → PASS (562 works, 10,824 lines, 0 failing checks). No corpus/published files changed. Phase 0 complete (4/4; total 4/42). Committed and pushed to `origin/main`; stopped for review before Phase 1. |
 | 2026-12-27 | 1.1 | Done | Added `scripts/kabir/canonical/extract_sources.py` and `scripts/kabir/canonical/tests/test_extract_sggs_shabads.py`; generated `data/kabir/canonical/raw/sggs_shabads.json` → 150 records in source order, #26 unnumbered with recovered title `गज साढे तै तै धोतीआ तिहरे पाइनि तग` and end marker `॥४॥२॥476॥` `[4,2,476]`, #150 final note stripped to structured `source_note`, end markers parsed for all records, source SHA-256 frozen. `python3 -m unittest discover -s scripts/kabir/canonical/tests -p 'test_*.py' -v` → 27 tests OK (expected failures=3); `python3 -m py_compile ...` exit 0; `git diff --check` exit 0; published data/content unchanged. |
 | 2026-12-27 | workflow | Updated | User directive: do not pause per step; commit and push each completed step (`1.1`, `1.2`, …) and continue within the phase, pausing only at phase completion/checkpoint; same for all phases. |
+| 2026-12-27 | 1.2 | Done | Extended `extract_sources.py` with SGGS salok extraction and added `test_extract_sggs_saloks.py`; generated `sggs_saloks.json` → 245 records: 243 canonical in order with markers 1–243, 6 interspersed source headings attached to saloks 209/210/211/214/220/221, attributions on 212/213/220/242, 2 appended `सलोक कबीर` extras isolated as `outside_canonical` with `sggs_salok_supplement` provenance, final source note stripped to structured `source_note`. Tests 34 OK (expected failures=3); `py_compile` exit 0; `git diff --check` exit 0; published data/content untouched. |
