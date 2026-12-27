@@ -8,27 +8,27 @@
 
 **Working folder / branch:** `/mnt/sdcard/Download/code/mystic-poetry-kabir` on `kabir-plan-a` (tracks `origin/main`)
 
-**Execution mode:** one checklist step per turn, update tracker before replying, stop at every phase checkpoint for review. User explicitly requested pushing completed sub-phases upstream; push only the completed phase's intended files.
+**Execution mode:** continuous within a phase (user directive 2026-12-27): complete each checklist step, update tracker, commit and push that step to `origin/main`, continue to the next step, and stop only at each phase checkpoint for review. Push only the completed step's intended files.
 
 ---
 
 ## Current Status
 
-- **Overall state:** Phase 0 complete (`4/42` steps); checkpoint reported; awaiting review before Phase 1
-- **Current phase:** Phase 0 — Foundation, baseline freeze, and test harness (complete)
-- **Current step:** `0.4` Checkpoint 0 reported; stopped for user review
-- **Step status:** `[x]` done
-- **Next action:** await user confirmation to start `1.1` SGGS shabad extraction
+- **Overall state:** Phase 1 in progress (`1/9` steps; `5/42` total); 1.1 complete
+- **Current phase:** Phase 1 — Deterministic source extraction
+- **Current step:** `1.1` SGGS shabad extraction complete; next `1.2` SGGS saloks extraction
+- **Step status:** `1.1` `[x]` done; `1.2`–`1.9` `[ ]` pending
+- **Next action:** execute `1.2` SGGS saloks extraction (243 canonical + 4 author labels + 2 appended extras)
 - **Blockers:** none
-- **Last updated:** 2026-12-26
-- **Working tree note:** clean at Phase 0 commit; unrelated work in original folder untouched
+- **Last updated:** 2026-12-27
+- **Working tree note:** Phase 1.1 files uncommitted awaiting Phase 1 checkpoint; published data/content untouched
 
 ### Pause / Resume Protocol
 
 - **On pause:** record exact next action and working-tree state here, mark current step `[~]` or return to `[ ]` if untouched, append a Session Log row, and stop.
 - **On resume:** read `AGENTS.md`, plan, and this tracker; run `git status --short`; continue the first `[ ]`/`[~]` step only; verify before updating checkboxes.
-- **After each step:** update Current Status, progress counts, checklist, Session Log with files/commands/evidence; then stop and report.
-- **Phase gate:** stop after each phase's checkpoint step for user review.
+- **After each step:** update Current Status, progress counts, checklist, Session Log with files/commands/evidence; commit and push that step to `origin/main` (user directive 2026-12-27); continue within the phase.
+- **Phase gate:** stop only at each phase's checkpoint step for user review and report the phase complete.
 - **Publishing:** push completed phase commits to `origin/main` only when the user requests a push (standing request for this execution).
 
 ---
@@ -37,14 +37,14 @@
 
 | Phase | Done | Total | State |
 |---|---:|---:|---|
-| Phase 0 — Foundation | 4 | 4 | Complete — awaiting review |
-| Phase 1 — Source extraction | 0 | 9 | Pending |
+| Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
+| Phase 1 — Source extraction | 1 | 9 | In progress (1.1 done) |
 | Phase 2 — Reconciliation & census | 0 | 4 | Pending |
 | Phase 3 — Curated content migration/completion | 0 | 11 | Pending |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **4** | **42** | **In progress** |
+| **Total** | **5** | **42** | **In progress** |
 
 ---
 
@@ -86,7 +86,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 1 — Deterministic source extraction
 
-- [ ] **1.1** SGGS shabads extraction: 150 entries including unnumbered #26; source order and end-marker metadata; tests.
+- [x] **1.1** SGGS shabads extraction: 150 entries including unnumbered #26; source order and end-marker metadata; tests.
 - [ ] **1.2** SGGS saloks extraction: 243 canonical markers, 4 author attributions, 2 appended extras isolated, final note stripped; tests.
 - [ ] **1.3** Granthavali pads extraction: 17 raags in TOC order, 404 main pads (incl. full Suho), 4 Kha-prati notes separated, Gauri `।144॥` handled; tests.
 - [ ] **1.4** Granthavali sakhis extraction: 59 angs in TOC order, clean main couplets, notes/variants/OCR separated, main count frozen; tests.
@@ -150,3 +150,5 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-26 | 0.2 | Done | Added `scripts/kabir/canonical/__init__.py` and `schema.py` (SCHEMA_VERSION 1.0): work genres/scopes/source collections/note/variant enums; target constants for 150 shabads (#26), 243 canonical saloks + 2 supplemental + 4 authored saloks, 17 raag targets summing 404 main pads + 4 Kha notes, 59 angs, 7 Ramainis, PP 221, SP 192, 84 popular dohas; validators for provenance, notes, variants, attribution, compositions, works, legacy UID map; cross-check `validate_target_constants()`. |
 | 2026-12-26 | 0.3 | Done | Added `scripts/kabir/canonical/tests/` with `fixtures/golden_work.json`, `fixtures/golden_targets.json`, `test_schema.py`, `test_source_fixtures.py`, `test_pending_targets.py`. Ran `python3 -m unittest discover -s scripts/kabir/canonical/tests -p 'test_*.py' -v` → **Ran 21 tests, OK (expected failures=3)**. `python3 -m py_compile` on schema/tests → exit 0. Published data unchanged. |
 | 2026-12-26 | 0.4 | Done | Phase 0 checkpoint: baseline/tracker, schema, and tests verified; 3 explicit expected-failure assertions document legacy gaps (149 shabads, 8 Ramainis incl. Suho, missing scope metadata). `python3 scripts/audit_all_translations.py --poet kabir --summary` → PASS (562 works, 10,824 lines, 0 failing checks). No corpus/published files changed. Phase 0 complete (4/4; total 4/42). Committed and pushed to `origin/main`; stopped for review before Phase 1. |
+| 2026-12-27 | 1.1 | Done | Added `scripts/kabir/canonical/extract_sources.py` and `scripts/kabir/canonical/tests/test_extract_sggs_shabads.py`; generated `data/kabir/canonical/raw/sggs_shabads.json` → 150 records in source order, #26 unnumbered with recovered title `गज साढे तै तै धोतीआ तिहरे पाइनि तग` and end marker `॥४॥२॥476॥` `[4,2,476]`, #150 final note stripped to structured `source_note`, end markers parsed for all records, source SHA-256 frozen. `python3 -m unittest discover -s scripts/kabir/canonical/tests -p 'test_*.py' -v` → 27 tests OK (expected failures=3); `python3 -m py_compile ...` exit 0; `git diff --check` exit 0; published data/content unchanged. |
+| 2026-12-27 | workflow | Updated | User directive: do not pause per step; commit and push each completed step (`1.1`, `1.2`, …) and continue within the phase, pausing only at phase completion/checkpoint; same for all phases. |
