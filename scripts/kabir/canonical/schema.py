@@ -124,8 +124,74 @@ GV_PAD_RAAG_TARGETS = (
 GV_PAD_RAAG_KEYS = tuple(item["key"] for item in GV_PAD_RAAG_TARGETS)
 
 TARGET_GV_SAKHI_ANG_COUNT = 59
-# Frozen after Phase 1 clean extraction; legacy 935 includes notes/OCR.
-TARGET_GV_MAIN_SAKHI_COUNT: int | None = None
+# Frozen from the clean source extraction; legacy 935 includes notes/OCR/variants.
+TARGET_GV_MAIN_SAKHI_COUNT = 807
+
+# Canonical TOC order and frozen per-ang main-sakhi counts.
+# Each ang has one grouped reader work; sakhis live inside it.
+GV_SAKHI_ANG_TARGETS = (
+    {"key": "gurudev", "title_hi": "गुरुदेव कौ अंग", "main_count": 35},
+    {"key": "sumiran", "title_hi": "सुमिरण कौ अंग", "main_count": 32},
+    {"key": "birha", "title_hi": "बिरह कौ अंग", "main_count": 45},
+    {"key": "gyan_birha", "title_hi": "ग्यान बिरह कौ अंग", "main_count": 10},
+    {"key": "parcha", "title_hi": "परचा कौ अंग", "main_count": 48},
+    {"key": "ras", "title_hi": "रस कौ अंग", "main_count": 8},
+    {"key": "laambi", "title_hi": "लांबि कौ अंग", "main_count": 4},
+    {"key": "jarna", "title_hi": "जर्णा कौ अंग", "main_count": 5},
+    {"key": "hairan", "title_hi": "हैरान कौ अंग", "main_count": 2},
+    {"key": "lai", "title_hi": "लै कौ अंग", "main_count": 3},
+    {"key": "nihkarmi_patibrata", "title_hi": "निहकर्मी पतिब्रता कौ अंग", "main_count": 18},
+    {"key": "chitavani", "title_hi": "चितावणी कौ अंग", "main_count": 62},
+    {"key": "man", "title_hi": "मन कौ अंग", "main_count": 30},
+    {"key": "sushim_marg", "title_hi": "सूषिम मारग कौ अंग", "main_count": 10},
+    {"key": "sushim_janm", "title_hi": "सूषिम जनम कौ अंग", "main_count": 2},
+    {"key": "maya", "title_hi": "माया कौ अंग", "main_count": 32},
+    {"key": "chaanak", "title_hi": "चाँणक कौ अंग", "main_count": 22},
+    {"key": "karni_bina_kathni", "title_hi": "करणीं बिना कथणीं कौ अंग", "main_count": 5},
+    {"key": "kathni_bina_karni", "title_hi": "कथणीं बिना करणी कौ अंग", "main_count": 4},
+    {"key": "kami_nar", "title_hi": "कामी नर कौ अंग", "main_count": 27},
+    {"key": "sahaj", "title_hi": "सहज कौ अंग", "main_count": 4},
+    {"key": "sanch", "title_hi": "साँच कौ अंग", "main_count": 17},
+    {"key": "bhram_vidhaunsan", "title_hi": "भ्रम विधौंसण कौ अंग", "main_count": 11},
+    {"key": "bhesh", "title_hi": "भेष कौ अंग", "main_count": 26},
+    {"key": "kusangat", "title_hi": "कुसंगति कौ अंग", "main_count": 7},
+    {"key": "sangat", "title_hi": "संगति कौ अंग", "main_count": 8},
+    {"key": "asadh", "title_hi": "असाध कौ अंग", "main_count": 3},
+    {"key": "sadh", "title_hi": "साध कौ अंग", "main_count": 13},
+    {"key": "sadh_sashibhoot", "title_hi": "साध साषीभूत कौ अंग", "main_count": 21},
+    {"key": "sadh_mahima", "title_hi": "साध महिमाँ कौ अंग", "main_count": 11},
+    {"key": "madh", "title_hi": "मधि कौ अंग", "main_count": 11},
+    {"key": "sargrahi", "title_hi": "सारग्राही कौ अंग", "main_count": 4},
+    {"key": "vichar", "title_hi": "विचार कौ अंग", "main_count": 11},
+    {"key": "updesh", "title_hi": "उपदेश कौ अंग", "main_count": 10},
+    {"key": "besaas", "title_hi": "बेसास कौ अंग", "main_count": 21},
+    {"key": "peev_pichhanan", "title_hi": "पीव पिछाँणन कौ अंग", "main_count": 4},
+    {"key": "birktaai", "title_hi": "बिर्कताई कौ अंग", "main_count": 10},
+    {"key": "samrathaai", "title_hi": "सम्रथाई कौ अंग", "main_count": 12},
+    {"key": "kusabad", "title_hi": "कुसबद कौ अंग", "main_count": 4},
+    {"key": "sabad", "title_hi": "सबद कौ अंग", "main_count": 8},
+    {"key": "jiwan_mritak", "title_hi": "जीवन मृतक कौ अंग", "main_count": 14},
+    {"key": "chit_kapati", "title_hi": "चित कपटी कौ अंग", "main_count": 3},
+    {"key": "gurshish_hera", "title_hi": "गुरुसिष हेरा कौ अंग", "main_count": 13},
+    {"key": "het_preeti_saneh", "title_hi": "हेत प्रीति सनेह कौ अंग", "main_count": 4},
+    {"key": "sura_tan", "title_hi": "सूरा तन कौ अंग", "main_count": 41},
+    {"key": "kaal", "title_hi": "काल कौ अंग", "main_count": 32},
+    {"key": "sajivani", "title_hi": "सजीवनी कौ अंग", "main_count": 7},
+    {"key": "aparish", "title_hi": "अपारिष कौ अंग", "main_count": 1},
+    {"key": "parish", "title_hi": "पारिष कौ अंग", "main_count": 3},
+    {"key": "upjan", "title_hi": "उपजणि कौ अंग", "main_count": 12},
+    {"key": "daya_nirbairta", "title_hi": "दया निरबैरता कौ अंग", "main_count": 3},
+    {"key": "sundar", "title_hi": "सुंदरि कौ अंग", "main_count": 5},
+    {"key": "kasturiyan_mrig", "title_hi": "कस्तूरियाँ मृग कौ अंग", "main_count": 9},
+    {"key": "nindya", "title_hi": "निंद्या कौ अंग", "main_count": 9},
+    {"key": "niguna", "title_hi": "निगुणाँ कौ अंग", "main_count": 12},
+    {"key": "binati", "title_hi": "बीनती कौ अंग", "main_count": 7},
+    {"key": "sashibhoot", "title_hi": "साषीभूत कौ अंग", "main_count": 3},
+    {"key": "beli", "title_hi": "बेलि कौ अंग", "main_count": 6},
+    {"key": "abihad", "title_hi": "अबिहड़ कौ अंग", "main_count": 3},
+)
+
+GV_SAKHI_ANG_KEYS = tuple(item["key"] for item in GV_SAKHI_ANG_TARGETS)
 
 TARGET_GV_RAMAINI_COUNT = 7
 GV_RAMAINI_TARGETS = (
@@ -433,6 +499,10 @@ def target_gv_main_pad_count() -> int:
     return sum(item["main_count"] for item in GV_PAD_RAAG_TARGETS)
 
 
+def target_gv_main_sakhi_count() -> int:
+    return sum(item["main_count"] for item in GV_SAKHI_ANG_TARGETS)
+
+
 def target_sggs_salok_record_count() -> int:
     return TARGET_SGGS_SALOK_CANONICAL_COUNT + TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT
 
@@ -447,6 +517,22 @@ def validate_target_constants() -> None:
         raise SchemaError(
             f"GV_PAD_RAAG_TARGETS main counts sum to {target_gv_main_pad_count()}, "
             f"expected {TARGET_GV_MAIN_PAD_COUNT}"
+        )
+    if len(GV_SAKHI_ANG_TARGETS) != TARGET_GV_SAKHI_ANG_COUNT:
+        raise SchemaError(
+            "GV_SAKHI_ANG_TARGETS count disagrees with TARGET_GV_SAKHI_ANG_COUNT"
+        )
+    if len(set(GV_SAKHI_ANG_KEYS)) != len(GV_SAKHI_ANG_KEYS):
+        raise SchemaError("GV_SAKHI_ANG_TARGETS contains duplicate keys")
+    if any(
+        not isinstance(item.get("title_hi"), str) or not item["title_hi"].strip()
+        for item in GV_SAKHI_ANG_TARGETS
+    ):
+        raise SchemaError("GV_SAKHI_ANG_TARGETS entries must define title_hi")
+    if target_gv_main_sakhi_count() != TARGET_GV_MAIN_SAKHI_COUNT:
+        raise SchemaError(
+            f"GV_SAKHI_ANG_TARGETS main counts sum to {target_gv_main_sakhi_count()}, "
+            f"expected {TARGET_GV_MAIN_SAKHI_COUNT}"
         )
     if len(GV_RAMAINI_TARGETS) != TARGET_GV_RAMAINI_COUNT:
         raise SchemaError("GV_RAMAINI_TARGETS count disagrees with TARGET_GV_RAMAINI_COUNT")

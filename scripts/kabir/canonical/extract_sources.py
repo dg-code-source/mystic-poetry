@@ -13,8 +13,10 @@ import hashlib
 import html
 import json
 import re
+from collections import Counter
 from pathlib import Path
 from typing import Any
+from unicodedata import normalize as unicode_normalize
 
 from scripts.kabir.canonical import schema
 
@@ -45,6 +47,67 @@ GV_PAD_SOURCE_BY_KEY = {
     "dhanasri": "Pad-Raag-Dhanasri-Bhakt-Kabir-Ji.html",
     "suho": "Pad-Raag-Suho-Bhakt-Kabir-Ji.html",
 }
+GV_SAKHI_SOURCE_BY_KEY = {
+    "gurudev": "Sakhi-Gurudev-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sumiran": "Sakhi-Sumiran-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "birha": "Sakhi-Birha-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "gyan_birha": "Sakhi-Gyan-Birha-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "parcha": "Sakhi-Parcha-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "ras": "Sakhi-Ras-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "laambi": "Sakhi-Laambi-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "jarna": "Sakhi-Jarna-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "hairan": "Sakhi-Hairan-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "lai": "Sakhi-Lai-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "nihkarmi_patibrata": "Sakhi-Nihkarmi-Patibrata-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "chitavani": "Sakhi-Chitavani-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "man": "Sakhi-Man-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sushim_marg": "Sakhi-Sushim-Marg-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sushim_janm": "Sakhi-Sushim-Janm-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "maya": "Sakhi-Maya-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "chaanak": "Sakhi-Chaanak-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "karni_bina_kathni": "Sakhi-Karni-Bina-Kathni-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "kathni_bina_karni": "Sakhi-Kathni-Bina-Karni-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "kami_nar": "Sakhi-Kami-Nar-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sahaj": "Sakhi-Sahaj-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sanch": "Sakhi-Sanch-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "bhram_vidhaunsan": "Sakhi-Bhram-Vidhaunsan-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "bhesh": "Sakhi-Bhesh-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "kusangat": "Sakhi-Kusangat-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sangat": "Sakhi-Sangat-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "asadh": "Sakhi-Asadh-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sadh": "Sakhi-Sadh-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sadh_sashibhoot": "Sakhi-Sadh-Sashibhoot-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sadh_mahima": "Sakhi-Sadh-Mahima-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "madh": "Sakhi-Madh-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sargrahi": "Sakhi-Sargrahi-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "vichar": "Sakhi-Vichar-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "updesh": "Sakhi-Updesh-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "besaas": "Sakhi-Besaas-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "peev_pichhanan": "Sakhi-Peev-Pichhanan-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "birktaai": "Sakhi-Birktaai-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "samrathaai": "Sakhi-Samrathaai-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "kusabad": "Sakhi-Kusabad-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sabad": "Sakhi-Sabad-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "jiwan_mritak": "Sakhi-Jiwan-Mritak-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "chit_kapati": "Sakhi-Chit-Kapati-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "gurshish_hera": "Sakhi-Gurshish-Hera-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "het_preeti_saneh": "Sakhi-Het-Preeti-Saneh-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sura_tan": "Sakhi-Sura-Tan-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "kaal": "Sakhi-Kaal-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sajivani": "Sakhi-Sajivani-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "aparish": "Sakhi-Aparish-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "parish": "Sakhi-Parish-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "upjan": "Sakhi-Upjan-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "daya_nirbairta": "Sakhi-Daya-Nirbairta-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sundar": "Sakhi-Sundar-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "kasturiyan_mrig": "Sakhi-Kasturiyan-Mrig-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "nindya": "Sakhi-Nindya-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "niguna": "Sakhi-Niguna-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "binati": "Sakhi-Binati-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "sashibhoot": "Sakhi-Sashibhoot-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "beli": "Sakhi-Beli-Ko-Ang-Bhakt-Kabir-Ji.html",
+    "abihad": "Sakhi-Abihad-Ko-Ang-Bhakt-Kabir-Ji.html",
+}
 
 DEV_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 HEADING_NUMBER_RE = re.compile(r"^([0-9०-९]+)\s*\.\s*(.+)$")
@@ -55,6 +118,20 @@ SALOK_HEADING_RE = re.compile(
 )
 PAD_NOTE_RE = re.compile(r"^(?:⟪\s*)?(टिप्पणी|नोट)\s*[:=]\s*(?:⟫\s*)?(.*)$")
 EXTRA_PAD_NOTE_RE = re.compile(r"इसके आगे यह पद है\s*-")
+
+SAKHI_TOC_TITLE_RE = re.compile(r"^([0-9०-९]+)\.\s*साखी\s*-\s*(.+)$")
+SAKHI_NOTE_LABEL_RE = re.compile(r"^[\(（]?\s*(?:टिप्पणी|नोट)")
+SAKHI_PANEL_START_RE = re.compile(r"^[\(（]\s*(?:टिप्पणी|नोट)")
+SAKHI_BRACE_NOTE_RE = re.compile(r"^\{")
+SAKHI_PAREN_KHA_RE = re.compile(r"^[\(（]\s*[कख]\s*[-–]")
+SAKHI_PAREN_NUM_RE = re.compile(r"^\(\s*\d")
+SAKHI_PLAIN_KHA_PARTI_RE = re.compile(r"^ख\s*[-]?\s*प्रति\s+में")
+SAKHI_PLAIN_KHA_MEN_RE = re.compile(r"^ख\s+में\s+")
+SAKHI_FRONTMATTER_RE = re.compile(r"टिप्पणियों के संबंध में")
+SAKHI_OCR_MARKER_RE = re.compile(r"([0-9०-९]+)\s*[।॥]\s*$")
+SAKHI_KHA_NOTE_RE = re.compile(
+    r"(?:^|[\s:：（(])ख(?:[\s-]|$)|(?:^|[\s:：（(])क(?:[\s-]|$)|प्रति"
+)
 
 
 class ExtractionError(RuntimeError):
@@ -755,6 +832,661 @@ def extract_granthavali_pads() -> dict[str, Any]:
     return document
 
 
+def sakhi_is_note_line(value: str) -> bool:
+    """Return True when a sakhi source line is a note/variant marker line."""
+    line = value.strip()
+    if SAKHI_NOTE_LABEL_RE.match(line):
+        return True
+    if SAKHI_BRACE_NOTE_RE.match(line):
+        return True
+    if SAKHI_PAREN_KHA_RE.match(line):
+        return True
+    if SAKHI_PAREN_NUM_RE.match(line):
+        return True
+    if SAKHI_PLAIN_KHA_PARTI_RE.match(line) or SAKHI_PLAIN_KHA_MEN_RE.match(line):
+        return True
+    if line.startswith("(टिप्पणियों"):
+        return True
+    return False
+
+
+def sakhi_is_panel_start(value: str) -> bool:
+    line = value.strip()
+    return bool(SAKHI_PANEL_START_RE.match(line)) and not line.endswith(")")
+
+
+def parse_sakhi_marker(line: str) -> dict[str, Any] | None:
+    """Parse a sakhi end marker, tolerating a trailing panel paren or OCR loss."""
+    stripped = line.strip()
+    marker = parse_end_marker(stripped)
+    if marker and marker.get("numbers"):
+        return marker
+    candidate = stripped.rstrip(")").rstrip()
+    marker = parse_end_marker(candidate)
+    if marker and marker.get("numbers"):
+        return marker
+    match = SAKHI_OCR_MARKER_RE.search(candidate)
+    if match:
+        raw = candidate[match.start() :].strip()
+        numbers = [
+            int(to_ascii_digits(token))
+            for token in re.findall(r"[0-9०-९]+", raw)
+        ]
+        return {"raw": raw, "numbers": numbers, "ocr_recovered": True}
+    return None
+
+
+def sakhi_intro_mode(text: str) -> str | None:
+    """Classify a Kha-prati introducer note that governs following verses."""
+    normalized = " ".join(text.split())
+    if "नहीं है" in normalized or "नहीं हैं" in normalized:
+        return None
+    if "स्थान पर" in normalized and ("दोहा" in normalized or "दोहे" in normalized):
+        return "replacement"
+    if "पहला दोहा" in normalized or "पहिला दोहा" in normalized:
+        return "first"
+    if "इसके पहिले" in normalized or "इसके पहले" in normalized:
+        return "before"
+    if (
+        "इसके आगे" in normalized
+        or "इस दोहे के आगे" in normalized
+        or "इसके अनंतर" in normalized
+    ):
+        return "after"
+    return None
+
+
+def sakhi_note_kind(text: str) -> str:
+    normalized = " ".join(text.split())
+    if SAKHI_KHA_NOTE_RE.search(normalized):
+        return "kha_prati"
+    if normalized.startswith("नोट") or " नोट:" in normalized:
+        return "note"
+    return "tipani"
+
+
+def sakhi_variant_kind_for_note(text: str) -> str:
+    return "kha_prati_extra_sakhi" if sakhi_note_kind(text) == "kha_prati" else "text_variant"
+
+
+def gv_toc_sakhi_entries() -> list[dict[str, Any]]:
+    """Return the 59 Granthavali sakhi ang entries in TOC order."""
+    source = (HTML_DIR / GV_TOC_SOURCE).read_text(encoding="utf-8")
+    entries: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for match in re.finditer(
+        r'<a[^>]+href="([^"]*Sakhi-[^"]+?\.php)"[^>]*>(.*?)</a>',
+        source,
+        flags=re.I | re.S,
+    ):
+        href = match.group(1)
+        link_text = normalize_text(
+            html.unescape(re.sub(r"<[^>]+>", " ", match.group(2)))
+        )
+        filename = Path(href.split("?", 1)[0]).with_suffix(".html").name
+        if "-Ko-Ang-" not in filename or filename in seen:
+            continue
+        title_match = SAKHI_TOC_TITLE_RE.match(link_text)
+        if not title_match:
+            raise ExtractionError(f"{GV_TOC_SOURCE}: malformed sakhi TOC link {link_text!r}")
+        seen.add(filename)
+        entries.append(
+            {
+                "number": int(to_ascii_digits(title_match.group(1))),
+                "title_hi": title_match.group(2).strip(),
+                "filename": filename,
+            }
+        )
+
+    if len(entries) != schema.TARGET_GV_SAKHI_ANG_COUNT:
+        raise ExtractionError(
+            f"{GV_TOC_SOURCE}: expected {schema.TARGET_GV_SAKHI_ANG_COUNT} sakhi ang links, "
+            f"found {len(entries)}"
+        )
+    expected_filenames = [
+        GV_SAKHI_SOURCE_BY_KEY[target["key"]]
+        for target in schema.GV_SAKHI_ANG_TARGETS
+    ]
+    actual_filenames = [entry["filename"] for entry in entries]
+    if actual_filenames != expected_filenames:
+        raise ExtractionError(
+            f"{GV_TOC_SOURCE}: sakhi TOC order {actual_filenames!r} does not match "
+            f"expected {expected_filenames!r}"
+        )
+    for position, (entry, target) in enumerate(
+        zip(entries, schema.GV_SAKHI_ANG_TARGETS), 1
+    ):
+        if entry["number"] != position:
+            raise ExtractionError(
+                f"{GV_TOC_SOURCE}: sakhi TOC number {entry['number']} does not match "
+                f"position {position}"
+            )
+        if unicode_normalize("NFD", entry["title_hi"]) != unicode_normalize(
+            "NFD", target["title_hi"]
+        ):
+            raise ExtractionError(
+                f"{GV_TOC_SOURCE}: sakhi TOC title {entry['title_hi']!r} does not match "
+                f"{target['title_hi']!r}"
+            )
+    return entries
+
+
+def gv_toc_sakhi_filenames() -> list[str]:
+    """Return the 59 Granthavali sakhi page filenames in TOC order."""
+    return [entry["filename"] for entry in gv_toc_sakhi_entries()]
+
+
+def sakhi_source_blocks(filename: str) -> list[tuple[int, list[dict[str, Any]]]]:
+    """Group cleaned sakhi source lines into blank-line-delimited blocks."""
+    raw_lines = pad_source_lines(filename)
+    blocks: list[tuple[int, list[dict[str, Any]]]] = []
+    current: list[dict[str, Any]] = []
+    start = 0
+    for line_number, raw_line in enumerate(raw_lines, 1):
+        cleaned = clean_pad_line(raw_line)
+        if not cleaned:
+            if current:
+                blocks.append((start, current))
+                current = []
+        else:
+            if not current:
+                start = line_number
+            current.append({"text": cleaned, "line": line_number})
+    if current:
+        blocks.append((start, current))
+    return blocks
+
+
+def _make_sakhi_token(
+    kind: str,
+    items: list[dict[str, Any]],
+    *,
+    panel: bool = False,
+    note_prefixed: bool = False,
+    marker: dict[str, Any] | None = None,
+    intro_mode: str | None = None,
+) -> dict[str, Any]:
+    return {
+        "kind": kind,
+        "items": items,
+        "text": "\n".join(item["text"] for item in items),
+        "line": items[0]["line"],
+        "panel": panel,
+        "note_prefixed": note_prefixed,
+        "marker": marker,
+        "intro_mode": intro_mode,
+    }
+
+
+def tokenize_sakhi_page(filename: str) -> list[dict[str, Any]]:
+    """Tokenize a sakhi page into frontmatter, note, and verse tokens."""
+    blocks = sakhi_source_blocks(filename)
+    tokens: list[dict[str, Any]] = []
+    panel = False
+
+    for block_index, (_, raw_items) in enumerate(blocks, 1):
+        items = [
+            {"text": item["text"], "line": item["line"], "block": block_index}
+            for item in raw_items
+        ]
+        if block_index == 1 and SAKHI_FRONTMATTER_RE.search(items[0]["text"]):
+            tokens.append(_make_sakhi_token("frontmatter", items))
+            continue
+
+        if panel or sakhi_is_panel_start(items[0]["text"]):
+            panel = True
+            run_kind: str | None = None
+            run: list[dict[str, Any]] = []
+
+            def flush_panel_run() -> None:
+                nonlocal run_kind, run
+                if not run:
+                    return
+                if run_kind == "note":
+                    tokens.append(_make_sakhi_token("note", run, panel=True))
+                else:
+                    marker = None
+                    for item in reversed(run):
+                        candidate = parse_sakhi_marker(item["text"])
+                        if candidate is not None:
+                            marker = candidate
+                            break
+                    tokens.append(
+                        _make_sakhi_token("verse", run, panel=True, marker=marker)
+                    )
+                run = []
+                run_kind = None
+
+            for item in items:
+                kind = "note" if sakhi_is_note_line(item["text"]) else "verse"
+                if run_kind is not None and kind != run_kind:
+                    flush_panel_run()
+                run_kind = kind
+                run.append(item)
+                if item["text"].rstrip().endswith(")"):
+                    flush_panel_run()
+                    panel = False
+            flush_panel_run()
+            continue
+
+        if (
+            len(items) >= 2
+            and SAKHI_NOTE_LABEL_RE.match(items[0]["text"])
+            and parse_sakhi_marker(items[-1]["text"]) is not None
+        ):
+            marker = parse_sakhi_marker(items[-1]["text"])
+            tokens.append(
+                _make_sakhi_token(
+                    "verse",
+                    items,
+                    note_prefixed=True,
+                    marker=marker,
+                )
+            )
+            continue
+
+        run_kind = None
+        run = []
+
+        def flush_run() -> None:
+            nonlocal run_kind, run
+            if not run:
+                return
+            if run_kind == "note":
+                token = _make_sakhi_token("note", run)
+                token["intro_mode"] = sakhi_intro_mode(token["text"])
+                tokens.append(token)
+            else:
+                marker = None
+                for item in reversed(run):
+                    candidate = parse_sakhi_marker(item["text"])
+                    if candidate is not None:
+                        marker = candidate
+                        break
+                tokens.append(_make_sakhi_token("verse", run, marker=marker))
+            run = []
+            run_kind = None
+
+        for item in items:
+            kind = "note" if sakhi_is_note_line(item["text"]) else "verse"
+            if run_kind is not None and kind != run_kind:
+                flush_run()
+            run_kind = kind
+            run.append(item)
+        flush_run()
+
+    if panel:
+        raise ExtractionError(f"{filename}: unclosed parenthetical sakhi note panel")
+    return tokens
+
+
+def classify_sakhi_page(
+    filename: str,
+    *,
+    ang_key: str,
+    ang_index: int,
+    ang_title: str,
+    order_start: int,
+) -> dict[str, Any]:
+    """Classify one sakhi ang page into main records and attached notes/variants."""
+    tokens = tokenize_sakhi_page(filename)
+    records: list[dict[str, Any]] = []
+    frontmatter: list[dict[str, Any]] = []
+    pending_notes: list[dict[str, Any]] = []
+    pending_variants: list[dict[str, Any]] = []
+    pending_unmarked: list[dict[str, Any]] = []
+    expected = 1
+    active: str | None = None
+    active_note_text = ""
+    active_first = False
+    current: dict[str, Any] | None = None
+
+    def make_note(token: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "kind": sakhi_note_kind(token["text"]),
+            "text": token["text"],
+            "source_ref": f"{filename}#note-L{token['line']}",
+        }
+
+    def make_variant(
+        token: dict[str, Any],
+        kind: str,
+        marker: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        variant: dict[str, Any] = {
+            "kind": kind,
+            "text": token["text"],
+            "source_ref": f"{filename}#variant-L{token['line']}",
+        }
+        if marker and marker.get("numbers"):
+            variant["end_marker"] = marker
+        return variant
+
+    def attach_note(note: dict[str, Any]) -> None:
+        if current is not None:
+            current["notes"].append(note)
+        else:
+            pending_notes.append(note)
+
+    def attach_variant(variant: dict[str, Any]) -> None:
+        if current is not None:
+            variant["related_to"] = current["composition_id"]
+            current["variants"].append(variant)
+        else:
+            pending_variants.append(variant)
+
+    def flush_unmarked() -> None:
+        nonlocal pending_unmarked
+        for token in pending_unmarked:
+            attach_variant(make_variant(token, "text_variant", token.get("marker")))
+        pending_unmarked = []
+
+    def clear_active() -> None:
+        nonlocal active, active_note_text, active_first
+        active = None
+        active_note_text = ""
+        active_first = False
+
+    for token in tokens:
+        if token["kind"] == "frontmatter":
+            frontmatter.append(
+                {
+                    "ang_key": ang_key,
+                    "ang_index": ang_index,
+                    "kind": "editorial",
+                    "text": token["text"],
+                    "source_ref": f"{filename}#frontmatter-L{token['line']}",
+                }
+            )
+            continue
+
+        if token["kind"] == "note":
+            if token["panel"]:
+                attach_note(make_note(token))
+                continue
+            flush_unmarked()
+            attach_note(make_note(token))
+            if token["intro_mode"]:
+                active = token["intro_mode"]
+                active_note_text = token["text"]
+                active_first = False
+            continue
+
+        # Verse token.
+        if token["panel"]:
+            flush_unmarked()
+            attach_variant(
+                make_variant(token, "text_variant", token.get("marker"))
+            )
+            continue
+        if token["note_prefixed"]:
+            flush_unmarked()
+            attach_variant(
+                make_variant(
+                    token,
+                    "kha_prati_extra_sakhi",
+                    token.get("marker"),
+                )
+            )
+            continue
+
+        marker = token.get("marker")
+        if marker is None or not marker.get("numbers"):
+            if active == "after":
+                attach_variant(
+                    make_variant(
+                        token,
+                        sakhi_variant_kind_for_note(active_note_text),
+                    )
+                )
+                active_first = True
+            elif active == "before":
+                attach_variant(
+                    make_variant(
+                        token,
+                        sakhi_variant_kind_for_note(active_note_text),
+                    )
+                )
+            elif active == "first":
+                attach_variant(
+                    make_variant(
+                        token,
+                        sakhi_variant_kind_for_note(active_note_text),
+                    )
+                )
+                clear_active()
+            elif active == "replacement":
+                attach_variant(
+                    make_variant(
+                        token,
+                        sakhi_variant_kind_for_note(active_note_text),
+                    )
+                )
+                clear_active()
+            else:
+                pending_unmarked.append(token)
+            continue
+
+        if pending_unmarked:
+            merged_items: list[dict[str, Any]] = []
+            for pending in pending_unmarked:
+                merged_items.extend(pending["items"])
+            merged_items.extend(token["items"])
+            token = _make_sakhi_token("verse", merged_items, marker=marker)
+            pending_unmarked = []
+
+        label = marker["numbers"][0]
+        if active == "after":
+            if not active_first:
+                active_first = True
+                attach_variant(
+                    make_variant(
+                        token,
+                        sakhi_variant_kind_for_note(active_note_text),
+                        marker,
+                    )
+                )
+                continue
+            if label == expected:
+                clear_active()
+            else:
+                attach_variant(
+                    make_variant(
+                        token,
+                        sakhi_variant_kind_for_note(active_note_text),
+                        marker,
+                    )
+                )
+                continue
+        elif active in ("first", "replacement"):
+            attach_variant(
+                make_variant(
+                    token,
+                    sakhi_variant_kind_for_note(active_note_text),
+                    marker,
+                )
+            )
+            clear_active()
+            continue
+        elif active == "before":
+            attach_variant(
+                make_variant(
+                    token,
+                    sakhi_variant_kind_for_note(active_note_text),
+                    marker,
+                )
+            )
+            continue
+
+        if label == expected:
+            composition_id = f"gv_sakhi_{ang_key}_{label}"
+            source_ref = f"{filename}#{label}"
+            record: dict[str, Any] = {
+                "composition_id": composition_id,
+                "order": order_start + len(records) + 1,
+                "ang_key": ang_key,
+                "ang_index": ang_index,
+                "ang_title": ang_title,
+                "sakhi_number": label,
+                "title": f"{ang_title} {label}",
+                "source_ref": source_ref,
+                "lines": [item["text"] for item in token["items"]],
+                "end_marker": marker,
+                "sources": [{"collection": "gv_sakhi", "ref": source_ref}],
+                "notes": pending_notes,
+                "variants": pending_variants,
+            }
+            for variant in pending_variants:
+                variant["related_to"] = composition_id
+            pending_notes = []
+            pending_variants = []
+            schema.validate_composition(record, where=composition_id)
+            records.append(record)
+            current = record
+            expected += 1
+        else:
+            attach_variant(
+                make_variant(token, "text_variant", marker)
+            )
+
+    flush_unmarked()
+    if pending_notes or pending_variants:
+        raise ExtractionError(
+            f"{filename}: unattached notes/variants at EOF "
+            f"({len(pending_notes)} notes, {len(pending_variants)} variants)"
+        )
+    return {
+        "records": records,
+        "frontmatter": frontmatter,
+        "expected_next": expected,
+    }
+
+
+def extract_granthavali_sakhis() -> dict[str, Any]:
+    """Extract 807 main Granthavali sakhis plus separated notes/variants."""
+    entries = gv_toc_sakhi_entries()
+    source_files: list[dict[str, Any]] = [
+        source_file_descriptor(f"data/kabir/raw/html/{GV_TOC_SOURCE}")
+    ]
+    records: list[dict[str, Any]] = []
+    ang_order: list[dict[str, Any]] = []
+    frontmatter: list[dict[str, Any]] = []
+    total_source_lines = 0
+
+    for ang_index, (target, entry) in enumerate(
+        zip(schema.GV_SAKHI_ANG_TARGETS, entries), 1
+    ):
+        key = target["key"]
+        filename = GV_SAKHI_SOURCE_BY_KEY[key]
+        if entry["filename"] != filename:
+            raise ExtractionError(f"{filename}: TOC position mismatch for {key}")
+
+        fragment = read_left_fragment(filename)
+        heading_match = re.search(r"<h1[^>]*>(.*?)</h1>", fragment, flags=re.S | re.I)
+        if not heading_match:
+            raise ExtractionError(f"{filename}: missing h1 heading")
+        heading = normalize_text(
+            html.unescape(re.sub(r"<[^>]+>", " ", heading_match.group(1)))
+        )
+        if unicode_normalize("NFD", target["title_hi"]) not in unicode_normalize(
+            "NFD", heading
+        ):
+            raise ExtractionError(
+                f"{filename}: heading {heading!r} does not contain {target['title_hi']!r}"
+            )
+
+        source_files.append(source_file_descriptor(f"data/kabir/raw/html/{filename}"))
+        page = classify_sakhi_page(
+            filename,
+            ang_key=key,
+            ang_index=ang_index,
+            ang_title=target["title_hi"],
+            order_start=len(records),
+        )
+        page_records = page["records"]
+        if len(page_records) != target["main_count"]:
+            raise ExtractionError(
+                f"{filename}: expected {target['main_count']} main sakhis, "
+                f"found {len(page_records)}"
+            )
+        labels = [record["sakhi_number"] for record in page_records]
+        if labels != list(range(1, target["main_count"] + 1)):
+            raise ExtractionError(
+                f"{filename}: main sakhi numbers {labels!r} are not 1..{target['main_count']}"
+            )
+
+        source_counter = Counter(
+            cleaned
+            for cleaned in (
+                clean_pad_line(raw_line)
+                for raw_line in pad_source_lines(filename)
+            )
+            if cleaned
+        )
+        accounted: Counter[str] = Counter()
+        for entry_fm in page["frontmatter"]:
+            accounted.update(entry_fm["text"].splitlines())
+        for record in page_records:
+            accounted.update(record["lines"])
+            for note in record["notes"]:
+                accounted.update(note["text"].splitlines())
+            for variant in record["variants"]:
+                accounted.update(variant["text"].splitlines())
+        if accounted != source_counter:
+            extra = accounted - source_counter
+            missing = source_counter - accounted
+            raise ExtractionError(
+                f"{filename}: source line accounting mismatch; "
+                f"extra={dict(extra)!r} missing={dict(missing)!r}"
+            )
+
+        page_note_count = sum(len(record["notes"]) for record in page_records)
+        page_variant_count = sum(
+            len(record["variants"]) for record in page_records
+        )
+        page_source_lines = sum(source_counter.values())
+        total_source_lines += page_source_lines
+        records.extend(page_records)
+        frontmatter.extend(page["frontmatter"])
+        ang_order.append(
+            {
+                "order": ang_index,
+                "key": key,
+                "title_hi": target["title_hi"],
+                "source_file": filename,
+                "main_count": len(page_records),
+                "first_sakhi_number": labels[0],
+                "last_sakhi_number": labels[-1],
+                "note_count": page_note_count,
+                "variant_count": page_variant_count,
+                "source_line_count": page_source_lines,
+            }
+        )
+
+    if len(records) != schema.TARGET_GV_MAIN_SAKHI_COUNT:
+        raise ExtractionError(
+            f"{GV_TOC_SOURCE}: expected {schema.TARGET_GV_MAIN_SAKHI_COUNT} main sakhis, "
+            f"found {len(records)}"
+        )
+    if [record["order"] for record in records] != list(
+        range(1, schema.TARGET_GV_MAIN_SAKHI_COUNT + 1)
+    ):
+        raise ExtractionError(f"{GV_TOC_SOURCE}: sakhi global order is not contiguous")
+    for record in records:
+        schema.validate_composition(record, where=record["composition_id"])
+
+    document = build_document("gv_sakhi", source_files, records)
+    document["ang_count"] = len(ang_order)
+    document["main_count"] = len(records)
+    document["main_line_count"] = sum(len(record["lines"]) for record in records)
+    document["note_count"] = sum(len(record["notes"]) for record in records)
+    document["variant_count"] = sum(len(record["variants"]) for record in records)
+    document["source_line_count"] = total_source_lines
+    document["ang_order"] = ang_order
+    document["frontmatter"] = frontmatter
+    return document
+
+
 def main() -> None:
     sggs_shabads = extract_sggs_shabads()
     write_document("sggs_shabads.json", sggs_shabads)
@@ -773,6 +1505,13 @@ def main() -> None:
     print(
         f"gv_pad: {gv_pads['count']} main records across {gv_pads['raag_count']} raags "
         f"({gv_pads['kha_prati_variant_count']} Kha-prati extra-pad variants)"
+    )
+
+    gv_sakhis = extract_granthavali_sakhis()
+    write_document("granthavali_sakhis.json", gv_sakhis)
+    print(
+        f"gv_sakhi: {gv_sakhis['count']} main records across {gv_sakhis['ang_count']} angs "
+        f"({gv_sakhis['note_count']} notes, {gv_sakhis['variant_count']} variants)"
     )
 
 
