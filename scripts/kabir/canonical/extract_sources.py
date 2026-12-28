@@ -28,6 +28,8 @@ SGGS_SHABAD_SOURCE = "HindiShabadBhagatKabir.html"
 SGGS_SALOK_SOURCE = "HindiSalokBhagatKabir.html"
 GV_TOC_SOURCE = "Kabir-Granthavali-Shyam-Sundar-Das.html"
 GV_RAMAINI_SOURCE = "Ramaini-Bhakt-Kabir-Ji.html"
+PAD_PARISHISHT_SOURCE = "Pad-Parishisht-Bhakt-Kabir-Ji.html"
+SAKHI_PARISHISHT_SOURCE = "Sakhi-Parishisht-Bhakt-Kabir-Ji.html"
 GV_PAD_SOURCE_BY_KEY = {
     "gaudi": "Pad-Raag-Gaudi-Bhakt-Kabir-Ji.html",
     "ramkali": "Pad-Raag-Ramkali-Bhakt-Kabir-Ji.html",
@@ -1717,6 +1719,309 @@ def extract_granthavali_ramainis() -> dict[str, Any]:
     return document
 
 
+def parishisht_frontmatter(
+    filename: str, raw_lines: list[str]
+) -> tuple[list[dict[str, Any]], int]:
+    """Extract the parenthesized editorial intro that starts a Parishisht page."""
+    index = 0
+    while index < len(raw_lines) and not raw_lines[index].strip():
+        index += 1
+    if index >= len(raw_lines) or not raw_lines[index].lstrip().startswith("("):
+        raise ExtractionError(f"{filename}: missing parenthesized source intro")
+    start_line = index + 1
+    intro_lines: list[str] = []
+    while index < len(raw_lines) and raw_lines[index].strip():
+        intro_lines.append(clean_pad_line(raw_lines[index]))
+        index += 1
+    intro_text = "\n".join(intro_lines)
+    if (
+        len(intro_lines) < 2
+        or not intro_lines[0].startswith("(")
+        or not intro_lines[-1].endswith(")")
+        or intro_text.count("(") != intro_text.count(")")
+    ):
+        raise ExtractionError(f"{filename}: malformed parenthesized source intro")
+    frontmatter = [
+        {
+            "kind": "editorial",
+            "text": intro_text,
+            "source_ref": f"{filename}#frontmatter-line-{start_line}",
+        }
+    ]
+    return frontmatter, index
+
+
+def collect_parishisht_note(
+    filename: str, raw_lines: list[str], start_index: int
+) -> tuple[dict[str, Any], int]:
+    """Collect a note paragraph (including continuation lines) from a source line."""
+    note_head = parse_pad_note_trigger(raw_lines[start_index].strip())
+    if note_head is None:
+        raise ExtractionError(
+            f"{filename}: line {start_index + 1} is not a note trigger"
+        )
+    continuation: list[str] = []
+    cursor = start_index + 1
+    while cursor < len(raw_lines) and raw_lines[cursor].strip():
+        raw_next = raw_lines[cursor].strip()
+        if parse_pad_note_trigger(raw_next) is not None:
+            raise ExtractionError(
+                f"{filename}: nested note trigger at line {cursor + 1}"
+            )
+        continuation.append(clean_pad_line(raw_next))
+        cursor += 1
+    text = "\n".join([note_head] + continuation)
+    kind = (
+        "kha_prati"
+        if any(token in text for token in ("ख-", "क-", "ख प्रति", "क प्रति"))
+        else "tipani"
+    )
+    note = {
+        "kind": kind,
+        "text": text,
+        "source_ref": f"{filename}#note-L{start_index + 1}",
+    }
+    return note, cursor
+
+
+def verify_parishisht_line_accounting(
+    filename: str,
+    raw_lines: list[str],
+    frontmatter: list[dict[str, Any]],
+    records: list[dict[str, Any]],
+) -> None:
+    """Verify every non-empty source line appears once across intro, notes, lines."""
+    expected: Counter[str] = Counter()
+    for raw in raw_lines:
+        if not raw.strip():
+            continue
+        note_head = parse_pad_note_trigger(raw.strip())
+        expected[note_head if note_head is not None else clean_pad_line(raw)] += 1
+
+    accounted: Counter[str] = Counter()
+    for entry in frontmatter:
+        accounted.update(entry["text"].splitlines())
+    for record in records:
+        accounted.update(record["lines"])
+        for note in record["notes"]:
+            accounted.update(note["text"].splitlines())
+    if accounted != expected:
+        missing = expected - accounted
+        extra = accounted - expected
+        raise ExtractionError(
+            f"{filename}: source line accounting mismatch "
+            f"(missing={sum(missing.values())}, extra={sum(extra.values())})"
+        )
+
+
+def extract_pad_parishisht() -> dict[str, Any]:
+    """Extract 221 numbered Pad-Parishisht pads, separating intro and note lines."""
+    filename = PAD_PARISHISHT_SOURCE
+    raw_lines = pad_source_lines(filename)
+    frontmatter, index = parishisht_frontmatter(filename, raw_lines)
+
+    records: list[dict[str, Any]] = []
+    pending_lines: list[str] = []
+    pending_notes: list[dict[str, Any]] = []
+    current_start: int | None = None
+    note_count = 0
+
+    while index < len(raw_lines):
+        raw = raw_lines[index].strip()
+        if not raw:
+            index += 1
+            continue
+        if parse_pad_note_trigger(raw) is not None:
+            if current_start is None:
+                raise ExtractionError(
+                    f"{filename}: note at line {index + 1} is outside a numbered pad"
+                )
+            note, cursor = collect_parishisht_note(filename, raw_lines, index)
+            schema.validate_note(note)
+            pending_notes.append(note)
+            note_count += 1
+            index = cursor
+            continue
+
+        clean_line = clean_pad_line(raw)
+        if current_start is None:
+            current_start = index + 1
+        pending_lines.append(clean_line)
+        marker = parse_end_marker(clean_line)
+        if marker and marker["numbers"]:
+            if len(marker["numbers"]) != 1:
+                raise ExtractionError(
+                    f"{filename}: multi-number pad end marker {marker['numbers']}"
+                )
+            pad_number = marker["numbers"][0]
+            expected_number = len(records) + 1
+            if pad_number != expected_number:
+                raise ExtractionError(
+                    f"{filename}: expected pad marker {expected_number}, "
+                    f"found {pad_number} at line {index + 1}"
+                )
+            source_ref = f"{filename}#{pad_number}"
+            record: dict[str, Any] = {
+                "composition_id": f"pad_parishisht_{pad_number}",
+                "order": pad_number,
+                "pad_number": pad_number,
+                "title": f"पद परिशिष्ट {pad_number}",
+                "source_ref": source_ref,
+                "lines": list(pending_lines),
+                "end_marker": marker,
+                "sources": [
+                    {"collection": "pad_parishisht", "ref": source_ref}
+                ],
+                "notes": list(pending_notes),
+                "variants": [],
+            }
+            schema.validate_composition(record, where=record["composition_id"])
+            records.append(record)
+            pending_lines = []
+            pending_notes = []
+            current_start = None
+        index += 1
+
+    if pending_lines or pending_notes:
+        raise ExtractionError(f"{filename}: trailing pad lines or notes without end marker")
+    if len(records) != schema.TARGET_PAD_PARISHISHT_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_PAD_PARISHISHT_COUNT} numbered pads, "
+            f"found {len(records)}"
+        )
+    expected_numbers = list(range(1, schema.TARGET_PAD_PARISHISHT_COUNT + 1))
+    if [record["pad_number"] for record in records] != expected_numbers:
+        raise ExtractionError(f"{filename}: pad source numbers are not 1..221")
+    total_lines = sum(len(record["lines"]) for record in records)
+    if total_lines != schema.TARGET_PAD_PARISHISHT_LINE_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_PAD_PARISHISHT_LINE_COUNT} main lines, "
+            f"found {total_lines}"
+        )
+    if note_count != schema.TARGET_PAD_PARISHISHT_NOTE_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_PAD_PARISHISHT_NOTE_COUNT} notes, "
+            f"found {note_count}"
+        )
+    verify_parishisht_line_accounting(filename, raw_lines, frontmatter, records)
+
+    document = build_document(
+        "pad_parishisht",
+        [source_file_descriptor(f"data/kabir/raw/html/{filename}")],
+        records,
+    )
+    document["main_count"] = len(records)
+    document["main_line_count"] = total_lines
+    document["note_count"] = note_count
+    document["frontmatter"] = frontmatter
+    return document
+
+
+def extract_sakhi_parishisht() -> dict[str, Any]:
+    """Extract 192 numbered Sakhi-Parishisht entries, separating intro and notes."""
+    filename = SAKHI_PARISHISHT_SOURCE
+    raw_lines = pad_source_lines(filename)
+    frontmatter, index = parishisht_frontmatter(filename, raw_lines)
+
+    records: list[dict[str, Any]] = []
+    pending_lines: list[str] = []
+    pending_notes: list[dict[str, Any]] = []
+    current_start: int | None = None
+    note_count = 0
+
+    while index < len(raw_lines):
+        raw = raw_lines[index].strip()
+        if not raw:
+            index += 1
+            continue
+        if parse_pad_note_trigger(raw) is not None:
+            if current_start is None:
+                raise ExtractionError(
+                    f"{filename}: note at line {index + 1} is outside a numbered entry"
+                )
+            note, cursor = collect_parishisht_note(filename, raw_lines, index)
+            schema.validate_note(note)
+            pending_notes.append(note)
+            note_count += 1
+            index = cursor
+            continue
+
+        clean_line = clean_pad_line(raw)
+        if current_start is None:
+            current_start = index + 1
+        pending_lines.append(clean_line)
+        marker = parse_end_marker(clean_line)
+        if marker and marker["numbers"]:
+            if len(marker["numbers"]) != 1:
+                raise ExtractionError(
+                    f"{filename}: multi-number entry end marker {marker['numbers']}"
+                )
+            entry_number = marker["numbers"][0]
+            expected_number = len(records) + 1
+            if entry_number != expected_number:
+                raise ExtractionError(
+                    f"{filename}: expected entry marker {expected_number}, "
+                    f"found {entry_number} at line {index + 1}"
+                )
+            source_ref = f"{filename}#{entry_number}"
+            record: dict[str, Any] = {
+                "composition_id": f"sakhi_parishisht_{entry_number}",
+                "order": entry_number,
+                "sakhi_number": entry_number,
+                "title": f"साखी परिशिष्ट {entry_number}",
+                "source_ref": source_ref,
+                "lines": list(pending_lines),
+                "end_marker": marker,
+                "sources": [
+                    {"collection": "sakhi_parishisht", "ref": source_ref}
+                ],
+                "notes": list(pending_notes),
+                "variants": [],
+            }
+            schema.validate_composition(record, where=record["composition_id"])
+            records.append(record)
+            pending_lines = []
+            pending_notes = []
+            current_start = None
+        index += 1
+
+    if pending_lines or pending_notes:
+        raise ExtractionError(
+            f"{filename}: trailing entry lines or notes without end marker"
+        )
+    if len(records) != schema.TARGET_SAKHI_PARISHISHT_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_SAKHI_PARISHISHT_COUNT} numbered entries, "
+            f"found {len(records)}"
+        )
+    expected_numbers = list(range(1, schema.TARGET_SAKHI_PARISHISHT_COUNT + 1))
+    if [record["sakhi_number"] for record in records] != expected_numbers:
+        raise ExtractionError(f"{filename}: entry source numbers are not 1..192")
+    total_lines = sum(len(record["lines"]) for record in records)
+    if total_lines != schema.TARGET_SAKHI_PARISHISHT_LINE_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_SAKHI_PARISHISHT_LINE_COUNT} main lines, "
+            f"found {total_lines}"
+        )
+    if note_count != schema.TARGET_SAKHI_PARISHISHT_NOTE_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_SAKHI_PARISHISHT_NOTE_COUNT} notes, "
+            f"found {note_count}"
+        )
+    verify_parishisht_line_accounting(filename, raw_lines, frontmatter, records)
+
+    document = build_document(
+        "sakhi_parishisht",
+        [source_file_descriptor(f"data/kabir/raw/html/{filename}")],
+        records,
+    )
+    document["main_count"] = len(records)
+    document["main_line_count"] = total_lines
+    document["note_count"] = note_count
+    document["frontmatter"] = frontmatter
+    return document
+
+
 def main() -> None:
     sggs_shabads = extract_sggs_shabads()
     write_document("sggs_shabads.json", sggs_shabads)
@@ -1749,6 +2054,22 @@ def main() -> None:
     print(
         f"gv_ramaini: {gv_ramainis['count']} sections, "
         f"{gv_ramainis['main_line_count']} lines"
+    )
+
+    pad_parishisht = extract_pad_parishisht()
+    write_document("pad_parishisht.json", pad_parishisht)
+    print(
+        f"pad_parishisht: {pad_parishisht['count']} numbered pads, "
+        f"{pad_parishisht['main_line_count']} lines, "
+        f"{pad_parishisht['note_count']} notes"
+    )
+
+    sakhi_parishisht = extract_sakhi_parishisht()
+    write_document("sakhi_parishisht.json", sakhi_parishisht)
+    print(
+        f"sakhi_parishisht: {sakhi_parishisht['count']} numbered entries, "
+        f"{sakhi_parishisht['main_line_count']} lines, "
+        f"{sakhi_parishisht['note_count']} notes"
     )
 
 

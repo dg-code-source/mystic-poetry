@@ -207,7 +207,11 @@ GV_RAMAINI_TARGETS = (
 GV_RAMAINI_KEYS = tuple(item["key"] for item in GV_RAMAINI_TARGETS)
 
 TARGET_PAD_PARISHISHT_COUNT = 221
+TARGET_PAD_PARISHISHT_LINE_COUNT = 1739
+TARGET_PAD_PARISHISHT_NOTE_COUNT = 1
 TARGET_SAKHI_PARISHISHT_COUNT = 192
+TARGET_SAKHI_PARISHISHT_LINE_COUNT = 384
+TARGET_SAKHI_PARISHISHT_NOTE_COUNT = 0
 TARGET_POPULAR_DOHA_COUNT = 84
 
 
@@ -561,6 +565,20 @@ def validate_target_constants() -> None:
             f"GV_RAMAINI_TARGETS line counts sum to {target_gv_ramaini_line_count()}, "
             f"expected {TARGET_GV_RAMAINI_LINE_COUNT}"
         )
+    for name, value in (
+        ("TARGET_PAD_PARISHISHT_COUNT", TARGET_PAD_PARISHISHT_COUNT),
+        ("TARGET_PAD_PARISHISHT_LINE_COUNT", TARGET_PAD_PARISHISHT_LINE_COUNT),
+        ("TARGET_PAD_PARISHISHT_NOTE_COUNT", TARGET_PAD_PARISHISHT_NOTE_COUNT),
+        ("TARGET_SAKHI_PARISHISHT_COUNT", TARGET_SAKHI_PARISHISHT_COUNT),
+        ("TARGET_SAKHI_PARISHISHT_LINE_COUNT", TARGET_SAKHI_PARISHISHT_LINE_COUNT),
+        ("TARGET_SAKHI_PARISHISHT_NOTE_COUNT", TARGET_SAKHI_PARISHISHT_NOTE_COUNT),
+    ):
+        if not isinstance(value, int) or isinstance(value, bool) or value < 0:
+            raise SchemaError(f"{name} must be a non-negative integer")
+    if TARGET_PAD_PARISHISHT_LINE_COUNT < TARGET_PAD_PARISHISHT_COUNT:
+        raise SchemaError("pad parishisht line target is smaller than its count")
+    if TARGET_SAKHI_PARISHISHT_LINE_COUNT < TARGET_SAKHI_PARISHISHT_COUNT:
+        raise SchemaError("sakhi parishisht line target is smaller than its count")
     if target_sggs_salok_record_count() != TARGET_SGGS_SALOK_TOTAL_RECORDS:
         raise SchemaError("salok target counts disagree with TARGET_SGGS_SALOK_TOTAL_RECORDS")
     if set(OTHER_AUTHOR_SALOKS) != {212, 213, 220, 242}:
