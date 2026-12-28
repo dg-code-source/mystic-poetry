@@ -1487,6 +1487,236 @@ def extract_granthavali_sakhis() -> dict[str, Any]:
     return document
 
 
+def ramaini_source_sections() -> dict[str, Any]:
+    """Parse the Ramaini page into DOM-bounded Suho and 7 target sections."""
+    filename = GV_RAMAINI_SOURCE
+    pre = read_pad_pre_fragment(filename)
+    headings = list(re.finditer(r"<h3[^>]*>(.*?)</h3>", pre, flags=re.S | re.I))
+    expected_titles = ("राग सूहौ",) + tuple(
+        target["title_hi"] for target in schema.GV_RAMAINI_TARGETS
+    )
+    if len(headings) != len(expected_titles):
+        raise ExtractionError(
+            f"{filename}: expected {len(expected_titles)} section headings, "
+            f"found {len(headings)}"
+        )
+    titles = [
+        clean_pad_line(html.unescape(re.sub(r"<[^>]+>", "", heading.group(1))))
+        for heading in headings
+    ]
+    for position, (actual, expected) in enumerate(zip(titles, expected_titles), 1):
+        if unicode_normalize("NFD", actual) != unicode_normalize("NFD", expected):
+            raise ExtractionError(
+                f"{filename}: section heading {position} is {actual!r}, expected {expected!r}"
+            )
+
+    frontmatter_lines = [
+        clean_pad_line(line)
+        for line in fragment_lines(pre[: headings[0].start()])
+        if clean_pad_line(line)
+    ]
+    if not frontmatter_lines:
+        raise ExtractionError(f"{filename}: missing editorial frontmatter")
+
+    sections: list[dict[str, Any]] = []
+    for index, heading in enumerate(headings):
+        body_end = (
+            headings[index + 1].start() if index + 1 < len(headings) else len(pre)
+        )
+        lines = [
+            clean_pad_line(line)
+            for line in fragment_lines(pre[heading.end() : body_end])
+            if clean_pad_line(line)
+        ]
+        if not lines:
+            raise ExtractionError(f"{filename}: empty section {titles[index]!r}")
+        sections.append({"title_hi": titles[index], "lines": lines})
+    return {"frontmatter_lines": frontmatter_lines, "sections": sections}
+
+
+def extract_granthavali_ramainis() -> dict[str, Any]:
+    """Extract the 7 clean Ramaini sections, excluding the repeated Suho pad."""
+    filename = GV_RAMAINI_SOURCE
+    parsed = ramaini_source_sections()
+    sections = parsed["sections"]
+    frontmatter_lines = parsed["frontmatter_lines"]
+
+    suho_lines = sections[0]["lines"]
+    first_note_index = next(
+        (
+            index
+            for index, line in enumerate(suho_lines)
+            if parse_pad_note_trigger(line) is not None
+        ),
+        None,
+    )
+    if first_note_index is None:
+        raise ExtractionError(f"{filename}: Suho section has no trailing note")
+    suho_verse_lines = suho_lines[:first_note_index]
+    suho_trailing = suho_lines[first_note_index:]
+    for line in suho_trailing:
+        if parse_pad_note_trigger(line) is None:
+            raise ExtractionError(
+                f"{filename}: non-note line after Suho note: {line!r}"
+            )
+    if suho_verse_lines != extract_ramaini_suho_lines():
+        raise ExtractionError(
+            f"{filename}: Suho pad prefix does not match pad-page Suho source"
+        )
+    suho_notes = [
+        {
+            "kind": "kha_prati" if "ख-प्रति" in line else "tipani",
+            "text": parse_pad_note_trigger(line) or line,
+            "source_ref": f"{filename}#suho-note-{index + 1}",
+        }
+        for index, line in enumerate(suho_trailing)
+    ]
+
+    raw_lines = pad_source_lines(filename)
+    frontmatter_start_line = next(
+        (
+            index + 1
+            for index, raw in enumerate(raw_lines)
+            if clean_pad_line(raw)
+        ),
+        None,
+    )
+    if frontmatter_start_line is None:
+        raise ExtractionError(f"{filename}: missing source frontmatter lines")
+    source_frontmatter = [
+        clean_pad_line(raw)
+        for raw in raw_lines[
+            frontmatter_start_line - 1 : frontmatter_start_line - 1 + len(frontmatter_lines)
+        ]
+    ]
+    if source_frontmatter != frontmatter_lines:
+        raise ExtractionError(
+            f"{filename}: frontmatter lines do not match source line numbers"
+        )
+
+    records: list[dict[str, Any]] = []
+    section_order: list[dict[str, Any]] = []
+    seen_line_owners: dict[str, str] = {}
+    total_lines = 0
+    for ramaini_index, (target, section) in enumerate(
+        zip(schema.GV_RAMAINI_TARGETS, sections[1:]), 1
+    ):
+        key = target["key"]
+        lines = section["lines"]
+        if len(lines) != target["line_count"]:
+            raise ExtractionError(
+                f"{filename}: section {key!r} has {len(lines)} lines, "
+                f"expected {target['line_count']}"
+            )
+        for line in lines:
+            if parse_pad_note_trigger(line) is not None:
+                raise ExtractionError(
+                    f"{filename}: note line inside ramaini {key!r}: {line!r}"
+                )
+            if line in seen_line_owners:
+                raise ExtractionError(
+                    f"{filename}: duplicated line across ramainis "
+                    f"({seen_line_owners[line]!r} and {key!r}): {line!r}"
+                )
+            seen_line_owners[line] = key
+
+        source_ref = f"{filename}#{key}"
+        end_marker = parse_end_marker(lines[-1])
+        record: dict[str, Any] = {
+            "composition_id": f"gv_ramaini_{key}",
+            "order": ramaini_index,
+            "ramaini_key": key,
+            "ramaini_index": ramaini_index,
+            "ramaini_title": target["title_hi"],
+            "title": target["title_hi"],
+            "source_ref": source_ref,
+            "lines": lines,
+            "end_marker": end_marker,
+            "sources": [
+                {"collection": "gv_ramaini", "ref": source_ref}
+            ],
+            "notes": [],
+            "variants": [],
+        }
+        schema.validate_composition(record, where=record["composition_id"])
+        records.append(record)
+        total_lines += len(lines)
+        section_order.append(
+            {
+                "order": ramaini_index,
+                "key": key,
+                "title_hi": target["title_hi"],
+                "source_file": filename,
+                "line_count": len(lines),
+                "end_marker": end_marker,
+            }
+        )
+
+    if len(records) != schema.TARGET_GV_RAMAINI_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_GV_RAMAINI_COUNT} ramainis, "
+            f"found {len(records)}"
+        )
+    if total_lines != schema.TARGET_GV_RAMAINI_LINE_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_GV_RAMAINI_LINE_COUNT} main lines, "
+            f"found {total_lines}"
+        )
+    if [record["order"] for record in records] != list(
+        range(1, schema.TARGET_GV_RAMAINI_COUNT + 1)
+    ):
+        raise ExtractionError(f"{filename}: ramaini order is not contiguous")
+    if len({record["lines"][0] for record in records}) != len(records):
+        raise ExtractionError(f"{filename}: ramainis do not have unique opening lines")
+    if len({record["lines"][-1] for record in records}) != len(records):
+        raise ExtractionError(f"{filename}: ramainis do not have unique endings")
+    if any(
+        target["title_hi"] in line
+        for record in records
+        for line in record["lines"]
+        for target in schema.GV_RAMAINI_TARGETS
+    ):
+        raise ExtractionError(f"{filename}: section heading leaked into ramaini lines")
+
+    expected_counter = Counter(
+        line for section in sections[1:] for line in section["lines"]
+    )
+    accounted_counter = Counter(
+        line for record in records for line in record["lines"]
+    )
+    if expected_counter != accounted_counter:
+        raise ExtractionError(
+            f"{filename}: ramaini source line accounting mismatch"
+        )
+
+    document = build_document(
+        "gv_ramaini",
+        [source_file_descriptor(f"data/kabir/raw/html/{filename}")],
+        records,
+    )
+    document["ramaini_count"] = len(records)
+    document["main_count"] = len(records)
+    document["main_line_count"] = total_lines
+    document["section_order"] = section_order
+    document["frontmatter"] = [
+        {
+            "kind": "editorial",
+            "text": "\n".join(frontmatter_lines),
+            "source_ref": (
+                f"{filename}#frontmatter-line-{frontmatter_start_line}"
+            ),
+        }
+    ]
+    document["excluded_suho"] = {
+        "composition_id": "gv_pad_suho_1",
+        "title_hi": sections[0]["title_hi"],
+        "verse_line_count": len(suho_verse_lines),
+        "end_marker": parse_end_marker(suho_verse_lines[-1]),
+        "notes": suho_notes,
+    }
+    return document
+
+
 def main() -> None:
     sggs_shabads = extract_sggs_shabads()
     write_document("sggs_shabads.json", sggs_shabads)
@@ -1512,6 +1742,13 @@ def main() -> None:
     print(
         f"gv_sakhi: {gv_sakhis['count']} main records across {gv_sakhis['ang_count']} angs "
         f"({gv_sakhis['note_count']} notes, {gv_sakhis['variant_count']} variants)"
+    )
+
+    gv_ramainis = extract_granthavali_ramainis()
+    write_document("granthavali_ramainis.json", gv_ramainis)
+    print(
+        f"gv_ramaini: {gv_ramainis['count']} sections, "
+        f"{gv_ramainis['main_line_count']} lines"
     )
 
 

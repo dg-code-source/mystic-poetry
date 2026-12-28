@@ -51,7 +51,24 @@ class SchemaTests(unittest.TestCase):
         self.assertEqual(schema.GV_PAD_RAAG_TARGETS[0]["key"], "gaudi")
         self.assertEqual(schema.GV_PAD_RAAG_TARGETS[-1]["key"], "suho")
         self.assertEqual(schema.GV_PAD_RAAG_TARGETS[-1]["main_count"], 1)
+        self.assertEqual(targets["gv_ramaini_line_count"], schema.TARGET_GV_RAMAINI_LINE_COUNT)
         self.assertEqual(len(schema.GV_RAMAINI_TARGETS), schema.TARGET_GV_RAMAINI_COUNT)
+        self.assertEqual(
+            schema.target_gv_ramaini_line_count(),
+            schema.TARGET_GV_RAMAINI_LINE_COUNT,
+        )
+        self.assertEqual(
+            schema.GV_RAMAINI_KEYS,
+            (
+                "granth_bavani",
+                "satpadi",
+                "badi_ashtapadi",
+                "dupadi",
+                "ashtapadi",
+                "barahpadi",
+                "chaupadi",
+            ),
+        )
 
     def test_invalid_scope_rejected(self):
         work = copy.deepcopy(self.golden)

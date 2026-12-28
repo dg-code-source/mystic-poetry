@@ -194,15 +194,17 @@ GV_SAKHI_ANG_TARGETS = (
 GV_SAKHI_ANG_KEYS = tuple(item["key"] for item in GV_SAKHI_ANG_TARGETS)
 
 TARGET_GV_RAMAINI_COUNT = 7
+TARGET_GV_RAMAINI_LINE_COUNT = 541
 GV_RAMAINI_TARGETS = (
-    {"key": "granth_bavani", "title_hi": "ग्रंथ बावनी"},
-    {"key": "satpadi", "title_hi": "सतपदी रमैणी"},
-    {"key": "badi_ashtapadi", "title_hi": "बड़ी अष्टपदी रमैणी"},
-    {"key": "dupadi", "title_hi": "दुपदी रमैणी"},
-    {"key": "ashtapadi", "title_hi": "अष्टपदी रमैणी"},
-    {"key": "barahpadi", "title_hi": "बारहपदी रमैणी"},
-    {"key": "chaupadi", "title_hi": "चौपदी रमैणी"},
+    {"key": "granth_bavani", "title_hi": "ग्रंथ बावनी", "line_count": 35},
+    {"key": "satpadi", "title_hi": "सतपदी रमैणी", "line_count": 94},
+    {"key": "badi_ashtapadi", "title_hi": "बड़ी अष्टपदी रमैणी", "line_count": 127},
+    {"key": "dupadi", "title_hi": "दुपदी रमैणी", "line_count": 107},
+    {"key": "ashtapadi", "title_hi": "अष्टपदी रमैणी", "line_count": 67},
+    {"key": "barahpadi", "title_hi": "बारहपदी रमैणी", "line_count": 77},
+    {"key": "chaupadi", "title_hi": "चौपदी रमैणी", "line_count": 34},
 )
+GV_RAMAINI_KEYS = tuple(item["key"] for item in GV_RAMAINI_TARGETS)
 
 TARGET_PAD_PARISHISHT_COUNT = 221
 TARGET_SAKHI_PARISHISHT_COUNT = 192
@@ -503,6 +505,10 @@ def target_gv_main_sakhi_count() -> int:
     return sum(item["main_count"] for item in GV_SAKHI_ANG_TARGETS)
 
 
+def target_gv_ramaini_line_count() -> int:
+    return sum(item["line_count"] for item in GV_RAMAINI_TARGETS)
+
+
 def target_sggs_salok_record_count() -> int:
     return TARGET_SGGS_SALOK_CANONICAL_COUNT + TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT
 
@@ -536,6 +542,25 @@ def validate_target_constants() -> None:
         )
     if len(GV_RAMAINI_TARGETS) != TARGET_GV_RAMAINI_COUNT:
         raise SchemaError("GV_RAMAINI_TARGETS count disagrees with TARGET_GV_RAMAINI_COUNT")
+    if len(set(GV_RAMAINI_KEYS)) != len(GV_RAMAINI_KEYS):
+        raise SchemaError("GV_RAMAINI_TARGETS contains duplicate keys")
+    if any(
+        not isinstance(item.get("title_hi"), str) or not item["title_hi"].strip()
+        for item in GV_RAMAINI_TARGETS
+    ):
+        raise SchemaError("GV_RAMAINI_TARGETS entries must define title_hi")
+    if any(
+        not isinstance(item.get("line_count"), int)
+        or isinstance(item.get("line_count"), bool)
+        or item["line_count"] < 1
+        for item in GV_RAMAINI_TARGETS
+    ):
+        raise SchemaError("GV_RAMAINI_TARGETS entries must define a positive line_count")
+    if target_gv_ramaini_line_count() != TARGET_GV_RAMAINI_LINE_COUNT:
+        raise SchemaError(
+            f"GV_RAMAINI_TARGETS line counts sum to {target_gv_ramaini_line_count()}, "
+            f"expected {TARGET_GV_RAMAINI_LINE_COUNT}"
+        )
     if target_sggs_salok_record_count() != TARGET_SGGS_SALOK_TOTAL_RECORDS:
         raise SchemaError("salok target counts disagree with TARGET_SGGS_SALOK_TOTAL_RECORDS")
     if set(OTHER_AUTHOR_SALOKS) != {212, 213, 220, 242}:

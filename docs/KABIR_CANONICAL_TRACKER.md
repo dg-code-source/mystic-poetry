@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 1 in progress (`4/9` steps; `8/42` total); 1.4 complete
+- **Overall state:** Phase 1 in progress (`5/9` steps; `9/42` total); 1.5 complete
 - **Current phase:** Phase 1 — Deterministic source extraction
-- **Current step:** `1.4` Granthavali sakhis extraction complete; next `1.5` Granthavali Ramainis extraction
-- **Step status:** `1.1`–`1.4` `[x]` done; `1.5`–`1.9` `[ ]` pending
-- **Next action:** execute `1.5` Granthavali Ramainis extraction (7 non-cumulative sections: Granth Bavani + 6 named, Suho excluded; tests)
+- **Current step:** `1.5` Granthavali Ramainis extraction complete; next `1.6` Parishisht extraction
+- **Step status:** `1.1`–`1.5` `[x]` done; `1.6`–`1.9` `[ ]` pending
+- **Next action:** execute `1.6` Parishisht extraction (PP 221 numbered pads + SP 192 numbered entries with notes preserved; tests)
 - **Blockers:** none
 - **Last updated:** 2026-12-28
-- **Working tree note:** Phase 1.4 changes committed and pushed to `origin/main`; published data/content untouched; next step 1.5 pending
+- **Working tree note:** Phase 1.5 changes committed and pushed to `origin/main`; published data/content untouched; next step 1.6 pending
 
 ### Pause / Resume Protocol
 
@@ -38,13 +38,13 @@
 | Phase | Done | Total | State |
 |---|---:|---:|---|
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
-| Phase 1 — Source extraction | 4 | 9 | In progress (1.1–1.4 done) |
+| Phase 1 — Source extraction | 5 | 9 | In progress (1.1–1.5 done) |
 | Phase 2 — Reconciliation & census | 0 | 4 | Pending |
 | Phase 3 — Curated content migration/completion | 0 | 11 | Pending |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **8** | **42** | **In progress** |
+| **Total** | **9** | **42** | **In progress** |
 
 ---
 
@@ -90,7 +90,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - [x] **1.2** SGGS saloks extraction: 243 canonical markers, 4 author attributions, 2 appended extras isolated, final note stripped; tests.
 - [x] **1.3** Granthavali pads extraction: 17 raags in TOC order, 404 main pads (incl. full Suho), 4 Kha-prati notes separated, Gauri `।144॥` handled; tests.
 - [x] **1.4** Granthavali sakhis extraction: 59 angs in TOC order, clean main couplets, notes/variants/OCR separated, main count frozen; tests.
-- [ ] **1.5** Granthavali Ramainis extraction: 7 non-cumulative sections (Granth Bavani + 6 named), Suho excluded; tests.
+- [x] **1.5** Granthavali Ramainis extraction: 7 non-cumulative sections (Granth Bavani + 6 named), Suho excluded; tests.
 - [ ] **1.6** Parishisht extraction: PP 221 numbered pads + SP 192 numbered entries with notes preserved; tests.
 - [ ] **1.7** Popular dohas freeze: verify/extract 84, mark supplemental scope, no expansion; tests.
 - [ ] **1.8** Extraction audit: report counts/checksums, deterministic rerun no diff, scan for HTML/nav leakage and marker balance.
@@ -155,3 +155,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-27 | 1.2 | Done | Extended `extract_sources.py` with SGGS salok extraction and added `test_extract_sggs_saloks.py`; generated `sggs_saloks.json` → 245 records: 243 canonical in order with markers 1–243, 6 interspersed source headings attached to saloks 209/210/211/214/220/221, attributions on 212/213/220/242, 2 appended `सलोक कबीर` extras isolated as `outside_canonical` with `sggs_salok_supplement` provenance, final source note stripped to structured `source_note`. Tests 34 OK (expected failures=3); `py_compile` exit 0; `git diff --check` exit 0; published data/content untouched. |
 | 2026-12-27 | 1.3 | Done | Extended `extract_sources.py` with Granthavali pad extraction and added `test_extract_granthavali_pads.py`; generated `data/kabir/canonical/raw/granthavali_pads.json` → 404 main pads across 17 TOC-ordered raags (403 numbered serial ranges 1–403 + full 23-line Suho #1 at order 404) with 2,907 main lines accounted once; 4 Kha-prati extra-pad variants isolated (`gaudi:6`, `gaudi:42`, `gaudi:130`, `asavari:250`); 29 source notes separated (28 `kha_prati`, 1 `tipani`); Gauri frontmatter preserved; Gauri #144 `।144॥` and Dhanasri #403 `॥403॥` parsed; Suho cross-checked against Ramaini page and 36-line truncated appended Ramaini excluded; 19 source hashes recorded (TOC + 17 pads + Ramaini). Focused 9 tests OK; full suite 43 OK (expected failures=3); `py_compile` / `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged. |
 | 2026-12-28 | 1.4 | Done | Added frozen sakhi targets/keys (`TARGET_GV_MAIN_SAKHI_COUNT=807`, 59 per-ang counts summing 807) to `schema.py`, golden fixture, and schema tests; extended `extract_sources.py` with deterministic Granthavali sakhi extraction and added `test_extract_granthavali_sakhis.py`; generated `data/kabir/canonical/raw/granthavali_sakhis.json` → 807 main sakhis across 59 TOC-ordered angs (806 two-line + Besaas #1 six-line merged), 1,618 main lines, 2,074 source lines accounted exactly once; 177 notes (173 `kha_prati`, 4 `tipani`), 137 variants (118 `kha_prati_extra_sakhi`, 19 `text_variant`), 1 Gurudev editorial frontmatter entry preserved separately; intro modes and panel blocks classified, duplicate P12 #18–20 kept as variants, P12 #30 OCR marker `30॥` recovered with source line preserved; 60 source hashes (TOC + 59 pages). Focused 9 tests OK; full suite 52 OK (expected failures=3); `py_compile` / `git diff --check` PASS; rerun byte-identical (`2c68ab57…`); baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). |
+| 2026-12-28 | 1.5 | Done | Added frozen Ramaini targets (`TARGET_GV_RAMAINI_COUNT=7`, `TARGET_GV_RAMAINI_LINE_COUNT=541`, 7 per-section line counts) and validation to `schema.py`, golden fixture, and schema tests; extended `extract_sources.py` with DOM-bounded heading extraction and added `test_extract_granthavali_ramainis.py`; generated `data/kabir/canonical/raw/granthavali_ramainis.json` → 7 non-cumulative sections in order (Granth Bavani 35, Satpadi 94 incl. internal `॥2॥` and final `॥3॥`, Badi Ashtapadi 127 final `॥4॥`, Dupadi 107, Ashtapadi 67 final `॥5॥`, Barahpadi 77, Chaupadi 34), 541 main lines accounted exactly once; Suho excluded with cross-check (23 verse lines + trailing Kha-prati note preserved in `excluded_suho`), editorial frontmatter preserved separately, no notes/variants inside target sections, 1 source hash. Focused 7 tests OK; full suite 59 OK (expected failures=3); `py_compile` / `git diff --check` PASS; rerun byte-identical (`554e015a…`); baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). |
