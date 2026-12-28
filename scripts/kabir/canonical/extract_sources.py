@@ -2130,62 +2130,959 @@ def extract_popular_dohas() -> dict[str, Any]:
     return document
 
 
+HTML_LEAKAGE_RE = re.compile(
+    r"</?[A-Za-z][^>]*>|[<>]|⟪|⟫|&(?:[A-Za-z][A-Za-z0-9]+|#[0-9]+|#x[0-9A-Fa-f]+);"
+)
+URL_LEAKAGE_RE = re.compile(r"https?://|www\.|\.php(?:[#?\s]|$)|\.html(?:[#?\s]|$)", re.I)
+NAV_LEAKAGE_TERMS = (
+    "मुख्य पृष्ठ",
+    "कविता वेबसाइट",
+    "हिन्दी कविता",
+    "Hindi Kavita",
+    "Dohe Bhagat Kabir Ji in Hindi",
+    "दोहे : भक्त कबीर जी",
+    "भक्त कबीर जी",
+)
+# Provenance fields necessarily contain source filenames and refs; leakage scans
+# cover the textual payload and generated metadata instead.
+LEAKAGE_SKIP_KEYS = frozenset(
+    {"source_files", "source_file", "source_ref", "sources", "ref", "path"}
+)
+STANDARD_MARKER_RE = re.compile(r"^॥(?:[0-9०-९]+॥)+$")
+MARKER_TOKEN_RE = re.compile(
+    r"(?:[।॥]\s*[0-9०-९]+\s*)+[।॥]?|[0-9०-९]+\s*[।॥]"
+)
+TRAILING_MARKER_RE = re.compile(
+    r"(?:(?:[।॥]\s*[0-9०-९]+\s*)+[।॥]?|[0-9०-९]+\s*[।॥])\s*$"
+)
+# These two source forms are intentionally preserved and documented by focused
+# extraction tests; every other non-standard numeric marker is an audit issue.
+TOLERATED_MARKER_EXCEPTIONS = {
+    ("gv_pad_gaudi_144", "।144॥"): "Gauri #144 single-opening-danda source marker",
+    ("gv_sakhi_chitavani_30", "30॥"): "OCR-recovered Chitavani #30 marker",
+}
+
+RAW_COLLECTION_SPECS = (
+    ("sggs_shabads.json", "sggs_shabad", extract_sggs_shabads),
+    ("sggs_saloks.json", "sggs_salok", extract_sggs_saloks),
+    ("granthavali_pads.json", "gv_pad", extract_granthavali_pads),
+    ("granthavali_sakhis.json", "gv_sakhi", extract_granthavali_sakhis),
+    ("granthavali_ramainis.json", "gv_ramaini", extract_granthavali_ramainis),
+    ("pad_parishisht.json", "pad_parishisht", extract_pad_parishisht),
+    ("sakhi_parishisht.json", "sakhi_parishisht", extract_sakhi_parishisht),
+    ("popular_dohas.json", "popular_doha", extract_popular_dohas),
+)
+
+
+def extract_all_documents() -> list[tuple[str, dict[str, Any]]]:
+    """Extract all eight raw collections in canonical order."""
+    return [
+        (filename, extractor())
+        for filename, _, extractor in RAW_COLLECTION_SPECS
+    ]
+
+
+def _audit_issue(
+    filename: str, kind: str, path: str, detail: str
+) -> dict[str, str]:
+    return {"file": filename, "kind": kind, "path": path, "detail": detail}
+
+
+def _iter_document_strings(
+    value: Any, path: str = ""
+) -> list[tuple[str, str]]:
+    """Collect textual payload strings while skipping provenance-only fields."""
+    items: list[tuple[str, str]] = []
+    if isinstance(value, dict):
+        for key, child in value.items():
+            if key in LEAKAGE_SKIP_KEYS:
+                continue
+            child_path = f"{path}.{key}" if path else key
+            items.extend(_iter_document_strings(child, child_path))
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            items.extend(_iter_document_strings(child, f"{path}[{index}]"))
+    elif isinstance(value, str):
+        items.append((path, value))
+    return items
+
+
+def scan_document_leakage(filename: str, document: dict[str, Any]) -> list[dict[str, str]]:
+    """Scan text payloads for HTML/markup, URLs, and page navigation leakage."""
+    issues: list[dict[str, str]] = []
+    for path, value in _iter_document_strings(document):
+        markup = HTML_LEAKAGE_RE.search(value)
+        if markup:
+            issues.append(
+                _audit_issue(
+                    filename,
+                    "html_leakage",
+                    path,
+                    f"markup {markup.group(0)!r} in {value[:120]!r}",
+                )
+            )
+        url = URL_LEAKAGE_RE.search(value)
+        if url:
+            issues.append(
+                _audit_issue(
+                    filename,
+                    "html_leakage",
+                    path,
+                    f"URL/source suffix {url.group(0)!r} in {value[:120]!r}",
+                )
+            )
+        for term in NAV_LEAKAGE_TERMS:
+            if term in value:
+                issues.append(
+                    _audit_issue(
+                        filename,
+                        "nav_leakage",
+                        path,
+                        f"navigation term {term!r} in {value[:120]!r}",
+                    )
+                )
+    return issues
+
+
+def _marker_shape_is_valid(owner_id: str, raw: str) -> bool:
+    return bool(STANDARD_MARKER_RE.fullmatch(raw)) or (
+        (owner_id, raw) in TOLERATED_MARKER_EXCEPTIONS
+    )
+
+
+def _validate_marker_object(
+    filename: str,
+    owner_id: str,
+    marker: Any,
+    path: str,
+) -> list[dict[str, str]]:
+    issues: list[dict[str, str]] = []
+    if not isinstance(marker, dict):
+        return [
+            _audit_issue(filename, "unbalanced_marker", path, "end_marker is not an object")
+        ]
+    raw = marker.get("raw")
+    numbers = marker.get("numbers")
+    if not isinstance(raw, str) or not raw or not _marker_shape_is_valid(owner_id, raw):
+        issues.append(
+            _audit_issue(
+                filename,
+                "unbalanced_marker",
+                path,
+                f"invalid marker shape {raw!r}",
+            )
+        )
+    if (
+        not isinstance(numbers, list)
+        or not numbers
+        or any(not isinstance(number, int) or isinstance(number, bool) for number in numbers)
+    ):
+        issues.append(
+            _audit_issue(
+                filename,
+                "unbalanced_marker",
+                path,
+                f"invalid marker numbers {numbers!r}",
+            )
+        )
+    elif isinstance(raw, str):
+        raw_numbers = [
+            int(to_ascii_digits(token))
+            for token in re.findall(r"[0-9०-९]+", raw)
+        ]
+        if raw_numbers != numbers:
+            issues.append(
+                _audit_issue(
+                    filename,
+                    "unbalanced_marker",
+                    path,
+                    f"marker raw/numbers mismatch {raw!r} vs {numbers!r}",
+                )
+            )
+    return issues
+
+
+def _scan_verse_markers(
+    filename: str,
+    owner_id: str,
+    text: str,
+    path: str,
+) -> list[dict[str, str]]:
+    issues: list[dict[str, str]] = []
+    for match in MARKER_TOKEN_RE.finditer(text):
+        token = match.group(0).strip()
+        if not _marker_shape_is_valid(owner_id, token):
+            issues.append(
+                _audit_issue(
+                    filename,
+                    "unbalanced_marker",
+                    path,
+                    f"invalid marker token {token!r}",
+                )
+            )
+    remainder = MARKER_TOKEN_RE.sub("", text)
+    if re.search(r"[0-9०-९]", remainder):
+        issues.append(
+            _audit_issue(
+                filename,
+                "unbalanced_marker",
+                path,
+                f"digits outside a balanced marker in {text[:120]!r}",
+            )
+        )
+    return issues
+
+
+def scan_document_markers(filename: str, document: dict[str, Any]) -> list[dict[str, str]]:
+    """Scan verse payloads for malformed or inconsistent numeric end markers."""
+    issues: list[dict[str, str]] = []
+    for record in document.get("records", []):
+        owner_id = record.get("composition_id", "?")
+        record_path = f"records[{owner_id}]"
+        lines = record.get("lines", [])
+        for index, line in enumerate(lines):
+            issues.extend(
+                _scan_verse_markers(
+                    filename,
+                    owner_id,
+                    line,
+                    f"{record_path}.lines[{index}]",
+                )
+            )
+        marker = record.get("end_marker")
+        if marker is None:
+            if lines:
+                trailing = TRAILING_MARKER_RE.search(lines[-1])
+                if trailing:
+                    issues.append(
+                        _audit_issue(
+                            filename,
+                            "unbalanced_marker",
+                            f"{record_path}.lines[-1]",
+                            f"trailing marker {trailing.group(0).strip()!r} "
+                            "has no end_marker metadata",
+                        )
+                    )
+        else:
+            issues.extend(
+                _validate_marker_object(
+                    filename,
+                    owner_id,
+                    marker,
+                    f"{record_path}.end_marker",
+                )
+            )
+            if isinstance(marker, dict) and isinstance(marker.get("raw"), str):
+                raw = marker["raw"]
+                if not lines or not lines[-1].strip().endswith(raw):
+                    issues.append(
+                        _audit_issue(
+                            filename,
+                            "unbalanced_marker",
+                            f"{record_path}.end_marker",
+                            f"end_marker {raw!r} is not a suffix of the final line",
+                        )
+                    )
+
+        for index, variant in enumerate(record.get("variants", [])):
+            variant_path = f"{record_path}.variants[{index}]"
+            variant_text = variant.get("text", "")
+            variant_lines = variant_text.splitlines()
+            for line_index, line in enumerate(variant_lines):
+                issues.extend(
+                    _scan_verse_markers(
+                        filename,
+                        owner_id,
+                        line,
+                        f"{variant_path}.lines[{line_index}]",
+                    )
+                )
+            if "end_marker" in variant:
+                variant_marker = variant["end_marker"]
+                issues.extend(
+                    _validate_marker_object(
+                        filename,
+                        owner_id,
+                        variant_marker,
+                        f"{variant_path}.end_marker",
+                    )
+                )
+                if isinstance(variant_marker, dict) and isinstance(
+                    variant_marker.get("raw"), str
+                ):
+                    raw = variant_marker["raw"]
+                    if not any(
+                        re.search(rf"{re.escape(raw)}\)?\s*$", line)
+                        for line in variant_lines
+                    ):
+                        issues.append(
+                            _audit_issue(
+                                filename,
+                                "unbalanced_marker",
+                                f"{variant_path}.end_marker",
+                                f"end_marker {raw!r} is not at a variant line ending",
+                            )
+                        )
+            else:
+                for line in variant_lines:
+                    trailing = TRAILING_MARKER_RE.search(line)
+                    if trailing:
+                        issues.append(
+                            _audit_issue(
+                                filename,
+                                "unbalanced_marker",
+                                f"{variant_path}.text",
+                                f"trailing marker {trailing.group(0).strip()!r} "
+                                "has no end_marker metadata",
+                            )
+                        )
+
+    for index, appendix in enumerate(document.get("excluded_appendices", [])):
+        for line_index, line in enumerate(appendix.get("lines", [])):
+            issues.extend(
+                _scan_verse_markers(
+                    filename,
+                    f"{filename}#excluded-appendix-{index + 1}",
+                    line,
+                    f"excluded_appendices[{index}].lines[{line_index}]",
+                )
+            )
+    excluded_suho = document.get("excluded_suho")
+    if isinstance(excluded_suho, dict) and excluded_suho.get("end_marker") is not None:
+        issues.extend(
+            _validate_marker_object(
+                filename,
+                str(excluded_suho.get("composition_id", "excluded_suho")),
+                excluded_suho["end_marker"],
+                "excluded_suho.end_marker",
+            )
+        )
+    return issues
+
+
+def _validate_source_files(
+    filename: str, document: dict[str, Any]
+) -> list[dict[str, str]]:
+    issues: list[dict[str, str]] = []
+    source_files = document.get("source_files")
+    if not isinstance(source_files, list) or not source_files:
+        return [
+            _audit_issue(
+                filename, "source_files", "source_files", "missing source file descriptors"
+            )
+        ]
+    for index, entry in enumerate(source_files):
+        path = f"source_files[{index}]"
+        if not isinstance(entry, dict):
+            issues.append(
+                _audit_issue(filename, "source_files", path, "descriptor is not an object")
+            )
+            continue
+        relative = entry.get("path")
+        if not isinstance(relative, str) or not relative.startswith("data/kabir/raw/html/"):
+            issues.append(
+                _audit_issue(
+                    filename,
+                    "source_files",
+                    path,
+                    f"source path is not cached HTML: {relative!r}",
+                )
+            )
+            continue
+        absolute = ROOT / relative
+        if not absolute.is_file():
+            issues.append(
+                _audit_issue(
+                    filename,
+                    "source_files",
+                    path,
+                    f"missing cached source {relative!r}",
+                )
+            )
+            continue
+        data = absolute.read_bytes()
+        actual_sha = hashlib.sha256(data).hexdigest()
+        if entry.get("bytes") != len(data) or entry.get("sha256") != actual_sha:
+            issues.append(
+                _audit_issue(
+                    filename,
+                    "source_files",
+                    path,
+                    f"source hash/bytes mismatch for {relative!r}",
+                )
+            )
+    return issues
+
+
+def _expected_target_counts(filename: str) -> dict[str, int]:
+    if filename == "sggs_shabads.json":
+        return {"count": schema.TARGET_SGGS_SHABAD_COUNT}
+    if filename == "sggs_saloks.json":
+        return {
+            "count": schema.TARGET_SGGS_SALOK_TOTAL_RECORDS,
+            "canonical_count": schema.TARGET_SGGS_SALOK_CANONICAL_COUNT,
+            "supplemental_count": schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT,
+        }
+    if filename == "granthavali_pads.json":
+        return {
+            "count": schema.TARGET_GV_MAIN_PAD_COUNT,
+            "main_count": schema.TARGET_GV_MAIN_PAD_COUNT,
+            "raag_count": schema.TARGET_GV_PAD_RAAG_COUNT,
+            "kha_prati_variant_count": schema.TARGET_GV_KHA_PRATI_PAD_NOTE_COUNT,
+        }
+    if filename == "granthavali_sakhis.json":
+        return {
+            "count": schema.TARGET_GV_MAIN_SAKHI_COUNT,
+            "main_count": schema.TARGET_GV_MAIN_SAKHI_COUNT,
+            "ang_count": schema.TARGET_GV_SAKHI_ANG_COUNT,
+        }
+    if filename == "granthavali_ramainis.json":
+        return {
+            "count": schema.TARGET_GV_RAMAINI_COUNT,
+            "main_count": schema.TARGET_GV_RAMAINI_COUNT,
+            "main_line_count": schema.TARGET_GV_RAMAINI_LINE_COUNT,
+        }
+    if filename == "pad_parishisht.json":
+        return {
+            "count": schema.TARGET_PAD_PARISHISHT_COUNT,
+            "main_count": schema.TARGET_PAD_PARISHISHT_COUNT,
+            "main_line_count": schema.TARGET_PAD_PARISHISHT_LINE_COUNT,
+            "note_count": schema.TARGET_PAD_PARISHISHT_NOTE_COUNT,
+        }
+    if filename == "sakhi_parishisht.json":
+        return {
+            "count": schema.TARGET_SAKHI_PARISHISHT_COUNT,
+            "main_count": schema.TARGET_SAKHI_PARISHISHT_COUNT,
+            "main_line_count": schema.TARGET_SAKHI_PARISHISHT_LINE_COUNT,
+            "note_count": schema.TARGET_SAKHI_PARISHISHT_NOTE_COUNT,
+        }
+    if filename == "popular_dohas.json":
+        return {
+            "count": schema.TARGET_POPULAR_DOHA_COUNT,
+            "main_count": schema.TARGET_POPULAR_DOHA_COUNT,
+            "main_line_count": schema.TARGET_POPULAR_DOHA_COUNT * 2,
+        }
+    raise ExtractionError(f"unknown raw collection file {filename!r}")
+
+
+def _computed_count_fields(document: dict[str, Any]) -> dict[str, int]:
+    records = document.get("records", [])
+    return {
+        "count": len(records),
+        "main_count": len(records),
+        "main_line_count": sum(len(record.get("lines", [])) for record in records),
+        "note_count": sum(len(record.get("notes", [])) for record in records),
+        "variant_count": sum(len(record.get("variants", [])) for record in records),
+        "canonical_count": sum(
+            1 for record in records if record.get("canonical") is True
+        ),
+        "supplemental_count": sum(
+            1 for record in records if record.get("canonical") is False
+        ),
+        "raag_count": len(document.get("raag_order", [])),
+        "ang_count": len(document.get("ang_order", [])),
+        "ramaini_count": len(document.get("section_order", [])),
+        "kha_prati_variant_count": sum(
+            1
+            for record in records
+            for variant in record.get("variants", [])
+            if variant.get("kind") == "kha_prati_extra_pad"
+        ),
+    }
+
+
+def audit_raw_collections(
+    documents: list[tuple[str, dict[str, Any]]] | None = None,
+) -> dict[str, Any]:
+    """Audit all raw collections for counts, checksums, determinism, and hygiene."""
+    schema.validate_target_constants()
+    if documents is None:
+        documents = extract_all_documents()
+    first_map: dict[str, dict[str, Any]] = {}
+    issues: list[dict[str, str]] = []
+    for filename, document in documents:
+        if filename in first_map:
+            issues.append(
+                _audit_issue(
+                    filename, "collections", "documents", "duplicate document entry"
+                )
+            )
+        first_map[filename] = document
+
+    fresh_map = dict(extract_all_documents())
+    expected_names = [filename for filename, _, _ in RAW_COLLECTION_SPECS]
+    expected_collection_by_file = {
+        filename: collection for filename, collection, _ in RAW_COLLECTION_SPECS
+    }
+    for filename in expected_names:
+        if filename not in first_map:
+            issues.append(
+                _audit_issue(
+                    filename, "collections", "documents", "collection document missing"
+                )
+            )
+    for filename in sorted(set(first_map) - set(expected_names)):
+        issues.append(
+            _audit_issue(
+                filename, "collections", "documents", "unexpected collection document"
+            )
+        )
+    actual_files = sorted(path.name for path in RAW_DIR.glob("*.json"))
+    for filename in sorted(set(actual_files) - set(expected_names)):
+        issues.append(
+            _audit_issue(
+                filename, "collections", "raw", "unexpected raw JSON artifact present"
+            )
+        )
+    for filename in expected_names:
+        if filename not in actual_files:
+            issues.append(
+                _audit_issue(filename, "collections", "raw", "raw JSON artifact missing")
+            )
+
+    collection_reports: list[dict[str, Any]] = []
+    total_records = 0
+    total_main_lines = 0
+    total_notes = 0
+    total_variants = 0
+    total_frontmatter = 0
+    total_source_refs = 0
+    total_bytes = 0
+    unique_source_paths: set[str] = set()
+    checksum_entries: list[str] = []
+
+    for filename, expected_collection, _ in RAW_COLLECTION_SPECS:
+        document = first_map.get(filename)
+        if document is None:
+            checksum_entries.append(f"{filename}:MISSING\n")
+            collection_reports.append(
+                {
+                    "file": filename,
+                    "collection": expected_collection,
+                    "artifact": {
+                        "path": f"data/kabir/canonical/raw/{filename}",
+                        "bytes": None,
+                        "sha256": None,
+                    },
+                    "counts": {
+                        "records": 0,
+                        "main_lines": 0,
+                        "notes": 0,
+                        "variants": 0,
+                        "frontmatter": 0,
+                        "source_files": 0,
+                    },
+                    "targets": _expected_target_counts(filename),
+                    "checks": {
+                        "metadata_valid": False,
+                        "counts_valid": False,
+                        "reported_counts_valid": False,
+                        "source_hashes_valid": False,
+                        "schema_valid": False,
+                        "deterministic": False,
+                        "artifact_matches_fresh": False,
+                        "html_leakage_count": 0,
+                        "nav_leakage_count": 0,
+                        "unbalanced_marker_count": 0,
+                    },
+                    "issue_count": 1,
+                }
+            )
+            continue
+
+        local_issues: list[dict[str, str]] = []
+        if not isinstance(document, dict):
+            local_issues.append(
+                _audit_issue(
+                    filename, "metadata", "", "document must be an object"
+                )
+            )
+            computed = _computed_count_fields({})
+            document = {}
+        else:
+            computed = _computed_count_fields(document)
+
+        if document.get("collection") != expected_collection:
+            local_issues.append(
+                _audit_issue(
+                    filename,
+                    "metadata",
+                    "collection",
+                    f"expected {expected_collection!r}, found {document.get('collection')!r}",
+                )
+            )
+        if document.get("schema_version") != schema.SCHEMA_VERSION:
+            local_issues.append(
+                _audit_issue(
+                    filename,
+                    "metadata",
+                    "schema_version",
+                    f"expected {schema.SCHEMA_VERSION!r}, found "
+                    f"{document.get('schema_version')!r}",
+                )
+            )
+        if filename == "popular_dohas.json":
+            if document.get("scope") != "supplemental_popular":
+                local_issues.append(
+                    _audit_issue(
+                        filename,
+                        "metadata",
+                        "scope",
+                        "popular dohas must be marked supplemental_popular",
+                    )
+                )
+            for record in document.get("records", []):
+                if record.get("scope") != "supplemental_popular":
+                    local_issues.append(
+                        _audit_issue(
+                            filename,
+                            "metadata",
+                            f"records[{record.get('composition_id', '?')}].scope",
+                            "record must be marked supplemental_popular",
+                        )
+                    )
+
+        targets = _expected_target_counts(filename)
+        for field, expected_value in targets.items():
+            actual_value = document.get(field)
+            if actual_value != expected_value:
+                local_issues.append(
+                    _audit_issue(
+                        filename,
+                        "count",
+                        field,
+                        f"expected {expected_value}, found {actual_value!r}",
+                    )
+                )
+        for field, computed_value in computed.items():
+            if field in document and document[field] != computed_value:
+                local_issues.append(
+                    _audit_issue(
+                        filename,
+                        "count",
+                        field,
+                        f"reported {document[field]!r}, computed {computed_value}",
+                    )
+                )
+
+        local_issues.extend(_validate_source_files(filename, document))
+
+        schema_valid = True
+        records = document.get("records", [])
+        if not isinstance(records, list):
+            schema_valid = False
+            local_issues.append(
+                _audit_issue(filename, "schema", "records", "records must be a list")
+            )
+        else:
+            seen_ids: set[str] = set()
+            for record in records:
+                try:
+                    schema.validate_composition(
+                        record,
+                        where=str(record.get("composition_id", "?")),
+                        seen_ids=seen_ids,
+                    )
+                except schema.SchemaError as exc:
+                    schema_valid = False
+                    local_issues.append(
+                        _audit_issue(filename, "schema", "records", str(exc))
+                    )
+                    break
+
+        leakage_issues = scan_document_leakage(filename, document)
+        marker_issues = scan_document_markers(filename, document)
+        local_issues.extend(leakage_issues)
+        local_issues.extend(marker_issues)
+
+        raw_path = RAW_DIR / filename
+        if raw_path.is_file():
+            raw_bytes = raw_path.read_bytes()
+            artifact_bytes: int | None = len(raw_bytes)
+            artifact_sha: str | None = hashlib.sha256(raw_bytes).hexdigest()
+            total_bytes += len(raw_bytes)
+        else:
+            raw_bytes = None
+            artifact_bytes = None
+            artifact_sha = None
+
+        fresh = fresh_map.get(filename)
+        serialized_document = serialize_document(document) if document else None
+        serialized_fresh = serialize_document(fresh) if fresh is not None else None
+        deterministic = (
+            serialized_document is not None
+            and serialized_fresh is not None
+            and serialized_document == serialized_fresh
+        )
+        artifact_matches_fresh = (
+            raw_bytes is not None
+            and serialized_fresh is not None
+            and raw_bytes == serialized_fresh.encode("utf-8")
+        )
+        if not deterministic:
+            local_issues.append(
+                _audit_issue(
+                    filename,
+                    "determinism",
+                    "serialization",
+                    "fresh extraction differs from provided/document extraction",
+                )
+            )
+        if not artifact_matches_fresh:
+            local_issues.append(
+                _audit_issue(
+                    filename,
+                    "determinism",
+                    "artifact",
+                    "raw JSON artifact differs from fresh extraction bytes",
+                )
+            )
+
+        checksum_entries.append(f"{filename}:{artifact_sha or 'MISSING'}\n")
+        issues.extend(local_issues)
+        collection_reports.append(
+            {
+                "file": filename,
+                "collection": expected_collection,
+                "artifact": {
+                    "path": f"data/kabir/canonical/raw/{filename}",
+                    "bytes": artifact_bytes,
+                    "sha256": artifact_sha,
+                },
+                "counts": {
+                    "records": computed["count"],
+                    "main_lines": computed["main_line_count"],
+                    "notes": computed["note_count"],
+                    "variants": computed["variant_count"],
+                    "frontmatter": len(document.get("frontmatter", [])),
+                    "source_files": len(document.get("source_files", [])),
+                },
+                "targets": targets,
+                "checks": {
+                    "metadata_valid": not any(
+                        issue["kind"] == "metadata" for issue in local_issues
+                    ),
+                    "counts_valid": not any(
+                        issue["kind"] in {"count", "collections"}
+                        for issue in local_issues
+                    ),
+                    "reported_counts_valid": not any(
+                        issue["kind"] == "count" for issue in local_issues
+                    ),
+                    "source_hashes_valid": not any(
+                        issue["kind"] == "source_files" for issue in local_issues
+                    ),
+                    "schema_valid": schema_valid,
+                    "deterministic": deterministic,
+                    "artifact_matches_fresh": artifact_matches_fresh,
+                    "html_leakage_count": sum(
+                        1 for issue in local_issues if issue["kind"] == "html_leakage"
+                    ),
+                    "nav_leakage_count": sum(
+                        1 for issue in local_issues if issue["kind"] == "nav_leakage"
+                    ),
+                    "unbalanced_marker_count": sum(
+                        1
+                        for issue in local_issues
+                        if issue["kind"] == "unbalanced_marker"
+                    ),
+                },
+                "issue_count": len(local_issues),
+            }
+        )
+        total_records += computed["count"]
+        total_main_lines += computed["main_line_count"]
+        total_notes += computed["note_count"]
+        total_variants += computed["variant_count"]
+        total_frontmatter += len(document.get("frontmatter", []))
+        total_source_refs += len(document.get("source_files", []))
+        for entry in document.get("source_files", []):
+            if isinstance(entry, dict) and isinstance(entry.get("path"), str):
+                unique_source_paths.add(entry["path"])
+
+    html_leakage = sum(
+        checks["html_leakage_count"]
+        for checks in (entry["checks"] for entry in collection_reports)
+    )
+    nav_leakage = sum(
+        checks["nav_leakage_count"]
+        for checks in (entry["checks"] for entry in collection_reports)
+    )
+    unbalanced_markers = sum(
+        checks["unbalanced_marker_count"]
+        for checks in (entry["checks"] for entry in collection_reports)
+    )
+    checks = {
+        "expected_collections": len(collection_reports)
+        == len(RAW_COLLECTION_SPECS)
+        and len(actual_files) == len(RAW_COLLECTION_SPECS)
+        and not any(issue["kind"] == "collections" for issue in issues),
+        "metadata_valid": all(
+            entry["checks"]["metadata_valid"] for entry in collection_reports
+        ),
+        "counts_valid": all(
+            entry["checks"]["counts_valid"] for entry in collection_reports
+        ),
+        "reported_counts_valid": all(
+            entry["checks"]["reported_counts_valid"] for entry in collection_reports
+        ),
+        "source_hashes_valid": all(
+            entry["checks"]["source_hashes_valid"] for entry in collection_reports
+        ),
+        "schema_valid": all(
+            entry["checks"]["schema_valid"] for entry in collection_reports
+        ),
+        "deterministic": all(
+            entry["checks"]["deterministic"] for entry in collection_reports
+        ),
+        "artifacts_match_fresh": all(
+            entry["checks"]["artifact_matches_fresh"]
+            for entry in collection_reports
+        ),
+        "html_leakage_count": html_leakage,
+        "nav_leakage_count": nav_leakage,
+        "unbalanced_marker_count": unbalanced_markers,
+    }
+    ok = (
+        not issues
+        and checks["expected_collections"]
+        and checks["metadata_valid"]
+        and checks["counts_valid"]
+        and checks["reported_counts_valid"]
+        and checks["source_hashes_valid"]
+        and checks["schema_valid"]
+        and checks["deterministic"]
+        and checks["artifacts_match_fresh"]
+        and html_leakage == 0
+        and nav_leakage == 0
+        and unbalanced_markers == 0
+    )
+    checksum_manifest = "".join(checksum_entries)
+    return {
+        "report": "extraction_audit",
+        "schema_version": schema.SCHEMA_VERSION,
+        "collections": collection_reports,
+        "totals": {
+            "collections": len(collection_reports),
+            "records": total_records,
+            "main_lines": total_main_lines,
+            "notes": total_notes,
+            "variants": total_variants,
+            "frontmatter": total_frontmatter,
+            "source_file_references": total_source_refs,
+            "unique_source_files": len(unique_source_paths),
+            "bytes": total_bytes,
+        },
+        "aggregate_sha256": hashlib.sha256(
+            checksum_manifest.encode("utf-8")
+        ).hexdigest(),
+        "checks": checks,
+        "issues": issues,
+        "ok": ok,
+    }
+
+
+def format_audit_report(report: dict[str, Any]) -> str:
+    """Format the extraction audit report as deterministic plain text."""
+    lines = [f"Extraction audit: {'PASS' if report['ok'] else 'FAIL'}"]
+    for entry in report["collections"]:
+        counts = entry["counts"]
+        artifact = entry["artifact"]
+        lines.append(
+            f"  {entry['file']}: count={counts['records']} "
+            f"main_lines={counts['main_lines']} notes={counts['notes']} "
+            f"variants={counts['variants']} source_files={counts['source_files']} "
+            f"sha256={artifact['sha256']}"
+        )
+    totals = report["totals"]
+    lines.append(
+        f"  totals: collections={totals['collections']} records={totals['records']} "
+        f"main_lines={totals['main_lines']} notes={totals['notes']} "
+        f"variants={totals['variants']} source_refs={totals['source_file_references']} "
+        f"unique_sources={totals['unique_source_files']} bytes={totals['bytes']} "
+        f"aggregate_sha256={report['aggregate_sha256']}"
+    )
+    checks = report["checks"]
+    lines.append(
+        "  checks: "
+        f"collections={'PASS' if checks['expected_collections'] else 'FAIL'} "
+        f"metadata={'PASS' if checks['metadata_valid'] else 'FAIL'} "
+        f"counts={'PASS' if checks['counts_valid'] else 'FAIL'} "
+        f"reported_counts={'PASS' if checks['reported_counts_valid'] else 'FAIL'} "
+        f"source_hashes={'PASS' if checks['source_hashes_valid'] else 'FAIL'} "
+        f"schema={'PASS' if checks['schema_valid'] else 'FAIL'} "
+        f"deterministic={'PASS' if checks['deterministic'] else 'FAIL'} "
+        f"artifacts_fresh={'PASS' if checks['artifacts_match_fresh'] else 'FAIL'} "
+        f"html_leakage={checks['html_leakage_count']} "
+        f"nav_leakage={checks['nav_leakage_count']} "
+        f"unbalanced_markers={checks['unbalanced_marker_count']}"
+    )
+    for issue in report["issues"]:
+        lines.append(
+            f"  ISSUE [{issue['file']}] {issue['kind']} at {issue['path']}: "
+            f"{issue['detail']}"
+        )
+    return "\n".join(lines)
+
+
 def main() -> None:
-    sggs_shabads = extract_sggs_shabads()
-    write_document("sggs_shabads.json", sggs_shabads)
+    documents = extract_all_documents()
+    doc_map = dict(documents)
+    for filename, document in documents:
+        write_document(filename, document)
+
+    sggs_shabads = doc_map["sggs_shabads.json"]
     print(f"sggs_shabad: {sggs_shabads['count']} records")
 
-    sggs_saloks = extract_sggs_saloks()
-    write_document("sggs_saloks.json", sggs_saloks)
+    sggs_saloks = doc_map["sggs_saloks.json"]
     print(
         f"sggs_salok: {sggs_saloks['count']} records "
         f"({sggs_saloks['canonical_count']} canonical, "
         f"{sggs_saloks['supplemental_count']} supplemental)"
     )
 
-    gv_pads = extract_granthavali_pads()
-    write_document("granthavali_pads.json", gv_pads)
+    gv_pads = doc_map["granthavali_pads.json"]
     print(
         f"gv_pad: {gv_pads['count']} main records across {gv_pads['raag_count']} raags "
         f"({gv_pads['kha_prati_variant_count']} Kha-prati extra-pad variants)"
     )
 
-    gv_sakhis = extract_granthavali_sakhis()
-    write_document("granthavali_sakhis.json", gv_sakhis)
+    gv_sakhis = doc_map["granthavali_sakhis.json"]
     print(
         f"gv_sakhi: {gv_sakhis['count']} main records across {gv_sakhis['ang_count']} angs "
         f"({gv_sakhis['note_count']} notes, {gv_sakhis['variant_count']} variants)"
     )
 
-    gv_ramainis = extract_granthavali_ramainis()
-    write_document("granthavali_ramainis.json", gv_ramainis)
+    gv_ramainis = doc_map["granthavali_ramainis.json"]
     print(
         f"gv_ramaini: {gv_ramainis['count']} sections, "
         f"{gv_ramainis['main_line_count']} lines"
     )
 
-    pad_parishisht = extract_pad_parishisht()
-    write_document("pad_parishisht.json", pad_parishisht)
+    pad_parishisht = doc_map["pad_parishisht.json"]
     print(
         f"pad_parishisht: {pad_parishisht['count']} numbered pads, "
         f"{pad_parishisht['main_line_count']} lines, "
         f"{pad_parishisht['note_count']} notes"
     )
 
-    sakhi_parishisht = extract_sakhi_parishisht()
-    write_document("sakhi_parishisht.json", sakhi_parishisht)
+    sakhi_parishisht = doc_map["sakhi_parishisht.json"]
     print(
         f"sakhi_parishisht: {sakhi_parishisht['count']} numbered entries, "
         f"{sakhi_parishisht['main_line_count']} lines, "
         f"{sakhi_parishisht['note_count']} notes"
     )
 
-    popular_dohas = extract_popular_dohas()
-    write_document("popular_dohas.json", popular_dohas)
+    popular_dohas = doc_map["popular_dohas.json"]
     print(
         f"popular_doha: {popular_dohas['count']} supplemental records, "
         f"{popular_dohas['main_line_count']} lines"
     )
+
+    report = audit_raw_collections(documents)
+    print(format_audit_report(report))
+    if not report["ok"]:
+        raise ExtractionError("extraction audit failed")
 
 
 if __name__ == "__main__":
