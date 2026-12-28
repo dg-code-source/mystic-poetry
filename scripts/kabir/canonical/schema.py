@@ -379,6 +379,10 @@ def validate_composition(
     _validate_string_list(lines, where=where, field="lines", nonempty=True)
     if "title" in composition:
         _require_str(composition, "title", where=where)
+    if "scope" in composition and composition["scope"] not in SCOPES:
+        raise SchemaError(
+            f"{where}: invalid scope {composition['scope']!r}; expected one of {SCOPES}"
+        )
     if "source_ref" in composition:
         _require_str(composition, "source_ref", where=where)
     if "raag_key" in composition:

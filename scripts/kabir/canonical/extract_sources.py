@@ -30,6 +30,7 @@ GV_TOC_SOURCE = "Kabir-Granthavali-Shyam-Sundar-Das.html"
 GV_RAMAINI_SOURCE = "Ramaini-Bhakt-Kabir-Ji.html"
 PAD_PARISHISHT_SOURCE = "Pad-Parishisht-Bhakt-Kabir-Ji.html"
 SAKHI_PARISHISHT_SOURCE = "Sakhi-Parishisht-Bhakt-Kabir-Ji.html"
+POPULAR_DOHA_SOURCE = "HindiDoheBhagatKabir.html"
 GV_PAD_SOURCE_BY_KEY = {
     "gaudi": "Pad-Raag-Gaudi-Bhakt-Kabir-Ji.html",
     "ramkali": "Pad-Raag-Ramkali-Bhakt-Kabir-Ji.html",
@@ -2022,6 +2023,113 @@ def extract_sakhi_parishisht() -> dict[str, Any]:
     return document
 
 
+def extract_popular_dohas() -> dict[str, Any]:
+    """Extract the fixed 84 popular dohas as non-canonical supplemental verses."""
+    filename = POPULAR_DOHA_SOURCE
+    fragment = read_left_fragment(filename)
+    # Page headings and single-letter alphabet section labels are navigation
+    # chrome, not verse; drop them before splitting the verse lines.
+    body = re.sub(r"<h[1-6][^>]*>.*?</h[1-6]>", "\n", fragment, flags=re.S | re.I)
+    text = re.sub(r"<br\s*/?>", "\n", body, flags=re.I)
+    text = re.sub(
+        r"</?(?:p|div|h[1-6]|pre|font)[^>]*>", "\n", text, flags=re.I
+    )
+    text = re.sub(r"<[^>]+>", "", text)
+    text = (
+        html.unescape(text)
+        .replace("\u200c", "")
+        .replace("\u200d", "")
+        .replace("\xa0", " ")
+    )
+    verse_lines = [
+        line
+        for line in (clean_pad_line(raw_line) for raw_line in text.splitlines())
+        if line
+    ]
+    expected_line_count = schema.TARGET_POPULAR_DOHA_COUNT * 2
+    if len(verse_lines) != expected_line_count:
+        raise ExtractionError(
+            f"{filename}: expected {expected_line_count} verse lines for "
+            f"{schema.TARGET_POPULAR_DOHA_COUNT} popular dohas, "
+            f"found {len(verse_lines)}"
+        )
+
+    records: list[dict[str, Any]] = []
+    for number in range(1, schema.TARGET_POPULAR_DOHA_COUNT + 1):
+        pair = verse_lines[(number - 1) * 2 : number * 2]
+        if not pair[0].endswith("।") or pair[0].endswith("॥"):
+            raise ExtractionError(
+                f"{filename}: popular doha {number} first line lacks single danda: "
+                f"{pair[0]!r}"
+            )
+        if not pair[1].endswith("॥"):
+            raise ExtractionError(
+                f"{filename}: popular doha {number} second line lacks double danda: "
+                f"{pair[1]!r}"
+            )
+        for line in pair:
+            if line.count("॥") != (0 if line == pair[0] else 1):
+                raise ExtractionError(
+                    f"{filename}: popular doha {number} has misplaced double danda: "
+                    f"{line!r}"
+                )
+            if "<" in line or ">" in line or "⟪" in line or "⟫" in line:
+                raise ExtractionError(
+                    f"{filename}: popular doha {number} contains markup: {line!r}"
+                )
+            if line in {
+                "दोहे : भक्त कबीर जी",
+                "Dohe Bhagat Kabir Ji in Hindi",
+            } or len(line) == 1:
+                raise ExtractionError(
+                    f"{filename}: navigation/heading leaked into popular doha "
+                    f"{number}: {line!r}"
+                )
+        source_ref = f"{filename}#{number}"
+        record: dict[str, Any] = {
+            "composition_id": f"popular_doha_{number}",
+            "order": number,
+            "doha_number": number,
+            "title": f"दोहा {number}",
+            "source_ref": source_ref,
+            "lines": pair,
+            "end_marker": None,
+            "sources": [
+                {"collection": "popular_doha", "ref": source_ref}
+            ],
+            "scope": "supplemental_popular",
+            "notes": [],
+            "variants": [],
+        }
+        schema.validate_composition(record, where=record["composition_id"])
+        records.append(record)
+
+    if len(records) != schema.TARGET_POPULAR_DOHA_COUNT:
+        raise ExtractionError(
+            f"{filename}: expected {schema.TARGET_POPULAR_DOHA_COUNT} popular dohas, "
+            f"found {len(records)}"
+        )
+    total_lines = sum(len(record["lines"]) for record in records)
+    if total_lines != expected_line_count:
+        raise ExtractionError(
+            f"{filename}: expected {expected_line_count} main lines, "
+            f"found {total_lines}"
+        )
+
+    document = build_document(
+        "popular_doha",
+        [source_file_descriptor(f"data/kabir/raw/html/{filename}")],
+        records,
+    )
+    document["scope"] = "supplemental_popular"
+    document["selection_note"] = (
+        "Popular selection (curated, not complete/exhaustive)"
+    )
+    document["main_count"] = len(records)
+    document["main_line_count"] = total_lines
+    return document
+
+
 def main() -> None:
     sggs_shabads = extract_sggs_shabads()
     write_document("sggs_shabads.json", sggs_shabads)
@@ -2070,6 +2178,13 @@ def main() -> None:
         f"sakhi_parishisht: {sakhi_parishisht['count']} numbered entries, "
         f"{sakhi_parishisht['main_line_count']} lines, "
         f"{sakhi_parishisht['note_count']} notes"
+    )
+
+    popular_dohas = extract_popular_dohas()
+    write_document("popular_dohas.json", popular_dohas)
+    print(
+        f"popular_doha: {popular_dohas['count']} supplemental records, "
+        f"{popular_dohas['main_line_count']} lines"
     )
 
 

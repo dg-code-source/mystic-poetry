@@ -1,0 +1,1782 @@
+{
+  "schema_version": "1.0",
+  "collection": "popular_doha",
+  "source_files": [
+    {
+      "path": "data/kabir/raw/html/HindiDoheBhagatKabir.html",
+      "sha256": "de77d82026ef1d942d973e7064de0426869850a4832bf9b16cd0208b0d018e3c",
+      "bytes": 28079
+    }
+  ],
+  "count": 84,
+  "records": [
+    {
+      "composition_id": "popular_doha_1",
+      "order": 1,
+      "doha_number": 1,
+      "title": "दोहा 1",
+      "source_ref": "HindiDoheBhagatKabir.html#1",
+      "lines": [
+        "अन्तर्यामी एक तुम, आत्मा के आधार ।",
+        "जो तुम छोड़ो हाथ तो, कौन उतारे पार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#1"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_2",
+      "order": 2,
+      "doha_number": 2,
+      "title": "दोहा 2",
+      "source_ref": "HindiDoheBhagatKabir.html#2",
+      "lines": [
+        "आया था किस काम को, तू सोया चादर तान ।",
+        "सुरत सम्भाल ए गाफिला, अपना आप पहचान ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#2"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_3",
+      "order": 3,
+      "doha_number": 3,
+      "title": "दोहा 3",
+      "source_ref": "HindiDoheBhagatKabir.html#3",
+      "lines": [
+        "आए हैं सो जाएँगे, राजा रंक फकीर ।",
+        "एक सिंहासन चढ़ि चले, एक बँधे जात जंजीर ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#3"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_4",
+      "order": 4,
+      "doha_number": 4,
+      "title": "दोहा 4",
+      "source_ref": "HindiDoheBhagatKabir.html#4",
+      "lines": [
+        "ऊँचे पानी न टिके, नीचे ही ठहराय ।",
+        "नीचा हो सो भर पिए, ऊँचा प्यासा जाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#4"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_5",
+      "order": 5,
+      "doha_number": 5,
+      "title": "दोहा 5",
+      "source_ref": "HindiDoheBhagatKabir.html#5",
+      "lines": [
+        "ऐसी वाणी बोलीए, मन का आपा खोय ।",
+        "औरन को शीतल करे, आपहुं शीतल होय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#5"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_6",
+      "order": 6,
+      "doha_number": 6,
+      "title": "दोहा 6",
+      "source_ref": "HindiDoheBhagatKabir.html#6",
+      "lines": [
+        "कबिरा माला मनहि की, और संसारी भेख ।",
+        "माला फेरे हरि मिले, गले रहट के देख ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#6"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_7",
+      "order": 7,
+      "doha_number": 7,
+      "title": "दोहा 7",
+      "source_ref": "HindiDoheBhagatKabir.html#7",
+      "lines": [
+        "कबिरा यह तन जात है, सके तो ठौर लगा ।",
+        "कै सेवा कर साधु की, कै गोविंद गुन गा ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#7"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_8",
+      "order": 8,
+      "doha_number": 8,
+      "title": "दोहा 8",
+      "source_ref": "HindiDoheBhagatKabir.html#8",
+      "lines": [
+        "कबीरा जपनी काठ की, क्या दिखलावे लोय ।",
+        "ह्रदय नाम न जपेगा, यह जपनी क्या होय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#8"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_9",
+      "order": 9,
+      "doha_number": 9,
+      "title": "दोहा 9",
+      "source_ref": "HindiDoheBhagatKabir.html#9",
+      "lines": [
+        "कबीरा ते नर अन्ध हैं, गुरु को कहते और ।",
+        "हरि रूठे गुरु ठौर है, गुरु रुठै नहीं ठौर ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#9"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_10",
+      "order": 10,
+      "doha_number": 10,
+      "title": "दोहा 10",
+      "source_ref": "HindiDoheBhagatKabir.html#10",
+      "lines": [
+        "कबीरा धीरज के धरे, हाथी मन भर खाय ।",
+        "टूट एक के कारने, स्वान घरै घर जाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#10"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_11",
+      "order": 11,
+      "doha_number": 11,
+      "title": "दोहा 11",
+      "source_ref": "HindiDoheBhagatKabir.html#11",
+      "lines": [
+        "कबीरा सोया क्या करे, उठि न भजे भगवान ।",
+        "जम जब घर ले जायेंगे, पड़ी रहेगी म्यान ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#11"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_12",
+      "order": 12,
+      "doha_number": 12,
+      "title": "दोहा 12",
+      "source_ref": "HindiDoheBhagatKabir.html#12",
+      "lines": [
+        "कहता तो बहुत मिला, गहता मिला न कोय ।",
+        "सो कहता वह जान दे, जो नहिं गहता होय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#12"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_13",
+      "order": 13,
+      "doha_number": 13,
+      "title": "दोहा 13",
+      "source_ref": "HindiDoheBhagatKabir.html#13",
+      "lines": [
+        "कहना सो कह दिया, अब कुछ कहा न जाय ।",
+        "एक रहा दूजा गया, दरिया लहर समाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#13"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_14",
+      "order": 14,
+      "doha_number": 14,
+      "title": "दोहा 14",
+      "source_ref": "HindiDoheBhagatKabir.html#14",
+      "lines": [
+        "कामी, क्रोधी, लालची, इनसे भक्ति न होय ।",
+        "भक्ति करे कोइ सूरमा, जाति वरन कुल खोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#14"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_15",
+      "order": 15,
+      "doha_number": 15,
+      "title": "दोहा 15",
+      "source_ref": "HindiDoheBhagatKabir.html#15",
+      "lines": [
+        "काया काठी काल घुन, जतन-जतन सो खाय ।",
+        "काया वैद ईश बस, मर्म न काहू पाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#15"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_16",
+      "order": 16,
+      "doha_number": 16,
+      "title": "दोहा 16",
+      "source_ref": "HindiDoheBhagatKabir.html#16",
+      "lines": [
+        "काल करे सो आज कर, आज करे सो अब ।",
+        "पल में प्रलय होएगी, बहुरि करेगा कब ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#16"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_17",
+      "order": 17,
+      "doha_number": 17,
+      "title": "दोहा 17",
+      "source_ref": "HindiDoheBhagatKabir.html#17",
+      "lines": [
+        "कुटिल वचन सबसे बुरा, जारि करे तन छार ।",
+        "साधु वचन जल रूप है, बरसे अमृत धार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#17"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_18",
+      "order": 18,
+      "doha_number": 18,
+      "title": "दोहा 18",
+      "source_ref": "HindiDoheBhagatKabir.html#18",
+      "lines": [
+        "क्या भरोसा देह का, बिनस जात छिन मांहि ।",
+        "साँस-सांस सुमरिन करो और यत्न कुछ नांहि ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#18"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_19",
+      "order": 19,
+      "doha_number": 19,
+      "title": "दोहा 19",
+      "source_ref": "HindiDoheBhagatKabir.html#19",
+      "lines": [
+        "गारी ही सों ऊपजे, कलह कष्ट और मींच ।",
+        "हारि चले सो साधु है, लागि चले सो नींच ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#19"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_20",
+      "order": 20,
+      "doha_number": 20,
+      "title": "दोहा 20",
+      "source_ref": "HindiDoheBhagatKabir.html#20",
+      "lines": [
+        "गुरु गोविन्द दोनों खड़े, काके लागूं पाँय ।",
+        "बलिहारी गुरु आपनो, गोविंद दियो बताय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#20"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_21",
+      "order": 21,
+      "doha_number": 21,
+      "title": "दोहा 21",
+      "source_ref": "HindiDoheBhagatKabir.html#21",
+      "lines": [
+        "छिन ही चढ़े छिन उतरे, सो तो प्रेम न होय ।",
+        "अघट प्रेम पिंजरे बसे, प्रेम कहावे सोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#21"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_22",
+      "order": 22,
+      "doha_number": 22,
+      "title": "दोहा 22",
+      "source_ref": "HindiDoheBhagatKabir.html#22",
+      "lines": [
+        "छीर रूप सतनाम है, नीर रूप व्यवहार ।",
+        "हंस रूप कोई साधु है, सत का छाननहार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#22"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_23",
+      "order": 23,
+      "doha_number": 23,
+      "title": "दोहा 23",
+      "source_ref": "HindiDoheBhagatKabir.html#23",
+      "lines": [
+        "जग में बैरी कोई नहीं, जो मन शीतल होय ।",
+        "यह आपा जो डाल दे, दया करे सब कोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#23"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_24",
+      "order": 24,
+      "doha_number": 24,
+      "title": "दोहा 24",
+      "source_ref": "HindiDoheBhagatKabir.html#24",
+      "lines": [
+        "जब मैं था तब गुरु नहीं, अब गुरु हैं मैं नाय ।",
+        "प्रेम गली अति साँकरी, ता में दो न समाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#24"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_25",
+      "order": 25,
+      "doha_number": 25,
+      "title": "दोहा 25",
+      "source_ref": "HindiDoheBhagatKabir.html#25",
+      "lines": [
+        "जब लग नाता जगत का, तब लग भक्ति न होय ।",
+        "नाता तोड़े हरि भजे, भगत कहावे सोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#25"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_26",
+      "order": 26,
+      "doha_number": 26,
+      "title": "दोहा 26",
+      "source_ref": "HindiDoheBhagatKabir.html#26",
+      "lines": [
+        "जब लगि भगति सकाम है, तब लग निष्फल सेव ।",
+        "कह कबीर वह क्यों मिले, निष्कामी तज देव ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#26"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_27",
+      "order": 27,
+      "doha_number": 27,
+      "title": "दोहा 27",
+      "source_ref": "HindiDoheBhagatKabir.html#27",
+      "lines": [
+        "जब ही नाम हिरदे धरा, भया पाप का नाश ।",
+        "मानो चिंगारी आग की, परी पुरानी घास ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#27"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_28",
+      "order": 28,
+      "doha_number": 28,
+      "title": "दोहा 28",
+      "source_ref": "HindiDoheBhagatKabir.html#28",
+      "lines": [
+        "जब ही नाम ह्रदय धरयो, भयो पाप का नाश ।",
+        "मानो चिनगी अग्नि की, परि पुरानी घास ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#28"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_29",
+      "order": 29,
+      "doha_number": 29,
+      "title": "दोहा 29",
+      "source_ref": "HindiDoheBhagatKabir.html#29",
+      "lines": [
+        "जल ज्यों प्यारा माहरी, लोभी प्यारा दाम ।",
+        "माता प्यारा बारका, भगति प्यारा नाम ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#29"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_30",
+      "order": 30,
+      "doha_number": 30,
+      "title": "दोहा 30",
+      "source_ref": "HindiDoheBhagatKabir.html#30",
+      "lines": [
+        "जहाँ आपा तहाँ आपदा, जहाँ संशय तहाँ रोग ।",
+        "कह कबीर यह क्यों मिटें, चारों दीर्घ रोग ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#30"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_31",
+      "order": 31,
+      "doha_number": 31,
+      "title": "दोहा 31",
+      "source_ref": "HindiDoheBhagatKabir.html#31",
+      "lines": [
+        "जहाँ दया तहाँ धर्म है, जहाँ लोभ तहाँ पाप ।",
+        "जहाँ क्रोध तहाँ पाप है, जहाँ क्षमा तहाँ आप ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#31"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_32",
+      "order": 32,
+      "doha_number": 32,
+      "title": "दोहा 32",
+      "source_ref": "HindiDoheBhagatKabir.html#32",
+      "lines": [
+        "जा कारण जग ढूंढिया, सो तो घट ही माहिं ।",
+        "परदा दिया भरम का, ताते सूझे नाहिं ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#32"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_33",
+      "order": 33,
+      "doha_number": 33,
+      "title": "दोहा 33",
+      "source_ref": "HindiDoheBhagatKabir.html#33",
+      "lines": [
+        "जागन में सोवन करे, साधन में लौ लाय ।",
+        "सूरत डोर लागी रहे, तार टूट नाहिं जाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#33"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_34",
+      "order": 34,
+      "doha_number": 34,
+      "title": "दोहा 34",
+      "source_ref": "HindiDoheBhagatKabir.html#34",
+      "lines": [
+        "जाति न पूछो साधु की, पूछि लीजिए ज्ञान ।",
+        "मोल करो तलवार का, पड़ी रहन दो म्यान ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#34"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_35",
+      "order": 35,
+      "doha_number": 35,
+      "title": "दोहा 35",
+      "source_ref": "HindiDoheBhagatKabir.html#35",
+      "lines": [
+        "जो तोको कांटा बुवे, ताहि बोय तू फूल ।",
+        "तोको फूल के फूल है, वाको है त्रिशूल ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#35"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_36",
+      "order": 36,
+      "doha_number": 36,
+      "title": "दोहा 36",
+      "source_ref": "HindiDoheBhagatKabir.html#36",
+      "lines": [
+        "ज्यों तिल मांही तेल है, ज्यों चकमक में आग ।",
+        "तेरा सांई तुझमें है, जाग सके तो जाग ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#36"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_37",
+      "order": 37,
+      "doha_number": 37,
+      "title": "दोहा 37",
+      "source_ref": "HindiDoheBhagatKabir.html#37",
+      "lines": [
+        "तन बोहत मन काग है, लक्ष योजन उड़ जाय ।",
+        "कबहु के धर्म अगम दयी, कबहुं गगन समाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#37"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_38",
+      "order": 38,
+      "doha_number": 38,
+      "title": "दोहा 38",
+      "source_ref": "HindiDoheBhagatKabir.html#38",
+      "lines": [
+        "तब लग तारा जगमगे, जब लग उगे न सूर ।",
+        "तब लग जीव जग कर्मवश, ज्यों लग ज्ञान न पूर ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#38"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_39",
+      "order": 39,
+      "doha_number": 39,
+      "title": "दोहा 39",
+      "source_ref": "HindiDoheBhagatKabir.html#39",
+      "lines": [
+        "तिनका कबहुँ न निंदिये, जो पाँयन तर होय ।",
+        "कबहुँ उड़ आँखिन परे, पीर घनेरी होय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#39"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_40",
+      "order": 40,
+      "doha_number": 40,
+      "title": "दोहा 40",
+      "source_ref": "HindiDoheBhagatKabir.html#40",
+      "lines": [
+        "तीरथ गये ते एक फल, सन्त मिले फल चार ।",
+        "सत्गुरु मिले अनेक फल, कहे कबीर विचार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#40"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_41",
+      "order": 41,
+      "doha_number": 41,
+      "title": "दोहा 41",
+      "source_ref": "HindiDoheBhagatKabir.html#41",
+      "lines": [
+        "तेरा साँई तुझमें है, ज्यों पहुपन में बास ।",
+        "कस्तूरी का हिरन ज्यों, फिर-फिर ढ़ूँढ़त घास ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#41"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_42",
+      "order": 42,
+      "doha_number": 42,
+      "title": "दोहा 42",
+      "source_ref": "HindiDoheBhagatKabir.html#42",
+      "lines": [
+        "दया कौन पर कीजिये, का पर निर्दय होय ।",
+        "सांई के सब जीव हैं, कीरी कुंजर दोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#42"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_43",
+      "order": 43,
+      "doha_number": 43,
+      "title": "दोहा 43",
+      "source_ref": "HindiDoheBhagatKabir.html#43",
+      "lines": [
+        "दस द्वारे का पिंजरा, ता में पंछी कौन ।",
+        "रहे को अचरज है, गए अचम्भा कौन ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#43"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_44",
+      "order": 44,
+      "doha_number": 44,
+      "title": "दोहा 44",
+      "source_ref": "HindiDoheBhagatKabir.html#44",
+      "lines": [
+        "दान दिए धन ना घटे, नदी न घटे नीर ।",
+        "अपनी आँखों देख लो, यों कह गए कबीर ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#44"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_45",
+      "order": 45,
+      "doha_number": 45,
+      "title": "दोहा 45",
+      "source_ref": "HindiDoheBhagatKabir.html#45",
+      "lines": [
+        "दिल का महरम ना मिला, जो मिला सो गर्जी ।",
+        "कह कबीर आसमान फटा, क्योंकर सीवे दर्जी ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#45"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_46",
+      "order": 46,
+      "doha_number": 46,
+      "title": "दोहा 46",
+      "source_ref": "HindiDoheBhagatKabir.html#46",
+      "lines": [
+        "दुख में सुमरिन सब करे, सुख में करे न कोय ।",
+        "जो सुख में सुमरिन करे, दुख काहे को होय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#46"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_47",
+      "order": 47,
+      "doha_number": 47,
+      "title": "दोहा 47",
+      "source_ref": "HindiDoheBhagatKabir.html#47",
+      "lines": [
+        "दुर्बल को न सताइए, जाकी मोटी हाय ।",
+        "बिना जीभ की हाय से, लोह भस्म हो जाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#47"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_48",
+      "order": 48,
+      "doha_number": 48,
+      "title": "दोहा 48",
+      "source_ref": "HindiDoheBhagatKabir.html#48",
+      "lines": [
+        "दुर्लभ मानुष जन्म है, होय न बारम्बार ।",
+        "तरुवर ज्यों पत्ता झड़े, बहुरि न लागे डार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#48"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_49",
+      "order": 49,
+      "doha_number": 49,
+      "title": "दोहा 49",
+      "source_ref": "HindiDoheBhagatKabir.html#49",
+      "lines": [
+        "धीरे-धीरे रे मना, धीरे सब कुछ होय ।",
+        "माली सींचे सौ घड़ा, ॠतु आए फल होय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#49"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_50",
+      "order": 50,
+      "doha_number": 50,
+      "title": "दोहा 50",
+      "source_ref": "HindiDoheBhagatKabir.html#50",
+      "lines": [
+        "नहीं शीतल है चन्द्रमा, हिंम नहीं शीतल होय ।",
+        "कबीरा शीतल सन्त जन, नाम सनेही सोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#50"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_51",
+      "order": 51,
+      "doha_number": 51,
+      "title": "दोहा 51",
+      "source_ref": "HindiDoheBhagatKabir.html#51",
+      "lines": [
+        "नींद निशानी मौत की, उठ कबीरा जाग ।",
+        "और रसायन छांड़ि के, नाम रसायन लाग ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#51"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_52",
+      "order": 52,
+      "doha_number": 52,
+      "title": "दोहा 52",
+      "source_ref": "HindiDoheBhagatKabir.html#52",
+      "lines": [
+        "पतिवृता मैली भली, काली कुचल कुरूप ।",
+        "पतिवृता के रूप पर, वारो कोटि सरूप ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#52"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_53",
+      "order": 53,
+      "doha_number": 53,
+      "title": "दोहा 53",
+      "source_ref": "HindiDoheBhagatKabir.html#53",
+      "lines": [
+        "प्रेम न बाड़ी ऊपजै, प्रेम न हाट बिकाय ।",
+        "राजा-परजा जेहि रुचें, शीश देई ले जाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#53"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_54",
+      "order": 54,
+      "doha_number": 54,
+      "title": "दोहा 54",
+      "source_ref": "HindiDoheBhagatKabir.html#54",
+      "lines": [
+        "प्रेम प्याला जो पिये, शीश दक्षिणा देय ।",
+        "लोभी शीश न दे सके, नाम प्रेम का लेय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#54"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_55",
+      "order": 55,
+      "doha_number": 55,
+      "title": "दोहा 55",
+      "source_ref": "HindiDoheBhagatKabir.html#55",
+      "lines": [
+        "पाँच पहर धन्धे गया, तीन पहर गया सोय ।",
+        "एक पहर हरि नाम बिन, मुक्ति कैसे होय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#55"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_56",
+      "order": 56,
+      "doha_number": 56,
+      "title": "दोहा 56",
+      "source_ref": "HindiDoheBhagatKabir.html#56",
+      "lines": [
+        "फल कारण सेवा करे, करे न मन से काम ।",
+        "कहे कबीर सेवक नहीं, चाहै चौगुना दाम ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#56"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_57",
+      "order": 57,
+      "doha_number": 57,
+      "title": "दोहा 57",
+      "source_ref": "HindiDoheBhagatKabir.html#57",
+      "lines": [
+        "फूटी आँख विवेक की, लखे ना सन्त असन्त ।",
+        "जाके संग दस-बीस हैं, ताको नाम महन्त ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#57"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_58",
+      "order": 58,
+      "doha_number": 58,
+      "title": "दोहा 58",
+      "source_ref": "HindiDoheBhagatKabir.html#58",
+      "lines": [
+        "बलिहारी गुरु आपनो, घड़ी-घड़ी सौ सौ बार ।",
+        "मानुष से देवता किया करत न लागी बार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#58"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_59",
+      "order": 59,
+      "doha_number": 59,
+      "title": "दोहा 59",
+      "source_ref": "HindiDoheBhagatKabir.html#59",
+      "lines": [
+        "बाजीगर का बांदरा, ऐसा जीव मन के साथ ।",
+        "नाना नाच दिखाय कर, राखे अपने साथ ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#59"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_60",
+      "order": 60,
+      "doha_number": 60,
+      "title": "दोहा 60",
+      "source_ref": "HindiDoheBhagatKabir.html#60",
+      "lines": [
+        "बानी से पह्चानिये, साम चोर की घात ।",
+        "अन्दर की करनी से सब, निकले मुँह कई बात ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#60"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_61",
+      "order": 61,
+      "doha_number": 61,
+      "title": "दोहा 61",
+      "source_ref": "HindiDoheBhagatKabir.html#61",
+      "lines": [
+        "बाहर क्या दिखलाईए, अन्तर जपिए राम ।",
+        "कहा काज संसार से, तुझे धनी से काम ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#61"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_62",
+      "order": 62,
+      "doha_number": 62,
+      "title": "दोहा 62",
+      "source_ref": "HindiDoheBhagatKabir.html#62",
+      "lines": [
+        "बैद मुआ रोगी मुआ, मुआ सकल संसार ।",
+        "एक कबीरा ना मुआ, जेहि के राम अधार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#62"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_63",
+      "order": 63,
+      "doha_number": 63,
+      "title": "दोहा 63",
+      "source_ref": "HindiDoheBhagatKabir.html#63",
+      "lines": [
+        "भक्ति गेंद चौगान की, भावे कोई ले जाय ।",
+        "कह कबीर कुछ भेद नाहिं, कहां रंक कहां राय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#63"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_64",
+      "order": 64,
+      "doha_number": 64,
+      "title": "दोहा 64",
+      "source_ref": "HindiDoheBhagatKabir.html#64",
+      "lines": [
+        "माटी कहे कुम्हार से, तू क्या रौंदे मोहि ।",
+        "इक दिन ऐसा आएगा, मैं रौंदूंगी तोहि ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#64"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_65",
+      "order": 65,
+      "doha_number": 65,
+      "title": "दोहा 65",
+      "source_ref": "HindiDoheBhagatKabir.html#65",
+      "lines": [
+        "माया छाया एक सी, बिरला जाने कोय ।",
+        "भगतां के पीछे लगे, सम्मुख भागे सोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#65"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_66",
+      "order": 66,
+      "doha_number": 66,
+      "title": "दोहा 66",
+      "source_ref": "HindiDoheBhagatKabir.html#66",
+      "lines": [
+        "माया मरी न मन मरा, मर-मर गए शरीर ।",
+        "आशा तृष्णा न मरी, कह गए दास कबीर ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#66"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_67",
+      "order": 67,
+      "doha_number": 67,
+      "title": "दोहा 67",
+      "source_ref": "HindiDoheBhagatKabir.html#67",
+      "lines": [
+        "मार्ग चलते जो गिरा, ताकों नाहि दोष ।",
+        "जो कबिरा बैठा रहे, तो सिर करड़े दोष ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#67"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_68",
+      "order": 68,
+      "doha_number": 68,
+      "title": "दोहा 68",
+      "source_ref": "HindiDoheBhagatKabir.html#68",
+      "lines": [
+        "माला फेरत जुग भया, फिरा न मन का फेर ।",
+        "कर का मन का डार दे, मन का मनका फेर ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#68"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_69",
+      "order": 69,
+      "doha_number": 69,
+      "title": "दोहा 69",
+      "source_ref": "HindiDoheBhagatKabir.html#69",
+      "lines": [
+        "माँगन मरण समान है, मति माँगो कोई भीख ।",
+        "माँगन से मरना भला, यह सतगुरु की सीख ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#69"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_70",
+      "order": 70,
+      "doha_number": 70,
+      "title": "दोहा 70",
+      "source_ref": "HindiDoheBhagatKabir.html#70",
+      "lines": [
+        "मैं अपराधी जन्म का, नख-सिख भरा विकार ।",
+        "तुम दाता दु:ख भंजना, मेरी करो सम्हार ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#70"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_71",
+      "order": 71,
+      "doha_number": 71,
+      "title": "दोहा 71",
+      "source_ref": "HindiDoheBhagatKabir.html#71",
+      "lines": [
+        "रात गंवाई सोय के, दिवस गंवाया खाय ।",
+        "हीरा जन्म अमोल है, कौड़ी बदले जाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#71"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_72",
+      "order": 72,
+      "doha_number": 72,
+      "title": "दोहा 72",
+      "source_ref": "HindiDoheBhagatKabir.html#72",
+      "lines": [
+        "लागी लगन छूटे नाहिं, जीभ चोंच जरि जाय ।",
+        "मीठा कहा अंगार में, जाहि चकोर चबाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#72"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_73",
+      "order": 73,
+      "doha_number": 73,
+      "title": "दोहा 73",
+      "source_ref": "HindiDoheBhagatKabir.html#73",
+      "lines": [
+        "लूट सके तो लूट ले, राम नाम की लूट ।",
+        "पाछे फिरे पछताओगे, प्राण जाहिं जब छूट ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#73"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_74",
+      "order": 74,
+      "doha_number": 74,
+      "title": "दोहा 74",
+      "source_ref": "HindiDoheBhagatKabir.html#74",
+      "lines": [
+        "शीलवन्त सबसे बड़ा, सब रतनन की खान ।",
+        "तीन लोक की सम्पदा, रही शील में आन ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#74"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_75",
+      "order": 75,
+      "doha_number": 75,
+      "title": "दोहा 75",
+      "source_ref": "HindiDoheBhagatKabir.html#75",
+      "lines": [
+        "सब ते लघुताई भली, लघुता ते सब होय ।",
+        "जैसे दूज का चन्द्रमा, शीश नवे सब कोय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#75"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_76",
+      "order": 76,
+      "doha_number": 76,
+      "title": "दोहा 76",
+      "source_ref": "HindiDoheBhagatKabir.html#76",
+      "lines": [
+        "साईं इतना दीजिये, जा में कुटुम समाय ।",
+        "मैं भी भूखा न रहूँ, साधु ना भूखा जाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#76"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_77",
+      "order": 77,
+      "doha_number": 77,
+      "title": "दोहा 77",
+      "source_ref": "HindiDoheBhagatKabir.html#77",
+      "lines": [
+        "साधु ऐसा चाहिए, जैसा सूप सुभाय ।",
+        "सार-सार को गहि रहे, थोथ देइ उड़ाय ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#77"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_78",
+      "order": 78,
+      "doha_number": 78,
+      "title": "दोहा 78",
+      "source_ref": "HindiDoheBhagatKabir.html#78",
+      "lines": [
+        "सुख में सुमरिन ना किया, दु:ख में किया याद ।",
+        "कह कबीर ता दास की, कौन सुने फरियाद ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#78"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_79",
+      "order": 79,
+      "doha_number": 79,
+      "title": "दोहा 79",
+      "source_ref": "HindiDoheBhagatKabir.html#79",
+      "lines": [
+        "सुख सागर का शील है, कोई न पावे थाह ।",
+        "शब्द बिना साधु नहीं, द्रव्य बिना नहीं शाह ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#79"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_80",
+      "order": 80,
+      "doha_number": 80,
+      "title": "दोहा 80",
+      "source_ref": "HindiDoheBhagatKabir.html#80",
+      "lines": [
+        "सुमरित सुरत जगाय कर, मुख से कछु न बोल ।",
+        "बाहर का पट बन्द कर, अन्दर का पट खोल ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#80"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_81",
+      "order": 81,
+      "doha_number": 81,
+      "title": "दोहा 81",
+      "source_ref": "HindiDoheBhagatKabir.html#81",
+      "lines": [
+        "सुमरिन में मन लाइए, जैसे नाद कुरंग ।",
+        "कहै कबीर बिसरे नहीं, प्रान तजे तेहि संग ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#81"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_82",
+      "order": 82,
+      "doha_number": 82,
+      "title": "दोहा 82",
+      "source_ref": "HindiDoheBhagatKabir.html#82",
+      "lines": [
+        "सोया साधु जगाइए, करे नाम का जाप ।",
+        "यह तीनों सोते भले, साकित सिंह और साँप ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#82"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_83",
+      "order": 83,
+      "doha_number": 83,
+      "title": "दोहा 83",
+      "source_ref": "HindiDoheBhagatKabir.html#83",
+      "lines": [
+        "संत ही ते सत बांटई, रोटी में ते टूक ।",
+        "कहे कबीर ता दास को, कबहूँ न आवे चूक ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#83"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    },
+    {
+      "composition_id": "popular_doha_84",
+      "order": 84,
+      "doha_number": 84,
+      "title": "दोहा 84",
+      "source_ref": "HindiDoheBhagatKabir.html#84",
+      "lines": [
+        "हीरा वहाँ न खोलिये, जहाँ कुंजड़ों की हाट ।",
+        "बांधो चुप की पोटरी, लागहु अपनी बाट ॥"
+      ],
+      "end_marker": null,
+      "sources": [
+        {
+          "collection": "popular_doha",
+          "ref": "HindiDoheBhagatKabir.html#84"
+        }
+      ],
+      "scope": "supplemental_popular",
+      "notes": [],
+      "variants": []
+    }
+  ],
+  "scope": "supplemental_popular",
+  "selection_note": "Popular selection (curated, not complete/exhaustive)",
+  "main_count": 84,
+  "main_line_count": 168
+}

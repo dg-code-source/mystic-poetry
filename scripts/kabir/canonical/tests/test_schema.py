@@ -92,6 +92,11 @@ class SchemaTests(unittest.TestCase):
         with self.assertRaises(schema.SchemaError):
             schema.validate_work(work)
 
+        work = copy.deepcopy(self.golden)
+        work["compositions"][0]["scope"] = "not-a-scope"
+        with self.assertRaises(schema.SchemaError):
+            schema.validate_work(work)
+
     def test_missing_sources_rejected(self):
         work = copy.deepcopy(self.golden)
         del work["sources"]
