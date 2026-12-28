@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 1 in progress (`8/9` steps; `12/42` total); 1.8 complete
-- **Current phase:** Phase 1 — Deterministic source extraction
-- **Current step:** `1.8` Extraction audit complete; next `1.9` Checkpoint 1
-- **Step status:** `1.1`–`1.8` `[x]` done; `1.9` `[ ]` pending
-- **Next action:** execute `1.9` checkpoint (verify raw extraction counts, commit/push, stop for user review especially final sakhi count and pad/ramaini boundaries)
-- **Blockers:** none
+- **Overall state:** Phase 1 complete (`9/9` steps; `13/42` total); Checkpoint 1 passed — awaiting user review before Phase 2
+- **Current phase:** Phase 1 — Deterministic source extraction (complete)
+- **Current step:** `1.9` Checkpoint 1 complete; awaiting review before `2.1`
+- **Step status:** `1.1`–`1.9` `[x]` done; Phase 2 pending review
+- **Next action:** stop for user review of Phase 1 raw extraction counts (especially final sakhi count 807 and pad/ramaini boundaries); after approval, execute `2.1` crosswalk SGGS ↔ Parishisht ↔ Granthavali
+- **Blockers:** none — stopped at Phase 1 checkpoint for user review
 - **Last updated:** 2026-12-28
-- **Working tree note:** Phase 1.8 changes committed and pushed to `origin/main`; raw rerun byte-identical with audit PASS; published data/content untouched; next step 1.9 checkpoint pending
+- **Working tree note:** Phase 1.9 checkpoint committed and pushed to `origin/main`; all 8 raw collections deterministic and audit PASS; published data/content untouched; working tree clean
 
 ### Pause / Resume Protocol
 
@@ -38,13 +38,13 @@
 | Phase | Done | Total | State |
 |---|---:|---:|---|
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
-| Phase 1 — Source extraction | 8 | 9 | In progress (1.1–1.8 done) |
-| Phase 2 — Reconciliation & census | 0 | 4 | Pending |
+| Phase 1 — Source extraction | 9 | 9 | Complete — committed/pushed; checkpoint 1 awaiting review |
+| Phase 2 — Reconciliation & census | 0 | 4 | Pending review |
 | Phase 3 — Curated content migration/completion | 0 | 11 | Pending |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **12** | **42** | **In progress** |
+| **Total** | **13** | **42** | **In progress (Phase 1 complete)** |
 
 ---
 
@@ -91,6 +91,7 @@
 - **Totals:** 8 collections · 2,110 records · 9,536 main lines · 209 notes · 141 variants · 5 frontmatter entries · 85 source-file references (83 unique cached HTML files) · 2,564,172 bytes · aggregate checksum `f1291373b312d86b69b0e84d4a1ff7333519b8d36c9f228584856e1072839c54`.
 - **Checks:** collections/metadata/counts/reported_counts/source_hashes/schema/deterministic/artifacts_fresh all PASS; `html_leakage=0`, `nav_leakage=0`, `unbalanced_markers=0`. The two documented non-standard source marker forms (Gauri #144 `।144॥` and Chitavani #30 `30॥`) are explicitly tolerated; no other marker anomalies.
 - **Counts detail:** sggs_saloks 245 = 243 canonical + 2 supplemental; gv_pad 404 main across 17 raags (+4 Kha-prati extra-pad variants, 29 notes); gv_sakhi 807 main across 59 angs; gv_ramaini 7 sections / 541 lines; pad_parishisht 221 pads / 1,739 lines / 1 note; sakhi_parishisht 192 entries / 384 lines / 0 notes; popular_dohas 84 supplemental / 168 lines.
+- **Checkpoint 1 (Step 1.9):** PASS — all eight raw collections verified deterministically with audit PASS, full suite 77 OK (3 expected legacy failures), rerun raw hashes byte-identical, published data/content baseline hashes unchanged; **stopped for user review** before Phase 2. Review focus: final Granthavali sakhi count **807** across 59 angs (806 two-line + Besaas #1 six-line; 177 notes and 137 variants separated; legacy 935 is not a target) and pad/ramaini boundaries (404 pads across 17 raags incl. full 23-line Suho; 7 non-cumulative Ramainis / 541 lines with repeated Suho excluded; Gauri #144 `।144॥` and Dhanasri #403 `॥403॥` markers preserved).
 
 ---
 
@@ -115,7 +116,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - [x] **1.6** Parishisht extraction: PP 221 numbered pads + SP 192 numbered entries with notes preserved; tests.
 - [x] **1.7** Popular dohas freeze: verify/extract 84, mark supplemental scope, no expansion; tests.
 - [x] **1.8** Extraction audit: report counts/checksums, deterministic rerun no diff, scan for HTML/nav leakage and marker balance.
-- [ ] **1.9** Checkpoint 1: raw extraction counts verified, committed/pushed, stop for user review (especially final sakhi count and pad/ramaini boundaries).
+- [x] **1.9** Checkpoint 1: raw extraction counts verified, committed/pushed, stop for user review (especially final sakhi count and pad/ramaini boundaries).
 
 ### Phase 2 — Reconciliation, deduplication, and frozen census
 
@@ -180,3 +181,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-28 | 1.6 | Done | Added Parishisht target line/note constants to `schema.py`, golden fixture, and schema tests; extended `extract_sources.py` with deterministic Pad-Parishisht and Sakhi-Parishisht extraction and added `test_extract_parishisht.py`; generated `data/kabir/canonical/raw/pad_parishisht.json` → 221 numbered pads in order with 1,739 main verse lines, editorial intro preserved separately, and 1 embedded `टिप्पणी` note separated from verse and attached to pad 133 (`note-L1178`); generated `data/kabir/canonical/raw/sakhi_parishisht.json` → 192 numbered two-line entries with 384 main lines, editorial intro preserved separately, 0 notes; all source lines accounted once, no HTML/nav leakage, source hashes frozen. Focused 7 tests OK; full suite 66 OK (expected failures=3); `py_compile` / `git diff --check` PASS; rerun byte-identical (`pad_parishisht` `fa093b8c…`, `sakhi_parishisht` `3e3da7ac…`); baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). |
 | 2026-12-28 | 1.7 | Done | Added optional composition `scope` validation to `schema.py` and extended `test_schema.py`; extended `extract_sources.py` with deterministic extractor for the cached popular doha source (`HindiDoheBhagatKabir.html`, headings/alphabet labels removed as navigation chrome) and added `test_extract_popular_dohas.py`; generated `data/kabir/canonical/raw/popular_dohas.json` → 84 two-line dohas / 168 lines in source order with `scope: supplemental_popular` on document and every record, `selection_note: Popular selection (curated, not complete/exhaustive)`, no expansion, all extracted lines verified identical to the 84 current published dohas, no HTML/nav leakage; 1 source hash frozen. Focused 4 tests OK; full suite 70 OK (expected failures=3); `py_compile` / `git diff --check` PASS; rerun byte-identical (`3c70c5ae…`); baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). |
 | 2026-12-28 | 1.8 | Done | Added deterministic extraction audit report and hygiene scanners to `extract_sources.py` (counts/targets/checksums/source-hash verification/determinism/artifact-match, HTML/nav leakage scan, numeric marker balance scan) and added `test_extraction_audit.py`; audit recorded in tracker section `Phase 1 Extraction Audit (Step 1.8)` with 8 collections, 2,110 records, 9,536 main lines, 209 notes, 141 variants, 85 source refs (83 unique), aggregate SHA-256 `f1291373…`; all checks PASS, `html_leakage=0`, `nav_leakage=0`, `unbalanced_markers=0`. Focused 7 tests OK; full suite 77 OK (expected failures=3); `py_compile` / `git diff --check` PASS; extraction rerun raw JSON hashes byte-identical; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). |
+| 2026-12-28 | 1.9 | Done | Checkpoint 1: verified all 8 raw collections (2,110 records, 9,536 main lines, 209 notes, 141 variants; aggregate SHA-256 `f1291373…`) via `python3 -m scripts.kabir.canonical.extract_sources` → audit PASS, rerun raw JSON hashes byte-identical; full suite 77 OK (expected failures=3); `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). Confirmed review focus: final sakhi count 807 across 59 angs; 404 pads across 17 raags incl. full 23-line Suho; 7 non-cumulative Ramainis / 541 lines excluding repeated Suho; Parishisht 221/1,739/1 and 192/384/0; 84 supplemental popular dohas. Committed and pushed to `origin/main`; stopped for user review before Phase 2. |
