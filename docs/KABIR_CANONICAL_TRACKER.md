@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 2 in progress (`3/4` steps; `16/42` total); Phase 1 complete and Checkpoint 1 reviewed; Phase 2.1 crosswalk, Phase 2.2 PP-only dispositions, and Phase 2.3 frozen census/reader-work mapping complete
+- **Overall state:** Phase 2 complete (`4/4` steps; `17/42` total); Checkpoint 2 verified and committed/pushed; awaiting user review before Phase 3
 - **Current phase:** Phase 2 — Reconciliation, deduplication, and frozen census
-- **Current step:** `2.3` complete; next `2.4`
-- **Step status:** `2.1`–`2.3` `[x]` done; `2.4` pending
-- **Next action:** execute `2.4` — Checkpoint 2: verify approved reconciliation/census, commit/push, and stop for user review before Phase 3
-- **Blockers:** none
+- **Current step:** `2.4` complete (Checkpoint 2); Phase 2 complete
+- **Step status:** `2.1`–`2.4` `[x]` done; Phase 3 pending
+- **Next action:** user review of Checkpoint 2 (frozen reconciliation/census; 49 unique PP grouped as `kabir_pad_18`; manifest 563 works / 1,746 compositions); after approval, execute `3.1`
+- **Blockers:** none (awaiting Checkpoint 2 user approval before Phase 3)
 - **Last updated:** 2026-12-29
-- **Working tree note:** Phase 2.3 changes included in step commit (schema, reconciliation generator/artifact, tests/fixture, tracker); raw collections and extraction audit unchanged/deterministic; published data/content untouched
+- **Working tree note:** Step 2.4 checkpoint tracker update only; Phase 2 code/artifact committed and pushed through `a43bbe2`; raw collections and published data/content untouched
 
 ### Pause / Resume Protocol
 
@@ -39,12 +39,12 @@
 |---|---:|---:|---|
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
 | Phase 1 — Source extraction | 9 | 9 | Complete — committed/pushed; checkpoint 1 awaiting review |
-| Phase 2 — Reconciliation & census | 3 | 4 | In progress — step 2.3 complete |
+| Phase 2 — Reconciliation & census | 4 | 4 | Complete — committed/pushed; Checkpoint 2 awaiting user review |
 | Phase 3 — Curated content migration/completion | 0 | 11 | Pending |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **16** | **42** | **In progress (Phase 2.3 complete)** |
+| **Total** | **17** | **42** | **Checkpoint 2 awaiting user review** |
 
 ---
 
@@ -121,6 +121,12 @@
 - **Published-volume plan (6 volumes):** No 7th volume; keep the 6 existing Markdown files and put the 49 unique PP pads as a clearly labeled `Pad-Parishisht` appendix section inside `content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md` (Pad volume claim: 17 GV raag works / 404 main pads / 2,907 lines + 1 grouped `kabir_pad_18` work / 49 unique pads / 339 lines / 1 note = 18 pad works, 453 compositions, 3,246 lines). Frozen volume/README claims: Shabad 150 (includes recovered unnumbered #26; 1,689 lines); Salok 243 canonical (239 Kabir + 4 attributed: Nama 212/213, Guru Amar Das 220, Ravidas 242) + 2 supplemental appendix (486+4=490 lines); Doha 84 supplemental popular outside canonical counts (168 lines); Ramaini 7 canonical (541 lines; Suho published once as `kabir_pad_16`); Sakhi 59 ang works / 807 main sakhis (806 two-line + Besaas #1 six-line; 1,618 lines) with 177 notes and 137 variants separated.
 - **README/site-wide claims frozen for Phase 5:** Kabir heading/summary **563** works / **1,746** compositions; README archive total **1,674** (`1,673 - 562 + 563`); hub `total_compositions` **1,692** (`1,691 - 562 + 563`); sync targets `README.md`, `data/hub_manifest.js`, `assets/js/app.js`, `index.html`. Legacy claims replaced: 562 works → 563; 149 shabads → 150; 245-as-one-canonical-saloks → 243 canonical + 2 appendix; 8 ramainis → 7; 935 sakhis → 807 main sakhis/59 angs; 407 pads → 404 GV pads/17 raags + 49 unique PP pads/`kabir_pad_18`.
 
+### Checkpoint 2 (Step 2.4)
+
+- **Verification:** `python3 -m scripts.kabir.canonical.reconcile` PASS and deterministic byte-identical (`reconciliation.json` SHA-256 `3dd4815e4cd3f1a1102250b8a45b6e5603df09be2273751bbc9c445e702419dd`); full canonical suite **104 OK (expected failures=3)**; `extract_sources` audit PASS with all raw hashes unchanged; `py_compile` and `git diff --check` PASS; baseline published hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 legacy works, 10,824 lines, 0 failing checks); Step 2.3 committed/pushed as `a43bbe2 feat(kabir): complete Phase 2.3 frozen census` to `origin/main`.
+- **Review focus:** frozen manifest **563 works / 1,746 compositions / 7,752 main lines / 209 notes / 141 variants**; scope counts canonical_core 476 works (1,611 compositions) + parishisht_unique 1 work (49 compositions) + supplemental_sggs_appendix 2 works (2 compositions) + supplemental_popular 84 works (84 compositions); all 49 PP-only unique pads grouped into one new Kabir pad work `kabir_pad_18` (id 18, `parishisht_unique`, 339 lines, 1 retained note) placed in the Pad volume appendix (still 6 volumes); legacy 562 = 561 preserved UIDs + 1 removed duplicate alias (`kabir_ramaini_1` → `kabir_pad_16`) + 2 new UIDs (`kabir_shabad_26`, `kabir_pad_18`) = 563; PP 221 = 172 linked + 49 unique, SP 192/192 linked; six volumes and README archive total 1,674 / hub total 1,692 frozen.
+- **Status:** PASS — **stopped for user review**; do not start Phase 3 until user approves Checkpoint 2.
+
 ---
 
 ## Checklist
@@ -151,7 +157,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - [x] **2.1** Crosswalk SGGS ↔ Parishisht ↔ Granthavali with scored links; verify known invariants.
 - [x] **2.2** Classify 76 PP-only pads with disposition and zero unexplained items; record manual decisions (27 linked + 49 unique_candidate; 0 duplicate/exclude; all notes in `reconciliation.json`).
 - [x] **2.3** Freeze exact census and reader-work mapping (including unique PP additions and final manifest work total).
-- [ ] **2.4** Checkpoint 2: approved reconciliation/census, committed/pushed, stop for user review.
+- [x] **2.4** Checkpoint 2: approved reconciliation/census, committed/pushed, stop for user review.
 
 ### Phase 3 — Curated content migration and completion
 
@@ -213,3 +219,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-28 | 2.1 | Done | Added `scripts/kabir/canonical/reconcile.py` (NFC + consonant skeleton, 3-gram Dice prefilter, `SequenceMatcher`, deterministic JSON writer/validator) and `scripts/kabir/canonical/tests/test_reconcile.py`; generated `data/kabir/canonical/reconciliation.json` SHA-256 `c7d8b6ed7c352b5a2903f5fabe0698317a665afec2a80d0b05e6d4c811da6c1f` (deterministic rerun byte-identical). Invariants: PP→SGGS 145/221 (76 PP-only), SP→SGGS 192/192 (190 canonical + 2 supplemental), salok coverage 190+49 GV variants+4 other-author=243, SGGS→GV pads 33/150, PP→GV direct 38 + bridge 29, #136 no PP/GV match (best GV 0.314465 < 0.5); 2 reviewed salok overrides (11→sadh_7, 46→nindya_1) and metadata variants recorded; full suite 97 OK (expected failures=3); `extract_sources` audit PASS/raw hashes unchanged; `py_compile` and `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). Committed and pushed; next step 2.2. |
 | 2026-12-29 | 2.2 | Done | Added reviewed `PP_ONLY_DISPOSITIONS` table and deterministic `build_pp_only_dispositions`/validation to `scripts/kabir/canonical/reconcile.py`; extended `scripts/kabir/canonical/tests/test_reconcile.py` (new 76-item disposition/tamper tests); regenerated `data/kabir/canonical/reconciliation.json` SHA-256 `416379ffe67f33400e690b4a357c7cee722b8a0dc6ccb3f6fceff1afd70e46a5` (deterministic rerun byte-identical). All 76 PP-only pads resolved: 27 linked (11 direct + 16 manual; includes composite PP 97/207 and expanded ramaini PP 151) + 49 unique_candidate + 0 duplicate_of + 0 exclude; zero unexplained; review notes recorded per item. Full suite 98 OK (expected failures=3); `extract_sources` audit PASS/raw hashes unchanged; `py_compile` and `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). Committed and pushed; next step 2.3. |
 | 2026-12-29 | 2.3 | Done | Added frozen reader census/legacy-UID mapping constants + validation to `scripts/kabir/canonical/schema.py`; added `build_census`/`validate_census`, census section, and manifest invariants to `scripts/kabir/canonical/reconcile.py`; extended `tests/test_schema.py`, `tests/fixtures/golden_targets.json`, and `tests/test_reconcile.py` (census/accounting/mapping/volume/README tests + tamper mutations). Regenerated `data/kabir/canonical/reconciliation.json` SHA-256 `3dd4815e4cd3f1a1102250b8a45b6e5603df09be2273751bbc9c445e702419dd` (deterministic rerun byte-identical). Frozen manifest: 563 works / 1,746 compositions / 7,752 main lines / 209 notes / 141 variants (works by genre 150/245/84/7/59/18; scopes canonical_core 476, parishisht_unique 1, supplemental_sggs_appendix 2, supplemental_popular 84); 49 unique PP pads grouped as `kabir_pad_18` (id 18, `parishisht_unique`) inside Pad volume appendix; legacy 562 = 561 preserved + `kabir_ramaini_1` alias → `kabir_pad_16` + 2 new UIDs (`kabir_shabad_26`, `kabir_pad_18`) = 563; 6 published volumes/claims and README archive 1,674 / hub 1,692 frozen. Full suite **104 OK (expected failures=3)**; `extract_sources` audit PASS/raw hashes unchanged; `py_compile` and `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). Committed and pushed; next step 2.4. |
+| 2026-12-29 | 2.4 | Done | Checkpoint 2 verified: Step 2.3 commit `a43bbe2` on `origin/main`; reconciliation artifact SHA-256 `3dd4815e4cd3f1a1102250b8a45b6e5603df09be2273751bbc9c445e702419dd` deterministic; full canonical suite 104 OK (expected failures=3); extraction audit PASS/raw hashes unchanged; `py_compile`/`git diff --check` PASS; baseline published hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Frozen census approved for review: 563 works / 1,746 compositions / 7,752 main lines; scopes 476/1/2/84 works; 49 unique PP in `kabir_pad_18`/Pad volume appendix (6 volumes kept); legacy arithmetic 561+2=563 with `kabir_ramaini_1`→`kabir_pad_16`; README 1,674/hub 1,692 claims frozen. Phase 2 complete (4/4; 17/42); committed/pushed checkpoint tracker; **stopped for user review before Phase 3**. |
