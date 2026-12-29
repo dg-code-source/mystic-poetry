@@ -18,5 +18,151 @@
   "sakhi_parishisht_count": 192,
   "sakhi_parishisht_line_count": 384,
   "sakhi_parishisht_note_count": 0,
-  "popular_doha_count": 84
+  "popular_doha_count": 84,
+  "scope_enum": [
+    "canonical_core",
+    "parishisht_unique",
+    "supplemental_sggs_appendix",
+    "supplemental_popular"
+  ],
+  "reader_work_total": 563,
+  "reader_work_counts": {
+    "shabad": 150,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 7,
+    "sakhi": 59,
+    "pad": 18
+  },
+  "reader_composition_total": 1746,
+  "reader_composition_counts": {
+    "shabad": 150,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 7,
+    "sakhi": 807,
+    "pad": 453
+  },
+  "reader_main_line_total": 7752,
+  "reader_main_line_counts": {
+    "shabad": 1689,
+    "salok": 490,
+    "doha": 168,
+    "ramaini": 541,
+    "sakhi": 1618,
+    "pad": 3246
+  },
+  "reader_note_total": 209,
+  "reader_note_counts": {
+    "shabad": 1,
+    "salok": 1,
+    "doha": 0,
+    "ramaini": 0,
+    "sakhi": 177,
+    "pad": 30
+  },
+  "reader_variant_total": 141,
+  "reader_variant_counts": {
+    "shabad": 0,
+    "salok": 0,
+    "doha": 0,
+    "ramaini": 0,
+    "sakhi": 137,
+    "pad": 4
+  },
+  "reader_work_scope_counts": {
+    "canonical_core": 476,
+    "parishisht_unique": 1,
+    "supplemental_sggs_appendix": 2,
+    "supplemental_popular": 84
+  },
+  "reader_composition_scope_counts": {
+    "canonical_core": 1611,
+    "parishisht_unique": 49,
+    "supplemental_sggs_appendix": 2,
+    "supplemental_popular": 84
+  },
+  "reader_main_line_scope_counts": {
+    "canonical_core": 7241,
+    "parishisht_unique": 339,
+    "supplemental_sggs_appendix": 4,
+    "supplemental_popular": 168
+  },
+  "legacy_work_total": 562,
+  "legacy_work_counts": {
+    "shabad": 149,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 8,
+    "sakhi": 59,
+    "pad": 17
+  },
+  "new_canonical_work_uids": ["kabir_shabad_26", "kabir_pad_18"],
+  "legacy_removed_suho_alias": {
+    "kabir_ramaini_1": "kabir_pad_16"
+  },
+  "supplemental_salok_work_uids": {
+    "sggs_salok_supplement_1": "kabir_salok_244",
+    "sggs_salok_supplement_2": "kabir_salok_245"
+  },
+  "unique_pp_work": {
+    "uid": "kabir_pad_18",
+    "id": 18,
+    "canonical_order": 18,
+    "scope": "parishisht_unique",
+    "title_hi": "पद परिशिष्ट: अप्रतिरूप पद",
+    "title_en": "Pad-Parishisht: Unique Pads",
+    "pad_numbers": [
+      3,
+      6,
+      7,
+      10,
+      13,
+      14,
+      18,
+      20,
+      25,
+      30,
+      31,
+      33,
+      36,
+      42,
+      58,
+      71,
+      77,
+      86,
+      88,
+      91,
+      93,
+      98,
+      101,
+      102,
+      103,
+      126,
+      132,
+      133,
+      135,
+      137,
+      138,
+      139,
+      140,
+      143,
+      145,
+      148,
+      149,
+      157,
+      160,
+      161,
+      166,
+      172,
+      173,
+      176,
+      187,
+      189,
+      198,
+      210,
+      220
+    ],
+    "note_composition_ids": ["pad_parishisht_133"]
+  }
 }

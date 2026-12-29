@@ -86,6 +86,110 @@ class SchemaTests(unittest.TestCase):
             ),
         )
 
+    def test_phase_2_3_reader_census_targets_match_golden(self):
+        schema.validate_target_constants()
+        targets = json.loads(
+            (FIXTURES / "golden_targets.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(list(schema.SCOPES), targets["scope_enum"])
+        self.assertEqual(
+            schema.TARGET_READER_WORK_TOTAL, targets["reader_work_total"]
+        )
+        self.assertEqual(
+            schema.TARGET_READER_WORK_COUNTS, targets["reader_work_counts"]
+        )
+        self.assertEqual(
+            schema.TARGET_READER_COMPOSITION_TOTAL,
+            targets["reader_composition_total"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_COMPOSITION_COUNTS,
+            targets["reader_composition_counts"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_MAIN_LINE_TOTAL,
+            targets["reader_main_line_total"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_MAIN_LINE_COUNTS,
+            targets["reader_main_line_counts"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_NOTE_TOTAL, targets["reader_note_total"]
+        )
+        self.assertEqual(
+            schema.TARGET_READER_NOTE_COUNTS, targets["reader_note_counts"]
+        )
+        self.assertEqual(
+            schema.TARGET_READER_VARIANT_TOTAL,
+            targets["reader_variant_total"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_VARIANT_COUNTS,
+            targets["reader_variant_counts"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_WORK_SCOPE_COUNTS,
+            targets["reader_work_scope_counts"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_COMPOSITION_SCOPE_COUNTS,
+            targets["reader_composition_scope_counts"],
+        )
+        self.assertEqual(
+            schema.TARGET_READER_MAIN_LINE_SCOPE_COUNTS,
+            targets["reader_main_line_scope_counts"],
+        )
+        self.assertEqual(
+            schema.TARGET_LEGACY_WORK_TOTAL, targets["legacy_work_total"]
+        )
+        self.assertEqual(
+            schema.LEGACY_WORK_COUNTS_BY_GENRE,
+            targets["legacy_work_counts"],
+        )
+        self.assertEqual(
+            list(schema.TARGET_NEW_CANONICAL_WORK_UIDS),
+            targets["new_canonical_work_uids"],
+        )
+        self.assertEqual(
+            schema.LEGACY_REMOVED_SUHO_RAMAINI_ALIAS,
+            targets["legacy_removed_suho_alias"],
+        )
+        self.assertEqual(
+            schema.READER_SUPPLEMENTAL_SALOK_WORK_UIDS,
+            targets["supplemental_salok_work_uids"],
+        )
+        unique_pp = targets["unique_pp_work"]
+        self.assertEqual(
+            unique_pp["uid"], schema.READER_UNIQUE_PP_WORK_UID
+        )
+        self.assertEqual(unique_pp["id"], schema.READER_UNIQUE_PP_WORK_ID)
+        self.assertEqual(
+            unique_pp["canonical_order"],
+            schema.READER_UNIQUE_PP_WORK_CANONICAL_ORDER,
+        )
+        self.assertEqual(
+            unique_pp["title_hi"], schema.READER_UNIQUE_PP_WORK_TITLE_HI
+        )
+        self.assertEqual(
+            unique_pp["title_en"], schema.READER_UNIQUE_PP_WORK_TITLE_EN
+        )
+        self.assertEqual(
+            unique_pp["pad_numbers"],
+            list(schema.READER_UNIQUE_PP_PAD_NUMBERS),
+        )
+        self.assertEqual(
+            unique_pp["note_composition_ids"],
+            list(schema.READER_UNIQUE_PP_NOTE_COMPOSITION_IDS),
+        )
+
+    def test_all_scopes_are_valid_for_works_and_compositions(self):
+        for scope in schema.SCOPES:
+            work = copy.deepcopy(self.golden)
+            work["scope"] = scope
+            work["compositions"][0]["scope"] = scope
+            schema.validate_work(work)
+
     def test_invalid_scope_rejected(self):
         work = copy.deepcopy(self.golden)
         work["scope"] = "not-a-scope"

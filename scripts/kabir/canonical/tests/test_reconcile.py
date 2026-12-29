@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Focused tests for Phase 2.1-2.2 deterministic reconciliation."""
+"""Focused tests for Phase 2.1-2.3 deterministic reconciliation and census."""
 
 import copy
 import json
@@ -253,6 +253,12 @@ class ReconciliationDocumentTests(unittest.TestCase):
             "sggs_shabads_matched_to_gv_pads": 33,
             "sggs_shabad_136_pp_match": False,
             "sggs_shabad_136_gv_match": False,
+            "manifest_work_total": 563,
+            "manifest_composition_total": 1746,
+            "manifest_main_line_total": 7752,
+            "manifest_note_total": 209,
+            "manifest_variant_total": 141,
+            "unique_pp_published": 49,
         }
         for key, value in expected.items():
             self.assertEqual(self.invariants[key], value, key)
@@ -696,6 +702,623 @@ class ReconciliationDocumentTests(unittest.TestCase):
             ],
             49,
         )
+
+    def test_census_manifest_and_reader_accounting(self):
+        census = self.document["census"]
+        self.assertEqual(
+            set(census),
+            {
+                "scope_policy",
+                "scope_labels",
+                "reader_accounting",
+                "manifest",
+                "legacy_uid_compatibility",
+                "reader_work_mapping",
+                "published_volumes",
+                "readme_claims",
+            },
+        )
+        manifest = census["manifest"]
+        self.assertEqual(manifest["work_total"], 563)
+        self.assertEqual(
+            manifest["work_counts_by_genre"],
+            {
+                "shabad": 150,
+                "salok": 245,
+                "doha": 84,
+                "ramaini": 7,
+                "sakhi": 59,
+                "pad": 18,
+            },
+        )
+        self.assertEqual(
+            manifest["work_counts_by_scope"],
+            {
+                "canonical_core": 476,
+                "parishisht_unique": 1,
+                "supplemental_sggs_appendix": 2,
+                "supplemental_popular": 84,
+            },
+        )
+        self.assertEqual(manifest["composition_total"], 1746)
+        self.assertEqual(
+            manifest["composition_counts_by_genre"],
+            {
+                "shabad": 150,
+                "salok": 245,
+                "doha": 84,
+                "ramaini": 7,
+                "sakhi": 807,
+                "pad": 453,
+            },
+        )
+        self.assertEqual(
+            manifest["composition_counts_by_scope"],
+            {
+                "canonical_core": 1611,
+                "parishisht_unique": 49,
+                "supplemental_sggs_appendix": 2,
+                "supplemental_popular": 84,
+            },
+        )
+        self.assertEqual(manifest["main_line_total"], 7752)
+        self.assertEqual(
+            manifest["main_line_counts_by_genre"],
+            {
+                "shabad": 1689,
+                "salok": 490,
+                "doha": 168,
+                "ramaini": 541,
+                "sakhi": 1618,
+                "pad": 3246,
+            },
+        )
+        self.assertEqual(
+            manifest["main_line_counts_by_scope"],
+            {
+                "canonical_core": 7241,
+                "parishisht_unique": 339,
+                "supplemental_sggs_appendix": 4,
+                "supplemental_popular": 168,
+            },
+        )
+        self.assertEqual(manifest["note_total"], 209)
+        self.assertEqual(
+            manifest["note_counts_by_genre"],
+            {
+                "shabad": 1,
+                "salok": 1,
+                "doha": 0,
+                "ramaini": 0,
+                "sakhi": 177,
+                "pad": 30,
+            },
+        )
+        self.assertEqual(manifest["variant_total"], 141)
+        self.assertEqual(
+            manifest["variant_counts_by_genre"],
+            {
+                "shabad": 0,
+                "salok": 0,
+                "doha": 0,
+                "ramaini": 0,
+                "sakhi": 137,
+                "pad": 4,
+            },
+        )
+
+        accounting = census["reader_accounting"]
+        self.assertEqual(
+            accounting["raw"]["by_collection"]["sggs_salok"],
+            {"records": 245, "main_lines": 490, "notes": 1, "variants": 0},
+        )
+        self.assertEqual(accounting["raw"]["records"], 2110)
+        self.assertEqual(accounting["raw"]["main_lines"], 9536)
+        self.assertEqual(accounting["raw"]["notes"], 209)
+        self.assertEqual(accounting["raw"]["variants"], 141)
+        self.assertEqual(
+            accounting["pp_partition"]["matched_to_sggs_shabad"], 145
+        )
+        self.assertEqual(accounting["pp_partition"]["pp_only_linked"], 27)
+        self.assertEqual(accounting["pp_partition"]["linked_total"], 172)
+        self.assertEqual(accounting["pp_partition"]["unique_published"], 49)
+        self.assertEqual(accounting["pp_partition"]["linked_main_lines"], 1400)
+        self.assertEqual(accounting["pp_partition"]["unique_main_lines"], 339)
+        expected_unique_ids = [
+            f"pad_parishisht_{number}"
+            for number in schema.READER_UNIQUE_PP_PAD_NUMBERS
+        ]
+        self.assertEqual(
+            accounting["pp_partition"]["unique_composition_ids"],
+            expected_unique_ids,
+        )
+        self.assertEqual(
+            accounting["sp_partition"],
+            {
+                "total": 192,
+                "linked_total": 192,
+                "linked_canonical": 190,
+                "linked_supplemental": 2,
+                "unique_published": 0,
+                "linked_main_lines": 384,
+            },
+        )
+        self.assertEqual(
+            accounting["reconciled_away"],
+            {
+                "records": 364,
+                "main_lines": 1784,
+                "notes": 0,
+                "variants": 0,
+                "breakdown": {"pp_linked": 172, "sp_linked": 192},
+            },
+        )
+        self.assertEqual(
+            accounting["reader"],
+            {
+                "compositions": 1746,
+                "main_lines": 7752,
+                "notes": 209,
+                "variants": 141,
+            },
+        )
+        self.assertEqual(
+            accounting["raw"]["records"],
+            accounting["reader"]["compositions"]
+            + accounting["reconciled_away"]["records"],
+        )
+        self.assertEqual(
+            accounting["raw"]["main_lines"],
+            accounting["reader"]["main_lines"]
+            + accounting["reconciled_away"]["main_lines"],
+        )
+        self.assertTrue(all(accounting["cross_checks"].values()))
+
+    def test_census_reader_work_mapping(self):
+        mapping = self.document["census"]["reader_work_mapping"]
+        self.assertTrue(mapping["id_policy"].strip())
+        self.assertTrue(mapping["order_policy"].strip())
+
+        shabad = mapping["shabad"]
+        self.assertEqual(shabad["work_count"], 150)
+        self.assertEqual(shabad["composition_count"], 150)
+        self.assertEqual(shabad["main_line_count"], 1689)
+        self.assertEqual(shabad["note_count"], 1)
+        self.assertEqual(shabad["added_legacy_work_uid"], "kabir_shabad_26")
+        self.assertEqual(shabad["scope"], "canonical_core")
+
+        salok = mapping["salok"]
+        self.assertEqual(salok["canonical"]["work_count"], 243)
+        self.assertEqual(salok["canonical"]["composition_count"], 243)
+        self.assertEqual(salok["canonical"]["main_line_count"], 486)
+        self.assertEqual(salok["canonical"]["scope"], "canonical_core")
+        supplemental = salok["supplemental"]
+        self.assertEqual(supplemental["scope"], "supplemental_sggs_appendix")
+        self.assertEqual(supplemental["work_count"], 2)
+        self.assertEqual(supplemental["composition_count"], 2)
+        self.assertEqual(supplemental["main_line_count"], 4)
+        self.assertEqual(supplemental["note_count"], 1)
+        self.assertEqual(
+            supplemental["items"],
+            [
+                {
+                    "supplement_number": 1,
+                    "composition_id": "sggs_salok_supplement_1",
+                    "salok_number": None,
+                    "work_uid": "kabir_salok_244",
+                    "work_id": 244,
+                    "canonical_order": 244,
+                    "scope": "supplemental_sggs_appendix",
+                    "main_line_count": 2,
+                    "note_count": 0,
+                },
+                {
+                    "supplement_number": 2,
+                    "composition_id": "sggs_salok_supplement_2",
+                    "salok_number": None,
+                    "work_uid": "kabir_salok_245",
+                    "work_id": 245,
+                    "canonical_order": 245,
+                    "scope": "supplemental_sggs_appendix",
+                    "main_line_count": 2,
+                    "note_count": 1,
+                },
+            ],
+        )
+
+        doha = mapping["doha"]
+        self.assertEqual(doha["scope"], "supplemental_popular")
+        self.assertEqual(doha["work_count"], 84)
+        self.assertEqual(doha["composition_count"], 84)
+        self.assertEqual(doha["main_line_count"], 168)
+        self.assertEqual(doha["work_uid_pattern"], "kabir_doha_{doha_number}")
+
+        ramaini = mapping["ramaini"]
+        self.assertEqual(ramaini["work_count"], 7)
+        self.assertEqual(ramaini["composition_count"], 7)
+        self.assertEqual(ramaini["main_line_count"], 541)
+        self.assertEqual(
+            [entry["ramaini_key"] for entry in ramaini["entries"]],
+            list(schema.GV_RAMAINI_KEYS),
+        )
+        self.assertEqual(
+            [entry["work_uid"] for entry in ramaini["entries"]],
+            [f"kabir_ramaini_{number}" for number in range(2, 9)],
+        )
+        self.assertEqual(
+            [entry["composition_id"] for entry in ramaini["entries"]],
+            [f"gv_ramaini_{key}" for key in schema.GV_RAMAINI_KEYS],
+        )
+        self.assertTrue(
+            all(
+                entry["scope"] == "canonical_core"
+                for entry in ramaini["entries"]
+            )
+        )
+        self.assertEqual(
+            ramaini["excluded_suho"]["published_once_as_work_uid"],
+            "kabir_pad_16",
+        )
+        self.assertEqual(
+            ramaini["excluded_suho"]["legacy_alias_uid"],
+            "kabir_ramaini_1",
+        )
+
+        sakhi = mapping["sakhi"]
+        self.assertEqual(sakhi["work_count"], 59)
+        self.assertEqual(sakhi["composition_count"], 807)
+        self.assertEqual(sakhi["main_line_count"], 1618)
+        self.assertEqual(sakhi["note_count"], 177)
+        self.assertEqual(sakhi["variant_count"], 137)
+        self.assertEqual(
+            [entry["ang_key"] for entry in sakhi["angs"]],
+            list(schema.GV_SAKHI_ANG_KEYS),
+        )
+        self.assertEqual(
+            [entry["canonical_order"] for entry in sakhi["angs"]],
+            list(range(1, 60)),
+        )
+        self.assertEqual(
+            [entry["work_uid"] for entry in sakhi["angs"]],
+            [
+                schema.LEGACY_GV_SAKHI_WORK_UIDS[key]
+                for key in schema.GV_SAKHI_ANG_KEYS
+            ],
+        )
+        self.assertEqual(
+            sorted(entry["work_id"] for entry in sakhi["angs"]),
+            list(range(1, 60)),
+        )
+        self.assertEqual(
+            sum(entry["composition_count"] for entry in sakhi["angs"]), 807
+        )
+        self.assertEqual(
+            sum(entry["main_line_count"] for entry in sakhi["angs"]), 1618
+        )
+        self.assertEqual(
+            sum(entry["note_count"] for entry in sakhi["angs"]), 177
+        )
+        self.assertEqual(
+            sum(entry["variant_count"] for entry in sakhi["angs"]), 137
+        )
+
+        pad = mapping["pad"]
+        self.assertEqual(pad["work_count"], 18)
+        self.assertEqual(pad["composition_count"], 453)
+        self.assertEqual(
+            pad["work_scope_counts"],
+            {"canonical_core": 17, "parishisht_unique": 1},
+        )
+        self.assertEqual(
+            pad["composition_scope_counts"],
+            {"canonical_core": 404, "parishisht_unique": 49},
+        )
+        self.assertEqual(
+            [entry["raag_key"] for entry in pad["gv_raags"]],
+            list(schema.GV_PAD_RAAG_KEYS),
+        )
+        self.assertEqual(
+            [entry["work_uid"] for entry in pad["gv_raags"]],
+            [
+                schema.LEGACY_GV_PAD_WORK_UIDS[key]
+                for key in schema.GV_PAD_RAAG_KEYS
+            ],
+        )
+        self.assertEqual(
+            sorted(entry["work_id"] for entry in pad["gv_raags"]),
+            list(range(1, 18)),
+        )
+        self.assertEqual(
+            sum(entry["composition_count"] for entry in pad["gv_raags"]),
+            404,
+        )
+        self.assertEqual(
+            sum(entry["main_line_count"] for entry in pad["gv_raags"]), 2907
+        )
+        self.assertEqual(
+            sum(entry["note_count"] for entry in pad["gv_raags"]), 29
+        )
+        self.assertEqual(
+            sum(entry["variant_count"] for entry in pad["gv_raags"]), 4
+        )
+        unique_pp = pad["unique_pp"]
+        self.assertEqual(unique_pp["work_uid"], "kabir_pad_18")
+        self.assertEqual(unique_pp["work_id"], 18)
+        self.assertEqual(unique_pp["canonical_order"], 18)
+        self.assertEqual(unique_pp["scope"], "parishisht_unique")
+        self.assertEqual(unique_pp["title_hi"], "पद परिशिष्ट: अप्रतिरूप पद")
+        self.assertEqual(unique_pp["title_en"], "Pad-Parishisht: Unique Pads")
+        self.assertEqual(unique_pp["composition_count"], 49)
+        self.assertEqual(unique_pp["main_line_count"], 339)
+        self.assertEqual(unique_pp["note_count"], 1)
+        self.assertEqual(unique_pp["variant_count"], 0)
+        self.assertEqual(
+            unique_pp["source_pad_numbers"],
+            list(schema.READER_UNIQUE_PP_PAD_NUMBERS),
+        )
+        self.assertEqual(
+            unique_pp["composition_ids"],
+            [
+                f"pad_parishisht_{number}"
+                for number in schema.READER_UNIQUE_PP_PAD_NUMBERS
+            ],
+        )
+        self.assertEqual(
+            unique_pp["note_composition_ids"], ["pad_parishisht_133"]
+        )
+        self.assertIn("kabir_pad_18", unique_pp["placement"])
+
+    def test_census_legacy_volumes_and_readme_claims(self):
+        census = self.document["census"]
+        legacy = census["legacy_uid_compatibility"]
+        self.assertEqual(legacy["legacy_work_total"], 562)
+        self.assertEqual(
+            legacy["legacy_counts_by_genre"],
+            {
+                "shabad": 149,
+                "salok": 245,
+                "doha": 84,
+                "ramaini": 8,
+                "sakhi": 59,
+                "pad": 17,
+            },
+        )
+        self.assertEqual(legacy["legacy_uids_preserved_in_manifest"], 561)
+        self.assertEqual(
+            legacy["legacy_preserved_counts_by_genre"],
+            {
+                "shabad": 149,
+                "salok": 245,
+                "doha": 84,
+                "ramaini": 7,
+                "sakhi": 59,
+                "pad": 17,
+            },
+        )
+        self.assertEqual(legacy["aliases"], {"kabir_ramaini_1": "kabir_pad_16"})
+        self.assertEqual(
+            legacy["new_canonical_work_uids"],
+            ["kabir_shabad_26", "kabir_pad_18"],
+        )
+        self.assertEqual(legacy["manifest_work_total"], 563)
+
+        volumes = census["published_volumes"]
+        self.assertEqual(len(volumes), 6)
+        self.assertEqual(
+            [volume["file"] for volume in volumes],
+            [
+                "content/kabir/Sant_Kabir_Shabad_Trilingual.md",
+                "content/kabir/Sant_Kabir_Salok_Trilingual.md",
+                "content/kabir/Sant_Kabir_Dohe_Trilingual.md",
+                "content/kabir/Sant_Kabir_Ramaini_Trilingual.md",
+                "content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md",
+                "content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md",
+            ],
+        )
+        self.assertEqual(
+            [volume["work_count"] for volume in volumes],
+            [150, 245, 84, 7, 59, 18],
+        )
+        self.assertEqual(
+            [volume["composition_count"] for volume in volumes],
+            [150, 245, 84, 7, 807, 453],
+        )
+        self.assertEqual(
+            [volume["main_line_count"] for volume in volumes],
+            [1689, 490, 168, 541, 1618, 3246],
+        )
+        shabad_claims = " ".join(
+            volumes[0][key]
+            for key in ("volume_claim_hi", "volume_claim_en")
+        )
+        self.assertIn("150", shabad_claims)
+        self.assertIn("26", shabad_claims)
+        self.assertIn("1,689", shabad_claims)
+        self.assertNotIn("149", shabad_claims)
+        salok_claims = " ".join(
+            volumes[1][key]
+            for key in ("volume_claim_hi", "volume_claim_en")
+        )
+        self.assertIn("243", salok_claims)
+        self.assertIn("239", salok_claims)
+        self.assertIn("490", salok_claims)
+        self.assertNotIn("245", salok_claims)
+        pad_claims = " ".join(
+            volumes[5][key]
+            for key in ("volume_claim_hi", "volume_claim_en")
+        )
+        for token in (
+            "17",
+            "404",
+            "2,907",
+            "29",
+            "4",
+            "kabir_pad_18",
+            "49",
+            "339",
+            "18",
+            "453",
+            "3,246",
+        ):
+            self.assertIn(token, pad_claims)
+        self.assertNotIn("407", pad_claims)
+
+        readme = census["readme_claims"]
+        self.assertEqual(readme["kabir_work_total"], 563)
+        self.assertEqual(readme["kabir_composition_total"], 1746)
+        self.assertEqual(
+            readme["kabir_heading_en"], "Sant Kabir Das — 563 Masterpieces"
+        )
+        self.assertIn("563", readme["kabir_heading_hi"])
+        self.assertEqual(readme["archive_total_claim"], 1674)
+        self.assertEqual(readme["hub_total_compositions_claim"], 1692)
+        self.assertEqual(readme["volume_count"], 6)
+        self.assertEqual(len(readme["legacy_claims_replaced"]), 6)
+        self.assertEqual(
+            readme["sync_targets"],
+            [
+                "README.md",
+                "data/hub_manifest.js",
+                "assets/js/app.js",
+                "index.html",
+            ],
+        )
+        for summary_key in ("kabir_summary_hi", "kabir_summary_en"):
+            summary = readme[summary_key]
+            for token in (
+                "563",
+                "1,746",
+                "150",
+                "243",
+                "7",
+                "59",
+                "807",
+                "17",
+                "404",
+                "49",
+                "84",
+            ):
+                self.assertIn(token, summary)
+
+    def test_validate_census_rejects_tampering(self):
+        census = self.document["census"]
+        dispositions = self.document["pp_only_dispositions"]
+        reconcile.validate_census(census, dispositions)
+        reconcile.validate_census(census)
+
+        def assert_tamper(mutate, use_dispositions=False):
+            tampered = copy.deepcopy(census)
+            mutate(tampered)
+            with self.assertRaises(reconcile.ReconciliationError):
+                reconcile.validate_census(
+                    tampered,
+                    dispositions if use_dispositions else None,
+                )
+
+        assert_tamper(lambda c: c["manifest"].__setitem__("work_total", 562))
+        assert_tamper(
+            lambda c: c["manifest"]["work_counts_by_genre"].__setitem__(
+                "shabad", 149
+            )
+        )
+        assert_tamper(
+            lambda c: c["manifest"]["main_line_counts_by_scope"].__setitem__(
+                "canonical_core", 7240
+            )
+        )
+        assert_tamper(
+            lambda c: c["reader_accounting"]["raw"].__setitem__(
+                "records", 2109
+            )
+        )
+        assert_tamper(
+            lambda c: c["reader_accounting"]["pp_partition"][
+                "unique_composition_ids"
+            ].pop()
+        )
+        assert_tamper(
+            lambda c: c["reader_accounting"]["cross_checks"].__setitem__(
+                "sp_all_linked", False
+            )
+        )
+        assert_tamper(
+            lambda c: c["legacy_uid_compatibility"].__setitem__(
+                "legacy_uids_preserved_in_manifest", 562
+            )
+        )
+        assert_tamper(
+            lambda c: c["reader_work_mapping"]["ramaini"]["entries"][0].__setitem__(
+                "work_uid", "kabir_ramaini_1"
+            )
+        )
+        assert_tamper(
+            lambda c: c["reader_work_mapping"]["sakhi"]["angs"][0].__setitem__(
+                "main_line_count",
+                c["reader_work_mapping"]["sakhi"]["angs"][0]["main_line_count"]
+                + 1,
+            )
+        )
+        assert_tamper(
+            lambda c: c["reader_work_mapping"]["pad"]["unique_pp"][
+                "source_pad_numbers"
+            ].pop()
+        )
+        assert_tamper(
+            lambda c: c["reader_work_mapping"]["pad"]["unique_pp"].__setitem__(
+                "note_composition_ids", []
+            )
+        )
+        assert_tamper(
+            lambda c: c["published_volumes"][0].__setitem__(
+                "volume_claim_hi",
+                c["published_volumes"][0]["volume_claim_hi"] + " 149",
+            )
+        )
+        assert_tamper(lambda c: c["published_volumes"].pop())
+        assert_tamper(
+            lambda c: c["readme_claims"].__setitem__(
+                "archive_total_claim", 1673
+            )
+        )
+        assert_tamper(
+            lambda c: c["readme_claims"]["sync_targets"].pop()
+        )
+        assert_tamper(
+            lambda c: c["readme_claims"].__setitem__(
+                "kabir_summary_en",
+                c["readme_claims"]["kabir_summary_en"].replace(
+                    "49 unique pads", "50 unique pads"
+                ),
+            )
+        )
+        assert_tamper(
+            lambda c: c["scope_policy"].__setitem__(
+                "canonical_core", "tampered"
+            )
+        )
+
+        bad_dispositions = copy.deepcopy(dispositions)
+        unique_number = schema.READER_UNIQUE_PP_PAD_NUMBERS[0]
+        unique_item = next(
+            item
+            for item in bad_dispositions["items"]
+            if item["pp_number"] == unique_number
+        )
+        unique_item["category"] = "linked"
+        with self.assertRaises(reconcile.ReconciliationError):
+            reconcile.validate_census(census, bad_dispositions)
+
+        tampered_document = dict(self.document)
+        tampered_census = copy.deepcopy(census)
+        tampered_census["manifest"]["work_total"] = 562
+        tampered_document["census"] = tampered_census
+        with self.assertRaises(reconcile.ReconciliationError):
+            reconcile.validate_reconciliation(tampered_document)
+
+        missing_census = dict(self.document)
+        missing_census.pop("census")
+        with self.assertRaises(reconcile.ReconciliationError):
+            reconcile.validate_reconciliation(missing_census)
 
     def test_validate_reconciliation_rejects_tampering(self):
         reconcile.validate_reconciliation(self.document)

@@ -1752,6 +1752,1270 @@ def build_metadata_variants(
 
 
 # ---------------------------------------------------------------------------
+# Frozen census and reader-work mapping (Phase 2.3)
+# ---------------------------------------------------------------------------
+
+
+def _collection_stats(records: Sequence[Mapping[str, Any]]) -> dict[str, int]:
+    return {
+        "records": len(records),
+        "main_lines": sum(len(record["lines"]) for record in records),
+        "notes": sum(len(record.get("notes", [])) for record in records),
+        "variants": sum(len(record.get("variants", [])) for record in records),
+    }
+
+
+def _combine_stats(*parts: Mapping[str, int]) -> dict[str, int]:
+    keys = ("records", "main_lines", "notes", "variants")
+    return {key: sum(part[key] for part in parts) for key in keys}
+
+
+def build_census(
+    documents: Mapping[str, Mapping[str, Any]],
+    pp_only_dispositions: Mapping[str, Any],
+) -> dict[str, Any]:
+    """Build the frozen manifest census and reader-work mapping.
+
+    Every count is derived from the immutable raw collections and the reviewed
+    PP-only dispositions, then asserted against the frozen targets in
+    :mod:`scripts.kabir.canonical.schema`.
+    """
+
+    def check(condition: bool, message: str) -> None:
+        if not condition:
+            raise ReconciliationError(f"census: {message}")
+
+    shabads = documents["sggs_shabad"]["records"]
+    saloks = documents["sggs_salok"]["records"]
+    gv_pads = documents["gv_pad"]["records"]
+    gv_sakhis = documents["gv_sakhi"]["records"]
+    gv_ramainis = documents["gv_ramaini"]["records"]
+    pp_records = documents["pad_parishisht"]["records"]
+    sp_records = documents["sakhi_parishisht"]["records"]
+    dohas = documents["popular_doha"]["records"]
+
+    # --- Raw collection partitions -------------------------------------
+    check(
+        [record["shabad_number"] for record in shabads]
+        == list(range(1, schema.TARGET_SGGS_SHABAD_COUNT + 1)),
+        "shabad numbers must be 1..150 in source order",
+    )
+    check(
+        [record["order"] for record in shabads]
+        == list(range(1, schema.TARGET_SGGS_SHABAD_COUNT + 1)),
+        "shabad orders must be contiguous",
+    )
+    check(
+        all(
+            record["composition_id"]
+            == f"sggs_shabad_{record['shabad_number']}"
+            for record in shabads
+        ),
+        "unexpected SGGS shabad composition id",
+    )
+    check(
+        [record["order"] for record in saloks]
+        == list(range(1, schema.TARGET_SGGS_SALOK_TOTAL_RECORDS + 1)),
+        "salok orders must be contiguous",
+    )
+    salok_canonical = [record for record in saloks if record["canonical"]]
+    salok_supplemental = [
+        record for record in saloks if not record["canonical"]
+    ]
+    check(
+        len(salok_canonical) == schema.TARGET_SGGS_SALOK_CANONICAL_COUNT
+        and len(salok_supplemental)
+        == schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT,
+        "salok canonical/supplemental split mismatch",
+    )
+    check(
+        [record["salok_number"] for record in salok_canonical]
+        == list(range(1, schema.TARGET_SGGS_SALOK_CANONICAL_COUNT + 1))
+        and all(
+            record["composition_id"] == f"sggs_salok_{record['salok_number']}"
+            for record in salok_canonical
+        ),
+        "canonical salok numbering mismatch",
+    )
+    check(
+        [record["supplement_number"] for record in salok_supplemental]
+        == list(
+            range(1, schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT + 1)
+        )
+        and all(
+            record["composition_id"]
+            == f"sggs_salok_supplement_{record['supplement_number']}"
+            for record in salok_supplemental
+        ),
+        "supplemental salok numbering mismatch",
+    )
+    check(
+        [record["doha_number"] for record in dohas]
+        == list(range(1, schema.TARGET_POPULAR_DOHA_COUNT + 1))
+        and all(
+            record["composition_id"]
+            == f"popular_doha_{record['doha_number']}"
+            for record in dohas
+        ),
+        "popular doha numbering mismatch",
+    )
+    check(
+        [record["order"] for record in gv_ramainis]
+        == list(range(1, schema.TARGET_GV_RAMAINI_COUNT + 1)),
+        "ramaini order mismatch",
+    )
+    check(
+        [raag["order"] for raag in documents["gv_pad"]["raag_order"]]
+        == list(range(1, schema.TARGET_GV_PAD_RAAG_COUNT + 1))
+        and [raag["key"] for raag in documents["gv_pad"]["raag_order"]]
+        == list(schema.GV_PAD_RAAG_KEYS),
+        "GV pad raag order mismatch",
+    )
+    check(
+        [ang["order"] for ang in documents["gv_sakhi"]["ang_order"]]
+        == list(range(1, schema.TARGET_GV_SAKHI_ANG_COUNT + 1))
+        and [ang["key"] for ang in documents["gv_sakhi"]["ang_order"]]
+        == list(schema.GV_SAKHI_ANG_KEYS),
+        "GV sakhi ang order mismatch",
+    )
+    check(
+        [record["order"] for record in pp_records]
+        == list(range(1, schema.TARGET_PAD_PARISHISHT_COUNT + 1))
+        and [record["pad_number"] for record in pp_records]
+        == list(range(1, schema.TARGET_PAD_PARISHISHT_COUNT + 1)),
+        "PP record order/pad numbers mismatch",
+    )
+
+    dispositions_by_number = {
+        item["pp_number"]: item
+        for item in pp_only_dispositions["items"]
+    }
+    unique_pp_numbers = sorted(
+        number
+        for number, item in dispositions_by_number.items()
+        if item["category"] == "unique_candidate"
+    )
+    check(
+        unique_pp_numbers == list(schema.READER_UNIQUE_PP_PAD_NUMBERS),
+        "unique PP set/order mismatch",
+    )
+    pp_by_number = {
+        record["pad_number"]: record for record in pp_records
+    }
+    unique_pp_records = [pp_by_number[number] for number in unique_pp_numbers]
+    unique_pp_set = set(unique_pp_numbers)
+    linked_pp_records = [
+        record
+        for record in pp_records
+        if record["pad_number"] not in unique_pp_set
+    ]
+    check(
+        [record["composition_id"] for record in unique_pp_records]
+        == [f"pad_parishisht_{number}" for number in unique_pp_numbers],
+        "unique PP composition IDs mismatch",
+    )
+    check(
+        [
+            record["composition_id"]
+            for record in unique_pp_records
+            if record.get("notes")
+        ]
+        == list(schema.READER_UNIQUE_PP_NOTE_COMPOSITION_IDS),
+        "unique PP note-bearing composition mismatch",
+    )
+    check(
+        len(linked_pp_records) == schema.TARGET_PP_LINKED_TOTAL_COUNT,
+        "linked PP record count mismatch",
+    )
+
+    collection_names = (
+        "sggs_shabad",
+        "sggs_salok",
+        "gv_pad",
+        "gv_sakhi",
+        "gv_ramaini",
+        "pad_parishisht",
+        "sakhi_parishisht",
+        "popular_doha",
+    )
+    collection_records = {
+        "sggs_shabad": shabads,
+        "sggs_salok": saloks,
+        "gv_pad": gv_pads,
+        "gv_sakhi": gv_sakhis,
+        "gv_ramaini": gv_ramainis,
+        "pad_parishisht": pp_records,
+        "sakhi_parishisht": sp_records,
+        "popular_doha": dohas,
+    }
+    raw_by_collection = {
+        name: _collection_stats(collection_records[name])
+        for name in collection_names
+    }
+    raw_stats = _combine_stats(
+        *(raw_by_collection[name] for name in collection_names)
+    )
+    check(
+        raw_stats
+        == {"records": 2110, "main_lines": 9536, "notes": 209, "variants": 141},
+        f"unexpected raw totals {raw_stats}",
+    )
+
+    shabad_stats = raw_by_collection["sggs_shabad"]
+    salok_stats = raw_by_collection["sggs_salok"]
+    gv_pad_stats = raw_by_collection["gv_pad"]
+    sakhi_stats = raw_by_collection["gv_sakhi"]
+    ramaini_stats = raw_by_collection["gv_ramaini"]
+    pp_stats = raw_by_collection["pad_parishisht"]
+    sp_stats = raw_by_collection["sakhi_parishisht"]
+    doha_stats = raw_by_collection["popular_doha"]
+
+    salok_canonical_stats = _collection_stats(salok_canonical)
+    salok_supplemental_stats = _collection_stats(salok_supplemental)
+    check(
+        salok_canonical_stats
+        == {
+            "records": 243,
+            "main_lines": schema.TARGET_SGGS_SALOK_CANONICAL_LINE_COUNT,
+            "notes": 0,
+            "variants": 0,
+        },
+        f"unexpected canonical salok stats {salok_canonical_stats}",
+    )
+    check(
+        salok_supplemental_stats
+        == {
+            "records": 2,
+            "main_lines": schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_LINE_COUNT,
+            "notes": schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_NOTE_COUNT,
+            "variants": 0,
+        },
+        f"unexpected supplemental salok stats {salok_supplemental_stats}",
+    )
+    unique_pp_stats = _collection_stats(unique_pp_records)
+    linked_pp_stats = _collection_stats(linked_pp_records)
+    check(
+        unique_pp_stats
+        == {
+            "records": schema.TARGET_PP_UNIQUE_COUNT,
+            "main_lines": schema.TARGET_PP_UNIQUE_LINE_COUNT,
+            "notes": schema.TARGET_PP_UNIQUE_NOTE_COUNT,
+            "variants": 0,
+        },
+        f"unexpected unique PP stats {unique_pp_stats}",
+    )
+    check(
+        linked_pp_stats == {"records": 172, "main_lines": 1400, "notes": 0, "variants": 0},
+        f"unexpected linked PP stats {linked_pp_stats}",
+    )
+    check(
+        sp_stats == {"records": 192, "main_lines": 384, "notes": 0, "variants": 0},
+        f"unexpected SP stats {sp_stats}",
+    )
+    check(
+        shabad_stats["records"] == schema.TARGET_SGGS_SHABAD_COUNT
+        and shabad_stats["main_lines"] == schema.TARGET_SGGS_SHABAD_LINE_COUNT
+        and shabad_stats["notes"] == schema.TARGET_SGGS_SHABAD_NOTE_COUNT
+        and shabad_stats["variants"] == 0,
+        f"unexpected shabad stats {shabad_stats}",
+    )
+    check(
+        gv_pad_stats
+        == {
+            "records": schema.TARGET_GV_MAIN_PAD_COUNT,
+            "main_lines": schema.TARGET_GV_MAIN_PAD_LINE_COUNT,
+            "notes": schema.TARGET_GV_MAIN_PAD_NOTE_COUNT,
+            "variants": schema.TARGET_GV_MAIN_PAD_VARIANT_COUNT,
+        },
+        f"unexpected GV pad stats {gv_pad_stats}",
+    )
+    check(
+        sakhi_stats
+        == {
+            "records": schema.TARGET_GV_MAIN_SAKHI_COUNT,
+            "main_lines": schema.TARGET_GV_MAIN_SAKHI_LINE_COUNT,
+            "notes": schema.TARGET_GV_MAIN_SAKHI_NOTE_COUNT,
+            "variants": schema.TARGET_GV_MAIN_SAKHI_VARIANT_COUNT,
+        },
+        f"unexpected sakhi stats {sakhi_stats}",
+    )
+    check(
+        ramaini_stats
+        == {
+            "records": schema.TARGET_GV_RAMAINI_COUNT,
+            "main_lines": schema.TARGET_GV_RAMAINI_LINE_COUNT,
+            "notes": 0,
+            "variants": 0,
+        },
+        f"unexpected ramaini stats {ramaini_stats}",
+    )
+    check(
+        doha_stats
+        == {
+            "records": schema.TARGET_POPULAR_DOHA_COUNT,
+            "main_lines": schema.TARGET_POPULAR_DOHA_LINE_COUNT,
+            "notes": 0,
+            "variants": 0,
+        },
+        f"unexpected doha stats {doha_stats}",
+    )
+
+    # --- Reader grouping and per-genre composition statistics ---------
+    pad_stats = _combine_stats(gv_pad_stats, unique_pp_stats)
+    stats_by_genre = {
+        "shabad": shabad_stats,
+        "salok": salok_stats,
+        "doha": doha_stats,
+        "ramaini": ramaini_stats,
+        "sakhi": sakhi_stats,
+        "pad": pad_stats,
+    }
+
+    # Shabad reader mapping: one work and one composition per shabad.
+    shabad_mapping = {
+        "work_uid_pattern": "kabir_shabad_{shabad_number}",
+        "work_id_rule": "shabad_number (numeric id equals shabad number)",
+        "canonical_order_rule": "shabad_number (1..150; source order)",
+        "composition_id_pattern": "sggs_shabad_{shabad_number}",
+        "scope": "canonical_core",
+        "work_count": len(shabads),
+        "composition_count": len(shabads),
+        "main_line_count": shabad_stats["main_lines"],
+        "note_count": shabad_stats["notes"],
+        "variant_count": shabad_stats["variants"],
+        "added_legacy_work_uid": "kabir_shabad_26",
+        "note": (
+            "All existing kabir_shabad_<N> UIDs (1..25, 27..150) are preserved; "
+            "kabir_shabad_26 is the single new shabad work completing 1..150."
+        ),
+    }
+
+    # Salok reader mapping: one work and one composition per salok; the two
+    # appended SGGS extras stay after canonical 1..243 in an appendix scope.
+    salok_canonical_mapping = {
+        "work_uid_pattern": "kabir_salok_{salok_number}",
+        "work_id_rule": "salok_number (numeric id equals salok number)",
+        "canonical_order_rule": "salok_number (1..243; canonical SGGS sequence)",
+        "composition_id_pattern": "sggs_salok_{salok_number}",
+        "scope": "canonical_core",
+        "work_count": len(salok_canonical),
+        "composition_count": len(salok_canonical),
+        "main_line_count": salok_canonical_stats["main_lines"],
+        "note_count": salok_canonical_stats["notes"],
+        "variant_count": salok_canonical_stats["variants"],
+    }
+    salok_supplemental_items = []
+    for record in salok_supplemental:
+        composition_id = record["composition_id"]
+        work_uid = schema.READER_SUPPLEMENTAL_SALOK_WORK_UIDS[composition_id]
+        work_id = int(work_uid.rsplit("_", 1)[1])
+        check(
+            work_id == record["order"] == 244 + record["supplement_number"] - 1,
+            f"unexpected supplemental salok work id for {composition_id}",
+        )
+        salok_supplemental_items.append(
+            {
+                "supplement_number": record["supplement_number"],
+                "composition_id": composition_id,
+                "salok_number": None,
+                "work_uid": work_uid,
+                "work_id": work_id,
+                "canonical_order": record["order"],
+                "scope": "supplemental_sggs_appendix",
+                "main_line_count": len(record["lines"]),
+                "note_count": len(record.get("notes", [])),
+            }
+        )
+    salok_mapping = {
+        "canonical": salok_canonical_mapping,
+        "supplemental": {
+            "scope": "supplemental_sggs_appendix",
+            "label_hi": "परिशिष्ट सलोक (श्री गुरु ग्रंथ साहिब परिशिष्ट)",
+            "label_en": "Supplemental SGGS Appendix Saloks",
+            "placement": (
+                "Published after canonical salok 243 in a separately labeled "
+                "appendix section; not counted as canonical saloks."
+            ),
+            "work_count": len(salok_supplemental_items),
+            "composition_count": len(salok_supplemental_items),
+            "main_line_count": salok_supplemental_stats["main_lines"],
+            "note_count": salok_supplemental_stats["notes"],
+            "variant_count": salok_supplemental_stats["variants"],
+            "items": salok_supplemental_items,
+        },
+    }
+
+    # Doha reader mapping: supplemental popular works outside canonical core.
+    doha_mapping = {
+        "work_uid_pattern": "kabir_doha_{doha_number}",
+        "work_id_rule": "doha_number (numeric id equals doha number)",
+        "canonical_order_rule": "doha_number (1..84; supplemental selection order)",
+        "composition_id_pattern": "popular_doha_{doha_number}",
+        "scope": "supplemental_popular",
+        "work_count": len(dohas),
+        "composition_count": len(dohas),
+        "main_line_count": doha_stats["main_lines"],
+        "note_count": doha_stats["notes"],
+        "variant_count": doha_stats["variants"],
+        "selection_note": documents["popular_doha"].get(
+            "selection_note", "Popular selection (curated, not complete/exhaustive)"
+        ),
+    }
+
+    # Ramaini reader mapping: 7 canonical one-composition works; legacy
+    # kabir_ramaini_2..8 UIDs are preserved.
+    ramaini_entries = []
+    for record in gv_ramainis:
+        key = record["ramaini_key"]
+        work_uid = schema.LEGACY_GV_RAMAINI_WORK_UIDS[key]
+        work_id = int(work_uid.rsplit("_", 1)[1])
+        ramaini_entries.append(
+            {
+                "canonical_order": record["order"],
+                "ramaini_key": key,
+                "title_hi": record["ramaini_title"],
+                "work_uid": work_uid,
+                "work_id": work_id,
+                "composition_id": record["composition_id"],
+                "scope": "canonical_core",
+                "main_line_count": len(record["lines"]),
+            }
+        )
+    check(
+        [entry["ramaini_key"] for entry in ramaini_entries]
+        == list(schema.GV_RAMAINI_KEYS),
+        "ramaini key order mismatch",
+    )
+    excluded_suho = documents["gv_ramaini"]["excluded_suho"]
+    ramaini_mapping = {
+        "scope": "canonical_core",
+        "order_rule": (
+            "canonical_order = 1..7 source section order; one work and one "
+            "composition per Ramaini"
+        ),
+        "work_count": len(ramaini_entries),
+        "composition_count": len(ramaini_entries),
+        "main_line_count": ramaini_stats["main_lines"],
+        "note_count": ramaini_stats["notes"],
+        "variant_count": ramaini_stats["variants"],
+        "entries": ramaini_entries,
+        "excluded_suho": {
+            "composition_id": excluded_suho["composition_id"],
+            "verse_line_count": excluded_suho["verse_line_count"],
+            "published_once_as_work_uid": "kabir_pad_16",
+            "legacy_alias_uid": schema.LEGACY_REMOVED_SUHO_RAMAINI_UID,
+            "note": (
+                "Repeated Suho pad excluded from the Ramaini section; published "
+                "once as the 23-line Pad-Suho work kabir_pad_16, and legacy "
+                "kabir_ramaini_1 aliases to kabir_pad_16."
+            ),
+        },
+    }
+
+    # Sakhi reader mapping: 59 grouped ang works preserve existing legacy
+    # numeric UIDs while canonical_order follows the canonical ang TOC.
+    sakhi_entries = []
+    for ang in documents["gv_sakhi"]["ang_order"]:
+        key = ang["key"]
+        group = [
+            record for record in gv_sakhis if record["ang_key"] == key
+        ]
+        work_uid = schema.LEGACY_GV_SAKHI_WORK_UIDS[key]
+        work_id = int(work_uid.rsplit("_", 1)[1])
+        check(
+            [record["sakhi_number"] for record in group]
+            == list(range(1, ang["main_count"] + 1))
+            and [
+                record["composition_id"] for record in group
+            ]
+            == [f"gv_sakhi_{key}_{number}" for number in range(1, ang["main_count"] + 1)],
+            f"sakhi composition order mismatch for ang {key}",
+        )
+        group_stats = _collection_stats(group)
+        sakhi_entries.append(
+            {
+                "canonical_order": ang["order"],
+                "ang_key": key,
+                "title_hi": ang["title_hi"],
+                "work_uid": work_uid,
+                "work_id": work_id,
+                "scope": "canonical_core",
+                "composition_count": len(group),
+                "main_line_count": group_stats["main_lines"],
+                "note_count": group_stats["notes"],
+                "variant_count": group_stats["variants"],
+                "first_composition_id": group[0]["composition_id"],
+                "last_composition_id": group[-1]["composition_id"],
+            }
+        )
+    check(
+        sum(entry["composition_count"] for entry in sakhi_entries)
+        == schema.TARGET_GV_MAIN_SAKHI_COUNT
+        and sum(entry["main_line_count"] for entry in sakhi_entries)
+        == schema.TARGET_GV_MAIN_SAKHI_LINE_COUNT
+        and sum(entry["note_count"] for entry in sakhi_entries)
+        == schema.TARGET_GV_MAIN_SAKHI_NOTE_COUNT
+        and sum(entry["variant_count"] for entry in sakhi_entries)
+        == schema.TARGET_GV_MAIN_SAKHI_VARIANT_COUNT,
+        "sakhi per-ang totals mismatch",
+    )
+    sakhi_mapping = {
+        "scope": "canonical_core",
+        "order_rule": (
+            "canonical_order = canonical ang TOC order 1..59; existing legacy "
+            "work UID kabir_sakhi_<N> and numeric work id are preserved for "
+            "each ang; composition order = source sakhi order within the ang"
+        ),
+        "work_count": len(sakhi_entries),
+        "composition_count": sum(
+            entry["composition_count"] for entry in sakhi_entries
+        ),
+        "main_line_count": sakhi_stats["main_lines"],
+        "note_count": sakhi_stats["notes"],
+        "variant_count": sakhi_stats["variants"],
+        "angs": sakhi_entries,
+    }
+
+    # Pad reader mapping: 17 grouped GV raag works preserving legacy UIDs
+    # plus one new grouped work kabir_pad_18 for the 49 unique PP pads.
+    gv_pad_entries = []
+    for raag in documents["gv_pad"]["raag_order"]:
+        key = raag["key"]
+        group = [
+            record for record in gv_pads if record["raag_key"] == key
+        ]
+        work_uid = schema.LEGACY_GV_PAD_WORK_UIDS[key]
+        work_id = int(work_uid.rsplit("_", 1)[1])
+        expected_pad_numbers = list(
+            range(raag["first_pad_number"], raag["last_pad_number"] + 1)
+        )
+        check(
+            len(group) == raag["main_count"]
+            and [record["pad_number"] for record in group]
+            == expected_pad_numbers
+            and [
+                record["composition_id"] for record in group
+            ]
+            == [f"gv_pad_{key}_{number}" for number in expected_pad_numbers],
+            f"GV pad composition order mismatch for raag {key}",
+        )
+        group_stats = _collection_stats(group)
+        gv_pad_entries.append(
+            {
+                "canonical_order": raag["order"],
+                "raag_key": key,
+                "title_hi": raag["title_hi"],
+                "work_uid": work_uid,
+                "work_id": work_id,
+                "scope": "canonical_core",
+                "composition_count": len(group),
+                "main_line_count": group_stats["main_lines"],
+                "note_count": group_stats["notes"],
+                "variant_count": group_stats["variants"],
+                "first_composition_id": group[0]["composition_id"],
+                "last_composition_id": group[-1]["composition_id"],
+                "first_pad_number": group[0]["pad_number"],
+                "last_pad_number": group[-1]["pad_number"],
+            }
+        )
+    check(
+        sum(entry["composition_count"] for entry in gv_pad_entries)
+        == schema.TARGET_GV_MAIN_PAD_COUNT
+        and sum(entry["main_line_count"] for entry in gv_pad_entries)
+        == schema.TARGET_GV_MAIN_PAD_LINE_COUNT
+        and sum(entry["note_count"] for entry in gv_pad_entries)
+        == schema.TARGET_GV_MAIN_PAD_NOTE_COUNT
+        and sum(entry["variant_count"] for entry in gv_pad_entries)
+        == schema.TARGET_GV_MAIN_PAD_VARIANT_COUNT,
+        "GV pad per-raag totals mismatch",
+    )
+    unique_pp_mapping = {
+        "work_uid": schema.READER_UNIQUE_PP_WORK_UID,
+        "work_id": schema.READER_UNIQUE_PP_WORK_ID,
+        "canonical_order": schema.READER_UNIQUE_PP_WORK_CANONICAL_ORDER,
+        "scope": "parishisht_unique",
+        "title_hi": schema.READER_UNIQUE_PP_WORK_TITLE_HI,
+        "title_en": schema.READER_UNIQUE_PP_WORK_TITLE_EN,
+        "composition_count": len(unique_pp_records),
+        "main_line_count": unique_pp_stats["main_lines"],
+        "note_count": unique_pp_stats["notes"],
+        "variant_count": unique_pp_stats["variants"],
+        "source_pad_numbers": unique_pp_numbers,
+        "composition_ids": [
+            record["composition_id"] for record in unique_pp_records
+        ],
+        "note_composition_ids": [
+            record["composition_id"]
+            for record in unique_pp_records
+            if record.get("notes")
+        ],
+        "placement": (
+            "Pad volume appendix section after the 17 GV raag sections; pad "
+            "genre work #18 (route #/sant-kabir/pad-18 resolves kabir_pad_18)."
+        ),
+        "disposition_source": (
+            "pp_only_dispositions: all 49 unique_candidate items reviewed"
+        ),
+    }
+    pad_mapping = {
+        "order_rule": (
+            "canonical_order = GV raag TOC order 1..17; unique PP grouped work "
+            "canonical_order 18; composition order = source order within work"
+        ),
+        "work_count": len(gv_pad_entries) + 1,
+        "composition_count": sum(
+            entry["composition_count"] for entry in gv_pad_entries
+        )
+        + len(unique_pp_records),
+        "work_scope_counts": {
+            "canonical_core": len(gv_pad_entries),
+            "parishisht_unique": 1,
+        },
+        "composition_scope_counts": {
+            "canonical_core": sum(
+                entry["composition_count"] for entry in gv_pad_entries
+            ),
+            "parishisht_unique": len(unique_pp_records),
+        },
+        "gv_raags": gv_pad_entries,
+        "unique_pp": unique_pp_mapping,
+    }
+
+    # --- Reader accounting --------------------------------------------
+    pp_linked_to_sggs = schema.TARGET_PP_LINKED_TO_SGGS_SHABAD_COUNT
+    pp_only_linked = pp_only_dispositions["counts"]["linked"]
+    pp_linked_total = len(linked_pp_records)
+    check(
+        pp_linked_total == pp_linked_to_sggs + pp_only_linked
+        == schema.TARGET_PP_LINKED_TOTAL_COUNT,
+        "PP linked partition mismatch",
+    )
+    check(
+        pp_linked_total + len(unique_pp_records)
+        == len(pp_records)
+        == schema.TARGET_PAD_PARISHISHT_COUNT,
+        "PP total partition mismatch",
+    )
+    sp_linked_total = len(sp_records)
+    sp_linked_supplemental = len(salok_supplemental)
+    sp_linked_canonical = sp_linked_total - sp_linked_supplemental
+    check(
+        sp_linked_total == schema.TARGET_SP_LINKED_COUNT
+        and sp_linked_canonical == 190
+        and sp_linked_supplemental == 2,
+        "SP linked partition mismatch",
+    )
+
+    linked_records = pp_linked_total + sp_linked_total
+    linked_main_lines = (
+        linked_pp_stats["main_lines"] + sp_stats["main_lines"]
+    )
+    linked_notes = linked_pp_stats["notes"] + sp_stats["notes"]
+    linked_variants = linked_pp_stats["variants"] + sp_stats["variants"]
+    reader_stats = _combine_stats(*(stats_by_genre[genre] for genre in schema.WORK_GENRES))
+    check(
+        raw_stats["records"] == reader_stats["records"] + linked_records
+        and raw_stats["main_lines"]
+        == reader_stats["main_lines"] + linked_main_lines
+        and raw_stats["notes"] == reader_stats["notes"] + linked_notes
+        and raw_stats["variants"] == reader_stats["variants"] + linked_variants,
+        "raw/reader accounting does not balance",
+    )
+
+    reader_accounting = {
+        "raw": {
+            "records": raw_stats["records"],
+            "main_lines": raw_stats["main_lines"],
+            "notes": raw_stats["notes"],
+            "variants": raw_stats["variants"],
+            "by_collection": raw_by_collection,
+        },
+        "pp_partition": {
+            "total": len(pp_records),
+            "matched_to_sggs_shabad": pp_linked_to_sggs,
+            "pp_only_linked": pp_only_linked,
+            "linked_total": pp_linked_total,
+            "unique_published": len(unique_pp_records),
+            "excluded": pp_only_dispositions["counts"]["exclude"],
+            "duplicate_of": pp_only_dispositions["counts"]["duplicate_of"],
+            "linked_main_lines": linked_pp_stats["main_lines"],
+            "unique_main_lines": unique_pp_stats["main_lines"],
+            "unique_composition_ids": [
+                record["composition_id"] for record in unique_pp_records
+            ],
+        },
+        "sp_partition": {
+            "total": sp_linked_total,
+            "linked_total": sp_linked_total,
+            "linked_canonical": sp_linked_canonical,
+            "linked_supplemental": sp_linked_supplemental,
+            "unique_published": 0,
+            "linked_main_lines": sp_stats["main_lines"],
+        },
+        "reconciled_away": {
+            "records": linked_records,
+            "main_lines": linked_main_lines,
+            "notes": linked_notes,
+            "variants": linked_variants,
+            "breakdown": {
+                "pp_linked": pp_linked_total,
+                "sp_linked": sp_linked_total,
+            },
+        },
+        "reader": {
+            "compositions": reader_stats["records"],
+            "main_lines": reader_stats["main_lines"],
+            "notes": reader_stats["notes"],
+            "variants": reader_stats["variants"],
+        },
+        "cross_checks": {
+            "raw_records_equal_reader_plus_reconciled_away": raw_stats["records"]
+            == reader_stats["records"] + linked_records,
+            "raw_lines_equal_reader_plus_reconciled_away": raw_stats["main_lines"]
+            == reader_stats["main_lines"] + linked_main_lines,
+            "raw_notes_equal_reader_plus_reconciled_away": raw_stats["notes"]
+            == reader_stats["notes"] + linked_notes,
+            "raw_variants_equal_reader_plus_reconciled_away": raw_stats["variants"]
+            == reader_stats["variants"] + linked_variants,
+            "pp_partition_sums_to_221": pp_linked_total
+            + len(unique_pp_records)
+            + pp_only_dispositions["counts"]["duplicate_of"]
+            + pp_only_dispositions["counts"]["exclude"]
+            == len(pp_records),
+            "sp_all_linked": sp_linked_total == len(sp_records),
+        },
+    }
+
+    # --- Manifest counts ----------------------------------------------
+    work_counts_by_genre = {
+        "shabad": shabad_mapping["work_count"],
+        "salok": salok_mapping["canonical"]["work_count"]
+        + salok_mapping["supplemental"]["work_count"],
+        "doha": doha_mapping["work_count"],
+        "ramaini": ramaini_mapping["work_count"],
+        "sakhi": sakhi_mapping["work_count"],
+        "pad": pad_mapping["work_count"],
+    }
+    composition_counts_by_genre = {
+        genre: stats_by_genre[genre]["records"] for genre in schema.WORK_GENRES
+    }
+    main_line_counts_by_genre = {
+        genre: stats_by_genre[genre]["main_lines"] for genre in schema.WORK_GENRES
+    }
+    note_counts_by_genre = {
+        genre: stats_by_genre[genre]["notes"] for genre in schema.WORK_GENRES
+    }
+    variant_counts_by_genre = {
+        genre: stats_by_genre[genre]["variants"] for genre in schema.WORK_GENRES
+    }
+
+    work_scope_counts = {
+        "canonical_core": (
+            shabad_mapping["work_count"]
+            + salok_mapping["canonical"]["work_count"]
+            + ramaini_mapping["work_count"]
+            + sakhi_mapping["work_count"]
+            + pad_mapping["work_scope_counts"]["canonical_core"]
+        ),
+        "parishisht_unique": pad_mapping["work_scope_counts"][
+            "parishisht_unique"
+        ],
+        "supplemental_sggs_appendix": salok_mapping["supplemental"][
+            "work_count"
+        ],
+        "supplemental_popular": doha_mapping["work_count"],
+    }
+    composition_scope_counts = {
+        "canonical_core": (
+            shabad_stats["records"]
+            + salok_canonical_stats["records"]
+            + ramaini_stats["records"]
+            + sakhi_stats["records"]
+            + gv_pad_stats["records"]
+        ),
+        "parishisht_unique": unique_pp_stats["records"],
+        "supplemental_sggs_appendix": salok_supplemental_stats["records"],
+        "supplemental_popular": doha_stats["records"],
+    }
+    main_line_scope_counts = {
+        "canonical_core": (
+            shabad_stats["main_lines"]
+            + salok_canonical_stats["main_lines"]
+            + ramaini_stats["main_lines"]
+            + sakhi_stats["main_lines"]
+            + gv_pad_stats["main_lines"]
+        ),
+        "parishisht_unique": unique_pp_stats["main_lines"],
+        "supplemental_sggs_appendix": salok_supplemental_stats["main_lines"],
+        "supplemental_popular": doha_stats["main_lines"],
+    }
+    manifest = {
+        "work_total": sum(work_counts_by_genre.values()),
+        "work_counts_by_genre": work_counts_by_genre,
+        "work_counts_by_scope": work_scope_counts,
+        "composition_total": sum(composition_counts_by_genre.values()),
+        "composition_counts_by_genre": composition_counts_by_genre,
+        "composition_counts_by_scope": composition_scope_counts,
+        "main_line_total": sum(main_line_counts_by_genre.values()),
+        "main_line_counts_by_genre": main_line_counts_by_genre,
+        "main_line_counts_by_scope": main_line_scope_counts,
+        "note_total": sum(note_counts_by_genre.values()),
+        "note_counts_by_genre": note_counts_by_genre,
+        "variant_total": sum(variant_counts_by_genre.values()),
+        "variant_counts_by_genre": variant_counts_by_genre,
+    }
+    check(
+        work_counts_by_genre == schema.TARGET_READER_WORK_COUNTS
+        and work_scope_counts == schema.TARGET_READER_WORK_SCOPE_COUNTS
+        and composition_counts_by_genre
+        == schema.TARGET_READER_COMPOSITION_COUNTS
+        and composition_scope_counts
+        == schema.TARGET_READER_COMPOSITION_SCOPE_COUNTS
+        and main_line_counts_by_genre == schema.TARGET_READER_MAIN_LINE_COUNTS
+        and main_line_scope_counts
+        == schema.TARGET_READER_MAIN_LINE_SCOPE_COUNTS
+        and note_counts_by_genre == schema.TARGET_READER_NOTE_COUNTS
+        and variant_counts_by_genre == schema.TARGET_READER_VARIANT_COUNTS,
+        "computed manifest disagrees with frozen schema targets",
+    )
+    check(
+        manifest["work_total"] == schema.TARGET_READER_WORK_TOTAL == 563
+        and manifest["composition_total"]
+        == schema.TARGET_READER_COMPOSITION_TOTAL
+        == 1746
+        and manifest["main_line_total"]
+        == schema.TARGET_READER_MAIN_LINE_TOTAL
+        == 7752
+        and manifest["note_total"] == schema.TARGET_READER_NOTE_TOTAL == 209
+        and manifest["variant_total"]
+        == schema.TARGET_READER_VARIANT_TOTAL
+        == 141,
+        "manifest totals mismatch",
+    )
+
+    # --- Legacy UID compatibility -------------------------------------
+    legacy_preserved_counts = dict(schema.LEGACY_WORK_COUNTS_BY_GENRE)
+    legacy_preserved_counts["ramaini"] -= len(
+        schema.LEGACY_REMOVED_SUHO_RAMAINI_ALIAS
+    )
+    legacy_compatibility = {
+        "legacy_work_total": schema.TARGET_LEGACY_WORK_TOTAL,
+        "legacy_counts_by_genre": dict(schema.LEGACY_WORK_COUNTS_BY_GENRE),
+        "legacy_uids_preserved_in_manifest": sum(
+            legacy_preserved_counts.values()
+        ),
+        "legacy_preserved_counts_by_genre": legacy_preserved_counts,
+        "aliases": dict(schema.LEGACY_REMOVED_SUHO_RAMAINI_ALIAS),
+        "new_canonical_work_uids": list(
+            schema.TARGET_NEW_CANONICAL_WORK_UIDS
+        ),
+        "manifest_work_total": manifest["work_total"],
+        "equation": (
+            "561 preserved legacy UIDs + 2 new canonical UIDs "
+            "(kabir_shabad_26, kabir_pad_18) = 563 manifest works; legacy "
+            "total 562 includes the removed duplicate kabir_ramaini_1 "
+            "aliased to kabir_pad_16."
+        ),
+    }
+
+    # --- Published volumes and README claims ---------------------------
+    def volume_entry(
+        *,
+        order: int,
+        genre: str,
+        filename: str,
+        work_grouping: str,
+        works_by_scope: Mapping[str, int],
+        compositions_by_scope: Mapping[str, int],
+        volume_title: str,
+        volume_claim_hi: str,
+        volume_claim_en: str,
+        readme_claim_hi: str,
+        readme_claim_en: str,
+    ) -> dict[str, Any]:
+        stats = stats_by_genre[genre]
+        return {
+            "order": order,
+            "genre": genre,
+            "file": f"content/kabir/{filename}",
+            "work_grouping": work_grouping,
+            "work_count": sum(works_by_scope.values()),
+            "work_counts_by_scope": dict(works_by_scope),
+            "composition_count": sum(compositions_by_scope.values()),
+            "composition_counts_by_scope": dict(compositions_by_scope),
+            "main_line_count": stats["main_lines"],
+            "note_count": stats["notes"],
+            "variant_count": stats["variants"],
+            "volume_title": volume_title,
+            "volume_claim_hi": volume_claim_hi,
+            "volume_claim_en": volume_claim_en,
+            "readme_claim_hi": readme_claim_hi,
+            "readme_claim_en": readme_claim_en,
+        }
+
+    published_volumes = [
+        volume_entry(
+            order=1,
+            genre="shabad",
+            filename="Sant_Kabir_Shabad_Trilingual.md",
+            work_grouping="One reader work and one composition per SGGS shabad.",
+            works_by_scope={"canonical_core": 150},
+            compositions_by_scope={"canonical_core": 150},
+            volume_title=(
+                "संत कबीर: संपूर्ण 150 शब्द "
+                "(Sant Kabir: Complete 150 Shabads)"
+            ),
+            volume_claim_hi=(
+                "श्री गुरु ग्रंथ साहिब जी में दर्ज संपूर्ण 150 रागबद्ध शब्द "
+                "(अनुक्रमांक रहित शब्द 26 सहित; 1,689 मुख्य पंक्तियाँ)।"
+            ),
+            volume_claim_en=(
+                "Complete 150 raag-bound SGGS shabads, including recovered "
+                "unnumbered shabad 26; 1,689 main lines."
+            ),
+            readme_claim_hi=(
+                "**150 आदि ग्रंथ शब्द** (श्री गुरु ग्रंथ साहिब जी में दर्ज "
+                "संपूर्ण 150 रागबद्ध शब्द, शब्द 26 सहित)"
+            ),
+            readme_claim_en=(
+                "**150 SGGS Shabads** (complete 150 raag-bound shabads, "
+                "including recovered unnumbered shabad 26)"
+            ),
+        ),
+        volume_entry(
+            order=2,
+            genre="salok",
+            filename="Sant_Kabir_Salok_Trilingual.md",
+            work_grouping=(
+                "One reader work and one composition per salok: 243 canonical "
+                "works in sequence followed by 2 supplemental appendix works."
+            ),
+            works_by_scope={
+                "canonical_core": 243,
+                "supplemental_sggs_appendix": 2,
+            },
+            compositions_by_scope={
+                "canonical_core": 243,
+                "supplemental_sggs_appendix": 2,
+            },
+            volume_title=(
+                "संत कबीर: 243 मूल सलोक एवं 2 परिशिष्ट सलोक "
+                "(Sant Kabir: 243 Canonical Saloks and 2 Supplemental Saloks)"
+            ),
+            volume_claim_hi=(
+                "श्री गुरु ग्रंथ साहिब जी के 243 मूल सलोक (239 कबीर-रचित तथा "
+                "212/213 नामा, 220 गुरु अमर दास एवं 242 रविदास श्रेय-सहित) "
+                "एवं पृथक् परिशिष्ट खंड में 2 अतिरिक्त सलोक "
+                "(कुल 490 मुख्य पंक्तियाँ)।"
+            ),
+            volume_claim_en=(
+                "243 canonical SGGS saloks (239 Kabir-authored plus 4 "
+                "attributed: Nama 212/213, Guru Amar Das 220, Ravidas 242) "
+                "plus 2 supplemental appendix saloks; 490 main lines total."
+            ),
+            readme_claim_hi=(
+                "**243 मूल आदि ग्रंथ सलोक** (239 कबीर-रचित तथा "
+                "नामा/गुरु अमर दास/रविदास श्रेय-सहित) एवं पृथक् परिशिष्ट में "
+                "**2 अतिरिक्त सलोक**"
+            ),
+            readme_claim_en=(
+                "**243 canonical SGGS saloks** (239 Kabir-authored plus 4 "
+                "attributed to Nama, Guru Amar Das, and Ravidas) and "
+                "**2 supplemental appendix saloks**"
+            ),
+        ),
+        volume_entry(
+            order=3,
+            genre="doha",
+            filename="Sant_Kabir_Dohe_Trilingual.md",
+            work_grouping="One reader work and one composition per popular doha.",
+            works_by_scope={"supplemental_popular": 84},
+            compositions_by_scope={"supplemental_popular": 84},
+            volume_title=(
+                "संत कबीर: 84 प्रचलित दोहे — पूरक संग्रह "
+                "(Sant Kabir: 84 Popular Dohas — Supplemental Selection)"
+            ),
+            volume_claim_hi=(
+                "84 प्रचलित दोहे (168 पंक्तियाँ) — पूरक/लोकप्रिय चयन, "
+                "canonical कोर गणना से बाहर; यह सम्पूर्ण या अंतिम संग्रह का "
+                "दावा नहीं है।"
+            ),
+            volume_claim_en=(
+                "84 popular dohas (168 lines) presented as a curated "
+                "supplemental selection outside canonical core counts; not "
+                "complete or exhaustive."
+            ),
+            readme_claim_hi=(
+                "**84 प्रचलित दोहे** (पूरक/लोकप्रिय चयन; canonical कोर गणना से बाहर)"
+            ),
+            readme_claim_en=(
+                "**84 popular dohas** (curated supplemental selection outside "
+                "canonical core counts; not complete/exhaustive)"
+            ),
+        ),
+        volume_entry(
+            order=4,
+            genre="ramaini",
+            filename="Sant_Kabir_Ramaini_Trilingual.md",
+            work_grouping="One reader work and one composition per canonical Ramaini.",
+            works_by_scope={"canonical_core": 7},
+            compositions_by_scope={"canonical_core": 7},
+            volume_title=(
+                "संत कबीर: संपूर्ण 7 रमैणी "
+                "(Sant Kabir: Complete 7 Ramainis)"
+            ),
+            volume_claim_hi=(
+                "7 canonical रमैणी (ग्रंथ बावनी, सतपदी, बड़ी अष्टपदी, दुपदी, "
+                "अष्टपदी, बारहपदी, चौपदी; 541 मुख्य पंक्तियाँ); राग सूहौ "
+                "रमैणी खंड से हटाकर पद राग सूहौ (kabir_pad_16) में एक बार "
+                "प्रकाशित है।"
+            ),
+            volume_claim_en=(
+                "Complete 7 canonical Ramainis (Granth Bavani, Satpadi, Badi "
+                "Ashtapadi, Dupadi, Ashtapadi, Barahpadi, Chaupadi; 541 main "
+                "lines); the repeated Suho Ramaini is published once as "
+                "Pad-Suho (kabir_pad_16)."
+            ),
+            readme_claim_hi=(
+                "**7 दार्शनिक रमैणी** (ग्रंथ बावनी, सतपदी, बड़ी अष्टपदी, "
+                "दुपदी, अष्टपदी, बारहपदी, चौपदी; राग सूहौ पद खंड में)"
+            ),
+            readme_claim_en=(
+                "**7 canonical Ramainis** (Granth Bavani, Satpadi, Badi "
+                "Ashtapadi, Dupadi, Ashtapadi, Barahpadi, Chaupadi; Suho pad "
+                "published once under Pad Suho `kabir_pad_16`)"
+            ),
+        ),
+        volume_entry(
+            order=5,
+            genre="sakhi",
+            filename="Sant_Kabir_Granthavali_Sakhi_Trilingual.md",
+            work_grouping=(
+                "59 grouped reader works by ang (existing legacy kabir_sakhi_<N> "
+                "UIDs preserved); 807 main sakhi compositions inside the angs."
+            ),
+            works_by_scope={"canonical_core": 59},
+            compositions_by_scope={"canonical_core": 807},
+            volume_title=(
+                "कबीर ग्रंथावली: संपूर्ण 59 साखी अंग — 807 मुख्य साखियाँ "
+                "(Kabir Granthavali: Complete 59 Sakhi Angs — 807 Main Sakhis)"
+            ),
+            volume_claim_hi=(
+                "कबीर ग्रंथावली के 59 साखी अंग canonical TOC क्रम में — 807 "
+                "शुद्ध मुख्य साखियाँ (1,618 मुख्य पंक्तियाँ; 806 द्विपदी "
+                "साखियाँ तथा बेसास #1 छह-पंक्ति साखी); 177 टिप्पणियाँ एवं "
+                "137 पाठांतर पृथक् संरक्षित हैं।"
+            ),
+            volume_claim_en=(
+                "59 Sakhi Angs in canonical TOC order containing 807 clean "
+                "main sakhis (1,618 main lines: 806 two-line sakhis plus the "
+                "six-line Besaas #1 sakhi); 177 notes and 137 variants kept "
+                "separately."
+            ),
+            readme_claim_hi=(
+                "**59 साखी अंग — 807 मुख्य साखियाँ** (canonical TOC क्रम; "
+                "टिप्पणी एवं पाठांतर पृथक्)"
+            ),
+            readme_claim_en=(
+                "**59 Sakhi Angs — 807 main sakhis** (canonical TOC order; "
+                "177 notes and 137 variants kept separately)"
+            ),
+        ),
+        volume_entry(
+            order=6,
+            genre="pad",
+            filename="Sant_Kabir_Granthavali_Pad_Trilingual.md",
+            work_grouping=(
+                "17 grouped reader works by GV raag (legacy kabir_pad_1..17 "
+                "UIDs preserved, canonical_order follows TOC) plus 1 grouped "
+                "Pad-Parishisht appendix work kabir_pad_18 for 49 unique PP pads."
+            ),
+            works_by_scope={
+                "canonical_core": 17,
+                "parishisht_unique": 1,
+            },
+            compositions_by_scope={
+                "canonical_core": 404,
+                "parishisht_unique": 49,
+            },
+            volume_title=(
+                "कबीर ग्रंथावली: 17 पद राग (404 पद) एवं पद परिशिष्ट "
+                "(49 अप्रतिरूप पद) (Kabir Granthavali: 17 Pad Raags (404 Pads) "
+                "and Pad-Parishisht Appendix (49 Unique Pads))"
+            ),
+            volume_claim_hi=(
+                "कबीर ग्रंथावली के 17 पद राग canonical TOC क्रम में — 404 "
+                "मुख्य पद (2,907 मुख्य पंक्तियाँ; 4 Kha-prati अतिरिक्त-पद "
+                "पाठांतर एवं 29 टिप्पणियाँ पृथक्; सम्पूर्ण 23-पंक्ति राग सूहौ "
+                "सहित) तथा पद परिशिष्ट का 1 समूहित कार्य kabir_pad_18 — 49 "
+                "अप्रतिरूप पद (339 पंक्तियाँ; PP 133 की 1 टिप्पणी सुरक्षित); "
+                "कुल 18 पद कार्य, 453 पद रचनाएँ, 3,246 मुख्य पंक्तियाँ।"
+            ),
+            volume_claim_en=(
+                "17 GV Pad Raags in canonical TOC order (404 main pads, "
+                "2,907 main lines; 4 Kha-prati extra-pad variants and 29 "
+                "notes separated; including the full 23-line Suho) plus one "
+                "grouped Pad-Parishisht appendix work kabir_pad_18 with 49 "
+                "unique pads (339 lines; 1 note on PP 133 retained): 18 pad "
+                "works, 453 pads, 3,246 main lines."
+            ),
+            readme_claim_hi=(
+                "**17 पद राग — 404 मुख्य पद** (ग्रंथावली; Kha-prati पाठांतर "
+                "पृथक्) एवं **पद परिशिष्ट — 49 अप्रतिरूप पद** (कुल 18 पद कार्य, "
+                "453 पद)"
+            ),
+            readme_claim_en=(
+                "**17 GV Pad Raags — 404 main pads** and **Pad-Parishisht "
+                "appendix — 49 unique pads** (18 pad works, 453 pads total)"
+            ),
+        ),
+    ]
+
+    readme_claims = {
+        "kabir_work_total": manifest["work_total"],
+        "kabir_composition_total": manifest["composition_total"],
+        "kabir_heading_en": "Sant Kabir Das — 563 Masterpieces",
+        "kabir_heading_hi": (
+            "भाग 5: संत कबीर दास (Sant Kabir Das — 563 Masterpieces)"
+        ),
+        "kabir_summary_hi": (
+            "संत कबीर दास — 563 प्रकाशित कार्य (कुल 1,746 रचनाएँ): 150 शब्द, "
+            "243 मूल सलोक + 2 परिशिष्ट सलोक, 7 रमैणी, 59 साखी अंगों में "
+            "807 मुख्य साखियाँ, 17 रागों में 404 पद + पद परिशिष्ट का 1 कार्य "
+            "(49 अप्रतिरूप पद), तथा पूरक रूप में 84 प्रचलित दोहे।"
+        ),
+        "kabir_summary_en": (
+            "Sant Kabir Das — 563 published works (1,746 compositions): "
+            "150 shabads; 243 canonical saloks + 2 supplemental appendix "
+            "saloks; 7 Ramainis; 807 main sakhis across 59 ang works; "
+            "404 GV pads across 17 raag works + 1 Pad-Parishisht work "
+            "with 49 unique pads; and 84 popular dohas as a curated "
+            "supplemental selection outside canonical core counts."
+        ),
+        "archive_total_claim": 1674,
+        "archive_total_derivation": (
+            "1673 legacy README archive total - 562 legacy Kabir + 563 "
+            "canonical Kabir = 1674"
+        ),
+        "hub_total_compositions_claim": 1692,
+        "hub_total_derivation": (
+            "1691 legacy hub total_compositions - 562 legacy Kabir + 563 "
+            "canonical Kabir = 1692"
+        ),
+        "volume_count": len(published_volumes),
+        "legacy_claims_replaced": [
+            {
+                "legacy": "562 Masterpieces (Kabir)",
+                "canonical": (
+                    "563 manifest works = 476 canonical_core + 1 "
+                    "parishisht_unique + 2 supplemental_sggs_appendix + 84 "
+                    "supplemental_popular"
+                ),
+            },
+            {
+                "legacy": "149 आदि ग्रंथ शब्द",
+                "canonical": "150 आदि ग्रंथ शब्द (added kabir_shabad_26)",
+            },
+            {
+                "legacy": "245 आदि ग्रंथ सलोक as one canonical count",
+                "canonical": (
+                    "243 canonical_core saloks + 2 supplemental_sggs_appendix "
+                    "saloks"
+                ),
+            },
+            {
+                "legacy": "8 दार्शनिक रमैणी",
+                "canonical": (
+                    "7 canonical Ramainis; removed duplicate Suho aliases to "
+                    "kabir_pad_16"
+                ),
+            },
+            {
+                "legacy": "935 साखियाँ",
+                "canonical": (
+                    "807 main sakhis across 59 angs; notes/variants separated"
+                ),
+            },
+            {
+                "legacy": "407 पद",
+                "canonical": (
+                    "404 GV pads across 17 raags + 49 unique PP pads in "
+                    "kabir_pad_18"
+                ),
+            },
+        ],
+        "sync_targets": [
+            "README.md",
+            "data/hub_manifest.js",
+            "assets/js/app.js",
+            "index.html",
+        ],
+    }
+
+    census = {
+        "scope_policy": {
+            "canonical_core": (
+                "Published canonical core works/compositions: 150 shabads, "
+                "243 canonical saloks, 7 Ramainis, 807 sakhis in 59 ang works, "
+                "and 404 GV pads in 17 raag works."
+            ),
+            "parishisht_unique": (
+                "49 reviewed unique Pad-Parishisht pads published once in new "
+                "grouped reader work kabir_pad_18 (Pad volume appendix)."
+            ),
+            "supplemental_sggs_appendix": (
+                "2 appended SGGS-salok extras (works kabir_salok_244/245) kept "
+                "after canonical salok 243 in a labeled appendix; outside "
+                "canonical_core."
+            ),
+            "supplemental_popular": (
+                "84 curated popular dohas (works kabir_doha_1..84) outside "
+                "canonical_core; curated, not complete/exhaustive."
+            ),
+        },
+        "scope_labels": {
+            "parishisht_unique": {
+                "title_hi": schema.READER_UNIQUE_PP_WORK_TITLE_HI,
+                "title_en": schema.READER_UNIQUE_PP_WORK_TITLE_EN,
+            },
+            "supplemental_sggs_appendix": {
+                "title_hi": "परिशिष्ट सलोक (श्री गुरु ग्रंथ साहिब परिशिष्ट)",
+                "title_en": "Supplemental SGGS Appendix Saloks",
+            },
+            "supplemental_popular": {
+                "title_hi": "पूरक/प्रचलित दोहे",
+                "title_en": "Supplemental Popular Dohas",
+            },
+        },
+        "reader_accounting": reader_accounting,
+        "manifest": manifest,
+        "legacy_uid_compatibility": legacy_compatibility,
+        "reader_work_mapping": {
+            "id_policy": (
+                "Preserve every existing legacy work UID and numeric id; add "
+                "kabir_shabad_26 (id 26) and kabir_pad_18 (id 18); alias the "
+                "removed duplicate kabir_ramaini_1 to kabir_pad_16."
+            ),
+            "order_policy": (
+                "canonical_order follows canonical source TOC/source order per "
+                "genre; legacy UIDs and numeric work ids are not renumbered. "
+                "Sakhi and GV pad works therefore keep legacy UIDs while their "
+                "canonical_order reflects the canonical ang/raag TOC."
+            ),
+            "shabad": shabad_mapping,
+            "salok": salok_mapping,
+            "doha": doha_mapping,
+            "ramaini": ramaini_mapping,
+            "sakhi": sakhi_mapping,
+            "pad": pad_mapping,
+        },
+        "published_volumes": published_volumes,
+        "readme_claims": readme_claims,
+    }
+    return census
+
+
+# ---------------------------------------------------------------------------
 # Document assembly and invariant validation
 # ---------------------------------------------------------------------------
 
@@ -1793,6 +3057,7 @@ def build_reconciliation(raw_dir: Path = RAW_DIR) -> dict[str, Any]:
     metadata_variants = build_metadata_variants(
         documents, pp_sggs, sp_saloks, shabad_gv, salok_gv
     )
+    census = build_census(documents, pp_only_dispositions)
 
     pp_matched_shabad_ids = {
         link["sggs_shabad_id"] for link in pp_sggs["links"]
@@ -1875,6 +3140,14 @@ def build_reconciliation(raw_dir: Path = RAW_DIR) -> dict[str, Any]:
         "sggs_shabad_136_best_gv_candidate": unmatched_shabad_136[
             "best_candidate_id"
         ],
+        "manifest_work_total": census["manifest"]["work_total"],
+        "manifest_composition_total": census["manifest"]["composition_total"],
+        "manifest_main_line_total": census["manifest"]["main_line_total"],
+        "manifest_note_total": census["manifest"]["note_total"],
+        "manifest_variant_total": census["manifest"]["variant_total"],
+        "unique_pp_published": census["reader_accounting"]["pp_partition"][
+            "unique_published"
+        ],
     }
 
     document: dict[str, Any] = {
@@ -1910,6 +3183,7 @@ def build_reconciliation(raw_dir: Path = RAW_DIR) -> dict[str, Any]:
         "pp_only_dispositions": pp_only_dispositions,
         "salok_coverage": salok_coverage,
         "metadata_variants": metadata_variants,
+        "census": census,
         "invariants": invariants,
     }
     validate_reconciliation(document)
@@ -1919,6 +3193,1161 @@ def build_reconciliation(raw_dir: Path = RAW_DIR) -> dict[str, Any]:
 def _require(condition: bool, message: str) -> None:
     if not condition:
         raise ReconciliationError(message)
+
+
+def validate_census(
+    census: Mapping[str, Any],
+    pp_only_dispositions: Mapping[str, Any] | None = None,
+) -> None:
+    """Validate the frozen Phase 2.3 census and reader-work mapping."""
+
+    def check(condition: bool, message: str) -> None:
+        _require(condition, f"census: {message}")
+
+    check(isinstance(census, dict), "census must be an object")
+    expected_top_keys = {
+        "scope_policy",
+        "scope_labels",
+        "reader_accounting",
+        "manifest",
+        "legacy_uid_compatibility",
+        "reader_work_mapping",
+        "published_volumes",
+        "readme_claims",
+    }
+    check(set(census) == expected_top_keys, "top-level keys mismatch")
+
+    # --- Scope policy and labels --------------------------------------
+    scope_policy = census["scope_policy"]
+    scope_labels = census["scope_labels"]
+    check(
+        scope_policy
+        == {
+            "canonical_core": (
+                "Published canonical core works/compositions: 150 shabads, "
+                "243 canonical saloks, 7 Ramainis, 807 sakhis in 59 ang works, "
+                "and 404 GV pads in 17 raag works."
+            ),
+            "parishisht_unique": (
+                "49 reviewed unique Pad-Parishisht pads published once in new "
+                "grouped reader work kabir_pad_18 (Pad volume appendix)."
+            ),
+            "supplemental_sggs_appendix": (
+                "2 appended SGGS-salok extras (works kabir_salok_244/245) kept "
+                "after canonical salok 243 in a labeled appendix; outside "
+                "canonical_core."
+            ),
+            "supplemental_popular": (
+                "84 curated popular dohas (works kabir_doha_1..84) outside "
+                "canonical_core; curated, not complete/exhaustive."
+            ),
+        },
+        "scope_policy mismatch",
+    )
+    check(
+        scope_labels
+        == {
+            "parishisht_unique": {
+                "title_hi": schema.READER_UNIQUE_PP_WORK_TITLE_HI,
+                "title_en": schema.READER_UNIQUE_PP_WORK_TITLE_EN,
+            },
+            "supplemental_sggs_appendix": {
+                "title_hi": "परिशिष्ट सलोक (श्री गुरु ग्रंथ साहिब परिशिष्ट)",
+                "title_en": "Supplemental SGGS Appendix Saloks",
+            },
+            "supplemental_popular": {
+                "title_hi": "पूरक/प्रचलित दोहे",
+                "title_en": "Supplemental Popular Dohas",
+            },
+        },
+        "scope_labels mismatch",
+    )
+
+    # --- Raw/reader accounting ----------------------------------------
+    accounting = census["reader_accounting"]
+    check(
+        isinstance(accounting, dict)
+        and set(accounting)
+        == {
+            "raw",
+            "pp_partition",
+            "sp_partition",
+            "reconciled_away",
+            "reader",
+            "cross_checks",
+        },
+        "reader_accounting keys mismatch",
+    )
+    expected_raw_by_collection = {
+        "sggs_shabad": {
+            "records": 150,
+            "main_lines": 1689,
+            "notes": 1,
+            "variants": 0,
+        },
+        "sggs_salok": {
+            "records": 245,
+            "main_lines": 490,
+            "notes": 1,
+            "variants": 0,
+        },
+        "gv_pad": {
+            "records": 404,
+            "main_lines": 2907,
+            "notes": 29,
+            "variants": 4,
+        },
+        "gv_sakhi": {
+            "records": 807,
+            "main_lines": 1618,
+            "notes": 177,
+            "variants": 137,
+        },
+        "gv_ramaini": {
+            "records": 7,
+            "main_lines": 541,
+            "notes": 0,
+            "variants": 0,
+        },
+        "pad_parishisht": {
+            "records": 221,
+            "main_lines": 1739,
+            "notes": 1,
+            "variants": 0,
+        },
+        "sakhi_parishisht": {
+            "records": 192,
+            "main_lines": 384,
+            "notes": 0,
+            "variants": 0,
+        },
+        "popular_doha": {
+            "records": 84,
+            "main_lines": 168,
+            "notes": 0,
+            "variants": 0,
+        },
+    }
+    check(
+        accounting["raw"]
+        == {
+            "records": 2110,
+            "main_lines": 9536,
+            "notes": 209,
+            "variants": 141,
+            "by_collection": expected_raw_by_collection,
+        },
+        "raw accounting mismatch",
+    )
+    expected_unique_ids = [
+        f"pad_parishisht_{number}"
+        for number in schema.READER_UNIQUE_PP_PAD_NUMBERS
+    ]
+    check(
+        accounting["pp_partition"]
+        == {
+            "total": 221,
+            "matched_to_sggs_shabad": schema.TARGET_PP_LINKED_TO_SGGS_SHABAD_COUNT,
+            "pp_only_linked": schema.TARGET_PP_ONLY_LINKED_COUNT,
+            "linked_total": schema.TARGET_PP_LINKED_TOTAL_COUNT,
+            "unique_published": schema.TARGET_PP_UNIQUE_COUNT,
+            "excluded": 0,
+            "duplicate_of": 0,
+            "linked_main_lines": 1400,
+            "unique_main_lines": schema.TARGET_PP_UNIQUE_LINE_COUNT,
+            "unique_composition_ids": expected_unique_ids,
+        },
+        "PP partition mismatch",
+    )
+    check(
+        accounting["sp_partition"]
+        == {
+            "total": schema.TARGET_SAKHI_PARISHISHT_COUNT,
+            "linked_total": schema.TARGET_SP_LINKED_COUNT,
+            "linked_canonical": 190,
+            "linked_supplemental": schema.TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT,
+            "unique_published": 0,
+            "linked_main_lines": schema.TARGET_SAKHI_PARISHISHT_LINE_COUNT,
+        },
+        "SP partition mismatch",
+    )
+    check(
+        accounting["reconciled_away"]
+        == {
+            "records": 364,
+            "main_lines": 1784,
+            "notes": 0,
+            "variants": 0,
+            "breakdown": {
+                "pp_linked": schema.TARGET_PP_LINKED_TOTAL_COUNT,
+                "sp_linked": schema.TARGET_SP_LINKED_COUNT,
+            },
+        },
+        "reconciled-away accounting mismatch",
+    )
+    check(
+        accounting["reader"]
+        == {
+            "compositions": schema.TARGET_READER_COMPOSITION_TOTAL,
+            "main_lines": schema.TARGET_READER_MAIN_LINE_TOTAL,
+            "notes": schema.TARGET_READER_NOTE_TOTAL,
+            "variants": schema.TARGET_READER_VARIANT_TOTAL,
+        },
+        "reader accounting totals mismatch",
+    )
+    expected_cross_checks = {
+        "raw_records_equal_reader_plus_reconciled_away",
+        "raw_lines_equal_reader_plus_reconciled_away",
+        "raw_notes_equal_reader_plus_reconciled_away",
+        "raw_variants_equal_reader_plus_reconciled_away",
+        "pp_partition_sums_to_221",
+        "sp_all_linked",
+    }
+    cross_checks = accounting["cross_checks"]
+    check(
+        isinstance(cross_checks, dict)
+        and set(cross_checks) == expected_cross_checks
+        and all(value is True for value in cross_checks.values()),
+        "accounting cross-checks must all be true",
+    )
+    check(
+        accounting["raw"]["records"]
+        == accounting["reader"]["compositions"]
+        + accounting["reconciled_away"]["records"]
+        and accounting["raw"]["main_lines"]
+        == accounting["reader"]["main_lines"]
+        + accounting["reconciled_away"]["main_lines"]
+        and accounting["raw"]["notes"]
+        == accounting["reader"]["notes"]
+        + accounting["reconciled_away"]["notes"]
+        and accounting["raw"]["variants"]
+        == accounting["reader"]["variants"]
+        + accounting["reconciled_away"]["variants"],
+        "raw accounting does not equal reader plus reconciled-away",
+    )
+    if pp_only_dispositions is not None:
+        check(
+            sorted(
+                item["pp_number"]
+                for item in pp_only_dispositions["items"]
+                if item["category"] == "unique_candidate"
+            )
+            == list(schema.READER_UNIQUE_PP_PAD_NUMBERS),
+            "unique PP census set disagrees with dispositions",
+        )
+
+    # --- Manifest ------------------------------------------------------
+    expected_manifest = {
+        "work_total": schema.TARGET_READER_WORK_TOTAL,
+        "work_counts_by_genre": dict(schema.TARGET_READER_WORK_COUNTS),
+        "work_counts_by_scope": dict(schema.TARGET_READER_WORK_SCOPE_COUNTS),
+        "composition_total": schema.TARGET_READER_COMPOSITION_TOTAL,
+        "composition_counts_by_genre": dict(
+            schema.TARGET_READER_COMPOSITION_COUNTS
+        ),
+        "composition_counts_by_scope": dict(
+            schema.TARGET_READER_COMPOSITION_SCOPE_COUNTS
+        ),
+        "main_line_total": schema.TARGET_READER_MAIN_LINE_TOTAL,
+        "main_line_counts_by_genre": dict(
+            schema.TARGET_READER_MAIN_LINE_COUNTS
+        ),
+        "main_line_counts_by_scope": dict(
+            schema.TARGET_READER_MAIN_LINE_SCOPE_COUNTS
+        ),
+        "note_total": schema.TARGET_READER_NOTE_TOTAL,
+        "note_counts_by_genre": dict(schema.TARGET_READER_NOTE_COUNTS),
+        "variant_total": schema.TARGET_READER_VARIANT_TOTAL,
+        "variant_counts_by_genre": dict(schema.TARGET_READER_VARIANT_COUNTS),
+    }
+    check(census["manifest"] == expected_manifest, "manifest mismatch")
+    check(
+        accounting["reader"]["compositions"]
+        == expected_manifest["composition_total"]
+        and accounting["reader"]["main_lines"]
+        == expected_manifest["main_line_total"]
+        and accounting["reader"]["notes"] == expected_manifest["note_total"]
+        and accounting["reader"]["variants"]
+        == expected_manifest["variant_total"],
+        "reader accounting disagrees with manifest totals",
+    )
+
+    # --- Legacy UID compatibility --------------------------------------
+    legacy = census["legacy_uid_compatibility"]
+    expected_preserved_counts = dict(schema.LEGACY_WORK_COUNTS_BY_GENRE)
+    expected_preserved_counts["ramaini"] -= len(
+        schema.LEGACY_REMOVED_SUHO_RAMAINI_ALIAS
+    )
+    check(
+        isinstance(legacy, dict)
+        and set(legacy)
+        == {
+            "legacy_work_total",
+            "legacy_counts_by_genre",
+            "legacy_uids_preserved_in_manifest",
+            "legacy_preserved_counts_by_genre",
+            "aliases",
+            "new_canonical_work_uids",
+            "manifest_work_total",
+            "equation",
+        },
+        "legacy_uid_compatibility keys mismatch",
+    )
+    check(
+        legacy["legacy_work_total"]
+        == schema.TARGET_LEGACY_WORK_TOTAL
+        == 562
+        and legacy["legacy_counts_by_genre"]
+        == schema.LEGACY_WORK_COUNTS_BY_GENRE,
+        "legacy counts mismatch",
+    )
+    check(
+        legacy["legacy_uids_preserved_in_manifest"]
+        == sum(expected_preserved_counts.values())
+        == 561
+        and legacy["legacy_preserved_counts_by_genre"]
+        == expected_preserved_counts,
+        "preserved legacy UID counts mismatch",
+    )
+    check(
+        legacy["aliases"] == dict(schema.LEGACY_REMOVED_SUHO_RAMAINI_ALIAS)
+        and legacy["new_canonical_work_uids"]
+        == list(schema.TARGET_NEW_CANONICAL_WORK_UIDS),
+        "legacy aliases or new UID list mismatch",
+    )
+    check(
+        legacy["manifest_work_total"] == expected_manifest["work_total"] == 563
+        and legacy["legacy_uids_preserved_in_manifest"]
+        + len(schema.TARGET_NEW_CANONICAL_WORK_UIDS)
+        == expected_manifest["work_total"]
+        and legacy["legacy_uids_preserved_in_manifest"]
+        + len(legacy["aliases"])
+        == legacy["legacy_work_total"],
+        "legacy compatibility arithmetic mismatch",
+    )
+    check(
+        legacy["equation"]
+        == (
+            "561 preserved legacy UIDs + 2 new canonical UIDs "
+            "(kabir_shabad_26, kabir_pad_18) = 563 manifest works; legacy "
+            "total 562 includes the removed duplicate kabir_ramaini_1 "
+            "aliased to kabir_pad_16."
+        ),
+        "legacy compatibility equation mismatch",
+    )
+
+    # --- Reader-work mapping -------------------------------------------
+    mapping = census["reader_work_mapping"]
+    check(
+        isinstance(mapping, dict)
+        and set(mapping)
+        == {
+            "id_policy",
+            "order_policy",
+            "shabad",
+            "salok",
+            "doha",
+            "ramaini",
+            "sakhi",
+            "pad",
+        },
+        "reader_work_mapping keys mismatch",
+    )
+    for policy_key in ("id_policy", "order_policy"):
+        check(
+            isinstance(mapping[policy_key], str) and mapping[policy_key].strip(),
+            f"{policy_key} must be a non-empty string",
+        )
+
+    def check_mapping_fields(
+        entry: Any,
+        expected: Mapping[str, Any],
+        where: str,
+    ) -> None:
+        check(isinstance(entry, dict), f"{where} must be an object")
+        for key, value in expected.items():
+            check(entry.get(key) == value, f"{where}.{key} mismatch")
+        check(
+            all(
+                isinstance(entry.get(key), str) and entry[key].strip()
+                for key in ("work_uid_pattern", "work_id_rule", "canonical_order_rule")
+                if key in entry
+            ),
+            f"{where} textual rules must be non-empty",
+        )
+
+    shabad = mapping["shabad"]
+    check_mapping_fields(
+        shabad,
+        {
+            "work_uid_pattern": "kabir_shabad_{shabad_number}",
+            "composition_id_pattern": "sggs_shabad_{shabad_number}",
+            "scope": "canonical_core",
+            "work_count": 150,
+            "composition_count": 150,
+            "main_line_count": 1689,
+            "note_count": 1,
+            "variant_count": 0,
+            "added_legacy_work_uid": "kabir_shabad_26",
+        },
+        "shabad mapping",
+    )
+    check(
+        isinstance(shabad.get("note"), str) and bool(shabad["note"].strip()),
+        "shabad mapping note must be non-empty",
+    )
+
+    salok = mapping["salok"]
+    check(
+        isinstance(salok, dict)
+        and set(salok) == {"canonical", "supplemental"},
+        "salok mapping keys mismatch",
+    )
+    check_mapping_fields(
+        salok["canonical"],
+        {
+            "work_uid_pattern": "kabir_salok_{salok_number}",
+            "composition_id_pattern": "sggs_salok_{salok_number}",
+            "scope": "canonical_core",
+            "work_count": 243,
+            "composition_count": 243,
+            "main_line_count": 486,
+            "note_count": 0,
+            "variant_count": 0,
+        },
+        "salok canonical mapping",
+    )
+    expected_supplemental_items = [
+        {
+            "supplement_number": 1,
+            "composition_id": "sggs_salok_supplement_1",
+            "salok_number": None,
+            "work_uid": "kabir_salok_244",
+            "work_id": 244,
+            "canonical_order": 244,
+            "scope": "supplemental_sggs_appendix",
+            "main_line_count": 2,
+            "note_count": 0,
+        },
+        {
+            "supplement_number": 2,
+            "composition_id": "sggs_salok_supplement_2",
+            "salok_number": None,
+            "work_uid": "kabir_salok_245",
+            "work_id": 245,
+            "canonical_order": 245,
+            "scope": "supplemental_sggs_appendix",
+            "main_line_count": 2,
+            "note_count": 1,
+        },
+    ]
+    supplemental = salok["supplemental"]
+    check(
+        isinstance(supplemental, dict)
+        and set(supplemental)
+        == {
+            "scope",
+            "label_hi",
+            "label_en",
+            "placement",
+            "work_count",
+            "composition_count",
+            "main_line_count",
+            "note_count",
+            "variant_count",
+            "items",
+        },
+        "salok supplemental mapping keys mismatch",
+    )
+    check(
+        supplemental["scope"] == "supplemental_sggs_appendix"
+        and supplemental["label_hi"]
+        == "परिशिष्ट सलोक (श्री गुरु ग्रंथ साहिब परिशिष्ट)"
+        and supplemental["label_en"] == "Supplemental SGGS Appendix Saloks"
+        and isinstance(supplemental["placement"], str)
+        and supplemental["placement"].strip()
+        and supplemental["work_count"] == 2
+        and supplemental["composition_count"] == 2
+        and supplemental["main_line_count"] == 4
+        and supplemental["note_count"] == 1
+        and supplemental["variant_count"] == 0
+        and supplemental["items"] == expected_supplemental_items,
+        "salok supplemental mapping mismatch",
+    )
+
+    doha = mapping["doha"]
+    check_mapping_fields(
+        doha,
+        {
+            "work_uid_pattern": "kabir_doha_{doha_number}",
+            "composition_id_pattern": "popular_doha_{doha_number}",
+            "scope": "supplemental_popular",
+            "work_count": 84,
+            "composition_count": 84,
+            "main_line_count": 168,
+            "note_count": 0,
+            "variant_count": 0,
+            "selection_note": (
+                "Popular selection (curated, not complete/exhaustive)"
+            ),
+        },
+        "doha mapping",
+    )
+
+    ramaini = mapping["ramaini"]
+    check(
+        isinstance(ramaini, dict)
+        and set(ramaini)
+        == {
+            "scope",
+            "order_rule",
+            "work_count",
+            "composition_count",
+            "main_line_count",
+            "note_count",
+            "variant_count",
+            "entries",
+            "excluded_suho",
+        },
+        "ramaini mapping keys mismatch",
+    )
+    check(
+        ramaini["scope"] == "canonical_core"
+        and isinstance(ramaini["order_rule"], str)
+        and ramaini["order_rule"].strip()
+        and ramaini["work_count"] == 7
+        and ramaini["composition_count"] == 7
+        and ramaini["main_line_count"] == 541
+        and ramaini["note_count"] == 0
+        and ramaini["variant_count"] == 0,
+        "ramaini mapping totals mismatch",
+    )
+    ramaini_entries = ramaini["entries"]
+    check(
+        isinstance(ramaini_entries, list) and len(ramaini_entries) == 7,
+        "ramaini entries count mismatch",
+    )
+    for index, (key, target) in enumerate(
+        zip(schema.GV_RAMAINI_KEYS, schema.GV_RAMAINI_TARGETS), start=1
+    ):
+        work_uid = schema.LEGACY_GV_RAMAINI_WORK_UIDS[key]
+        expected_entry = {
+            "canonical_order": index,
+            "ramaini_key": key,
+            "title_hi": target["title_hi"],
+            "work_uid": work_uid,
+            "work_id": int(work_uid.rsplit("_", 1)[1]),
+            "composition_id": f"gv_ramaini_{key}",
+            "scope": "canonical_core",
+            "main_line_count": target["line_count"],
+        }
+        check(
+            ramaini_entries[index - 1] == expected_entry,
+            f"ramaini entry {index} mismatch",
+        )
+    excluded_suho = ramaini["excluded_suho"]
+    check(
+        isinstance(excluded_suho, dict)
+        and set(excluded_suho)
+        == {
+            "composition_id",
+            "verse_line_count",
+            "published_once_as_work_uid",
+            "legacy_alias_uid",
+            "note",
+        }
+        and excluded_suho["composition_id"] == "gv_pad_suho_1"
+        and excluded_suho["verse_line_count"] == 23
+        and excluded_suho["published_once_as_work_uid"] == "kabir_pad_16"
+        and excluded_suho["legacy_alias_uid"] == "kabir_ramaini_1"
+        and isinstance(excluded_suho["note"], str)
+        and excluded_suho["note"].strip(),
+        "excluded Suho Ramaini mapping mismatch",
+    )
+
+    sakhi = mapping["sakhi"]
+    check(
+        isinstance(sakhi, dict)
+        and set(sakhi)
+        == {
+            "scope",
+            "order_rule",
+            "work_count",
+            "composition_count",
+            "main_line_count",
+            "note_count",
+            "variant_count",
+            "angs",
+        },
+        "sakhi mapping keys mismatch",
+    )
+    check(
+        sakhi["scope"] == "canonical_core"
+        and isinstance(sakhi["order_rule"], str)
+        and sakhi["order_rule"].strip()
+        and sakhi["work_count"] == 59
+        and sakhi["composition_count"] == 807
+        and sakhi["main_line_count"] == 1618
+        and sakhi["note_count"] == 177
+        and sakhi["variant_count"] == 137,
+        "sakhi mapping totals mismatch",
+    )
+    sakhi_angs = sakhi["angs"]
+    check(
+        isinstance(sakhi_angs, list) and len(sakhi_angs) == 59,
+        "sakhi ang entries count mismatch",
+    )
+    sakhi_entry_keys = {
+        "canonical_order",
+        "ang_key",
+        "title_hi",
+        "work_uid",
+        "work_id",
+        "scope",
+        "composition_count",
+        "main_line_count",
+        "note_count",
+        "variant_count",
+        "first_composition_id",
+        "last_composition_id",
+    }
+    for index, target in enumerate(schema.GV_SAKHI_ANG_TARGETS, start=1):
+        key = target["key"]
+        work_uid = schema.LEGACY_GV_SAKHI_WORK_UIDS[key]
+        entry = sakhi_angs[index - 1]
+        check(
+            isinstance(entry, dict)
+            and set(entry) == sakhi_entry_keys
+            and entry["canonical_order"] == index
+            and entry["ang_key"] == key
+            and entry["title_hi"] == target["title_hi"]
+            and entry["work_uid"] == work_uid
+            and entry["work_id"] == int(work_uid.rsplit("_", 1)[1])
+            and entry["scope"] == "canonical_core"
+            and entry["composition_count"] == target["main_count"]
+            and entry["first_composition_id"] == f"gv_sakhi_{key}_1"
+            and entry["last_composition_id"]
+            == f"gv_sakhi_{key}_{target['main_count']}"
+            and isinstance(entry["main_line_count"], int)
+            and not isinstance(entry["main_line_count"], bool)
+            and entry["main_line_count"] >= entry["composition_count"]
+            and isinstance(entry["note_count"], int)
+            and not isinstance(entry["note_count"], bool)
+            and entry["note_count"] >= 0
+            and isinstance(entry["variant_count"], int)
+            and not isinstance(entry["variant_count"], bool)
+            and entry["variant_count"] >= 0,
+            f"sakhi ang entry {index} mismatch",
+        )
+    check(
+        len({entry["work_uid"] for entry in sakhi_angs}) == 59
+        and sorted(entry["work_id"] for entry in sakhi_angs)
+        == list(range(1, 60))
+        and sum(entry["composition_count"] for entry in sakhi_angs) == 807
+        and sum(entry["main_line_count"] for entry in sakhi_angs) == 1618
+        and sum(entry["note_count"] for entry in sakhi_angs) == 177
+        and sum(entry["variant_count"] for entry in sakhi_angs) == 137,
+        "sakhi ang entries arithmetic mismatch",
+    )
+
+    pad = mapping["pad"]
+    check(
+        isinstance(pad, dict)
+        and set(pad)
+        == {
+            "order_rule",
+            "work_count",
+            "composition_count",
+            "work_scope_counts",
+            "composition_scope_counts",
+            "gv_raags",
+            "unique_pp",
+        },
+        "pad mapping keys mismatch",
+    )
+    check(
+        isinstance(pad["order_rule"], str)
+        and pad["order_rule"].strip()
+        and pad["work_count"] == 18
+        and pad["composition_count"] == 453
+        and pad["work_scope_counts"]
+        == {"canonical_core": 17, "parishisht_unique": 1}
+        and pad["composition_scope_counts"]
+        == {"canonical_core": 404, "parishisht_unique": 49},
+        "pad mapping totals mismatch",
+    )
+    gv_raags = pad["gv_raags"]
+    check(
+        isinstance(gv_raags, list) and len(gv_raags) == 17,
+        "GV pad raag entries count mismatch",
+    )
+    gv_pad_entry_keys = {
+        "canonical_order",
+        "raag_key",
+        "title_hi",
+        "work_uid",
+        "work_id",
+        "scope",
+        "composition_count",
+        "main_line_count",
+        "note_count",
+        "variant_count",
+        "first_composition_id",
+        "last_composition_id",
+        "first_pad_number",
+        "last_pad_number",
+    }
+    for index, target in enumerate(schema.GV_PAD_RAAG_TARGETS, start=1):
+        key = target["key"]
+        work_uid = schema.LEGACY_GV_PAD_WORK_UIDS[key]
+        serial_parts = target["serial_range"].split("–")
+        first_pad_number = int(serial_parts[0])
+        last_pad_number = int(serial_parts[-1])
+        entry = gv_raags[index - 1]
+        check(
+            isinstance(entry, dict)
+            and set(entry) == gv_pad_entry_keys
+            and entry["canonical_order"] == index
+            and entry["raag_key"] == key
+            and entry["title_hi"] == target["title_hi"]
+            and entry["work_uid"] == work_uid
+            and entry["work_id"] == int(work_uid.rsplit("_", 1)[1])
+            and entry["scope"] == "canonical_core"
+            and entry["composition_count"] == target["main_count"]
+            and entry["first_composition_id"]
+            == f"gv_pad_{key}_{first_pad_number}"
+            and entry["last_composition_id"]
+            == f"gv_pad_{key}_{last_pad_number}"
+            and entry["first_pad_number"] == first_pad_number
+            and entry["last_pad_number"] == last_pad_number
+            and isinstance(entry["main_line_count"], int)
+            and not isinstance(entry["main_line_count"], bool)
+            and entry["main_line_count"] >= entry["composition_count"]
+            and isinstance(entry["note_count"], int)
+            and not isinstance(entry["note_count"], bool)
+            and entry["note_count"] >= 0
+            and isinstance(entry["variant_count"], int)
+            and not isinstance(entry["variant_count"], bool)
+            and entry["variant_count"] >= 0,
+            f"GV pad raag entry {index} mismatch",
+        )
+    check(
+        len({entry["work_uid"] for entry in gv_raags}) == 17
+        and sorted(entry["work_id"] for entry in gv_raags)
+        == list(range(1, 18))
+        and sum(entry["composition_count"] for entry in gv_raags) == 404
+        and sum(entry["main_line_count"] for entry in gv_raags) == 2907
+        and sum(entry["note_count"] for entry in gv_raags) == 29
+        and sum(entry["variant_count"] for entry in gv_raags) == 4,
+        "GV pad raag entries arithmetic mismatch",
+    )
+    unique_pp = pad["unique_pp"]
+    expected_unique_pp = {
+        "work_uid": schema.READER_UNIQUE_PP_WORK_UID,
+        "work_id": schema.READER_UNIQUE_PP_WORK_ID,
+        "canonical_order": schema.READER_UNIQUE_PP_WORK_CANONICAL_ORDER,
+        "scope": "parishisht_unique",
+        "title_hi": schema.READER_UNIQUE_PP_WORK_TITLE_HI,
+        "title_en": schema.READER_UNIQUE_PP_WORK_TITLE_EN,
+        "composition_count": 49,
+        "main_line_count": 339,
+        "note_count": 1,
+        "variant_count": 0,
+        "source_pad_numbers": list(schema.READER_UNIQUE_PP_PAD_NUMBERS),
+        "composition_ids": expected_unique_ids,
+        "note_composition_ids": list(
+            schema.READER_UNIQUE_PP_NOTE_COMPOSITION_IDS
+        ),
+    }
+    check(
+        isinstance(unique_pp, dict)
+        and set(unique_pp)
+        == set(expected_unique_pp)
+        | {"placement", "disposition_source"},
+        "unique PP mapping keys mismatch",
+    )
+    for key, value in expected_unique_pp.items():
+        check(unique_pp.get(key) == value, f"unique PP mapping.{key} mismatch")
+    check(
+        isinstance(unique_pp.get("placement"), str)
+        and unique_pp["placement"].strip()
+        and isinstance(unique_pp.get("disposition_source"), str)
+        and unique_pp["disposition_source"].strip(),
+        "unique PP placement/disposition_source must be non-empty",
+    )
+
+    # --- Published volume contracts ------------------------------------
+    volumes = census["published_volumes"]
+    check(
+        isinstance(volumes, list) and len(volumes) == 6,
+        "published_volumes must contain 6 volumes",
+    )
+    volume_keys = {
+        "order",
+        "genre",
+        "file",
+        "work_grouping",
+        "work_count",
+        "work_counts_by_scope",
+        "composition_count",
+        "composition_counts_by_scope",
+        "main_line_count",
+        "note_count",
+        "variant_count",
+        "volume_title",
+        "volume_claim_hi",
+        "volume_claim_en",
+        "readme_claim_hi",
+        "readme_claim_en",
+    }
+    volume_specs = [
+        {
+            "order": 1,
+            "genre": "shabad",
+            "file": "content/kabir/Sant_Kabir_Shabad_Trilingual.md",
+            "work_count": 150,
+            "work_counts_by_scope": {"canonical_core": 150},
+            "composition_count": 150,
+            "composition_counts_by_scope": {"canonical_core": 150},
+            "main_line_count": 1689,
+            "note_count": 1,
+            "variant_count": 0,
+            "required_tokens": ["150", "1,689", "26"],
+            "forbidden_numbers": ["149"],
+        },
+        {
+            "order": 2,
+            "genre": "salok",
+            "file": "content/kabir/Sant_Kabir_Salok_Trilingual.md",
+            "work_count": 245,
+            "work_counts_by_scope": {
+                "canonical_core": 243,
+                "supplemental_sggs_appendix": 2,
+            },
+            "composition_count": 245,
+            "composition_counts_by_scope": {
+                "canonical_core": 243,
+                "supplemental_sggs_appendix": 2,
+            },
+            "main_line_count": 490,
+            "note_count": 1,
+            "variant_count": 0,
+            "required_tokens": ["243", "239", "2", "490"],
+            "forbidden_numbers": ["245"],
+        },
+        {
+            "order": 3,
+            "genre": "doha",
+            "file": "content/kabir/Sant_Kabir_Dohe_Trilingual.md",
+            "work_count": 84,
+            "work_counts_by_scope": {"supplemental_popular": 84},
+            "composition_count": 84,
+            "composition_counts_by_scope": {"supplemental_popular": 84},
+            "main_line_count": 168,
+            "note_count": 0,
+            "variant_count": 0,
+            "required_tokens": ["84", "168"],
+            "forbidden_numbers": ["562"],
+        },
+        {
+            "order": 4,
+            "genre": "ramaini",
+            "file": "content/kabir/Sant_Kabir_Ramaini_Trilingual.md",
+            "work_count": 7,
+            "work_counts_by_scope": {"canonical_core": 7},
+            "composition_count": 7,
+            "composition_counts_by_scope": {"canonical_core": 7},
+            "main_line_count": 541,
+            "note_count": 0,
+            "variant_count": 0,
+            "required_tokens": ["7", "541", "kabir_pad_16"],
+            "forbidden_numbers": ["8"],
+        },
+        {
+            "order": 5,
+            "genre": "sakhi",
+            "file": "content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md",
+            "work_count": 59,
+            "work_counts_by_scope": {"canonical_core": 59},
+            "composition_count": 807,
+            "composition_counts_by_scope": {"canonical_core": 807},
+            "main_line_count": 1618,
+            "note_count": 177,
+            "variant_count": 137,
+            "required_tokens": ["59", "807", "1,618", "177", "137", "806"],
+            "forbidden_numbers": ["935"],
+        },
+        {
+            "order": 6,
+            "genre": "pad",
+            "file": "content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md",
+            "work_count": 18,
+            "work_counts_by_scope": {
+                "canonical_core": 17,
+                "parishisht_unique": 1,
+            },
+            "composition_count": 453,
+            "composition_counts_by_scope": {
+                "canonical_core": 404,
+                "parishisht_unique": 49,
+            },
+            "main_line_count": 3246,
+            "note_count": 30,
+            "variant_count": 4,
+            "required_tokens": [
+                "17",
+                "404",
+                "2,907",
+                "29",
+                "49",
+                "339",
+                "453",
+                "18",
+                "3,246",
+                "kabir_pad_18",
+            ],
+            "forbidden_numbers": ["407"],
+        },
+    ]
+    for volume, spec in zip(volumes, volume_specs):
+        check(
+            isinstance(volume, dict) and set(volume) == volume_keys,
+            f"volume {spec['order']} keys mismatch",
+        )
+        for key in (
+            "order",
+            "genre",
+            "file",
+            "work_count",
+            "work_counts_by_scope",
+            "composition_count",
+            "composition_counts_by_scope",
+            "main_line_count",
+            "note_count",
+            "variant_count",
+        ):
+            check(
+                volume[key] == spec[key],
+                f"volume {spec['order']} {key} mismatch",
+            )
+        for key in (
+            "work_grouping",
+            "volume_title",
+            "volume_claim_hi",
+            "volume_claim_en",
+            "readme_claim_hi",
+            "readme_claim_en",
+        ):
+            check(
+                isinstance(volume[key], str) and volume[key].strip(),
+                f"volume {spec['order']} {key} must be non-empty",
+            )
+        combined_text = " ".join(
+            volume[key]
+            for key in (
+                "volume_title",
+                "volume_claim_hi",
+                "volume_claim_en",
+                "readme_claim_hi",
+                "readme_claim_en",
+            )
+        )
+        for token in spec["required_tokens"]:
+            if token.replace(",", "").isdigit() and "," not in token:
+                found = re.search(
+                    rf"(?<!\d){re.escape(token)}(?!\d)", combined_text
+                )
+            else:
+                found = token in combined_text
+            check(
+                bool(found),
+                f"volume {spec['order']} claims must mention {token}",
+            )
+        for number in spec["forbidden_numbers"]:
+            check(
+                re.search(
+                    rf"(?<!\d){re.escape(number)}(?!\d)", combined_text
+                )
+                is None,
+                f"volume {spec['order']} claims contain stale count {number}",
+            )
+
+    check(
+        sum(volume["work_count"] for volume in volumes)
+        == expected_manifest["work_total"]
+        and sum(volume["composition_count"] for volume in volumes)
+        == expected_manifest["composition_total"]
+        and sum(volume["main_line_count"] for volume in volumes)
+        == expected_manifest["main_line_total"]
+        and sum(volume["note_count"] for volume in volumes)
+        == expected_manifest["note_total"]
+        and sum(volume["variant_count"] for volume in volumes)
+        == expected_manifest["variant_total"],
+        "published volume totals must equal manifest totals",
+    )
+    for scope in schema.SCOPES:
+        check(
+            sum(
+                volume["work_counts_by_scope"].get(scope, 0)
+                for volume in volumes
+            )
+            == expected_manifest["work_counts_by_scope"][scope]
+            and sum(
+                volume["composition_counts_by_scope"].get(scope, 0)
+                for volume in volumes
+            )
+            == expected_manifest["composition_counts_by_scope"][scope],
+            f"published volume scope counts mismatch for {scope}",
+        )
+
+    # --- README claims -------------------------------------------------
+    readme = census["readme_claims"]
+    expected_readme_keys = {
+        "kabir_work_total",
+        "kabir_composition_total",
+        "kabir_heading_en",
+        "kabir_heading_hi",
+        "kabir_summary_hi",
+        "kabir_summary_en",
+        "archive_total_claim",
+        "archive_total_derivation",
+        "hub_total_compositions_claim",
+        "hub_total_derivation",
+        "volume_count",
+        "legacy_claims_replaced",
+        "sync_targets",
+    }
+    check(
+        isinstance(readme, dict) and set(readme) == expected_readme_keys,
+        "readme_claims keys mismatch",
+    )
+    check(
+        readme["kabir_work_total"] == 563
+        and readme["kabir_composition_total"] == 1746
+        and readme["kabir_heading_en"]
+        == "Sant Kabir Das — 563 Masterpieces"
+        and readme["kabir_heading_hi"]
+        == "भाग 5: संत कबीर दास (Sant Kabir Das — 563 Masterpieces)"
+        and readme["archive_total_claim"] == 1674
+        and readme["archive_total_derivation"]
+        == (
+            "1673 legacy README archive total - 562 legacy Kabir + 563 "
+            "canonical Kabir = 1674"
+        )
+        and readme["hub_total_compositions_claim"] == 1692
+        and readme["hub_total_derivation"]
+        == (
+            "1691 legacy hub total_compositions - 562 legacy Kabir + 563 "
+            "canonical Kabir = 1692"
+        )
+        and readme["volume_count"] == len(volumes) == 6,
+        "readme totals/derivations mismatch",
+    )
+    summary_tokens = {
+        "kabir_summary_hi": [
+            "563",
+            "1,746",
+            "150",
+            "243",
+            "2",
+            "7",
+            "59",
+            "807",
+            "17",
+            "404",
+            "1",
+            "49",
+            "84",
+        ],
+        "kabir_summary_en": [
+            "563",
+            "1,746",
+            "150",
+            "243",
+            "2",
+            "7",
+            "59",
+            "807",
+            "17",
+            "404",
+            "1",
+            "49",
+            "84",
+        ],
+    }
+    stale_numbers = ["562", "149", "245", "935", "407"]
+    for summary_key, tokens in summary_tokens.items():
+        summary = readme[summary_key]
+        check(
+            isinstance(summary, str) and summary.strip(),
+            f"{summary_key} must be non-empty",
+        )
+        for token in tokens:
+            if token.replace(",", "").isdigit() and "," not in token:
+                found = re.search(
+                    rf"(?<!\d){re.escape(token)}(?!\d)", summary
+                )
+            else:
+                found = token in summary
+            check(
+                bool(found),
+                f"{summary_key} must mention {token}",
+            )
+        for number in stale_numbers:
+            check(
+                re.search(
+                    rf"(?<!\d){re.escape(number)}(?!\d)", summary
+                )
+                is None,
+                f"{summary_key} contains stale count {number}",
+            )
+    replacements = readme["legacy_claims_replaced"]
+    expected_legacy_claims = [
+        "562 Masterpieces (Kabir)",
+        "149 आदि ग्रंथ शब्द",
+        "245 आदि ग्रंथ सलोक as one canonical count",
+        "8 दार्शनिक रमैणी",
+        "935 साखियाँ",
+        "407 पद",
+    ]
+    check(
+        isinstance(replacements, list)
+        and len(replacements) == 6
+        and [item.get("legacy") for item in replacements]
+        == expected_legacy_claims
+        and all(
+            isinstance(item, dict)
+            and set(item) == {"legacy", "canonical"}
+            and isinstance(item["canonical"], str)
+            and item["canonical"].strip()
+            for item in replacements
+        ),
+        "readme legacy claim replacements mismatch",
+    )
+    expected_replacement_tokens = [
+        ["563", "476", "1", "2", "84"],
+        ["150", "kabir_shabad_26"],
+        ["243", "2"],
+        ["7", "kabir_pad_16"],
+        ["807", "59"],
+        ["404", "17", "49", "kabir_pad_18"],
+    ]
+    for item, tokens in zip(replacements, expected_replacement_tokens):
+        for token in tokens:
+            check(
+                token in item["canonical"],
+                f"README replacement for {item['legacy']!r} must mention {token}",
+            )
+    check(
+        readme["sync_targets"]
+        == [
+            "README.md",
+            "data/hub_manifest.js",
+            "assets/js/app.js",
+            "index.html",
+        ],
+        "readme sync_targets mismatch",
+    )
 
 
 def validate_reconciliation(document: Mapping[str, Any]) -> None:
@@ -2349,6 +4778,32 @@ def validate_reconciliation(document: Mapping[str, Any]) -> None:
             item["matched_sp_id"] for item in metadata["supplemental_saloks"]
         ),
         "Metadata: expected 2 matched supplemental saloks",
+    )
+
+    # Frozen census and reader-work mapping (Phase 2.3)
+    _require("census" in document, "Missing frozen census object")
+    census = document["census"]
+    validate_census(census, dispositions)
+    _require(
+        invariants["manifest_work_total"]
+        == census["manifest"]["work_total"]
+        == 563
+        and invariants["manifest_composition_total"]
+        == census["manifest"]["composition_total"]
+        == 1746
+        and invariants["manifest_main_line_total"]
+        == census["manifest"]["main_line_total"]
+        == 7752
+        and invariants["manifest_note_total"]
+        == census["manifest"]["note_total"]
+        == 209
+        and invariants["manifest_variant_total"]
+        == census["manifest"]["variant_total"]
+        == 141
+        and invariants["unique_pp_published"]
+        == census["reader_accounting"]["pp_partition"]["unique_published"]
+        == 49,
+        "Census invariants mismatch",
     )
 
 

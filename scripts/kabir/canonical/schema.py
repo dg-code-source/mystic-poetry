@@ -21,7 +21,12 @@ SCHEMA_VERSION = "1.0"
 
 WORK_GENRES = ("shabad", "salok", "doha", "ramaini", "sakhi", "pad")
 
-SCOPES = ("canonical_core", "parishisht_unique", "supplemental_popular")
+SCOPES = (
+    "canonical_core",
+    "parishisht_unique",
+    "supplemental_sggs_appendix",
+    "supplemental_popular",
+)
 
 SOURCE_COLLECTIONS = (
     "sggs_shabad",
@@ -58,10 +63,16 @@ VARIANT_KINDS = (
 
 TARGET_SGGS_SHABAD_COUNT = 150
 TARGET_SGGS_SHABAD_UNNUMBERED_NUMBERS = (26,)
+TARGET_SGGS_SHABAD_LINE_COUNT = 1689
+TARGET_SGGS_SHABAD_NOTE_COUNT = 1
 
 TARGET_SGGS_SALOK_CANONICAL_COUNT = 243
 TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT = 2
 TARGET_SGGS_SALOK_TOTAL_RECORDS = 245
+TARGET_SGGS_SALOK_CANONICAL_LINE_COUNT = 486
+TARGET_SGGS_SALOK_SUPPLEMENTAL_LINE_COUNT = 4
+TARGET_SGGS_SALOK_CANONICAL_KABIR_AUTHORED_COUNT = 239
+TARGET_SGGS_SALOK_SUPPLEMENTAL_NOTE_COUNT = 1
 
 # Canonical saloks in the Salok Kabir section attributed to other authors.
 # These remain in canonical sequence with attribution metadata but are excluded
@@ -91,6 +102,9 @@ OTHER_AUTHOR_SALOKS = {
 
 TARGET_GV_PAD_RAAG_COUNT = 17
 TARGET_GV_MAIN_PAD_COUNT = 404  # 403 numbered across 16 raags + Suho #1
+TARGET_GV_MAIN_PAD_LINE_COUNT = 2907
+TARGET_GV_MAIN_PAD_NOTE_COUNT = 29
+TARGET_GV_MAIN_PAD_VARIANT_COUNT = 4
 TARGET_GV_KHA_PRATI_PAD_NOTE_COUNT = 4
 TARGET_GV_KHA_PRATI_PAD_NOTE_REFS = (
     "gaudi:6",
@@ -126,6 +140,9 @@ GV_PAD_RAAG_KEYS = tuple(item["key"] for item in GV_PAD_RAAG_TARGETS)
 TARGET_GV_SAKHI_ANG_COUNT = 59
 # Frozen from the clean source extraction; legacy 935 includes notes/OCR/variants.
 TARGET_GV_MAIN_SAKHI_COUNT = 807
+TARGET_GV_MAIN_SAKHI_LINE_COUNT = 1618
+TARGET_GV_MAIN_SAKHI_NOTE_COUNT = 177
+TARGET_GV_MAIN_SAKHI_VARIANT_COUNT = 137
 
 # Canonical TOC order and frozen per-ang main-sakhi counts.
 # Each ang has one grouped reader work; sakhis live inside it.
@@ -209,10 +226,273 @@ GV_RAMAINI_KEYS = tuple(item["key"] for item in GV_RAMAINI_TARGETS)
 TARGET_PAD_PARISHISHT_COUNT = 221
 TARGET_PAD_PARISHISHT_LINE_COUNT = 1739
 TARGET_PAD_PARISHISHT_NOTE_COUNT = 1
+TARGET_PP_LINKED_TO_SGGS_SHABAD_COUNT = 145
+TARGET_PP_ONLY_LINKED_COUNT = 27
+TARGET_PP_LINKED_TOTAL_COUNT = 172
+TARGET_PP_UNIQUE_COUNT = 49
+TARGET_PP_UNIQUE_LINE_COUNT = 339
+TARGET_PP_UNIQUE_NOTE_COUNT = 1
 TARGET_SAKHI_PARISHISHT_COUNT = 192
 TARGET_SAKHI_PARISHISHT_LINE_COUNT = 384
 TARGET_SAKHI_PARISHISHT_NOTE_COUNT = 0
+TARGET_SP_LINKED_COUNT = 192
 TARGET_POPULAR_DOHA_COUNT = 84
+TARGET_POPULAR_DOHA_LINE_COUNT = 168
+
+# ---------------------------------------------------------------------------
+# Frozen Phase 2.3 reader-work mapping and manifest census
+# ---------------------------------------------------------------------------
+
+# Existing published reader UIDs are preserved; display order moves to the
+# canonical TOC order through ``canonical_order``.
+LEGACY_GV_RAMAINI_WORK_UIDS = {
+    "granth_bavani": "kabir_ramaini_2",
+    "satpadi": "kabir_ramaini_3",
+    "badi_ashtapadi": "kabir_ramaini_4",
+    "dupadi": "kabir_ramaini_5",
+    "ashtapadi": "kabir_ramaini_6",
+    "barahpadi": "kabir_ramaini_7",
+    "chaupadi": "kabir_ramaini_8",
+}
+
+# Before Phase 2, kabir_ramaini_1 was a duplicate, mislabelled Suho pad.
+# The Pad-Suho work keeps its existing UID (kabir_pad_16); the removed legacy
+# ramaini UID resolves there in the Phase 4 legacy alias map.
+LEGACY_REMOVED_SUHO_RAMAINI_UID = "kabir_ramaini_1"
+LEGACY_REMOVED_SUHO_RAMAINI_TARGET_UID = "kabir_pad_16"
+
+LEGACY_GV_PAD_WORK_UIDS = {
+    "gaudi": "kabir_pad_6",
+    "ramkali": "kabir_pad_13",
+    "asavari": "kabir_pad_1",
+    "sorath": "kabir_pad_15",
+    "kedaro": "kabir_pad_8",
+    "maru": "kabir_pad_12",
+    "todi": "kabir_pad_17",
+    "bhairun": "kabir_pad_3",
+    "bilawal": "kabir_pad_4",
+    "lalit": "kabir_pad_9",
+    "basant": "kabir_pad_2",
+    "mali_gaudi": "kabir_pad_11",
+    "kalyan": "kabir_pad_7",
+    "sarang": "kabir_pad_14",
+    "malar": "kabir_pad_10",
+    "dhanasri": "kabir_pad_5",
+    "suho": "kabir_pad_16",
+}
+
+LEGACY_GV_SAKHI_WORK_UIDS = {
+    "gurudev": "kabir_sakhi_16",
+    "sumiran": "kabir_sakhi_52",
+    "birha": "kabir_sakhi_9",
+    "gyan_birha": "kabir_sakhi_17",
+    "parcha": "kabir_sakhi_37",
+    "ras": "kabir_sakhi_40",
+    "laambi": "kabir_sakhi_29",
+    "jarna": "kabir_sakhi_20",
+    "hairan": "kabir_sakhi_18",
+    "lai": "kabir_sakhi_30",
+    "nihkarmi_patibrata": "kabir_sakhi_35",
+    "chitavani": "kabir_sakhi_13",
+    "man": "kabir_sakhi_32",
+    "sushim_marg": "kabir_sakhi_56",
+    "sushim_janm": "kabir_sakhi_55",
+    "maya": "kabir_sakhi_33",
+    "chaanak": "kabir_sakhi_11",
+    "karni_bina_kathni": "kabir_sakhi_24",
+    "kathni_bina_karni": "kabir_sakhi_26",
+    "kami_nar": "kabir_sakhi_23",
+    "sahaj": "kabir_sakhi_45",
+    "sanch": "kabir_sakhi_48",
+    "bhram_vidhaunsan": "kabir_sakhi_7",
+    "bhesh": "kabir_sakhi_6",
+    "kusangat": "kabir_sakhi_28",
+    "sangat": "kabir_sakhi_49",
+    "asadh": "kabir_sakhi_3",
+    "sadh": "kabir_sakhi_42",
+    "sadh_sashibhoot": "kabir_sakhi_44",
+    "sadh_mahima": "kabir_sakhi_43",
+    "madh": "kabir_sakhi_31",
+    "sargrahi": "kabir_sakhi_50",
+    "vichar": "kabir_sakhi_59",
+    "updesh": "kabir_sakhi_57",
+    "besaas": "kabir_sakhi_5",
+    "peev_pichhanan": "kabir_sakhi_39",
+    "birktaai": "kabir_sakhi_10",
+    "samrathaai": "kabir_sakhi_47",
+    "kusabad": "kabir_sakhi_27",
+    "sabad": "kabir_sakhi_41",
+    "jiwan_mritak": "kabir_sakhi_21",
+    "chit_kapati": "kabir_sakhi_12",
+    "gurshish_hera": "kabir_sakhi_15",
+    "het_preeti_saneh": "kabir_sakhi_19",
+    "sura_tan": "kabir_sakhi_54",
+    "kaal": "kabir_sakhi_22",
+    "sajivani": "kabir_sakhi_46",
+    "aparish": "kabir_sakhi_2",
+    "parish": "kabir_sakhi_38",
+    "upjan": "kabir_sakhi_58",
+    "daya_nirbairta": "kabir_sakhi_14",
+    "sundar": "kabir_sakhi_53",
+    "kasturiyan_mrig": "kabir_sakhi_25",
+    "nindya": "kabir_sakhi_36",
+    "niguna": "kabir_sakhi_34",
+    "binati": "kabir_sakhi_8",
+    "sashibhoot": "kabir_sakhi_51",
+    "beli": "kabir_sakhi_4",
+    "abihad": "kabir_sakhi_1",
+}
+
+READER_SUPPLEMENTAL_SALOK_WORK_UIDS = {
+    "sggs_salok_supplement_1": "kabir_salok_244",
+    "sggs_salok_supplement_2": "kabir_salok_245",
+}
+
+# The 49 reviewed unique Pad-Parishisht pads are raag-less in the source and
+# cannot be attributed to an existing raag work. They form one new grouped pad
+# work/collection with preserved child composition IDs pad_parishisht_<N>.
+READER_UNIQUE_PP_WORK_UID = "kabir_pad_18"
+READER_UNIQUE_PP_WORK_ID = 18
+READER_UNIQUE_PP_WORK_CANONICAL_ORDER = 18
+READER_UNIQUE_PP_WORK_TITLE_HI = "पद परिशिष्ट: अप्रतिरूप पद"
+READER_UNIQUE_PP_WORK_TITLE_EN = "Pad-Parishisht: Unique Pads"
+
+# Exact reviewed unique Pad-Parishisht pad numbers, in canonical pad-number
+# order. Child composition IDs preserve the source IDs pad_parishisht_<N>.
+READER_UNIQUE_PP_PAD_NUMBERS = (
+    3,
+    6,
+    7,
+    10,
+    13,
+    14,
+    18,
+    20,
+    25,
+    30,
+    31,
+    33,
+    36,
+    42,
+    58,
+    71,
+    77,
+    86,
+    88,
+    91,
+    93,
+    98,
+    101,
+    102,
+    103,
+    126,
+    132,
+    133,
+    135,
+    137,
+    138,
+    139,
+    140,
+    143,
+    145,
+    148,
+    149,
+    157,
+    160,
+    161,
+    166,
+    172,
+    173,
+    176,
+    187,
+    189,
+    198,
+    210,
+    220,
+)
+READER_UNIQUE_PP_NOTE_COMPOSITION_IDS = ("pad_parishisht_133",)
+
+TARGET_READER_WORK_COUNTS = {
+    "shabad": 150,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 7,
+    "sakhi": 59,
+    "pad": 18,
+}
+TARGET_READER_WORK_TOTAL = 563
+TARGET_READER_COMPOSITION_COUNTS = {
+    "shabad": 150,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 7,
+    "sakhi": 807,
+    "pad": 453,
+}
+TARGET_READER_COMPOSITION_TOTAL = 1746
+TARGET_READER_MAIN_LINE_COUNTS = {
+    "shabad": 1689,
+    "salok": 490,
+    "doha": 168,
+    "ramaini": 541,
+    "sakhi": 1618,
+    "pad": 3246,
+}
+TARGET_READER_MAIN_LINE_TOTAL = 7752
+TARGET_READER_NOTE_TOTAL = 209
+TARGET_READER_VARIANT_TOTAL = 141
+TARGET_READER_WORK_SCOPE_COUNTS = {
+    "canonical_core": 476,
+    "parishisht_unique": 1,
+    "supplemental_sggs_appendix": 2,
+    "supplemental_popular": 84,
+}
+TARGET_READER_COMPOSITION_SCOPE_COUNTS = {
+    "canonical_core": 1611,
+    "parishisht_unique": 49,
+    "supplemental_sggs_appendix": 2,
+    "supplemental_popular": 84,
+}
+TARGET_READER_MAIN_LINE_SCOPE_COUNTS = {
+    "canonical_core": 7241,
+    "parishisht_unique": 339,
+    "supplemental_sggs_appendix": 4,
+    "supplemental_popular": 168,
+}
+TARGET_READER_NOTE_COUNTS = {
+    "shabad": 1,
+    "salok": 1,
+    "doha": 0,
+    "ramaini": 0,
+    "sakhi": 177,
+    "pad": 30,
+}
+TARGET_READER_VARIANT_COUNTS = {
+    "shabad": 0,
+    "salok": 0,
+    "doha": 0,
+    "ramaini": 0,
+    "sakhi": 137,
+    "pad": 4,
+}
+
+# Legacy published baseline (562 works: 149 shabads, 245 saloks, 84 dohas,
+# 8 ramainis, 59 sakhi angs, 17 pad raags). Excluding the removed duplicate
+# Suho Ramaini leaves 561 preserved UIDs; adding kabir_shabad_26 and
+# kabir_pad_18 yields the canonical manifest total of 563 works.
+TARGET_LEGACY_WORK_TOTAL = 562
+LEGACY_WORK_COUNTS_BY_GENRE = {
+    "shabad": 149,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 8,
+    "sakhi": 59,
+    "pad": 17,
+}
+TARGET_NEW_CANONICAL_WORK_UIDS = ("kabir_shabad_26", "kabir_pad_18")
+LEGACY_REMOVED_SUHO_RAMAINI_ALIAS = {
+    LEGACY_REMOVED_SUHO_RAMAINI_UID: LEGACY_REMOVED_SUHO_RAMAINI_TARGET_UID,
+}
 
 
 class SchemaError(ValueError):
@@ -591,3 +871,358 @@ def validate_target_constants() -> None:
         validate_attribution(record)
     if len(TARGET_GV_KHA_PRATI_PAD_NOTE_REFS) != TARGET_GV_KHA_PRATI_PAD_NOTE_COUNT:
         raise SchemaError("Kha-prati note refs count disagrees with target count")
+
+    # Source line/note totals frozen in step 2.3.
+    if TARGET_SGGS_SHABAD_LINE_COUNT != 1689:
+        raise SchemaError("unexpected SGGS shabad line target")
+    if TARGET_SGGS_SHABAD_NOTE_COUNT != 1:
+        raise SchemaError("unexpected SGGS shabad note target")
+    if (
+        TARGET_SGGS_SALOK_CANONICAL_LINE_COUNT
+        + TARGET_SGGS_SALOK_SUPPLEMENTAL_LINE_COUNT
+        != 490
+    ):
+        raise SchemaError("SGGS salok line targets must sum to 490")
+    if (
+        TARGET_SGGS_SALOK_CANONICAL_KABIR_AUTHORED_COUNT
+        + len(OTHER_AUTHOR_SALOKS)
+        != TARGET_SGGS_SALOK_CANONICAL_COUNT
+    ):
+        raise SchemaError("canonical salok authorship counts disagree with total")
+    if TARGET_GV_MAIN_PAD_LINE_COUNT != 2907:
+        raise SchemaError("unexpected GV pad line target")
+    if TARGET_GV_MAIN_SAKHI_LINE_COUNT != 1618:
+        raise SchemaError("unexpected GV sakhi line target")
+    if TARGET_GV_RAMAINI_LINE_COUNT != 541:
+        raise SchemaError("unexpected GV ramaini line target")
+    if TARGET_POPULAR_DOHA_LINE_COUNT != 168:
+        raise SchemaError("unexpected popular doha line target")
+    if (
+        TARGET_PP_LINKED_TO_SGGS_SHABAD_COUNT + TARGET_PP_ONLY_LINKED_COUNT
+        != TARGET_PP_LINKED_TOTAL_COUNT
+    ):
+        raise SchemaError("PP linked total disagrees with component counts")
+    if (
+        TARGET_PP_LINKED_TOTAL_COUNT + TARGET_PP_UNIQUE_COUNT
+        != TARGET_PAD_PARISHISHT_COUNT
+    ):
+        raise SchemaError("PP linked + unique counts must equal 221")
+    if TARGET_SP_LINKED_COUNT != TARGET_SAKHI_PARISHISHT_COUNT:
+        raise SchemaError("SP linked count must equal 192")
+
+    # Reader mapping constants and legacy compatibility tables.
+    genre_set = set(WORK_GENRES)
+    scope_set = set(SCOPES)
+    if SCOPES != (
+        "canonical_core",
+        "parishisht_unique",
+        "supplemental_sggs_appendix",
+        "supplemental_popular",
+    ):
+        raise SchemaError("unexpected scope enum")
+    if tuple(LEGACY_GV_RAMAINI_WORK_UIDS) != GV_RAMAINI_KEYS:
+        raise SchemaError("LEGACY_GV_RAMAINI_WORK_UIDS key order mismatch")
+    if sorted(LEGACY_GV_RAMAINI_WORK_UIDS.values()) != [
+        f"kabir_ramaini_{number}" for number in range(2, 9)
+    ]:
+        raise SchemaError("LEGACY_GV_RAMAINI_WORK_UIDS values must be 2..8")
+    if tuple(LEGACY_GV_PAD_WORK_UIDS) != GV_PAD_RAAG_KEYS:
+        raise SchemaError("LEGACY_GV_PAD_WORK_UIDS key order mismatch")
+    if sorted(
+        int(uid.rsplit("_", 1)[1]) for uid in LEGACY_GV_PAD_WORK_UIDS.values()
+    ) != list(range(1, TARGET_GV_PAD_RAAG_COUNT + 1)):
+        raise SchemaError("LEGACY_GV_PAD_WORK_UIDS values must cover 1..17")
+    if tuple(LEGACY_GV_SAKHI_WORK_UIDS) != GV_SAKHI_ANG_KEYS:
+        raise SchemaError("LEGACY_GV_SAKHI_WORK_UIDS key order mismatch")
+    if sorted(
+        int(uid.rsplit("_", 1)[1]) for uid in LEGACY_GV_SAKHI_WORK_UIDS.values()
+    ) != list(range(1, TARGET_GV_SAKHI_ANG_COUNT + 1)):
+        raise SchemaError("LEGACY_GV_SAKHI_WORK_UIDS values must cover 1..59")
+    if len(READER_SUPPLEMENTAL_SALOK_WORK_UIDS) != (
+        TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT
+    ):
+        raise SchemaError("supplemental salok work mapping count mismatch")
+    if sorted(READER_SUPPLEMENTAL_SALOK_WORK_UIDS) != [
+        f"sggs_salok_supplement_{number}"
+        for number in range(1, TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT + 1)
+    ] or sorted(READER_SUPPLEMENTAL_SALOK_WORK_UIDS.values()) != [
+        "kabir_salok_244",
+        "kabir_salok_245",
+    ]:
+        raise SchemaError("supplemental salok work mapping is invalid")
+    if READER_UNIQUE_PP_WORK_UID != "kabir_pad_18" or (
+        READER_UNIQUE_PP_WORK_ID != 18
+        or READER_UNIQUE_PP_WORK_CANONICAL_ORDER != 18
+    ):
+        raise SchemaError("unexpected unique PP reader work constants")
+    if READER_UNIQUE_PP_WORK_UID in LEGACY_GV_PAD_WORK_UIDS.values():
+        raise SchemaError("unique PP work UID collides with legacy GV pad UID")
+    if (
+        len(READER_UNIQUE_PP_PAD_NUMBERS) != TARGET_PP_UNIQUE_COUNT
+        or list(READER_UNIQUE_PP_PAD_NUMBERS)
+        != sorted(set(READER_UNIQUE_PP_PAD_NUMBERS))
+        or any(
+            not isinstance(number, int)
+            or isinstance(number, bool)
+            or not 1 <= number <= TARGET_PAD_PARISHISHT_COUNT
+            for number in READER_UNIQUE_PP_PAD_NUMBERS
+        )
+    ):
+        raise SchemaError("READER_UNIQUE_PP_PAD_NUMBERS must be 49 unique sorted PP numbers")
+    if READER_UNIQUE_PP_NOTE_COMPOSITION_IDS != ("pad_parishisht_133",):
+        raise SchemaError("unexpected unique PP note composition")
+    if len(READER_UNIQUE_PP_NOTE_COMPOSITION_IDS) != TARGET_PP_UNIQUE_NOTE_COUNT or (
+        any(
+            composition_id
+            != f"pad_parishisht_{composition_id.rsplit('_', 1)[-1]}"
+            for composition_id in READER_UNIQUE_PP_NOTE_COMPOSITION_IDS
+        )
+        or not any(
+            composition_id == f"pad_parishisht_{number}"
+            for composition_id in READER_UNIQUE_PP_NOTE_COMPOSITION_IDS
+            for number in READER_UNIQUE_PP_PAD_NUMBERS
+        )
+    ):
+        raise SchemaError("unique PP note composition must belong to the unique PP set")
+
+    # Legacy compatibility constants must be self-consistent and unambiguous.
+    if (
+        LEGACY_REMOVED_SUHO_RAMAINI_UID
+        in LEGACY_GV_RAMAINI_WORK_UIDS.values()
+    ):
+        raise SchemaError("removed legacy Ramaini UID is still assigned")
+    if LEGACY_REMOVED_SUHO_RAMAINI_TARGET_UID != LEGACY_GV_PAD_WORK_UIDS["suho"]:
+        raise SchemaError("removed Suho Ramaini alias must target the Suho pad work")
+    if TARGET_NEW_CANONICAL_WORK_UIDS != ("kabir_shabad_26", "kabir_pad_18"):
+        raise SchemaError("unexpected new canonical work UID list")
+    if set(TARGET_NEW_CANONICAL_WORK_UIDS) & set(
+        LEGACY_GV_RAMAINI_WORK_UIDS.values()
+    ) or set(TARGET_NEW_CANONICAL_WORK_UIDS) & set(
+        LEGACY_GV_PAD_WORK_UIDS.values()
+    ):
+        raise SchemaError("new canonical work UID collides with preserved legacy UIDs")
+    if set(READER_SUPPLEMENTAL_SALOK_WORK_UIDS) != {
+        f"sggs_salok_supplement_{number}"
+        for number in range(1, TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT + 1)
+    } or set(READER_SUPPLEMENTAL_SALOK_WORK_UIDS.values()) != {
+        f"kabir_salok_{number}"
+        for number in range(
+            TARGET_SGGS_SALOK_CANONICAL_COUNT + 1,
+            TARGET_SGGS_SALOK_CANONICAL_COUNT
+            + TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT
+            + 1,
+        )
+    }:
+        raise SchemaError("supplemental salok work UIDs must extend canonical saloks")
+
+    for name, mapping, total in (
+        ("TARGET_READER_WORK_COUNTS", TARGET_READER_WORK_COUNTS, TARGET_READER_WORK_TOTAL),
+        (
+            "TARGET_READER_COMPOSITION_COUNTS",
+            TARGET_READER_COMPOSITION_COUNTS,
+            TARGET_READER_COMPOSITION_TOTAL,
+        ),
+        (
+            "TARGET_READER_MAIN_LINE_COUNTS",
+            TARGET_READER_MAIN_LINE_COUNTS,
+            TARGET_READER_MAIN_LINE_TOTAL,
+        ),
+        (
+            "TARGET_READER_WORK_SCOPE_COUNTS",
+            TARGET_READER_WORK_SCOPE_COUNTS,
+            TARGET_READER_WORK_TOTAL,
+        ),
+        (
+            "TARGET_READER_COMPOSITION_SCOPE_COUNTS",
+            TARGET_READER_COMPOSITION_SCOPE_COUNTS,
+            TARGET_READER_COMPOSITION_TOTAL,
+        ),
+        (
+            "TARGET_READER_MAIN_LINE_SCOPE_COUNTS",
+            TARGET_READER_MAIN_LINE_SCOPE_COUNTS,
+            TARGET_READER_MAIN_LINE_TOTAL,
+        ),
+        ("TARGET_READER_NOTE_COUNTS", TARGET_READER_NOTE_COUNTS, TARGET_READER_NOTE_TOTAL),
+        (
+            "TARGET_READER_VARIANT_COUNTS",
+            TARGET_READER_VARIANT_COUNTS,
+            TARGET_READER_VARIANT_TOTAL,
+        ),
+    ):
+        expected_keys = scope_set if "SCOPE" in name else genre_set
+        if set(mapping) != expected_keys:
+            raise SchemaError(f"{name} keys must match WORK_GENRES/SCOPES")
+        if sum(mapping.values()) != total:
+            raise SchemaError(f"{name} values must sum to {total}")
+
+    if TARGET_READER_WORK_COUNTS["pad"] != TARGET_GV_PAD_RAAG_COUNT + 1:
+        raise SchemaError("pad work count must be 17 GV raags + 1 unique PP work")
+    if TARGET_READER_COMPOSITION_COUNTS["pad"] != (
+        TARGET_GV_MAIN_PAD_COUNT + TARGET_PP_UNIQUE_COUNT
+    ):
+        raise SchemaError("pad composition count mismatch")
+    if TARGET_READER_MAIN_LINE_COUNTS["pad"] != (
+        TARGET_GV_MAIN_PAD_LINE_COUNT + TARGET_PP_UNIQUE_LINE_COUNT
+    ):
+        raise SchemaError("pad main line count mismatch")
+    if TARGET_READER_MAIN_LINE_COUNTS["shabad"] != TARGET_SGGS_SHABAD_LINE_COUNT:
+        raise SchemaError("shabad line count mismatch")
+    if TARGET_READER_MAIN_LINE_COUNTS["salok"] != (
+        TARGET_SGGS_SALOK_CANONICAL_LINE_COUNT
+        + TARGET_SGGS_SALOK_SUPPLEMENTAL_LINE_COUNT
+    ):
+        raise SchemaError("salok line count mismatch")
+    if TARGET_READER_MAIN_LINE_COUNTS["doha"] != TARGET_POPULAR_DOHA_LINE_COUNT:
+        raise SchemaError("doha line count mismatch")
+    if TARGET_READER_MAIN_LINE_COUNTS["ramaini"] != TARGET_GV_RAMAINI_LINE_COUNT:
+        raise SchemaError("ramaini line count mismatch")
+    if TARGET_READER_MAIN_LINE_COUNTS["sakhi"] != TARGET_GV_MAIN_SAKHI_LINE_COUNT:
+        raise SchemaError("sakhi line count mismatch")
+    if TARGET_READER_NOTE_COUNTS["sakhi"] != TARGET_GV_MAIN_SAKHI_NOTE_COUNT or (
+        TARGET_READER_NOTE_COUNTS["pad"]
+        != TARGET_GV_MAIN_PAD_NOTE_COUNT + TARGET_PP_UNIQUE_NOTE_COUNT
+    ):
+        raise SchemaError("note count mapping mismatch")
+    if TARGET_READER_VARIANT_COUNTS["sakhi"] != TARGET_GV_MAIN_SAKHI_VARIANT_COUNT or (
+        TARGET_READER_VARIANT_COUNTS["pad"] != TARGET_GV_MAIN_PAD_VARIANT_COUNT
+    ):
+        raise SchemaError("variant count mapping mismatch")
+    if sum(LEGACY_WORK_COUNTS_BY_GENRE.values()) != TARGET_LEGACY_WORK_TOTAL:
+        raise SchemaError("legacy work counts must sum to 562")
+    if set(LEGACY_WORK_COUNTS_BY_GENRE) != genre_set:
+        raise SchemaError("legacy work counts keys must match WORK_GENRES")
+    if len(TARGET_NEW_CANONICAL_WORK_UIDS) != 2:
+        raise SchemaError("expected two new canonical work UIDs")
+    if len(LEGACY_REMOVED_SUHO_RAMAINI_ALIAS) != 1:
+        raise SchemaError("expected exactly one removed legacy Ramaini alias")
+    preserved = TARGET_LEGACY_WORK_TOTAL - len(LEGACY_REMOVED_SUHO_RAMAINI_ALIAS)
+    if preserved + len(TARGET_NEW_CANONICAL_WORK_UIDS) != TARGET_READER_WORK_TOTAL:
+        raise SchemaError("legacy preservation + new works must equal 563")
+    if TARGET_READER_WORK_SCOPE_COUNTS["canonical_core"] != (
+        TARGET_READER_WORK_COUNTS["shabad"]
+        + TARGET_SGGS_SALOK_CANONICAL_COUNT
+        + TARGET_READER_WORK_COUNTS["ramaini"]
+        + TARGET_READER_WORK_COUNTS["sakhi"]
+        + TARGET_GV_PAD_RAAG_COUNT
+    ):
+        raise SchemaError("canonical_core work scope total mismatch")
+    if TARGET_READER_WORK_SCOPE_COUNTS["supplemental_sggs_appendix"] != (
+        TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT
+    ) or TARGET_READER_WORK_SCOPE_COUNTS["parishisht_unique"] != 1 or (
+        TARGET_READER_WORK_SCOPE_COUNTS["supplemental_popular"]
+        != TARGET_POPULAR_DOHA_COUNT
+    ):
+        raise SchemaError("reader work scope counts mismatch")
+    if (
+        TARGET_READER_WORK_COUNTS["shabad"] != TARGET_SGGS_SHABAD_COUNT
+        or TARGET_READER_WORK_COUNTS["salok"] != TARGET_SGGS_SALOK_TOTAL_RECORDS
+        or TARGET_READER_WORK_COUNTS["doha"] != TARGET_POPULAR_DOHA_COUNT
+        or TARGET_READER_WORK_COUNTS["ramaini"] != TARGET_GV_RAMAINI_COUNT
+        or TARGET_READER_WORK_COUNTS["sakhi"] != TARGET_GV_SAKHI_ANG_COUNT
+    ):
+        raise SchemaError("reader work counts disagree with source targets")
+    if (
+        TARGET_READER_COMPOSITION_COUNTS["shabad"] != TARGET_SGGS_SHABAD_COUNT
+        or TARGET_READER_COMPOSITION_COUNTS["salok"]
+        != TARGET_SGGS_SALOK_TOTAL_RECORDS
+        or TARGET_READER_COMPOSITION_COUNTS["doha"] != TARGET_POPULAR_DOHA_COUNT
+        or TARGET_READER_COMPOSITION_COUNTS["ramaini"] != TARGET_GV_RAMAINI_COUNT
+        or TARGET_READER_COMPOSITION_COUNTS["sakhi"]
+        != TARGET_GV_MAIN_SAKHI_COUNT
+    ):
+        raise SchemaError("reader composition counts disagree with source targets")
+    if (
+        TARGET_READER_NOTE_COUNTS["shabad"] != TARGET_SGGS_SHABAD_NOTE_COUNT
+        or TARGET_READER_NOTE_COUNTS["salok"]
+        != TARGET_SGGS_SALOK_SUPPLEMENTAL_NOTE_COUNT
+        or TARGET_READER_NOTE_COUNTS["doha"] != 0
+        or TARGET_READER_NOTE_COUNTS["ramaini"] != 0
+        or TARGET_READER_NOTE_COUNTS["sakhi"]
+        != TARGET_GV_MAIN_SAKHI_NOTE_COUNT
+        or TARGET_READER_NOTE_COUNTS["pad"]
+        != TARGET_GV_MAIN_PAD_NOTE_COUNT + TARGET_PP_UNIQUE_NOTE_COUNT
+    ):
+        raise SchemaError("reader note counts disagree with source targets")
+    if (
+        TARGET_READER_VARIANT_COUNTS["shabad"] != 0
+        or TARGET_READER_VARIANT_COUNTS["salok"] != 0
+        or TARGET_READER_VARIANT_COUNTS["doha"] != 0
+        or TARGET_READER_VARIANT_COUNTS["ramaini"] != 0
+        or TARGET_READER_VARIANT_COUNTS["sakhi"]
+        != TARGET_GV_MAIN_SAKHI_VARIANT_COUNT
+        or TARGET_READER_VARIANT_COUNTS["pad"]
+        != TARGET_GV_MAIN_PAD_VARIANT_COUNT
+    ):
+        raise SchemaError("reader variant counts disagree with source targets")
+    if TARGET_READER_COMPOSITION_SCOPE_COUNTS["canonical_core"] != (
+        TARGET_SGGS_SHABAD_COUNT
+        + TARGET_SGGS_SALOK_CANONICAL_COUNT
+        + TARGET_GV_RAMAINI_COUNT
+        + TARGET_GV_MAIN_SAKHI_COUNT
+        + TARGET_GV_MAIN_PAD_COUNT
+    ):
+        raise SchemaError("canonical_core composition scope total mismatch")
+    if TARGET_READER_MAIN_LINE_SCOPE_COUNTS["canonical_core"] != (
+        TARGET_SGGS_SHABAD_LINE_COUNT
+        + TARGET_SGGS_SALOK_CANONICAL_LINE_COUNT
+        + TARGET_GV_RAMAINI_LINE_COUNT
+        + TARGET_GV_MAIN_SAKHI_LINE_COUNT
+        + TARGET_GV_MAIN_PAD_LINE_COUNT
+    ):
+        raise SchemaError("canonical_core main line scope total mismatch")
+    if (
+        TARGET_READER_COMPOSITION_SCOPE_COUNTS["supplemental_sggs_appendix"]
+        != TARGET_SGGS_SALOK_SUPPLEMENTAL_COUNT
+        or TARGET_READER_COMPOSITION_SCOPE_COUNTS["supplemental_popular"]
+        != TARGET_POPULAR_DOHA_COUNT
+        or TARGET_READER_COMPOSITION_SCOPE_COUNTS["parishisht_unique"]
+        != TARGET_PP_UNIQUE_COUNT
+    ):
+        raise SchemaError("non-core composition scope counts mismatch")
+    if (
+        TARGET_READER_MAIN_LINE_SCOPE_COUNTS["supplemental_sggs_appendix"]
+        != TARGET_SGGS_SALOK_SUPPLEMENTAL_LINE_COUNT
+        or TARGET_READER_MAIN_LINE_SCOPE_COUNTS["supplemental_popular"]
+        != TARGET_POPULAR_DOHA_LINE_COUNT
+        or TARGET_READER_MAIN_LINE_SCOPE_COUNTS["parishisht_unique"]
+        != TARGET_PP_UNIQUE_LINE_COUNT
+    ):
+        raise SchemaError("non-core main line scope counts mismatch")
+    if (
+        TARGET_READER_MAIN_LINE_TOTAL
+        != TARGET_READER_MAIN_LINE_SCOPE_COUNTS["canonical_core"]
+        + TARGET_READER_MAIN_LINE_SCOPE_COUNTS["supplemental_sggs_appendix"]
+        + TARGET_READER_MAIN_LINE_SCOPE_COUNTS["supplemental_popular"]
+        + TARGET_READER_MAIN_LINE_SCOPE_COUNTS["parishisht_unique"]
+    ):
+        raise SchemaError("reader main line total disagrees with scope totals")
+    if (
+        TARGET_READER_WORK_COUNTS
+        != {
+            "shabad": 150,
+            "salok": 245,
+            "doha": 84,
+            "ramaini": 7,
+            "sakhi": 59,
+            "pad": 18,
+        }
+        or TARGET_READER_COMPOSITION_COUNTS
+        != {
+            "shabad": 150,
+            "salok": 245,
+            "doha": 84,
+            "ramaini": 7,
+            "sakhi": 807,
+            "pad": 453,
+        }
+        or TARGET_READER_MAIN_LINE_COUNTS
+        != {
+            "shabad": 1689,
+            "salok": 490,
+            "doha": 168,
+            "ramaini": 541,
+            "sakhi": 1618,
+            "pad": 3246,
+        }
+    ):
+        raise SchemaError("frozen reader census constants changed")
