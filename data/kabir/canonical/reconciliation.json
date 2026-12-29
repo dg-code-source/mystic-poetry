@@ -8416,6 +8416,1390 @@
       ]
     }
   },
+  "pp_only_dispositions": {
+    "total": 76,
+    "counts": {
+      "linked": 27,
+      "unique_candidate": 49,
+      "duplicate_of": 0,
+      "exclude": 0
+    },
+    "items": [
+      {
+        "pp_id": "pad_parishisht_2",
+        "pp_number": 2,
+        "pp_title": "पद परिशिष्ट 2",
+        "disposition": "linked:gv_pad_gaudi_131",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_131",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.580357) confirmed: four of five lines parallel Gauri 131 (tree shade, goose pond, Ram rasa); the remaining line is recensional wording, not a separate work.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_131",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.580357,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_3",
+        "pp_number": 3,
+        "pp_title": "पद परिशिष्ट 3",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_345",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.286458,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_4",
+        "pp_number": 4,
+        "pp_title": "पद परिशिष्ट 4",
+        "disposition": "linked:gv_pad_ramkali_153",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_ramkali_153",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.521505) confirmed: sky-vessel, single-ananda, and three-worlds lines parallel Ramkali 153; opening lines are recensional.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_ramkali_153",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.521505,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_6",
+        "pp_number": 6,
+        "pp_title": "पद परिशिष्ट 6",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_dhanasri_399",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.27476,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_7",
+        "pp_number": 7,
+        "pp_title": "पद परिशिष्ट 7",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: only the conventional Sarangpani signature echo appears elsewhere; no composition-level parallel; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_343",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.336283,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_10",
+        "pp_number": 10,
+        "pp_title": "पद परिशिष्ट 10",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Ambiguous reviewed: share the opening retort couplet (राम न जपहुँ ... अभागे) with the Kha-prati extra-pad variant 0 attached to gv_pad_gaudi_127 (whole variant score 0.437 < 0.5), but the other three lines are distinct; retained as unique pad.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_127",
+          "gv_variant_index": 0,
+          "gv_variant_kind": "kha_prati_extra_pad",
+          "score": 0.437209,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_13",
+        "pp_number": 13,
+        "pp_title": "पद परिशिष्ट 13",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Ambiguous reviewed: line 4 parallels gv_pad_gaudi_43:3 (0.766), but the other four lines and the composition differ (whole score 0.381); retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_43",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.381356,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_14",
+        "pp_number": 14,
+        "pp_title": "पद परिशिष्ट 14",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_358",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.367816,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_18",
+        "pp_number": 18,
+        "pp_title": "पद परिशिष्ट 18",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Ambiguous reviewed: shares the तुरसी बिरवा / कबीरा नाऊँ closing motif with gv_pad_gaudi_76 lines 11-12 (line 1 score 0.737), but sets it in Banaras/Vrindavan Krishna imagery with distinct lines (whole score 0.182); retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_79",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.304569,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_20",
+        "pp_number": 20,
+        "pp_title": "पद परिशिष्ट 20",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_sorath_263",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.282421,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_25",
+        "pp_number": 25,
+        "pp_title": "पद परिशिष्ट 25",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Ambiguous reviewed: line 4 parallels gv_pad_gaudi_93:3 and gv_pad_sorath_295:3 (0.850/0.780), a floating verse motif; the other lines and whole composition are distinct (0.366); retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_93",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.366337,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_26",
+        "pp_number": 26,
+        "pp_title": "पद परिशिष्ट 26",
+        "disposition": "linked:gv_pad_gaudi_8",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_8",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.568493) confirmed: seven of eight lines parallel Gauri 8 (upside-down breath-wheel and yoga vocabulary).",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_8",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.568493,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_30",
+        "pp_number": 30,
+        "pp_title": "पद परिशिष्ट 30",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_222",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.308458,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_31",
+        "pp_number": 31,
+        "pp_title": "पद परिशिष्ट 31",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_84",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.353791,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_33",
+        "pp_number": 33,
+        "pp_title": "पद परिशिष्ट 33",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_30",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.320675,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_36",
+        "pp_number": 36,
+        "pp_title": "पद परिशिष्ट 36",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Ambiguous reviewed: only the closing signature line parallels gv_pad_gaudi_82:6 (0.745); the first three lines and composition are distinct (whole score 0.444); retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_82",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.444444,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_37",
+        "pp_number": 37,
+        "pp_title": "पद परिशिष्ट 37",
+        "disposition": "linked:gv_pad_gaudi_118",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_118",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.517647) confirmed: four-line composition reworks Gauri 118's arrow-wound, one-form-all-women, and forehead-fate verses.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_118",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.517647,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_42",
+        "pp_number": 42,
+        "pp_title": "पद परिशिष्ट 42",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_sorath_290",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.284866,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_45",
+        "pp_number": 45,
+        "pp_title": "पद परिशिष्ट 45",
+        "disposition": "linked:gv_pad_gaudi_117",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_117",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.468 < 0.5): four lines recast Gauri 117 lines 2-4 (Hari as husband, bridal adornment, one-bed union) with a new closing benediction.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_117",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.468085,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_58",
+        "pp_number": 58,
+        "pp_title": "पद परिशिष्ट 58",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_73",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.380435,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_59",
+        "pp_number": 59,
+        "pp_title": "पद परिशिष्ट 59",
+        "disposition": "linked:gv_pad_ramkali_193",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_ramkali_193",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.596273) confirmed: nine-line weaver/cloth allegory matches Ramkali 193 throughout with recensional variants.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_ramkali_193",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.596273,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_63",
+        "pp_number": 63,
+        "pp_title": "पद परिशिष्ट 63",
+        "disposition": "linked:gv_pad_ramkali_179",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_ramkali_179",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.519802) confirmed: ten-line guru/birth-death/sunya dialogue matches Ramkali 179 throughout.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_ramkali_179",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.519802,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_71",
+        "pp_number": 71,
+        "pp_title": "पद परिशिष्ट 71",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: shares only the floating चोवा चंदन couplet with gv_pad_gaudi_93/gv_pad_sorath_295; the remaining five lines and composition are distinct; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_113",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.334728,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_72",
+        "pp_number": 72,
+        "pp_title": "पद परिशिष्ट 72",
+        "disposition": "linked:gv_pad_asavari_245",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_asavari_245",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.593156) confirmed: seven-line dream, moth, and hunter allegory matches Asavari 245 with minor wording changes.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_245",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.593156,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_77",
+        "pp_number": 77,
+        "pp_title": "पद परिशिष्ट 77",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_26",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.331658,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_80",
+        "pp_number": 80,
+        "pp_title": "पद परिशिष्ट 80",
+        "disposition": "linked:gv_pad_gaudi_32",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_32",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.492 < 0.5): ten lines parallel Gauri 32 throughout (broken thread, five elements, no maker, indestructible sky) with recast middle lines.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_32",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.492147,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_82",
+        "pp_number": 82,
+        "pp_title": "पद परिशिष्ट 82",
+        "disposition": "linked:gv_pad_gaudi_114",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_114",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.465 < 0.5): all four lines reorder and recast Gauri 114 (Ram as protector, three worlds' burden, poison-mother image).",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_114",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.465409,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_86",
+        "pp_number": 86,
+        "pp_title": "पद परिशिष्ट 86",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Ambiguous reviewed: line 2 parallels gv_pad_gaudi_43:2 (0.681) and line 4 parallels gv_pad_basant_382:4/381:4 (0.766/0.636), shared motifs across two different pads rather than one recension (whole 0.421/0.402); retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_43",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.420561,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_88",
+        "pp_number": 88,
+        "pp_title": "पद परिशिष्ट 88",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_60",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.359551,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_91",
+        "pp_number": 91,
+        "pp_title": "पद परिशिष्ट 91",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_207",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.281124,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_93",
+        "pp_number": 93,
+        "pp_title": "पद परिशिष्ट 93",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_102",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.296128,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_97",
+        "pp_number": 97,
+        "pp_title": "पद परिशिष्ट 97",
+        "disposition": "linked:gv_pad_gaudi_24",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_24",
+        "additional_links": [
+          "sggs_shabad_7",
+          "gv_pad_gaudi_124"
+        ],
+        "review_method": "manual_review",
+        "review_note": "Composite reviewed: lines 1-4 reproduce SGGS shabad 7 (also recensed in gv_pad_gaudi_124, line scores 0.71-0.78), and lines 5-9 reproduce gv_pad_gaudi_24 main (scores to 0.952); primary link gv_pad_gaudi_24 with additional links sggs_shabad_7 and gv_pad_gaudi_124, not a separate composition.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_24",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.385852,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_98",
+        "pp_number": 98,
+        "pp_title": "पद परिशिष्ट 98",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_30",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.281346,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_99",
+        "pp_number": 99,
+        "pp_title": "पद परिशिष्ट 99",
+        "disposition": "linked:gv_pad_sorath_281",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_sorath_281",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.471 < 0.5): dance, garland, and clay-pot imagery matches Sorath 281, which preserves the same verses in reverse order.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_sorath_281",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.47138,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_101",
+        "pp_number": 101,
+        "pp_title": "पद परिशिष्ट 101",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_20",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.27248,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_102",
+        "pp_number": 102,
+        "pp_title": "पद परिशिष्ट 102",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_345",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.30721,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_103",
+        "pp_number": 103,
+        "pp_title": "पद परिशिष्ट 103",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_23",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.331754,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_106",
+        "pp_number": 106,
+        "pp_title": "पद परिशिष्ट 106",
+        "disposition": "linked:gv_pad_gaudi_1",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_1",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.382 < 0.5, line mean 0.62): eight-line wedding of body and Ram recasts Gauri 1's marriage imagery and closing line.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_1",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.381944,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_110",
+        "pp_number": 110,
+        "pp_title": "पद परिशिष्ट 110",
+        "disposition": "linked:gv_pad_bhairun_360",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_bhairun_360",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.531915) confirmed: five-line trembling-bride/tank recension matches Bhairun 360.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_360",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.531915,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_126",
+        "pp_number": 126,
+        "pp_title": "पद परिशिष्ट 126",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_141",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.343949,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_132",
+        "pp_number": 132,
+        "pp_title": "पद परिशिष्ट 132",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_sorath_285",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.324324,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_133",
+        "pp_number": 133,
+        "pp_title": "पद परिशिष्ट 133",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: 36-line fifteen-tithi composition; no GV pad/variant, GV sakhi/variant, ramaini, PP-internal, or SGGS match above 0.179; retained unique (its attached note stays structured).",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_sorath_270",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.178832,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_134",
+        "pp_number": 134,
+        "pp_title": "पद परिशिष्ट 134",
+        "disposition": "linked:gv_pad_gaudi_11",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_11",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.475 < 0.5): six-line wonder-list (son before mother, lion herding cow, fish on tree) recasts Gauri 11.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_11",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.475,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_135",
+        "pp_number": 135,
+        "pp_title": "पद परिशिष्ट 135",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_341",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.346939,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_137",
+        "pp_number": 137,
+        "pp_title": "पद परिशिष्ट 137",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_45",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.361446,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_138",
+        "pp_number": 138,
+        "pp_title": "पद परिशिष्ट 138",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: only the conventional कहत कबीर सुनहु रे संतहु signature formula has line echoes; no composition parallel; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_243",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.329114,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_139",
+        "pp_number": 139,
+        "pp_title": "पद परिशिष्ट 139",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_338",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.269113,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_140",
+        "pp_number": 140,
+        "pp_title": "पद परिशिष्ट 140",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_kedaro_316",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.264615,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_142",
+        "pp_number": 142,
+        "pp_title": "पद परिशिष्ट 142",
+        "disposition": "linked:gv_pad_gaudi_12",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_12",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.451 < 0.5): nine-line musical-animal wonder (elephant rabab, buffalo devotion, corpse wedding) recasts Gauri 12.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_12",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.451411,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_143",
+        "pp_number": 143,
+        "pp_title": "पद परिशिष्ट 143",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_73",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.364641,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_145",
+        "pp_number": 145,
+        "pp_title": "पद परिशिष्ट 145",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_72",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.327078,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_148",
+        "pp_number": 148,
+        "pp_title": "पद परिशिष्ट 148",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_219",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.312057,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_149",
+        "pp_number": 149,
+        "pp_title": "पद परिशिष्ट 149",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_kedaro_309",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.30137,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_151",
+        "pp_number": 151,
+        "pp_title": "पद परिशिष्ट 151",
+        "disposition": "linked:gv_ramaini_granth_bavani",
+        "category": "linked",
+        "linked_canonical_id": "gv_ramaini_granth_bavani",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link: 92-line Bavan Akkhar expands gv_ramaini_granth_bavani (whole hit 0.4307; PP lines 1-2 and 35-64 correspond to GV lines 1-2 and 7-35, 29 of 35 GV lines) with the missing alphabet verses; treated as an expanded recension of the same Ramaini, full text retained in PP.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_suho_1",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.121616,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_152",
+        "pp_number": 152,
+        "pp_title": "पद परिशिष्ट 152",
+        "disposition": "linked:gv_pad_asavari_240",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_asavari_240",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.494 < 0.5, one exact line, line mean 0.66): eight-line conception/old-age/maya pad recasts Asavari 240.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_240",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.493617,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_157",
+        "pp_number": 157,
+        "pp_title": "पद परिशिष्ट 157",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_49",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.324607,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_160",
+        "pp_number": 160,
+        "pp_title": "पद परिशिष्ट 160",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_ramkali_166",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.288973,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_161",
+        "pp_number": 161,
+        "pp_title": "पद परिशिष्ट 161",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_334",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.289308,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_163",
+        "pp_number": 163,
+        "pp_title": "पद परिशिष्ट 163",
+        "disposition": "linked:gv_pad_gaudi_120",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_120",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.511111) confirmed: four-line water/fire and bird/tree metaphor matches Gauri 120 lines 1-3 with a recast ending.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_120",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.511111,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_166",
+        "pp_number": 166,
+        "pp_title": "पद परिशिष्ट 166",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_43",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.384615,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_169",
+        "pp_number": 169,
+        "pp_title": "पद परिशिष्ट 169",
+        "disposition": "linked:gv_pad_gaudi_15",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_15",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.578231) confirmed: seven-line 'Yam turned back' praise matches Gauri 15 closely (line mean 0.81).",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_15",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.578231,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_170",
+        "pp_number": 170,
+        "pp_title": "पद परिशिष्ट 170",
+        "disposition": "linked:gv_pad_gaudi_133",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_133",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Direct PP->GV link (0.511111) confirmed: ten-line yogi discourse recension matches Gauri 133 across opening, middle, and closing.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_133",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.511111,
+          "meets_threshold": true
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_171",
+        "pp_number": 171,
+        "pp_title": "पद परिशिष्ट 171",
+        "disposition": "linked:gv_pad_asavari_248",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_asavari_248",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.335 < 0.5, line mean 0.59): ten-line yogi/tirtha/wealth renunciation recasts Asavari 248 with the same repeated 'ant tau marana' refrain.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_248",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.335294,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_172",
+        "pp_number": 172,
+        "pp_title": "पद परिशिष्ट 172",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_91",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.377551,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_173",
+        "pp_number": 173,
+        "pp_title": "पद परिशिष्ट 173",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_217",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.322275,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_176",
+        "pp_number": 176,
+        "pp_title": "पद परिशिष्ट 176",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_358",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.409524,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_187",
+        "pp_number": 187,
+        "pp_title": "पद परिशिष्ट 187",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Ambiguous reviewed: only the closing line parallels gv_pad_gaudi_139:6 (0.826); the first three lines and whole composition are distinct (0.339); retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_139",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.33913,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_188",
+        "pp_number": 188,
+        "pp_title": "पद परिशिष्ट 188",
+        "disposition": "linked:gv_pad_gaudi_88",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_88",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual recension link (whole 0.344 < 0.5): lines 1-4 parallel Gauri 88's camel-cloth/forest, ash/stone, and departing-soul imagery (line scores 0.651/0.500/0.522/0.571); last two lines recast the moral close.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_88",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.343891,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_189",
+        "pp_number": 189,
+        "pp_title": "पद परिशिष्ट 189",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_malar_397",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.300971,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_194",
+        "pp_number": 194,
+        "pp_title": "पद परिशिष्ट 194",
+        "disposition": "linked:gv_pad_gaudi_23",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_23",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.305 < 0.5; target ranked second behind Sorath 271): eight-line six-chakras/body-fortress pad recasts Gauri 23 (mind awake, thieves steal the house, nine doors).",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_sorath_271",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.333333,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_198",
+        "pp_number": 198,
+        "pp_title": "पद परिशिष्ट 198",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_todi_323",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.361538,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_200",
+        "pp_number": 200,
+        "pp_title": "पद परिशिष्ट 200",
+        "disposition": "linked:gv_pad_bhairun_354",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_bhairun_354",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.431 < 0.5): five-line churning-of-Hari pad parallels Bhairun 354 (body-pot, four elements, churned butter).",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_354",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.430622,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_205",
+        "pp_number": 205,
+        "pp_title": "पद परिशिष्ट 205",
+        "disposition": "linked:gv_pad_asavari_230",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_asavari_230",
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed manual link (direct score 0.444 < 0.5, line mean 0.65): eight-line in-laws/sister-in-law/sam-ninda lament recasts Asavari 230.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_asavari_230",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.443769,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_207",
+        "pp_number": 207,
+        "pp_title": "पद परिशिष्ट 207",
+        "disposition": "linked:gv_pad_gaudi_33",
+        "category": "linked",
+        "linked_canonical_id": "gv_pad_gaudi_33",
+        "additional_links": [
+          "gv_pad_gaudi_82"
+        ],
+        "review_method": "manual_review",
+        "review_note": "Composite reviewed: lines 1-3 parallel gv_pad_gaudi_82 lines 1-3 (0.667/0.578/0.776) and lines 4-10 recast gv_pad_gaudi_33 lines 1-7 (line 5 score 0.850); primary link gv_pad_gaudi_33 with additional link gv_pad_gaudi_82, not a separate work.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_33",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.359788,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_210",
+        "pp_number": 210,
+        "pp_title": "पद परिशिष्ट 210",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: no substantial parallel in GV pads/variants, GV sakhis/variants, ramainis, PP-internal, or SGGS; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_bhairun_343",
+          "gv_variant_index": null,
+          "gv_variant_kind": "main",
+          "score": 0.316176,
+          "meets_threshold": false
+        }
+      },
+      {
+        "pp_id": "pad_parishisht_220",
+        "pp_number": 220,
+        "pp_title": "पद परिशिष्ट 220",
+        "disposition": "unique_candidate",
+        "category": "unique_candidate",
+        "linked_canonical_id": null,
+        "additional_links": [],
+        "review_method": "manual_review",
+        "review_note": "Reviewed: only a conventional कबीर...समाई signature echo appears elsewhere; no composition-level parallel; retained unique.",
+        "direct_pp_gv_candidate": {
+          "gv_pad_id": "gv_pad_gaudi_5",
+          "gv_variant_index": 0,
+          "gv_variant_kind": "kha_prati_extra_pad",
+          "score": 0.316832,
+          "meets_threshold": false
+        }
+      }
+    ]
+  },
   "salok_coverage": {
     "canonical_total": 243,
     "covered_by_sakhi_parishisht": 190,
@@ -8691,6 +10075,13 @@
     "canonical_salok_coverage_complete": true,
     "pp_gv_direct_matches": 38,
     "pp_gv_bridge_matches": 29,
+    "pp_only_disposition_total": 76,
+    "pp_only_linked": 27,
+    "pp_only_unique_candidates": 49,
+    "pp_only_duplicates": 0,
+    "pp_only_excluded": 0,
+    "pp_only_manual_links": 16,
+    "pp_only_direct_links": 11,
     "sggs_shabads_matched_to_gv_pads": 33,
     "sggs_shabad_136_pp_match": false,
     "sggs_shabad_136_gv_match": false,

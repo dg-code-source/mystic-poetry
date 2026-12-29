@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Deterministic crosswalk and reconciliation for the Kabir canonical corpus.
 
-Phase 2.1 reads the immutable extracted raw collections under
+Phase 2.1-2.2 reads the immutable extracted raw collections under
 ``data/kabir/canonical/raw`` and writes a reproducible
 ``data/kabir/canonical/reconciliation.json``. Matching uses:
 
@@ -140,6 +140,600 @@ REVIEWED_SALOK_GV_NOTES: dict[int, str] = {
         "Reviewed: matches the Kha-prati extra sakhi 'एक अचंभा देखिया, हीरा "
         "हाटि बिकाइ ...' attached to gv_sakhi_aparish_1."
     ),
+}
+
+
+# Manual review decisions for all 76 Pad-Parishisht pads that do not meet the
+# automatic PP->SGGS shabad threshold. Each PP number appears exactly once and
+# receives a terminal disposition: ``linked:<canonical_id>``, ``unique_candidate``,
+# ``duplicate_of:<pp_id>``, or ``exclude:<reason>``. Notes record the textual
+# evidence for recension links and for ambiguous near-matches retained as unique.
+CANONICAL_TARGET_PREFIXES = (
+    "sggs_shabad_",
+    "sggs_salok_",
+    "gv_pad_",
+    "gv_sakhi_",
+    "gv_ramaini_",
+    "pad_parishisht_",
+    "sakhi_parishisht_",
+)
+
+PP_ONLY_DISPOSITIONS: dict[int, dict[str, Any]] = {
+    2: {
+        "disposition": "linked:gv_pad_gaudi_131",
+        "review_note": (
+            "Direct PP->GV link (0.580357) confirmed: four of five lines "
+            "parallel Gauri 131 (tree shade, goose pond, Ram rasa); the "
+            "remaining line is recensional wording, not a separate work."
+        ),
+    },
+    3: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    4: {
+        "disposition": "linked:gv_pad_ramkali_153",
+        "review_note": (
+            "Direct PP->GV link (0.521505) confirmed: sky-vessel, single-"
+            "ananda, and three-worlds lines parallel Ramkali 153; opening "
+            "lines are recensional."
+        ),
+    },
+    6: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    7: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: only the conventional Sarangpani signature echo "
+            "appears elsewhere; no composition-level parallel; retained unique."
+        ),
+    },
+    10: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Ambiguous reviewed: share the opening retort couplet (राम न "
+            "जपहुँ ... अभागे) with the Kha-prati extra-pad variant 0 attached "
+            "to gv_pad_gaudi_127 (whole variant score 0.437 < 0.5), but the "
+            "other three lines are distinct; retained as unique pad."
+        ),
+    },
+    13: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Ambiguous reviewed: line 4 parallels gv_pad_gaudi_43:3 (0.766), "
+            "but the other four lines and the composition differ (whole "
+            "score 0.381); retained unique."
+        ),
+    },
+    14: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    18: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Ambiguous reviewed: shares the तुरसी बिरवा / कबीरा नाऊँ closing "
+            "motif with gv_pad_gaudi_76 lines 11-12 (line 1 score 0.737), but "
+            "sets it in Banaras/Vrindavan Krishna imagery with distinct lines "
+            "(whole score 0.182); retained unique."
+        ),
+    },
+    20: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    25: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Ambiguous reviewed: line 4 parallels gv_pad_gaudi_93:3 and "
+            "gv_pad_sorath_295:3 (0.850/0.780), a floating verse motif; the "
+            "other lines and whole composition are distinct (0.366); "
+            "retained unique."
+        ),
+    },
+    26: {
+        "disposition": "linked:gv_pad_gaudi_8",
+        "review_note": (
+            "Direct PP->GV link (0.568493) confirmed: seven of eight lines "
+            "parallel Gauri 8 (upside-down breath-wheel and yoga vocabulary)."
+        ),
+    },
+    30: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    31: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    33: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    36: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Ambiguous reviewed: only the closing signature line parallels "
+            "gv_pad_gaudi_82:6 (0.745); the first three lines and composition "
+            "are distinct (whole score 0.444); retained unique."
+        ),
+    },
+    37: {
+        "disposition": "linked:gv_pad_gaudi_118",
+        "review_note": (
+            "Direct PP->GV link (0.517647) confirmed: four-line composition "
+            "reworks Gauri 118's arrow-wound, one-form-all-women, and "
+            "forehead-fate verses."
+        ),
+    },
+    42: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    45: {
+        "disposition": "linked:gv_pad_gaudi_117",
+        "review_note": (
+            "Reviewed manual link (direct score 0.468 < 0.5): four lines "
+            "recast Gauri 117 lines 2-4 (Hari as husband, bridal adornment, "
+            "one-bed union) with a new closing benediction."
+        ),
+    },
+    58: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    59: {
+        "disposition": "linked:gv_pad_ramkali_193",
+        "review_note": (
+            "Direct PP->GV link (0.596273) confirmed: nine-line weaver/cloth "
+            "allegory matches Ramkali 193 throughout with recensional variants."
+        ),
+    },
+    63: {
+        "disposition": "linked:gv_pad_ramkali_179",
+        "review_note": (
+            "Direct PP->GV link (0.519802) confirmed: ten-line guru/birth-"
+            "death/sunya dialogue matches Ramkali 179 throughout."
+        ),
+    },
+    71: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: shares only the floating चोवा चंदन couplet with "
+            "gv_pad_gaudi_93/gv_pad_sorath_295; the remaining five lines and "
+            "composition are distinct; retained unique."
+        ),
+    },
+    72: {
+        "disposition": "linked:gv_pad_asavari_245",
+        "review_note": (
+            "Direct PP->GV link (0.593156) confirmed: seven-line dream, moth, "
+            "and hunter allegory matches Asavari 245 with minor wording changes."
+        ),
+    },
+    77: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    80: {
+        "disposition": "linked:gv_pad_gaudi_32",
+        "review_note": (
+            "Reviewed manual link (direct score 0.492 < 0.5): ten lines "
+            "parallel Gauri 32 throughout (broken thread, five elements, no "
+            "maker, indestructible sky) with recast middle lines."
+        ),
+    },
+    82: {
+        "disposition": "linked:gv_pad_gaudi_114",
+        "review_note": (
+            "Reviewed manual link (direct score 0.465 < 0.5): all four lines "
+            "reorder and recast Gauri 114 (Ram as protector, three worlds' "
+            "burden, poison-mother image)."
+        ),
+    },
+    86: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Ambiguous reviewed: line 2 parallels gv_pad_gaudi_43:2 (0.681) "
+            "and line 4 parallels gv_pad_basant_382:4/381:4 (0.766/0.636), "
+            "shared motifs across two different pads rather than one "
+            "recension (whole 0.421/0.402); retained unique."
+        ),
+    },
+    88: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    91: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    93: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    97: {
+        "disposition": "linked:gv_pad_gaudi_24",
+        "additional_links": ["sggs_shabad_7", "gv_pad_gaudi_124"],
+        "review_note": (
+            "Composite reviewed: lines 1-4 reproduce SGGS shabad 7 (also "
+            "recensed in gv_pad_gaudi_124, line scores 0.71-0.78), and lines "
+            "5-9 reproduce gv_pad_gaudi_24 main (scores to 0.952); primary "
+            "link gv_pad_gaudi_24 with additional links sggs_shabad_7 and "
+            "gv_pad_gaudi_124, not a separate composition."
+        ),
+    },
+    98: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    99: {
+        "disposition": "linked:gv_pad_sorath_281",
+        "review_note": (
+            "Reviewed manual link (direct score 0.471 < 0.5): dance, garland, "
+            "and clay-pot imagery matches Sorath 281, which preserves the same "
+            "verses in reverse order."
+        ),
+    },
+    101: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    102: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    103: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    106: {
+        "disposition": "linked:gv_pad_gaudi_1",
+        "review_note": (
+            "Reviewed manual link (direct score 0.382 < 0.5, line mean 0.62): "
+            "eight-line wedding of body and Ram recasts Gauri 1's marriage "
+            "imagery and closing line."
+        ),
+    },
+    110: {
+        "disposition": "linked:gv_pad_bhairun_360",
+        "review_note": (
+            "Direct PP->GV link (0.531915) confirmed: five-line trembling-"
+            "bride/tank recension matches Bhairun 360."
+        ),
+    },
+    126: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    132: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    133: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: 36-line fifteen-tithi composition; no GV pad/variant, "
+            "GV sakhi/variant, ramaini, PP-internal, or SGGS match above "
+            "0.179; retained unique (its attached note stays structured)."
+        ),
+    },
+    134: {
+        "disposition": "linked:gv_pad_gaudi_11",
+        "review_note": (
+            "Reviewed manual link (direct score 0.475 < 0.5): six-line "
+            "wonder-list (son before mother, lion herding cow, fish on tree) "
+            "recasts Gauri 11."
+        ),
+    },
+    135: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    137: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    138: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: only the conventional कहत कबीर सुनहु रे संतहु "
+            "signature formula has line echoes; no composition parallel; "
+            "retained unique."
+        ),
+    },
+    139: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    140: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    142: {
+        "disposition": "linked:gv_pad_gaudi_12",
+        "review_note": (
+            "Reviewed manual link (direct score 0.451 < 0.5): nine-line "
+            "musical-animal wonder (elephant rabab, buffalo devotion, corpse "
+            "wedding) recasts Gauri 12."
+        ),
+    },
+    143: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    145: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    148: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    149: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    151: {
+        "disposition": "linked:gv_ramaini_granth_bavani",
+        "review_note": (
+            "Reviewed manual link: 92-line Bavan Akkhar expands "
+            "gv_ramaini_granth_bavani (whole hit 0.4307; PP lines 1-2 and "
+            "35-64 correspond to GV lines 1-2 and 7-35, 29 of 35 GV lines) "
+            "with the missing alphabet verses; treated as an expanded "
+            "recension of the same Ramaini, full text retained in PP."
+        ),
+    },
+    152: {
+        "disposition": "linked:gv_pad_asavari_240",
+        "review_note": (
+            "Reviewed manual link (direct score 0.494 < 0.5, one exact line, "
+            "line mean 0.66): eight-line conception/old-age/maya pad recasts "
+            "Asavari 240."
+        ),
+    },
+    157: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    160: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    161: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    163: {
+        "disposition": "linked:gv_pad_gaudi_120",
+        "review_note": (
+            "Direct PP->GV link (0.511111) confirmed: four-line water/fire "
+            "and bird/tree metaphor matches Gauri 120 lines 1-3 with a recast "
+            "ending."
+        ),
+    },
+    166: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    169: {
+        "disposition": "linked:gv_pad_gaudi_15",
+        "review_note": (
+            "Direct PP->GV link (0.578231) confirmed: seven-line 'Yam turned "
+            "back' praise matches Gauri 15 closely (line mean 0.81)."
+        ),
+    },
+    170: {
+        "disposition": "linked:gv_pad_gaudi_133",
+        "review_note": (
+            "Direct PP->GV link (0.511111) confirmed: ten-line yogi discourse "
+            "recension matches Gauri 133 across opening, middle, and closing."
+        ),
+    },
+    171: {
+        "disposition": "linked:gv_pad_asavari_248",
+        "review_note": (
+            "Reviewed manual link (direct score 0.335 < 0.5, line mean 0.59): "
+            "ten-line yogi/tirtha/wealth renunciation recasts Asavari 248 "
+            "with the same repeated 'ant tau marana' refrain."
+        ),
+    },
+    172: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    173: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    176: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    187: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Ambiguous reviewed: only the closing line parallels "
+            "gv_pad_gaudi_139:6 (0.826); the first three lines and whole "
+            "composition are distinct (0.339); retained unique."
+        ),
+    },
+    188: {
+        "disposition": "linked:gv_pad_gaudi_88",
+        "review_note": (
+            "Reviewed manual recension link (whole 0.344 < 0.5): lines 1-4 "
+            "parallel Gauri 88's camel-cloth/forest, ash/stone, and "
+            "departing-soul imagery (line scores 0.651/0.500/0.522/0.571); "
+            "last two lines recast the moral close."
+        ),
+    },
+    189: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    194: {
+        "disposition": "linked:gv_pad_gaudi_23",
+        "review_note": (
+            "Reviewed manual link (direct score 0.305 < 0.5; target ranked "
+            "second behind Sorath 271): eight-line six-chakras/body-fortress "
+            "pad recasts Gauri 23 (mind awake, thieves steal the house, "
+            "nine doors)."
+        ),
+    },
+    198: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    200: {
+        "disposition": "linked:gv_pad_bhairun_354",
+        "review_note": (
+            "Reviewed manual link (direct score 0.431 < 0.5): five-line "
+            "churning-of-Hari pad parallels Bhairun 354 (body-pot, four "
+            "elements, churned butter)."
+        ),
+    },
+    205: {
+        "disposition": "linked:gv_pad_asavari_230",
+        "review_note": (
+            "Reviewed manual link (direct score 0.444 < 0.5, line mean 0.65): "
+            "eight-line in-laws/sister-in-law/sam-ninda lament recasts "
+            "Asavari 230."
+        ),
+    },
+    207: {
+        "disposition": "linked:gv_pad_gaudi_33",
+        "additional_links": ["gv_pad_gaudi_82"],
+        "review_note": (
+            "Composite reviewed: lines 1-3 parallel gv_pad_gaudi_82 lines "
+            "1-3 (0.667/0.578/0.776) and lines 4-10 recast gv_pad_gaudi_33 "
+            "lines 1-7 (line 5 score 0.850); primary link gv_pad_gaudi_33 "
+            "with additional link gv_pad_gaudi_82, not a separate work."
+        ),
+    },
+    210: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: no substantial parallel in GV pads/variants, GV "
+            "sakhis/variants, ramainis, PP-internal, or SGGS; retained unique."
+        ),
+    },
+    220: {
+        "disposition": "unique_candidate",
+        "review_note": (
+            "Reviewed: only a conventional कबीर...समाई signature echo "
+            "appears elsewhere; no composition-level parallel; retained unique."
+        ),
+    },
 }
 
 
@@ -609,7 +1203,7 @@ def build_pp_gv_pads_crosswalk(
     pp_shabad_links: Sequence[Mapping[str, Any]],
     shabad_gv: Mapping[str, ScoredTarget],
     gv_pad_targets: Sequence[PreparedTarget],
-) -> dict[str, Any]:
+) -> tuple[dict[str, Any], dict[str, ScoredTarget]]:
     threshold = THRESHOLDS["pp_gv_pad_direct"]
     limit = PREFILTER_LIMITS["pp_gv_pad_direct"]
     direct_links: list[dict[str, Any]] = []
@@ -681,7 +1275,7 @@ def build_pp_gv_pads_crosswalk(
         )
 
     matched_direct_ids = {link["pp_id"] for link in direct_links}
-    return {
+    crosswalk = {
         "threshold": threshold,
         "prefilter_limit": limit,
         "direct": {
@@ -699,6 +1293,135 @@ def build_pp_gv_pads_crosswalk(
             "matched_count": len(bridge_links),
             "links": bridge_links,
         },
+    }
+    return crosswalk, direct_best
+
+
+def build_pp_only_dispositions(
+    pp_records: Sequence[Mapping[str, Any]],
+    pp_sggs: Mapping[str, Any],
+    direct_best: Mapping[str, ScoredTarget],
+) -> dict[str, Any]:
+    """Resolve every PP-only pad to one reviewed disposition.
+
+    ``PP_ONLY_DISPOSITIONS`` is the reviewed decision table. This function
+    joins it to the raw PP records and to the deterministic direct PP->GV best
+    candidate so the generated JSON records both the decision and the scored
+    evidence behind it.
+    """
+    unmatched_ids = {entry["pp_id"] for entry in pp_sggs["unmatched_pp"]}
+    unmatched_pp = sorted(
+        (
+            record
+            for record in pp_records
+            if record["composition_id"] in unmatched_ids
+        ),
+        key=lambda item: item["order"],
+    )
+    _require(
+        len(unmatched_pp) == pp_sggs["unmatched_pp_count"],
+        "PP-only dispositions: unmatched PP id count mismatch",
+    )
+    numbers = [record["pad_number"] for record in unmatched_pp]
+    _require(
+        len(numbers) == len(set(numbers)),
+        "PP-only dispositions: duplicate PP number in unmatched set",
+    )
+    _require(
+        set(numbers) == set(PP_ONLY_DISPOSITIONS),
+        "PP-only dispositions: reviewed decision table must cover exactly the "
+        "unmatched PP pads",
+    )
+
+    threshold = THRESHOLDS["pp_gv_pad_direct"]
+    counts = {
+        "linked": 0,
+        "unique_candidate": 0,
+        "duplicate_of": 0,
+        "exclude": 0,
+    }
+    items: list[dict[str, Any]] = []
+    for record in unmatched_pp:
+        number = record["pad_number"]
+        decision = PP_ONLY_DISPOSITIONS[number]
+        disposition = decision["disposition"]
+        review_note = decision["review_note"]
+        additional_links = list(decision.get("additional_links", []))
+        _require(
+            isinstance(review_note, str) and bool(review_note.strip()),
+            f"PP-only dispositions: missing review note for PP {number}",
+        )
+        _require(
+            all(
+                isinstance(link, str) and bool(link.strip())
+                for link in additional_links
+            ),
+            f"PP-only dispositions: invalid additional link for PP {number}",
+        )
+
+        category, separator, target_id = disposition.partition(":")
+        _require(
+            category in counts,
+            f"PP-only dispositions: invalid disposition {disposition!r}",
+        )
+        if category == "unique_candidate":
+            _require(
+                separator == "" and target_id == "",
+                f"PP-only dispositions: unique_candidate must not carry a target: PP {number}",
+            )
+            linked_id = None
+        else:
+            _require(
+                separator == ":" and bool(target_id.strip()),
+                f"PP-only dispositions: {category} requires a target: PP {number}",
+            )
+            linked_id = target_id
+            if category == "linked":
+                _require(
+                    linked_id not in additional_links,
+                    f"PP-only dispositions: primary link repeated in additional links: PP {number}",
+                )
+        _require(
+            len(additional_links) == len(set(additional_links)),
+            f"PP-only dispositions: duplicate additional links: PP {number}",
+        )
+        _require(
+            category == "linked" or not additional_links,
+            f"PP-only dispositions: additional links require a linked disposition: PP {number}",
+        )
+
+        best = direct_best[record["composition_id"]]
+        direct_candidate = {
+            "gv_pad_id": best.target.record_id,
+            "gv_variant_index": best.target.variant_index,
+            "gv_variant_kind": best.target.variant_kind,
+            "score": round_score(best.score),
+            "meets_threshold": best.score >= threshold,
+        }
+        counts[category] += 1
+        items.append(
+            {
+                "pp_id": record["composition_id"],
+                "pp_number": number,
+                "pp_title": record["title"],
+                "disposition": disposition,
+                "category": category,
+                "linked_canonical_id": linked_id,
+                "additional_links": additional_links,
+                "review_method": "manual_review",
+                "review_note": review_note,
+                "direct_pp_gv_candidate": direct_candidate,
+            }
+        )
+
+    _require(
+        sum(counts.values()) == len(items) == len(unmatched_pp),
+        "PP-only dispositions: category counts do not sum to total",
+    )
+    return {
+        "total": len(items),
+        "counts": counts,
+        "items": items,
     }
 
 
@@ -1058,8 +1781,11 @@ def build_reconciliation(raw_dir: Path = RAW_DIR) -> dict[str, Any]:
     shabad_gv, shabad_gv_by_shabad = build_sggs_shabads_gv_pads_crosswalk(
         shabads, gv_pad_targets
     )
-    pp_gv = build_pp_gv_pads_crosswalk(
+    pp_gv, pp_gv_direct_best = build_pp_gv_pads_crosswalk(
         pp_records, pp_sggs["links"], shabad_gv_by_shabad, gv_pad_targets
+    )
+    pp_only_dispositions = build_pp_only_dispositions(
+        pp_records, pp_sggs, pp_gv_direct_best
     )
     salok_gv, salok_coverage = build_sggs_saloks_gv_sakhis_crosswalk(
         saloks, sp_saloks["links"], gv_sakhi_targets
@@ -1114,6 +1840,33 @@ def build_reconciliation(raw_dir: Path = RAW_DIR) -> dict[str, Any]:
         ],
         "pp_gv_direct_matches": pp_gv["direct"]["matched_count"],
         "pp_gv_bridge_matches": pp_gv["bridge"]["matched_count"],
+        "pp_only_disposition_total": pp_only_dispositions["total"],
+        "pp_only_linked": pp_only_dispositions["counts"]["linked"],
+        "pp_only_unique_candidates": pp_only_dispositions["counts"][
+            "unique_candidate"
+        ],
+        "pp_only_duplicates": pp_only_dispositions["counts"]["duplicate_of"],
+        "pp_only_excluded": pp_only_dispositions["counts"]["exclude"],
+        "pp_only_manual_links": sum(
+            1
+            for item in pp_only_dispositions["items"]
+            if item["category"] == "linked"
+            and not (
+                item["direct_pp_gv_candidate"]["meets_threshold"]
+                and item["direct_pp_gv_candidate"]["gv_pad_id"]
+                == item["linked_canonical_id"]
+                and item["direct_pp_gv_candidate"]["gv_variant_index"] is None
+            )
+        ),
+        "pp_only_direct_links": sum(
+            1
+            for item in pp_only_dispositions["items"]
+            if item["category"] == "linked"
+            and item["direct_pp_gv_candidate"]["meets_threshold"]
+            and item["direct_pp_gv_candidate"]["gv_pad_id"]
+            == item["linked_canonical_id"]
+            and item["direct_pp_gv_candidate"]["gv_variant_index"] is None
+        ),
         "sggs_shabads_matched_to_gv_pads": shabad_gv["matched_count"],
         "sggs_shabad_136_pp_match": shabad_136_pp_match,
         "sggs_shabad_136_gv_match": "sggs_shabad_136"
@@ -1154,6 +1907,7 @@ def build_reconciliation(raw_dir: Path = RAW_DIR) -> dict[str, Any]:
             "pp_pads_to_gv_pads": pp_gv,
             "sggs_saloks_to_gv_sakhis": salok_gv,
         },
+        "pp_only_dispositions": pp_only_dispositions,
         "salok_coverage": salok_coverage,
         "metadata_variants": metadata_variants,
         "invariants": invariants,
@@ -1310,6 +2064,212 @@ def validate_reconciliation(document: Mapping[str, Any]) -> None:
         "PP->GV bridge: expected 29 matches",
     )
 
+    # PP-only pad dispositions (Phase 2.2)
+    dispositions = document["pp_only_dispositions"]
+    items = dispositions["items"]
+    unmatched_by_number = {
+        entry["pp_number"]: entry for entry in pp_sggs["unmatched_pp"]
+    }
+    _require(
+        dispositions["total"] == len(items) == 76,
+        "PP-only dispositions: expected 76 items",
+    )
+    item_numbers = [item["pp_number"] for item in items]
+    _require(
+        len(item_numbers) == len(set(item_numbers)),
+        "PP-only dispositions: duplicate PP number",
+    )
+    _require(
+        set(item_numbers)
+        == set(unmatched_by_number)
+        == set(PP_ONLY_DISPOSITIONS),
+        "PP-only dispositions: items must cover exactly the unmatched PP pads",
+    )
+    _require(
+        {item["pp_id"] for item in items}
+        == {
+            unmatched_by_number[number]["pp_id"]
+            for number in item_numbers
+        },
+        "PP-only dispositions: pp_id does not match unmatched PP entry",
+    )
+    direct_link_by_pp = {
+        link["pp_id"]: link for link in pp_gv["direct"]["links"]
+    }
+    expected_counts = {
+        "linked": 0,
+        "unique_candidate": 0,
+        "duplicate_of": 0,
+        "exclude": 0,
+    }
+    direct_link_items = 0
+    manual_link_items = 0
+    for item in items:
+        number = item["pp_number"]
+        expected_decision = PP_ONLY_DISPOSITIONS[number]
+        disposition = item["disposition"]
+        _require(
+            disposition == expected_decision["disposition"],
+            f"PP-only dispositions: disposition mismatch for PP {number}",
+        )
+        _require(
+            item["review_note"] == expected_decision["review_note"]
+            and isinstance(item["review_note"], str)
+            and bool(item["review_note"].strip()),
+            f"PP-only dispositions: review note mismatch for PP {number}",
+        )
+        _require(
+            item["additional_links"]
+            == list(expected_decision.get("additional_links", [])),
+            f"PP-only dispositions: additional links mismatch for PP {number}",
+        )
+        _require(
+            item["review_method"] == "manual_review",
+            f"PP-only dispositions: invalid review method for PP {number}",
+        )
+        category, separator, target_id = disposition.partition(":")
+        _require(
+            category in expected_counts,
+            f"PP-only dispositions: invalid category for PP {number}",
+        )
+        _require(
+            item["category"] == category,
+            f"PP-only dispositions: category mismatch for PP {number}",
+        )
+        if category == "unique_candidate":
+            _require(
+                separator == "" and target_id == "",
+                f"PP-only dispositions: malformed unique disposition for PP {number}",
+            )
+            _require(
+                item["linked_canonical_id"] is None,
+                f"PP-only dispositions: unique item has linked id for PP {number}",
+            )
+            _require(
+                item["additional_links"] == [],
+                f"PP-only dispositions: unique item has additional links for PP {number}",
+            )
+        else:
+            _require(
+                separator == ":" and bool(target_id),
+                f"PP-only dispositions: missing target for PP {number}",
+            )
+            _require(
+                item["linked_canonical_id"] == target_id,
+                f"PP-only dispositions: linked id mismatch for PP {number}",
+            )
+            if category == "linked":
+                _require(
+                    target_id != item["pp_id"],
+                    f"PP-only dispositions: self link for PP {number}",
+                )
+                _require(
+                    target_id.startswith(CANONICAL_TARGET_PREFIXES),
+                    f"PP-only dispositions: unknown target prefix for PP {number}",
+                )
+                _require(
+                    len(item["additional_links"])
+                    == len(set(item["additional_links"])),
+                    f"PP-only dispositions: duplicate additional links for PP {number}",
+                )
+                for extra in item["additional_links"]:
+                    _require(
+                        extra != target_id
+                        and extra != item["pp_id"]
+                        and extra.startswith(CANONICAL_TARGET_PREFIXES),
+                        f"PP-only dispositions: invalid additional link for PP {number}",
+                    )
+            else:
+                _require(
+                    item["additional_links"] == [],
+                    f"PP-only dispositions: non-linked item has additional links for PP {number}",
+                )
+
+        candidate = item["direct_pp_gv_candidate"]
+        score = candidate.get("score")
+        _require(
+            isinstance(score, (int, float))
+            and not isinstance(score, bool)
+            and 0.0 <= float(score) <= 1.0,
+            f"PP-only dispositions: invalid direct candidate score for PP {number}",
+        )
+        _require(
+            isinstance(candidate.get("gv_pad_id"), str)
+            and candidate["gv_pad_id"].startswith("gv_pad_")
+            and (
+                candidate.get("gv_variant_index") is None
+                or (
+                    isinstance(candidate["gv_variant_index"], int)
+                    and not isinstance(candidate["gv_variant_index"], bool)
+                    and candidate["gv_variant_index"] >= 0
+                )
+            )
+            and isinstance(candidate.get("gv_variant_kind"), str)
+            and bool(candidate["gv_variant_kind"]),
+            f"PP-only dispositions: invalid direct candidate for PP {number}",
+        )
+        _require(
+            candidate.get("meets_threshold")
+            is (float(score) >= pp_gv["threshold"]),
+            f"PP-only dispositions: threshold flag mismatch for PP {number}",
+        )
+        direct_link = direct_link_by_pp.get(item["pp_id"])
+        if direct_link is None:
+            _require(
+                candidate["meets_threshold"] is False,
+                f"PP-only dispositions: direct link missing for PP {number}",
+            )
+        else:
+            _require(
+                candidate["meets_threshold"] is True
+                and candidate["gv_pad_id"] == direct_link["gv_pad_id"]
+                and candidate["gv_variant_index"]
+                == direct_link["gv_variant_index"]
+                and candidate["gv_variant_kind"]
+                == direct_link["gv_variant_kind"]
+                and candidate["score"] == direct_link["score"],
+                f"PP-only dispositions: direct candidate differs from direct link for PP {number}",
+            )
+        expected_counts[category] += 1
+        if category == "linked":
+            if (
+                candidate["meets_threshold"]
+                and candidate["gv_pad_id"] == item["linked_canonical_id"]
+                and candidate["gv_variant_index"] is None
+            ):
+                direct_link_items += 1
+            else:
+                manual_link_items += 1
+
+    _require(
+        dispositions["counts"] == expected_counts,
+        "PP-only dispositions: counts object mismatch",
+    )
+    _require(
+        expected_counts
+        == {
+            "linked": 27,
+            "unique_candidate": 49,
+            "duplicate_of": 0,
+            "exclude": 0,
+        },
+        "PP-only dispositions: expected 27 linked + 49 unique candidates",
+    )
+    _require(
+        direct_link_items == 11 and manual_link_items == 16,
+        "PP-only dispositions: expected 11 direct + 16 manual PP-only links",
+    )
+    _require(
+        invariants["pp_only_disposition_total"] == 76
+        and invariants["pp_only_linked"] == 27
+        and invariants["pp_only_unique_candidates"] == 49
+        and invariants["pp_only_duplicates"] == 0
+        and invariants["pp_only_excluded"] == 0
+        and invariants["pp_only_direct_links"] == 11
+        and invariants["pp_only_manual_links"] == 16,
+        "PP-only disposition invariants mismatch",
+    )
+
     # SGGS saloks -> GV sakhis/variants
     check_scores(salok_gv["links"], "sggs_saloks_to_gv_sakhis.links")
     _require(
@@ -1430,6 +2390,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         f"{invariants['sggs_salok_canonical_total']}; "
         f"GV salok variants "
         f"{invariants['canonical_kabir_saloks_covered_by_gv_variant']}; "
+        f"PP-only linked/unique "
+        f"{invariants['pp_only_linked']}/"
+        f"{invariants['pp_only_unique_candidates']}; "
         f"shabad 136 PP/GV match "
         f"{invariants['sggs_shabad_136_pp_match']}/"
         f"{invariants['sggs_shabad_136_gv_match']}) -> {path}"

@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 2 in progress (`1/4` steps; `14/42` total); Phase 1 complete and Checkpoint 1 reviewed; Phase 2.1 reconciliation complete
+- **Overall state:** Phase 2 in progress (`2/4` steps; `15/42` total); Phase 1 complete and Checkpoint 1 reviewed; Phase 2.1 crosswalk and Phase 2.2 PP-only dispositions complete
 - **Current phase:** Phase 2 — Reconciliation, deduplication, and frozen census
-- **Current step:** `2.1` complete; next `2.2`
-- **Step status:** `2.1` `[x]` done; `2.2`–`2.4` pending
-- **Next action:** execute `2.2` — classify the 76 PP-only pads against all GV pads, PP internal duplicates/variants, and SGGS/GV sakhis; produce per-item dispositions with zero unexplained items and record manual decisions
+- **Current step:** `2.2` complete; next `2.3`
+- **Step status:** `2.1`–`2.2` `[x]` done; `2.3`–`2.4` pending
+- **Next action:** execute `2.3` — freeze exact census and reader-work mapping (including 49 unique PP additions and final manifest work total) with arithmetic cross-checks
 - **Blockers:** none
-- **Last updated:** 2026-12-28
-- **Working tree note:** Phase 2.1 committed and pushed to `origin/main`; raw collections and extraction audit unchanged/deterministic; reconciliation generator/artifact/tests added; published data/content untouched
+- **Last updated:** 2026-12-29
+- **Working tree note:** Phase 2.2 changes staged for commit/push (reconciliation generator, artifact, tests, tracker); raw collections and extraction audit unchanged/deterministic; published data/content untouched
 
 ### Pause / Resume Protocol
 
@@ -39,12 +39,12 @@
 |---|---:|---:|---|
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
 | Phase 1 — Source extraction | 9 | 9 | Complete — committed/pushed; checkpoint 1 awaiting review |
-| Phase 2 — Reconciliation & census | 1 | 4 | In progress — step 2.1 complete |
+| Phase 2 — Reconciliation & census | 2 | 4 | In progress — step 2.2 complete |
 | Phase 3 — Curated content migration/completion | 0 | 11 | Pending |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **14** | **42** | **In progress (Phase 2.1 complete)** |
+| **Total** | **15** | **42** | **In progress (Phase 2.2 complete)** |
 
 ---
 
@@ -95,9 +95,9 @@
 
 ---
 
-## Phase 2 Reconciliation (Step 2.1)
+## Phase 2 Reconciliation (Steps 2.1–2.2)
 
-**Generator:** `scripts/kabir/canonical/reconcile.py` · **Artifact:** `data/kabir/canonical/reconciliation.json` (SHA-256 `c7d8b6ed7c352b5a2903f5fabe0698317a665afec2a80d0b05e6d4c811da6c1f`) · **Tests:** `scripts/kabir/canonical/tests/test_reconcile.py`
+**Generator:** `scripts/kabir/canonical/reconcile.py` · **Artifact:** `data/kabir/canonical/reconciliation.json` (SHA-256 `416379ffe67f33400e690b4a357c7cee722b8a0dc6ccb3f6fceff1afd70e46a5`) · **Tests:** `scripts/kabir/canonical/tests/test_reconcile.py`
 
 - **Method:** Unicode NFC normalization; Devanagari consonant skeleton (drops matras, punctuation, digits, whitespace, and line boundaries); character 3-gram Dice prefilter (deterministic top-N per query); `difflib.SequenceMatcher(..., autojunk=False).ratio()` final score rounded to 6 decimals. Thresholds: PP→SGGS shabad `>=0.6` (top 20), SP→SGGS salok `>=0.7` (top 20), SGGS shabad→GV pad `>=0.5` (top 20, includes 4 variants), PP→GV direct `>=0.5` (top 20, includes 4 variants), Salok→GV sakhi `>=0.5` (top 60, includes 137 variants).
 - **PP ↔ SGGS shabads:** 221 PP = **145** matched one-to-one (no PP maps two-to-one) + **76** PP-only; 150 SGGS = 145 matched + **5** unmatched (`sggs_shabad_7`, `_16`, `_103`, `_136`, `_144`).
@@ -109,7 +109,8 @@
 - **SGGS shabads ↔ GV pads:** **33/150** matches `>=0.5` (incl. shabad 6 → `gv_pad_gaudi_125` at `0.507463`); **117** unmatched; shabad **136** has no PP and no GV match (best candidate `gv_pad_bilawal_367` at `0.314465`, below threshold).
 - **PP ↔ GV pads:** **38** direct matches `>=0.5`; **29** bridge matches via SGGS; all bridge links agree with the direct best candidate (4 bridge direct scores fall slightly below `0.5` while agreeing).
 - **Metadata variants:** 4 non-Kabir author attributions with evidence; 7 source-heading records (saloks 209/210/211/214 `महला ५ ॥`, 220 `मः ३ ॥`, 221 `मः ५ ॥`, supplemental 1 `सलोक कबीर ॥`); unnumbered shabad **26** retained with recovered incipit title; 2 supplemental saloks mapped to SP 191/192; title-scheme differences recorded for all matched crosswalk rows (145/33/192/49).
-- **Verification:** full canonical suite **97 OK (3 expected failures)**; `python3 -m scripts.kabir.canonical.extract_sources` audit PASS with raw hashes unchanged; reconciliation rerun byte-identical (`c7d8b6ed…`); `py_compile` PASS; `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines, 0 failing checks).
+- **PP-only dispositions (Step 2.2):** all **76/76** PP-only pads resolved with zero unexplained items: **27 linked** (`linked:<canonical_id>`), **49 unique_candidate**, **0 duplicate_of**, **0 exclude**; no PP-internal duplicates or editorial/chrome items were found. Linked split: **11** direct PP→GV links (PP 2→`gv_pad_gaudi_131`, 4→`gv_pad_ramkali_153`, 26→`gv_pad_gaudi_8`, 37→`gv_pad_gaudi_118`, 59→`gv_pad_ramkali_193`, 63→`gv_pad_ramkali_179`, 72→`gv_pad_asavari_245`, 110→`gv_pad_bhairun_360`, 163→`gv_pad_gaudi_120`, 169→`gv_pad_gaudi_15`, 170→`gv_pad_gaudi_133`) + **16** manually reviewed links (45→`gv_pad_gaudi_117`, 80→`gv_pad_gaudi_32`, 82→`gv_pad_gaudi_114`, 97→`gv_pad_gaudi_24` with additional `sggs_shabad_7`/`gv_pad_gaudi_124`, 99→`gv_pad_sorath_281`, 106→`gv_pad_gaudi_1`, 134→`gv_pad_gaudi_11`, 142→`gv_pad_gaudi_12`, 151→`gv_ramaini_granth_bavani`, 152→`gv_pad_asavari_240`, 171→`gv_pad_asavari_248`, 188→`gv_pad_gaudi_88`, 194→`gv_pad_gaudi_23`, 200→`gv_pad_bhairun_354`, 205→`gv_pad_asavari_230`, 207→`gv_pad_gaudi_33` with additional `gv_pad_gaudi_82`). Ambiguous near-matches retained unique with recorded notes: PP 10 (opening couplet parallels `gv_pad_gaudi_127` extra-pad variant), 13 (`gaudi_43` single line), 18 (`gaudi_76` shared motif), 25/71 (floating `चोवा चंदन` couplet), 36 (`gaudi_82` closing line), 86 (`gaudi_43`/`basant_382` two motifs), 187 (`gaudi_139` closing line); PP 151 treated as expanded Bavan Akkhar recension of `gv_ramaini_granth_bavani`; PP 133's attached note retained structured.
+- **Verification (Step 2.2):** full canonical suite **98 OK (3 expected failures)**; `python3 -m scripts.kabir.canonical.extract_sources` audit PASS with raw hashes unchanged; reconciliation rerun byte-identical (`416379ff…`); `py_compile` PASS; `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines, 0 failing checks).
 
 ---
 
@@ -139,7 +140,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 ### Phase 2 — Reconciliation, deduplication, and frozen census
 
 - [x] **2.1** Crosswalk SGGS ↔ Parishisht ↔ Granthavali with scored links; verify known invariants.
-- [ ] **2.2** Classify 76 PP-only pads with disposition and zero unexplained items; record manual decisions.
+- [x] **2.2** Classify 76 PP-only pads with disposition and zero unexplained items; record manual decisions (27 linked + 49 unique_candidate; 0 duplicate/exclude; all notes in `reconciliation.json`).
 - [ ] **2.3** Freeze exact census and reader-work mapping (including unique PP additions and final manifest work total).
 - [ ] **2.4** Checkpoint 2: approved reconciliation/census, committed/pushed, stop for user review.
 
@@ -201,3 +202,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-28 | 1.8 | Done | Added deterministic extraction audit report and hygiene scanners to `extract_sources.py` (counts/targets/checksums/source-hash verification/determinism/artifact-match, HTML/nav leakage scan, numeric marker balance scan) and added `test_extraction_audit.py`; audit recorded in tracker section `Phase 1 Extraction Audit (Step 1.8)` with 8 collections, 2,110 records, 9,536 main lines, 209 notes, 141 variants, 85 source refs (83 unique), aggregate SHA-256 `f1291373…`; all checks PASS, `html_leakage=0`, `nav_leakage=0`, `unbalanced_markers=0`. Focused 7 tests OK; full suite 77 OK (expected failures=3); `py_compile` / `git diff --check` PASS; extraction rerun raw JSON hashes byte-identical; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). |
 | 2026-12-28 | 1.9 | Done | Checkpoint 1: verified all 8 raw collections (2,110 records, 9,536 main lines, 209 notes, 141 variants; aggregate SHA-256 `f1291373…`) via `python3 -m scripts.kabir.canonical.extract_sources` → audit PASS, rerun raw JSON hashes byte-identical; full suite 77 OK (expected failures=3); `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). Confirmed review focus: final sakhi count 807 across 59 angs; 404 pads across 17 raags incl. full 23-line Suho; 7 non-cumulative Ramainis / 541 lines excluding repeated Suho; Parishisht 221/1,739/1 and 192/384/0; 84 supplemental popular dohas. Committed and pushed to `origin/main`; stopped for user review before Phase 2. |
 | 2026-12-28 | 2.1 | Done | Added `scripts/kabir/canonical/reconcile.py` (NFC + consonant skeleton, 3-gram Dice prefilter, `SequenceMatcher`, deterministic JSON writer/validator) and `scripts/kabir/canonical/tests/test_reconcile.py`; generated `data/kabir/canonical/reconciliation.json` SHA-256 `c7d8b6ed7c352b5a2903f5fabe0698317a665afec2a80d0b05e6d4c811da6c1f` (deterministic rerun byte-identical). Invariants: PP→SGGS 145/221 (76 PP-only), SP→SGGS 192/192 (190 canonical + 2 supplemental), salok coverage 190+49 GV variants+4 other-author=243, SGGS→GV pads 33/150, PP→GV direct 38 + bridge 29, #136 no PP/GV match (best GV 0.314465 < 0.5); 2 reviewed salok overrides (11→sadh_7, 46→nindya_1) and metadata variants recorded; full suite 97 OK (expected failures=3); `extract_sources` audit PASS/raw hashes unchanged; `py_compile` and `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). Committed and pushed; next step 2.2. |
+| 2026-12-29 | 2.2 | Done | Added reviewed `PP_ONLY_DISPOSITIONS` table and deterministic `build_pp_only_dispositions`/validation to `scripts/kabir/canonical/reconcile.py`; extended `scripts/kabir/canonical/tests/test_reconcile.py` (new 76-item disposition/tamper tests); regenerated `data/kabir/canonical/reconciliation.json` SHA-256 `416379ffe67f33400e690b4a357c7cee722b8a0dc6ccb3f6fceff1afd70e46a5` (deterministic rerun byte-identical). All 76 PP-only pads resolved: 27 linked (11 direct + 16 manual; includes composite PP 97/207 and expanded ramaini PP 151) + 49 unique_candidate + 0 duplicate_of + 0 exclude; zero unexplained; review notes recorded per item. Full suite 98 OK (expected failures=3); `extract_sources` audit PASS/raw hashes unchanged; `py_compile` and `git diff --check` PASS; baseline published hashes and `audit_all_translations.py --poet kabir --summary` PASS unchanged (562 works, 10,824 lines). Committed and pushed; next step 2.3. |

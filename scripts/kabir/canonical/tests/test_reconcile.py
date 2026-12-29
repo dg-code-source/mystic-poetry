@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Focused tests for Phase 2.1 deterministic crosswalk reconciliation."""
+"""Focused tests for Phase 2.1-2.2 deterministic reconciliation."""
 
 import copy
 import json
@@ -243,6 +243,13 @@ class ReconciliationDocumentTests(unittest.TestCase):
             "canonical_salok_coverage_complete": True,
             "pp_gv_direct_matches": 38,
             "pp_gv_bridge_matches": 29,
+            "pp_only_disposition_total": 76,
+            "pp_only_linked": 27,
+            "pp_only_unique_candidates": 49,
+            "pp_only_duplicates": 0,
+            "pp_only_excluded": 0,
+            "pp_only_direct_links": 11,
+            "pp_only_manual_links": 16,
             "sggs_shabads_matched_to_gv_pads": 33,
             "sggs_shabad_136_pp_match": False,
             "sggs_shabad_136_gv_match": False,
@@ -383,6 +390,125 @@ class ReconciliationDocumentTests(unittest.TestCase):
         direct_unmatched = set(direct["unmatched_pp_ids"])
         self.assertEqual(direct_matched & direct_unmatched, set())
         self.assertEqual(len(direct_matched | direct_unmatched), 221)
+
+    def test_pp_only_dispositions_cover_all_76_with_reviewed_decisions(self):
+        dispositions = self.document["pp_only_dispositions"]
+        self.assertEqual(dispositions["total"], 76)
+        self.assertEqual(len(dispositions["items"]), 76)
+        self.assertEqual(
+            dispositions["counts"],
+            {
+                "linked": 27,
+                "unique_candidate": 49,
+                "duplicate_of": 0,
+                "exclude": 0,
+            },
+        )
+        self.assertEqual(len(reconcile.PP_ONLY_DISPOSITIONS), 76)
+        unmatched = self.crosswalks["pp_pads_to_sggs_shabads"]["unmatched_pp"]
+        self.assertEqual(
+            {item["pp_number"] for item in dispositions["items"]},
+            {entry["pp_number"] for entry in unmatched},
+        )
+        self.assertEqual(
+            set(reconcile.PP_ONLY_DISPOSITIONS),
+            {entry["pp_number"] for entry in unmatched},
+        )
+
+        expected_linked = {
+            2: "gv_pad_gaudi_131",
+            4: "gv_pad_ramkali_153",
+            26: "gv_pad_gaudi_8",
+            37: "gv_pad_gaudi_118",
+            45: "gv_pad_gaudi_117",
+            59: "gv_pad_ramkali_193",
+            63: "gv_pad_ramkali_179",
+            72: "gv_pad_asavari_245",
+            80: "gv_pad_gaudi_32",
+            82: "gv_pad_gaudi_114",
+            97: "gv_pad_gaudi_24",
+            99: "gv_pad_sorath_281",
+            106: "gv_pad_gaudi_1",
+            110: "gv_pad_bhairun_360",
+            134: "gv_pad_gaudi_11",
+            142: "gv_pad_gaudi_12",
+            151: "gv_ramaini_granth_bavani",
+            152: "gv_pad_asavari_240",
+            163: "gv_pad_gaudi_120",
+            169: "gv_pad_gaudi_15",
+            170: "gv_pad_gaudi_133",
+            171: "gv_pad_asavari_248",
+            188: "gv_pad_gaudi_88",
+            194: "gv_pad_gaudi_23",
+            200: "gv_pad_bhairun_354",
+            205: "gv_pad_asavari_230",
+            207: "gv_pad_gaudi_33",
+        }
+        by_number = {item["pp_number"]: item for item in dispositions["items"]}
+        actual_linked = {
+            number: item["linked_canonical_id"]
+            for number, item in by_number.items()
+            if item["category"] == "linked"
+        }
+        self.assertEqual(actual_linked, expected_linked)
+        self.assertEqual(
+            by_number[97]["additional_links"],
+            ["sggs_shabad_7", "gv_pad_gaudi_124"],
+        )
+        self.assertEqual(by_number[207]["additional_links"], ["gv_pad_gaudi_82"])
+
+        direct_links = 0
+        manual_links = 0
+        for number, item in by_number.items():
+            self.assertTrue(item["review_note"].strip(), number)
+            self.assertEqual(item["review_method"], "manual_review")
+            category, separator, target = item["disposition"].partition(":")
+            self.assertEqual(item["category"], category, number)
+            candidate = item["direct_pp_gv_candidate"]
+            self.assertEqual(
+                candidate["meets_threshold"],
+                candidate["score"]
+                >= reconcile.THRESHOLDS["pp_gv_pad_direct"],
+                number,
+            )
+            if category == "linked":
+                self.assertEqual(separator, ":", number)
+                self.assertEqual(item["linked_canonical_id"], target, number)
+                self.assertTrue(
+                    target.startswith(reconcile.CANONICAL_TARGET_PREFIXES),
+                    number,
+                )
+                if (
+                    candidate["meets_threshold"]
+                    and candidate["gv_pad_id"] == target
+                    and candidate["gv_variant_index"] is None
+                ):
+                    direct_links += 1
+                else:
+                    manual_links += 1
+            else:
+                self.assertEqual(category, "unique_candidate", number)
+                self.assertEqual((separator, target), ("", ""), number)
+                self.assertIsNone(item["linked_canonical_id"], number)
+                self.assertEqual(item["additional_links"], [], number)
+        self.assertEqual(direct_links, 11)
+        self.assertEqual(manual_links, 16)
+
+        linked_direct = [
+            item
+            for item in dispositions["items"]
+            if item["category"] == "linked"
+            and item["direct_pp_gv_candidate"]["meets_threshold"]
+        ]
+        self.assertEqual(
+            sorted(item["pp_number"] for item in linked_direct),
+            [2, 4, 26, 37, 59, 63, 72, 110, 163, 169, 170],
+        )
+        pp151 = by_number[151]
+        self.assertEqual(
+            pp151["linked_canonical_id"], "gv_ramaini_granth_bavani"
+        )
+        self.assertFalse(pp151["direct_pp_gv_candidate"]["meets_threshold"])
 
     def test_salok_to_gv_sakhi_coverage_and_reviewed_overrides(self):
         crosswalk = self.crosswalks["sggs_saloks_to_gv_sakhis"]
@@ -591,6 +717,25 @@ class ReconciliationDocumentTests(unittest.TestCase):
         missing_salok["crosswalks"]["sggs_saloks_to_gv_sakhis"]["links"].pop()
         with self.assertRaises(reconcile.ReconciliationError):
             reconcile.validate_reconciliation(missing_salok)
+
+        bad_disposition = copy.deepcopy(self.document)
+        bad_disposition["pp_only_dispositions"]["items"][0][
+            "disposition"
+        ] = "unique_candidate"
+        with self.assertRaises(reconcile.ReconciliationError):
+            reconcile.validate_reconciliation(bad_disposition)
+
+        missing_disposition = copy.deepcopy(self.document)
+        missing_disposition["pp_only_dispositions"]["items"].pop()
+        with self.assertRaises(reconcile.ReconciliationError):
+            reconcile.validate_reconciliation(missing_disposition)
+
+        forged_link = copy.deepcopy(self.document)
+        forged_link["pp_only_dispositions"]["items"][0][
+            "linked_canonical_id"
+        ] = "gv_pad_forged_999"
+        with self.assertRaises(reconcile.ReconciliationError):
+            reconcile.validate_reconciliation(forged_link)
 
     def test_reconciliation_is_deterministic_and_artifact_matches(self):
         serialized = reconcile.serialize_reconciliation(self.document)
