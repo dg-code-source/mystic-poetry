@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Focused tests for Phase 3.6 curated Ramaini content (batch A)."""
+"""Focused tests for Phase 3.6-3.7 curated Ramaini content (batches A+B)."""
 
 import contextlib
 import copy
@@ -67,26 +67,70 @@ LINE_CONTENT_FIELDS = (
     "hindi_line_translations",
     "english_line_translations",
 )
-BATCH_A_KEYS = ("granth_bavani", "satpadi", "badi_ashtapadi")
-BATCH_A_UIDS = (
+ALL_KEYS = (
+    "granth_bavani",
+    "satpadi",
+    "badi_ashtapadi",
+    "dupadi",
+    "ashtapadi",
+    "barahpadi",
+    "chaupadi",
+)
+BATCH_A_KEYS = ALL_KEYS[:3]
+BATCH_B_KEYS = ALL_KEYS[3:]
+ALL_UIDS = (
     "kabir_ramaini_2",
     "kabir_ramaini_3",
     "kabir_ramaini_4",
+    "kabir_ramaini_5",
+    "kabir_ramaini_6",
+    "kabir_ramaini_7",
+    "kabir_ramaini_8",
 )
-BATCH_A_LINE_COUNTS = {
+ALL_LINE_COUNTS = {
     "granth_bavani": 35,
     "satpadi": 94,
     "badi_ashtapadi": 127,
+    "dupadi": 107,
+    "ashtapadi": 67,
+    "barahpadi": 77,
+    "chaupadi": 34,
 }
 EXPECTED_TITLES = {
     "granth_bavani": "रमैणी 2: ग्रंथ बावनी",
     "satpadi": "रमैणी 3: सतपदी रमैणी",
     "badi_ashtapadi": "रमैणी 4: बड़ी अष्टपदी रमैणी",
+    "dupadi": "रमैणी 5: दुपदी रमैणी",
+    "ashtapadi": "रमैणी 6: अष्टपदी रमैणी",
+    "barahpadi": "रमैणी 7: बारहपदी रमैणी",
+    "chaupadi": "रमैणी 8: चौपदी रमैणी",
 }
 EXPECTED_END_MARKERS = {
     "granth_bavani": None,
     "satpadi": {"raw": "॥3॥", "numbers": [3]},
     "badi_ashtapadi": {"raw": "॥4॥", "numbers": [4]},
+    "dupadi": None,
+    "ashtapadi": {"raw": "॥5॥", "numbers": [5]},
+    "barahpadi": None,
+    "chaupadi": None,
+}
+EXPECTED_BATCH_B_EDGES = {
+    "dupadi": (
+        "भरा दयाल बिषहर जरि जागा, गहगहान प्रेम बहु लगा॥",
+        "जिहि लाधा सो जांनिहै, राम कबीर और न जानै कोइ॥",
+    ),
+    "ashtapadi": (
+        "केऊ केऊ तीरथ ब्रत लपटानां, केऊ केऊ केवल राम निज जाना॥",
+        "कहै कबीर ते जन भले, जे चित्रवत लेहि बिचार॥5॥",
+    ),
+    "barahpadi": (
+        "पहली मन में सुमिरौ सोई, ता सम तुलि अवर नहीं कोई॥",
+        "जो या देही रहित हैं, सो है रमिता राम॥",
+    ),
+    "chaupadi": (
+        "ऊंकार आदि है मूला, राजा परजा एकहिं सूला।",
+        "कहै कबीर हरि भगति बिन, मूकति नहीं रे मूल॥",
+    ),
 }
 
 
@@ -193,9 +237,7 @@ class CuratedRamainiSourceTests(unittest.TestCase):
         self.assertEqual(
             rows["kabir_ramaini_1"]["canonical_work_uid"], "kabir_pad_16"
         )
-        for uid, key in zip(
-            sorted(rows)[1:], BATCH_A_KEYS + ("dupadi", "ashtapadi", "barahpadi", "chaupadi")
-        ):
+        for uid, key in zip(sorted(rows)[1:], ALL_KEYS):
             self.assertEqual(
                 rows[uid]["canonical_work_uid"],
                 schema.LEGACY_GV_RAMAINI_WORK_UIDS[key],
@@ -302,7 +344,7 @@ class CuratedRamainiSourceTests(unittest.TestCase):
         self.assertEqual(
             sum(len(record["variants"]) for record in records), 0
         )
-        for key, count in BATCH_A_LINE_COUNTS.items():
+        for key, count in ALL_LINE_COUNTS.items():
             record = next(
                 record for record in records if record["ramaini_key"] == key
             )
@@ -388,6 +430,15 @@ class CuratedRamainiSourceTests(unittest.TestCase):
         bad["records"][1]["end_marker"] = None
         assert_rejected(bad)
         bad = copy.deepcopy(self.raw)
+        bad["records"][4]["end_marker"] = None
+        assert_rejected(bad)
+        bad = copy.deepcopy(self.raw)
+        bad["records"][3]["end_marker"] = {"raw": "॥4॥", "numbers": [4]}
+        assert_rejected(bad)
+        bad = copy.deepcopy(self.raw)
+        bad["records"][6]["lines"].pop()
+        assert_rejected(bad)
+        bad = copy.deepcopy(self.raw)
         bad["records"][0]["lines"].pop()
         assert_rejected(bad)
         bad = copy.deepcopy(self.raw)
@@ -437,16 +488,16 @@ class CuratedRamainiSourceTests(unittest.TestCase):
         bad["excluded_suho"]["extra"] = 1
         assert_rejected(bad)
 
-    def test_authored_content_covers_batch_a_lines_and_passes_quality(self):
+    def test_authored_content_covers_all_lines_and_passes_quality(self):
         authored = curate_ramainis.AUTHORED_WORKS
-        self.assertEqual(set(authored), set(BATCH_A_KEYS))
+        self.assertEqual(set(authored), set(ALL_KEYS))
         raw_by_key = {
             record["ramaini_key"]: record for record in self.raw["records"]
         }
-        for key in BATCH_A_KEYS:
+        for key in ALL_KEYS:
             work = authored[key]
             record = raw_by_key[key]
-            line_count = BATCH_A_LINE_COUNTS[key]
+            line_count = ALL_LINE_COUNTS[key]
             self.assertEqual(len(record["lines"]), line_count)
             self.assertEqual(work["title"], EXPECTED_TITLES[key])
             curate_ramainis._validate_authored_work_metadata(
@@ -478,7 +529,7 @@ class CuratedRamainiSourceTests(unittest.TestCase):
                         lang=lang,
                     )
         self.assertEqual(
-            sum(BATCH_A_LINE_COUNTS.values()),
+            sum(ALL_LINE_COUNTS.values()),
             curate_ramainis.EXPECTED_MAIN_LINE_COUNT,
         )
 
@@ -543,6 +594,26 @@ class CuratedRamainiSourceTests(unittest.TestCase):
                 0, "saint (saint)"
             )
         )
+        assert_rejected(lambda works: works.pop("chaupadi"))
+        assert_rejected(
+            lambda works: works["dupadi"].__setitem__("title", "wrong")
+        )
+        assert_rejected(
+            lambda works: works["ashtapadi"].__setitem__("commentary", " ")
+        )
+        assert_rejected(
+            lambda works: works["barahpadi"]["hindi_gloss"].pop()
+        )
+        assert_rejected(
+            lambda works: works["chaupadi"]["english_gloss"].__setitem__(
+                0, " "
+            )
+        )
+        assert_rejected(
+            lambda works: works["dupadi"][
+                "english_line_translations"
+            ].__setitem__(0, "कबीर")
+        )
 
     def test_quality_line_validator_rejects_bad_content(self):
         def assert_rejected(field, text, lang):
@@ -588,34 +659,34 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
         self.assertEqual(
             self.doc["summary"],
             {
-                "works": 3,
-                "compositions": 3,
-                "main_lines": 256,
+                "works": 7,
+                "compositions": 7,
+                "main_lines": 541,
                 "migrated_legacy_works": 0,
-                "authored_new_works": 3,
+                "authored_new_works": 7,
                 "notes": 0,
                 "variants": 0,
                 "editorial_frontmatter_entries": 1,
-                "hindi_gloss_lines": 256,
-                "english_gloss_lines": 256,
-                "hindi_line_translation_lines": 256,
-                "english_line_translation_lines": 256,
+                "hindi_gloss_lines": 541,
+                "english_gloss_lines": 541,
+                "hindi_line_translation_lines": 541,
+                "english_line_translation_lines": 541,
             },
         )
         self.assertEqual(self.disk_doc, self.doc)
 
     def test_work_inventory_order_provenance_and_raw_identity(self):
         works = self.doc["works"]
-        self.assertEqual(len(works), 3)
+        self.assertEqual(len(works), 7)
         self.assertEqual(
-            [work["uid"] for work in works], list(BATCH_A_UIDS)
+            [work["uid"] for work in works], list(ALL_UIDS)
         )
         self.assertEqual(
-            [work["canonical_order"] for work in works], [1, 2, 3]
+            [work["canonical_order"] for work in works], list(range(1, 8))
         )
         total_compositions = 0
         total_lines = 0
-        for work, key in zip(works, BATCH_A_KEYS):
+        for work, key in zip(works, ALL_KEYS):
             raw_record = self.raw_by_key[key]
             self.assertEqual(work["genre"], "ramaini")
             self.assertEqual(work["scope"], "canonical_core")
@@ -625,7 +696,7 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
             self.assertEqual(work["sources"], raw_record["sources"])
             self.assertEqual(work["lines"], raw_record["lines"])
             self.assertEqual(
-                len(work["lines"]), BATCH_A_LINE_COUNTS[key]
+                len(work["lines"]), ALL_LINE_COUNTS[key]
             )
             self.assertEqual(len(work["compositions"]), 1)
             composition = work["compositions"][0]
@@ -664,8 +735,8 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
                 )
             total_compositions += len(work["compositions"])
             total_lines += len(work["lines"])
-        self.assertEqual(total_compositions, 3)
-        self.assertEqual(total_lines, 256)
+        self.assertEqual(total_compositions, 7)
+        self.assertEqual(total_lines, 541)
         self.assertEqual(
             [composition["composition_id"] for work in works for composition in work["compositions"]],
             [
@@ -673,11 +744,11 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
                 for record in sorted(
                     self.raw["records"], key=lambda item: item["order"]
                 )
-            ][:3],
+            ],
         )
 
     def test_fresh_authored_metadata_and_line_content_are_used(self):
-        for work, key in zip(self.doc["works"], BATCH_A_KEYS):
+        for work, key in zip(self.doc["works"], ALL_KEYS):
             authored = self.authored[key]
             for field in (
                 "title",
@@ -696,10 +767,11 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
             legacy_work = self.legacy[legacy_uid]
             self.assertEqual(legacy_work["uid"], legacy_uid)
             self.assertEqual(legacy_work["genre"], "ramaini")
-            self.assertNotEqual(work["lines"], legacy_work["lines"])
-            self.assertGreater(
-                len(legacy_work["lines"]), len(work["lines"])
-            )
+            self.assertNotEqual(work["commentary"], legacy_work["commentary"])
+            for field in LINE_CONTENT_FIELDS:
+                self.assertNotEqual(
+                    composition[field], legacy_work[field], (key, field)
+                )
             migration_row = next(
                 row
                 for row in json.loads(
@@ -715,6 +787,48 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
                 migration_row["work_metadata_status"],
                 "superseded_pending_fresh_authoring",
             )
+
+    def test_batch_b_titles_boundaries_and_fresh_content(self):
+        for key in BATCH_B_KEYS:
+            uid = schema.LEGACY_GV_RAMAINI_WORK_UIDS[key]
+            work = self.works[uid]
+            raw_record = self.raw_by_key[key]
+            composition = work["compositions"][0]
+            line_count = ALL_LINE_COUNTS[key]
+            self.assertEqual(work["title"], EXPECTED_TITLES[key])
+            self.assertEqual(work["content_origin"], "new_authored")
+            self.assertEqual(work["first_line"], raw_record["lines"][0])
+            self.assertEqual(work["lines"], raw_record["lines"])
+            self.assertEqual(len(composition["lines"]), line_count)
+            first_line, last_line = EXPECTED_BATCH_B_EDGES[key]
+            self.assertEqual(composition["lines"][0], first_line)
+            self.assertEqual(composition["lines"][-1], last_line)
+            expected_marker = EXPECTED_END_MARKERS[key]
+            if expected_marker is None:
+                self.assertNotIn("end_marker", composition)
+            else:
+                self.assertEqual(
+                    composition["end_marker"], expected_marker
+                )
+                self.assertTrue(last_line.endswith(expected_marker["raw"]))
+            self.assertNotIn("notes", composition)
+            self.assertNotIn("variants", composition)
+            self.assertTrue(work["commentary"].strip())
+            for field in LINE_CONTENT_FIELDS:
+                self.assertEqual(
+                    composition[field], self.authored[key][field]
+                )
+                self.assertEqual(len(composition[field]), line_count)
+            legacy_work = self.legacy[uid]
+            self.assertEqual(legacy_work["uid"], uid)
+            self.assertEqual(legacy_work["genre"], "ramaini")
+            if key == "chaupadi":
+                self.assertEqual(work["lines"], legacy_work["lines"])
+            else:
+                self.assertNotEqual(work["lines"], legacy_work["lines"])
+                self.assertGreater(
+                    len(legacy_work["lines"]), len(work["lines"])
+                )
 
     def test_end_markers_and_editorial_frontmatter_placement(self):
         for key, expected_marker in EXPECTED_END_MARKERS.items():
@@ -758,7 +872,7 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
                 "source_ref",
             },
         )
-        for uid in BATCH_A_UIDS[1:]:
+        for uid in ALL_UIDS[1:]:
             self.assertNotIn(
                 "editorial_frontmatter", self.works[uid]
             )
@@ -778,7 +892,7 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
             for work in self.doc["works"]
             for line in work["lines"]
         ]
-        self.assertEqual(len(all_verse_lines), 256)
+        self.assertEqual(len(all_verse_lines), 541)
         for line in all_verse_lines:
             self.assertNotIn(frontmatter_text, line)
             self.assertFalse(line.startswith("— ["), line)
@@ -840,7 +954,7 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
                                 (cid, index, field),
                             )
         self.assertEqual(
-            totals, {field: 256 for field in LINE_CONTENT_FIELDS}
+            totals, {field: 541 for field in LINE_CONTENT_FIELDS}
         )
 
     def test_serialization_is_deterministic_and_artifact_is_current(self):
@@ -1019,6 +1133,27 @@ class CuratedRamainiArtifactTests(unittest.TestCase):
             "end_marker_extra_key": lambda d: comp(d, 2)[
                 "end_marker"
             ].__setitem__("extra", 1),
+            "batch_b_title_changed": lambda d: work(d, 5).__setitem__(
+                "title", "changed"
+            ),
+            "batch_b_end_marker_added_wrong_work": lambda d: comp(d, 4).__setitem__(
+                "end_marker", {"raw": "॥4॥", "numbers": [4]}
+            ),
+            "batch_b_end_marker_missing": lambda d: comp(d, 5).pop(
+                "end_marker"
+            ),
+            "batch_b_end_marker_changed": lambda d: comp(d, 5)[
+                "end_marker"
+            ].__setitem__("raw", "॥5॥ "),
+            "batch_b_lines_changed": lambda d: comp(d, 7).__setitem__(
+                "lines", ["changed"]
+            ),
+            "batch_b_hindi_gloss_blank": change_line(
+                4, 0, "hindi_gloss", "   "
+            ),
+            "batch_b_english_translation_devanagari": change_line(
+                6, 0, "english_line_translations", "कबीर"
+            ),
             "hindi_gloss_length": lambda d: comp(d, 1)[
                 "hindi_gloss"
             ].pop(),

@@ -1,0 +1,186 @@
+# -*- coding: utf-8 -*-
+"""Fresh authored content for the Chaupadi Ramaini (34 raw lines)."""
+
+from __future__ import annotations
+
+AUTHORED_WORK = {
+    "title": "रमैणी 8: चौपदी रमैणी",
+    "theme": (
+        "जाति-पाँति, बाहरी शुद्धि, मूर्ति-पूजा और पाखंड की निंदा तथा "
+        "भाव-भक्ति और सच्चे आचरण की साधना"
+    ),
+    "theme_en": (
+        "The Critique of Caste, Outer Purity, Image Worship, and "
+        "Hypocrisy, and the Call to Heartfelt Devotion"
+    ),
+    "tags": [
+        "Sant Kabir",
+        "Nirguna Bhakti",
+        "Ramaini",
+        "Kabir Granthavali",
+        "Social Critique",
+    ],
+    "commentary": (
+        "### रमैणी 8: चौपदी रमैणी — दार्शनिक मीमांसा\n\n"
+        "‘चौपदी रमैणी’ में कबीर ने मानव-समता और सच्ची भक्ति का घोषणापत्र "
+        "लिखा है। ओंकार को आदि-मूल कहकर वे राजा-प्रजा, ऊँच-नीच सभी को एक ही "
+        "शूल से बिंधा बताते हैं; फिर एक रक्त, एक प्राण, एक जीवन और एक ही "
+        "गर्भ-निवास की बात करके जाति-भेद और जन्म-आशौच की नींव ही हिला देते "
+        "हैं। एक ही माता से जन्मे संसार के लोगों को किस ज्ञान ने अलग-अलग कर "
+        "दिया—यह प्रश्न रमैणी का केंद्रीय बाण है।\n\n"
+        "इसके बाद रचना पाखंडी आचार पर प्रहार करती है। गाय-बछड़े की कथा, "
+        "मिट्टी से मिट्टी लेकर लीपना, पवित्रता के नाम पर छूत-भेद फैलाना, "
+        "शालिग्राम को पत्थर मानकर पूजना, तुलसी तोड़ना, ठाकुर को रेशम पर "
+        "बिठाकर भोग लगाकर स्वयं खा जाना—ये सब बाहरी कर्मकांड की खोखली "
+        "प्रक्रिया है। कबीर कहते हैं कि सत्य और शील का बाहरी चौका छोड़कर "
+        "भाव-भक्ति की सेवा अपनानी चाहिए, क्योंकि भाव, भक्ति और विश्वास के "
+        "बिना संसार-सागर पार नहीं होता।\n\n"
+        "**मुख्य संदेश:** सच्ची शुद्धि बाहरी जल, मिट्टी, रेशम और मूर्ति में "
+        "नहीं, हृदय की भाव-भक्ति और सेवा में है। सद्गुरु के प्रकट उपदेश और "
+        "आत्मानुभव से ही मन स्थिर होता है; हरि-भक्ति ही मुक्ति की जड़ है।"
+    ),
+    "hindi_gloss": [
+        "ऊंकार (ओंकार/प्रणव) आदि (आरंभ) है मूला (मूल), राजा परजा (प्रजा) एकहिं (एक ही) सूला (शूल/काँटा)॥",
+        "हम (स्वयं) तुम्ह (तुम) मां (बीच में) हैं (है) एकै (एक ही) लोहू (रक्त), एकै (एक ही) प्रान (श्वास) जीवन (अस्तित्व) है मोहू (आसक्ति)॥",
+        "एकही (एक ही) बास (निवास/गर्भ) रहै (रहता है) दस मासा (महीने), सूतग (जन्म-अशौच) पातग (पाप/पतन) एकै (एक ही) आसा (आधार)॥",
+        "एकहीं (एक ही) जननीं (माता से) जान्यां (जन्मा) संसारा (जगत), कौन (किस) ग्यान (बोध) थैं (से) भये (हुए) निनारा (अलग)॥",
+        "ग्यांन (ज्ञान) न (नहीं) पायो (पाया) बावरे (हे मूर्ख), धरी (थामी) अविद्या (अज्ञान) मैड (मेड़/आश्रय)॥",
+        "सतगुर (सद्गुरु) मिल्या (मिले) न (बिना) मुक्ति (कैवल्य) फल ताथैं (इसलिए) खाई (खो दिया) बैड (बेड़ा/पार होने का साधन)॥",
+        "बालक (शिशु) ह्नै (होकर) भग (योनि/जनन-द्वार) द्वारे (द्वार से) आया, भग (काम-सुख) भुगतान (भोगने) कूँ (के लिए) पुरिष (पुरुष) कहावा (कहलाता है)॥",
+        "ग्यांन (ज्ञान) न (नहीं) सुमिरो (स्मरण किया) निरगुण (निर्गुण) सारा (तत्त्व), बिष (विष) थैं (से) बिरंचि (विधाता) न (नहीं) किया बिचारा (विचार)॥",
+        "साध (जीवन-साधना) न (नहीं) मिटी (पूरी हुई) जनम (जन्म) की, मरन (मृत्यु) तुराँनाँ (तुरंत) आइ (आई)॥",
+        "मन (चित्त) क्रम (कर्म) बचन (वाणी) न (नहीं) हरि (प्रभु) भज्या (भजा/स्मरण किया), अंकुर बीज नसाइ (नष्ट हो गया)॥",
+        "तिण (तीन) चारि (चार) सुरही (सुराहियों से) उदिक (जल) जु (ही) पीया (उपभोग किया), द्वार (द्वार पर) दूध (दुग्ध) बछ (बछड़े) कूँ (को) दीया (प्रदान किया)।",
+        "बछा (बछड़ा) चूखत (चूसते हुए) उपजी (उत्पन्न हुई) न (नहीं) दया (करुणा), बछा (बछड़े को) बाँधि (बाँधकर) बिछोही (वियुक्त किया) मया (मातृ-स्नेह/ममता)॥",
+        "ताका (उसका) दूध (दुग्ध) आप (स्वयं) दुहि (दुहकर) पीया (पी लिया), ग्यान (ज्ञान) बिचार (विचार) कछू (कुछ) नहीं कीया (किया)॥",
+        "जे (जो) कुछ लोगनि (लोगों ने) सोई (वही) किया, माला मंत्रा (मंत्र) बादि (दिखावे/व्यर्थ) ही लीया (ले लिया)॥",
+        "पीया (पीकर) दूध (दुग्ध) रूध (हठी/रूढ़) ह्नै (होकर) आया (हो गया), मुई (मरी) गाइ (गाय) तब दोष लगाया॥",
+        "बाकस (पेटी/डिब्बा) ले (लेकर) चमरां कूँ (चमारों को) दीन्हीं (दिया), तुचा (थोड़ी) रंगाई करौती (चर्म-पात्र) कीन्हीं (बनवाई)॥",
+        "ले (लेकर) रूकरौती (करौती/चर्म-पात्र) बैठे (बैठ गया) संगा (समाज/साथ में), ये देखौ (देखो) पीछे के रंगा (रंग/परिणाम)॥",
+        "तिहि (उस) रूकरौती (चर्म-पात्र) पाँणी (जल) पीया (पी लिया), बहु (बहुत) कुछ पाड़े (प्रकट हुए) अचिरज (आश्चर्य) कीया (किए गए)॥",
+        "अचिरज (आश्चर्य) कीया (किया) लोक (लोगों) मैं (में), पीया (प्रिय पति) सुहागल (सौभाग्य का) नीर (जल)॥",
+        "इंद्री (इंद्रियों) स्वारथि (स्वार्थ) सब किया (किया गया), बंध्या (बँध गया) भरम (भ्रम/मोह) सरीर (शरीर)॥",
+        "एकै (एक ही) पवन (वायु) एक ही पांणी (जल), करी (की) रसोई न्यारी (अलग) जाँनी (जानकर)॥",
+        "माटी (मिट्टी) सूं (से) माटी (मिट्टी) ले (लेकर) पोती (लेप किया), लागी (लगी) कहाँ धूं (धूल/दोष) छोती (छूत)॥",
+        "धरती (भूमि) लीपि (लेपकर) पवित्रा (पवित्र) कीन्ही (की), छोति (छूत) उपाय लोक (लोगों) बिचि (में) दीन्हीं (दिया)॥",
+        "याका (इसका) हम (स्वयं) सूं (से) कहौ (कहें) बिचारा (विचार), क्यूँ (क्यों) भव (भवसागर) तिरिहौ (तरोगे) इहि (इस) आचारा (आचरण से)॥",
+        "ए (ये) पाँखंड (पाखंड) जीव के भरमाँ (भ्रम में), माँनि (मान) अमाँनि (अपमान) जीव के करमाँ (कर्मों में)॥",
+        "करि (करके) आचार (आचरण) जू (ही) ब्रह्म (परब्रह्म) सतावा (सताया), नांव (नाम) बिनां (बिना) संतोष (तृप्ति) न (नहीं) पावा (पाया)॥",
+        "सालिगराम (शालिग्राम) सिला (शिला/पत्थर) करि (करके) पूजा, तुलसी तोडि (तोड़कर) भया (हुआ) नर (मनुष्य) दूजा (दूसरा/द्वैतयुक्त)॥",
+        "ठाकुर (प्रभु) ले (लेकर) पाटै (रेशम/पट पर) पौढ़ावा (बिठाया), भोग लगाइ (लगाकर) अरु (और) आप (स्वयं) खावा (खा लिया)॥",
+        "सांच (सत्य) सील (सदाचार) का चौका (बाहरी शुद्धि-चौकी) दीजै (छोड़िए), भाव भगति (भक्ति) कीजै (कीजिए) सेवा कीजै (कीजिए)॥",
+        "भाव भगति (भक्ति) की सेवा मांनै (स्वीकारो), सतगुर (सद्गुरु) प्रकट (खुले रूप में) कहै (कहता है) नहीं छाँनै (छिपाता)॥",
+        "अनभै (आत्मानुभव) उपजि (उत्पन्न हुए) न (नहीं) मन (चित्त) ठहराई (स्थिर होता), परकीरति (पराई कीर्ति/निंदा-स्तुति) मिलि (मिलकर) मन (चित्त) न (नहीं) समाई (समाता)॥",
+        "जल (जहाँ) लग (तक) भाव भगति (भक्ति) नहीं करिहौ (करोगे), तब लग (तक) भवसागर क्यूँ (क्यों) तिरिहौ (तरोगे)॥",
+        "भाव भगति (भक्ति) बिसवास (विश्वास) बिनु (बिना), कटै (कटता) न (नहीं) संसै (संसार/संशय) सूल (शूल/कष्ट)॥",
+        "कहै (कहता है) कबीर (संत कबीर) हरि (प्रभु) भगति (भक्ति) बिन (बिना), मूकति (मुक्ति) नहीं रे (हे) मूल (मूल बात)॥",
+    ],
+    "english_gloss": [
+        "oonkaar (the primordial syllable Om) aadi (at the origin) hai (is) moola (the root), raaja (the king) paraja (the subjects) ekahin (alike with one) soola (thorn).",
+        "ham (we ourselves) tumh (you) maan (between) hain (are) ekai (of one) lohoo (blood), ekai (one) praan (breath) jeevan (existence) hai (is) mohoo (attachment).",
+        "ekahee (one only) baas (abode) rahai (dwells) das (ten) maasa (months), sootag (birth impurity) paatag (sinful fall) ekai (one same) aasa (basis).",
+        "ekaheen (one alone) jananeen (from the mother) jaanyaan (was born) sansaara (the world), kaun (what) gyaan (understanding) thain (through) bhaye (became) ninaara (separate).",
+        "gyaan (knowledge) na (not) paayo (attained) baavare (O fool), dhari (held fast) avidya (ignorance) maid (as a supporting wall).",
+        "satagur (True Guru) milya (met) na (not) mukti (liberation) phal (fruit) taathain (therefore) khaaee (swallowed) baid (the raft).",
+        "baalak (infant) hnai (becoming) bhag (the womb's passage) dvaare (through the door) aaya (came), bhag (sexual pleasure) bhugataan (enjoying) koon (for) purish (a man) kahaava (calls himself).",
+        "gyaan (knowledge) na (not) sumiro (remembered) niragun (attributeless) saara (essence), bish (poison) thain (from) biranchi (the Creator) na (not) kiya (made) bichaara (discernment).",
+        "saadh (life's discipline) na (not) mitee (fulfilled) janam (birth) kee (of), maran (death) turaannaan (swiftly) aai (came).",
+        "man (mind) kram (action) bachan (speech) na (not) hari (the Lord) bhajya (worshipped), ankur (sprout) beej (seed) nasaai (was destroyed).",
+        "tin (three) chaari (four) surahee (water pitchers) udik (water) ju (that) peeya (drank), dvaar (at the door) doodh (milk) bachh (to the calf) koon (to) deeya (gave).",
+        "bachha (calf) chookhat (while sucking) upajee (arose) na (not) daya (compassion), bachha (the calf) baandhi (tying) bichhohee (separated from) maya (maternal love).",
+        "taaka (its) doodh (milk) aap (himself) duhi (milking) peeya (drank), gyaan (wisdom) bichaar (reflection) kachhoo (any) naheen (not) keeya (made).",
+        "je (whatever) kuchh (anything) logani (people) soee (that very thing) kiya (did), maala (rosary) mantra baadi (in outward show) hee (merely) leeya (took up).",
+        "peeya (having drunk) doodh (milk) roodh (stubbornly orthodox) hnai (becoming) aaya (became), muee (dead) gaai (cow) tab (then) dosh (blame) lagaaya (laid).",
+        "baakas (a box) le (taking) chamaraan koon (to the Chamars) deenheen (gave), tucha (a little thing) rangaaee (dyeing) karautee (leather vessel) keenheen (had made).",
+        "le (taking) rookarautee (the leather vessel) baithe (sat) sanga (in company), ye (these) dekhau (look at) peechhe (afterward) ke (of) ranga (colours).",
+        "tihi (that) rookarautee (leather vessel) paannee (water) peeya (drank), bahu (many) kuchh (things) paade (came forth) achiraj (wondrous) keeya (were done).",
+        "achiraj (wonder) keeya (was done) lok (among people) main (in), peeya (the beloved husband) suhaagal (of auspicious fortune) neer (water).",
+        "indree (the senses) svaarathi (self-interest) sab (all) kiya (was done), bandhya (was bound) bharam (delusion) sareer (the body).",
+        "ekai (one same) pavan (wind) ek (one) hee (only) paannee (water), karee (made) rasoee (kitchen) nyaaree (separate) jaannee (knowingly).",
+        "maatee (clay) soon (from) maatee (clay) le (taking) potee (plastered), laagee (attached itself) kahaan (where) dhoon (stain) chhotee (untouchability).",
+        "dharatee (the earth) leepi (smearing) pavitra (pure) keenhee (made), chhoti (untouchability) upaay (practice) lok (among people) bichi (in) deenheen (introduced).",
+        "yaaka (of such a one) ham (we ourselves) soon (from) kahau (say) bichaara (what thought), kyoon (why) bhav (the ocean of existence) tirihau (will cross) ihi (by this) aachaara (conduct).",
+        "e (these) paankhand (hypocrisies) jeev (of the soul) ke (of) bharamaan (in delusion), maanni (honour) amaanni (dishonour) jeev (of the soul) ke (of) karamaan (in deeds).",
+        "kari (performing) aachaar (outward conduct) joo (indeed) brahm (Brahman) sataava (tormented), naanv (Name) binaan (without) santosh (contentment) na (not) paava (attained).",
+        "saaligaraam (Saligram) sila (a stone) kari (making) pooja (worship), tulasee (tulsi) todi (plucking) bhaya (became) nar (man) dooja (dual/estranged).",
+        "thaakur (the Lord) le (taking) paatai (silk cloth) paudhaava (installed), bhog (food offering) lagaai (offering) aru (and) aap (himself) khaava (ate).",
+        "saanch (truth) seel (virtue) ka (of) chauka (ritual square) deejai (give up), bhaav (feeling) bhagati (devotion) keejai (practise) seva (service) keejai (render).",
+        "bhaav (feeling) bhagati (devotion) kee (of) seva (service) maannai (accept), satagur (True Guru) prakat (openly) kahai (says) naheen (not) chhaannai (conceals).",
+        "anabhai (inner realization) upaji (arising) na (not) man (mind) thaharaaee (becomes steady), parakeerati (others' praise and blame) mili (mixing) man (mind) na (not) samaaee (merges).",
+        "jal (as long as) lag (until) bhaav (feeling) bhagati (devotion) naheen (not) karihau (you practise), tab (so) lag (long) bhavasaagar (ocean of existence) kyoon (how) tirihau (will you cross).",
+        "bhaav (feeling) bhagati (devotion) bisavaas (faith) binu (without), katai (is cut away) na (not) sansai (worldly) sool (thorn).",
+        "kahai (says) kabeer (Sant Kabir) hari (the Lord) bhagati (devotion) bin (without), mookati (liberation) naheen (is not) re (O) mool (root truth).",
+    ],
+    "hindi_line_translations": [
+        "ओंकार आरंभ में मूल है; राजा और प्रजा दोनों एक ही शूल से बिंधे हैं।",
+        "हममें और तुममें एक ही रक्त बहता है; एक ही प्राण है, एक ही जीवन है और एक ही मोह है।",
+        "सब लोग एक ही गर्भ में दस महीने रहते हैं; जन्म-अशौच और पाप-पतन का आधार भी एक ही है।",
+        "एक ही माता से सारा संसार जन्मा; फिर किस ज्ञान से लोग अलग-अलग हो गए?",
+        "हे मूर्ख, तूने ज्ञान प्राप्त नहीं किया; तूने अज्ञान को ही अपना सहारा बना लिया।",
+        "सद्गुरु के बिना मुक्ति का फल नहीं मिलता; इसलिए उसने पार होने का बेड़ा ही खो दिया।",
+        "शिशु बनकर योनि-द्वार से आया, और काम-सुख भोगने के लिए स्वयं को पुरुष कहलाता है।",
+        "उसने निर्गुण तत्त्व का ज्ञान स्मरण नहीं किया; विष और विधाता में विचारपूर्वक भेद भी नहीं किया।",
+        "जन्म की साधना पूरी नहीं हुई; मृत्यु तुरंत आ पहुँची।",
+        "मन, कर्म और वाणी से उसने हरि का भजन नहीं किया; बीज का अंकुर नष्ट हो गया।",
+        "उसने तीन-चार सुराहियों से जल पिया और द्वार पर बछड़े को दूध दिया।",
+        "बछड़ा चूसता रहा, पर उसके मन में करुणा नहीं उपजी; उसने बछड़े को बाँधकर मातृ-स्नेह से वियुक्त कर दिया।",
+        "उसका दूध स्वयं दुहकर पी लिया, पर ज्ञान और विचार का कुछ भी ध्यान नहीं किया।",
+        "जो कुछ लोग करते हैं, वही उसने किया; माला और मंत्र को केवल दिखावे के लिए ले लिया।",
+        "दूध पीकर वह हठी और रूढ़ हो गया; जब गाय मर गई तब दोषारोपण करने लगा।",
+        "पेटी लेकर चमारों को दे दी और थोड़ी-सी रंगाई करवाकर चर्म-पात्र बनवा लिया।",
+        "वह चर्म-पात्र लेकर समाज में बैठ गया; अब देखो इसके पीछे के रंग-ढंग।",
+        "उस चर्म-पात्र ने पानी पिया; इससे बहुत कुछ अद्भुत काम प्रकट हुए।",
+        "लोगों में आश्चर्य छा गया—प्रिय पति ने सौभाग्य का जल पी लिया।",
+        "इंद्रियों और स्वार्थ के लिए सब कुछ किया गया; शरीर भ्रम-मोह में बँध गया।",
+        "वायु एक ही है और जल एक ही है; फिर भी उसने जान-बूझकर अलग रसोई बनाई।",
+        "उसने मिट्टी से मिट्टी लेकर लीपा; फिर छूत का दोष कहाँ से लग गया?",
+        "भूमि को लेपकर पवित्र बनाया और लोगों में छूत-भेद का उपाय फैला दिया।",
+        "ऐसे व्यक्ति के विषय में हम क्या विचार करें? इस आचरण से भवसागर कैसे पार होगा?",
+        "ये पाखंड जीव के भ्रम में हैं; मान और अपमान जीव के ही कर्मों के अनुसार हैं।",
+        "केवल बाहरी आचरण करके उसने परब्रह्म को सताया; नाम के बिना तृप्ति नहीं पाई।",
+        "शालिग्राम को पत्थर मानकर पूजा और तुलसी तोड़ी; इससे मनुष्य द्वैत में अलग हो गया।",
+        "प्रभु को रेशम पर बिठाया, भोग लगाया और फिर स्वयं ही खा गया।",
+        "सत्य और शील की बाहरी चौकी छोड़िए; भाव-भक्ति कीजिए और सेवा कीजिए।",
+        "सद्गुरु खुले रूप में कहते हैं—भाव-भक्ति की सेवा स्वीकारो, उसे छिपाओ मत।",
+        "आत्मानुभव के बिना मन स्थिर नहीं होता; पराई कीर्ति या निंदा से मिलकर मन समाता नहीं।",
+        "जब तक भाव-भक्ति नहीं करोगे, तब तक भवसागर कैसे पार करोगे?",
+        "भाव, भक्ति और विश्वास के बिना संसार के शूल कटते नहीं।",
+        "कबीर कहते हैं—हरि-भक्ति के बिना मुक्ति नहीं है, यही मूल बात है।",
+    ],
+    "english_line_translations": [
+        "The syllable Om is the root at the beginning; king and subject alike are pierced by one and the same thorn.",
+        "Between us and you flows one same blood; one is the breath, one the life, and one the delusion.",
+        "All dwell in a single womb for ten months; birth impurity and sinful fall have one and the same basis.",
+        "From one mother the whole world was born; by what knowledge have people become separate?",
+        "Fool, you have not attained knowledge; you have held fast to ignorance as your supporting wall.",
+        "Without meeting the True Guru the fruit of liberation is not attained; therefore one has swallowed the raft itself.",
+        "As an infant he came through the door of the womb; for the enjoyment of sexual pleasure he calls himself a man.",
+        "He did not remember the knowledge of the attributeless Essence, nor did he distinguish the Creator from poison.",
+        "The purpose of birth was not fulfilled; death came swiftly.",
+        "In mind, action, and speech he never worshipped Hari; the seed was destroyed before it could sprout.",
+        "He drank water from three or four pitchers; at the door he gave milk to the calf.",
+        "While the calf sucked no compassion arose; tying the calf he separated it from its mother's love.",
+        "He himself milked its milk and drank it; he gave no thought to wisdom.",
+        "Whatever people did, he did the same; he merely took up rosary and mantra as an outward show.",
+        "Having drunk the milk he grew stubbornly orthodox; when the cow died, then he laid the blame.",
+        "Taking a box he gave it to the Chamars; he had a little thing dyed and made into a leather vessel.",
+        "Taking that leather vessel he sat in company; now look at the colours that follow.",
+        "That leather vessel drank water; many astonishing things came to pass.",
+        "A wonder was wrought among the people: the beloved husband drank the water of auspicious fortune.",
+        "All was done for the senses and selfish ends; the body became bound in delusion.",
+        "The wind is one and the water is one; yet he knowingly kept a separate kitchen.",
+        "He took clay from clay and plastered; where then did the stain of untouchability attach?",
+        "He smeared the earth and made it pure, while planting the practice of untouchability among people.",
+        "What shall we say of such a one? Why would you cross the ocean of existence by this conduct?",
+        "These hypocrisies lie in the soul's delusion; honour and dishonour lie in the soul's deeds.",
+        "By mere outward conduct he tormented Brahman; without the Name he attained no contentment.",
+        "Worshipping a stone as Saligram and plucking tulsi, man has become estranged in duality.",
+        "He installs the Lord on silk, offers the food-offering, and then eats it himself.",
+        "Abandon the ritual square of outward truth and virtue; practise devotion with feeling and render service.",
+        "The True Guru declares openly: accept the service of heartfelt devotion and do not conceal it.",
+        "Without inner realization the mind does not settle; touched by others' praise and blame, it cannot merge in the Divine.",
+        "So long as you do not practise devotion with feeling, how will you cross the ocean of existence?",
+        "Without heartfelt devotion and faith, the thorn of worldly suffering is not cut away.",
+        "Kabir says: without devotion to Hari there is no liberation—this is the very root truth.",
+    ],
+}

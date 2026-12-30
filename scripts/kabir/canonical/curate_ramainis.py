@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Deterministic curated Ramaini content builder for the Kabir canonical core.
 
-Phase 3.6 produces the batch-A portion of
+Phase 3.7 produces the complete set of seven clean Ramainis in
 ``data/kabir/canonical/curated/ramainis.json`` from three pinned inputs:
 
 * the committed legacy baseline ``data/kabir/kabir_data.json`` (8 cumulative
@@ -12,12 +12,15 @@ Phase 3.6 produces the batch-A portion of
   entry, and the excluded Suho provenance record).
 
 Batch A covers Granth Bavani (35 lines), Satpadi Ramaini (94 lines), and Badi
-Ashtapadi Ramaini (127 lines): 3 works / 3 compositions / 256 fresh authored
-lines. Every line-aligned Hindi/English gloss and translation is freshly
-authored in ``ramaini_content_batch_a``; legacy cumulative content is not
-copied. The excluded Suho record is validated as provenance only and never
-appears in curated works or compositions. No published data or Markdown
-content is modified. Re-running the module must produce byte-identical JSON.
+Ashtapadi Ramaini (127 lines); batch B covers Dupadi (107 lines), Ashtapadi
+(67 lines), Barahpadi (77 lines), and Chaupadi (34 lines). Together they yield
+7 works / 7 compositions / 541 fresh authored lines. Every line-aligned
+Hindi/English gloss and translation is freshly authored in
+``ramaini_content_batch_a`` and ``ramaini_content_batch_b``; legacy cumulative
+content is not copied. The excluded Suho record is validated as provenance
+only and never appears in curated works or compositions. No published data or
+Markdown content is modified. Re-running the module must produce byte-identical
+JSON.
 
 Usage:
     python3 -m scripts.kabir.canonical.curate_ramainis
@@ -41,6 +44,7 @@ if str(ROOT) not in sys.path:
 from scripts import audit_all_translations as AUDIT  # noqa: E402
 from scripts.kabir.canonical import migrate_curated as M  # noqa: E402
 from scripts.kabir.canonical import ramaini_content_batch_a as CONTENT  # noqa: E402
+from scripts.kabir.canonical import ramaini_content_batch_b as CONTENT_B  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
 
 LEGACY_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
@@ -64,14 +68,17 @@ RAW_RAMAINIS_SHA256 = (
     "554e015adb47dd86d9aa9252b10f95ee26cc7cfa0fc032e6dd0a396dfcbe875f"
 )
 
-BATCH_A_KEYS = tuple(S.GV_RAMAINI_KEYS[:3])
-AUTHORED_WORKS = CONTENT.AUTHORED_WORKS
+ALL_KEYS = tuple(S.GV_RAMAINI_KEYS)
+AUTHORED_WORKS = {
+    **CONTENT.AUTHORED_WORKS,
+    **CONTENT_B.AUTHORED_WORKS,
+}
 
-EXPECTED_WORK_COUNT = 3
-EXPECTED_COMPOSITION_COUNT = 3
-EXPECTED_MAIN_LINE_COUNT = 256
+EXPECTED_WORK_COUNT = 7
+EXPECTED_COMPOSITION_COUNT = 7
+EXPECTED_MAIN_LINE_COUNT = 541
 EXPECTED_MIGRATED_WORK_COUNT = 0
-EXPECTED_AUTHORED_WORK_COUNT = 3
+EXPECTED_AUTHORED_WORK_COUNT = 7
 EXPECTED_NOTE_COUNT = 0
 EXPECTED_VARIANT_COUNT = 0
 EXPECTED_EDITORIAL_FRONTMATTER_ENTRIES = 1
@@ -759,13 +766,13 @@ def _build_works(
     records = _raw_ramaini_records(raw_ramainis)
     by_key = {record["ramaini_key"]: record for record in records}
     authored_works = AUTHORED_WORKS if authored_works is None else authored_works
-    if set(authored_works) != set(BATCH_A_KEYS):
+    if set(authored_works) != set(ALL_KEYS):
         raise CuratedRamainiError(
-            "Authored Ramaini batch A keys mismatch"
+            "Authored Ramaini keys mismatch"
         )
     frontmatter = raw_ramainis["frontmatter"][0]
     works: list[dict[str, Any]] = []
-    for key in BATCH_A_KEYS:
+    for key in ALL_KEYS:
         raw_record = by_key[key]
         uid = S.LEGACY_GV_RAMAINI_WORK_UIDS[key]
         authored = _mapping(
@@ -1089,14 +1096,14 @@ def validate_curated_ramainis(
             f"Curated ramainis works count {len(works)} != {EXPECTED_WORK_COUNT}"
         )
     expected_orders = [
-        S.GV_RAMAINI_KEYS.index(key) + 1 for key in BATCH_A_KEYS
+        S.GV_RAMAINI_KEYS.index(key) + 1 for key in ALL_KEYS
     ]
     if [work.get("canonical_order") for work in works] != expected_orders:
         raise CuratedRamainiError(
             "Curated ramaini canonical_order sequence mismatch"
         )
     expected_uids = [
-        S.LEGACY_GV_RAMAINI_WORK_UIDS[key] for key in BATCH_A_KEYS
+        S.LEGACY_GV_RAMAINI_WORK_UIDS[key] for key in ALL_KEYS
     ]
     if [work.get("uid") for work in works] != expected_uids:
         raise CuratedRamainiError("Curated ramaini UID order mismatch")
@@ -1106,9 +1113,9 @@ def validate_curated_ramainis(
         _validate_work_content(work, raw_ramainis=raw_ramainis)
         composition = work["compositions"][0]
         key = composition.get("ramaini_key")
-        if key not in BATCH_A_KEYS:
+        if key not in ALL_KEYS:
             raise CuratedRamainiError(
-                f"{work.get('uid')}: composition ramaini_key outside batch A"
+                f"{work.get('uid')}: composition ramaini_key outside canonical set"
             )
         raw_record = raw_by_key[key]
         if work["uid"] != S.LEGACY_GV_RAMAINI_WORK_UIDS[key]:
