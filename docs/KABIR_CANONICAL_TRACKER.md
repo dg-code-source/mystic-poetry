@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 3 in progress (`2/11` steps; `19/42` total); Step 3.2 Shabad content complete and committed/pushed
+- **Overall state:** Phase 3 in progress (`3/11` steps; `20/42` total); Step 3.3 Salok content complete and committed/pushed
 - **Current phase:** Phase 3 — Curated content migration and completion
-- **Current step:** `3.2` complete; next `3.3` Salok content
-- **Step status:** `3.1`–`3.2` `[x]` done; `3.3`–`3.11` `[ ]` pending
-- **Next action:** execute `3.3` Salok content (migrate 243 canonical + 2 supplemental saloks; add attributions for 212/213/220/242; verify line alignment and no duplicate extras in canonical sequence)
+- **Current step:** `3.3` complete; next `3.4` Pad content
+- **Step status:** `3.1`–`3.3` `[x]` done; `3.4`–`3.11` `[ ]` pending
+- **Next action:** execute `3.4` Pad content (migrate 404 GV pads + 49 unique PP pads into compositions, separate notes, restore TOC order, complete full Suho pad content beyond truncated source)
 - **Blockers:** none
 - **Last updated:** 2026-12-30
-- **Working tree note:** Step 3.2 files committed/pushed: `scripts/kabir/canonical/curate_shabads.py`, `scripts/kabir/canonical/tests/test_curate_shabads.py`, `data/kabir/canonical/curated/shabads.json`; raw collections, reconciliation artifact, migration map, and published data/content untouched
+- **Working tree note:** Step 3.3 files committed/pushed: `scripts/kabir/canonical/curate_saloks.py`, `scripts/kabir/canonical/tests/test_curate_saloks.py`, `data/kabir/canonical/curated/saloks.json`; raw collections, reconciliation artifact, migration map, and published data/content untouched
 
 ### Pause / Resume Protocol
 
@@ -40,11 +40,11 @@
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
 | Phase 1 — Source extraction | 9 | 9 | Complete — committed/pushed; checkpoint 1 awaiting review |
 | Phase 2 — Reconciliation & census | 4 | 4 | Complete — committed/pushed; Checkpoint 2 awaiting user review |
-| Phase 3 — Curated content migration/completion | 2 | 11 | In progress — Step 3.2 complete |
+| Phase 3 — Curated content migration/completion | 3 | 11 | In progress — Step 3.3 complete |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **19** | **42** | **Phase 3 in progress (3.1–3.2 complete)** |
+| **Total** | **20** | **42** | **Phase 3 in progress (3.1–3.3 complete)** |
 
 ---
 
@@ -129,7 +129,7 @@
 
 ---
 
-## Phase 3 Curated Content Migration (Steps 3.1–3.2)
+## Phase 3 Curated Content Migration (Steps 3.1–3.3)
 
 **Generator:** `scripts/kabir/canonical/migrate_curated.py` · **Artifact:** `data/kabir/canonical/migration_map.json` (SHA-256 `d60e105cf77fb3ffd679ed26a66e5bc889a45c9ca445648809384b04006513b0`; deterministic rerun byte-identical) · **Tests:** `scripts/kabir/canonical/tests/test_migrate_curated.py` (15 new tests)
 
@@ -151,6 +151,17 @@
 - **Authored missing #26:** `kabir_shabad_26` restored at order 26 with recovered incipit title `शब्द 26: गज साढे तै तै धोतीआ तिहरे पाइनि तग`, 11 raw verse lines, fresh Hindi + English glosses and line translations for every line, theme/theme_en, tags, and philosophical commentary. Difficult idioms handled without placeholders (e.g. `गज साढे … धोतीआ` rendered as साढ़े तीन गज़ / three and a half yards; `निबग`, `डाला सिउ पेडा गटकावहि`, `अपरस` glossed contextually).
 - **Structure and quality:** **150 works / 150 compositions / 1,689 main lines**; each work has one `sggs_shabad_N` composition carrying `lines`, `hindi_gloss`, `english_gloss`, `hindi_line_translations`, `english_line_translations` all exactly N-line aligned (1,689 values per field); 1 retained structured note (`kabir_shabad_150` `source_note` verbatim) and 0 variants. Zero placeholders, zero circular gloss definitions, zero Devanagari in English glosses/translations, no empty content.
 - **Verification:** full canonical suite **135 OK (expected failures=3)**; `extract_sources` audit PASS with all 8 raw hashes unchanged (aggregate `f1291373…`); `reconcile` PASS (`reconciliation.json` hash unchanged `3dd4815e…`); module and direct-path `curate_shabads --check` PASS; deterministic rerun byte-identical; `py_compile` and `git diff --check` PASS; baseline published hashes unchanged (`kabir_data.json` `77c103f2…`, `kabir_data.js` `03d93607…`, `kabir_manifest.js` `e82bcc4f…`); `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines, 0 failing checks). Committed/pushed; next step 3.3.
+
+### Step 3.3 — Salok content
+
+**Generator:** `scripts/kabir/canonical/curate_saloks.py` · **Artifact:** `data/kabir/canonical/curated/saloks.json` (SHA-256 `6a45dc6c9eeab5898e616270a9389082ad91aab13efe5df2b94983992c400171`; deterministic rerun byte-identical) · **Tests:** `scripts/kabir/canonical/tests/test_curate_saloks.py` (20 new tests)
+
+- **Inputs pinned:** legacy baseline `data/kabir/kabir_data.json` (`77c103f2…`; 245 saloks / 496 legacy lines), Step 3.1 `data/kabir/canonical/migration_map.json` (`d60e105c…`), and raw `data/kabir/canonical/raw/sggs_saloks.json` (`4a6eac70…`). Published data/content unchanged until Phase 5.
+- **Migrated legacy content (245 works):** 243 canonical saloks in order 1–243 + 2 supplemental SGGS appendix saloks (`kabir_salok_244/245` as `supplemental_sggs_appendix`, compositions `sggs_salok_supplement_1/2` at orders 244/245). All legacy metadata preserved verbatim (`title`, `theme`, `theme_en`, `first_line`, `commentary`, `tags`); raw canonical verse lines (2 each) used as authoritative text; Hindi/English glosses preserved; translation mirrors `translation_hindi`/`translation_english` verified identical.
+- **Heading metadata:** 6 legacy saloks with 3-line legacy rows (`209`, `210`, `211`, `214`, `220`, `221`; source headings `महला ५ ॥` / `मः ३ ॥` / `मः ५ ॥`) have the heading row and its Hindi/English gloss moved to structured `source_headings` / `source_heading_glosses`; all 245 compositions retain 2 line-aligned verse lines. Supplemental 244 keeps its raw `सलोक कबीर ॥` heading as metadata only (no legacy heading gloss row); 245 retains structured source note verbatim. Total 7 source headings, 6 heading gloss entries, 1 note, 0 variants.
+- **Translation alignment policy:** 239 two-row Hindi translations preserved 1:1; 53 two-row English translations preserved 1:1; 186 four-row English translations paired adjacent rows (2→1) line-wise; 6 heading saloks' 3-row Hindi/English translations reflowed 3→2 via deterministic clause alignment (`allow_paired=False`); every aligned array is normalized-text equal to the full legacy translation. All 490 verse lines have 2-value `hindi_gloss`, `english_gloss`, `hindi_line_translations`, and `english_line_translations` arrays.
+- **Attributions:** 4 non-Kabir author attributions copied verbatim from raw records onto both work and composition for saloks `212` (Nama), `213` (Nama), `220` (Guru Amar Das, Mahalla 3), and `242` (Ravidas). No other work carries attribution; no duplicate supplemental records appear in canonical 1–243.
+- **Verification:** full canonical suite **155 OK (expected failures=3)**; `extract_sources` audit PASS with all 8 raw hashes unchanged (aggregate `f1291373…`); `reconcile` PASS (`reconciliation.json` hash unchanged `3dd4815e…`); module and direct-path `curate_saloks --check` PASS; `curate_shabads --check` PASS; deterministic rerun byte-identical; `py_compile` and `git diff --check` PASS; baseline published hashes unchanged (`kabir_data.json` `77c103f2…`, `kabir_data.js` `03d93607…`, `kabir_manifest.js` `e82bcc4f…`, 6 content Markdown baselines unchanged); `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines, 0 failing checks). Committed/pushed; next step 3.4.
 
 ---
 
@@ -188,7 +199,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 - [x] **3.1** Build legacy-content migration map from baseline `kabir_data.json`; account for all 562 legacy works with no silent loss.
 - [x] **3.2** Shabad content: migrate 149, author #26 gloss/translations/commentary, verify alignment.
-- [ ] **3.3** Salok content: migrate 243 canonical + 2 supplemental, add attributions for 212/213/220/242, verify alignment.
+- [x] **3.3** Salok content: migrate 243 canonical + 2 supplemental, add attributions for 212/213/220/242, verify alignment.
 - [ ] **3.4** Pad content: migrate into compositions, separate notes, restore TOC order, complete full Suho pad content beyond truncated source.
 - [ ] **3.5** Sakhi content: migrate onto clean main couplets, exclude notes/OCR from coverage, verify notes retained.
 - [ ] **3.6** Ramaini content batch A: Granth Bavani, Satpadi, Badi Ashtapadi authored cleanly.
@@ -247,3 +258,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-29 | 2.4 | Done | Checkpoint 2 verified: Step 2.3 commit `a43bbe2` on `origin/main`; reconciliation artifact SHA-256 `3dd4815e4cd3f1a1102250b8a45b6e5603df09be2273751bbc9c445e702419dd` deterministic; full canonical suite 104 OK (expected failures=3); extraction audit PASS/raw hashes unchanged; `py_compile`/`git diff --check` PASS; baseline published hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Frozen census approved for review: 563 works / 1,746 compositions / 7,752 main lines; scopes 476/1/2/84 works; 49 unique PP in `kabir_pad_18`/Pad volume appendix (6 volumes kept); legacy arithmetic 561+2=563 with `kabir_ramaini_1`→`kabir_pad_16`; README 1,674/hub 1,692 claims frozen. Phase 2 complete (4/4; 17/42); committed/pushed checkpoint tracker; **stopped for user review before Phase 3**. |
 | 2026-12-29 | 3.1 | Done | Added `scripts/kabir/canonical/migrate_curated.py` (pinned baseline/reconciliation/raw verification, deterministic target universe 8,333, line matchers, cumulative Ramaini mapping, coverage/accounting reports, strict validator, direct-path/module CLI) and `scripts/kabir/canonical/tests/test_migrate_curated.py` (15 tests incl. tamper rejection and both CLI invocations); generated deterministic `data/kabir/canonical/migration_map.json` SHA-256 `d60e105cf77fb3ffd679ed26a66e5bc889a45c9ca445648809384b04006513b0` (byte-identical rerun). Accounted all 562 works / 10,824 lines / 9,810 non-empty rows / 1,014 blank rows with zero legacy unmapped; 16 work metadata fields × 562 = 8,992 values (554 retained works migrated, 7 superseded Ramainis + 1 alias not migrated); coverage partition 7,218 mapped content + 541 superseded reference (clean Ramaini main targets) + 574 raw-only canonical content gaps (new works 354, legacy gaps 202, supplemental metadata 2, editorial frontmatter 16); 8 multi-hit ambiguities resolved; 825 non-exact matches reported with texts/methods/scores. Verification: full suite **119 OK (expected failures=3)**; `extract_sources` audit PASS/raw hashes unchanged; `reconcile` PASS/hash unchanged; direct-path and module `migrate_curated --check` PASS; `py_compile`/`git diff --check` PASS; baseline published hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed; next step 3.2. |
 | 2026-12-30 | 3.2 | Done | Added `scripts/kabir/canonical/curate_shabads.py` (pinned legacy/migration/raw inputs, deterministic builder/validator, strict authored-content checks, direct-path/module CLI) and `scripts/kabir/canonical/tests/test_curate_shabads.py` (16 tests incl. source-pin/tamper checks and both CLI paths); generated `data/kabir/canonical/curated/shabads.json` SHA-256 `97bb9026fa895ae2702f79fffe745dd6c148f882c665e15823b4f07b100e033d` (byte-identical rerun). Migrated 149 legacy shabads preserving metadata, glosses, and line-aligned translations; authored missing #26 (11 lines, Hindi/English glosses/translations/commentary/theme, contextual idiom handling); 150 works / 150 compositions / 1,689 lines / 1,689 values per content field / 1 note / 0 variants; zero placeholders, circular glosses, or Devanagari in English. Verification: full suite **135 OK (expected failures=3)**; `extract_sources` audit PASS/raw hashes unchanged; `reconcile` PASS/hash unchanged; direct-path and module `curate_shabads --check` PASS; `py_compile`/`git diff --check` PASS; baseline published hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed; next step 3.3. |
+| 2026-12-30 | 3.3 | Done | Added `scripts/kabir/canonical/curate_saloks.py` (pinned legacy/migration/raw inputs, deterministic builder/validator with exact key/quality/content checks, heading metadata extraction, translation alignment policy, direct-path/module CLI) and `scripts/kabir/canonical/tests/test_curate_saloks.py` (20 tests incl. alignment policy, heading/supplement cases, attribution, tamper rejection, both CLI paths); generated `data/kabir/canonical/curated/saloks.json` SHA-256 `6a45dc6c9eeab5898e616270a9389082ad91aab13efe5df2b94983992c400171` (byte-identical rerun). Migrated 245 saloks = 243 canonical + 2 supplemental appendix (`kabir_salok_244/245`; 486+4=490 lines), preserving legacy metadata/glosses/translations; 6 heading saloks (`209/210/211/214/220/221`) moved heading row glosses to structured `source_heading_glosses`; 7 source headings total (including 244 metadata-only), 1 note on 245, 0 variants; attributions for 212/213/220/242 on work+composition; alignment policy 2→2 Hindi/English, 4→2 English paired, 3→2 heading reflow with normalized-text preservation; all content quality checks clean. Verification: full suite **155 OK (expected failures=3)**; `extract_sources` audit PASS/raw hashes unchanged; `reconcile` PASS/hash unchanged; `curate_shabads --check` PASS; direct-path/module `curate_saloks --check` PASS; `py_compile`/`git diff --check` PASS; baseline published hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed; next step 3.4. |
