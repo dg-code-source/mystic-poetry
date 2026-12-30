@@ -55,6 +55,9 @@ from scripts.kabir.canonical import (
 from scripts.kabir.canonical import (
     pad_parishisht_content_batch_2 as _PP_BATCH_2,
 )
+from scripts.kabir.canonical import (
+    pad_parishisht_content_batch_3 as _PP_BATCH_3,
+)
 from scripts.kabir.canonical import migrate_curated as M  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
 
@@ -110,8 +113,9 @@ EXPECTED_SUHO_APPENDIX_LINE_COUNT = 36
 # Step 3.8 fills these in reviewed batches of at most 10 PP compositions.
 # Batch 1: pads 3, 6, 7, 10, 13, 14, 18, 20, 25, 30 (66 lines).
 # Batch 2: pads 31, 33, 36, 42, 58, 71, 77, 86, 88, 91 (60 lines).
-EXPECTED_AUTHORED_PP_COMPOSITION_COUNT = 20
-EXPECTED_AUTHORED_PP_LINE_COUNT = 126
+# Batch 3: pads 93, 98, 101, 102, 103, 126, 132, 133, 135, 137 (94 lines).
+EXPECTED_AUTHORED_PP_COMPOSITION_COUNT = 30
+EXPECTED_AUTHORED_PP_LINE_COUNT = 220
 EXPECTED_PENDING_PP_COMPOSITION_COUNT = (
     EXPECTED_PP_COMPOSITION_COUNT - EXPECTED_AUTHORED_PP_COMPOSITION_COUNT
 )
@@ -263,6 +267,7 @@ FRONTMATTER_LINE_GLOSS_KEYS = frozenset(
 AUTHORED_PP_UNIQUE: dict[str, dict[str, Any]] = {
     **_PP_BATCH_1.AUTHORED_PP_UNIQUE,
     **_PP_BATCH_2.AUTHORED_PP_UNIQUE,
+    **_PP_BATCH_3.AUTHORED_PP_UNIQUE,
 }
 PP_UNIQUE_WORK_METADATA: dict[str, Any] | None = None
 

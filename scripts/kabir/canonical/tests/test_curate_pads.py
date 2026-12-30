@@ -97,7 +97,19 @@ PP_BATCH_2_IDS = (
     "pad_parishisht_88",
     "pad_parishisht_91",
 )
-PP_AUTHORED_IDS = PP_BATCH_1_IDS + PP_BATCH_2_IDS
+PP_BATCH_3_IDS = (
+    "pad_parishisht_93",
+    "pad_parishisht_98",
+    "pad_parishisht_101",
+    "pad_parishisht_102",
+    "pad_parishisht_103",
+    "pad_parishisht_126",
+    "pad_parishisht_132",
+    "pad_parishisht_133",
+    "pad_parishisht_135",
+    "pad_parishisht_137",
+)
+PP_AUTHORED_IDS = PP_BATCH_1_IDS + PP_BATCH_2_IDS + PP_BATCH_3_IDS
 
 
 def sha256_file(path: Path) -> str:
@@ -522,17 +534,17 @@ class CuratedPadArtifactTests(unittest.TestCase):
                 "migrated_legacy_works": 17,
                 "authored_new_works": 0,
                 "pending_authored_works": 1,
-                "authored_pp_compositions": 20,
-                "pending_pp_compositions": 29,
-                "content_complete_compositions": 424,
-                "pending_content_compositions": 29,
+                "authored_pp_compositions": 30,
+                "pending_pp_compositions": 19,
+                "content_complete_compositions": 434,
+                "pending_content_compositions": 19,
                 "editorial_frontmatter_entries": 2,
                 "notes": 30,
                 "variants": 4,
-                "hindi_gloss_lines": 3033,
-                "english_gloss_lines": 3033,
-                "hindi_line_translation_lines": 3033,
-                "english_line_translation_lines": 3033,
+                "hindi_gloss_lines": 3127,
+                "english_gloss_lines": 3127,
+                "hindi_line_translation_lines": 3127,
+                "english_line_translation_lines": 3127,
             },
         )
         self.assertEqual(self.disk_doc, self.doc)
@@ -833,7 +845,7 @@ class CuratedPadArtifactTests(unittest.TestCase):
             curate_pads.EXPECTED_AUTHORED_PP_COMPOSITION_COUNT,
             len(PP_AUTHORED_IDS),
         )
-        self.assertEqual(curate_pads.EXPECTED_AUTHORED_PP_LINE_COUNT, 126)
+        self.assertEqual(curate_pads.EXPECTED_AUTHORED_PP_LINE_COUNT, 220)
         line_total = 0
         authored_line_total = 0
         for composition in compositions:
@@ -876,7 +888,7 @@ class CuratedPadArtifactTests(unittest.TestCase):
                     self.assertNotIn(field, composition)
             line_total += len(composition["lines"])
         self.assertEqual(line_total, 339)
-        self.assertEqual(authored_line_total, 126)
+        self.assertEqual(authored_line_total, 220)
         self.assertEqual(
             len([c for c in compositions if c.get("notes")]), 1
         )
@@ -967,7 +979,7 @@ class CuratedPadArtifactTests(unittest.TestCase):
                                 (uid, index, field),
                             )
         self.assertEqual(
-            totals, {field: 3033 for field in LINE_CONTENT_FIELDS}
+            totals, {field: 3127 for field in LINE_CONTENT_FIELDS}
         )
 
     def test_serialization_is_deterministic_and_artifact_is_current(self):
@@ -1202,10 +1214,10 @@ class CuratedPadArtifactTests(unittest.TestCase):
                 "lines", ["changed"]
             ),
             "pp_gloss_added": lambda d: find_comp(
-                d, "pad_parishisht_93"
+                d, "pad_parishisht_138"
             ).__setitem__("hindi_gloss", ["gloss"]),
             "pp_commentary_added": lambda d: find_comp(
-                d, "pad_parishisht_93"
+                d, "pad_parishisht_138"
             ).__setitem__("commentary", "commentary"),
             "pp_authored_gloss_changed": change_line(
                 "pad_parishisht_3", 0, "hindi_gloss", "changed gloss"

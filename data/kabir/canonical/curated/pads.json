@@ -39,17 +39,17 @@
     "migrated_legacy_works": 17,
     "authored_new_works": 0,
     "pending_authored_works": 1,
-    "authored_pp_compositions": 20,
-    "pending_pp_compositions": 29,
-    "content_complete_compositions": 424,
-    "pending_content_compositions": 29,
+    "authored_pp_compositions": 30,
+    "pending_pp_compositions": 19,
+    "content_complete_compositions": 434,
+    "pending_content_compositions": 19,
     "editorial_frontmatter_entries": 2,
     "notes": 30,
     "variants": 4,
-    "hindi_gloss_lines": 3033,
-    "english_gloss_lines": 3033,
-    "hindi_line_translation_lines": 3033,
-    "english_line_translation_lines": 3033
+    "hindi_gloss_lines": 3127,
+    "english_gloss_lines": 3127,
+    "hindi_line_translation_lines": 3127,
+    "english_line_translation_lines": 3127
   },
   "works": [
     {
@@ -31284,7 +31284,58 @@
             "कर्म भाग संतन संगा ते काष्ठ लोह उद्धारौं रे॥",
             "धावत जोनि जनम भ्रमि थाके अब दुख करि हम हारौं रे॥",
             "कहि कबीर गुरु मिलत महा रस प्रेम भगति निस्तारौं रे॥93॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "जेते (जितने) जतन (प्रयत्न) करत (करते हैं) ते (वे) डूबे (डूब जाते हैं) भव (संसार) सागर (सागर में) नहीं तारौं (पार करते) रे (हे)॥",
+            "कर्म धर्म करते (करते हुए) बहु (बहुत) संजम (संयम) अहं (अहंकार) बुद्धि मन जारो (जलाओ) रे (हे)॥",
+            "सांस (श्वास) ग्रास को (का) दाता ठाकुर (स्वामी) सो (उसे) क्यों मनहुँ (मन में) बिसारौं (भुलाते हो) रे (हे)॥",
+            "हीरा लाल (लाल रत्न) अमोल (अमूल्य) जमन (रत्न) है कौड़ी बदलै (बदलकर) हारौं (खो देते हो) रे (हे)॥",
+            "तृष्णा (लालसा) तृषा (प्यास) भूख भ्रमि (भ्रम में) लागी (लगी है) हिरदै (हृदय में) नाहिं (नहीं) बिचारौं (विचारते हो) रे (हे)॥",
+            "उनमत (उन्मत्त) मान (अहंकार) हिरौं (खोते हुए) मन माही (में) गुरु का सबद (शब्द) न (नहीं) धारौं (धारण करते हो) रे (हे)॥",
+            "स्वाद लुभंत (लुभाए हुए) इंद्री (इंद्रियाँ) रस (रस में) प्रेरौं (प्रेरित) मद रन (रण/संघर्ष) लेत (लेती हुई) बिकारौं (विकार उपजाती हैं) रे (हे)॥",
+            "कर्म भाग (भाग्य) संतन (संतों) संगा (की संगति) ते (से) काष्ठ (काठ) लोह (लोहा) उद्धारौं (उद्धार पाते हैं) रे (हे)॥",
+            "धावत (दौड़ते हुए) जोनि (योनियों) जनम (जन्मों) भ्रमि (भ्रम में) थाके (थक गए) अब दुख करि (करके) हम हारौं (हार जाते हैं) रे (हे)॥",
+            "कहि (कहते हैं) कबीर (संत कबीर) गुरु मिलत (मिलने पर) महा रस प्रेम भगति (भक्ति) निस्तारौं (पार होते हैं) रे (हे)॥93॥"
+          ],
+          "english_gloss": [
+            "jete (as many) jatan (efforts) karat (as one makes) te (those) doobe (drown one) bhav (of existence) saagar (in the ocean) naheen (do not) taarau (ferry across) re (O).",
+            "karm (karma) dharm (dharma) karate (performing) bahu (much) sanjam (restraint) aham (ego) buddhi (intellect) man (mind) jaaro (burn) re (O).",
+            "saans (breath) graas (morsel) ko (of) daataa (the giver) thaakur (the Lord) so (him) kyon (why) manah (in the mind) bisaarau (do you forget) re (O).",
+            "heeraa (diamond) laal (ruby) amol (priceless) jaman (gem) hai (is) kaudee (a cowrie) badalai (exchanging) haarau (you lose) re (O).",
+            "trisnaa (craving) trishaa (thirst) bhookh (hunger) bhrami (in delusion) laagee (attached) hiradai (in the heart) naahin (not) bichaarau (you reflect) re (O).",
+            "unmat (maddened) maan (pride) hirau (losing) man (mind) maahee (within) guru (the Guru) kaa (of) sabad (Word) na (not) dhaarau (you hold) re (O).",
+            "svaad (taste) lubhant (lured) indree (the senses) ras (in pleasure) prerau (impelled) mad (pride) ran (in conflict) let (taking) bikaarau (corruptions arise) re (O).",
+            "karm (karma) bhaag (fortune) santan (of saints) sangaa (company) te (through) kaashth (wood) loh (iron) uddhaarau (are lifted across) re (O).",
+            "dhaavat (running) joni (through wombs) janam (births) bhrami (wandering) thaake (wearied) ab (now) dukh (sorrow) kari (making) ham (we) haarau (are defeated) re (O).",
+            "kahi (says) kabeer (Sant Kabir) guru (the Guru) milat (meeting) mahaa (great) ras (essence) prem (love) bhagati (devotion) nistaarau (cross over) re (O)."
+          ],
+          "hindi_line_translations": [
+            "जितने प्रयत्न मनुष्य करता है, वे सब उसे भवसागर में डुबो देते हैं, पार नहीं लगाते।",
+            "कर्म-धर्म करते हुए और बहुत संयम रखते हुए अहंकार, बुद्धि और मन को जलाओ।",
+            "श्वास और ग्रास का दाता स्वामी है—उसे मन में क्यों भुलाते हो?",
+            "हीरा, लाल और अमूल्य रत्न है—उसे कौड़ी के बदले खो देते हो।",
+            "लालसा, प्यास और भूख भ्रम में लगी है—हृदय में इस पर विचार नहीं करते।",
+            "उन्मत्त अहंकार में खोते हुए मन में गुरु के शब्द को धारण नहीं करते।",
+            "स्वाद से लुभाई इंद्रियाँ रस में प्रेरित होकर मद और संघर्ष में विकार उपजाती हैं।",
+            "कर्म-भाग्य और संतों की संगति से काठ-लोहे का भी उद्धार होता है।",
+            "अनेक योनियों और जन्मों में भ्रमते-भ्रमते थक गए; अब दुख करके हम हार जाते हैं।",
+            "कबीर कहते हैं—गुरु मिलने पर महारस और प्रेम-भक्ति से पार होते हैं।"
+          ],
+          "english_line_translations": [
+            "As many efforts as one makes, they drown one in the ocean of existence and do not ferry one across.",
+            "Even while performing karma and dharma and much restraint, burn ego, intellect and mind.",
+            "The Lord is the giver of breath and morsel—why do you forget him in your mind?",
+            "There is a diamond, a ruby, a priceless gem—you lose it in exchange for a cowrie.",
+            "Craving, thirst and hunger cling in delusion—you do not reflect on them in the heart.",
+            "Losing yourself in maddened pride, you do not hold the Guru's Word in your mind.",
+            "The senses, lured by taste and driven by pleasure, breed corruptions in pride and conflict.",
+            "Through the fortune of action and the company of saints, even wood and iron are lifted across.",
+            "Wandering through many wombs and births, we are wearied; now, making sorrow, we are defeated.",
+            "Says Kabir: meeting the Guru, through the great essence of love and devotion, one crosses over."
+          ],
+          "commentary": "यह पद साधना के नाम पर अहंकार और कर्म-कांड में उलझे मन की आलोचना करता है। जितने प्रयत्न संयम और कर्म-धर्म के होते हैं, वे भी अहंकार-बुद्धि से भवसागर में डुबोते हैं; हीरे को कौड़ी बदलने और श्वास-ग्रास के दाता को भूलने की प्रवृत्ति इंद्रियों के रस में उलझी रहती है। अंत में कबीर संत-संगति और गुरु-शब्द के महारस से ही निस्तार का मार्ग बताते हैं।",
+          "theme": "अहंकार और इंद्रिय-रस से भवसागर में डूबना तथा गुरु-शब्द से निस्तार",
+          "theme_en": "Drowning in the Ocean of Existence through Ego and Sense-Pleasure, and Crossing Over through the Guru's Word"
         },
         {
           "composition_id": "pad_parishisht_98",
@@ -31308,7 +31359,54 @@
             "जो मिरतक को विष्टा मांहिं सुलाई। तो मिरतक का क्या घटि जाई॥",
             "कहत कबीर हौ करहुँ पुकार। समझ देखु साकत गावार॥",
             "दूजै भाइ बहुत घर घाले। राम भगत है सदा सुखाले॥98॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "जो पाथर (पत्थर) को कहिते (कहते हैं) देव (देवता) ताकी (उनकी) बिरथा (व्यर्थ) होवै (होती है) सेव (सेवा)॥",
+            "जो पाथर (पत्थर) की (के) पांई (पैरों) पाई (पड़ता है) तिस (उस) की घाल (मेहनत) अजाई (व्यर्थ) जाई (जाती है)॥",
+            "ठाकुर (स्वामी) हमरा (हमारा) सद (सदा) बोलंता (बोलता है) सबै (सब) जिया (जीवों) को प्रभ (प्रभु) दान देता॥",
+            "अंतर (भीतर) देव (देवता) न (नहीं) जानै (जानता) अंधु (अंधा) भ्रम को (से) मोह्या (मोहित) पावै (पाता है) फंधु (फंदा)॥",
+            "न पाथर (पत्थर) बोलै (बोलता) ना (न) किछु (कुछ) देइ (देता) फोकट (व्यर्थ) कर्म निहफल (निष्फल) है सेइ (उसकी सेवा)॥",
+            "जे (जो) मिरतक (मुर्दे) के (पर) चंदन चढ़ावै (चढ़ाता है) उससे कहहु (कहो) कौन फल पावैं (पाता है)॥",
+            "जो मिरतक (मुर्दे) को विष्टा (मल) मांहिं (में) सुलाई (सुलाता है) तो मिरतक (मुर्दे) का क्या घटि (घाटा) जाई (जाता है)॥",
+            "कहत (कहते हैं) कबीर (संत कबीर) हौ (मैं) करहुँ (करता हूँ) पुकार समझ (समझकर) देखु (देखो) साकत (संसारी) गावार (मूर्ख)॥",
+            "दूजै (द्वैत/दूसरे) भाइ (भाव) बहुत घर घाले (बिगाड़ते हैं) राम भगत (भक्त) है सदा सुखाले (सुखी)॥98॥"
+          ],
+          "english_gloss": [
+            "jo (whoever) paathar (stone) ko (to) kahite (calls) dev (a deity) taakee (his) birathaa (fruitless) hovai (becomes) sev (service).",
+            "jo (whoever) paathar (stone) kee (of) paanee (feet) paaee (falls) tis (his) kee (of) ghaal (toil) ajaaee (in vain) jaaee (goes).",
+            "thaakur (the Lord) hamaraa (our) sad (always) bolantaa (speaks) sabai (all) jiaa (beings) ko (to) prabh (the Lord) daan (gift) detaa (gives).",
+            "antar (within) dev (the divine) na (not) jaanai (knows) andhu (the blind one) bhram (delusion) ko (by) mohyaa (bewildered) paavai (falls into) phandhu (a snare).",
+            "na (neither) paathar (stone) bolai (speaks) naa (nor) kichhu (anything) dei (gives) phokhat (vain) karm (ritual) nihaphal (fruitless) hai (is) sei (its service).",
+            "je (whoever) miratak (to the dead) ke (upon) chandan (sandalwood) chadhaavai (offers) usase (from that) kahahu (tell) kaun (what) phal (fruit) paavai (does one get).",
+            "jo (whoever) miratak (the dead) ko (to) vishtaa (filth) maahin (in) sulaaee (lays) to (then) miratak (the dead) kaa (of) kyaa (what) ghati (loss) jaaee (is suffered).",
+            "kahat (says) kabeer (Sant Kabir) hau (I) karahoon (make) pukaar (the call) samajh (understand) dekhu (see) saakat (worldly) gaavaar (fool).",
+            "doojai (in duality) bhaai (manner) bahut (many) ghar (households) ghaale (ruin) raam (Ram's) bhagat (devotee) hai (is) sadaa (always) sukhaale (at ease)."
+          ],
+          "hindi_line_translations": [
+            "जो पत्थर को देवता कहते हैं, उनकी सेवा व्यर्थ हो जाती है।",
+            "जो पत्थर के पैरों में पड़ता है, उसकी मेहनत व्यर्थ चली जाती है।",
+            "हमारा स्वामी सदा बोलता है और सब जीवों को दान देता है।",
+            "अंधा भीतर के देवता को नहीं जानता; भ्रम से मोहित होकर फंदे में पड़ता है।",
+            "न पत्थर बोलता है, न कुछ देता है; उसकी सेवा व्यर्थ और निष्फल कर्म है।",
+            "जो मुर्दे पर चंदन चढ़ाता है, उससे कहो—वह कौन-सा फल पाता है?",
+            "जो मुर्दे को मल में सुलाता है, तो मुर्दे का क्या घाटा होता है?",
+            "कबीर कहते हैं—मैं पुकार करता हूँ; समझकर देखो, हे संसारी मूर्ख!",
+            "द्वैत के भाव से बहुत लोग अपने घर बिगाड़ते हैं; राम का भक्त सदा सुखी रहता है।"
+          ],
+          "english_line_translations": [
+            "Whoever calls a stone a deity, his service becomes fruitless.",
+            "Whoever falls at a stone's feet, his toil goes in vain.",
+            "Our Lord always speaks and gives gifts to all beings.",
+            "The blind one does not know the divine within; bewildered by delusion, he falls into a snare.",
+            "A stone neither speaks nor gives anything; serving it is vain and fruitless ritual.",
+            "Whoever offers sandalwood to the dead—tell me, what fruit does he obtain?",
+            "If someone lays the dead in filth, what loss does the dead suffer?",
+            "Says Kabir: I cry out—understand and see, O worldly fool!",
+            "Through duality many ruin their households; the devotee of Ram is always at ease."
+          ],
+          "commentary": "यह पद मूर्ति-पूजा के बाह्य कर्म पर कबीर की तीखी टिप्पणी है। पत्थर न बोलता है न कुछ देता है, इसलिए उसकी सेवा निष्फल है; मुर्दे पर चंदन या मल का कोई अंतर नहीं पड़ता। कबीर सच्चे देव को भीतरस्थ अंतर्यामी और सदा बोलने वाला ठाकुर बताते हैं, जो सब जीवों को दान देता है; द्वैत में घर बिगाड़ने की अपेक्षा राम-भक्ति में सदा सुख है।",
+          "theme": "पाषाण-पूजा की निष्फलता और अंतर्यामी राम-भक्ति का सुख",
+          "theme_en": "The Fruitlessness of Stone Worship and the Joy of Devotion to the Indwelling Ram"
         },
         {
           "composition_id": "pad_parishisht_101",
@@ -31333,7 +31431,58 @@
             "तिनहीं माहि अटकि जो उरझें इंद्री प्रेरि लयो॥",
             "औध अनल तन तिन को मंदर चह दिसि ठाठ ठयो॥",
             "कहि कबीर भव सागर तरन कौ मैं सति गुरु ओट लयो॥101॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "ज्यों (जैसे) कपि (बंदर) के कर (हाथ) मुष्टि (मुट्ठी) चरन (दाना/चारा) की लुब्धि (लालसा) न (नहीं) त्यागि (छोड़कर) दयो (दिया/फँस गया)॥",
+            "जो जो कर्म किये (किए) लालच स्यों (से) ते (उन्हीं से) फिर गरहि (ग्रहण/फंदे) परो (पड़ता है)॥",
+            "भगति (भक्ति) बिनु (बिना) बिरथे (व्यर्थ) जनम (जन्म) गयो (गया)॥",
+            "साध (साधु) संगति भगवान भजन बिन (बिना) कही (कहीं/कोई) न (नहीं) सच्च (सत्य) रह्यो (रहा)॥",
+            "ज्यों (जैसे) उद्यान (बगीचे) कुसुम (फूल) परफुल्लित (खिले हुए) किनहि (किसी ने) न (नहीं) घ्राउ (सूँघा) लयो (लिया)॥",
+            "तैसे (वैसे ही) भ्रमत (भ्रमते हुए) अनेक जोनि (योनियों) महि (में) फिरि (बार-बार) फिरि (फिर) काल हयो (हो गया)॥",
+            "या (यह) धन जोबन (यौवन) अरु (और) सुत (पुत्र) दारा (स्त्री) पेखन (देखने) कौ (के लिए) जु (जो) दयो (दिया)॥",
+            "तिनहीं (उन्हीं) माहि (में) अटकि (अटककर) जो उरझें (उलझे) इंद्री (इंद्रियाँ) प्रेरि (प्रेरित करके) लयो (ले जाती हैं)॥",
+            "औध (आयु/काल) अनल (अग्नि) तन (शरीर) तिन (उनका) को (का) मंदर (मंदिर) चह (चारों) दिसि (दिशाओं में) ठाठ ठयो (रहा)॥",
+            "कहि (कहते हैं) कबीर (संत कबीर) भव सागर तरन (तरने) कौ (के लिए) मैं (मैंने) सति (सद्गुरु) गुरु ओट (आश्रय) लयो (लिया)॥101॥"
+          ],
+          "english_gloss": [
+            "jyon (as) kapi (a monkey) ke (of) kar (the hand) musti (fistful) charan (of grain) kee (of) lubdhi (greed) na (not) tyaagi (letting go) dayo (gave/caught).",
+            "jo (whatsoever) jo (whatsoever) karm (actions) kiye (were done) laalach (with greed) syon (through those) te (those) phir (again) garahi (in capture) paro (falls).",
+            "bhagati (devotion) binu (without) birathe (in vain) janam (birth) gayo (passed).",
+            "saadh (saints) sangati (company) bhagavaan (God) bhajan (worship) bin (without) kahee (anywhere) na (not) sachch (truth) rahyo (remained).",
+            "jyon (as) udyaan (a garden) kusum (flowers) paraphullit (blossoming) kinahi (by no one) na (not) ghraau (smelled) layo (taken).",
+            "taise (so) bhramat (wandering) anek (many) joni (wombs) mahi (among) phiri (again) phiri (again) kaal (time) hayo (passed).",
+            "yaa (this) dhan (wealth) joban (youth) aru (and) sut (sons) daaraa (wife) pekhan (to behold) kau (for) ju (which) dayo (was given).",
+            "tinahee (in those very things) maahi (in) ataki (sticking) jo (whoever) urajhe (is entangled) indree (the senses) preri (impelling) layo (carry away).",
+            "audh (time/lifespan) anal (fire) tan (body) tin (their) ko (of) mandar (temple) chah (in all four) disi (directions) thaath (display) thayo (stands).",
+            "kahi (says) kabeer (Sant Kabir) bhav (of existence) saagar (ocean) taran (to cross) kau (for) main (I) sati (true) guru (Guru's) ot (shelter) layo (have taken)."
+          ],
+          "hindi_line_translations": [
+            "जैसे बंदर की मुट्ठी में दाना हो, लालसा के कारण वह उसे नहीं छोड़ता और पकड़ा जाता है।",
+            "जो-जो कर्म लालच से किए गए, उन्हीं से वह फिर फंदे में पड़ता है।",
+            "भक्ति के बिना जन्म व्यर्थ चला गया।",
+            "साधुओं की संगति और भगवान के भजन के बिना कहीं कोई सत्य नहीं रहा।",
+            "जैसे बगीचे में खिले फूलों को किसी ने नहीं सूँघा।",
+            "वैसे ही अनेक योनियों में भ्रमते हुए बार-बार काल बीत गया।",
+            "यह धन, यौवन, पुत्र और स्त्री जो केवल देखने के लिए दिए गए।",
+            "उन्हीं में अटककर जो उलझ जाते हैं, इंद्रियाँ उन्हें प्रेरित करके ले जाती हैं।",
+            "आयु की अग्नि उनके शरीर-मंदिर को जलाती है, जबकि चारों दिशाओं में ठाठ बना हुआ है।",
+            "कबीर कहते हैं—भवसागर तरने के लिए मैंने सद्गुरु की ओट ली है।"
+          ],
+          "english_line_translations": [
+            "As a monkey's fist holds grain, it does not let go because of greed and is caught.",
+            "Whatever actions were done with greed, through those it falls into capture again.",
+            "Without devotion, birth passed in vain.",
+            "Without the company of saints and the worship of God, nothing true remained anywhere.",
+            "As flowers blossoming in a garden, which no one smelled.",
+            "So wandering through many wombs, time passed again and again.",
+            "This wealth, youth, sons and wife were given merely to look upon.",
+            "Whoever gets stuck and entangled in them is driven along by the senses.",
+            "The fire of time consumes their body-temple, while display stands arrayed in all four directions.",
+            "Says Kabir: to cross the ocean of existence, I have taken the shelter of the true Guru."
+          ],
+          "commentary": "यह पद लालच-बद्ध कर्म और इंद्रिय-प्रेरित जीवन की दुर्दशा का चित्र खींचता है। जैसे बंदर मुट्ठी भर दाने के लालच में नहीं छोड़ता और पकड़ा जाता है, वैसे ही लालच से किए कर्म फिर बंधन बनते हैं। धन, यौवन, परिवार और इंद्रिय-सुख अंत में काल की अग्नि में भस्म होते हैं; केवल सद्गुरु की ओट ही भवसागर से पार करती है।",
+          "theme": "लालच-बद्ध कर्म, इंद्रिय-भोग की नश्वरता और सद्गुरु की शरण",
+          "theme_en": "Greed-Bound Action, the Transience of Sense-Pleasure, and Refuge in the True Guru"
         },
         {
           "composition_id": "pad_parishisht_102",
@@ -31354,7 +31503,42 @@
             "बहुत बरस तप कीया कासी। मरन भया मगहर कौ बासी॥",
             "कासी मगहर सम बीचारी। ओछी भगति कैसे उतरसि पारी॥",
             "कहु गुरु गजि सिव सबको जामै। मूवा कबीर रमत श्रीरामै॥102॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "ज्यों (जैसे) जल छोड़ि (छोड़कर) बाहर भयो (हुआ) मीना (मछली) पूरब (पूर्व) जनम (जन्म में) हौं (मैं) तप (तपस्या) का (की) हीना (हीन)॥",
+            "अब कहु (कहो) राम (हे राम) कवन (कौन) गति (दशा) मोरी (मेरी) तजीले (छोड़ी) बनारस मति (बुद्धि) भई (हुई) थोरी (छोटी)॥",
+            "सकल (सारा) जनम (जन्म) सिवपुरी (काशी) गवाया (बिताया) मरती (मरते) बार (समय) मगहर उठि (उठकर) आया॥",
+            "बहुत बरस (वर्ष) तप (तपस्या) कीया (की) कासी (काशी में) मरन (मरण) भया (हुआ) मगहर कौ (का) बासी (निवासी)॥",
+            "कासी (काशी) मगहर सम (समान) बीचारी (विचारकर) ओछी (छोटी/तुच्छ) भगति (भक्ति) कैसे उतरसि (उतरोगे) पारी (पार)॥",
+            "कहु (कहते हैं) गुरु गजि (उद्घोष करके) सिव (शिव) सबको (सबके) जामै (जमाई/दामाद) मूवा (मर गया) कबीर रमत (रमता हुआ) श्रीरामै (श्रीराम में)॥102॥"
+          ],
+          "english_gloss": [
+            "jyon (as) jal (water) chhodi (leaving) baahar (outside) bhayo (became) meenaa (a fish) poorab (former) janam (birth) haun (I) tap (austerity) kaa (of) heenaa (devoid).",
+            "ab (now) kahu (say) raam (O Ram) kavan (what) gati (state) moree (mine) tajeele (I left) banaaras (Banaras) mati (mind) bhaee (became) thoree (small).",
+            "sakal (the whole) janam (life) sivpuri (Shiva's city) gavaayaa (spent) maratee (of dying) baar (at the time) magahar (Magahar) uthi (rising) aayaa (came).",
+            "bahut (many) baras (years) tap (austerity) keeyaa (practised) kaasee (in Kashi) maran (death) bhaya (became) magahar (Magahar) kau (of) baasee (resident).",
+            "kaasee (Kashi) magahar (Magahar) sam (equal) beechaaree (considering) ochhee (shallow) bhagati (devotion) kaise (how) utarasi (will cross) paaree (to the other shore).",
+            "kahu (says) guru (the Guru) gaji (roaring) siv (Shiva) sabako (of all) jaamai (son-in-law) moovaa (died) kabeer (Kabir) ramat (delighting) shreeraamai (in Shri Ram)."
+          ],
+          "hindi_line_translations": [
+            "जैसे मछली जल छोड़कर बाहर हो गई; पूर्व जन्म में मैं तपस्या से हीन था।",
+            "अब हे राम, कहो मेरी कौन-सी गति होगी? मैंने बनारस छोड़ा, मेरी बुद्धि छोटी हो गई।",
+            "सारा जन्म शिवपुरी काशी में बिताया; मरते समय मगहर उठकर आया।",
+            "बहुत वर्ष काशी में तपस्या की, पर मरण ने मगहर का निवासी बना दिया।",
+            "काशी और मगहर को समान विचारकर तुच्छ भक्ति से कैसे पार होगा?",
+            "गुरु उद्घोष करते हैं—शिव सबके जमाई हैं; कबीर मर गया, श्रीराम में रमता हुआ।"
+          ],
+          "english_line_translations": [
+            "As a fish has left the water and gone outside; in a former birth I was devoid of austerity.",
+            "Now tell me, O Ram, what is my state? I left Banaras and my mind became small.",
+            "I spent my whole life in Shivapuri, Kashi; at the hour of death I rose and came to Magahar.",
+            "For many years I practised austerity in Kashi, but death made me a resident of Magahar.",
+            "Considering Kashi and Magahar equal, how shall shallow devotion cross to the other shore?",
+            "The Guru roars: Shiva is the son-in-law of all; Kabir has died, delighting in Shri Ram."
+          ],
+          "commentary": "यह पद काशी-मगहर की प्रसिद्ध कथा के भीतर जीव की दशा और भक्ति की गहराई पर प्रश्न उठाता है। जीव मछली की तरह जल से बाहर निकलकर तप से वंचित रह गया; जीवनभर काशी में रहकर भी मरण ने मगहर पहुँचा दिया। कबीर कहते हैं कि काशी और मगहर को समान मानकर भी ओछी भक्ति पार नहीं उतरती; सच्चा आश्रय श्रीराम और गुरु-उद्घोषणा है।",
+          "theme": "काशी-मगहर की समता, ओछी भक्ति पर प्रश्न और श्रीराम में रमण",
+          "theme_en": "The Equality of Kashi and Magahar, the Question of Shallow Devotion, and Delight in Shri Ram"
         },
         {
           "composition_id": "pad_parishisht_103",
@@ -31373,7 +31557,34 @@
             "कौन सुघर जो निभौं कहियै। भव भजि जाइ अभय ह्नै रहियै॥",
             "तट तीरथ नहि मन पतियाइ। चार अचार रहे उरझाइ।",
             "पाप पुन्य दुइ एक समान। निज घर पारस तजहु गुन आन॥103॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "ज्योति की जाति (जाति/प्रकार) जाति की ज्योति तितु (उसमें) लागे (लगे हैं) कंचुआ (काँच के मनके) फल मोती॥",
+            "कौन सुघर (सुंदर/कुशल) जो निभौं (निभे/टिके) कहियै (कहा जाए) भव (संसार) भजि (त्यागकर) जाइ (जाकर) अभय (निर्भय) ह्नै (होकर) रहियै (रहा जाए)॥",
+            "तट (तीर) तीरथ (तीर्थ) नहि (नहीं) मन (मन को) पतियाइ (विश्वास दिलाते) चार अचार (आचार) रहे (रहते हैं) उरझाइ (उलझे हुए)॥",
+            "पाप पुन्य (पुण्य) दुइ (दोनों) एक समान निज (अपने) घर (घर में) पारस तजहु (त्यागो) गुन (गुण) आन (अन्य)॥103॥"
+          ],
+          "english_gloss": [
+            "jyoti (light) kee (of) jaati (kind) jaati (kind) kee (of) jyoti (light) titu (in it) laage (are attached) kanchuaa (glass beads) phal (the fruit) moti (pearl).",
+            "kaun (who) sughar (skilful) jo (who) nibhau (endures) kahiyai (can be called) bhav (existence) bhaji (renouncing) jaai (going) abhay (fearless) hnaine (becoming) rahiyai (one should remain).",
+            "tat (banks) teerath (pilgrimages) nahi (do not) man (the mind) patiyaai (give confidence) chaar (four) achaar (codes of conduct) rahe (remain) urajhaai (entangled).",
+            "paap (sin) puny (virtue) dui (both) ek (one) samaan (equal) nij (one's own) ghar (house) paaras (touchstone) tajahu (abandon) gun (qualities) aan (other)."
+          ],
+          "hindi_line_translations": [
+            "ज्योति की जाति और जाति की ज्योति; उसमें काँच के मनके लगे हैं और फल मोती है।",
+            "कौन कुशल है जिसे निभने वाला कहा जाए? संसार को त्यागकर निर्भय होकर रहना चाहिए।",
+            "तीर और तीर्थ मन को विश्वास नहीं दिलाते; चारों आचार उलझे हुए रहते हैं।",
+            "पाप और पुण्य दोनों समान हैं; अपने घर में पारस को त्यागकर अन्य गुण छोड़ो।"
+          ],
+          "english_line_translations": [
+            "Light's kind and kind's light; glass beads are attached in it, and its fruit is pearl.",
+            "Who is so skilful as to be called enduring? Renouncing existence, one should remain fearless.",
+            "Banks and pilgrimages do not reassure the mind; the four codes of conduct remain entangled.",
+            "Sin and virtue are both equal; in your own house is the touchstone—abandon other qualities."
+          ],
+          "commentary": "यह संक्षिप्त पद ज्योति-तत्त्व, निर्भयता और पाप-पुण्य की समता का रहस्योन्मुख वर्णन करता है। काँच के मनकों के बीच मोती जैसा फल पाने की बात आंतरिक ज्योति को पहचानने का संकेत है; तीर्थ और बाह्य आचार मन को स्थिर नहीं करते। जब पाप-पुण्य समान दिखते हैं, तब अपने भीतर के पारस को पहचानकर अन्य गुणों का त्याग ही सार है।",
+          "theme": "ज्योति-तत्त्व, निर्भयता और पाप-पुण्य की समता",
+          "theme_en": "The Essence of Light, Fearlessness, and the Equality of Sin and Virtue"
         },
         {
           "composition_id": "pad_parishisht_126",
@@ -31391,7 +31602,30 @@
             "ना मैं जोग ध्यान चित लाया। बिन बैराग न छूटसि माया॥",
             "कैसे जीवन होइ हमारा। जब न होइ राम नाम अधारा॥",
             "कहु कबीर खोजौं असमान। राम समान न देखौ आन॥126॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "ना (न) मैं (मैंने) जोग (योग) ध्यान चित (चित्त में) लाया बिन (बिना) बैराग (वैराग्य) न (नहीं) छूटसि (छूटती) माया॥",
+            "कैसे जीवन होइ (हो) हमारा जब न होइ (हो) राम नाम अधारा (आधार)॥",
+            "कहु (कहते हैं) कबीर (संत कबीर) खोजौं (खोजता हूँ) असमान (आकाश/असमान) राम समान न (नहीं) देखौ (देखता हूँ) आन (अन्य)॥126॥"
+          ],
+          "english_gloss": [
+            "naa (not) main (I) jog (yoga) dhyaan (meditation) chit (in the mind) laayaa (have brought) bin (without) bairaag (detachment) na (not) chhootasi (is released) maayaa (Maya).",
+            "kaise (how) jeevan (life) hoi (can be) hamaaraa (our) jab (when) na (not) hoi (is) raam (Ram's) naam (name) adhaaraa (support).",
+            "kahu (says) kabeer (Sant Kabir) khojau (I search) asamaan (the sky) raam (Ram) samaan (equal) na (not) dekhau (I see) aan (another)."
+          ],
+          "hindi_line_translations": [
+            "मैंने चित्त में योग या ध्यान नहीं लाया; वैराग्य के बिना माया नहीं छूटती।",
+            "हमारा जीवन कैसे हो, जब राम-नाम का आधार न हो?",
+            "कबीर कहते हैं—मैं आकाश में खोजता हूँ; राम के समान अन्य कोई नहीं दिखता।"
+          ],
+          "english_line_translations": [
+            "I have not brought yoga or meditation to mind; without detachment Maya is not released.",
+            "How can our life be, when Ram's name is not our support?",
+            "Says Kabir: I search the sky; I see none other equal to Ram."
+          ],
+          "commentary": "यह पद साधना की सच्चाई को सरल शब्दों में रखता है। योग-ध्यान का बाहरी अभ्यास नहीं, वैराग्य ही माया से मुक्ति देता है; और जीवन का एकमात्र आधार राम-नाम है। कबीर कहते हैं कि समस्त आकाश में खोजने पर भी राम के समान दूसरा कोई नहीं मिलता।",
+          "theme": "वैराग्य की अनिवार्यता और राम-नाम का एकमात्र आधार",
+          "theme_en": "The Necessity of Detachment and Ram's Name as the Sole Support"
         },
         {
           "composition_id": "pad_parishisht_132",
@@ -31411,7 +31645,38 @@
             "उड़हु न कागा कारे बेग। मिलीजै अपने राम प्यारे॥",
             "कहि कबीर जीवन पद कारन हरि की भक्ति करीजै॥",
             "एक अधार नाम नारायण रसना राम रबीजै॥132॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "पंथ (मार्ग) निहारै (देखती है) कामनी (नारी/प्रेमिका) लोचनि (आँखों में) भरि (भरकर) लेइ (लेती है) उसासा (लंबी साँस)॥",
+            "उर (हृदय) न (नहीं) भीजै (भीगता) पग (पैर) ना (नहीं) खिसै (खिसकते) हरि (हरि के) दर्सन (दर्शन) की आसा (आशा)॥",
+            "उड़हु (उड़ो) न कागा (कौवे) कारे (काले) बेग (शीघ्र) मिलीजै (मिलो) अपने राम (राम से) प्यारे (प्रिय)॥",
+            "कहि (कहते हैं) कबीर (संत कबीर) जीवन (जीवन के) पद (पद/स्थान) कारन (कारण) हरि (हरि की) की भक्ति करीजै (करो)॥",
+            "एक (एकमात्र) अधार (आधार) नाम नारायण रसना (जीभ) राम (राम को) रबीजै (रटे/रमे)॥132॥"
+          ],
+          "english_gloss": [
+            "panth (the path) nihaarai (gazes along) kaamanee (the woman) lochani (with eyes) bhari (filling) lei (takes) usaasaa (a long sigh).",
+            "ur (heart) na (not) bheejai (softens) pag (feet) naa (do not) khisai (slip) hari (Hari's) darsan (vision) kee (of) aasaa (hope).",
+            "udahu (fly) na (O) kaagaa (crow) kaare (black) beg (swiftly) mileejai (meet) apane (our own) raam (Ram) pyaare (beloved).",
+            "kahi (says) kabeer (Sant Kabir) jeevan (of life) pad (the state) kaaran (for the sake of) hari (Hari's) kee (of) bhagati (devotion) kareejai (do).",
+            "ek (one) adhaar (support) naam (the name) naaraayan (Narayana) rasanaa (the tongue) raam (Ram) rabeejai (should repeat)."
+          ],
+          "hindi_line_translations": [
+            "प्रेमिका मार्ग की ओर देखती है और आँखें भरकर लंबी साँस लेती है।",
+            "उसका हृदय नहीं भीगता, पैर नहीं खिसकते; उसे केवल हरि-दर्शन की आशा है।",
+            "हे काले कौवे, शीघ्र उड़ो और हमारे प्रिय राम से मिलो।",
+            "कबीर कहते हैं—जीवन-पद के कारण हरि की भक्ति करो।",
+            "एकमात्र आधार नारायण का नाम है; जीभ से राम को रटो।"
+          ],
+          "english_line_translations": [
+            "The woman gazes along the path, filling her eyes and drawing a long sigh.",
+            "Her heart does not soften, her feet do not slip; her hope is the vision of Hari.",
+            "Fly swiftly, black crow, and meet our beloved Ram.",
+            "Says Kabir: for the sake of the state of life, practise devotion to Hari.",
+            "The one support is the name of Narayana; let the tongue repeat Ram."
+          ],
+          "commentary": "यह पद विरहिणी की प्रतीक्षा और हरि-दर्शन की आशा का मार्मिक चित्र है। वह मार्ग निहारती और लंबी साँसें भरती है, पर हृदय और पैर उसी आशा में स्थिर हैं। काले कौवे को शीघ्र संदेश ले जाने की प्रार्थना और अंत में एकमात्र आधार नारायण-नाम की उपासना—यही कबीर का संदेश है।",
+          "theme": "विरहिणी की प्रतीक्षा, हरि-दर्शन की आशा और नारायण-नाम का आधार",
+          "theme_en": "The Woman's Longing, Hope for Hari's Vision, and the Support of Narayana's Name"
         },
         {
           "composition_id": "pad_parishisht_133",
@@ -31463,6 +31728,161 @@
             "पून्यो पूरा चंद्र अकास। पसरहिं कला सहज परगास॥",
             "आदि अंत मध्य होइ रह्या बीर। सुखसागर महि रमहिं कबीर॥133॥"
           ],
+          "hindi_gloss": [
+            "पंद्रह तिथि (तिथियाँ) सात बार कहि (कहते हैं) कबीर (संत कबीर) उर (हृदय में) वार (प्रहार) न (नहीं) पार (बाहर)॥",
+            "साधक सिद्ध लखै (पहचानें) जौ (यदि) भेउ (भेद/रहस्य) आपे (स्वयं) करता (कर्ता) आपे (स्वयं) देउ (देव)॥",
+            "अम्मावस (अमावस्या) महि (में) आय (आकर) निवारौ (दूर करो) अंतर्यामी (भीतर के जानने वाले) राम (प्रभु) समारहु (स्मरण/स्थापित करो)॥",
+            "जीवत (जीवित रहते) पावहु (पाओ) मोख (मोक्ष) दुबारा (बार-बार) अनभौ (अनुभव किया हुआ) सबद (शब्द) तत्व (तत्त्व) निज (अपना) सारा (संपूर्ण)॥",
+            "चरन (चरण) कमल गोविंद रंग (प्रेम-रंग) लागा (लगा है)॥",
+            "संत (संतों के) प्रसाद (प्रसाद से) भये (हुए) मन निर्मल हरि (हरि के) कीर्तन महिं (में) अनदिन (निरंतर) जागा (जागृत)॥",
+            "परवा (परवाह) प्रीतम (प्रियतम) करहु (करो) बीचार (विचार) घट (शरीर) महिं (में) खेलै (खेलता है) अघट अपार॥",
+            "काल (काल की) कल्पना कदे (कभी) न (नहीं) खाइ (खाए) आदि पुरुष महि (में) रहै (रहे) समाइ (समाया हुआ)॥",
+            "दुतिया (दूजा तिथि) दुइ (दोनों) करि (करके) जानै (जानो) अंग माया ब्रह्म रमै (रमते हैं) सब संग (साथ)॥",
+            "ना (न) ओहु (वह) बढ़ै (बढ़ता है) न घटता जाइ (जाता है) अकुल (कुल-रहित) निरंजन एकै (एक ही) भाइ (प्रकार/भाव)॥",
+            "तृतीया (तीज) तीने (तीनों) सम (समान) करि (करके) ल्यावै (लाओ) आनंद मूल परम पद पावै (पाओ)॥",
+            "साध (साधु) संगति (संगति से) उपजै (उपजता है) बिस्वास (विश्वास) बाहर भीतर सदा प्रगास (प्रकाश)॥",
+            "चौथहि (चौथी तिथि) चंचल मन को गहहु (पकड़ो) काम क्रोध संग (के साथ) कबहु (कभी) न (नहीं) बहहू (बहो)॥",
+            "जल थल माहें (में) आपही (स्वयं ही) आप (स्वयं) आपै (स्वयं) जपहु (जपो) अपना जाप (जप)॥",
+            "पांचे (पाँचवीं तिथि) पंच (पाँच) तत्त (तत्त्वों) बिस्तार (विस्तार) कनक (सोना) कामिनि (स्त्री) जुग (युग) ब्योहार (व्यवहार)॥",
+            "प्रेम सुधा (अमृत) रस पीवै (पीता है) कोई जरा (बुढ़ापा) मरण (मृत्यु) दुख फेरि (फिर) न (नहीं) होई (होता)॥",
+            "छटि (छठी तिथि) षट (छह) चक्र चहूँ (चारों) दिसि (दिशाओं में) धाइ (दौड़ते हैं) बिनु (बिना) परचै (परिचय) नहीं थिरा (स्थिर) रहाइ (रहना)॥",
+            "दुबिधा (द्विविधा) मेटि (मिटाकर) खिमा (क्षमा) गहि (ग्रहण करके) रहहु (रहो) कर्म धर्म की सूल (शूल) न (नहीं) सहहु (सहो)॥",
+            "सातै (सातवीं तिथि) सति (सत्य) करि (करके) बाचा (वचन) जाणि (जानो) आतम (आत्मा) राम (प्रभु) लेहु (लो) परवाणि (प्रमाण/स्वीकृति)॥",
+            "छूटै (छूटता है) संसा (संसार-भ्रम) मिटि (मिटकर) जाहि (जाता है) दुक्ख (दुख) सुन्य (शून्य) सरोवरि (सरोवर में) पावहु (पाओ) सुक्ख (सुख)॥",
+            "अष्टमी (आठवीं तिथि) अष्ट (आठ) धातु (धातुओं) की काया तामहिं (उसी में) अकुल (कुल-रहित) महा (महान) निधि राया (राजा)॥",
+            "गुरु गम (मार्ग) ज्ञान बतावै (बताता है) भेद उलटा (उलटा/अंतर्मुखी) रहै (रहे) अभंग अछेद (अछेद्य)॥",
+            "नौमी (नवमी तिथि) नवै (नौ) द्वार (द्वारों) कौ (का) साधि (साधन करो) बहती (बहती हुई) मनसा (मन/इच्छा) राखहु (रखो) बाँधि (बाँधकर)॥",
+            "लोभ मोह सब बीसरी (बिसरकर) जाहु (जाओ) जुग (युग) जुग (युग) जीवहु (जियो) अमर फल खाहु (खाओ)॥",
+            "दसमी (दसवीं तिथि) दस (दसों) दिसि (दिशाओं में) होइ (होता है) अनंदा (आनंद) छूटै (छूटता है) भर्म (भ्रम) मिलै (मिलता है) गोबिंदा (गोविंद)॥",
+            "ज्योति (प्रकाश) स्वरूप तत्त (तत्त्व) अनूप (अनुपम) अमल (निर्मल) न मल न छाँह (छाया) नहिं (नहीं) धूप॥",
+            "एकादसी (ग्यारहवीं तिथि) एक दिसि (दिशा में) धावै (दौड़ता है) तौ (तो) जोनी (योनि का) संकट बहुरि (फिर) न (नहीं) आवै (आता)॥",
+            "सीतल (शीतल) निर्मल भया (हुआ) सरीरा (शरीर) दूरि (दूर) बतावत (दिखाते हुए) पाया नीरा (निर्मल/निराकार)॥",
+            "बारसि (बारहवीं तिथि) बारहौ (बारह) गवै (गाता है) सूर (सूर्य) अहि (इस) निसि (रात्रि) बाजै (बजता है) अनहद तूर (तूर/नगाड़ा)॥",
+            "देख्या (देखा) तिहूँ (तीनों) लोक (लोकों) का पीउ (प्रिय) अचरज (आश्चर्य) भया (हुआ) जीव ते (से) सीउ (सीवन/संयोग)॥",
+            "तेरसि (तेरहवीं तिथि) तेरह अगम बखाणि (वर्णन करो) अर्द्ध (आधे) अर्द्ध (आधे) बिच (बीच) सम (समान) पहिचाणि (पहचानो)॥",
+            "नीच ऊँच नह (नहीं) मान (मान/भेद) प्रमान (प्रमाण) ब्यापक (व्यापक) राम (प्रभु) सकल (सब) सामान (सामान/वस्तु)॥",
+            "चौदसि (चौदहवीं तिथि) चौदह लोक (लोकों) मझारि (के बीच) रोम रोम महि (में) बसहिं (बसते हैं) मुरारि॥",
+            "सत (सत्य) संतोष का धरहु (धारण करो) धियान (ध्यान) कथनी (वाणी में) कथियै (कहो) ब्रह्म गियान (ज्ञान)॥",
+            "पून्यो (पूर्णिमा) पूरा चंद्र (चंद्रमा) अकास (आकाश) पसरहिं (फैलती हैं) कला (कलाएँ) सहज परगास (प्रकाश)॥",
+            "आदि अंत मध्य होइ (होकर) रह्या (रहा) बीर (वीर/बीज) सुखसागर महि (में) रमहिं (रमते हैं) कबीर (संत कबीर)॥133॥"
+          ],
+          "english_gloss": [
+            "pandrah (fifteen) tithi (lunar days) saat (seven) baar (times) kahi (says) kabeer (Sant Kabir) ur (in the heart) vaar (strike) na (not) paar (beyond).",
+            "saadhak (the seeker) siddh (the adept) lakhai (may discern) jau (if) bheu (the secret) aape (himself) karataa (the Creator) aape (himself) deu (the Lord).",
+            "ammaavas (new moon) mahi (on) aay (coming) nivaarau (remove) antaryaamee (the indwelling knower) raam (the Lord) samaarahu (enshrine).",
+            "jeevat (while living) paavahu (attain) mokh (liberation) dubaaraa (again and again) anabhau (the realised) sabad (Word) tattv (essence) nij (one's own) saaraa (whole).",
+            "charan (feet) kamal (lotus) govind (Govind) rang (love's colour) laagaa (has attached).",
+            "sant (saints') prasaad (grace) bhaye (became) man (mind) nirmal (pure) hari (Hari's) keertan (kirtan) mahin (in) anadin (ceaselessly) jaagaa (awake).",
+            "paravaa (care) preetam (of the Beloved) karahu (take) beechaar (thought) ghat (in the body) mahin (within) khelai (plays) aghat (the unbounded) apaar (Infinite).",
+            "kaal (of death) kalpanaa (the thought) kade (ever) na (not) khaai (consume) aadi (Primal) purush (Person) mahi (in) rahai (remain) samaai (absorbed).",
+            "dutiyaa (second lunar day) dui (the two) kari (making) jaanai (know) ang (as limbs) maayaa (Maya) brahm (Brahman) ramai (play) sab (all) sang (together).",
+            "naa (neither) ohu (he) badhai (increases) na (nor) ghatataa (decreases) jaai (goes) akul (the familyless) niranjan (Stainless One) ekai (one) bhaai (in form).",
+            "triteeyaa (third lunar day) teene (the three) sam (equal) kari (making) lyaavai (bring) aanand (bliss) mool (the root) param (supreme) pad (state) paavai (attain).",
+            "saadh (saints') sangati (company) upajai (arises) bisvaas (faith) baahar (outside) bheetar (inside) sadaa (always) pragaas (light).",
+            "chauthahi (fourth lunar day) chanchal (restless) man (mind) ko (take hold of) gahahu (seize) kaam (desire) krodh (anger) sang (with) kabahu (ever) na (not) bahahoo (flow along).",
+            "jal (water) thal (land) maahen (in) aapahi (Himself) aap (alone) aapai (yourself) japahu (repeat) apanaa (your own) jaap (mantra).",
+            "paanche (fifth lunar day) panch (five) tatt (elements) bistaar (expansion) kanak (gold) kaamini (woman) jug (the age's) byohaar (transaction).",
+            "prem (love) sudhaa (nectar) ras (juice) peevai (drinks) koee (whoever) jaraa (old age) maran (death) dukh (sorrow) pheri (again) na (not) hoee (becomes).",
+            "chhati (sixth lunar day) shat (six) chakr (chakras) chahun (in all four) disi (directions) dhaai (run) binu (without) parachai (realisation) naheen (no) thiraa (steady) rahaai (abiding).",
+            "dubidhaa (duality) meti (removing) khimaa (patience) gahi (holding) rahahu (remain) karm (karma) dharm (dharma) kee (of) sool (stake) na (not) sahahu (endure).",
+            "saatai (seventh lunar day) sati (truth) kari (making) baachaa (speech) jaaani (know) aatam (the Self) raam (the Lord) lehu (take) paravaani (as warrant).",
+            "chhootai (is released) sansaa (worldly entanglement) miti (dissolving) jaahi (goes) dukkh (suffering) sunya (void) sarovari (lake) paavahu (find) sukh (happiness).",
+            "ashtamee (eighth lunar day) asht (eight) dhaatu (elements') kee (of) kaayaa (body) taamahin (in it) akul (the familyless) mahaa (great) nidhi (treasure) raayaa (King).",
+            "guru (the Guru's) gam (way) gyaan (knowledge) bataavai (shows) bhed (the mystery) ulataa (inverted) rahai (remains) abhang (unbroken) achhed (indivisible).",
+            "naumee (ninth lunar day) navai (nine) dvaar (doors) kau (of) saadhi (master) bahatee (flowing) manasaa (mind) raakhahu (keep) baandhi (bound).",
+            "lobh (greed) moh (delusion) sab (all) beesaree (forgotten) jaahu (go) jug (age after age) jug (age) jeevahu (live) amar (immortal) phal (fruit) khaahu (eat).",
+            "dasamee (tenth lunar day) das (ten) disi (directions) hoi (becomes) anandaa (bliss) chhootai (released) bharm (delusion) milai (met) gobindaa (Govind).",
+            "jyoti (light) svaroop (form) tatt (essence) anoop (incomparable) amal (stainless) na (nor) mal (stain) na (neither) chhaanh (shade) nahin (nor) dhoop (sunshine).",
+            "ekaadasee (eleventh lunar day) ek (one) disi (direction) dhaavai (runs) tau (then) jonee (womb's) sankat (peril) bahuri (again) na (not) aavai (comes).",
+            "seetal (cool) nirmal (pure) bhaya (became) sareeraa (the body) doori (far) bataavat (showing) paayaa (found) neeraa (the Stainless One).",
+            "baarasi (twelfth lunar day) baarahau (twelve) gavai (sing) soor (suns) ahi (this) nisi (night) baajai (sounds) anahad (unstruck) toor (trumpet).",
+            "dekhyaa (seen) tihun (of the three) lok (worlds) kaa (of) peehu (Beloved) acharaj (wonder) bhaya (occurred) jeev (the creature) te (with) seeu (seam/union).",
+            "terasi (thirteenth lunar day) terah (thirteen) agam (unattainable) bakhaani (proclaim) ardh (half) ardh (half) bich (between) sam (equal) pahichhaani (recognise).",
+            "neech (low) oonch (high) nah (no) maan (regard) pramaan (authority) byaapak (pervading) raam (the Lord) sakal (all) saamaan (things).",
+            "chaudasi (fourteenth lunar day) chaudah (fourteen) lok (worlds) majhaari (in the midst) rom (hair) rom (by hair) mahi (in) basahin (dwells) muraari (Murari).",
+            "sat (truth) santosh (contentment) kaa (of) dharahu (hold) dhiyaan (meditation) kathanee (in speech) kathiyai (speak) brahm (Brahman) giyaan (knowledge).",
+            "poonayo (full moon) pooraa (full) chandr (moon) akaas (sky) pasarahin (spread) kalaa (phases) sahaj (natural) paragaas (radiance).",
+            "aadi (beginning) ant (end) madhy (middle) hoi (being) rahyaa (remains) beer (the Seed) sukhasagar (ocean of bliss) mahi (in) ramahin (delights) kabeer (Sant Kabir)."
+          ],
+          "hindi_line_translations": [
+            "पंद्रह तिथियाँ सात बार; कबीर कहते हैं—हृदय में प्रहार करो, बाहर नहीं।",
+            "साधक और सिद्ध यदि रहस्य पहचानें, तो कर्ता भी स्वयं है और देव भी स्वयं।",
+            "अमावस्या में आकर दूषण दूर करो; भीतर के जानने वाले राम को हृदय में बसाओ।",
+            "जीवित रहते हुए बार-बार मोक्ष पाओ; अनुभूत शब्द-तत्त्व ही अपना संपूर्ण सार है।",
+            "गोविंद के कमल-चरणों में प्रेम-रंग लग गया है।",
+            "संतों के प्रसाद से मन निर्मल हो गया है; हरि-कीर्तन में वह निरंतर जागृत है।",
+            "प्रियतम की परवाह करो और विचार करो; शरीर के भीतर अघट-अपार खेलता है।",
+            "काल की कल्पना तुम्हें कभी न खाए; आदि पुरुष में समाये रहो।",
+            "दूजा तिथि पर दोनों को अंगरूप जानो; माया और ब्रह्म सबके साथ रमते हैं।",
+            "वह न बढ़ता है, न घटता है; अकुल निरंजन एक ही प्रकार से है।",
+            "तीज पर तीनों को समान करके लाओ; आनंद-मूल परम पद पाओ।",
+            "साधु-संगति से विश्वास उपजता है; बाहर और भीतर सदा प्रकाश है।",
+            "चौथी तिथि पर चंचल मन को पकड़ो; काम और क्रोध के साथ कभी न बहो।",
+            "जल और थल में वह स्वयं ही है; तुम स्वयं अपना जप जपो।",
+            "पाँचवीं तिथि पर पाँच तत्त्वों का विस्तार है; सोना और स्त्री युग का व्यवहार है।",
+            "कोई प्रेम-अमृत का रस पीता है; उसे फिर बुढ़ापा और मृत्यु का दुख नहीं होता।",
+            "छठी तिथि पर छहों चक्र चारों दिशाओं में दौड़ते हैं; बिना परिचय स्थिर नहीं रहा जाता।",
+            "द्विविधा मिटाकर क्षमा धारण करो; कर्म-धर्म की शूल न सहो।",
+            "सातवीं तिथि पर सत्य वचन जानो; आत्मा-राम को प्रमाण स्वीकार करो।",
+            "संसार-भ्रम छूट जाता है और दुख मिट जाता है; शून्य सरोवर में सुख पाओ।",
+            "आठवीं तिथि पर आठ धातुओं की काया होती है; उसी में अकुल महानिधि राजा है।",
+            "गुरु-मार्ग का ज्ञान भेद बताता है; उलटा रहकर अभंग और अछेद्य रहो।",
+            "नवमी पर नौ द्वारों को साधो; बहती मन-इच्छा को बाँधकर रखो।",
+            "लोभ और मोह सब बिसरकर चले जाओ; युग-युग जियो और अमर फल खाओ।",
+            "दसवीं तिथि पर दसों दिशाओं में आनंद होता है; भ्रम छूटता है और गोविंद मिलते हैं।",
+            "प्रकाश-स्वरूप अनुपम तत्त्व अमल है, न मल है, न छाँह और न धूप।",
+            "एकादशी पर एक दिशा में दौड़ो; तब योनि का संकट फिर नहीं आता।",
+            "शरीर शीतल और निर्मल हो गया; दूर दिखाते हुए निर्मल निराकार को पाया।",
+            "बारहवीं तिथि पर बारह सूर्य गाते हैं; इस रात अनहद तूर बजता है।",
+            "तीनों लोकों का प्रिय देखा; आश्चर्य हुआ कि जीव उससे सीवन की तरह जुड़ा है।",
+            "तेरहवीं तिथि पर तेरह अगम बातों का वर्णन करो; आधे-आधे के बीच समानता पहचानो।",
+            "नीच-ऊँच का मान या प्रमाण नहीं; व्यापक राम ही सब सामान हैं।",
+            "चौदहवीं तिथि पर चौदह लोकों के मध्य; रोम-रोम में मुरारि बसते हैं।",
+            "सत्य और संतोष का ध्यान धरो; वाणी से ब्रह्म-ज्ञान कहो।",
+            "पूर्णिमा पर पूरा चंद्र आकाश में है; उसकी कलाएँ सहज प्रकाश में फैलती हैं।",
+            "आदि, अंत और मध्य में वह वीर/बीज होकर रहा है; सुखसागर में कबीर रमते हैं।"
+          ],
+          "english_line_translations": [
+            "Fifteen lunar days, seven times over; says Kabir: strike within the heart, not merely outside.",
+            "If the seeker and the adept discern the secret, the Creator is Himself and the Lord is Himself.",
+            "At the new moon come and remove impurity; enshrine the indwelling Lord Ram within.",
+            "Attain liberation again and again while living; the realised Word is the essence, your own totality.",
+            "The colour of love has taken hold at Govind's lotus feet.",
+            "By the grace of saints the mind has become pure; in Hari's kirtan it is ceaselessly awake.",
+            "Take thought for the Beloved; within the body plays the unbounded Infinite.",
+            "May the thought of death never consume you; remain absorbed in the Primal Person.",
+            "On the second lunar day, know the two as limbs; Maya and Brahman play together with all.",
+            "He neither increases nor decreases; the familyless Stainless One is one in form.",
+            "On the third, bring the three into equality; attain the root of bliss, the supreme state.",
+            "From the company of saints faith arises; outside and inside there is always light.",
+            "On the fourth, seize the restless mind; never flow along with desire and anger.",
+            "In water and on land He is Himself alone; repeat your own mantra yourself.",
+            "On the fifth, the five elements expand; gold and woman are the age's transactions.",
+            "Whoever drinks the nectar-juice of love is not again touched by old age and death.",
+            "On the sixth, the six chakras run in all four directions; without realisation there is no steady abiding.",
+            "Removing duality, hold to patience; do not endure the stake of karma and dharma.",
+            "On the seventh, know truthful speech as truth; accept the Self-Ram as your warrant.",
+            "Worldly entanglement is released and suffering dissolves; find happiness in the lake of the void.",
+            "On the eighth, the body is of eight elements; in it dwells the familyless King, the great treasure.",
+            "The Guru's way of knowledge reveals the mystery; remaining inverted, one is unbroken and indivisible.",
+            "On the ninth, master the nine doors; keep the flowing mind bound.",
+            "Greed and delusion are all forgotten and gone; live age after age and eat the immortal fruit.",
+            "On the tenth, there is bliss in the ten directions; delusion is released and Govind is met.",
+            "Of the form of light, the essence is incomparable; stainless, without stain, neither shade nor sunshine.",
+            "On the eleventh, one runs in one direction; then the peril of the womb comes no more.",
+            "The body has become cool and pure; showing it far away, one has found the Stainless One.",
+            "On the twelfth, twelve suns sing; on this night the unstruck trumpet sounds.",
+            "I have seen the Beloved of the three worlds; a wonder has occurred—the creature is joined to Him.",
+            "On the thirteenth, proclaim the thirteen unattainable mysteries; recognise equality between the two halves.",
+            "There is no regard or authority for low and high; the pervading Ram is all things.",
+            "On the fourteenth, in the midst of the fourteen worlds; Murari dwells in every hair.",
+            "Hold meditation on truth and contentment; speak Brahman-knowledge in speech.",
+            "At full moon the full moon is in the sky; its phases spread in natural radiance.",
+            "In beginning, end and middle He remains as the Seed; Kabir delights in the ocean of bliss."
+          ],
+          "commentary": "यह विस्तृत पद पंद्रह तिथियों के क्रम में साधना की आंतरिक यात्रा का वर्णन करता है। अमावस्या से पूर्णिमा तक माया-ब्रह्म की एकता, इंद्रिय-संयम, गुरु-ज्ञान, शून्य-सरोवर और रोम-रोम में व्याप्त मुरारि का क्रमिक अनुभव खुलता है। कबीर बार-बार हृदय में प्रहार, उलटी दृष्टि और सहज प्रकाश पर बल देते हैं; अंत में आदि-अंत-मध्य में स्थित बीज को पहचानकर सुखसागर में रमण ही पूर्णता है।",
+          "theme": "पंद्रह तिथियों की साधना-यात्रा और आदि-अंत-मध्य में व्याप्त राम का अनुभव",
+          "theme_en": "The Fifteen-Tithi Journey of Practice and the Realisation of Ram Pervading Beginning, End and Middle",
           "notes": [
             {
               "kind": "tipani",
@@ -31490,7 +31910,42 @@
             "जुग जुग जीवो मेरी अबकी धरी॥",
             "कहु कबीर जब लहुरी आई बड़ी का सुहाग टरो।",
             "लहुरी संग भई अब मेरे जेठी और धरो॥135॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "पहिली (पहली) कुरूप कुजाति (नीच जाति) कुलक्खनी (कुलचरित्र-हीन) साहुरै (ससुराल में) पेइयै (भेजने पर) बुरी॥",
+            "अब की (वाली) सरूप (रूपवती) सुजाति सुलक्खनी (सुलक्षणा) सहजे (सहज ही) उदरधरी (गर्भ धारण करने वाली)॥",
+            "भत्ती (भाँति/रीति) सरी (सारी) मुई (मर गई) मेरी पहली बरी (वधू/स्त्री)॥",
+            "जुग (युग) जुग (युग) जीवो (जियो) मेरी अबकी (अब की) धरी (धरमपत्नी)॥",
+            "कहु (कहते हैं) कबीर (संत कबीर) जब लहुरी (छोटी/युवा) आई बड़ी का सुहाग (सौभाग्य) टरो (टल गया)॥",
+            "लहुरी (छोटी) संग (के साथ) भई (हो गई) अब मेरे (मेरी) जेठी (बड़ी/ज्येष्ठ) और धरो (धरी हुई)॥135॥"
+          ],
+          "english_gloss": [
+            "pahilee (the first) kuroop (ugly) kujaati (low-born) kulakkhani (of bad character) saahurai (to the in-laws) peiyai (being sent) buree (bad).",
+            "ab (now) kee (the present one) saroop (beautiful) sujaati (well-born) sulakkhani (virtuous) sahaje (naturally) udaradharee (womb-bearing).",
+            "bhattee (ways) saree (all) muee (died) meree (my) pahilee (first) baree (bride).",
+            "jug (age) jug (after age) jeevo (live) meree (my) abakee (present) dharee (wife).",
+            "kahu (says) kabeer (Sant Kabir) jab (when) lahuree (the younger) aaee (came) baree (the elder) kaa (of) suhaag (marital bliss) taro (passed away).",
+            "lahuree (the younger) sang (with) bhaee (became) ab (now) mere (my) jethee (elder) aur (and) dharo (held)."
+          ],
+          "hindi_line_translations": [
+            "पहली वधू कुरूप, नीच जाति की, कुलचरित्र-हीन और ससुराल भेजने पर बुरी थी।",
+            "अब वाली रूपवती, सुजाति, सुलक्षणा और सहज ही गर्भ धारण करने वाली है।",
+            "मेरी पहली वधू अपनी सारी रीतियों सहित मर गई।",
+            "हे मेरी अब की धर्मपत्नी, युग-युग तक जियो।",
+            "कबीर कहते हैं—जब छोटी वाली आई, तो बड़ी का सौभाग्य टल गया।",
+            "छोटी अब मेरे साथ ज्येष्ठ हो गई है और दूसरी धरी हुई है।"
+          ],
+          "english_line_translations": [
+            "The first bride was ugly, low-born, of bad character, and bad when sent to her in-laws.",
+            "The present one is beautiful, well-born, virtuous, and naturally womb-bearing.",
+            "My first bride died with all her ways.",
+            "Live age after age, my present wife.",
+            "Says Kabir: when the younger came, the elder's marital bliss passed away.",
+            "The younger has now become my elder, and another is held beside her."
+          ],
+          "commentary": "यह पद पहली और अब की वधू की तुलना में आत्मा की दशा-परिवर्तन की ओर संकेत करता है। पहली वधू कुरूप, कुजाति और दुःशील बताई गई है, जबकि अब वाली रूपवती, सुजाति और सुलक्षणा है। कबीर यह भी कहते हैं कि नई के आने पर पुरानी का सौभाग्य टल गया और अब वही ज्येष्ठ हो गई—यह रूपक साधना में पुराने भाव के मिटने और नए सहज भाव के प्रकट होने का संकेत देता है।",
+          "theme": "पहली और नई वधू के रूपक में भाव-परिवर्तन",
+          "theme_en": "The Parable of the First and New Bride as a Transformation of Inner State"
         },
         {
           "composition_id": "pad_parishisht_137",
@@ -31510,7 +31965,38 @@
             "इस माटी महि पवन समाया। झूठा परपंच जोरि चलाया॥",
             "किनहू लाख पाँच की जोरी। अंत की बाट गगरिया फोरी॥",
             "कहि कबीर इक नीवौ सारी। खिन महि बिनसि जाइ अहंकारी॥137॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "पानी (जल) मैला माटी (मिट्टी) गोरी (गोरी/सुंदर) इस माटी (मिट्टी) को (की) पुतरी (पुतली) जोरी (जोड़ी गई)॥",
+            "मैं नाहीं (नहीं हूँ) कछु (कुछ) आहि (है) न (नहीं) मोरा (मेरा) तन (शरीर) धन सब रस (सार) गोबिंद (गोविंद) तोरा (तेरा)॥",
+            "इस माटी (मिट्टी) महि (में) पवन (वायु/प्राण) समाया झूठा परपंच जोरि (जोड़कर) चलाया॥",
+            "किनहू (किसी ने) लाख पाँच की जोरी (जोड़ी) अंत की बाट गगरिया (घड़ा) फोरी (फोड़ दिया)॥",
+            "कहि (कहते हैं) कबीर (संत कबीर) इक (एक) नीवौ (नींव) सारी खिन (क्षण) महि (में) बिनसि (नष्ट होकर) जाइ (जाता है) अहंकारी॥137॥"
+          ],
+          "english_gloss": [
+            "paanee (water) mailaa (dirty) maatee (clay) gorree (fair) is (this) maatee (clay) ko (of) putaree (a doll) joree (was made).",
+            "main (I) naaheen (am not) kachhu (anything) aahi (is) na (not) moraa (mine) tan (body) dhan (wealth) sab (all) ras (essence) gobind (Govind) toraa (yours).",
+            "is (this) maatee (clay) mahi (in) pavan (breath) samaayaa (entered) jhoothaa (false) parapanch (worldly show) jori (joining) chalaayaa (set moving).",
+            "kinahoo (someone) laakh (lakh) paanch (five) kee (of) joree (a pair) ant (end) kee (of) baat (path) gagariyaa (pot) phoree (is broken).",
+            "kahi (says) kabeer (Sant Kabir) ik (one) neevau (foundation) saaree (the whole) khin (in an instant) mahi (within) binasi (perishing) jaai (goes) ahankaaree (the egoist)."
+          ],
+          "hindi_line_translations": [
+            "जल मैला है, मिट्टी गोरी है; इसी मिट्टी की एक पुतली जोड़ी गई।",
+            "मैं कुछ नहीं हूँ, कुछ मेरा नहीं; शरीर, धन और सारा रस हे गोविंद, तेरा है।",
+            "इस मिट्टी में प्राण-वायु समाई और झूठा परपंच जोड़कर चलाया गया।",
+            "किसी ने लाख और पाँच की जोड़ी बनाई; अंत की बाट पर घड़ा फोड़ दिया जाता है।",
+            "कबीर कहते हैं—सारी रचना की एक ही नींव है; अहंकारी क्षण भर में नष्ट हो जाता है।"
+          ],
+          "english_line_translations": [
+            "Water is dirty and clay is fair; from this clay a doll was fashioned.",
+            "I am nothing, nothing is mine; body, wealth and all essence, O Govind, are yours.",
+            "Into this clay breath entered, and false worldly show was joined and set moving.",
+            "Someone made a pair of a lakh and five; at the end of the path the pot is broken.",
+            "Says Kabir: one foundation underlies the whole; in an instant the egoist perishes."
+          ],
+          "commentary": "यह पद मिट्टी की पुतली, प्राण-वायु और अंत में घड़ा फूटने के रूपक से शरीर की नश्वरता दिखाता है। जल मैला और मिट्टी गोरी होने पर भी इस शरीर में कुछ भी अपना नहीं—तन, धन और सारा रस गोविंद का है। झूठे परपंच और अहंकार की रचना क्षण भर में मिट जाती है; केवल एक नींव स्थायी है।",
+          "theme": "मिट्टी की पुतली की नश्वरता और गोविंद का स्वामित्व",
+          "theme_en": "The Transience of the Clay Doll and Govind's Ownership of All"
         },
         {
           "composition_id": "pad_parishisht_138",
