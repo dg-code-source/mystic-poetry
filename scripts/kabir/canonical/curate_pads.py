@@ -22,9 +22,9 @@ order 1..17 and keep their legacy UIDs and curated work metadata, including
 the legacy raag-level summary translations. The grouped Pad-Parishisht work
 ``kabir_pad_18`` carries all 49 unique pads in ascending pad-number order with
 their canonical raw lines, sources, note metadata, and frontmatter. Its fresh
-glosses, translations, and commentary are authored in Step 3.8; until a
-composition is present in ``AUTHORED_PP_UNIQUE`` its line-content arrays are
-deliberately absent rather than filled with placeholders.
+glosses, translations, commentary, and work metadata are authored in Step 3.8
+in five reviewed batches of at most 10 compositions each; every line has
+aligned Hindi/English content and no placeholders.
 
 No published data or Markdown content is modified. Re-running the module must
 produce byte-identical JSON.
@@ -60,6 +60,9 @@ from scripts.kabir.canonical import (
 )
 from scripts.kabir.canonical import (
     pad_parishisht_content_batch_4 as _PP_BATCH_4,
+)
+from scripts.kabir.canonical import (
+    pad_parishisht_content_batch_5 as _PP_BATCH_5,
 )
 from scripts.kabir.canonical import migrate_curated as M  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
@@ -118,12 +121,13 @@ EXPECTED_SUHO_APPENDIX_LINE_COUNT = 36
 # Batch 2: pads 31, 33, 36, 42, 58, 71, 77, 86, 88, 91 (60 lines).
 # Batch 3: pads 93, 98, 101, 102, 103, 126, 132, 133, 135, 137 (94 lines).
 # Batch 4: pads 138, 139, 140, 143, 145, 148, 149, 157, 160, 161 (74 lines).
-EXPECTED_AUTHORED_PP_COMPOSITION_COUNT = 40
-EXPECTED_AUTHORED_PP_LINE_COUNT = 294
+# Batch 5: pads 166, 172, 173, 176, 187, 189, 198, 210, 220 (45 lines).
+EXPECTED_AUTHORED_PP_COMPOSITION_COUNT = 49
+EXPECTED_AUTHORED_PP_LINE_COUNT = 339
 EXPECTED_PENDING_PP_COMPOSITION_COUNT = (
     EXPECTED_PP_COMPOSITION_COUNT - EXPECTED_AUTHORED_PP_COMPOSITION_COUNT
 )
-EXPECTED_AUTHORED_PP_WORK_COUNT = 0
+EXPECTED_AUTHORED_PP_WORK_COUNT = 1
 EXPECTED_PENDING_PP_WORK_COUNT = (
     EXPECTED_PP_WORK_COUNT - EXPECTED_AUTHORED_PP_WORK_COUNT
 )
@@ -273,8 +277,11 @@ AUTHORED_PP_UNIQUE: dict[str, dict[str, Any]] = {
     **_PP_BATCH_2.AUTHORED_PP_UNIQUE,
     **_PP_BATCH_3.AUTHORED_PP_UNIQUE,
     **_PP_BATCH_4.AUTHORED_PP_UNIQUE,
+    **_PP_BATCH_5.AUTHORED_PP_UNIQUE,
 }
-PP_UNIQUE_WORK_METADATA: dict[str, Any] | None = None
+PP_UNIQUE_WORK_METADATA: dict[str, Any] = dict(
+    _PP_BATCH_5.PP_UNIQUE_WORK_METADATA
+)
 
 EXPECTED_SUMMARY = {
     "works": EXPECTED_WORK_COUNT,
@@ -1366,6 +1373,17 @@ def _build_pp_work(
                 raise CuratedPadError(
                     f"PP unique work metadata {field} must be non-empty"
                 )
+        for field, lang in (
+            ("theme", "hi"),
+            ("theme_en", "en"),
+            ("commentary", "hi"),
+        ):
+            _validate_quality_line(
+                where="PP unique work metadata",
+                field=field,
+                text=metadata[field],
+                lang=lang,
+            )
         tags = metadata.get("tags")
         if (
             not isinstance(tags, list)
@@ -1935,7 +1953,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             f"({summary['works']} works; {summary['compositions']} compositions; "
             f"{summary['main_lines']} lines; {summary['notes']} notes; "
             f"{summary['variants']} variants; "
-            f"{summary['pending_content_compositions']} PP pads pending 3.8) "
+            f"{summary['pending_content_compositions']} PP pads pending) "
             f"-> {OUTPUT_PATH}"
         )
         return 0
@@ -1947,7 +1965,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         f"{summary['main_lines']} lines; {summary['gv_compositions']} GV pads; "
         f"{summary['parishisht_unique_compositions']} unique PP pads; "
         f"{summary['notes']} notes; {summary['variants']} variants; "
-        f"{summary['pending_content_compositions']} PP pads pending 3.8) "
+        f"{summary['pending_content_compositions']} PP pads pending) "
         f"-> {OUTPUT_PATH}"
     )
     return 0
