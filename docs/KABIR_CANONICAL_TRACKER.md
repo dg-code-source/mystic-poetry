@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 3 in progress (`8/11` steps; `25/42` total); Step 3.8 Parishisht unique content complete (49/49 PP pads authored, 339/339 lines; `kabir_pad_18` now `new_authored`)
+- **Overall state:** Phase 3 in progress (`9/11` steps; `26/42` total); Step 3.9 popular dohas scope labeling complete (84/84 legacy dohas preserved with supplemental scope metadata outside canonical counts)
 - **Current phase:** Phase 3 — Curated content migration and completion
-- **Current step:** `3.8` complete (`[x]`); next step `3.9` popular dohas scope labeling
-- **Step status:** `3.1`–`3.8` `[x]` done; `3.9`–`3.11` `[ ]` pending
-- **Next action:** complete Step 3.9 by preserving all 84 popular doha records/content and adding/verifying supplemental scope metadata outside canonical counts
+- **Current step:** `3.9` complete (`[x]`); next step `3.10` staged content gap audit
+- **Step status:** `3.1`–`3.9` `[x]` done; `3.10`–`3.11` `[ ]` pending
+- **Next action:** run Step 3.10 staged content gap audit over the joined 563-work canonical candidate, verify every main verse line has aligned hi/en glosses/translations with zero placeholders/circular glosses/Devanagari in English, and fix any gaps before Checkpoint 3
 - **Blockers:** none
 - **Last updated:** 2026-12-30
-- **Working tree note:** Step 3.8 completion files committed/pushed: `scripts/kabir/canonical/pad_parishisht_content_batch_5.py`, `scripts/kabir/canonical/curate_pads.py`, `scripts/kabir/canonical/tests/test_curate_pads.py`, `data/kabir/canonical/curated/pads.json`, `docs/KABIR_CANONICAL_TRACKER.md`; raw collections, reconciliation artifact, migration map, and published data/content untouched
+- **Working tree note:** Step 3.9 completion files committed/pushed: `scripts/kabir/canonical/curate_dohas.py`, `scripts/kabir/canonical/tests/test_curate_dohas.py`, `data/kabir/canonical/curated/popular_dohas.json`, `docs/KABIR_CANONICAL_TRACKER.md`; raw collections, reconciliation artifact, migration map, and published data/content untouched
 
 ### Pause / Resume Protocol
 
@@ -40,11 +40,11 @@
 | Phase 0 — Foundation | 4 | 4 | Complete — committed/pushed |
 | Phase 1 — Source extraction | 9 | 9 | Complete — committed/pushed; checkpoint 1 awaiting review |
 | Phase 2 — Reconciliation & census | 4 | 4 | Complete — committed/pushed; Checkpoint 2 awaiting user review |
-| Phase 3 — Curated content migration/completion | 8 | 11 | In progress — Step 3.8 complete |
+| Phase 3 — Curated content migration/completion | 9 | 11 | In progress — Step 3.9 complete |
 | Phase 4 — Staged build & parity | 0 | 5 | Pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **25** | **42** | **Phase 3 in progress (3.1–3.8 complete)** |
+| **Total** | **26** | **42** | **Phase 3 in progress (3.1–3.9 complete)** |
 
 ---
 
@@ -226,6 +226,16 @@
 - **Batch 5 authored content:** fresh aligned glosses/translations (45 values per field) plus commentary/theme/theme_en for pads 166, 172, 173, 176, 187, 189, 198, 210, 220 and PP unique work metadata (`theme`, `theme_en`, `commentary`, `tags`) in `scripts/kabir/canonical/pad_parishisht_content_batch_5.py`; merged into `AUTHORED_PP_UNIQUE` and `PP_UNIQUE_WORK_METADATA`, expected counts raised to 49 compositions / 339 lines and 1 authored work; tests updated for batch 5 IDs, 49/339 totals, `new_authored` work metadata, and work/content tamper coverage.
 - **Batch 5 / Step 3.8 final result and verification:** 49/49 PP compositions complete (339/339 lines), 0 pending; `kabir_pad_18` has `content_origin: new_authored` with authored work theme/theme_en/commentary/tags; pad 133 retains 36 main lines and its 1 preserved `tipani` note; summary reports `authored_new_works: 1`, `pending_authored_works: 0`, `authored_pp_compositions: 49`, `pending_pp_compositions: 0`, `content_complete_compositions: 453`, `pending_content_compositions: 0`, and 3,246 aligned content values per line field. Focused `test_curate_pads` **22 OK**; full canonical suite **218 OK (expected failures=3)**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); direct-path and module `curate_pads --check` PASS; all prior curate/migrate `--check` PASS; `py_compile`/`git diff --check` PASS; baseline published hashes and 6 content Markdown baselines unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines, 0 failing). Step 3.8 complete; next Step 3.9.
 
+### Step 3.9 — Popular dohas scope labeling (complete)
+
+**Generator:** `scripts/kabir/canonical/curate_dohas.py` · **Artifact:** `data/kabir/canonical/curated/popular_dohas.json` (SHA-256 `41e57fdf9857f5e798ea8487c6adb89e044489f82e588ac8c63c6729e60f1a55`; deterministic rerun byte-identical and `--check` PASS) · **Tests:** `scripts/kabir/canonical/tests/test_curate_dohas.py` (16 tests)
+
+- **Inputs pinned:** legacy baseline `data/kabir/kabir_data.json` (`77c103f2…`; 84 dohas / 168 lines), `data/kabir/canonical/migration_map.json` (`d60e105c…`), and raw `data/kabir/canonical/raw/popular_dohas.json` (`3c70c5ae…`); all hashes/counts verified before build, published data/content untouched.
+- **Output scope and inventory:** 84 works / 84 compositions / 168 lines; every work and composition carries `scope: supplemental_popular`; document labels `scope_label_hi: "पूरक/प्रचलित दोहे"`, `scope_label_en: "Supplemental Popular Dohas"`, `selection_note: "Popular selection (curated, not complete/exhaustive)"`; summary reports `canonical_works: 0` and `supplemental_popular_works: 84`, keeping all 84 outside canonical counts and matching the frozen census.
+- **Content preservation:** all 84 legacy doha UIDs/metadata (`title`, `theme`, `theme_en`, `first_line`, `commentary`, `tags`) and raw line text preserved verbatim; legacy Hindi/English glosses and whole-work translations converted to aligned per-line arrays with `translation_hindi`/`translation_english` mirrors verified identical; work-level content arrays intentionally live on each single composition; no notes/variants/attribution/editorial extras added.
+- **Quality and validation:** legacy/raw/migration exact-match checks and tamper rejection; every one of 168 lines has non-empty aligned `hindi_gloss`, `english_gloss`, `hindi_line_translations`, and `english_line_translations`; zero placeholders, circular glosses, or Devanagari in English; calculator summary counts match 168 per field.
+- **Verification:** focused `test_curate_dohas` **16 OK**; full canonical suite **234 OK (expected failures=3)**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`reconciliation.json` SHA-256 `3dd4815e…` unchanged); direct-path and module `curate_dohas --check` PASS; all curate/migrate `--check` PASS; `py_compile`/`git diff --check` PASS; baseline published hashes and 6 content Markdown baselines unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines, 0 failing). Step 3.9 complete; next Step 3.10 staged content gap audit.
+
 ---
 
 ## Checklist
@@ -268,7 +278,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - [x] **3.6** Ramaini content batch A: Granth Bavani, Satpadi, Badi Ashtapadi authored cleanly.
 - [x] **3.7** Ramaini content batch B: Dupadi, Ashtapadi, Barahpadi, Chaupadi authored cleanly.
 - [x] **3.8** Parishisht unique content: all 49 unique PP pads (339 lines) authored in five recorded batches of ≤10 compositions, with `kabir_pad_18` work metadata and `new_authored` origin.
-- [ ] **3.9** Popular dohas: preserve 84 content, verify supplemental scope metadata, outside canonical counts.
+- [x] **3.9** Popular dohas: preserve 84 content, verify supplemental scope metadata, outside canonical counts (`curate_dohas.py`; 84 works/168 lines; 0 canonical; all `supplemental_popular`).
 - [ ] **3.10** Staged content gap audit: all main verse lines validated; fix gaps before checkpoint.
 - [ ] **3.11** Checkpoint 3: content completion/migration verified, committed/pushed, stop for user review.
 
@@ -331,3 +341,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-30 | 3.8 (batch 3) | In progress | Authored fresh content for 10 unique PP compositions (pads 93, 98, 101, 102, 103, 126, 132, 133, 135, 137; 94 lines, including 36-line pad 133 with its preserved `tipani` note) in `scripts/kabir/canonical/pad_parishisht_content_batch_3.py`; merged into `curate_pads.py` (expected counts 30/220), updated `test_curate_pads.py` (batch 3 IDs, 30/220 totals, 19 pending, 3,127 per field, pending tamper target `pad_parishisht_138`), and regenerated `data/kabir/canonical/curated/pads.json` SHA-256 `3ef303af916de16355565f4ee68c3b1eb5876b2ca33a3b6220c7971a0076abdf` (`--check` PASS). Verification: focused **21 OK**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); all curate/migrate `--check` PASS; `py_compile`/`git diff --check` PASS; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed batch 3; next batch 4 (19 PP pads pending). |
 | 2026-12-30 | 3.8 (batch 4) | In progress | Authored fresh content for 10 unique PP compositions (pads 138, 139, 140, 143, 145, 148, 149, 157, 160, 161; 74 lines) in `scripts/kabir/canonical/pad_parishisht_content_batch_4.py`; merged into `curate_pads.py` (expected counts 40/294), updated `test_curate_pads.py` (batch 4 IDs, 40/294 totals, 9 pending, 3,201 per field, pending tamper target `pad_parishisht_166`), and regenerated `data/kabir/canonical/curated/pads.json` SHA-256 `926421b0add56646fb74293b9ce08a3a72c2db69e0997073ac10c55fdc834892` (`--check` PASS). Verification: focused **21 OK**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); all curate/migrate `--check` PASS; `py_compile`/`git diff --check` PASS; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed batch 4; next final batch 5 (9 PP pads pending). |
 | 2026-12-30 | 3.8 (batch 5 / complete) | Done | Authored fresh content for final 9 unique PP compositions (pads 166, 172, 173, 176, 187, 189, 198, 210, 220; 45 lines) and work metadata (`theme`, `theme_en`, `commentary`, `tags`) in `scripts/kabir/canonical/pad_parishisht_content_batch_5.py`; merged into `curate_pads.py` (expected counts 49/339, 1 authored work), made `kabir_pad_18` `new_authored` with metadata and quality validation, updated `test_curate_pads.py` to 22 tests (batch 5 IDs, 49/339 totals, work metadata/tamper checks), and regenerated `data/kabir/canonical/curated/pads.json` SHA-256 `87faa90d99b3849f0d3121df76ac63dde8c793be222eb2f5847aba205024509a` (`--check` PASS). All 49 PP pads / 339 lines complete; pad 133 retains its note; summary shows 0 pending and 3,246 values per line field. Verification: focused **22 OK**; full canonical suite **218 OK (expected failures=3)**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); all curate/migrate `--check` PASS; `py_compile`/`git diff --check` PASS; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed Step 3.8; next Step 3.9. |
+| 2026-12-30 | 3.9 | Done | Added `scripts/kabir/canonical/curate_dohas.py` (pinned legacy/migration/raw verification, deterministic 84-work 168-line builder, supplemental scope labeling/validation, strict legacy/raw/migration parity and quality gates, direct-path/module CLI) and `scripts/kabir/canonical/tests/test_curate_dohas.py` (16 tests incl. pins, 84/168 counts, scope/canonical exclusion, exact legacy preservation, quality gates, tamper rejection, artifact determinism, both CLI paths); generated `data/kabir/canonical/curated/popular_dohas.json` SHA-256 `41e57fdf9857f5e798ea8487c6adb89e044489f82e588ac8c63c6729e60f1a55` (deterministic rerun byte-identical, `--check` PASS). All 84 works/compositions/168 lines `supplemental_popular`, canonical_works 0, all legacy metadata/glosses/translations preserved aligned with mirrors; verification: focused **16 OK**; full canonical suite **234 OK (expected failures=3)**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); all curate/migrate `--check` PASS; `py_compile`/`git diff --check` PASS; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed Step 3.9; next Step 3.10. |
