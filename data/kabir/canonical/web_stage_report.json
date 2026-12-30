@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "generator": "scripts.kabir.canonical.publish_web_stage",
+  "report": "web_stage_report",
+  "source": {
+    "path": "data/kabir/canonical/kabir_canonical.json",
+    "sha256": "e980aeaf71e544c95304468712f06b1bc137b92225c19c1d700c22e1af702b66"
+  },
+  "stage_dir": "data/kabir/canonical/staged",
+  "outputs": {
+    "kabir_data_json": {
+      "path": "data/kabir/canonical/staged/kabir_data.json",
+      "sha256": "aabd6be1b83f463af67ed849800ccd24a90b605a2142957b54af6ce81f18587c",
+      "bytes": 18885810
+    },
+    "kabir_data_js": {
+      "path": "data/kabir/canonical/staged/kabir_data.js",
+      "sha256": "46beba0f7aed8d084500c994ff6c1075bb90238aa24980fb68ca609043dcc9a4",
+      "bytes": 18885911
+    },
+    "kabir_manifest_js": {
+      "path": "data/kabir/canonical/staged/kabir_manifest.js",
+      "sha256": "9596715e8cd7d575c785e1f6985876218fafa8616c83a33bdfa509e9d65726f7",
+      "bytes": 503894
+    }
+  },
+  "totals": {
+    "works": 563,
+    "compositions": 1746,
+    "main_lines": 7752,
+    "notes": 209,
+    "variants": 141,
+    "editorial_frontmatter_entries": 4
+  },
+  "works_by_genre": {
+    "shabad": 150,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 7,
+    "sakhi": 59,
+    "pad": 18
+  },
+  "compositions_by_genre": {
+    "shabad": 150,
+    "salok": 245,
+    "doha": 84,
+    "ramaini": 7,
+    "sakhi": 807,
+    "pad": 453
+  },
+  "main_lines_by_genre": {
+    "shabad": 1689,
+    "salok": 490,
+    "doha": 168,
+    "ramaini": 541,
+    "sakhi": 1618,
+    "pad": 3246
+  },
+  "notes_by_genre": {
+    "shabad": 1,
+    "salok": 1,
+    "doha": 0,
+    "ramaini": 0,
+    "sakhi": 177,
+    "pad": 30
+  },
+  "variants_by_genre": {
+    "shabad": 0,
+    "salok": 0,
+    "doha": 0,
+    "ramaini": 0,
+    "sakhi": 137,
+    "pad": 4
+  },
+  "works_by_scope": {
+    "canonical_core": 476,
+    "parishisht_unique": 1,
+    "supplemental_sggs_appendix": 2,
+    "supplemental_popular": 84
+  },
+  "compositions_by_scope": {
+    "canonical_core": 1611,
+    "parishisht_unique": 49,
+    "supplemental_sggs_appendix": 2,
+    "supplemental_popular": 84
+  },
+  "main_lines_by_scope": {
+    "canonical_core": 7241,
+    "parishisht_unique": 339,
+    "supplemental_sggs_appendix": 4,
+    "supplemental_popular": 168
+  },
+  "works_by_content_origin": {
+    "legacy_migrated": 554,
+    "new_authored": 9
+  },
+  "genre_labels": {
+    "shabad": "शब्द",
+    "salok": "सलोक",
+    "doha": "दोहा",
+    "ramaini": "रमैणी",
+    "sakhi": "साखी अंग",
+    "pad": "पद राग"
+  },
+  "checks": {
+    "canonical_source_pinned": true,
+    "data_js_json_exact_parity": true,
+    "manifest_js_payload_valid": true,
+    "manifest_data_uid_parity": true,
+    "manifest_order_matches_data": true,
+    "counts_match_frozen_census": true,
+    "genre_labels_accurate": true,
+    "line_arrays_aligned": true,
+    "manifest_counts_match_works": true,
+    "notes_variants_match_census": true
+  }
+}
