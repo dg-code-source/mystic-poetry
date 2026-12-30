@@ -1,0 +1,377 @@
+{
+  "report": "content_gap_audit",
+  "schema_version": "1.0",
+  "generator": "scripts.kabir.canonical.audit_content_gaps",
+  "source_snapshot": {
+    "curated": [
+      {
+        "genre": "shabad",
+        "path": "data/kabir/canonical/curated/shabads.json",
+        "sha256": "97bb9026fa895ae2702f79fffe745dd6c148f882c665e15823b4f07b100e033d"
+      },
+      {
+        "genre": "salok",
+        "path": "data/kabir/canonical/curated/saloks.json",
+        "sha256": "6a45dc6c9eeab5898e616270a9389082ad91aab13efe5df2b94983992c400171"
+      },
+      {
+        "genre": "doha",
+        "path": "data/kabir/canonical/curated/popular_dohas.json",
+        "sha256": "41e57fdf9857f5e798ea8487c6adb89e044489f82e588ac8c63c6729e60f1a55"
+      },
+      {
+        "genre": "ramaini",
+        "path": "data/kabir/canonical/curated/ramainis.json",
+        "sha256": "038e3206b70307d08b7f078e85c93c9abae4bad36482357690595883d948a5c3"
+      },
+      {
+        "genre": "sakhi",
+        "path": "data/kabir/canonical/curated/sakhis.json",
+        "sha256": "9b82b8896b2c554bb3d345064031cfa784aef64c35da221b559f1602771e9c0a"
+      },
+      {
+        "genre": "pad",
+        "path": "data/kabir/canonical/curated/pads.json",
+        "sha256": "87faa90d99b3849f0d3121df76ac63dde8c793be222eb2f5847aba205024509a"
+      }
+    ],
+    "raw": [
+      {
+        "file": "sggs_shabads.json",
+        "collection": "sggs_shabad",
+        "path": "data/kabir/canonical/raw/sggs_shabads.json",
+        "sha256": "3465eab877b23388b0ebccd842328b64604f8781e00b7ac3e4bf61b8b22dfd4b"
+      },
+      {
+        "file": "sggs_saloks.json",
+        "collection": "sggs_salok",
+        "path": "data/kabir/canonical/raw/sggs_saloks.json",
+        "sha256": "4a6eac70a900d8f0448c0f311325d309118a7678b7ce5759bcee0c666c9b2d82"
+      },
+      {
+        "file": "granthavali_pads.json",
+        "collection": "gv_pad",
+        "path": "data/kabir/canonical/raw/granthavali_pads.json",
+        "sha256": "1d98d9f5d8791f8ec9b3551147ff83c1232208b6827782a7c9ddd09cec0bd0b7"
+      },
+      {
+        "file": "granthavali_sakhis.json",
+        "collection": "gv_sakhi",
+        "path": "data/kabir/canonical/raw/granthavali_sakhis.json",
+        "sha256": "2c68ab579fcd21a46183a4324e081647b5ba5b7926cb6b177c520d446a9935ec"
+      },
+      {
+        "file": "granthavali_ramainis.json",
+        "collection": "gv_ramaini",
+        "path": "data/kabir/canonical/raw/granthavali_ramainis.json",
+        "sha256": "554e015adb47dd86d9aa9252b10f95ee26cc7cfa0fc032e6dd0a396dfcbe875f"
+      },
+      {
+        "file": "pad_parishisht.json",
+        "collection": "pad_parishisht",
+        "path": "data/kabir/canonical/raw/pad_parishisht.json",
+        "sha256": "fa093b8c92d0f84c1ae42621e29121fffcb5616cf3c51bc834a763fa447cbda2"
+      },
+      {
+        "file": "sakhi_parishisht.json",
+        "collection": "sakhi_parishisht",
+        "path": "data/kabir/canonical/raw/sakhi_parishisht.json",
+        "sha256": "3e3da7ac0af998c266e36ce8c8d6c44e9668d347b65484fa469a6ec4eb42d1f0"
+      },
+      {
+        "file": "popular_dohas.json",
+        "collection": "popular_doha",
+        "path": "data/kabir/canonical/raw/popular_dohas.json",
+        "sha256": "3c70c5aefe812aadd0cb099ab89af0122170810eae2c8f82c5403390cc0afd88"
+      }
+    ],
+    "reconciliation": {
+      "path": "data/kabir/canonical/reconciliation.json",
+      "sha256": "3dd4815e4cd3f1a1102250b8a45b6e5603df09be2273751bbc9c445e702419dd"
+    }
+  },
+  "genres": [
+    {
+      "genre": "shabad",
+      "path": "data/kabir/canonical/curated/shabads.json",
+      "works": 150,
+      "compositions": 150,
+      "main_lines": 1689,
+      "notes": 1,
+      "variants": 0,
+      "editorial_frontmatter_entries": 0,
+      "content_complete_compositions": 150,
+      "pending_content_compositions": 0,
+      "line_field_counts": {
+        "hindi_gloss": 1689,
+        "english_gloss": 1689,
+        "hindi_line_translations": 1689,
+        "english_line_translations": 1689
+      },
+      "work_scopes": {
+        "canonical_core": 150,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "composition_scopes": {
+        "canonical_core": 150,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "main_line_scopes": {
+        "canonical_core": 1689,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      }
+    },
+    {
+      "genre": "salok",
+      "path": "data/kabir/canonical/curated/saloks.json",
+      "works": 245,
+      "compositions": 245,
+      "main_lines": 490,
+      "notes": 1,
+      "variants": 0,
+      "editorial_frontmatter_entries": 0,
+      "content_complete_compositions": 245,
+      "pending_content_compositions": 0,
+      "line_field_counts": {
+        "hindi_gloss": 490,
+        "english_gloss": 490,
+        "hindi_line_translations": 490,
+        "english_line_translations": 490
+      },
+      "work_scopes": {
+        "canonical_core": 243,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 2,
+        "supplemental_popular": 0
+      },
+      "composition_scopes": {
+        "canonical_core": 243,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 2,
+        "supplemental_popular": 0
+      },
+      "main_line_scopes": {
+        "canonical_core": 486,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 4,
+        "supplemental_popular": 0
+      }
+    },
+    {
+      "genre": "doha",
+      "path": "data/kabir/canonical/curated/popular_dohas.json",
+      "works": 84,
+      "compositions": 84,
+      "main_lines": 168,
+      "notes": 0,
+      "variants": 0,
+      "editorial_frontmatter_entries": 0,
+      "content_complete_compositions": 84,
+      "pending_content_compositions": 0,
+      "line_field_counts": {
+        "hindi_gloss": 168,
+        "english_gloss": 168,
+        "hindi_line_translations": 168,
+        "english_line_translations": 168
+      },
+      "work_scopes": {
+        "canonical_core": 0,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 84
+      },
+      "composition_scopes": {
+        "canonical_core": 0,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 84
+      },
+      "main_line_scopes": {
+        "canonical_core": 0,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 168
+      }
+    },
+    {
+      "genre": "ramaini",
+      "path": "data/kabir/canonical/curated/ramainis.json",
+      "works": 7,
+      "compositions": 7,
+      "main_lines": 541,
+      "notes": 0,
+      "variants": 0,
+      "editorial_frontmatter_entries": 1,
+      "content_complete_compositions": 7,
+      "pending_content_compositions": 0,
+      "line_field_counts": {
+        "hindi_gloss": 541,
+        "english_gloss": 541,
+        "hindi_line_translations": 541,
+        "english_line_translations": 541
+      },
+      "work_scopes": {
+        "canonical_core": 7,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "composition_scopes": {
+        "canonical_core": 7,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "main_line_scopes": {
+        "canonical_core": 541,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      }
+    },
+    {
+      "genre": "sakhi",
+      "path": "data/kabir/canonical/curated/sakhis.json",
+      "works": 59,
+      "compositions": 807,
+      "main_lines": 1618,
+      "notes": 177,
+      "variants": 137,
+      "editorial_frontmatter_entries": 1,
+      "content_complete_compositions": 807,
+      "pending_content_compositions": 0,
+      "line_field_counts": {
+        "hindi_gloss": 1618,
+        "english_gloss": 1618,
+        "hindi_line_translations": 1618,
+        "english_line_translations": 1618
+      },
+      "work_scopes": {
+        "canonical_core": 59,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "composition_scopes": {
+        "canonical_core": 807,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "main_line_scopes": {
+        "canonical_core": 1618,
+        "parishisht_unique": 0,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      }
+    },
+    {
+      "genre": "pad",
+      "path": "data/kabir/canonical/curated/pads.json",
+      "works": 18,
+      "compositions": 453,
+      "main_lines": 3246,
+      "notes": 30,
+      "variants": 4,
+      "editorial_frontmatter_entries": 2,
+      "content_complete_compositions": 453,
+      "pending_content_compositions": 0,
+      "line_field_counts": {
+        "hindi_gloss": 3246,
+        "english_gloss": 3246,
+        "hindi_line_translations": 3246,
+        "english_line_translations": 3246
+      },
+      "work_scopes": {
+        "canonical_core": 17,
+        "parishisht_unique": 1,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "composition_scopes": {
+        "canonical_core": 404,
+        "parishisht_unique": 49,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      },
+      "main_line_scopes": {
+        "canonical_core": 2907,
+        "parishisht_unique": 339,
+        "supplemental_sggs_appendix": 0,
+        "supplemental_popular": 0
+      }
+    }
+  ],
+  "totals": {
+    "works": 563,
+    "compositions": 1746,
+    "main_lines": 7752,
+    "notes": 209,
+    "variants": 141,
+    "editorial_frontmatter_entries": 4,
+    "content_complete_compositions": 1746,
+    "pending_content_compositions": 0,
+    "line_field_counts": {
+      "hindi_gloss": 7752,
+      "english_gloss": 7752,
+      "hindi_line_translations": 7752,
+      "english_line_translations": 7752
+    },
+    "work_scopes": {
+      "canonical_core": 476,
+      "parishisht_unique": 1,
+      "supplemental_sggs_appendix": 2,
+      "supplemental_popular": 84
+    },
+    "composition_scopes": {
+      "canonical_core": 1611,
+      "parishisht_unique": 49,
+      "supplemental_sggs_appendix": 2,
+      "supplemental_popular": 84
+    },
+    "main_line_scopes": {
+      "canonical_core": 7241,
+      "parishisht_unique": 339,
+      "supplemental_sggs_appendix": 4,
+      "supplemental_popular": 168
+    },
+    "raw_records": 2110,
+    "raw_main_lines": 9536,
+    "raw_notes": 209,
+    "raw_variants": 141,
+    "linked_raw_only_records": 364,
+    "linked_raw_only_main_lines": 1784,
+    "linked_raw_only_by_collection": {
+      "pad_parishisht": 172,
+      "sakhi_parishisht": 192
+    }
+  },
+  "checks": {
+    "schema_valid": true,
+    "unique_ids": true,
+    "census_matches_frozen": true,
+    "census_matches_reconciliation": true,
+    "compositions_present": true,
+    "line_counts_aligned": true,
+    "line_content_nonempty": true,
+    "no_placeholders": true,
+    "no_circular_glosses": true,
+    "no_english_devanagari": true,
+    "english_has_latin": true,
+    "structural_markers_excluded": true,
+    "notes_variants_isolated": true,
+    "raw_line_parity": true,
+    "raw_record_partition": true,
+    "summaries_consistent": true,
+    "popular_dohas_outside_canonical": true,
+    "no_pending_content": true
+  },
+  "issues": [],
+  "ok": true
+}
