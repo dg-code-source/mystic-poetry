@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 3 complete (`11/11` steps; `28/42` total); Checkpoint 3 verified, committed/pushed; **awaiting user review before Phase 4**
-- **Current phase:** Phase 3 — Curated content migration and completion (complete)
-- **Current step:** `3.11` Checkpoint 3 complete (`[x]`); next phase `4.1` pending after user approval
-- **Step status:** `3.1`–`3.11` `[x]` done
-- **Next action:** **stop for user review** of migrated content, newly authored translations, and staged gap audit; on approval start Phase 4.1 joined canonical dataset build
+- **Overall state:** Phase 4 in progress (`1/5` steps; `29/42` total); Phase 3 complete and Checkpoint 3 approved; executing continuously within Phase 4 per user directive, stopping at Checkpoint 4.5 for review
+- **Current phase:** Phase 4 — Staged canonical build and parity checks (in progress)
+- **Current step:** `4.1` complete (`[x]`); next `4.2` pending
+- **Step status:** `4.1` `[x]` done; `4.2`–`4.5` `[ ]` pending
+- **Next action:** continue Step 4.2 — stage `kabir_data.json`, `kabir_data.js`, and `kabir_manifest.js` under staging from canonical JSON and verify JS/JSON/manifest parity/counts
 - **Blockers:** none
 - **Last updated:** 2026-12-30
-- **Working tree note:** Step 3.11 checkpoint tracker committed/pushed; latest code commit `85ff8ab feat(kabir): complete Phase 3.10 staged content gap audit` on `origin/main`; working tree clean; curated/raw/reconciliation/migration artifacts and published data/content untouched
+- **Working tree note:** Step 4.1 builder, tests, canonical artifact, and tracker updated together; published data/content untouched; artifacts remain on `origin/main` after step commit
 
 ### Pause / Resume Protocol
 
@@ -41,10 +41,10 @@
 | Phase 1 — Source extraction | 9 | 9 | Complete — committed/pushed; checkpoint 1 awaiting review |
 | Phase 2 — Reconciliation & census | 4 | 4 | Complete — committed/pushed; Checkpoint 2 awaiting user review |
 | Phase 3 — Curated content migration/completion | 11 | 11 | Complete — committed/pushed; Checkpoint 3 awaiting user review |
-| Phase 4 — Staged build & parity | 0 | 5 | Pending |
+| Phase 4 — Staged build & parity | 1 | 5 | In progress — 4.1 complete; 4.2–4.5 pending |
 | Phase 5 — Publish & verification | 0 | 5 | Pending |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **28** | **42** | **Phase 3 complete (3.1–3.11); Checkpoint 3 awaiting user review** |
+| **Total** | **29** | **42** | **Phase 4 in progress (4.1 complete; 4.2–4.5 pending); Checkpoint 4 stops for review** |
 
 ---
 
@@ -301,7 +301,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 4 — Staged canonical build and parity checks
 
-- [ ] **4.1** Build joined canonical dataset with provenance/notes/variants/attribution/scope; deterministic validate.
+- [x] **4.1** Build joined canonical dataset with provenance/notes/variants/attribution/scope; deterministic validate.
 - [ ] **4.2** Stage web data + manifest from canonical JSON; verify JS/JSON/manifest parity and frozen counts.
 - [ ] **4.3** Stage Markdown volumes with corrected titles/intros/counts/footnotes; no stale claims.
 - [ ] **4.4** Legacy UID compatibility/alias map validation; no broken anchors/links.
@@ -361,3 +361,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-30 | 3.9 | Done | Added `scripts/kabir/canonical/curate_dohas.py` (pinned legacy/migration/raw verification, deterministic 84-work 168-line builder, supplemental scope labeling/validation, strict legacy/raw/migration parity and quality gates, direct-path/module CLI) and `scripts/kabir/canonical/tests/test_curate_dohas.py` (16 tests incl. pins, 84/168 counts, scope/canonical exclusion, exact legacy preservation, quality gates, tamper rejection, artifact determinism, both CLI paths); generated `data/kabir/canonical/curated/popular_dohas.json` SHA-256 `41e57fdf9857f5e798ea8487c6adb89e044489f82e588ac8c63c6729e60f1a55` (deterministic rerun byte-identical, `--check` PASS). All 84 works/compositions/168 lines `supplemental_popular`, canonical_works 0, all legacy metadata/glosses/translations preserved aligned with mirrors; verification: focused **16 OK**; full canonical suite **234 OK (expected failures=3)**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); all curate/migrate `--check` PASS; `py_compile`/`git diff --check` PASS; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed Step 3.9; next Step 3.10. |
 | 2026-12-30 | 3.10 | Done | Added `scripts/kabir/canonical/audit_content_gaps.py` (deterministic joined-candidate audit across 6 curated + 8 raw + reconciliation: census/scope/summary/schema/unique-ID, raw line and notes/variants parity, raw-only 364 partition, 1,746 complete compositions, 7,752 aligned non-empty hi/en glosses+translations, placeholder/template/circular/Devanagari/Latin/structural-marker gates, popular-doha scope, direct-path/module CLI with `--check`) and `scripts/kabir/canonical/tests/test_audit_content_gaps.py` (11 tests incl. frozen inventory, snapshot pins, independent quality scan, grouped tamper rejection, determinism, CLI/temp modes); generated `data/kabir/canonical/content_gap_audit.json` SHA-256 `0d9c5782cdc18c05c9dfa05d2fcc4182e262f2dab0d59017d8cc3f0bd4b1070f` (deterministic rerun byte-identical, `--check` PASS; 18/18 checks true, 0 issues; 563 works/1,746 comps/7,752 lines/209 notes/141 variants; 1,746 complete/0 pending). No gaps found; curated/raw/reconciliation/migration artifacts and published content unchanged. Verification: focused **11 OK**; full canonical suite **245 OK (expected failures=3)**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); all six curate `--check`, `migrate_curated --check`, `audit_content_gaps --check` PASS; `py_compile`/`git diff --check` PASS; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed Step 3.10; next Step 3.11 Checkpoint 3. |
 | 2026-12-30 | 3.11 | Done | Checkpoint 3 verified: Step 3.10 commit `85ff8ab` on `origin/main` (remote main matches), working tree clean; `audit_content_gaps --check` PASS (563 works/1,746 compositions/7,752 main lines; 1,746 complete/0 pending; 18/18 checks; 0 issues; report `0d9c5782…`); all six curated hashes, reconciliation `3dd4815e…`, migration map `d60e105c…` unchanged; `migrate_curated --check` PASS (562 legacy works; 8,333 targets; 7,218 mapped; 574 raw-only); full canonical suite 245 OK (expected failures=3) and focused gap-audit 11 OK recorded from Step 3.10; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines, 0 failing). Phase 3 complete (11/11; 28/42); committed/pushed checkpoint tracker; **stopped for user review before Phase 4**. |
+| 2026-12-30 | 4.1 | Done | Added `scripts/kabir/canonical/build_canonical.py` (pinned curated/raw/reconciliation snapshot; schema/raw/curated/census validation; deterministic genre/work/composition ordering; unique work UIDs/composition IDs; raw line/notes/variants/sources/metadata parity; normalized scope/notes/variants/attribution/provenance fields; 4 attributed saloks; 364 raw-only excluded records accounted; frozen census/volume/alias checks; direct-path/module CLI with `--check`) and `scripts/kabir/canonical/tests/test_build_canonical.py` (14 tests incl. frozen contract, provenance/parity, tamper rejection, deterministic artifact pin, CLI/temp modes); generated `data/kabir/canonical/kabir_canonical.json` SHA-256 `e980aeaf71e544c95304468712f06b1bc137b92225c19c1d700c22e1af702b66` (563 works; 1,746 compositions; 7,752 main lines; 209 notes; 141 variants; 4 frontmatter entries; deterministic rerun byte-identical and `--check` PASS across `PYTHONHASHSEED` values/direct/module paths). Verification: focused **14 OK**; full canonical suite **259 OK (expected failures=3)**; `extract_sources` audit PASS (aggregate `f1291373…` unchanged); `reconcile` PASS (`3dd4815e…` unchanged); all six curate `--check`, `migrate_curated --check`, `audit_content_gaps --check`, `build_canonical --check` PASS; `py_compile`/`git diff --check` PASS; baseline published/content hashes unchanged; `audit_all_translations.py --poet kabir --summary` PASS (562 works, 10,824 lines). Committed/pushed Step 4.1; next Step 4.2. |
