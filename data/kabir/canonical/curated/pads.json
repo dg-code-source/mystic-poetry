@@ -39,17 +39,17 @@
     "migrated_legacy_works": 17,
     "authored_new_works": 0,
     "pending_authored_works": 1,
-    "authored_pp_compositions": 30,
-    "pending_pp_compositions": 19,
-    "content_complete_compositions": 434,
-    "pending_content_compositions": 19,
+    "authored_pp_compositions": 40,
+    "pending_pp_compositions": 9,
+    "content_complete_compositions": 444,
+    "pending_content_compositions": 9,
     "editorial_frontmatter_entries": 2,
     "notes": 30,
     "variants": 4,
-    "hindi_gloss_lines": 3127,
-    "english_gloss_lines": 3127,
-    "hindi_line_translation_lines": 3127,
-    "english_line_translation_lines": 3127
+    "hindi_gloss_lines": 3201,
+    "english_gloss_lines": 3201,
+    "hindi_line_translation_lines": 3201,
+    "english_line_translation_lines": 3201
   },
   "works": [
     {
@@ -32018,7 +32018,46 @@
             "पंच तत्तु मिलि दान निबेरहिं टाडा उतरो पारा॥",
             "कहत कबीर सुनहु रे संतहु अब ऐसी बनि आई॥",
             "घाटी चढ़त बैल इक थाका चलो गोनि छिटकाई॥138॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "पाप पुन्य (पुण्य) दोइ (दो) बैल बिसाहे (जोड़े/चलाए) पवन (प्राण/वायु) पूँजी परगास्यो (प्रकट हुई)॥",
+            "तृष्णा (लालसा) गूणि (बोझ) भरी घट (शरीर/मन) भीतर इन बिधि (प्रकार) टाँड (टाँड़/पहाड़) बिसाह्यो (चढ़ाया)॥",
+            "ऐसा नायक (संचालक) राम हमारा सकल (सारे) संसार कियो (किया) बंजारा (बंजारा/व्यापारी)॥",
+            "काम क्रोध दुइ (दो) भये (हुए) जगाती (जगाने वाले) मन तरंग (तरंगों) बटवारा (बँटवारा)॥",
+            "पंच (पाँच) तत्तु (तत्त्व) मिलि (मिलकर) दान (दान/कर) निबेरहिं (निपटाते हैं) टाडा (टाँड़ा) उतरो पारा (पार)॥",
+            "कहत (कहते हैं) कबीर (संत कबीर) सुनहु (सुनो) रे (हे) संतहु (संतों) अब ऐसी बनि (बनाकर) आई॥",
+            "घाटी चढ़त (चढ़ते) बैल इक (एक) थाका (थक गया) चलो गोनि (हाँक/चाबुक) छिटकाई (छिटकाकर)॥138॥"
+          ],
+          "english_gloss": [
+            "paap (sin) puny (virtue) doi (two) bail (oxen) bisaahe (yoked) pavan (breath) poonjee (capital) paragaasyo (manifested).",
+            "trisnaa (craving) gooni (load) bharee (filled) ghat (body) bheetar (inside) in (by this) bidhi (manner) taand (hill) bisaahyo (loaded on).",
+            "aisaa (such) naayak (driver) raam (Ram) hamaaraa (our) sakal (whole) sansaar (world) kiyo (made) banjaaraa (a trader).",
+            "kaam (desire) krodh (anger) dui (two) bhaye (became) jagaatee (the goads) man (mind's) tarang (waves) batavaaraa (division).",
+            "panch (five) tatt (elements) mili (joining) daan (toll) niberahin (settle) taadaa (the hill-pass) utaro (descend) paaraa (across).",
+            "kahat (says) kabeer (Sant Kabir) sunahu (listen) re (O) santahu (saints) ab (now) aisee (such) bani (having become) aaee (has come).",
+            "ghaatee (valley) chadhat (climbing) bail (the ox) ik (one) thaakaa (wearied) chalo (move on) goni (with the goad) chhitkaai (urging forward)."
+          ],
+          "hindi_line_translations": [
+            "पाप और पुण्य रूपी दो बैल जोड़े गए हैं और प्राण की पूँजी प्रकट हुई है।",
+            "लालसा का बोझ शरीर के भीतर भरा है और इस प्रकार टाँड़ चढ़ाया गया है।",
+            "ऐसा संचालक हमारा राम है, जिसने सारे संसार को बंजारा बना दिया।",
+            "काम और क्रोध दो जगाने वाले बन गए और मन की तरंगों में बँटवारा हो गया।",
+            "पाँचों तत्त्व मिलकर दान-कर निपटाते हैं, फिर टाँड़ से उतरकर पार हो जाओ।",
+            "कबीर कहते हैं—हे संतों, सुनो, अब ऐसी ही स्थिति बन आई है।",
+            "घाटी चढ़ते समय एक बैल थक गया है; चाबुक छिटकाकर उसे आगे चलाओ।"
+          ],
+          "english_line_translations": [
+            "Sin and virtue have been yoked as two oxen, and the capital of breath has manifested.",
+            "The load of craving is filled within the body, and in this manner it has been loaded onto the hill.",
+            "Such is our driver Ram, who has made the whole world a trader.",
+            "Desire and anger have become the two goads, and division arises among the mind's waves.",
+            "The five elements together pay the toll and settle it; then descend the pass and cross over.",
+            "Says Kabir: listen, O saints, such is how things have now become.",
+            "Climbing the valley, one ox has grown weary; move on, urging it with the goad."
+          ],
+          "commentary": "यह पद बैलगाड़ी के रूपक में शरीर, प्राण और कर्म-भार का वर्णन करता है। पाप-पुण्य दो बैल हैं, प्राण पूँजी है और तृष्णा का भार भीतर भरा हुआ है; काम-क्रोध मन की तरंगों को बाँटते हैं। राम यदि संचालक हैं तो संसार स्वयं एक बंजारा बन जाता है; पाँचों तत्त्व कर चुकाते हैं और कबीर संतों को चाबुक लगाकर इस टाँड़ को पार करने का संदेश देते हैं।",
+          "theme": "पाप-पुण्य के बैल, तृष्णा-भार और राम-संचालित संसार का रूपक",
+          "theme_en": "The Parable of Sin and Virtue as Oxen, the Load of Craving, and the World Driven by Ram"
         },
         {
           "composition_id": "pad_parishisht_139",
@@ -32042,7 +32081,54 @@
             "लोचा सम सरिहहु ब्योहारा। तत्तु बिचारि क्या अवर बिचारा॥",
             "अप तेज वायु पृथवी अकासा। ऐसी रहनि रहौ हरि पासा॥",
             "कहै कबीर निरंजन ध्यावौ। तित घर जाहु जि बहुरि न आवौ॥139॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "पंड (पंडित/शरीर) मुए (मरने पर) जिउ (जीव) किहि (किस) घर जाता सबद (शब्द) अतीत अनाहद राता (राता/मग्न)॥",
+            "जिन (जिन्होंने) राम जान्या (जाना) तिन्ही (उन्हीं) पछान्या (पहचाना) ज्यों (जैसे) गूँगे साकर (शर्करा) मन मान्या (माना)॥",
+            "ऐसा ज्ञान कथै (कहता है) बनवारी (वनवारी/कृष्ण) मन रे (हे) पवन (प्राण) दृढ़ सुषमन (सुषुम्ना) नाड़ी॥",
+            "सो (वह) गुरु करहु (करो) जि (जो) बहुरि (फिर) न (नहीं) करना सो (वह) पद रवहु (रहो) जि (जो) बहुरि (फिर) न (नहीं) रवना (रहना)॥",
+            "सो (वह) ध्याना (ध्यान) धरहु (धरो) जि (जो) बहुरि (फिर) न (नहीं) धरना ऐसे मरहु (मरो) जि (जो) बहुरि (फिर) न (नहीं) मरना॥",
+            "उलटी गंगा जमुन (यमुना) मिलावौ (मिलाओ) बिनु (बिना) जल संगम मन महि (में) नावौ (नहाओ)॥",
+            "लोचा (लोभ/लांच) सम (समान) सरिहहु (सहन करो) ब्योहारा (व्यवहार) तत्तु (तत्त्व) बिचारि (विचारकर) क्या अवर (अन्य) बिचारा (विचार)॥",
+            "अप (जल) तेज वायु पृथवी (पृथ्वी) अकासा (आकाश) ऐसी रहनि (स्थिति) रहौ (रहो) हरि (हरि के) पासा (पास)॥",
+            "कहै (कहते हैं) कबीर (संत कबीर) निरंजन ध्यावौ (ध्याओ) तित (उस) घर जाहु (जाओ) जि (जो) बहुरि (फिर) न (नहीं) आवौ (आओ)॥139॥"
+          ],
+          "english_gloss": [
+            "pand (the scholar/body) mue (dying) jiu (the soul) kihi (to which) ghar (house) jaataa (goes) sabad (the Word) ateet (transcendent) anaahad (unstruck) raataa (attuned).",
+            "jin (those who) raam (Ram) jaan yaa (have known) tinhee (they alone) pachhaanyaa (have recognised) jyon (as) goonge (the mute) saakar (sugar) man (mind) maanyaa (accepts).",
+            "aisaa (such) gyaan (knowledge) kathai (speaks) banavaaree (Krishna) man (mind) re (O) pavan (breath) drirh (firm) sushman (sushumna) naadee (nerve).",
+            "so (that) guru (Guru) karahu (do) ji (who) bahuri (again) na (not) karanaa (to do) so (that) pad (state) ravahu (remain) ji (who) bahuri (again) na (not) ravanaa (to remain).",
+            "so (that) dhyaanaa (meditation) dharahu (hold) ji (who) bahuri (again) na (not) dharanaa (to hold) aise (thus) marahu (die) ji (who) bahuri (again) na (not) maranaa (to die).",
+            "ulatee (inverted) gangaa (Ganga) jamun (Yamuna) milaavau (join) binu (without) jal (water) sangam (confluence) man (mind) mahi (in) naavau (bathe).",
+            "lochaa (greed) sam (equal) sarihahu (endure) byohaaraa (dealings) tatt (essence) beechaari (considering) kyaa (what) avar (other) beechaaraa (thought).",
+            "ap (water) tej (fire) vaayu (air) prithvee (earth) akaasaa (sky) aisee (such) rahani (state) rahau (remain) hari (Hari's) paasaa (presence).",
+            "kahai (says) kabeer (Sant Kabir) niranjan (the Stainless One) dhyaavau (meditate on) tit (to that) ghar (house) jaahu (go) ji (so that) bahuri (again) na (not) aavau (you return)."
+          ],
+          "hindi_line_translations": [
+            "शरीर-पिंड के मरने पर जीव किस घर जाता है? शब्द अतीत और अनाहद में वह रमा रहता है।",
+            "जिन्होंने राम को जाना, उन्हीं ने उसे पहचाना; जैसे गूँगा शर्करा का स्वाद मन में मान लेता है।",
+            "ऐसा ज्ञान बनवारी कहते हैं—हे मन, प्राण को दृढ़ करो और सुषुम्ना नाड़ी में स्थिर होओ।",
+            "वह गुरु करो जो फिर न करना पड़े; उस पद में रहो जिसमें फिर लौटना न पड़े।",
+            "वह ध्यान धरो जो फिर न धरना पड़े; ऐसे मरो जिससे फिर न मरना पड़े।",
+            "उलटी गंगा और यमुना को मिलाओ; बिना जल के संगम में मन ही मन स्नान करो।",
+            "लोभ के समान व्यवहार को सहो; तत्त्व विचारकर फिर अन्य किस विचार की आवश्यकता है?",
+            "जल, तेज, वायु, पृथ्वी और आकाश—ऐसी स्थिति में हरि के पास रहो।",
+            "कबीर कहते हैं—निरंजन का ध्यान धरो और उस घर जाओ जहाँ से फिर लौटना न पड़े।"
+          ],
+          "english_line_translations": [
+            "When the body dies, to which house does the soul go? It remains attuned to the transcendent, unstruck Word.",
+            "Those who have known Ram have recognised Him, as the mute accepts the taste of sugar in the mind.",
+            "Such is the knowledge Banwari speaks: O mind, make the breath firm in the sushumna nerve.",
+            "Do that Guru's work which need never be done again; remain in that state to which one never returns.",
+            "Hold that meditation which need never be held again; die in such a way that you never die again.",
+            "Join the inverted Ganga and Yamuna; without water, bathe at the confluence within the mind.",
+            "Endure dealings equal to greed; having reflected on the essence, what other thought remains?",
+            "Water, fire, air, earth and sky—remain in such a state in Hari's presence.",
+            "Says Kabir: meditate on the Stainless One and go to that house from which you never return."
+          ],
+          "commentary": "यह पद मृत्यु के बाद की गति और गुरु-शब्द की स्थिरता पर प्रकाश डालता है। शरीर मरने पर जीव अनाहद शब्द में रमता है; राम को जानने वाले ही उसे पहचानते हैं, जैसे गूँगा शर्करा का स्वाद भीतर अनुभव करता है। उलटी गंगा-यमुना का संगम, पंच तत्त्वों की स्थिति और निरंजन ध्यान—ये सब उस अंतिम घर की ओर ले जाते हैं जहाँ से फिर लौटना नहीं होता।",
+          "theme": "मृत्यु के बाद की गति, गुरु-शब्द की स्थिरता और निरंजन ध्यान",
+          "theme_en": "The Journey After Death, Steadfastness in the Guru's Word, and Meditation on the Stainless One"
         },
         {
           "composition_id": "pad_parishisht_140",
@@ -32068,7 +32154,62 @@
             "एसनो क्या आखियै क्या करे बिचारी॥",
             "भई निरासी उठि चली चित बँधी न धीरा।",
             "हरि का चरणी लागि रहु भजु सरण कबीरा॥140॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "पेवक (स्नेह) दै (देकर) दिन चारि (चार) है (हैं) साहुरडे (ससुराल) जाणा (जाना)॥",
+            "अंधा लोक न (नहीं) जाणई (जानता) मूरखु (मूर्ख) एयाणा (अज्ञानी)॥",
+            "कहु (कहो) डडिया (डगर) बाँधे (बाँधकर) धन खड़ी याहूँ (यहाँ) घर आये (आए) मूकलाऊ (मुक्तिदाता) आये (आए)॥",
+            "ओह (वह) जि (ही) दिसै (दिखता है) खूहड़र (कुखर/कुख?) कौ (का) न (नहीं) लाजु (लाज) बहारी (बाहरी)॥",
+            "लाज घड़ी स्यो (से) टूटि (टूटकर) पड़ी उठि (उठकर) चलि (चली) पनिहारी (पनिहारिन)॥",
+            "साहिब (स्वामी) होइ (होकर) दयाला (दयालु) कृपा करे (करता है) अपना कारज (कार्य) सवारें (सँवारे)॥",
+            "ता (तब) सोहागणि (सौभाग्यवती) जानिए (जानो) गुरु सबद (शब्द) बिचारै (विचारे)॥",
+            "किरत (कीर्ति/कर्म) कौ (का) बाँधी (बँधा) सब फिरै (फिरता है) देखहु (देखो) बिचारी (बेचारी)॥",
+            "एसनो (ऐसी) क्या आखियै (कहा जाए) क्या करे बिचारी (बेचारी)॥",
+            "भई (हुई) निरासी (निराश) उठि (उठकर) चली चित (चित्त) बँधी (बँधा) न (नहीं) धीरा (धैर्य)॥",
+            "हरि (हरि के) का (के) चरणी (चरणों) लागि (लगकर) रहु (रहो) भजु (भजो) सरण (शरण) कबीरा (कबीर कहते हैं)॥140॥"
+          ],
+          "english_gloss": [
+            "pevak (affection) dai (giving) din (days) chaari (four) hai (are) saahurade (to the in-laws) jaanaa (to go).",
+            "andhaa (blind) lok (world) na (does not) jaanee (know) moorakh (foolish) eyaanaa (ignorant).",
+            "kahu (say) dadiyaa (along the path) baandhe (tied) dhan (wealth) khadee (standing) yaahoon (here) ghar (home) aaye (came) mookalaau (liberator) aaye (came).",
+            "oh (that one) ji (indeed) disai (is seen) khookhar (of the miserable) kau (of) na (not) laaju (shame) bahaaree (outside).",
+            "laaj (shame) ghadee (moment) syo (from) tooti (broken) padee (fell) uthi (rising) chali (walked) panihaaree (the water-carrier woman).",
+            "saahib (the Lord) hoi (becoming) dayaaalaa (compassionate) kripaa (grace) kare (shows) apanaa (his own) kaaraj (work) savaare (accomplishes).",
+            "taa (then) sohaagani (the blessed wife) jaanie (know) guru (Guru's) sabad (Word) bichaarai (she reflects on).",
+            "kirat (merit's) kau (of) baandhee (bound) sab (all) phirai (wander) dekhahu (see) bichaaree (the poor one).",
+            "aisano (such a one) kyaa (what) aakhiyai (can be said) kyaa (what) kare (can do) bichaaree (the poor one).",
+            "bhaee (became) niraasee (hopeless) uthi (rising) chalee (walked) chit (mind) bandhee (bound) na (not) dheeraa (steady).",
+            "hari (Hari's) kaa (of) charanee (feet) laagi (clinging) rahu (remain) bhaju (worship) saran (refuge) kabeeraa (says Kabir)."
+          ],
+          "hindi_line_translations": [
+            "चार दिन स्नेह देकर उसे ससुराल जाना है।",
+            "अंधा लोक नहीं जानता, मूर्ख और अज्ञानी है।",
+            "कहो, डगर बाँधकर धन खड़ा है; यहाँ घर आए तो मुक्तिदाता आए।",
+            "वही दिखता है कुखर का; बाहर लाज नहीं है।",
+            "लाज की घड़ी टूट पड़ी; पनिहारिन उठकर चली।",
+            "स्वामी दयालु होकर कृपा करता है और अपना कार्य सँवारता है।",
+            "तब उसे सौभाग्यवती जानो जो गुरु-शब्द का विचार करती है।",
+            "कर्म-कीर्ति से बँधा हुआ सब फिरता है; देखो उस बेचारी को।",
+            "ऐसी के लिए क्या कहा जाए, बेचारी क्या करे?",
+            "वह निराश होकर उठ चली, चित्त बँधा है, धैर्य नहीं।",
+            "हरि के चरणों में लगकर रहो, भजो और शरण लो—कबीर कहते हैं।"
+          ],
+          "english_line_translations": [
+            "After giving affection for four days, she must go to her in-laws' home.",
+            "The blind world does not know; it is foolish and ignorant.",
+            "Say, wealth is tied and standing along the path; when he comes home, the liberator has come.",
+            "That alone is seen as belonging to the miserable; there is no shame outside.",
+            "The moment of shame broke; the water-carrier woman rose and walked.",
+            "The Lord becomes compassionate, shows grace, and accomplishes His own work.",
+            "Then know her as a blessed wife who reflects on the Guru's Word.",
+            "All wander bound by the fruit of their deeds; see the poor soul.",
+            "What can be said of such a one, and what can the poor soul do?",
+            "She became hopeless and rose to walk; her mind is bound and has no steadiness.",
+            "Cling to Hari's feet, worship and take refuge—says Kabir."
+          ],
+          "commentary": "यह पद वधू और ससुराल के रूपक में जीव की अज्ञानता और गुरु-कृपा की आवश्यकता दिखाता है। अंधा लोक माया के बंधन को नहीं समझता; लोक-लाज और कर्म-बंधन में फँसी जीव-वधू निराश होकर भटकती है। जब स्वामी दयालु होकर कृपा करता है और गुरु-शब्द का विचार जागता है, तब वह सौभाग्यवती बनती है और हरि-चरणों की शरण में स्थिर होती है।",
+          "theme": "वधू-रूपक में अज्ञान, लोक-लाज और गुरु-कृपा से सौभाग्य",
+          "theme_en": "The Bride Parable of Ignorance, Worldly Shame, and Good Fortune through the Guru's Grace"
         },
         {
           "composition_id": "pad_parishisht_143",
@@ -32088,7 +32229,38 @@
             "बंदे बंदगी इकतीयार। साहिब रोष धरौ कि पियार॥",
             "नाम तेरा अधार मेरा जिउ फूल जइहै नारि॥",
             "कहि कबीर गुलाम घर का जीआइ भावै मारि॥143॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "फुरमान (आदेश) तेरा सिरै (सिर पर) ऊपर फिरि (फिरकर) न (नहीं) करत (करता हूँ) बिचार (विचार)॥",
+            "तुही (तू ही) दरिया (सागर) तुही (तू ही) करिया (नाव) तुझै (तुझसे) ते (से) निस्तार॥",
+            "बंदे (भक्त) बंदगी इकतीयार (एकमात्र आधार) साहिब (स्वामी) रोष धरौ (धरो) कि (या) पियार (प्रेम)॥",
+            "नाम तेरा अधार (आधार) मेरा जिउ (जीवन) फूल जइहै (खिलेगा) नारि (नारी/हे नारी)॥",
+            "कहि (कहते हैं) कबीर (संत कबीर) गुलाम घर का जीआइ (जीकर) भावै (भाता है) मारि (मारना)॥143॥"
+          ],
+          "english_gloss": [
+            "phurmaan (command) teraa (your) sirai (on the head) oopar (above) phiri (turning back) na (not) karat (do I) beechaar (deliberate).",
+            "tuhee (you alone are) dariyaa (the ocean) tuhee (you alone) kariyaa (the boat) tujhai (from you) te (through) nistaar (liberation).",
+            "bande (the servant's) bandagee (worship) ikateeyaar (single resolve) saahib (Lord) rosh (anger) dharau (hold) ki (or) piyaar (love).",
+            "naam (name) teraa (your) adhaar (support) meraa (my) jiu (life) phool (flower) jaihai (will bloom) naari (O woman).",
+            "kahi (says) kabeer (Sant Kabir) gulaam (the servant) ghar (of the house) kaa (of) jeeaai (living) bhaavai (pleases) maari (even struck)."
+          ],
+          "hindi_line_translations": [
+            "तेरा आदेश मेरे सिर पर है; मैं फिरकर विचार नहीं करता।",
+            "तू ही सागर है, तू ही नाव है; तुझसे ही निस्तार होता है।",
+            "भक्त की बंदगी एकमात्र आधार है; स्वामी रोष धरो या प्रेम।",
+            "तेरा नाम मेरा आधार है, हे नारी, मेरा जीवन फूल की तरह खिलेगा।",
+            "कबीर कहते हैं—घर का गुलाम जीकर भी मार खाना पसंद करता है।"
+          ],
+          "english_line_translations": [
+            "Your command is over my head; I do not turn back to deliberate.",
+            "You alone are the ocean and you alone the boat; liberation comes through you.",
+            "The servant's worship is his single resolve; Lord, hold anger or hold love.",
+            "Your name is my support; O woman, my life will bloom like a flower.",
+            "Says Kabir: the servant of the house, while living, accepts even being struck."
+          ],
+          "commentary": "यह पद पूर्ण आत्मसमर्पण की भावना व्यक्त करता है। भक्त सिर पर स्वामी का आदेश स्वीकार करता है और पीछे मुड़कर विचार नहीं करता; सागर और नाव दोनों उसी परमेश्वर के हैं। बंदगी का एकमात्र आधार है और स्वामी चाहे रोष रखे या प्रेम, भक्त का जीवन नाम के आधार से फूल की तरह खिलता है। घर का गुलाम जीते-जी मार सहना भी प्रेम से स्वीकार करता है।",
+          "theme": "स्वामी के आदेश में पूर्ण समर्पण और नाम के आधार से जीवन-पुष्प",
+          "theme_en": "Complete Surrender to the Lord's Command and Life Blossoming on the Support of the Name"
         },
         {
           "composition_id": "pad_parishisht_145",
@@ -32112,7 +32284,54 @@
             "तिसका भाव लए रिद अंतर चहु जुग ताड़ी लावै॥",
             "सभ जोगत्तण राम नाम है जिसका पिंड पराना।",
             "कहु कबीर जे किरपा धारै देइ सचा नीसाना॥145॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "बटुआ (झोली) एक बहत्तरि (बहत्तर) आधारी (आधार वाली) एको (एक ही) जिसहि (जिसको) दुबारा (दोबारा)॥",
+            "नवै (नौ) खंड (खंडों) की प्रथमी (प्रथम) माँगै (माँगता है) सो (वह) जोगी (योगी) जगसारा (जग का सार)॥",
+            "ऐसो (ऐसा) जोगी (योगी) नव (नौ) निधि (निधियाँ) पावै (पाता है) तल (नीचे) का ब्रह्म ले (लेकर) गगन (आकाश) चरावै (चढ़ाता है)॥",
+            "खिंथा (खिंथा/गुदड़ी) ज्ञान ध्यान करि (करके) सूई सबद (शब्द) ताग (तागा) मथि (मथकर) घालै (डालता है)॥",
+            "पंच (पाँच) तत्व (तत्त्वों) की करि (करके) मिरगाणी (विचार-खोज) गुरु कै (के) मारग (मार्ग) चालै (चलता है)॥",
+            "दया फाहुरी (धौंकनी) काया करि (करके) धूई (धूनी) दृष्टि की जलावै (जलाता है)॥",
+            "तिसका (उसका) भाव लए (लेकर) रिद (हृदय) अंतर (भीतर) चहु (चारों) जुग (युगों) ताड़ी (ताड़ी/माप) लावै (लाता है)॥",
+            "सभ (सब) जोगत्तण (योग-साधना) राम नाम है जिसका पिंड (शरीर) पराना (पराया/नश्वर)॥",
+            "कहु (कहते हैं) कबीर (संत कबीर) जे (जो) किरपा (कृपा) धारै (धारण करता है) देइ (देता है) सचा (सच्चा) नीसाना (निशान)॥145॥"
+          ],
+          "english_gloss": [
+            "batuaa (the wallet) ek (one) bahattar (seventy-two) aadhaaree (supported) eko (the One) jisahi (to whom) dubaaraa (twice over).",
+            "navai (nine) khand (regions) kee (of) pratham (the first) maangai (asks) so (that) jogee (yogi) jaga saaraa (the essence of the world).",
+            "aiso (such a) jogee (yogi) nav (nine) nidhi (treasures) paavai (attains) tal (below) kaa (of) brahm (Brahman) le (taking) gagan (the sky) chalaavai (moves).",
+            "khinthaa (the patched robe) gyaan (knowledge) dhyaan (meditation) kari (making) sooee (the needle) sabad (Word) taag (thread) mathi (twisting) ghaalai (puts in).",
+            "panch (five) tattv (elements') kee (of) kari (making) miragee (inquiry) guru (the Guru's) kai (of) maarag (path) chaalai (walks).",
+            "dayaa (compassion) phaahuree (bellows) kaayaa (the body) kari (making) dhooee (the dhuni fire) drishti (sight) kee (of) jalaavai (kindles).",
+            "tisakaa (its) bhaav (feeling) lae (taking) rid (in the heart) antar (within) chahu (all four) jug (ages) taadee (palm-staff) laavai (brings).",
+            "sabh (all) jogattan (yogic discipline) raam (Ram) naam (name) hai (is) jisakaa (whose) pind (body) paraanaa (is alien/perishable).",
+            "kahu (says) kabeer (Sant Kabir) je (whoever) kirpaa (grace) dhaarai (holds) dei (gives) sachaa (the True One) neesanaa (the sign)."
+          ],
+          "hindi_line_translations": [
+            "एक झोली के बहत्तर आधार हैं और एक ही वस्तु दोबारा उसी की ओर है।",
+            "नौ खंडों में से पहला माँगने वाला वही योगी है जो जग का सार है।",
+            "ऐसा योगी नौ निधियाँ पाता है; नीचे के ब्रह्म को लेकर आकाश में चढ़ाता है।",
+            "ज्ञान और ध्यान की गुदड़ी बनाकर, शब्द का तागा मथकर सूई में डालता है।",
+            "पाँच तत्त्वों की खोज करके गुरु के मार्ग पर चलता है।",
+            "दया की धौंकनी और काया की धूनी बनाकर दृष्टि की अग्नि जलाता है।",
+            "उस भाव को लेकर हृदय के भीतर चारों युगों की ताड़ी लाता है।",
+            "सारी योग-साधना राम-नाम है, जिसका शरीर पराया और नश्वर है।",
+            "कबीर कहते हैं—जो कृपा धारण करता है, सच्चा स्वामी उसे निशान देता है।"
+          ],
+          "english_line_translations": [
+            "One wallet has seventy-two supports, and the One alone is sought again and again.",
+            "He asks for the first of the nine regions—that yogi is the essence of the world.",
+            "Such a yogi attains the nine treasures; taking the Brahman below, he raises it to the sky.",
+            "Making the patched robe of knowledge and meditation, he twists the thread of the Word and threads the needle.",
+            "Making inquiry into the five elements, he walks on the Guru's path.",
+            "Making compassion his bellows and the body his dhuni, he kindles the fire of sight.",
+            "Taking its feeling, he brings the palm-staff within the heart through all four ages.",
+            "All yogic discipline is the name of Ram, whose body is perishable and alien.",
+            "Says Kabir: whoever holds grace, the True One gives the sign."
+          ],
+          "commentary": "यह पद योगी की आंतरिक साधना का रूपक खोलता है। झोली, गुदड़ी, सूई, शब्द का तागा, धौंकनी, धूनी और ताड़ी—ये सब बाह्य चिह्न नहीं, बल्कि ज्ञान, ध्यान, दया और दृष्टि की सूक्ष्म प्रक्रिया हैं। पाँच तत्त्वों की खोज और गुरु-मार्ग पर चलना ही सच्चा योग है; अंत में कबीर कहते हैं कि सारी योग-साधना राम-नाम में समा जाती है और सच्चा निशान उसी की कृपा से मिलता है।",
+          "theme": "योगी की आंतरिक साधना का रूपक और राम-नाम में समस्त योग",
+          "theme_en": "The Parable of the Yogi's Inner Discipline and All Yoga Fulfilled in Ram's Name"
         },
         {
           "composition_id": "pad_parishisht_148",
@@ -32132,7 +32351,38 @@
             "तूटी तंतु न बजै रबाव। भूलि बिगरो अपना काज॥",
             "कथनी बदनी कहन कहावन। समझ परी तो बिसरौं गावन॥",
             "कहत कबीर पंच जो चूरे। तिनते नाहिं परम पद दूरे॥148॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "बाती सूखी (सूख गई) तेल निखूटा (चुक गया) मंदल (मंदल/ढोल) न (नहीं) बाजै (बजता) नट सूता (सो गया)॥",
+            "बुझि (बुझकर) गई अगनि (अग्नि) न (नहीं) निकस्यो (निकला) धूआ (धुआँ) रवि (सूर्य) रह्या (रहा) एक अवर (दूसरा) नहीं दूजा (द्वितीय)॥",
+            "तूटी (टूट गई) तंतु (तंत्री/तार) न (नहीं) बजै (बजता) रबाव (रबाब) भूलि (भूलकर) बिगरो (बिगाड़ लिया) अपना काज (कार्य)॥",
+            "कथनी (कथनी में) बदनी (बदनी/वाणी में) कहन (कहना) कहावन (कहलाना) समझ परी (पड़ी) तो बिसरौं (भूल जाऊँ) गावन (गाना)॥",
+            "कहत (कहते हैं) कबीर (संत कबीर) पंच (पाँच) जो (जिनके) चूरे (चूर हो गए) तिनते (उनसे) नाहिं (नहीं) परम पद दूरे (दूर)॥148॥"
+          ],
+          "english_gloss": [
+            "baatee (the wick) sookhee (dried) tel (oil) nikhootaa (ran out) mandal (drum) na (does not) baajai (sound) nat (the dancer) sootaa (sleeps).",
+            "bujhi (extinguished) gaee (went) agani (the fire) na (did not) nikasyo (rise) dhooaa (smoke) ravi (the sun) rahyaa (remained) ek (one) avar (other) naheen (not) doojaa (a second).",
+            "tootee (broke) tantu (the string) na (does not) bajai (play) rabaab (the rebab) bhooli (forgetting) bigaro (ruined) apanaa (one's own) kaaj (work).",
+            "kathanee (in speech) badanee (in utterance) kahan (saying) kahaavan (being called) samajh (understanding) paree (arose) to (then) bisaraun (I forget) gaavan (singing).",
+            "kahat (says) kabeer (Sant Kabir) panch (the five) jo (whose) choore (are crushed) tinate (from them) naahin (not) param (supreme) pad (state) doore (far)."
+          ],
+          "hindi_line_translations": [
+            "बाती सूख गई, तेल चुक गया; ढोल नहीं बजता और नट सो गया है।",
+            "अग्नि बुझ गई, धुआँ नहीं निकला; केवल सूर्य एक रह गया, दूसरा कोई नहीं।",
+            "तार टूट गया, रबाब नहीं बजता; भूलकर अपना ही काम बिगाड़ लिया।",
+            "कथनी और वाणी में कहना-कहलाना चलता रहा; जब समझ आई, तब गाना भूल गया।",
+            "कबीर कहते हैं—जिनके पाँच तत्त्व चूर हो गए, उनसे परम पद दूर नहीं है।"
+          ],
+          "english_line_translations": [
+            "The wick has dried and the oil run out; the drum does not sound and the dancer sleeps.",
+            "The fire has gone out and no smoke rose; the sun remained alone, with no second besides.",
+            "The string has broken and the rebab does not play; forgetting, one has ruined one's own work.",
+            "Saying and being called went on in speech and utterance; when understanding arose, I forgot singing.",
+            "Says Kabir: for those whose five elements are crushed, the supreme state is not far away."
+          ],
+          "commentary": "यह पद शरीर-रूपी वाद्य के बंद होने और आंतरिक सार के प्रकट होने का संकेत देता है। बाती सूखने, तेल चुकने, अग्नि बुझने और तार टूटने पर बाहरी संगीत समाप्त हो जाता है, पर सूर्य रूपी एक तत्त्व शेष रहता है। जब कथनी-वदनी का आडंबर समझ में आता है, तब गाना भूलकर सार की ओर मुड़ना होता है; पाँचों तत्त्वों के चूर होने पर परम पद निकट आ जाता है।",
+          "theme": "शरीर-वाद्य के बंद होने पर एक तत्त्व की शेषता और परम पद की निकटता",
+          "theme_en": "The Body-Instrument Falling Silent, the One Remaining Essence, and the Nearness of the Supreme State"
         },
         {
           "composition_id": "pad_parishisht_149",
@@ -32156,7 +32406,54 @@
             "सति गुरु मिले ता मारग दिखाया। जगत पिता मेरे मन भाया॥",
             "हौ पूत तेरा तू बाप मेरा। एकै ठाहरि दुहा बसेरा॥",
             "कह कबीर जनि एको बूझिया। गुरु प्रसाद मैं कछु सूझिया॥149॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "बाप (पिता) दिलासा (आश्वासन) मेरो (मेरा) कीना (किया) सेज (शय्या) सुखाली (सुखद) मुखि (मुख में) अमृत दीना (दिया)॥",
+            "तिसु (उस) बाप (पिता) कौ (का) मनहु (मन में) बिसारी (बिसराया) आगे गया न (नहीं) बाजी (दाँव) हारी॥",
+            "मुई (मर गई) मेरी माई (माता) हौ (मैं) खरा (खड़ा) सुखाला (सुखी) पहिरौ (पहनता हूँ) नहीं दगली (दागदार/मैली) लगै (लगती है) न (नहीं) पाला (पाला/ठंड)॥",
+            "बलि तिसु (उस) बापै (पिता को) जिन (जिससे) हौ (मैं) जाया (जन्मा) पंचा (पाँचों) ते (से) तेरा मेरा संग चुकाया॥",
+            "पंच (पाँचों) मारि (मारकर) पावा (पैरों) तलि (नीचे) दीने (दिए) हरि सिमरन (स्मरण) मेरा मन तन भीने (भीगा)॥",
+            "पिता हमारो (हमारा) बहु (बहुत) गोसाई (गोसाईं) तिसु (उस) पिता पहिं (तक) हौ (मैं) क्यों करि (करके) जाई (जाऊँ)॥",
+            "सति (सद्) गुरु मिले ता (तब) मारग (मार्ग) दिखाया जगत (जगत के) पिता मेरे मन भाया (भाए)॥",
+            "हौ (मैं) पूत (पुत्र) तेरा तू बाप (पिता) मेरा एकै (एक ही) ठाहरि (ठहर) दुहा (दोनों) बसेरा (निवास)॥",
+            "कह (कहते हैं) कबीर (संत कबीर) जनि (जानो) एको (एक बात) बूझिया (समझी) गुरु (गुरु के) प्रसाद मैं (मैंने) कछु (कुछ) सूझिया (सूझा)॥149॥"
+          ],
+          "english_gloss": [
+            "baap (the Father) dilaasaa (assurance) mero (my) keenaa (made) sej (the bed) sukhaalee (comfortable) mukhi (in the mouth) amrit (nectar) deenaa (gave).",
+            "tisu (that) baap (Father) kau (of) manah (in mind) bisaaree (forgot) aage (ahead) gayaa (went) na (did not) baajee (the wager) haaree (lose).",
+            "muee (died) meree (my) maaee (mother) hau (I) kharaa (stand) sukhaalaa (at ease) pahirau (wear) naheen (not) dagalee (the soiled garment) lagai (touches) na (not) paalaa (cold).",
+            "bali (sacrifice) tisu (to that) baapai (Father) jin (from whom) hau (I) jaayaa (was born) panchaa (the five) te (through) teraa (your) meraa (my) sang (account) chukaayaa (settled).",
+            "panch (the five) maari (striking) paavaa (at the feet) tali (beneath) deene (placed) hari (Hari's) simaran (remembrance) meraa (my) man (mind) tan (body) bheene (soaked).",
+            "pitaa (Father) hamaaro (our) bahu (great) gosaai (Lord) tisu (to that) pitaa (Father) pahin (up to) hau (I) kyon (how) kari (doing) jaaee (go).",
+            "sati (true) guru (Guru) mile (met) taa (then) maarag (the path) dikhaayaa (showed) jagat (of the world) pitaa (Father) mere (my) man (mind) bhaayaa (pleased).",
+            "hau (I) poot (am the son) teraa (your) too (you) baap (are the Father) meraa (my) ekai (in one) thaahari (abode) duhaa (both) baseraa (dwelling).",
+            "kah (says) kabeer (Sant Kabir) jani (know) eko (one thing) boojhiyaa (understood) guru (Guru's) prasaad (grace) main (I) kachhu (something) soojhiyaa (perceived)."
+          ],
+          "hindi_line_translations": [
+            "पिता ने मुझे आश्वासन दिया, सुखद शय्या दी और मुख में अमृत दिया।",
+            "उस पिता को मन में भुलाकर आगे बढ़ गया, पर दाँव नहीं हारा।",
+            "मेरी माता मर गई, मैं सुख से खड़ा हूँ; मैली दगली नहीं पहनता और ठंड भी नहीं लगती।",
+            "उस पिता को बलि जो मैं उसी से जन्मा; पाँचों के द्वारा तेरा-मेरा संग-साथ चुकाया।",
+            "पाँचों को मारकर पैरों तले दिया; हरि-स्मरण से मेरा मन और तन भीग गया।",
+            "हमारा पिता बहुत बड़ा गोसाईं है; मैं उस पिता तक कैसे पहुँचूँ?",
+            "सद्गुरु मिले, तब उन्होंने मार्ग दिखाया; जगत् का पिता मेरे मन को भा गया।",
+            "मैं तेरा पुत्र हूँ और तू मेरा पिता; एक ही ठहर में दोनों का निवास है।",
+            "कबीर कहते हैं—एक बात जानो और समझो; गुरु-प्रसाद से मुझे कुछ सूझा है।"
+          ],
+          "english_line_translations": [
+            "The Father gave me assurance, made a comfortable bed, and placed nectar in my mouth.",
+            "Forgetting that Father in my mind, I went ahead, yet did not lose the wager.",
+            "My mother died, and I stand at ease; I wear no soiled garment, nor does cold touch me.",
+            "Sacrifice to that Father from whom I was born; through the five, your and my account was settled.",
+            "Striking the five, I placed them beneath my feet; Hari's remembrance soaked my mind and body.",
+            "Our Father is the great Lord; how shall I reach that Father?",
+            "I met the true Guru, who showed the path; the Father of the world pleased my mind.",
+            "I am your son and you are my Father; in one abode both dwell.",
+            "Says Kabir: know and understand one thing; by the Guru's grace I have perceived something."
+          ],
+          "commentary": "यह पद पिता-पुत्र के रिश्ते में परमात्मा और जीव का संबंध खोलता है। पिता ने आश्वासन, सुखद शय्या और अमृत दिया, फिर भी जीव उसे भूलकर आगे बढ़ता है; माता के मरने पर भी वह सुख से खड़ा है क्योंकि मैली दगली और ठंड उसे छूती नहीं। जब सद्गुरु मिलते हैं और मार्ग दिखाते हैं, तब पाँचों तत्त्व पैरों तले आ जाते हैं और पिता-पुत्र की एक ही ठहर में निवास की अनुभूति होती है।",
+          "theme": "पिता-पुत्र रूपक में परमात्मा-जीव संबंध, गुरु-मार्ग और एक ठहर में निवास",
+          "theme_en": "The Father-Son Parable of God and the Soul, the Guru's Path, and Dwelling in One Abode"
         },
         {
           "composition_id": "pad_parishisht_157",
@@ -32175,7 +32472,34 @@
             "कवन सु मनि जो मन को मारै। मन को मारि कबहुँ किस तारै॥",
             "मन अंतर बोलै सब कोई। मन मारै बिन भगत न होई।",
             "कबु कबीर जो जानै भेउ। मन मधुसूदन त्रिभुवन देउ॥157॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "मन का स्वभाव मनहिं (मन में ही) बियापी (व्याप्त) मनहि (मन को) मार (मारकर) कवन (कौन) सिधि (सिद्धि) थापी (स्थापित)॥",
+            "कवन (कौन) सु (तो) मनि (मुनि/मन?) जो मन को मारै (मारे) मन को मारि (मारकर) कबहुँ (कभी) किस (किसको) तारै (तारे)॥",
+            "मन अंतर (भीतर) बोलै (बोलता है) सब कोई मन मारै (मारे) बिन (बिना) भगत (भक्त) न (नहीं) होई (होता)॥",
+            "कबु (कहते हैं) कबीर (संत कबीर) जो जानै (जानता है) भेउ (भेद) मन मधुसूदन त्रिभुवन (तीनों लोकों का) देउ (देव)॥157॥"
+          ],
+          "english_gloss": [
+            "man (the mind's) kaa (of) svabhaav (nature) manahi (in the mind itself) biyaapee (pervades) manahi (the mind) maar (killing) kavan (what) sidhi (perfection) thaapee (is established).",
+            "kavan (who) su (then) muni (sage) jo (who) man (the mind) ko (to) maarai (kills) man (the mind) ko (to) maari (killing) kabahun (ever) kis (whom) taarai (ferries across).",
+            "man (the mind) antar (within) bolai (speaks) sab (every) koee (one) man (the mind) maarai (killing) bin (without) bhagat (devotee) na (not) hoee (becomes).",
+            "kabu (says) kabeer (Sant Kabir) jo (whoever) jaanai (knows) bheu (the secret) man (the mind) madhusoodan (Madhusudan) tribhuvan (of the three worlds) deu (the Lord)."
+          ],
+          "hindi_line_translations": [
+            "मन का स्वभाव मन में ही व्याप्त है; मन को मारकर कौन-सी सिद्धि स्थापित होती है?",
+            "वह कौन मुनि है जो मन को मारता है? मन को मारकर कभी किसे तारता है?",
+            "मन भीतर से सबका बोलता है; मन को मारे बिना कोई भक्त नहीं होता।",
+            "कबीर कहते हैं—जो भेद जानता है, उसके लिए मन ही मधुसूदन और तीनों लोकों का देव है।"
+          ],
+          "english_line_translations": [
+            "The mind's own nature pervades the mind itself; killing the mind, what perfection is established?",
+            "Who is that sage who kills the mind? Having killed the mind, whom does he ever ferry across?",
+            "The mind speaks within everyone; without killing the mind, no one becomes a devotee.",
+            "Says Kabir: whoever knows the secret—the mind itself is Madhusudan, the Lord of the three worlds."
+          ],
+          "commentary": "यह संक्षिप्त पद मन की सूक्ष्मता और उसके वशीकरण पर केंद्रित है। मन का स्वभाव मन में ही व्याप्त है, इसलिए केवल बाहरी दमन से सिद्धि नहीं मिलती; जो भीतर से मन को जीतता है वही जीवों को तारता है। कबीर अंत में गहरा भेद बताते हैं—जो मन के रहस्य को जान लेता है, उसके लिए मन ही मधुसूदन और त्रिभुवन का देव बन जाता है।",
+          "theme": "मन के स्वभाव, मनोजय और मन में मधुसूदन का भेद",
+          "theme_en": "The Nature of Mind, Mastery of Mind, and the Secret of Madhusudan Within the Mind"
         },
         {
           "composition_id": "pad_parishisht_160",
@@ -32195,7 +32519,38 @@
             "जहँ अनंद दुख दूर पयाना। मन मानुक लिव तत्तु लुकाना॥",
             "जौ किछु होआ सू तेरा भाणा। जौ इन बूझे सु सहजि समाणा॥",
             "कहत कबीर किलबिष गये खीणा। मन माया जग जीवन लीणा॥160॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "मरन (मरण) जीवन की संका (शंका) नासी (नष्ट) आपन (अपने) रंगि (रंग में) सहज परगासी (प्रकाशित)॥",
+            "प्रकटी (प्रकट हुई) ज्योति मिट्या (मिट गया) अँधियारा (अंधकार) राम रतन (रत्न) पाया करता (कर्ता) बिचारा (विचार करके)॥",
+            "जहँ (जहाँ) अनंद (आनंद) दुख दूर पयाना (चला गया) मन मानुक (माणिक) लिव (लीन) तत्तु (तत्त्व में) लुकाना (छिपा)॥",
+            "जौ (जो) किछु (कुछ) होआ (हुआ) सू (वह) तेरा भाणा (भान/इच्छा) जौ (जो) इन (इसे) बूझे (समझे) सु (तो) सहजि (सहज ही) समाणा (समा जाता है)॥",
+            "कहत (कहते हैं) कबीर (संत कबीर) किलबिष (पाप) गये (चले गए) खीणा (क्षीण) मन माया जग (जगत) जीवन (जीवन में) लीणा (लीन)॥160॥"
+          ],
+          "english_gloss": [
+            "maran (of death) jeevan (and life) kee (of) sankaa (doubt) naasee (destroyed) aapan (one's own) rangi (in colour) sahaj (naturally) paragaasee (illumined).",
+            "prakatee (manifested) jyoti (the light) mityaa (vanished) andhiyaaraa (the darkness) raam (Ram) ratan (jewel) paayaa (found) karataa (the doer) bichaaraa (reflecting).",
+            "jahan (where) anand (bliss) dukh (sorrow) door (far) payaanaa (departed) man (mind's) maanuk (ruby) liv (absorbed) tatt (in the essence) lukaanaa (hidden).",
+            "jau (whatever) kichhu (anything) hoaa (happened) soo (that) teraa (your) bhaanaa (will) jau (whoever) in (this) boojhe (understands) su (then) sahaji (naturally) samaanaa (is absorbed).",
+            "kahat (says) kabeer (Sant Kabir) kilabish (sins) gaye (have gone) kheenaa (diminished) man (the mind) maayaa (in Maya) jag (the world) jeevan (life) leenaa (absorbed)."
+          ],
+          "hindi_line_translations": [
+            "मरण और जीवन की शंका नष्ट हो गई; अपने रंग में सहज प्रकाशित हो गया।",
+            "ज्योति प्रकट हुई और अंधकार मिट गया; कर्ता ने विचार करके राम-रत्न पाया।",
+            "जहाँ आनंद है और दुख दूर चला गया; मन का माणिक तत्त्व में लीन और छिपा है।",
+            "जो कुछ हुआ वह तेरी ही इच्छा है; जो इसे समझता है वह सहज ही समा जाता है।",
+            "कबीर कहते हैं—पाप क्षीण होकर चले गए; मन माया और जगत के जीवन में लीन है।"
+          ],
+          "english_line_translations": [
+            "The doubt of death and life is destroyed; naturally illumined in one's own colour.",
+            "Light manifested and darkness vanished; reflecting, the doer found the jewel of Ram.",
+            "Where there is bliss and sorrow has gone far away, the mind's ruby is absorbed and hidden in the essence.",
+            "Whatever happened is your will; whoever understands this is naturally absorbed.",
+            "Says Kabir: sins have gone and diminished; the mind is absorbed in the life of the world of Maya."
+          ],
+          "commentary": "यह पद जीवन-मरण की शंका मिटने और सहज प्रकाश के प्रकट होने का अनुभव व्यक्त करता है। ज्योति के प्रकट होते ही अंधकार मिट जाता है और कर्ता विचार करके राम-रत्न पा लेता है; जहाँ आनंद है, वहाँ दुख दूर चला जाता है और मन का माणिक तत्त्व में लीन हो जाता है। जो कुछ होता है उसे प्रभु की इच्छा मानकर समझने वाला सहज ही समा जाता है, और पाप क्षीण होकर मन माया-जगत के जीवन में लीन होता है।",
+          "theme": "मृत्यु-जीवन की शंका का नाश, राम-रत्न की प्राप्ति और तत्त्व में मन का लय",
+          "theme_en": "The End of the Death-Life Doubt, Finding the Jewel of Ram, and the Mind Merging in Essence"
         },
         {
           "composition_id": "pad_parishisht_161",
@@ -32220,7 +32575,58 @@
             "तिह बड़ भाग बस्यो मन जाके कर्म प्रधान मथानाँ॥",
             "काटि सकति सिव सहज प्रगास्यौ एकै एक समानाँ॥",
             "कहि कबीर गुरु भेटि महासुख भ्रमत रहे मन मानाँ॥161॥"
-          ]
+          ],
+          "hindi_gloss": [
+            "माई (हे माता) मोहि (मुझे) अवरु (अन्य) न (नहीं) जान्यो (जानता हूँ) आनाँ (और कोई)॥",
+            "सिव (शिव) सनकादिक जासु (जिनके) गुन (गुण) गावहि (गाते हैं) तासु (उन्हीं में) बसहि (बसती हैं) मेरे (मेरी) प्रानाँ (प्राण)॥",
+            "हिरदै (हृदय में) प्रगास (प्रकाश) ज्ञान गुरु गम्मित (गम्भीर भाव) गगन (आकाश) मंडल महि (में) ध्यानाँ (ध्यान)॥",
+            "बिषय (विषयों के) रोग भव (भव के) बंधन भागे (भाग गए) मन निज (अपने) घर सुख जानाँ (जानता है)॥",
+            "एक सुमति (सद्बुद्धि) रति (प्रीति) जानि (जानकर) मानि (मानकर) प्रभु (प्रभु को) दूसर (दूसरा) मनहि (मन में) न (नहीं) आना (आता)॥",
+            "चंदन बास (सुगंध) भये (हुए) मन बास (निवास) न (नहीं) त्यागि (त्यागकर) घट्यो (घट गया) अभिमानाँ (अभिमान)॥",
+            "जो जन गाइ (गाकर) ध्याइ (ध्यानकर) जस (यश) ठाकुर तासु (उसका) प्रभु है थानाँ (स्थान)॥",
+            "तिह (उनका) बड़ (बड़ा) भाग (भाग्य) बस्यो (बसा है) मन जाके (जिसके) कर्म प्रधान मथानाँ (मंथन में)॥",
+            "काटि (काटकर) सकति (शक्ति/बंधन) सिव (शिव) सहज प्रगास्यौ (प्रकाशित) एकै (एक ही) एक समानाँ (समान)॥",
+            "कहि (कहते हैं) कबीर (संत कबीर) गुरु (गुरु से) भेटि (मिलकर) महासुख भ्रमत (भ्रमता) रहे (रहा) मन मानाँ (मानकर/सहमत)॥161॥"
+          ],
+          "english_gloss": [
+            "maaee (O Mother) mohi (I) avaru (another) na (do not) jaanyo (know) aanaa (any other).",
+            "siv (Shiva) sanakaadik (Sanakadik) jaasu (whose) gun (virtues) gaavahi (sing) taasu (in that One) basahi (dwell) mere (my) praanaa (breaths).",
+            "hiradai (in the heart) pragaas (light) gyaan (knowledge) guru (the Guru's) gammit (deep state) gagan (sky) mandal (sphere) mahi (in) dhyaanaa (meditation).",
+            "bisay (sense objects') rog (disease) bhav (existence's) bandhan (bonds) bhaage (fled) man (the mind) nij (own) ghar (home) sukh (bliss) jaanaa (knows).",
+            "ek (one) sumati (good understanding) rati (love) jaani (knowing) maani (accepting) prabhu (the Lord) doosar (another) manahi (in the mind) na (not) aanaa (comes).",
+            "chandan (sandalwood) baas (fragrance) bhaye (having become) man (the mind) baas (dwelling) na (not) tyaagi (renouncing) ghatyo (diminished) abhimaanaa (pride).",
+            "jo (whoever) jan (the person) gaai (singing) dhyaai (meditating) jas (glory) thaakur (of the Lord) taasu (his) prabhu (the Lord) hai (is) thaanaa (abode).",
+            "tih (his) bad (great) bhaag (fortune) basyo (has dwelt) man (the mind) jaake (whose) karm (action) pradhaan (chief) mathaanaa (in churning).",
+            "kaati (cutting) sakati (the power) siv (Shiva) sahaj (naturally) pragaasyau (illumined) ekai (the one) ek (alone) samaanaa (equal).",
+            "kahi (says) kabeer (Sant Kabir) guru (with the Guru) bheti (meeting) mahaasukh (great bliss) bhramat (wandering) rahe (remained) man (the mind) maanaa (content)."
+          ],
+          "hindi_line_translations": [
+            "हे माता, मैं अन्य किसी को नहीं जानता।",
+            "शिव और सनकादिक जिनके गुण गाते हैं, उन्हीं में मेरे प्राण बसते हैं।",
+            "हृदय में ज्ञान का प्रकाश, गुरु का गम्भीर भाव और गगन-मंडल में ध्यान है।",
+            "विषयों के रोग और भव-बंधन भाग गए; मन अपने घर में सुख जानता है।",
+            "एक सद्बुद्धि और प्रीति को जानकर, मानकर प्रभु को; मन में दूसरा नहीं आता।",
+            "चंदन की सुगंध बनकर मन निवास नहीं छोड़ता और अभिमान घट गया।",
+            "जो जन ठाकुर का यश गाता और ध्यान करता है, प्रभु उसी का स्थान है।",
+            "उसका भाग्य बड़ा है जिसके मन में कर्म-प्रधान का मंथन बसा है।",
+            "शक्ति को काटकर शिव सहज प्रकाशित होते हैं, एक ही और समान।",
+            "कबीर कहते हैं—गुरु से मिलकर महासुख हुआ; भ्रमता मन मानकर स्थिर रहा।"
+          ],
+          "english_line_translations": [
+            "O Mother, I know no other.",
+            "Shiva and Sanakadik sing whose virtues—in that One my breaths dwell.",
+            "In the heart is the light of knowledge, the Guru's deep state, and meditation in the sky-sphere.",
+            "The diseases of sense objects and the bonds of existence have fled; the mind knows bliss in its own home.",
+            "Knowing and accepting one good understanding and love for the Lord, no other comes to mind.",
+            "Becoming the fragrance of sandalwood, the mind does not abandon its dwelling, and pride has diminished.",
+            "Whoever sings and meditates on the Lord's glory—the Lord is that person's abode.",
+            "Great is the fortune of one whose mind dwells in the churning of foremost action.",
+            "Cutting away the power, Shiva shines naturally, the one alone and equal.",
+            "Says Kabir: meeting the Guru brings great bliss; the wandering mind remained content."
+          ],
+          "commentary": "यह पद भक्ति की एकनिष्ठता और गुरु-कृपा से मन की स्थिरता का वर्णन करता है। भक्त माता से कहता है कि वह अन्य किसी को नहीं जानता; शिव और सनकादिक जिनके गुण गाते हैं, उन्हीं में उसके प्राण बसते हैं। हृदय में ज्ञान का प्रकाश और गगन में ध्यान होने पर विषय-रोग और भव-बंधन भाग जाते हैं; चंदन की सुगंध की तरह मन अपने निवास में स्थिर रहता है और अभिमान घटता है। अंत में गुरु-भेंट से महासुख और भ्रमते मन की सहज स्थिरता प्रकट होती है।",
+          "theme": "एकनिष्ठ भक्ति, गुरु-कृपा से मन की स्थिरता और महासुख",
+          "theme_en": "Single-Hearted Devotion, the Mind's Steadiness through the Guru's Grace, and Great Bliss"
         },
         {
           "composition_id": "pad_parishisht_166",
