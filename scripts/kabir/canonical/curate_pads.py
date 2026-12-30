@@ -49,6 +49,9 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts import audit_all_translations as AUDIT  # noqa: E402
+from scripts.kabir.canonical import (
+    pad_parishisht_content_batch_1 as _PP_BATCH_1,
+)
 from scripts.kabir.canonical import migrate_curated as M  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
 
@@ -102,7 +105,9 @@ EXPECTED_SUHO_LINE_COUNT = 23
 EXPECTED_SUHO_APPENDIX_LINE_COUNT = 36
 
 # Step 3.8 fills these in reviewed batches of at most 10 PP compositions.
-EXPECTED_AUTHORED_PP_COMPOSITION_COUNT = 0
+# Batch 1: pads 3, 6, 7, 10, 13, 14, 18, 20, 25, 30 (66 lines).
+EXPECTED_AUTHORED_PP_COMPOSITION_COUNT = 10
+EXPECTED_AUTHORED_PP_LINE_COUNT = 66
 EXPECTED_PENDING_PP_COMPOSITION_COUNT = (
     EXPECTED_PP_COMPOSITION_COUNT - EXPECTED_AUTHORED_PP_COMPOSITION_COUNT
 )
@@ -251,7 +256,9 @@ FRONTMATTER_LINE_GLOSS_KEYS = frozenset(
 # Fresh authored content for the 49 unique Pad-Parishisht pads is populated
 # in Step 3.8 in reviewed batches. Each entry is keyed by composition_id and
 # supplies line-aligned content arrays plus composition commentary/theme.
-AUTHORED_PP_UNIQUE: dict[str, dict[str, Any]] = {}
+AUTHORED_PP_UNIQUE: dict[str, dict[str, Any]] = {
+    **_PP_BATCH_1.AUTHORED_PP_UNIQUE,
+}
 PP_UNIQUE_WORK_METADATA: dict[str, Any] | None = None
 
 EXPECTED_SUMMARY = {
@@ -276,10 +283,18 @@ EXPECTED_SUMMARY = {
     "editorial_frontmatter_entries": EXPECTED_EDITORIAL_FRONTMATTER_ENTRIES,
     "notes": EXPECTED_NOTE_COUNT,
     "variants": EXPECTED_VARIANT_COUNT,
-    "hindi_gloss_lines": EXPECTED_GV_MAIN_LINE_COUNT,
-    "english_gloss_lines": EXPECTED_GV_MAIN_LINE_COUNT,
-    "hindi_line_translation_lines": EXPECTED_GV_MAIN_LINE_COUNT,
-    "english_line_translation_lines": EXPECTED_GV_MAIN_LINE_COUNT,
+    "hindi_gloss_lines": (
+        EXPECTED_GV_MAIN_LINE_COUNT + EXPECTED_AUTHORED_PP_LINE_COUNT
+    ),
+    "english_gloss_lines": (
+        EXPECTED_GV_MAIN_LINE_COUNT + EXPECTED_AUTHORED_PP_LINE_COUNT
+    ),
+    "hindi_line_translation_lines": (
+        EXPECTED_GV_MAIN_LINE_COUNT + EXPECTED_AUTHORED_PP_LINE_COUNT
+    ),
+    "english_line_translation_lines": (
+        EXPECTED_GV_MAIN_LINE_COUNT + EXPECTED_AUTHORED_PP_LINE_COUNT
+    ),
 }
 
 
@@ -1569,9 +1584,11 @@ def _validate_work_content(work: Mapping[str, Any]) -> None:
             required_work_keys = required_work_keys | PP_WORK_AUTHORED_METADATA_KEYS
         optional_work_keys = PP_WORK_OPTIONAL_KEYS
         required_comp_keys = PP_COMPOSITION_BASE_KEYS
+        optional_comp_keys = PP_COMPOSITION_OPTIONAL_KEYS
         if expected_origin == "new_authored":
             required_comp_keys = required_comp_keys | PP_COMPOSITION_CONTENT_KEYS
-        optional_comp_keys = PP_COMPOSITION_OPTIONAL_KEYS
+        else:
+            optional_comp_keys = optional_comp_keys | PP_COMPOSITION_CONTENT_KEYS
     else:
         raise CuratedPadError(f"{uid}: invalid work scope {scope!r}")
 
@@ -1644,6 +1661,15 @@ def _validate_work_content(work: Mapping[str, Any]) -> None:
         cid = composition.get("composition_id")
         if not isinstance(cid, str) or not cid:
             raise CuratedPadError(f"{uid}: composition {index} invalid id")
+        if (
+            scope == "parishisht_unique"
+            and expected_origin == "pending_authoring"
+        ):
+            present_content = PP_COMPOSITION_CONTENT_KEYS & comp_keys
+            if present_content and present_content != PP_COMPOSITION_CONTENT_KEYS:
+                raise CuratedPadError(
+                    f"{uid}/{cid}: incomplete authored content keys"
+                )
         for field in LINE_CONTENT_FIELDS:
             if field not in composition:
                 continue
@@ -1659,7 +1685,7 @@ def _validate_work_content(work: Mapping[str, Any]) -> None:
                     text=value,
                     lang="hi" if field.startswith("hindi") else "en",
                 )
-        if expected_origin == "new_authored":
+        if scope == "parishisht_unique" and PP_COMPOSITION_CONTENT_KEYS <= comp_keys:
             entry = {
                 field: composition[field]
                 for field in (

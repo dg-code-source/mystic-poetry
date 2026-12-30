@@ -73,6 +73,18 @@ PP_PENDING_CONTENT_FIELDS = LINE_CONTENT_FIELDS + (
     "theme",
     "theme_en",
 )
+PP_BATCH_1_IDS = (
+    "pad_parishisht_3",
+    "pad_parishisht_6",
+    "pad_parishisht_7",
+    "pad_parishisht_10",
+    "pad_parishisht_13",
+    "pad_parishisht_14",
+    "pad_parishisht_18",
+    "pad_parishisht_20",
+    "pad_parishisht_25",
+    "pad_parishisht_30",
+)
 
 
 def sha256_file(path: Path) -> str:
@@ -497,17 +509,17 @@ class CuratedPadArtifactTests(unittest.TestCase):
                 "migrated_legacy_works": 17,
                 "authored_new_works": 0,
                 "pending_authored_works": 1,
-                "authored_pp_compositions": 0,
-                "pending_pp_compositions": 49,
-                "content_complete_compositions": 404,
-                "pending_content_compositions": 49,
+                "authored_pp_compositions": 10,
+                "pending_pp_compositions": 39,
+                "content_complete_compositions": 414,
+                "pending_content_compositions": 39,
                 "editorial_frontmatter_entries": 2,
                 "notes": 30,
                 "variants": 4,
-                "hindi_gloss_lines": 2907,
-                "english_gloss_lines": 2907,
-                "hindi_line_translation_lines": 2907,
-                "english_line_translation_lines": 2907,
+                "hindi_gloss_lines": 2973,
+                "english_gloss_lines": 2973,
+                "hindi_line_translation_lines": 2973,
+                "english_line_translation_lines": 2973,
             },
         )
         self.assertEqual(self.disk_doc, self.doc)
@@ -784,11 +796,12 @@ class CuratedPadArtifactTests(unittest.TestCase):
         }
         self.assertFalse(all_note_lines & all_verse_lines)
 
-    def test_pp_unique_compositions_are_raw_ready_and_pending_authored(self):
+    def test_pp_unique_compositions_are_raw_ready_and_partially_authored(self):
         work = self.works["kabir_pad_18"]
         for field in PP_PENDING_METADATA_FIELDS:
             self.assertNotIn(field, work)
         self.assertNotIn("tags", work)
+        self.assertEqual(work["content_origin"], "pending_authoring")
         compositions = work["compositions"]
         self.assertEqual(
             [composition["pad_number"] for composition in compositions],
@@ -801,10 +814,19 @@ class CuratedPadArtifactTests(unittest.TestCase):
                 for number in schema.READER_UNIQUE_PP_PAD_NUMBERS
             ],
         )
+        authored_ids = tuple(curate_pads.AUTHORED_PP_UNIQUE)
+        self.assertEqual(authored_ids, PP_BATCH_1_IDS)
+        self.assertEqual(
+            curate_pads.EXPECTED_AUTHORED_PP_COMPOSITION_COUNT,
+            len(PP_BATCH_1_IDS),
+        )
+        self.assertEqual(curate_pads.EXPECTED_AUTHORED_PP_LINE_COUNT, 66)
         line_total = 0
+        authored_line_total = 0
         for composition in compositions:
             pad_number = composition["pad_number"]
             raw_record = self.raw_pp_by_number[pad_number]
+            cid = composition["composition_id"]
             self.assertEqual(composition["order"], raw_record["order"])
             self.assertEqual(composition["title"], raw_record["title"])
             self.assertEqual(
@@ -816,10 +838,32 @@ class CuratedPadArtifactTests(unittest.TestCase):
                 composition.get("notes", []),
                 raw_record.get("notes", []),
             )
-            for field in PP_PENDING_CONTENT_FIELDS:
-                self.assertNotIn(field, composition)
+            if cid in curate_pads.AUTHORED_PP_UNIQUE:
+                entry = curate_pads.AUTHORED_PP_UNIQUE[cid]
+                curate_pads._validate_authored_pp_entry(
+                    cid, entry, line_count=len(raw_record["lines"])
+                )
+                for field in LINE_CONTENT_FIELDS:
+                    self.assertEqual(
+                        composition[field], entry[field], (cid, field)
+                    )
+                    self.assertEqual(
+                        len(composition[field]),
+                        len(raw_record["lines"]),
+                        (cid, field),
+                    )
+                for field in ("commentary", "theme", "theme_en"):
+                    self.assertEqual(
+                        composition[field], entry[field], (cid, field)
+                    )
+                    self.assertTrue(composition[field].strip())
+                authored_line_total += len(raw_record["lines"])
+            else:
+                for field in PP_PENDING_CONTENT_FIELDS:
+                    self.assertNotIn(field, composition)
             line_total += len(composition["lines"])
         self.assertEqual(line_total, 339)
+        self.assertEqual(authored_line_total, 66)
         self.assertEqual(
             len([c for c in compositions if c.get("notes")]), 1
         )
@@ -866,14 +910,14 @@ class CuratedPadArtifactTests(unittest.TestCase):
         self.assertEqual(len(appendix["lines"]), 36)
         self.assertEqual(len(appendix["lines"]) + 25 + 1 + 1, 63)
 
-    def test_all_gv_line_content_passes_quality_gates(self):
+    def test_all_line_content_passes_quality_gates(self):
         totals = {field: 0 for field in LINE_CONTENT_FIELDS}
         for work in self.doc["works"]:
-            if work["scope"] != "canonical_core":
-                continue
             for composition in work["compositions"]:
                 uid = composition["composition_id"]
                 for field in LINE_CONTENT_FIELDS:
+                    if field not in composition:
+                        continue
                     values = composition[field]
                     self.assertEqual(
                         len(values), len(composition["lines"]), (uid, field)
@@ -910,7 +954,7 @@ class CuratedPadArtifactTests(unittest.TestCase):
                                 (uid, index, field),
                             )
         self.assertEqual(
-            totals, {field: 2907 for field in LINE_CONTENT_FIELDS}
+            totals, {field: 2973 for field in LINE_CONTENT_FIELDS}
         )
 
     def test_serialization_is_deterministic_and_artifact_is_current(self):
@@ -1144,11 +1188,38 @@ class CuratedPadArtifactTests(unittest.TestCase):
             "pp_line_changed": lambda d: comp(d, 18, 0).__setitem__(
                 "lines", ["changed"]
             ),
-            "pp_gloss_added": lambda d: comp(d, 18, 0).__setitem__(
-                "hindi_gloss", ["gloss"]
+            "pp_gloss_added": lambda d: find_comp(
+                d, "pad_parishisht_31"
+            ).__setitem__("hindi_gloss", ["gloss"]),
+            "pp_commentary_added": lambda d: find_comp(
+                d, "pad_parishisht_31"
+            ).__setitem__("commentary", "commentary"),
+            "pp_authored_gloss_changed": change_line(
+                "pad_parishisht_3", 0, "hindi_gloss", "changed gloss"
             ),
-            "pp_commentary_added": lambda d: comp(d, 18, 0).__setitem__(
-                "commentary", "commentary"
+            "pp_authored_translation_changed": change_line(
+                "pad_parishisht_6",
+                0,
+                "english_line_translations",
+                "changed translation",
+            ),
+            "pp_authored_commentary_changed": lambda d: find_comp(
+                d, "pad_parishisht_7"
+            ).__setitem__("commentary", "changed commentary"),
+            "pp_authored_theme_changed": lambda d: find_comp(
+                d, "pad_parishisht_10"
+            ).__setitem__("theme", "changed theme"),
+            "pp_authored_theme_en_changed": lambda d: find_comp(
+                d, "pad_parishisht_13"
+            ).__setitem__("theme_en", "changed theme"),
+            "pp_authored_content_missing_field": lambda d: find_comp(
+                d, "pad_parishisht_20"
+            ).pop("english_gloss"),
+            "pp_authored_hindi_blank": change_line(
+                "pad_parishisht_25", 0, "hindi_gloss", " "
+            ),
+            "pp_authored_english_devanagari": change_line(
+                "pad_parishisht_30", 0, "english_gloss", "कबीर"
             ),
             "pp_note_removed": lambda d: find_comp(
                 d, "pad_parishisht_133"
