@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 5 in progress (`4/5` steps; `37/42` total); Step 5.4 complete — canonical verification, whole-site strict audit, archive verifier, staged/content parity tests, and active-doc count update all pass; Checkpoint 5.5 remains
-- **Current phase:** Phase 5 — Publish, site integration, and whole-site verification
-- **Current step:** `5.4` complete (`[x]`); continuing within Phase 5 to Step 5.5
-- **Step status:** `4.1`–`4.5`, `5.1`–`5.4` `[x]` done; `5.5`–`6.4` `[ ]` pending
-- **Next action:** Step 5.5 Checkpoint 5 — review published site data/content and audit results, update tracker, commit/push checkpoint, and stop for user review before Phase 6
+- **Overall state:** Phase 5 complete (`5/5` steps; `38/42` total) at Checkpoint 5 — live canonical Kabir data/manifest and all six Markdown volumes published, site claims synced, and whole-site audits/parity verified; **stopped for user review before Phase 6**
+- **Current phase:** Phase 5 — Publish, site integration, and whole-site verification (complete; Checkpoint 5 awaiting user review)
+- **Current step:** `5.5` complete (`[x]`); stopped for user review before Phase 6
+- **Step status:** `4.1`–`4.5`, `5.1`–`5.5` `[x]` done; `6.1`–`6.4` `[ ]` pending
+- **Next action:** Await user approval to begin Phase 6 (Step 6.1 — convert legacy rebuilders to canonical wrappers/deprecation stubs and clean up legacy pipeline after review)
 - **Blockers:** none
 - **Last updated:** 2026-12-31
-- **Working tree note:** Step 5.4 changes under review before commit: `AGENTS.md` (active canonical whole-site count 1,673→1,674) and tracker; no changes to `data/kabir/` or `content/kabir/`
+- **Working tree note:** Checkpoint 5 tracker update under review before commit; Phase 5.4 commit `0c33e84` is on `origin/main`; no changes under `data/kabir/` or `content/kabir/`
 
 ### Pause / Resume Protocol
 
@@ -42,9 +42,9 @@
 | Phase 2 — Reconciliation & census | 4 | 4 | Complete — committed/pushed; Checkpoint 2 awaiting user review |
 | Phase 3 — Curated content migration/completion | 11 | 11 | Complete — committed/pushed; Checkpoint 3 awaiting user review |
 | Phase 4 — Staged build & parity | 5 | 5 | Complete — committed/pushed; Checkpoint 4 awaiting user review |
-| Phase 5 — Publish & verification | 4 | 5 | In progress — Steps 5.1–5.4 done (live publish, metadata sync, whole-site verification PASS); Checkpoint 5.5 next |
+| Phase 5 — Publish & verification | 5 | 5 | Complete — Steps 5.1–5.5 done; Checkpoint 5 awaiting user review |
 | Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **37** | **42** | **Phase 5 in progress (4/5); Step 5.4 complete; Checkpoint 5.5 next** |
+| **Total** | **38** | **42** | **Phase 5 complete (5/5); Checkpoint 5 awaiting user review before Phase 6** |
 
 ---
 
@@ -347,6 +347,16 @@
 - **Project docs / whole-site claims:** updated active instruction doc `AGENTS.md` canonical manifest count **1,673 → 1,674**; whole-site metadata check confirmed archive **1,674**, hub **1,692**, and live Kabir **563** with no stale 562/935/407/1691/1,691/1,673/1673 tokens in active site metadata. Historical dated snapshots/plans (`docs/TRANSLATION_AUDIT_REPORT.md`, `docs/TRANSLATION_CORRECTION_PLAN.md`, `docs/TRANSLATION_CORRECTION_TRACKER.md`, `docs/SAAMI_*`, and historical baseline entries in `docs/KABIR_CANONICAL_*`) retain their recorded historical totals intentionally.
 - **Hygiene:** `py_compile` PASS on audit/verifier/publisher scripts; `git diff --check` PASS; no changes under `data/kabir/` or `content/kabir/`.
 
+### Step 5.5 — Checkpoint 5 (final)
+
+**Status:** Step 5.5 complete — live published site data/content and whole-site audit results verified; Phase 5 complete and **stopped for user review before Phase 6**.
+
+- **Published live artifacts verified:** `data/kabir/kabir_data.json` `aabd6be1b83f463af67ed849800ccd24a90b605a2142957b54af6ce81f18587c`, `kabir_data.js` `46beba0f7aed8d084500c994ff6c1075bb90238aa24980fb68ca609043dcc9a4`, `kabir_manifest.js` `9596715e8cd7d575c785e1f6985876218fafa8616c83a33bdfa509e9d65726f7` — byte-identical to reviewed staged canonical outputs; 563 works / 1,746 compositions / 7,752 main lines / 209 notes / 141 variants; manifest/data UID and JS/JSON parity verified.
+- **Published live content verified:** all six Kabir Markdown volumes in `content/kabir/` match staged canonical bytes: Shabad `03ac2a15…`, Salok `782b2ae7…`, Dohe `839df66d…`, Ramaini `8ebe4c96…`, Sakhi `e831f1fd…`, Pad `b2113829…`; 563 anchors, 563 TOC links, 354 footnotes; 7 README Kabir link instances resolve; 6 volumes / 563 works / 1,746 compositions.
+- **Site metadata/README verified:** archive total **1,674**, hub total **1,692**, Kabir total **563** with genre counts **150/245/84/7/59/18** (sum 563); frozen README heading/summary claims match `reconciliation.json`; no stale 562/149/245/8/935/407/1691/1,673 claims remain in active site metadata.
+- **Audit/verification evidence:** canonical verify PASS (module + direct); Kabir audit PASS (563 works, 7,752 lines, 0 failing checks); full strict whole-site audit PASS **1,692/1,692 works across 6 poets**; `verify_entire_archive.py` PASS (1,674 works); staged/content parity tests **38 OK**; full canonical suite **313 tests OK** (0 expected failures); extraction/reconciliation PASS with pinned hashes unchanged; `py_compile`/`git diff --check` PASS.
+- **Commit state:** Phase 5 steps committed and pushed to `origin/main`: 5.1 `d4a07cc`, 5.2 `d579e30`, 5.3 `34deadf`, 5.4 `0c33e84`; working tree clean before this checkpoint tracker update. Phase 5 complete (`5/5`; `38/42` overall). **Next:** user review of Checkpoint 5; do not start Phase 6 until approved.
+
 ---
 
 ## Checklist
@@ -407,7 +417,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - [x] **5.2** Publish content Markdown volumes (`publish_content_live.py`; 563 works/1,746 compositions/7,752 lines; 6 volumes, 563 anchors/TOC links, 354 footnotes; hashes match staged build); verify README links (7 instances resolve; no new volume needed).
 - [x] **5.3** Update Kabir metadata in `data/hub_manifest.js` (`total_compositions` 1,692; Kabir 563; genres 150/245/84/7/59/18), `assets/js/app.js` (header/total/tabs/welcome description/fallback 1,692), `index.html` (totals 1,692; Kabir 563; chips 150/245/84/7/59/18), `README.md` (archive 1,674; Kabir 563/1,746; scope/attributions/supplemental dohas/volume claims); stale claims removed; frozen-claim + link + count validation PASS; `test_reconcile` 25 OK.
 - [x] **5.4** Whole-site verification PASS: canonical verify (module + direct, 563 anchors/TOC links, 354 footnotes), Kabir audit (563 works/7,752 lines/0 failing), full strict whole-site audit (1,692/1,692 works/6 poets/0 failing), archive verifier (1,674 works), staged/content parity tests (38 OK), full canonical suite (313 OK), extraction/reconciliation PASS, live=staged artifact hashes, `py_compile`/`git diff --check` PASS; `AGENTS.md` active canonical count 1,673→1,674; historical dated docs preserved.
-- [ ] **5.5** Checkpoint 5: live publish verified, committed/pushed, stop for user review.
+- [x] **5.5** Checkpoint 5: live web/Markdown bytes, site counts/claims, and all audits/parity verified; Phase 5 complete (5/5; 38/42); committed/pushed checkpoint tracker and **stopped for user review before Phase 6**.
 
 ### Phase 6 — Legacy pipeline cleanup and final report
 
@@ -465,3 +475,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-31 | 5.3 | Done | Updated `README.md` (archive 1,673→1,674 across title/badge/intro/table; Kabir 562→563; 13→18 volumes; canonical heading/summary 563 works/1,746 compositions with scope/attributions/supplemental popular dohas; six corrected volume claims; no stale 149/245/8/935/407/562 claims), `data/hub_manifest.js` (`total_compositions` 1,691→1,692; Kabir `total_works` 562→563; genres shabad 150/salok 245 qualified 243+2/doha 84 supplemental/ramaini 7/sakhi 59/pad 18; canonical descriptions), `assets/js/app.js` (header comments 563/18 chapters/1,674; Kabir total 563; tabs 563/150/243+2/84/7/59/18; fallback 1692; canonical welcome description), and `index.html` (all totals 1,691→1,692; Kabir 562→563; chips 150/245/84/7/59/18; qualified labels). Verification: site/README validation script confirmed frozen `reconciliation.json` README claims present, all README Kabir links resolve, hub/app/index counts sum 563, no stale claims; `test_reconcile` **25 OK**; `git diff --check` PASS; no changes under `data/kabir/` or `content/kabir/`; focused no full suite rerun needed for metadata-only step (full verification pending 5.4). Committed/pushed Step 5.3; next Step 5.4. |
 
 | 2026-12-31 | 5.4 | Done | Whole-site verification: module/direct `verify_canonical --check` PASS (562 legacy UID map = 561 preserved + 1 alias; 6 volumes, 563 anchors/TOC links, 354 footnotes); Kabir audit PASS 563 works/7,752 lines/0 failing; full strict whole-site `audit_all_translations.py` PASS 1,692/1,692 works across 6 poets with 0 failing checks; `verify_entire_archive.py` PASS 1,674 works; staged/content parity tests **38 OK**; full canonical suite **313 OK**; extraction audit PASS (`f1291373…` unchanged), reconcile PASS (`3dd4815e…` unchanged); live/staged web + 6 Markdown hashes match canonical (`aabd6be1…`/`46beba0f…`/`9596715e…`; `03ac2a15…`, `782b2ae7…`, `839df66d…`, `8ebe4c96…`, `e831f1fd…`, `b2113829…`), canonical dataset `e980aeaf…`; `AGENTS.md` 1,673→1,674, whole-site claim check archive 1,674/hub 1,692/Kabir 563 clean; historical dated docs preserved; `py_compile`/`git diff --check` PASS; no changes under `data/kabir/` or `content/kabir/`. Committed/pushed Step 5.4; next Checkpoint 5.5. |
+| 2026-12-31 | 5.5 | Done | Checkpoint 5 verified: live web data/manifest hashes `aabd6be1…`/`46beba0f…`/`9596715e…` and six live Markdown hashes `03ac2a15…`, `782b2ae7…`, `839df66d…`, `8ebe4c96…`, `e831f1fd…`, `b2113829…` match reviewed staged canonical build; 563 works/1,746 compositions/7,752 lines/209 notes/141 variants; archive 1,674/hub 1,692/Kabir 563 claims consistent; canonical verify PASS, Kabir audit PASS (563/7,752/0 failing), full strict audit PASS 1,692/1,692 across 6 poets, archive verifier PASS 1,674, parity 38 OK, full suite 313 OK, extraction/reconciliation PASS; Phase 5 steps commits `d4a07cc`, `d579e30`, `34deadf`, `0c33e84` on origin/main; Phase 5 complete (5/5; 38/42); committed/pushed checkpoint tracker; **stopped for user review before Phase 6**. |
