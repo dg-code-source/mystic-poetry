@@ -13,7 +13,7 @@
   <meta name="author" content="Mystic Poetry Heritage Project">
   
   <meta property="og:title" content="रहस्यवादी काव्य महाकोश : सम्पूर्ण 1,692 अमर रचनाएं">
-  <meta property="og:description" content="बाबा बुल्ले शाह (351), संत रविदास (208), बाबा शेख फरीद (134), संत मीराबाई (418), संत कबीर दास (563), एवं संत सामी (18 अध्याय / 2,204 श्लोक) का प्रामाणिक त्रिभाषी महाकोश।">
+  <meta property="og:description" content="बाबा बुल्ले शाह (351), संत रविदास (208), बाबा शेख फरीद (134), संत मीराबाई (418), संत कबीर दास (563), एवं संत सामी (18 अध्याय / 2,238 श्लोक) का प्रामाणिक त्रिभाषी महाकोश।">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dg-code-source.github.io/mystic-poetry/">
   
@@ -23,8 +23,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
   
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/bhaj-govindam.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261231-site3">
+  <link rel="stylesheet" href="assets/css/bhaj-govindam.css?v=20261231-site3">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
 </head>
 <body>
@@ -40,17 +40,17 @@
     </div>
 
     <!-- Desktop Global Search -->
-    <div class="header-search">
+    <form class="header-search" id="header-search-form" role="search" aria-label="वैश्विक खोज">
       <div class="search-input-wrapper">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="11" cy="11" r="8"/>
           <line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
-        <input type="text" id="search-input" class="search-input" placeholder="1,692 रचनाओं में खोजें (शीर्षक, शब्द, भावार्थ)..." autocomplete="off" spellcheck="false">
+        <input type="text" id="search-input" class="search-input" placeholder="1,692 रचनाओं में पूर्ण-पाठ खोजें (पंक्ति, शब्दार्थ, अनुवाद, विषय)..." autocomplete="off" spellcheck="false">
 
         <span class="search-shortcut-hint">/</span>
       </div>
-    </div>
+    </form>
 
     <!-- Actions Toolbar -->
     <div class="header-actions">
@@ -90,434 +90,65 @@
   <!-- Mobile Backdrop -->
   <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
 
+  <!-- Shared Breadcrumb Navigation -->
+  <nav class="site-breadcrumb" id="site-breadcrumb" aria-label="ब्रेडक्रम्ब"></nav>
+
   <!-- VIEW 1: GRAND HERITAGE HUB (Multi-Poet Portal) -->
   <div id="hub-view" class="hub-view-container">
-    
-    <!-- Hero Section -->
-    <section class="hub-hero-section">
-      <div class="hub-hero-badge">🏛️ भारतीय उपमहाद्वीप का अमर काव्य धरोहर</div>
-      <h2 class="hub-hero-title">रहस्यवादी काव्य महाकोश</h2>
-      <p class="hub-hero-subtitle">
-        सूफी दर्शन, निर्गुण भक्ति और समतावादी चेतना के अमर संतों की वाणी का प्रामाणिक त्रिभाषी शोध संकलन।
-        मूल पाठ, पदच्छेद, शब्दार्थ (0 Devanagari in English), काव्यानुवाद एवं दार्शनिक मीमांसा सहित।
-      </p>
 
-      <div class="hub-stats-ribbon">
-        <div class="stat-item">
-          <span class="stat-number">1,692</span>
-          <span class="stat-label">सम्पूर्ण रचनाएं</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">6</span>
-          <span class="stat-label">अमर महाकवि</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">36</span>
-          <span class="stat-label">शास्त्रीय विधाएं</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">3</span>
-          <span class="stat-label">त्रिभाषी आयाम</span>
+    <!-- Compact Hero Section -->
+    <section class="hub-hero-section hub-hero-compact">
+      <div class="hub-hero-topline">
+        <div class="hub-hero-badge">🏛️ भारतीय उपमहाद्वीप का अमर काव्य धरोहर</div>
+        <div class="hub-stats-inline" aria-label="महाकोश के आँकड़े">
+          <span><strong>1,692</strong> कार्य</span>
+          <span><strong>6</strong> कवि</span>
+          <span><strong>36</strong> विधाएं</span>
+          <span><strong>3</strong> भाषाएं</span>
         </div>
       </div>
-    </section>
+      <h2 class="hub-hero-title">रहस्यवादी काव्य महाकोश</h2>
+      <p class="hub-hero-subtitle">
+        सूफी दर्शन, निर्गुण भक्ति और समतावादी चेतना के अमर संतों की वाणी — मूल पाठ, शब्दार्थ, काव्यानुवाद एवं दार्शनिक मीमांसा सहित।
+      </p>
 
-    <!-- Hub Search Box -->
-    <div class="hub-search-wrapper">
-      <div class="hub-search-bar">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--gold-primary)" stroke-width="2">
+      <form id="hub-search-form" class="hub-search-bar hub-search-compact" role="search" aria-label="महाकोश में खोजें">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-primary)" stroke-width="2" aria-hidden="true">
           <circle cx="11" cy="11" r="8"/>
           <line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
-        <input type="text" id="hub-search-input" class="hub-search-input" placeholder="समस्त 1,692 रचनाओं में खोजें (कबीर साखी, सामी माया, बेगमपुरा, की जाणा मैं कौण, फरीदा गिरेबान)..." autocomplete="off" aria-label="समस्त 1,692 रचनाओं में खोजें">
-      </div>
-      <div id="hub-search-results" class="global-search-results" style="display: none;"></div>
-    </div>
+        <input type="text" id="hub-search-input" class="hub-search-input" placeholder="रचना, पंक्ति, शब्दार्थ, अनुवाद, विषय या स्तोत्र खोजें…" autocomplete="off" aria-label="महाकोश में खोजें">
+        <button type="submit" class="hub-search-submit">खोजें</button>
+      </form>
 
-    <!-- Poet Selection Cards -->
-    <section class="hub-poets-grid">
-      
-      <!-- Poet 1: Baba Bulleh Shah -->
-      <article class="poet-card bulleh-theme" id="card-bulleh-shah">
-        <div>
-          <div class="poet-card-header">
-            <div class="poet-emblem-large">ब</div>
-            <div class="poet-title-meta">
-              <h3>बाबा बुल्ले शाह</h3>
-              <div class="poet-en-name">Baba Bulleh Shah (1680–1757)</div>
-              <div class="poet-badges-row">
-                <span class="meta-pill">पंजाबी सूफी परंपरा</span>
-                <span class="meta-pill">कसूर, पंजाब</span>
-                <span class="meta-pill bulleh-pill">351 रचनाएं</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="poet-card-desc">
-            18वीं सदी के महानतम पंजाबी सूफी संत, जिन्होंने बाह्य धार्मिक पाखंड, जातिगत संकीर्णता और सामंती अहंकार को ध्वस्त कर 'इश्क हकीकी' और 'वहदत-उल-वुजूद' (अद्वैत) का अमर शंखनाद किया।
-          </p>
-
-          <div class="poet-quote-box">
-            <div class="poet-quote-text">
-              "बुल्ला की जाणा मैं कौण... ना मैं मोमन विच मसीतां, ना मैं विच कुफ़र दीआं रीतां।"
-            </div>
-            <div class="poet-quote-en">
-              "Bulleh! to me, I am not known... Not a believer inside the mosque, am I, Nor a disciple of false rites, am I."
-            </div>
-          </div>
-
-          <div class="poet-genres-summary">
-            <div class="genres-heading">रचना विधाएं (6 विधाएं)</div>
-            <div class="genre-chips-container">
-              <span class="genre-chip">📜 काफ़ियां <span class="chip-count">160</span></span>
-              <span class="genre-chip">🕊️ दोहरे <span class="chip-count">56</span></span>
-              <span class="genre-chip">🌸 बारहमाह <span class="chip-count">12</span></span>
-              <span class="genre-chip">☀️ अठवारा <span class="chip-count">7</span></span>
-              <span class="genre-chip">🪢 गन्धां <span class="chip-count">40</span></span>
-              <span class="genre-chip">🔤 सीहरफ़ियां <span class="chip-count">76</span></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="poet-card-action">
-          <button class="enter-archive-btn" onclick="window.location.hash='#/bulleh-shah/'">
-            <span>रचनावली में प्रवेश करें</span>
-            <span>→</span>
-          </button>
-        </div>
-      </article>
-
-      <!-- Poet 2: Sant Ravidas Ji -->
-      <article class="poet-card ravidas-theme" id="card-sant-ravidas">
-        <div>
-          <div class="poet-card-header">
-            <div class="poet-emblem-large">र</div>
-            <div class="poet-title-meta">
-              <h3>संत शिरोमणि रविदास जी</h3>
-              <div class="poet-en-name">Sant Ravidas Ji (1377–1528)</div>
-              <div class="poet-badges-row">
-                <span class="meta-pill">सधुक्कड़ी / निर्गुण भक्ति</span>
-                <span class="meta-pill">वाराणसी (काशी)</span>
-                <span class="meta-pill ravidas-pill">208 रचनाएं</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="poet-card-desc">
-            15वीं सदी के भक्ति आंदोलन के युगदृष्टा संत, जिन्होंने 'बेगमपुरा' के रूप में विश्व के प्रथम शोषणमुक्त, जातिविहीन समतावादी समाज का स्वप्न दिया और श्रम व अंतःकरण की सर्वोच्च प्रतिष्ठा स्थापित की।
-          </p>
-
-          <div class="poet-quote-box">
-            <div class="poet-quote-text">
-              "बेगम पुरा सहर को नाउ, दूखु अंदोहु नही तिहि ठाउ... ऐसा चाहूँ राज मैं जहाँ मिलै सबन को अन्न।"
-            </div>
-            <div class="poet-quote-en">
-              "Begampura is that celestial realm's name, where grief never abides... I yearn for such an egalitarian realm where all are fed."
-            </div>
-          </div>
-
-          <div class="poet-genres-summary">
-            <div class="genres-heading">रचना विधाएं (3 विधाएं)</div>
-            <div class="genre-chips-container">
-              <span class="genre-chip">📖 आदि ग्रंथ शब्द <span class="chip-count">40</span></span>
-              <span class="genre-chip">🌸 अमर पद (भजन) <span class="chip-count">117</span></span>
-              <span class="genre-chip">🕊️ साखी दोहे <span class="chip-count">51</span></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="poet-card-action">
-          <button class="enter-archive-btn" onclick="window.location.hash='#/sant-ravidas/'">
-            <span>रचनावली में प्रवेश करें</span>
-            <span>→</span>
-          </button>
-        </div>
-      </article>
-
-      <!-- Poet 3: Baba Sheikh Farid -->
-      <article class="poet-card farid-theme" id="card-sheikh-farid">
-        <div>
-          <div class="poet-card-header">
-            <div class="poet-emblem-large">फ</div>
-            <div class="poet-title-meta">
-              <h3>बाबा शेख फरीद</h3>
-              <div class="poet-en-name">Baba Sheikh Farid (1173–1266)</div>
-              <div class="poet-badges-row">
-                <span class="meta-pill">चिश्ती सूफी / आदि पंजाबी</span>
-                <span class="meta-pill">पाकपट्टन (पंजाब)</span>
-                <span class="meta-pill farid-pill">134 रचनाएं</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="poet-card-desc">
-            12वीं-13वीं सदी के महानतम चिश्ती सूफी संत और पंजाबी साहित्य के आदि-कवि। श्री गुरु ग्रंथ साहिब जी में 130 सलोक और 4 शब्द संकलित हैं, जो नश्वरता, आत्म-संयम, क्षमा और परवरदिगार के अनन्य प्रेम का शाश्वत संदेश देते हैं।
-          </p>
-
-          <div class="poet-quote-box">
-            <div class="poet-quote-text">
-              "फरीदा जे तू अकलि लतीफु काले लिखु न लेख... आपनड़े गिरीवान महि सिरु नींवां करि देखु।"
-            </div>
-            <div class="poet-quote-en">
-              "Farid, if thou hast refined intellect, write not dark deeds against others; bow thy head into thine own collar and search thine own self."
-            </div>
-          </div>
-
-          <div class="poet-genres-summary">
-            <div class="genres-heading">रचना विधाएं (2 विधाएं)</div>
-            <div class="genre-chips-container">
-              <span class="genre-chip">📜 अमर सलोक <span class="chip-count">130</span></span>
-              <span class="genre-chip">📖 आदि ग्रंथ शब्द <span class="chip-count">4</span></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="poet-card-action">
-          <button class="enter-archive-btn" onclick="window.location.hash='#/sheikh-farid/'">
-            <span>रचनावली में प्रवेश करें</span>
-            <span>→</span>
-          </button>
-        </div>
-      </article>
-
-      <!-- Poet 4: Sant Mirabai -->
-      <article class="poet-card meerabai-theme" id="card-meerabai">
-        <div>
-          <div class="poet-card-header">
-            <div class="poet-emblem-large">मी</div>
-            <div class="poet-title-meta">
-              <h3>संत शिरोमणि मीराबाई</h3>
-              <div class="poet-en-name">Sant Mirabai (1498–1547)</div>
-              <div class="poet-badges-row">
-                <span class="meta-pill">माधुर्य भाव / प्रेम-भक्ति</span>
-                <span class="meta-pill">मेवाड़ / द्वारका</span>
-                <span class="meta-pill meerabai-pill">418 रचनाएं</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="poet-card-desc">
-            16वीं सदी की अमर प्रेमावतार संत कवयित्री, जिन्होंने राजसी वैभव, सामाजिक विषमताओं और रूढ़िवादी कुल-मर्यादाओं को त्यागकर 'गिरधर नागर' के चरणों में संपूर्ण समर्पण किया और प्रेम-भक्ति की अमर मंदाकिनी प्रवाहित की।
-          </p>
-
-          <div class="poet-quote-box">
-            <div class="poet-quote-text">
-              "मेरे तो गिरधर गोपाल दूसरो न कोई... जाके सिर मोर मुकुट मेरो पति सोई।"
-            </div>
-            <div class="poet-quote-en">
-              "Mine is only Girdhar Gopal, none other... He who wears the peacock crown is my true Lord."
-            </div>
-          </div>
-
-          <div class="poet-genres-summary">
-            <div class="genres-heading">रचना विधाएं (1 विधा)</div>
-            <div class="genre-chips-container">
-              <span class="genre-chip">🌸 अमर पद (भजन) <span class="chip-count">418</span></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="poet-card-action">
-          <button class="enter-archive-btn" onclick="window.location.hash='#/meerabai/'">
-            <span>रचनावली में प्रवेश करें</span>
-            <span>→</span>
-          </button>
-        </div>
-      </article>
-
-      <!-- Poet 5: Sant Kabir Das -->
-      <article class="poet-card kabir-theme" id="card-sant-kabir">
-        <div>
-          <div class="poet-card-header">
-            <div class="poet-emblem-large">क</div>
-            <div class="poet-title-meta">
-              <h3>संत कबीर दास</h3>
-              <div class="poet-en-name">Sant Kabir Das (1398–1518)</div>
-              <div class="poet-badges-row">
-                <span class="meta-pill">निर्गुण ज्ञानमार्गी / सधुक्कड़ी</span>
-                <span class="meta-pill">वाराणसी / मगहर</span>
-                <span class="meta-pill kabir-pill">563 रचनाएं</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="poet-card-desc">
-            15वीं सदी के महानतम निर्गुण संत, दार्शनिक और युगप्रवर्तक समाज-सुधारक, जिन्होंने बाह्य आडंबरों, धार्मिक पाखंडों और जाति-पांति के बंधनों को तोड़कर 'घट-घट वासी' राम और सहज अद्वैत ज्ञान की अमर वाणी प्रवाहित की।
-          </p>
-
-          <div class="poet-quote-box">
-            <div class="poet-quote-text">
-              "अवलि अलह नूरु उपाइआ कुदरति के सभ बंदे... एक नूर ते सभु जगु उपजिआ कउन भले को मंदे।"
-            </div>
-            <div class="poet-quote-en">
-              "First, the Divine created the primordial Light, and all beings of Nature were born; From that single Light the entire cosmos emerged—who then is noble, and who to scorn?"
-            </div>
-          </div>
-
-          <div class="poet-genres-summary">
-            <div class="genres-heading">रचना विधाएं (6 विधाएं)</div>
-            <div class="genre-chips-container">
-              <span class="genre-chip">📖 आदि ग्रंथ शब्द <span class="chip-count">150</span></span>
-              <span class="genre-chip">📜 आदि ग्रंथ सलोक (243 मूल + 2 परिशिष्ट) <span class="chip-count">245</span></span>
-              <span class="genre-chip">🕊️ पूरक प्रचलित दोहे <span class="chip-count">84</span></span>
-              <span class="genre-chip">📜 रमैणी <span class="chip-count">7</span></span>
-              <span class="genre-chip">🌿 ग्रंथावली साखी अंग <span class="chip-count">59</span></span>
-              <span class="genre-chip">🎶 ग्रंथावली पद राग + परिशिष्ट <span class="chip-count">18</span></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="poet-card-action">
-          <button class="enter-archive-btn" onclick="window.location.hash='#/sant-kabir/'">
-            <span>रचनावली में प्रवेश करें</span>
-            <span>→</span>
-          </button>
-        </div>
-      </article>
-
-      <!-- Poet 6: Sant Saami (Sindhi Vedanta — Pilot 50 Slokas) -->
-      <article class="poet-card saami-theme" id="card-saami">
-        <div>
-          <div class="poet-card-header">
-            <div class="poet-emblem-large">सा</div>
-            <div class="poet-title-meta">
-              <h3>संत सामी (भाई चैनराई)</h3>
-              <div class="poet-en-name">Sant Saami (1743–1850)</div>
-              <div class="poet-badges-row">
-                <span class="meta-pill">सिंधी अद्वैत वेदांत</span>
-                <span class="meta-pill">शिकारपुर, सिंध</span>
-                <span class="meta-pill saami-pill">18 अध्याय • 2,238 श्लोक</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="poet-card-desc">
-            सिंध के अमर त्रिमूर्ति कवियों (शाह, सचल, सामी) में से एक—जिन्होंने स्वामी मेघराज के सान्निध्य में वेदांत, माया-बोध, भक्ति और दिव्य प्रेम के सरल श्लोक रचे। मूल स्रोत <em>san_0570</em> से 18 प्रमाणित अध्यायों व 2,238 श्लोकों सहित (18/22 अध्याय सम्पूर्ण — खंड 1 + भगती + सिक + प्रेम + नेहु + महब्बत + इश्क़/आशिक़ + सुहागणि पूर्ण!; ~2,600+ क्रमशः जोड़े जा रहे हैं)।
-          </p>
-
-          <div class="poet-quote-box">
-            <div class="poet-quote-text">
-              "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी, कलिपत जी कलंक सां, सामी तो साजी।"
-            </div>
-            <div class="poet-quote-en">
-              "An un-existent play has been rendered real by your own doing; O Saami, with the blemish of imagination you have fashioned it."
-            </div>
-          </div>
-
-          <div class="poet-genres-summary">
-            <div class="genres-heading">रचना अध्याय (18 अध्याय • 2,238 श्लोक)</div>
-            <div class="genre-chips-container">
-              <span class="genre-chip">🌫️ माया <span class="chip-count">107</span></span>
-              <span class="genre-chip">🌑 अविदिया <span class="chip-count">80</span></span>
-              <span class="genre-chip">🪞 मूरख <span class="chip-count">120</span></span>
-              <span class="genre-chip">🪔 अज्ञानी <span class="chip-count">212</span></span>
-              <span class="genre-chip">🧭 विसासी <span class="chip-count">59</span></span>
-              <span class="genre-chip">🪷 भावना <span class="chip-count">10</span></span>
-              <span class="genre-chip">🌼 साध महिमा <span class="chip-count">65</span></span>
-              <span class="genre-chip">🕊️ सतसंग महिमा <span class="chip-count">235</span></span>
-              <span class="genre-chip">🧘 गुरमुख <span class="chip-count">265</span></span>
-              <span class="genre-chip">🌟 ईश्वर महिमा <span class="chip-count">68</span></span>
-              <span class="genre-chip">📖 उपदेश <span class="chip-count">193</span></span>
-              <span class="genre-chip">🙏 भगती <span class="chip-count">85</span></span>
-              <span class="genre-chip">💧 सिक <span class="chip-count">89</span></span>
-              <span class="genre-chip">❤️ प्रेम <span class="chip-count">132</span></span>
-              <span class="genre-chip">💞 नेहु <span class="chip-count">99</span></span>
-              <span class="genre-chip">💗 महब्बत <span class="chip-count">138</span></span>
-              <span class="genre-chip">🔥 इश्क़ / आशिक़ <span class="chip-count">238</span></span>
-              <span class="genre-chip">✨ सुहागणि <span class="chip-count">43</span></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="poet-card-action">
-          <button class="enter-archive-btn" onclick="window.location.hash='#/saami/'">
-            <span>रचनावली में प्रवेश करें</span>
-            <span>→</span>
-          </button>
-        </div>
-      </article>
-
-    </section>
-
-    <!-- Sacred Stotram Editions -->
-    <div class="sacred-stotrams-group" aria-label="अद्वैत वेदान्त एवं स्तोत्र संकलन">
-      <section class="sacred-stotram-section" aria-label="भज गोविन्दम् स्तोत्र">
-        <div class="sacred-stotram-content">
-          <div class="sacred-stotram-emblem">ॐ</div>
-          <div class="sacred-stotram-meta">
-            <h3>भज गोविन्दम् (मोहमुद्गरः)</h3>
-            <div class="sacred-stotram-sub">श्री आदि शंकराचार्य विरचित • सम्पूर्ण 33 श्लोक</div>
-            <p>देवनागरी संस्कृत, क्लिक-शब्दार्थ पॉपअप, IAST लिप्यन्तरण, हिन्दी अर्थ एवं English meaning सहित सम्पूर्ण भज गोविन्दम् स्तोत्र — खोज, खण्ड-फिल्टर एवं प्रिंट सुविधा के साथ।</p>
-          </div>
-        </div>
-        <a class="sacred-stotram-cta" href="bhaj-govindam.html">
-          <span>सम्पूर्ण पाठ पढ़ें</span>
-          <span>→</span>
-        </a>
-      </section>
-
-      <section class="sacred-stotram-section" aria-label="शुद्धोऽसि बुद्धोऽसि स्तोत्र">
-        <div class="sacred-stotram-content">
-          <div class="sacred-stotram-emblem">म</div>
-          <div class="sacred-stotram-meta">
-            <h3>शुद्धोऽसि बुद्धोऽसि (मदालसोपदेशः)</h3>
-            <div class="sacred-stotram-sub">श्री मार्कण्डेयपुराण (अध्याय 25) • सम्पूर्ण 8 श्लोक</div>
-            <p>रानी मदालसा की अमर अद्वैत लोरी — देवनागरी संस्कृत, संधि-विच्छेद शब्दार्थ पॉपअप, IAST लिप्यन्तरण, हिन्दी अर्थ एवं English meaning सहित।</p>
-          </div>
-        </div>
-        <a class="sacred-stotram-cta" href="shuddhosi-buddhosi.html">
-          <span>सम्पूर्ण पाठ पढ़ें</span>
-          <span>→</span>
-        </a>
-      </section>
-
-      <section class="sacred-stotram-section" aria-label="श्री हनुमान चालीसा">
-        <div class="sacred-stotram-content">
-          <div class="sacred-stotram-emblem">ह</div>
-          <div class="sacred-stotram-meta">
-            <h3>श्री हनुमान चालीसा</h3>
-            <div class="sacred-stotram-sub">गोस्वामी तुलसीदास विरचित • 40 चौपाइयाँ एवं 3 दोहे</div>
-            <p>मूल अवधी पाठ, क्लिक-शब्दार्थ पॉपअप, IAST लिप्यन्तरण, हिन्दी भावार्थ एवं English meaning सहित सम्पूर्ण श्री हनुमान चालीसा — खोज, खण्ड-फिल्टर एवं प्रिंट सुविधा के साथ।</p>
-          </div>
-        </div>
-        <a class="sacred-stotram-cta" href="hanuman-chalisa.html">
-          <span>सम्पूर्ण पाठ पढ़ें</span>
-          <span>→</span>
-        </a>
-      </section>
-    </div>
-
-    <!-- Future Expansion Section -->
-    <section class="future-poets-section">
-      <div class="future-poets-header">
-        <h3>✨ आगामी संत-कवि संकलन (Coming Soon)</h3>
-        <p>यह महाकोश भारतीय उपमहाद्वीप की महान रहस्यवादी परंपरा के अन्य युगदृष्टा संतों को समाहित करने हेतु विस्तृत किया जा रहा है:</p>
-      </div>
-
-      <div class="future-poets-grid">
-        <div class="future-poet-card">
-          <div class="future-poet-emblem">ੴ</div>
-          <div class="future-poet-info">
-            <h4>गुरु नानक देव जी (1469–1539)</h4>
-            <p>जपुजी साहिब, आसा दी वार एवं सिद्ध गोष्ठ</p>
-          </div>
-        </div>
-        <div class="future-poet-card">
-          <div class="future-poet-emblem">व</div>
-          <div class="future-poet-info">
-            <h4>सैयद वारिस शाह (1722–1798)</h4>
-            <p>किस्सा हीर वारिस शाह एवं पंजाबी सूफी काव्य</p>
-          </div>
-        </div>
-        <div class="future-poet-card">
-          <div class="future-poet-emblem">ख</div>
-          <div class="future-poet-info">
-            <h4>हज़रत अमीर खुसरो (1253–1325)</h4>
-            <p>छाप तिलक, हिंदवी दोहे, पहेलियां एवं कव्वालियां</p>
-          </div>
-        </div>
+      <div class="hub-quick-links" aria-label="त्वरित पहुँच">
+        <a href="#/search">🔎 पूर्ण खोज</a>
+        <a href="#/bookmarks">★ पसंदीदा</a>
+        <a href="#/recent">🕘 हाल की रचनाएं</a>
       </div>
     </section>
+
+    <!-- Continue Reading Row (localStorage-backed, hidden when empty) -->
+    <section class="hub-continue-section" id="hub-continue-section" hidden aria-label="पढ़ना जारी रखें"></section>
+
+    <!-- Poets Library Grid (rendered from generated site catalog) -->
+    <section class="hub-library-section" aria-label="कवि संग्रह">
+      <div class="hub-section-header">
+        <h3>कवि एवं रचनावली</h3>
+        <p>प्रत्येक कवि की विधाएं, कृतियाँ एवं उपरचनाएं एक व्यवस्थित पुस्तकालय में।</p>
+      </div>
+      <div id="hub-poets-grid" class="hub-poets-grid hub-poets-grid-compact"></div>
+    </section>
+
+    <!-- Unified Stotras & Sacred Texts (rendered from generated site catalog) -->
+    <section class="hub-stotras-section" id="hub-stotras-section" aria-label="स्तोत्र एवं पवित्र ग्रंथ"></section>
+
+    <!-- Future Expansion (compact collapsible) -->
+    <details class="future-poets-section future-poets-collapsible">
+      <summary>✨ आगामी संत-कवि संकलन (Coming Soon)</summary>
+      <p class="future-poets-intro">यह महाकोश भारतीय उपमहाद्वीप की महान रहस्यवादी परंपरा के अन्य युगदृष्टा संतों को समाहित करने हेतु विस्तृत किया जा रहा है।</p>
+      <div class="future-poets-grid" id="hub-future-grid"></div>
+    </details>
 
   </div>
 
@@ -537,29 +168,41 @@
           <button id="sidebar-back-to-hub" class="sidebar-hub-btn" title="महाकोश मुख्य पृष्ठ पर जाएं">
             <span>🏛️</span> <span>महाकोश</span>
           </button>
+          <button id="sidebar-collapse-btn" class="sidebar-collapse-btn" title="सूची संकुचित करें" aria-label="सूची संकुचित करें">
+            <span aria-hidden="true">⇤</span>
+          </button>
           <button id="sidebar-close-btn" class="sidebar-close-btn" title="सूची बंद करें" aria-label="सूची बंद करें">
             <span aria-hidden="true">✕</span>
           </button>
         </div>
       </div>
 
-      <!-- Filter Tabs Container (Dynamic) -->
-      <div class="sidebar-tabs" id="sidebar-tabs-container">
-        <!-- Injected dynamically by app.js based on active poet -->
+      <!-- Context-sensitive Section / Genre Selector (rendered by app.js) -->
+      <div class="sidebar-tabs sidebar-directory-toolbar" id="sidebar-tabs-container">
+        <!-- Injected dynamically by app.js based on active poet / context -->
       </div>
 
-      <!-- Search within Poet -->
+      <!-- Search within Poet / Collection -->
       <div class="sidebar-search-box">
-        <input type="text" id="sidebar-search-input" class="sidebar-search-input" placeholder="इस कवि की रचनाओं में खोजें..." autocomplete="off" aria-label="इस कवि की रचनाओं में खोजें">
+        <div class="sidebar-search-wrap">
+          <input type="text" id="sidebar-search-input" class="sidebar-search-input" placeholder="इस कवि की रचनाओं में खोजें..." autocomplete="off" aria-label="इस कवि की रचनाओं में खोजें">
+          <button type="button" id="sidebar-search-clear" class="sidebar-search-clear" aria-label="खोज साफ़ करें" title="खोज साफ़ करें" hidden>✕</button>
+        </div>
       </div>
 
-      <!-- Count Badge -->
+      <!-- Collection children context bar (shown inside a collection) -->
+      <div class="sidebar-context-bar" id="sidebar-context-bar" hidden></div>
+
+      <!-- Count Badge + Number Jump -->
       <div class="sidebar-summary">
-        <span id="filtered-count-badge">रचनाएं</span>
-        <span style="font-size: 0.72rem; color: var(--text-faint);">सम्पूर्ण त्रिभाषी संकलन</span>
+        <span id="filtered-count-badge" aria-live="polite">रचनाएं</span>
+        <form id="sidebar-jump-form" class="sidebar-jump-form" aria-label="क्रमांक द्वारा जाएं">
+          <input type="number" id="sidebar-jump-input" class="sidebar-jump-input" min="1" inputmode="numeric" placeholder="क्रमांक" aria-label="रचना या रचना क्रमांक">
+          <button type="submit" class="sidebar-jump-btn" title="क्रमांक पर जाएं">जाएं</button>
+        </form>
       </div>
 
-      <!-- Composition Items List -->
+      <!-- Grouped Works / Collection Children List -->
       <ul class="kafi-list" id="kafi-list-container">
         <!-- Rendered dynamically by app.js -->
       </ul>
@@ -574,37 +217,70 @@
         <h2 id="poet-welcome-title">रचनावली में आपका स्वागत है</h2>
         <div class="en-sub" id="poet-welcome-sub">Complete Scholarly Trilingual Edition</div>
         
+        <!-- Generated Landing Stats -->
+        <div class="poet-landing-stats" id="welcome-stats-row"></div>
+
         <p class="welcome-desc" id="poet-welcome-desc">
           बाईं ओर स्थित सूची में से किसी भी रचना पर क्लिक करें अथवा 'रैंडम' बटन का उपयोग करें।
         </p>
 
-        <!-- Quick Genre Highlights -->
+        <!-- Continue reading inside this poet (localStorage-backed) -->
+        <div class="poet-continue-slot" id="welcome-continue-slot" hidden></div>
+
+        <div class="landing-section-heading">विधाएं एवं संग्रह</div>
         <div class="genres-grid" id="welcome-genres-grid">
-          <!-- Dynamically populated -->
+          <!-- Dynamically populated from generated directory metadata -->
         </div>
 
-        <div style="margin-top: 2rem;">
+        <!-- Generated scope / attribution notices when applicable -->
+        <div class="poet-scope-notes" id="welcome-scope-notes" hidden></div>
+
+        <!-- Generated featured / entry compositions -->
+        <div class="poet-featured-section" id="welcome-featured" hidden></div>
+
+        <div class="welcome-cta-row">
           <button class="welcome-cta" id="welcome-random-btn">
             <span>✨</span> <span>कोई भी रचना पढ़ें</span>
           </button>
+          <a class="welcome-cta welcome-start-cta" id="welcome-start-btn" href="#" hidden>
+            <span>पढ़ना शुरू करें</span> <span>→</span>
+          </a>
+          <a class="welcome-cta" id="welcome-search-btn" href="#/search" title="इस कवि की रचनाओं में पूर्ण-पाठ खोजें">
+            <span>🔎</span> <span>पूर्ण-पाठ खोजें</span>
+          </a>
         </div>
       </section>
 
+      <!-- Genre / Directory Browse View -->
+      <section class="browse-view" id="genre-browse-view" style="display: none;"></section>
+
       <!-- Active Poem Reader View -->
       <article class="poem-view" id="poem-reader-view" style="display: none;">
-        
+
+        <!-- Reading progress bar (fixed beneath masthead while reader is active) -->
+        <div class="reader-progress" id="reader-progress" role="progressbar" aria-label="पठन प्रगति" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="reader-progress-bar" id="reader-progress-bar"></div>
+        </div>
+
         <!-- Header Card -->
         <div class="poem-header-card">
           <div class="poem-meta-tags">
             <span class="genre-badge" id="poem-genre-badge">विधा</span>
             <span class="raga-badge" id="poem-raga-badge">राग</span>
             <span class="index-badge" id="poem-index-badge"># 1</span>
+            <span class="scope-badge" id="poem-scope-badge" hidden></span>
+            <span class="attribution-badge" id="poem-attribution-badge" hidden></span>
+            <span class="notes-badge" id="poem-notes-badge" hidden></span>
+            <span class="variants-badge" id="poem-variants-badge" hidden></span>
           </div>
 
           <h2 class="poem-title-dev" id="poem-title-dev">रचना का शीर्षक</h2>
           <div class="poem-title-en" id="poem-title-en">English Title</div>
+        </div>
 
-          <div class="poem-actions-toolbar">
+        <!-- Sticky Reader Toolbar + Section Nav -->
+        <div class="reader-toolbar" id="reader-toolbar">
+          <div class="poem-actions-toolbar reader-toolbar-row">
             <!-- View Mode Switcher -->
             <div class="view-mode-tabs">
               <button class="view-tab active" data-mode="all">सम्पूर्ण पाठ</button>
@@ -617,71 +293,146 @@
             <div class="font-size-controls">
               <button class="ctrl-btn" id="font-decrease" title="अक्षर छोटा करें">A-</button>
               <button class="ctrl-btn" id="font-increase" title="अक्षर बड़ा करें">A+</button>
+              <button class="ctrl-btn" id="compact-mode-toggle" title="संक्षिप्त पठन (शब्दार्थ छिपाएं)" aria-pressed="false">▤</button>
+              <button class="ctrl-btn" id="reader-theme-btn" title="थीम बदलें (Dark / Light)" aria-label="थीम बदलें">◐</button>
               <button class="ctrl-btn" id="copy-poem-btn" title="रचना कॉपी करें">📋</button>
+              <button class="ctrl-btn" id="copy-link-btn" title="इस रचना का स्थायी लिंक कॉपी करें" aria-label="स्थायी लिंक कॉपी करें">🔗</button>
               <button class="ctrl-btn" id="bookmark-toggle-btn" title="पसंदीदा में जोड़ें">★</button>
             </div>
+          </div>
+
+          <div class="reader-nav-row">
+            <nav class="reader-section-nav" id="reader-section-nav" aria-label="रचना के अनुभाग">
+              <button type="button" class="reader-section-link active" id="reader-nav-original" data-section-target="section-original-text">📜 मूल पाठ</button>
+              <button type="button" class="reader-section-link" id="reader-nav-gloss" data-section-target="section-gloss-text">🔍 शब्दार्थ</button>
+              <button type="button" class="reader-section-link" id="reader-nav-trans" data-section-target="section-translations">✍️ काव्यानुवाद</button>
+              <button type="button" class="reader-section-link" id="reader-nav-commentary" data-section-target="section-commentary">🕊️ भावार्थ</button>
+              <button type="button" class="reader-section-link" id="reader-nav-notes" data-section-target="section-notes" hidden>📝 टिप्पणियाँ</button>
+              <button type="button" class="reader-section-link" id="reader-nav-variants" data-section-target="section-variants" hidden>🔀 पाठांतर</button>
+            </nav>
+            <label class="reader-section-jump-label" for="reader-section-select">
+              <span class="sr-only">अनुभाग पर जाएं</span>
+              <select id="reader-section-select" class="reader-section-select" aria-label="अनुभाग पर जाएं">
+                <option value="section-original-text">मूल पाठ</option>
+                <option value="section-gloss-text">शब्दार्थ</option>
+                <option value="section-translations">काव्यानुवाद</option>
+                <option value="section-commentary">भावार्थ</option>
+              </select>
+            </label>
           </div>
         </div>
 
         <!-- Reader Card: Complete Original Text -->
-        <section class="reader-card" id="section-original-text">
-          <div class="section-badge section-badge-split">
-            <span>📜 मूल रचना (सम्पूर्ण पाठ)</span>
-            <span class="word-click-hint">शब्द पर क्लिक कर अर्थ देखें</span>
+        <section class="reader-card" id="section-original-text" data-reader-section="original">
+          <div class="section-head">
+            <div class="section-badge section-badge-split">
+              <span>📜 मूल रचना (सम्पूर्ण पाठ)</span>
+              <span class="word-click-hint">शब्द पर क्लिक कर अर्थ देखें</span>
+            </div>
+            <button type="button" class="section-collapse-btn" id="section-toggle-original" data-section-toggle="section-original-text" aria-expanded="true" aria-controls="poem-original-text-container" title="अनुभाग संक्षिप्त करें">▾</button>
           </div>
-          <div class="original-text-body" id="poem-original-text-container">
+          <div class="original-text-body section-body" id="poem-original-text-container">
             <!-- Dynamically populated with the complete original composition -->
           </div>
         </section>
 
         <!-- Reader Card: Original Verses with Word-by-Word Trilingual Gloss -->
-        <section class="reader-card" id="section-gloss-text">
-          <div class="section-badge section-badge-split">
-            <span>🔍 मूल रचना एवं शब्दार्थ (त्रिभाषी पदच्छेद)</span>
-            <span class="word-click-hint">शब्द पर क्लिक कर अर्थ देखें</span>
+        <section class="reader-card" id="section-gloss-text" data-reader-section="gloss">
+          <div class="section-head">
+            <div class="section-badge section-badge-split">
+              <span>🔍 मूल रचना एवं शब्दार्थ (त्रिभाषी पदच्छेद)</span>
+              <span class="word-click-hint">शब्द पर क्लिक कर अर्थ देखें</span>
+            </div>
+            <button type="button" class="section-collapse-btn" id="section-toggle-gloss" data-section-toggle="section-gloss-text" aria-expanded="true" aria-controls="poem-verses-container" title="अनुभाग संक्षिप्त करें">▾</button>
           </div>
-          <div class="verses-container" id="poem-verses-container">
+          <div class="verses-container section-body" id="poem-verses-container">
             <!-- Dynamically populated with verses, Hindi gloss & 100% pure English gloss -->
           </div>
         </section>
 
         <!-- Reader Card: Poetic Translations -->
-        <section class="reader-card" id="section-translations">
-          <div class="section-badge">✍️ छंदोबद्ध काव्यानुवाद (Poetic Translations)</div>
-
-          <!-- Hindi Verse -->
-          <div class="translation-block">
-            <div class="translation-lang-tag">
-              <span>🇮🇳</span> <span>हिन्दी काव्यानुवाद (गेय भावार्थ)</span>
-            </div>
-            <div class="translation-verse hindi-verse" id="poem-trans-hindi"></div>
+        <section class="reader-card" id="section-translations" data-reader-section="translations">
+          <div class="section-head">
+            <div class="section-badge">✍️ छंदोबद्ध काव्यानुवाद (Poetic Translations)</div>
+            <button type="button" class="section-collapse-btn" id="section-toggle-translations" data-section-toggle="section-translations" aria-expanded="true" aria-controls="section-translations-body" title="अनुभाग संक्षिप्त करें">▾</button>
           </div>
+          <div class="section-body" id="section-translations-body">
 
-          <!-- English Verse -->
-          <div class="translation-block">
-            <div class="translation-lang-tag">
-              <span>🇬🇧</span> <span>Poetic English Verse Translation</span>
+            <!-- Hindi Verse -->
+            <div class="translation-block">
+              <div class="translation-lang-tag">
+                <span>🇮🇳</span> <span>हिन्दी काव्यानुवाद (गेय भावार्थ)</span>
+              </div>
+              <div class="translation-verse hindi-verse" id="poem-trans-hindi"></div>
             </div>
-            <div class="translation-verse english-verse" id="poem-trans-english"></div>
+
+            <!-- English Verse -->
+            <div class="translation-block">
+              <div class="translation-lang-tag">
+                <span>🇬🇧</span> <span>Poetic English Verse Translation</span>
+              </div>
+              <div class="translation-verse english-verse" id="poem-trans-english"></div>
+            </div>
           </div>
         </section>
 
         <!-- Reader Card: In-Depth Commentary -->
-        <section class="reader-card" id="section-commentary">
-          <div class="section-badge">🕊️ दार्शनिक एवं आध्यात्मिक भावार्थ (Scholarly Commentary)</div>
-          <div class="commentary-content" id="poem-commentary-content"></div>
+        <section class="reader-card" id="section-commentary" data-reader-section="commentary">
+          <div class="section-head">
+            <div class="section-badge">🕊️ दार्शनिक एवं आध्यात्मिक भावार्थ (Scholarly Commentary)</div>
+            <button type="button" class="section-collapse-btn" id="section-toggle-commentary" data-section-toggle="section-commentary" aria-expanded="true" aria-controls="poem-commentary-content" title="अनुभाग संक्षिप्त करें">▾</button>
+          </div>
+          <div class="commentary-content section-body" id="poem-commentary-content"></div>
+        </section>
+
+        <!-- Collapsible Notes -->
+        <section class="reader-card reader-extras-card" id="section-notes" hidden>
+          <div class="section-head">
+            <div class="section-badge">📝 टिप्पणियाँ (Notes)</div>
+          </div>
+          <div class="section-body" id="poem-notes-container"></div>
+        </section>
+
+        <!-- Collapsible Textual Variants -->
+        <section class="reader-card reader-extras-card" id="section-variants" hidden>
+          <div class="section-head">
+            <div class="section-badge">🔀 पाठांतर (Textual Variants)</div>
+          </div>
+          <div class="section-body" id="poem-variants-container"></div>
         </section>
 
         <!-- Bottom Navigation Controls -->
-        <div class="reader-bottom-nav">
-          <button class="nav-prev-btn" id="nav-prev-poem-btn">
-            <span>←</span> <span>पिछली रचना</span>
+        <div class="reader-bottom-nav" id="reader-bottom-nav">
+          <div class="reader-nav-row reader-nav-primary">
+            <button class="nav-prev-btn" id="nav-prev-poem-btn">
+              <span>←</span> <span>पिछली रचना</span>
+            </button>
+            <button class="nav-prev-btn" id="nav-back-toc-btn" hidden>
+              <span>☰</span> <span>संग्रह सूची</span>
+            </button>
+            <button class="nav-prev-btn" id="nav-return-hub-btn">
+              <span>🏛️</span> <span>महाकोश मुख्य पृष्ठ</span>
+            </button>
+            <button class="nav-next-btn" id="nav-next-poem-btn">
+              <span>अगली रचना</span> <span>→</span>
+            </button>
+          </div>
+          <div class="reader-work-nav" id="reader-work-nav" hidden>
+            <button type="button" class="nav-work-btn" id="nav-prev-work-btn">← पिछला कार्य</button>
+            <button type="button" class="nav-work-btn" id="nav-next-work-btn">अगला कार्य →</button>
+          </div>
+        </div>
+
+        <!-- Mobile Sticky Bottom Bar: TOC / Prev / Next -->
+        <div class="reader-mobile-bar" id="reader-mobile-bar" aria-label="मोबाइल पठन नियंत्रण">
+          <button type="button" class="mobile-bar-btn" id="mobile-toc-btn" aria-label="रचना सूची खोलें">
+            <span>☰</span><span>सूची</span>
           </button>
-          <button class="nav-prev-btn" id="nav-return-hub-btn">
-            <span>🏛️</span> <span>महाकोश मुख्य पृष्ठ</span>
+          <button type="button" class="mobile-bar-btn" id="mobile-prev-btn" aria-label="पिछली रचना">
+            <span>←</span><span>पिछली</span>
           </button>
-          <button class="nav-next-btn" id="nav-next-poem-btn">
-            <span>अगली रचना</span> <span>→</span>
+          <button type="button" class="mobile-bar-btn" id="mobile-next-btn" aria-label="अगली रचना">
+            <span>अगली</span><span>→</span>
           </button>
         </div>
 
@@ -690,6 +441,11 @@
     </main>
 
   </div>
+
+  <!-- VIEW 3: SITE LIBRARY PAGE (Search / Bookmarks / Recent) -->
+  <section id="library-page-view" class="library-page-view" style="display: none;">
+    <div class="library-page-inner" id="library-page-content"></div>
+  </section>
 
   <!-- Back to Top -->
   <button class="back-to-top-btn" id="back-to-top-btn" title="ऊपर जाएं" aria-label="ऊपर जाएं">
@@ -725,7 +481,7 @@
   <footer class="app-footer">
     <div class="footer-content">
       <h4>रहस्यवादी काव्य महाकोश (Mystic Poetry Archive • 1,692 Masterpieces)</h4>
-      <p>बाबा बुल्ले शाह (351) • संत रविदास जी (208) • बाबा शेख फरीद (134) • संत मीराबाई (418) • संत कबीर दास (563) • संत सामी (18 अध्याय / 2,204 श्लोक) | Self-Contained Open Source Research Edition</p>
+      <p>बाबा बुल्ले शाह (351) • संत रविदास जी (208) • बाबा शेख फरीद (134) • संत मीराबाई (418) • संत कबीर दास (563) • संत सामी (18 अध्याय / 2,238 श्लोक) | Self-Contained Open Source Research Edition</p>
       <div class="footer-links">
         <a href="https://github.com/dg-code-source/mystic-poetry" target="_blank" rel="noopener noreferrer">
           GitHub Repository
@@ -735,7 +491,7 @@
         <a href="#/sheikh-farid/">बाबा शेख फरीद (134)</a>
         <a href="#/meerabai/">संत मीराबाई (418)</a>
         <a href="#/sant-kabir/">संत कबीर दास (563)</a>
-        <a href="#/saami/">संत सामी (18 अध्याय / 2,204 श्लोक)</a>
+        <a href="#/saami/">संत सामी (18 अध्याय / 2,238 श्लोक)</a>
         <a href="bhaj-govindam.html">भज गोविन्दम् (33 श्लोक)</a>
         <a href="shuddhosi-buddhosi.html">शुद्धोऽसि बुद्धोऽसि (8 श्लोक)</a>
         <a href="hanuman-chalisa.html">श्री हनुमान चालीसा (40 चौपाइयाँ)</a>
@@ -744,25 +500,8 @@
     </div>
   </footer>
 
-  <!-- Web Application Scripts -->
-  <script src="data/hub_manifest.js"></script>
-  <!-- Baba Bulleh Shah (351 Masterpieces) -->
-  <script src="data/bulleh_shah/manifest.js"></script>
-  <script src="data/bulleh_shah/kafian_data.js"></script>
-  <!-- Sant Shiromani Ravidas Ji (208 Masterpieces) -->
-  <script src="data/sant_ravidas/ravidas_manifest.js"></script>
-  <script src="data/sant_ravidas/ravidas_data.js"></script>
-  <!-- Baba Sheikh Farid (134 Masterpieces) -->
-  <script src="data/sheikh_farid/farid_manifest.js"></script>
-  <script src="data/sheikh_farid/farid_data.js"></script>
-  <!-- Sant Mirabai (418 Masterpieces) -->
-  <script src="data/meerabai/meerabai_manifest.js"></script>
-  <script src="data/meerabai/meerabai_data.js"></script>
-  <!-- Sant Kabir Das (563 Masterpieces) -->
-  <script src="data/kabir/kabir_manifest.js"></script>
-  <script src="data/kabir/kabir_data.js"></script>
-  <!-- Sant Saami (18 chapters / 2,204 slokas — per-chapter JS chunks lazy-loaded on demand) -->
-  <script src="data/saami/saami_manifest.js"></script>
-  <script src="assets/js/app.js"></script>
+  <!-- Web Application Scripts (catalog + lazy-loaded manifests/chunks) -->
+  <script src="data/site/catalog.js?v=20261231-site3"></script>
+  <script src="assets/js/app.js?v=20261231-site3"></script>
 </body>
 </html>

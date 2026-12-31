@@ -23,15 +23,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
 
   <!-- Shared & Stotram Stylesheets -->
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/bhaj-govindam.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261231-site3">
+  <link rel="stylesheet" href="assets/css/bhaj-govindam.css?v=20261231-site3">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>ॐ</text></svg>">
 </head>
-<body class="bg-page">
+<body class="bg-page" data-stotra-id="shuddhosi-buddhosi">
 
   <!-- Masthead Navigation -->
   <header class="masthead">
-    <a class="brand-group bg-brand-link" href="index.html" title="महाकोश मुख्य पृष्ठ">
+    <a class="brand-group bg-brand-link" href="index.html#/" title="महाकोश मुख्य पृष्ठ">
       <div class="brand-emblem">ॐ</div>
       <div class="brand-text">
         <h1>शुद्धोऽसि बुद्धोऽसि</h1>
@@ -40,10 +40,10 @@
     </a>
 
     <div class="header-actions">
-      <a class="text-btn" href="bhaj-govindam.html" title="भज गोविन्दम्" style="text-decoration: none;">
-        <span>🕉️</span> <span>भज गोविन्दम्</span>
+      <a class="text-btn" href="index.html#/search" title="महाकोश में पूर्ण-पाठ खोज" style="text-decoration: none;">
+        <span>🔎</span> <span>खोज</span>
       </a>
-      <a class="text-btn" href="index.html" title="महाकोश मुख्य पृष्ठ पर जाएं" style="text-decoration: none;">
+      <a class="text-btn" href="index.html#/" title="महाकोश मुख्य पृष्ठ पर जाएं" style="text-decoration: none;">
         <span>🏛️</span> <span>महाकोश</span>
       </a>
       <button class="icon-btn" id="theme-toggle-btn" title="थीम बदलें (Dark / Light)" aria-label="थीम बदलें">
@@ -53,6 +53,17 @@
       </button>
     </div>
   </header>
+
+  <!-- Unified Stotram / Library Navigation -->
+  <nav class="bg-stotra-subnav" aria-label="स्तोत्र एवं महाकोश नेविगेशन">
+    <div class="bg-stotra-subnav-inner">
+      <a class="bg-stotra-nav-link" href="index.html#/">🏛️ महाकोश</a>
+      <a class="bg-stotra-nav-link" href="index.html#/search">🔎 खोज</a>
+      <a class="bg-stotra-nav-link" href="bhaj-govindam.html">भज गोविन्दम् <span class="bg-stotra-nav-count">33</span></a>
+      <a class="bg-stotra-nav-link is-active" href="shuddhosi-buddhosi.html" aria-current="page">शुद्धोऽसि बुद्धोऽसि <span class="bg-stotra-nav-count">8</span></a>
+      <a class="bg-stotra-nav-link" href="hanuman-chalisa.html">श्री हनुमान चालीसा <span class="bg-stotra-nav-count">43</span></a>
+    </div>
+  </nav>
 
   <main class="bg-main" id="bg-main" data-view="all">
 
@@ -341,11 +352,14 @@
 
     <!-- Bottom Navigation -->
     <div class="bg-bottom-nav">
-      <a class="nav-prev-btn" href="index.html">
-        <span>←</span> <span>महाकोश मुख्य पृष्ठ</span>
+      <a class="nav-prev-btn" href="bhaj-govindam.html">
+        <span>←</span> <span>भज गोविन्दम्</span>
       </a>
-      <a class="nav-next-btn" href="bhaj-govindam.html">
-        <span>भज गोविन्दम् पढ़ें</span> <span>→</span>
+      <a class="nav-home-btn" href="index.html#/">
+        <span>🏛️</span> <span>महाकोश मुख्य पृष्ठ</span>
+      </a>
+      <a class="nav-next-btn" href="hanuman-chalisa.html">
+        <span>श्री हनुमान चालीसा</span> <span>→</span>
       </a>
     </div>
 
@@ -381,13 +395,19 @@
       <h4>रहस्यवादी काव्य महाकोश (Mystic Poetry Archive)</h4>
       <p>शुद्धोऽसि बुद्धोऽसि (मदालसोपदेशः • 8 श्लोक) • संस्कृत, IAST, शब्दार्थ पॉपअप, हिन्दी एवं English | Open Source Research Edition</p>
       <div class="footer-links">
-        <a href="index.html">महाकोश मुख्य पृष्ठ</a>
-        <a href="bhaj-govindam.html">भज गोविन्दम् (33 श्लोक)</a>
+        <a href="index.html#/">महाकोश मुख्य पृष्ठ</a>
+        <a href="index.html#/search">पूर्ण खोज</a>
+        <a href="index.html#/bookmarks">पसंदीदा</a>
+        <a href="index.html#/recent">हाल की रचनाएं</a>
+        <a href="bhaj-govindam.html">भज गोविन्दम् (33)</a>
+        <a href="shuddhosi-buddhosi.html">शुद्धोऽसि बुद्धोऽसि (8)</a>
+        <a href="hanuman-chalisa.html">श्री हनुमान चालीसा (43)</a>
         <a href="index.html#/bulleh-shah/">बाबा बुल्ले शाह</a>
         <a href="index.html#/sant-ravidas/">संत रविदास जी</a>
         <a href="index.html#/sheikh-farid/">बाबा शेख फरीद</a>
         <a href="index.html#/meerabai/">संत मीराबाई</a>
         <a href="index.html#/sant-kabir/">संत कबीर दास</a>
+        <a href="index.html#/saami/">संत सामी</a>
       </div>
     </div>
   </footer>

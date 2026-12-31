@@ -34,6 +34,67 @@
   gap: 1.75rem;
 }
 
+/* Unified Stotram / Library Sub-navigation */
+.bg-stotra-subnav {
+  width: 100%;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.bg-stotra-subnav-inner {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.5rem;
+}
+
+.bg-stotra-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.72rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+.bg-stotra-nav-link:hover {
+  border-color: var(--border-gold);
+  color: var(--gold-primary);
+}
+
+.bg-stotra-nav-link.is-active {
+  border-color: var(--gold-primary);
+  background: var(--bg-accent-soft);
+  color: var(--gold-primary);
+}
+
+.bg-stotra-nav-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4rem;
+  padding: 0.02rem 0.3rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-surface-elevated);
+  color: var(--text-faint);
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+
+.bg-stotra-nav-link.is-active .bg-stotra-nav-count {
+  color: var(--gold-primary);
+}
+
 /* Hero Card */
 .bg-hero {
   position: relative;
@@ -257,27 +318,35 @@
   padding-left: 0.25rem;
 }
 
-/* Quick Jump Bar */
+/* Quick Jump Bar (sticky compact TOC) */
 .bg-jump-card {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 40;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  padding: 1rem 1.25rem;
+  padding: 0.7rem 0.95rem;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(10px);
 }
 
 .bg-jump-label {
-  font-size: 0.74rem;
+  font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--text-faint);
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.45rem;
 }
 
 .bg-jump-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: 0.35rem;
+  max-height: 4.6rem;
+  overflow-y: auto;
+  padding-right: 0.15rem;
 }
 
 .bg-jump-link {
@@ -341,7 +410,7 @@
   padding: 1.65rem 1.85rem;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
   transition: var(--transition-smooth);
-  scroll-margin-top: calc(var(--header-height) + 1rem);
+  scroll-margin-top: 190px;
 }
 
 .bg-verse-card:hover {
@@ -570,6 +639,11 @@
   text-decoration: none;
 }
 
+.bg-bottom-nav .nav-home-btn {
+  border-color: var(--border-gold);
+  color: var(--gold-primary);
+}
+
 /* Sacred Hymn Highlight Cards on Hub (index.html) */
 .sacred-stotrams-group {
   width: 100%;
@@ -663,6 +737,19 @@
     padding: 1.25rem 0.85rem 3rem;
     gap: 1.25rem;
   }
+  .bg-stotra-subnav-inner {
+    padding: 0.55rem 0.85rem;
+  }
+  .bg-jump-card {
+    top: 0.35rem;
+    padding: 0.55rem 0.7rem;
+  }
+  .bg-jump-grid {
+    max-height: 3rem;
+  }
+  .bg-verse-card {
+    scroll-margin-top: 160px;
+  }
   .bg-hero {
     padding: 1.85rem 1.15rem 1.5rem;
   }
@@ -691,6 +778,7 @@
 
 @media print {
   .bg-page .masthead,
+  .bg-page .bg-stotra-subnav,
   .bg-page .bg-controls-card,
   .bg-page .bg-jump-card,
   .bg-page .bg-copy-verse-btn,

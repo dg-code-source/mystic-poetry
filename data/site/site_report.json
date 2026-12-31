@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "generator": "scripts/site/build_site_data.py",
+  "counts": {
+    "poets": 6,
+    "stotras": 3,
+    "works": 1692,
+    "compositions": 5095,
+    "lines": 27238,
+    "json_chunk_files": 1674,
+    "files": 1689,
+    "bytes": 52606792
+  },
+  "kabir": {
+    "works": 563,
+    "compositions": 1746,
+    "lines": 7752,
+    "notes": 209,
+    "variants": 141
+  },
+  "poets": {
+    "bulleh-shah": {
+      "works": 351,
+      "compositions": 351,
+      "lines": 3729,
+      "manifest_sha256": "5f82d13c85133b22729efd685403b22f4eb576b3088fcdaa3c26f15871f98e68",
+      "manifest_version": "5f82d13c8513",
+      "genres": {
+        "athwara": 7,
+        "baranmah": 12,
+        "dohre": 56,
+        "gandhan": 40,
+        "kafi": 160,
+        "siharfian": 76
+      },
+      "chunk_type": "json",
+      "chunk_files": 351,
+      "directory_groups": 10,
+      "landing_featured": 4,
+      "search_entries": 351,
+      "search_index_url": "data/site/search/bulleh-shah.json?v=dc6b1266e095",
+      "search_index_version": "dc6b1266e095",
+      "search_index_sha256": "dc6b1266e0957046849ac3a7636b9980cf8da248b99e9ef2a8866ecfd0c5ce81",
+      "search_index_bytes": 2807293
+    },
+    "sant-ravidas": {
+      "works": 208,
+      "compositions": 208,
+      "lines": 1663,
+      "manifest_sha256": "415e9da2480dd78d9793c304092f29005c02738e80a36c8ed8ae6ea4b1d2fe1a",
+      "manifest_version": "415e9da2480d",
+      "genres": {
+        "dohe": 51,
+        "padaavali": 117,
+        "shabad": 40
+      },
+      "chunk_type": "json",
+      "chunk_files": 208,
+      "directory_groups": 5,
+      "landing_featured": 4,
+      "search_entries": 208,
+      "search_index_url": "data/site/search/sant-ravidas.json?v=854051a12900",
+      "search_index_version": "854051a12900",
+      "search_index_sha256": "854051a1290096d5a2c6b08f0f4373c6e282955cd1742dfde87b667c1b8704e6",
+      "search_index_bytes": 1670992
+    },
+    "sheikh-farid": {
+      "works": 134,
+      "compositions": 134,
+      "lines": 341,
+      "manifest_sha256": "c3a79d567f28e1389433cd59171cab4165ecb2a6d15d959e6075593e0aec00a6",
+      "manifest_version": "c3a79d567f28",
+      "genres": {
+        "salok": 130,
+        "shabad": 4
+      },
+      "chunk_type": "json",
+      "chunk_files": 134,
+      "directory_groups": 4,
+      "landing_featured": 4,
+      "search_entries": 134,
+      "search_index_url": "data/site/search/sheikh-farid.json?v=2295e4f28254",
+      "search_index_version": "2295e4f28254",
+      "search_index_sha256": "2295e4f2825466cf126f25674c8ed785d258a5d9b63c65fe6e174f1ed930f6a6",
+      "search_index_bytes": 312647
+    },
+    "meerabai": {
+      "works": 418,
+      "compositions": 418,
+      "lines": 2966,
+      "manifest_sha256": "669d033d1f939b117d70e9cee9d7a276a26f1fc9b9fa11bda5b45c9b30edef16",
+      "manifest_version": "669d033d1f93",
+      "genres": {
+        "padaavali": 418
+      },
+      "chunk_type": "json",
+      "chunk_files": 418,
+      "directory_groups": 9,
+      "landing_featured": 4,
+      "search_entries": 418,
+      "search_index_url": "data/site/search/meerabai.json?v=296c315c0d3f",
+      "search_index_version": "296c315c0d3f",
+      "search_index_sha256": "296c315c0d3f3a9f83d7681e2b5eae3fb428cbe2612cfd3520892354f999e4b9",
+      "search_index_bytes": 1896362
+    },
+    "sant-kabir": {
+      "works": 563,
+      "compositions": 1746,
+      "lines": 7752,
+      "manifest_sha256": "c0af64dbd54731cbda7891e0dae2400fd0ee03f2082f8f59e81322ffd5bab3c0",
+      "manifest_version": "c0af64dbd547",
+      "genres": {
+        "doha": 84,
+        "pad": 18,
+        "ramaini": 7,
+        "sakhi": 59,
+        "salok": 245,
+        "shabad": 150
+      },
+      "chunk_type": "json",
+      "chunk_files": 563,
+      "directory_groups": 19,
+      "landing_featured": 4,
+      "search_entries": 1746,
+      "search_index_url": "data/site/search/sant-kabir.json?v=60ef00c58c42",
+      "search_index_version": "60ef00c58c42",
+      "search_index_sha256": "60ef00c58c422aca0f429817985abe64bc409ef23a864db0b441339b223dcc13",
+      "search_index_bytes": 7482338
+    },
+    "saami": {
+      "works": 18,
+      "compositions": 2238,
+      "lines": 10787,
+      "manifest_sha256": "410f2eb36d3a419dc0a28cd5fca2f418efec6997c3e07b2a439e868c770da035",
+      "manifest_version": "410f2eb36d3a",
+      "genres": {
+        "agyani": 1,
+        "avidya": 1,
+        "bhakti": 1,
+        "bhavna": 1,
+        "gurmukh": 1,
+        "ishq_ashiq": 1,
+        "ishwar_mahima": 1,
+        "mahabbat": 1,
+        "maya": 1,
+        "murkha": 1,
+        "nehu": 1,
+        "prema": 1,
+        "sadh_mahima": 1,
+        "satsang_mahima": 1,
+        "sika": 1,
+        "suhagani": 1,
+        "upadesh": 1,
+        "visasi": 1
+      },
+      "chunk_type": "js",
+      "chunk_files": 0,
+      "directory_groups": 18,
+      "landing_featured": 4,
+      "search_entries": 2238,
+      "search_index_url": "data/site/search/saami.json?v=c272e753825f",
+      "search_index_version": "c272e753825f",
+      "search_index_sha256": "c272e753825f02bf93c86dc9447a590886dd10a70a6a2b6410267e7ca7e3d9e9",
+      "search_index_bytes": 10543449
+    }
+  },
+  "catalog_version": "8a4a8db26a14",
+  "catalog_sha256": "b2716296763303ff0e16d5c1ac897ef9f4e176bc4a4a7506dfc7aa7205c701eb",
+  "search": {
+    "schema_version": 1,
+    "scopes": [
+      "all",
+      "original",
+      "gloss",
+      "translation",
+      "commentary"
+    ],
+    "total_entries": 5179,
+    "total_poet_entries": 5095,
+    "total_stotra_entries": 84,
+    "total_bytes": 24814955,
+    "poets": {
+      "bulleh-shah": {
+        "url": "data/site/search/bulleh-shah.json?v=dc6b1266e095",
+        "version": "dc6b1266e095",
+        "entries": 351,
+        "works": 351,
+        "bytes": 2807293,
+        "sha256": "dc6b1266e0957046849ac3a7636b9980cf8da248b99e9ef2a8866ecfd0c5ce81"
+      },
+      "sant-ravidas": {
+        "url": "data/site/search/sant-ravidas.json?v=854051a12900",
+        "version": "854051a12900",
+        "entries": 208,
+        "works": 208,
+        "bytes": 1670992,
+        "sha256": "854051a1290096d5a2c6b08f0f4373c6e282955cd1742dfde87b667c1b8704e6"
+      },
+      "sheikh-farid": {
+        "url": "data/site/search/sheikh-farid.json?v=2295e4f28254",
+        "version": "2295e4f28254",
+        "entries": 134,
+        "works": 134,
+        "bytes": 312647,
+        "sha256": "2295e4f2825466cf126f25674c8ed785d258a5d9b63c65fe6e174f1ed930f6a6"
+      },
+      "meerabai": {
+        "url": "data/site/search/meerabai.json?v=296c315c0d3f",
+        "version": "296c315c0d3f",
+        "entries": 418,
+        "works": 418,
+        "bytes": 1896362,
+        "sha256": "296c315c0d3f3a9f83d7681e2b5eae3fb428cbe2612cfd3520892354f999e4b9"
+      },
+      "sant-kabir": {
+        "url": "data/site/search/sant-kabir.json?v=60ef00c58c42",
+        "version": "60ef00c58c42",
+        "entries": 1746,
+        "works": 563,
+        "bytes": 7482338,
+        "sha256": "60ef00c58c422aca0f429817985abe64bc409ef23a864db0b441339b223dcc13"
+      },
+      "saami": {
+        "url": "data/site/search/saami.json?v=c272e753825f",
+        "version": "c272e753825f",
+        "entries": 2238,
+        "works": 18,
+        "bytes": 10543449,
+        "sha256": "c272e753825f02bf93c86dc9447a590886dd10a70a6a2b6410267e7ca7e3d9e9"
+      }
+    },
+    "stotras": {
+      "url": "data/site/search/stotras.json?v=f95f06723490",
+      "version": "f95f06723490",
+      "entries": 84,
+      "bytes": 101874,
+      "sha256": "f95f06723490fa3abab0d7993c24af8aff5cc56edf4239204b92c36e058ab99b"
+    }
+  },
+  "checks": {
+    "site_total_matches_hub": true,
+    "kabir_frozen_totals_match": true,
+    "hub_genre_counts_match_manifests": true,
+    "chunks_match_manifest_counts": true,
+    "saami_chunks_existing": true,
+    "search_indexes_cover_manifests": true,
+    "stotra_search_indexes_cover_pages": true
+  }
+}
