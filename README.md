@@ -1,14 +1,14 @@
 # रहस्यवादी काव्य महाकोश (Mystic Poetry Archive)
-## The Grand Scholarly Trilingual Compendium of Indian Mystic Traditions (1,673 Masterpieces)
+## The Grand Scholarly Trilingual Compendium of Indian Mystic Traditions (1,674 Masterpieces)
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Portal-Mystic_Poetry_Hub-f59e0b?style=for-the-badge&logo=github)](https://dg-code-source.github.io/mystic-poetry/)
-[![Total Compositions](https://img.shields.io/badge/Total_Works-1%2C673_Masterpieces-10b981?style=for-the-badge)](#)
+[![Total Compositions](https://img.shields.io/badge/Total_Works-1%2C674_Masterpieces-10b981?style=for-the-badge)](#)
 [![Trilingual Dimensions](https://img.shields.io/badge/Trilingual-Devanagari_%7C_Hindi_%7C_English-3b82f6?style=for-the-badge)](#)
 
 भारतीय उपमहाद्वीप के अमर सूफी दर्शन, निर्गुण भक्ति और समतावादी चेतना के महानतम संतों की अमर वाणी का प्रामाणिक, त्रिभाषी और दार्शनिक शोध महाकोश।
 
 🌐 **लाइव इंटरैक्टिव वेब पोर्टल (Live Grand Heritage Hub)**: [https://dg-code-source.github.io/mystic-poetry/](https://dg-code-source.github.io/mystic-poetry/)  
-*(सम्पूर्ण 1,673 रचनाओं में त्वरित खोज, पद-वार शब्दार्थ, छंदोबद्ध काव्यात्मक अनुवाद, दार्शनिक मीमांसा, डार्क/लाइट थीम एवं बुकमार्क संग्रह सहित)*
+*(सम्पूर्ण 1,674 रचनाओं में त्वरित खोज, पद-वार शब्दार्थ, छंदोबद्ध काव्यात्मक अनुवाद, दार्शनिक मीमांसा, डार्क/लाइट थीम एवं बुकमार्क संग्रह सहित)*
 
 ---
 
@@ -20,8 +20,8 @@
 | **संत शिरोमणि रविदास जी** | 1377–1528 | निर्गुण भक्ति, बेगमपुरा समतावाद | **208** | [Sant_Ravidas_Shabad_Trilingual.md](content/sant_ravidas/Sant_Ravidas_Shabad_Trilingual.md) |
 | **बाबा शेख फरीद** | 1173–1266 | चिश्ती सूफी, आदि पंजाबी काव्य | **134** | [Sheikh_Farid_Salok_Trilingual.md](content/sheikh_farid/Sheikh_Farid_Salok_Trilingual.md) |
 | **संत शिरोमणि मीराबाई** | 1498–1547 | माधुर्य भाव, प्रेम-भक्ति | **418** | [Sant_Mirabai_Padavali_Trilingual.md](content/meerabai/Sant_Mirabai_Padavali_Trilingual.md) |
-| **संत कबीर दास** | 1398–1518 | निर्गुण ज्ञानमार्गी, सधुक्कड़ी | **562** | [Sant_Kabir_Shabad_Trilingual.md](content/kabir/Sant_Kabir_Shabad_Trilingual.md) |
-| **कुल संकलन (Archive Total)** | — | — | **1,673** | **सम्पूर्ण 13 शोध ग्रंथ उपलब्ध** |
+| **संत कबीर दास** | 1398–1518 | निर्गुण ज्ञानमार्गी, सधुक्कड़ी | **563** | [Sant_Kabir_Shabad_Trilingual.md](content/kabir/Sant_Kabir_Shabad_Trilingual.md) |
+| **कुल संकलन (Archive Total)** | — | — | **1,674** | **सम्पूर्ण 18 शोध ग्रंथ उपलब्ध** |
 
 ---
 
@@ -72,17 +72,23 @@
 
 ---
 
-## ☀️ भाग 5: संत कबीर दास (Sant Kabir Das — 562 Masterpieces)
+## ☀️ भाग 5: संत कबीर दास (Sant Kabir Das — 563 Masterpieces)
+
+**संत कबीर दास — 563 प्रकाशित कार्य (कुल 1,746 रचनाएँ): 150 शब्द, 243 मूल सलोक + 2 परिशिष्ट सलोक, 7 रमैणी, 59 साखी अंगों में 807 मुख्य साखियाँ, 17 रागों में 404 पद + पद परिशिष्ट का 1 कार्य (49 अप्रतिरूप पद), तथा पूरक रूप में 84 प्रचलित दोहे।**
+
+**Sant Kabir Das — 563 published works (1,746 compositions): 150 shabads; 243 canonical saloks + 2 supplemental appendix saloks; 7 Ramainis; 807 main sakhis across 59 ang works; 404 GV pads across 17 raag works + 1 Pad-Parishisht work with 49 unique pads; and 84 popular dohas as a curated supplemental selection outside canonical core counts.**
+
+**क्षेत्र / Scope:** canonical core 476 कार्य (1,611 रचनाएँ: 150 शब्द, 243 मूल सलोक, 7 रमैणी, 59 साखी अंगों में 807 मुख्य साखियाँ, 17 पद रागों में 404 मुख्य पद) + पद परिशिष्ट 1 कार्य (49 अप्रतिरूप पद), 2 परिशिष्ट सलोक (पृथक् appendix), तथा 84 पूरक प्रचलित दोहे (canonical core से बाहर, सम्पूर्ण/अंतिम संग्रह का दावा नहीं) = 563 कार्य / 1,746 रचनाएँ / 7,752 मुख्य पंक्तियाँ; 209 टिप्पणियाँ एवं 141 पाठांतर पृथक् संरक्षित। **श्रेय / Attributions:** 243 मूल सलोकों में 239 कबीर-रचित तथा 4 श्रेय-सहित — नामा (212/213), गुरु अमर दास (220) एवं रविदास (242)।
 
 15वीं सदी के महानतम निर्गुण संत, क्रांतिकारी समाज-सुधारक और अद्वैत रहस्यवादी कवि, जिन्होंने बाह्य आडंबरों को ध्वस्त कर घट-घट वासी राम की अखंड ज्योति का साक्षात्कार कराया:
 
 ### 📚 त्रिभाषी कबीर वाङ्मय महाग्रंथ (Trilingual Kabir Compendium)
-1. **[Sant_Kabir_Shabad_Trilingual.md](content/kabir/Sant_Kabir_Shabad_Trilingual.md)** — **149 आदि ग्रंथ शब्द** (श्री गुरु ग्रंथ साहिब जी में दर्ज अवलि अलह नूरु उपाइआ, नगन फिरत जौ पाईऐ जोगु सहित 149 रागबद्ध शब्द)
-2. **[Sant_Kabir_Salok_Trilingual.md](content/kabir/Sant_Kabir_Salok_Trilingual.md)** — **245 आदि ग्रंथ सलोक** (कबीर मेरी सिमरनी रसना ऊपरि रामु से लेकर सूरा सो पहिचानीऐ तक सम्पूर्ण 245 सलोक)
-3. **[Sant_Kabir_Dohe_Trilingual.md](content/kabir/Sant_Kabir_Dohe_Trilingual.md)** — **84 अमर दोहे** (धीरे-धीरे रे मना, माटी कहे कुम्हार से, माला फेरत जुग भया, साईं इतना दीजिये, साधु ऐसा चाहिए, दुर्बल को न सताइए सहित)
-4. **[Sant_Kabir_Ramaini_Trilingual.md](content/kabir/Sant_Kabir_Ramaini_Trilingual.md)** — **8 दार्शनिक रमैणी** (बावनी, सतपदी, बड़ी अष्टपदी, दुपदी, अष्टपदी, बारहपदी, चौपदी, राग सूहौ)
-5. **[Sant_Kabir_Granthavali_Sakhi_Trilingual.md](content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md)** — **59 साखी अंग** (डॉ. श्यामसुंदर दास संपादित कबीर ग्रंथावली के गुरुदेव कौ अंग, सुमिरण कौ अंग, बिरह कौ अंग सहित 935 साखियाँ)
-6. **[Sant_Kabir_Granthavali_Pad_Trilingual.md](content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md)** — **17 पद राग** (कबीर ग्रंथावली के राग गौड़ी, रामकली, आसावरी, सोरठि, केदारौ, बसंत सहित 407 पद)
+1. **[Sant_Kabir_Shabad_Trilingual.md](content/kabir/Sant_Kabir_Shabad_Trilingual.md)** — **150 आदि ग्रंथ शब्द** (श्री गुरु ग्रंथ साहिब जी में दर्ज संपूर्ण 150 रागबद्ध शब्द, अनुक्रमांक रहित शब्द 26 सहित; 1,689 मुख्य पंक्तियाँ)
+2. **[Sant_Kabir_Salok_Trilingual.md](content/kabir/Sant_Kabir_Salok_Trilingual.md)** — **243 मूल आदि ग्रंथ सलोक** (239 कबीर-रचित तथा नामा/गुरु अमर दास/रविदास श्रेय-सहित) एवं पृथक् परिशिष्ट में **2 अतिरिक्त सलोक** (कुल 490 मुख्य पंक्तियाँ)
+3. **[Sant_Kabir_Dohe_Trilingual.md](content/kabir/Sant_Kabir_Dohe_Trilingual.md)** — **84 प्रचलित दोहे** (पूरक/लोकप्रिय चयन; canonical कोर गणना से बाहर; 168 पंक्तियाँ; सम्पूर्ण या अंतिम संग्रह का दावा नहीं)
+4. **[Sant_Kabir_Ramaini_Trilingual.md](content/kabir/Sant_Kabir_Ramaini_Trilingual.md)** — **7 दार्शनिक रमैणी** (ग्रंथ बावनी, सतपदी, बड़ी अष्टपदी, दुपदी, अष्टपदी, बारहपदी, चौपदी; 541 मुख्य पंक्तियाँ; राग सूहौ पद खंड `kabir_pad_16` में एक बार)
+5. **[Sant_Kabir_Granthavali_Sakhi_Trilingual.md](content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md)** — **59 साखी अंग — 807 मुख्य साखियाँ** (canonical TOC क्रम; 806 द्विपदी साखियाँ + बेसास #1 छह-पंक्ति साखी; 1,618 मुख्य पंक्तियाँ; 177 टिप्पणियाँ एवं 137 पाठांतर पृथक्)
+6. **[Sant_Kabir_Granthavali_Pad_Trilingual.md](content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md)** — **17 पद राग — 404 मुख्य पद** (ग्रंथावली; 2,907 मुख्य पंक्तियाँ; Kha-prati पाठांतर पृथक्) एवं **पद परिशिष्ट — 49 अप्रतिरूप पद** (1 कार्य `kabir_pad_18`; 339 पंक्तियाँ; कुल 18 पद कार्य, 453 पद, 3,246 मुख्य पंक्तियाँ)
 
 ---
 
@@ -101,5 +107,5 @@
 - **Strict Verification Standards**:
   - English Verse & English Gloss Definitions: **0 Devanagari characters** (Regex `[\u0900-\u097F]` strict check)
   - Hindi Gloss Definitions: **0 Self-repeating words** (Clean distinctive synonyms)
-  - 100% translation coverage across all 1,673 compositions
+  - 100% translation coverage across all 1,674 canonical works
 - **Auditing Suite**: `python scripts/verify_entire_archive.py`

@@ -5,9 +5,9 @@
  * - Sant Ravidas Ji (208 Masterpieces)
  * - Baba Sheikh Farid (134 Masterpieces)
  * - Sant Mirabai (418 Masterpieces)
- * - Sant Kabir Das (562 Masterpieces)
- * - Sant Saami (5 pilot chapters / 50 verified slokas; lazy-loaded)
- * Total: Dynamic Canonical Archive (1,673 legacy + Saami chapters)
+ * - Sant Kabir Das (563 Masterpieces)
+ * - Sant Saami (18 chapters / 2,238 verified slokas; lazy-loaded)
+ * Total: Dynamic Canonical Archive (1,674 canonical works + Saami chapters)
  */
 
 (function () {
@@ -102,18 +102,18 @@
         name: 'संत कबीर दास',
         name_en: 'Sant Kabir Das',
         emblem: 'क',
-        total: 562,
+        total: 563,
         color: 'hsl(215, 90%, 55%)',
         manifest: window.KABIR_MANIFEST || [],
         data: window.KABIR_DATA || {},
         tabs: [
-          { id: 'all', label: 'सभी (562)' },
-          { id: 'shabad', label: 'शब्द (149)' },
-          { id: 'salok', label: 'सलोक (245)' },
-          { id: 'doha', label: 'दोहे (84)' },
-          { id: 'ramaini', label: 'रमैणी (8)' },
+          { id: 'all', label: 'सभी (563)' },
+          { id: 'shabad', label: 'शब्द (150)' },
+          { id: 'salok', label: 'सलोक (243 मूल + 2 परिशिष्ट)' },
+          { id: 'doha', label: 'पूरक दोहे (84)' },
+          { id: 'ramaini', label: 'रमैणी (7)' },
           { id: 'sakhi', label: 'साखी अंग (59)' },
-          { id: 'pad', label: 'पद राग (17)' },
+          { id: 'pad', label: 'पद राग + परिशिष्ट (18)' },
           { id: 'bookmarks', label: '★ पसंदीदा' }
         ]
       },
@@ -450,7 +450,7 @@
     // Header adjustments
     el.headerEmblem.textContent = '✨';
     el.headerMainTitle.textContent = 'रहस्यवादी काव्य महाकोश';
-    el.headerSubTitle.textContent = `Mystic Poetry Archive • ${(window.MYSTIC_POETS_HUB?.total_compositions || 1691).toLocaleString('en-US')} Masterpieces`;
+    el.headerSubTitle.textContent = `Mystic Poetry Archive • ${(window.MYSTIC_POETS_HUB?.total_compositions || 1692).toLocaleString('en-US')} Masterpieces`;
     el.navHubBtn.style.display = 'none';
     el.poetSwitcherBtn.style.display = 'none';
     el.sidebarToggleBtn.style.display = 'none';
@@ -525,7 +525,7 @@
     } else if (state.currentPoet === 'meerabai') {
       descEl.innerHTML = `भक्ति आंदोलन की अमर प्रेमावतार <strong>संत शिरोमणि मीराबाई (1498–1547)</strong> की समस्त 418 कालजयी रचनाओं का प्रामाणिक त्रिभाषी शोध संस्करण। इसमें राजस्थानी, डिंगल और ब्रजभाषा के 418 अमर भक्ति पद सम्मिलित हैं।`;
     } else if (state.currentPoet === 'sant-kabir') {
-      descEl.innerHTML = `15वीं सदी के महानतम निर्गुण संत और समाज-सुधारक <strong>संत कबीर दास (1398–1518)</strong> की समस्त 562 कालजयी रचनाओं का प्रामाणिक त्रिभाषी शोध संस्करण। इसमें श्री गुरु ग्रंथ साहिब जी के 149 शब्द व 245 सलोक, 84 अमर दोहे, 8 रमैणी, ग्रंथावली के 59 साखी अंग (935 साखियाँ) और 17 पद राग (407 पद) सम्मिलित हैं।`;
+      descEl.innerHTML = `15वीं सदी के महानतम निर्गुण संत और समाज-सुधारक <strong>संत कबीर दास (1398–1518)</strong> के 563 प्रकाशित कार्यों (1,746 रचनाओं) का प्रामाणिक त्रिभाषी शोध संस्करण। इसमें 150 आदि ग्रंथ शब्द, 243 मूल सलोक (239 कबीर-रचित तथा नामा/गुरु अमर दास/रविदास श्रेय-सहित) + 2 परिशिष्ट सलोक, 7 रमैणी, 59 साखी अंगों में 807 मुख्य साखियाँ (177 टिप्पणियाँ एवं 137 पाठांतर पृथक्), 17 पद रागों में 404 मुख्य पद + पद परिशिष्ट का 1 कार्य (49 अप्रतिरूप पद), तथा पूरक रूप में 84 प्रचलित दोहे (canonical कोर से बाहर) सम्मिलित हैं।`;
     } else if (state.currentPoet === 'saami') {
       const sm = window.SAAMI_MANIFEST || [];
       const totalSlokas = sm.reduce((acc, c) => acc + (c.sloka_count || 0), 0);
