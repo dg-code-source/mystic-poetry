@@ -43,7 +43,7 @@ The tracker is the persistent source of truth for progress; do not rely on chat 
 - Fix source data/lexicons/generators first, then regenerate JS, JSON, and Markdown outputs; never hand-edit generated artifacts just to pass a check.
 - Preserve original verse text.
 - No placeholders/circular definitions/Devanagari in English glosses or English translations.
-- Keep JS/JSON/content parity and canonical manifest counts (1,673 works).
+- Keep JS/JSON/content parity and canonical manifest counts (1,674 works).
 - Kabir structural blank gloss rows (935 `— [...]` markers + 79 headings/notes) are intentional; exclude them from missing-gloss failures.
 - Run `python3 scripts/audit_all_translations.py --poet <poet>` after each poet rebuild and `git diff --check` before reporting completion.
 - Note: `scripts/audit_all_5_poets.py` and existing per-poet verifiers currently produce false confidence; the new whole-site gate must be implemented in Phase 0 before corpus edits.
