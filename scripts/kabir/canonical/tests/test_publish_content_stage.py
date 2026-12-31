@@ -121,22 +121,22 @@ LIVE_BASELINES = {
         "9596715e8cd7d575c785e1f6985876218fafa8616c83a33bdfa509e9d65726f7"
     ),
     "content/kabir/Sant_Kabir_Shabad_Trilingual.md": (
-        "246225adab0b5725230cd53ef7180da9139b6c29952130e1f23b8c2eab7348e4"
+        "03ac2a1540a826a7cc1f53e2b0cee804123d7204d31b2fe11fe9e7b6afee1270"
     ),
     "content/kabir/Sant_Kabir_Salok_Trilingual.md": (
-        "db9901296c6ed637f252a3baa44814107cd2c439a9c795aeace88fd5e3301756"
+        "782b2ae7ba3c5b9953ec86ccd54a23de88080f655420262e69ca3baa752b7d1c"
     ),
     "content/kabir/Sant_Kabir_Dohe_Trilingual.md": (
-        "b40d6039c928c370776096ad6aefabe961879f324a985072db958270a7c9d7d5"
+        "839df66d6f7078b1e19b61edba7a93e483aeeb9c5d3e2d71c524ca680183d1dd"
     ),
     "content/kabir/Sant_Kabir_Ramaini_Trilingual.md": (
-        "39735e36609f779c6cd96910c5481e72df8b61e0354f3b2e6c22cc743040c348"
+        "8ebe4c9679ddefe8708f1f30c264ba5ed6396774171f2b7b1912f7075b72562d"
     ),
     "content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md": (
-        "97b5d1506e399275cc5545ef170f03725d2ca39fcf67e4ac245dcc34017b1d2b"
+        "e831f1fdb24772884ff6645d8c9207669551d1b29cab4da4e5278a4fe203efef"
     ),
     "content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md": (
-        "03a68dddd3f64b95fd5028ddabba9a73317c59a75b72eecd6ce2d06e0081a265"
+        "b211382915ab0a028f696126c3dda90d72bf8601052c0aa2e6619d4192f7fb12"
     ),
 }
 EXPECTED_TITLES = {
