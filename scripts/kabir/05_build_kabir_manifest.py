@@ -1,47 +1,26 @@
-import json
-import os
+# -*- coding: utf-8 -*-
+"""Backward-compatible entry point for canonical Kabir web staging.
+
+The legacy script that rewrote the live ``data/kabir/kabir_manifest.js``
+directly from the old dataset shape has been retired for canonical Option A
+work.  This wrapper delegates to the deterministic staged web publisher,
+which reads the canonical dataset and writes only the staged reader files
+and parity report under ``data/kabir/canonical/staged/`` (plus
+``web_stage_report.json``).  It never modifies live ``data/kabir/`` files.
+
+Usage:
+    python3 scripts/kabir/05_build_kabir_manifest.py [--check]
+"""
+
+from pathlib import Path
 import sys
 
-sys.stdout.reconfigure(encoding="utf-8")
+ROOT = Path(__file__).resolve().parents[2]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-DATA_PATH = os.path.join(ROOT, "data", "kabir", "kabir_data.json")
-MANIFEST_PATH = os.path.join(ROOT, "data", "kabir", "kabir_manifest.js")
+from scripts.kabir.canonical.publish_web_stage import main  # noqa: E402
 
-with open(DATA_PATH, "r", encoding="utf-8") as handle:
-    raw_data = json.load(handle)
 
-if isinstance(raw_data, dict):
-    items = list(raw_data.values())
-elif isinstance(raw_data, list):
-    items = raw_data
-else:
-    raise SystemExit("Unsupported Kabir data shape")
-
-manifest = []
-for item in items:
-    uid = item["uid"]
-    lines = item.get("lines") or []
-    first_line = item.get("first_line") or (lines[0] if lines else item.get("title", ""))
-    manifest.append(
-        {
-            "uid": uid,
-            "poet": item.get("poet", "sant-kabir"),
-            "poet_name": item.get("poet_name", "संत कबीर दास"),
-            "genre": item["genre"],
-            "genre_label": item.get("genre_label", "रचना"),
-            "id": item.get("id", item.get("num", 1)),
-            "title": item.get("title") or item.get("title_hi", ""),
-            "theme": item.get("theme") or item.get("theme_hi", item.get("title", "")),
-            "theme_en": item.get("theme_en", ""),
-            "first_line": first_line,
-        }
-    )
-
-with open(MANIFEST_PATH, "w", encoding="utf-8") as handle:
-    handle.write("/**\n * Sant Kabir Das Master Manifest (562 Works)\n */\n")
-    handle.write("window.KABIR_MANIFEST = ")
-    json.dump(manifest, handle, ensure_ascii=False, indent=2)
-    handle.write(";\n")
-
-print(f"Generated {MANIFEST_PATH} with {len(manifest)} entries ({os.path.getsize(MANIFEST_PATH)} bytes)")
+if __name__ == "__main__":
+    raise SystemExit(main())

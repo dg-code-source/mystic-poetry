@@ -109,3 +109,39 @@
   - Hindi Gloss Definitions: **0 Self-repeating words** (Clean distinctive synonyms)
   - 100% translation coverage across all 1,674 canonical works
 - **Auditing Suite**: `python scripts/verify_entire_archive.py`
+
+### 🔁 Canonical Kabir Rebuild Pipeline (Option A)
+
+Kabir (563 published works / 1,746 compositions) is rebuilt deterministically only through `scripts/kabir/canonical/`. Run from the repository root:
+
+```bash
+# 1) Extract cached sources, reconcile, migrate legacy content, curate all genres
+python3 -m scripts.kabir.canonical.extract_sources
+python3 -m scripts.kabir.canonical.reconcile
+python3 scripts/kabir/canonical/migrate_curated.py
+python3 scripts/kabir/canonical/curate_shabads.py
+python3 scripts/kabir/canonical/curate_saloks.py
+python3 scripts/kabir/canonical/curate_pads.py
+python3 scripts/kabir/canonical/curate_sakhis.py
+python3 scripts/kabir/canonical/curate_ramainis.py
+python3 scripts/kabir/canonical/curate_dohas.py
+
+# 2) Audit content, build canonical dataset, stage web + Markdown (no live writes)
+python3 scripts/kabir/canonical/audit_content_gaps.py
+python3 scripts/kabir/canonical/build_canonical.py
+python3 scripts/kabir/canonical/publish_web_stage.py
+python3 scripts/kabir/canonical/publish_content_stage.py
+python3 scripts/kabir/canonical/verify_canonical.py --check
+
+# 3) Publish reviewed staged bytes to live site files (explicit step)
+python3 scripts/kabir/canonical/publish_web_live.py
+python3 scripts/kabir/canonical/publish_content_live.py
+
+# 4) Verification gates
+python3 -m unittest discover -s scripts/kabir/canonical/tests -p 'test_*.py'
+python3 scripts/audit_all_translations.py --poet kabir --summary
+python3 scripts/verify_entire_archive.py
+git diff --check
+```
+
+Legacy numbered entry points (`scripts/kabir/02_parse_kabir_raw.py`, `build_shabads_dataset.py`, `build_saloks_dataset.py`, `build_granthavali_dataset.py`, `build_dohas_dataset.py`, `05_build_kabir_manifest.py`, `06_compile_kabir_markdown.py`, `07_format_kabir_web_data.py`) are thin wrappers around these canonical stages (most accept `--check`) and never write live files. `04_build_kabir_translations.py` and the old alignment/gloss-repair writers are disabled deprecation stubs; unused hand-authored legacy data modules were removed after canonical migration was verified (preserved in git history).

@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 5 complete (`5/5` steps; `38/42` total) at Checkpoint 5 — live canonical Kabir data/manifest and all six Markdown volumes published, site claims synced, and whole-site audits/parity verified; **stopped for user review before Phase 6**
-- **Current phase:** Phase 5 — Publish, site integration, and whole-site verification (complete; Checkpoint 5 awaiting user review)
-- **Current step:** `5.5` complete (`[x]`); stopped for user review before Phase 6
-- **Step status:** `4.1`–`4.5`, `5.1`–`5.5` `[x]` done; `6.1`–`6.4` `[ ]` pending
-- **Next action:** Await user approval to begin Phase 6 (Step 6.1 — convert legacy rebuilders to canonical wrappers/deprecation stubs and clean up legacy pipeline after review)
+- **Overall state:** Phase 6 in progress (`1/4` steps; `39/42` total) — Step 6.1 legacy pipeline cleanup complete; canonical pipeline is the only documented rebuild path and legacy rebuilders are wrappers or disabled stubs
+- **Current phase:** Phase 6 — Legacy pipeline cleanup and final report (in progress)
+- **Current step:** `6.1` complete (`[x]`); next Step 6.2 reproducibility check pending
+- **Step status:** `1.1`–`1.9`, `2.1`–`2.4`, `3.1`–`3.11`, `4.1`–`4.5`, `5.1`–`5.5`, `6.1` `[x]` done; `6.2`–`6.4` `[ ]` pending
+- **Next action:** Begin Step 6.2 — rerun extraction → reconciliation → build from clean canonical inputs and verify zero diff against published artifacts; rerun all tests/audits once more
 - **Blockers:** none
 - **Last updated:** 2026-12-31
-- **Working tree note:** Checkpoint 5 tracker update under review before commit; Phase 5.4 commit `0c33e84` is on `origin/main`; no changes under `data/kabir/` or `content/kabir/`
+- **Working tree note:** Step 6.1 changes and tracker update staged for commit to `origin/main`; no changes under `data/kabir/` or `content/kabir/`
 
 ### Pause / Resume Protocol
 
@@ -43,8 +43,8 @@
 | Phase 3 — Curated content migration/completion | 11 | 11 | Complete — committed/pushed; Checkpoint 3 awaiting user review |
 | Phase 4 — Staged build & parity | 5 | 5 | Complete — committed/pushed; Checkpoint 4 awaiting user review |
 | Phase 5 — Publish & verification | 5 | 5 | Complete — Steps 5.1–5.5 done; Checkpoint 5 awaiting user review |
-| Phase 6 — Legacy cleanup & final report | 0 | 4 | Pending |
-| **Total** | **38** | **42** | **Phase 5 complete (5/5); Checkpoint 5 awaiting user review before Phase 6** |
+| Phase 6 — Legacy cleanup & final report | 1 | 4 | In progress — Step 6.1 complete; `6.2`–`6.4` pending |
+| **Total** | **39** | **42** | **Phase 6 in progress (1/4); Step 6.1 complete** |
 
 ---
 
@@ -359,6 +359,29 @@
 
 ---
 
+## Phase 6 Legacy Pipeline Cleanup and Final Report
+
+### Step 6.1 — Legacy rebuilders retired, canonical commands documented
+
+**Status:** Step 6.1 complete — the eight named legacy entry points are now thin canonical wrappers or disabled deprecation stubs, unused hand-authored legacy data modules were removed after verified migration, one-off inspection scripts are read-only, and the canonical commands are documented in `README.md` and this tracker.
+
+- **Canonical wrappers (no live writes):**
+  - `scripts/kabir/02_parse_kabir_raw.py` → `scripts.kabir.canonical.extract_sources` (reads cached HTML under `data/kabir/raw/html/`; writes only canonical raw collections under `data/kabir/canonical/raw/`).
+  - `scripts/kabir/build_shabads_dataset.py` → `scripts.kabir.canonical.curate_shabads` (writes only `data/kabir/canonical/curated/shabads.json`; supports `--check`).
+  - `scripts/kabir/build_saloks_dataset.py` → `scripts.kabir.canonical.curate_saloks` (writes only `data/kabir/canonical/curated/saloks.json`; supports `--check`).
+  - `scripts/kabir/build_granthavali_dataset.py` → canonical `curate_pads` + `curate_sakhis` + `curate_ramainis` in order (writes only curated JSON; supports `--check`).
+  - `scripts/kabir/build_dohas_dataset.py` (legacy chain helper) → `scripts.kabir.canonical.curate_dohas` (writes only `data/kabir/canonical/curated/popular_dohas.json`; supports `--check`).
+  - `scripts/kabir/05_build_kabir_manifest.py` and `scripts/kabir/07_format_kabir_web_data.py` → `scripts.kabir.canonical.publish_web_stage` (writes only staged web files/report under `data/kabir/canonical/staged/`; never live `data/kabir/`; supports `--check`).
+  - `scripts/kabir/06_compile_kabir_markdown.py` remains the existing thin wrapper → `scripts.kabir.canonical.publish_content_stage` (writes only staged Markdown under `data/kabir/canonical/staged/content/kabir/`; supports `--check`).
+- **Disabled deprecation stubs (exit 2, never touch live files):** `scripts/kabir/04_build_kabir_translations.py`, `scripts/kabir/align_kabir_translations.py`, `scripts/kabir/repair_kabir_glosses.py`. The old in-place `data/kabir/kabir_data.json` mutation/alignment/gloss-repair path can no longer regenerate stale data; translation/gloss work belongs to the canonical `curate_*` modules and `audit_content_gaps.py`.
+- **Removed unused hand-authored legacy modules (preserved in git history):** `scripts/kabir/kabir_shabad_data.py`, `kabir_salok_data.py`, `kabir_granthavali_data.py`, `kabir_doha_data.py`, `saloks_part1.py`–`saloks_part4.py`, `saloks_001_060.py`, `dohas_21_50.py`, `dohas_51_84.py`. No active script/test imports them. `03_build_kabir_lexicon.py` / `data/kabir/kabir_lexicon.json` and `data/kabir/gloss_repair_map.json` were retained (shared lexicon inputs for other poets / legacy source data); no live artifacts were regenerated.
+- **One-off inspection scripts kept harmless:** updated `scripts/kabir/01_inspect_kabir.py` and `scripts/kabir/inspect_sggs_and_popular.py` to read cached HTML and never overwrite `data/kabir/raw/html/`; all `scripts/kabir/inspect_*.py` are read-only.
+- **Canonical rebuild commands documented in `README.md`:** section “Canonical Kabir Rebuild Pipeline (Option A)” lists extract → reconcile → migrate → six curate steps → content-gap audit → canonical build → stage web/Markdown → verify → explicit live publish → full tests/audits/archive/`git diff --check`.
+- **Added safety tests:** `scripts/kabir/canonical/tests/test_legacy_pipeline_cleanup.py` (7 tests) verifies removed modules are absent/unreferenced, converted scripts are thin wrappers with no direct file writes, wrapper `--check` modes pass without live changes, extraction wrapper reruns canonical extraction, deprecated mutation stubs refuse with exit 2 without live changes, inspection scripts never write cached sources, and README documents every canonical stage.
+- **Verification:** full canonical suite **320 tests OK** (662.573s, 0 expected failures; +7 cleanup tests); extraction audit PASS (`f1291373…` unchanged); reconciliation PASS (`3dd4815e…` unchanged); `migrate_curated --check`, all six `curate_* --check`, `audit_content_gaps --check`, `build_canonical --check`, `publish_web_stage --check`, `publish_content_stage --check`, `verify_canonical --check` (module + direct), and live publishers `--check` all PASS; Kabir audit PASS (563 works, 7,752 lines, 0 failing); full strict whole-site audit PASS 1,692/1,692 across 6 poets; `verify_entire_archive.py` PASS 1,674; `py_compile` PASS; `git diff --check` PASS. Live web data/manifest hashes (`aabd6be1…`, `46beba0f…`, `9596715e…`), all six live Markdown hashes (`03ac2a15…`, `782b2ae7…`, `839df66d…`, `8ebe4c96…`, `e831f1fd…`, `b2113829…`), and canonical dataset (`e980aeaf…`) are unchanged.
+
+---
+
 ## Checklist
 
 Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]` cancelled/accepted-with-reason.
@@ -421,7 +444,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 ### Phase 6 — Legacy pipeline cleanup and final report
 
-- [ ] **6.1** Convert legacy rebuilders to canonical wrappers/deprecation stubs; archive unused hand-authored modules after verified migration.
+- [x] **6.1** Converted eight named legacy rebuilders (plus legacy doha builder) to canonical wrappers/disabled stubs; removed 11 unused hand-authored data modules; made one-off inspection scripts read-only; documented canonical commands in `README.md`/tracker; added 7 cleanup safety tests; full suite 320 OK, audits/checks and live hashes unchanged; committed/pushed.
 - [ ] **6.2** Reproducibility check: rerun extraction → reconciliation → build with zero diff.
 - [ ] **6.3** Final report: counts, provenance decisions, accepted exclusions recorded in tracker.
 - [ ] **6.4** Final checkpoint: acceptance, committed/pushed, stop for user review.
@@ -476,3 +499,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 
 | 2026-12-31 | 5.4 | Done | Whole-site verification: module/direct `verify_canonical --check` PASS (562 legacy UID map = 561 preserved + 1 alias; 6 volumes, 563 anchors/TOC links, 354 footnotes); Kabir audit PASS 563 works/7,752 lines/0 failing; full strict whole-site `audit_all_translations.py` PASS 1,692/1,692 works across 6 poets with 0 failing checks; `verify_entire_archive.py` PASS 1,674 works; staged/content parity tests **38 OK**; full canonical suite **313 OK**; extraction audit PASS (`f1291373…` unchanged), reconcile PASS (`3dd4815e…` unchanged); live/staged web + 6 Markdown hashes match canonical (`aabd6be1…`/`46beba0f…`/`9596715e…`; `03ac2a15…`, `782b2ae7…`, `839df66d…`, `8ebe4c96…`, `e831f1fd…`, `b2113829…`), canonical dataset `e980aeaf…`; `AGENTS.md` 1,673→1,674, whole-site claim check archive 1,674/hub 1,692/Kabir 563 clean; historical dated docs preserved; `py_compile`/`git diff --check` PASS; no changes under `data/kabir/` or `content/kabir/`. Committed/pushed Step 5.4; next Checkpoint 5.5. |
 | 2026-12-31 | 5.5 | Done | Checkpoint 5 verified: live web data/manifest hashes `aabd6be1…`/`46beba0f…`/`9596715e…` and six live Markdown hashes `03ac2a15…`, `782b2ae7…`, `839df66d…`, `8ebe4c96…`, `e831f1fd…`, `b2113829…` match reviewed staged canonical build; 563 works/1,746 compositions/7,752 lines/209 notes/141 variants; archive 1,674/hub 1,692/Kabir 563 claims consistent; canonical verify PASS, Kabir audit PASS (563/7,752/0 failing), full strict audit PASS 1,692/1,692 across 6 poets, archive verifier PASS 1,674, parity 38 OK, full suite 313 OK, extraction/reconciliation PASS; Phase 5 steps commits `d4a07cc`, `d579e30`, `34deadf`, `0c33e84` on origin/main; Phase 5 complete (5/5; 38/42); committed/pushed checkpoint tracker; **stopped for user review before Phase 6**. |
+| 2026-12-31 | 6.1 | Done | Converted legacy rebuilders to canonical wrappers: `02_parse_kabir_raw.py`→`extract_sources`; `build_shabads_dataset.py`→`curate_shabads`; `build_saloks_dataset.py`→`curate_saloks`; `build_granthavali_dataset.py`→`curate_pads`+`curate_sakhis`+`curate_ramainis`; `build_dohas_dataset.py`→`curate_dohas`; `05_build_kabir_manifest.py` and `07_format_kabir_web_data.py`→`publish_web_stage`; kept `06_compile_kabir_markdown.py` canonical wrapper. Disabled live-mutating legacy helpers as exit-2 stubs (`04_build_kabir_translations.py`, `align_kabir_translations.py`, `repair_kabir_glosses.py`). Removed 11 unused hand-authored modules (`kabir_shabad_data.py`, `kabir_salok_data.py`, `kabir_granthavali_data.py`, `kabir_doha_data.py`, `saloks_part1..4.py`, `saloks_001_060.py`, `dohas_21_50.py`, `dohas_51_84.py`); made `01_inspect_kabir.py` and `inspect_sggs_and_popular.py` read-only; documented canonical commands in `README.md` + tracker; added `test_legacy_pipeline_cleanup.py` (7 tests). Verification: full canonical suite **320 OK** (662.573s, 0 expected failures); extraction audit PASS (`f1291373…` unchanged), reconciliation PASS (`3dd4815e…` unchanged); migrate/all six curate/content-gap/build/web-stage/content-stage/verify-canonical and live-publisher `--check` all PASS; Kabir audit PASS 563/7,752/0 failing; strict whole-site audit PASS 1,692/1,692; archive verifier PASS 1,674; `py_compile`/`git diff --check` PASS; live web/Markdown/canonical hashes unchanged. Phase 6 in progress (1/4; 39/42); committed/pushed Step 6.1; next Step 6.2. |
