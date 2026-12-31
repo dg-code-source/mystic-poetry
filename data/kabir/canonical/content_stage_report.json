@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "generator": "scripts.kabir.canonical.publish_content_stage",
+  "report": "content_stage_report",
+  "source": {
+    "path": "data/kabir/canonical/kabir_canonical.json",
+    "sha256": "e980aeaf71e544c95304468712f06b1bc137b92225c19c1d700c22e1af702b66"
+  },
+  "stage_dir": "data/kabir/canonical/staged/content/kabir",
+  "outputs": {
+    "shabad": {
+      "path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Shabad_Trilingual.md",
+      "sha256": "03ac2a1540a826a7cc1f53e2b0cee804123d7204d31b2fe11fe9e7b6afee1270",
+      "bytes": 2117116
+    },
+    "salok": {
+      "path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Salok_Trilingual.md",
+      "sha256": "782b2ae7ba3c5b9953ec86ccd54a23de88080f655420262e69ca3baa752b7d1c",
+      "bytes": 979101
+    },
+    "doha": {
+      "path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Dohe_Trilingual.md",
+      "sha256": "839df66d6f7078b1e19b61edba7a93e483aeeb9c5d3e2d71c524ca680183d1dd",
+      "bytes": 312660
+    },
+    "ramaini": {
+      "path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Ramaini_Trilingual.md",
+      "sha256": "8ebe4c9679ddefe8708f1f30c264ba5ed6396774171f2b7b1912f7075b72562d",
+      "bytes": 468370
+    },
+    "sakhi": {
+      "path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md",
+      "sha256": "e831f1fdb24772884ff6645d8c9207669551d1b29cab4da4e5278a4fe203efef",
+      "bytes": 1137819
+    },
+    "pad": {
+      "path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md",
+      "sha256": "b211382915ab0a028f696126c3dda90d72bf8601052c0aa2e6619d4192f7fb12",
+      "bytes": 2234354
+    }
+  },
+  "volumes": [
+    {
+      "order": 1,
+      "genre": "shabad",
+      "file": "content/kabir/Sant_Kabir_Shabad_Trilingual.md",
+      "staged_path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Shabad_Trilingual.md",
+      "volume_title": "संत कबीर: संपूर्ण 150 शब्द (Sant Kabir: Complete 150 Shabads)",
+      "sha256": "03ac2a1540a826a7cc1f53e2b0cee804123d7204d31b2fe11fe9e7b6afee1270",
+      "bytes": 2117116,
+      "works": 150,
+      "compositions": 150,
+      "main_lines": 1689,
+      "notes": 1,
+      "variants": 0,
+      "attributions": 0,
+      "editorial_frontmatter_entries": 0,
+      "source_headings": 0,
+      "works_by_scope": {
+        "canonical_core": 150
+      },
+      "compositions_by_scope": {
+        "canonical_core": 150
+      }
+    },
+    {
+      "order": 2,
+      "genre": "salok",
+      "file": "content/kabir/Sant_Kabir_Salok_Trilingual.md",
+      "staged_path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Salok_Trilingual.md",
+      "volume_title": "संत कबीर: 243 मूल सलोक एवं 2 परिशिष्ट सलोक (Sant Kabir: 243 Canonical Saloks and 2 Supplemental Saloks)",
+      "sha256": "782b2ae7ba3c5b9953ec86ccd54a23de88080f655420262e69ca3baa752b7d1c",
+      "bytes": 979101,
+      "works": 245,
+      "compositions": 245,
+      "main_lines": 490,
+      "notes": 1,
+      "variants": 0,
+      "attributions": 4,
+      "editorial_frontmatter_entries": 0,
+      "source_headings": 7,
+      "works_by_scope": {
+        "canonical_core": 243,
+        "supplemental_sggs_appendix": 2
+      },
+      "compositions_by_scope": {
+        "canonical_core": 243,
+        "supplemental_sggs_appendix": 2
+      }
+    },
+    {
+      "order": 3,
+      "genre": "doha",
+      "file": "content/kabir/Sant_Kabir_Dohe_Trilingual.md",
+      "staged_path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Dohe_Trilingual.md",
+      "volume_title": "संत कबीर: 84 प्रचलित दोहे — पूरक संग्रह (Sant Kabir: 84 Popular Dohas — Supplemental Selection)",
+      "sha256": "839df66d6f7078b1e19b61edba7a93e483aeeb9c5d3e2d71c524ca680183d1dd",
+      "bytes": 312660,
+      "works": 84,
+      "compositions": 84,
+      "main_lines": 168,
+      "notes": 0,
+      "variants": 0,
+      "attributions": 0,
+      "editorial_frontmatter_entries": 0,
+      "source_headings": 0,
+      "works_by_scope": {
+        "supplemental_popular": 84
+      },
+      "compositions_by_scope": {
+        "supplemental_popular": 84
+      }
+    },
+    {
+      "order": 4,
+      "genre": "ramaini",
+      "file": "content/kabir/Sant_Kabir_Ramaini_Trilingual.md",
+      "staged_path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Ramaini_Trilingual.md",
+      "volume_title": "संत कबीर: संपूर्ण 7 रमैणी (Sant Kabir: Complete 7 Ramainis)",
+      "sha256": "8ebe4c9679ddefe8708f1f30c264ba5ed6396774171f2b7b1912f7075b72562d",
+      "bytes": 468370,
+      "works": 7,
+      "compositions": 7,
+      "main_lines": 541,
+      "notes": 0,
+      "variants": 0,
+      "attributions": 0,
+      "editorial_frontmatter_entries": 1,
+      "source_headings": 0,
+      "works_by_scope": {
+        "canonical_core": 7
+      },
+      "compositions_by_scope": {
+        "canonical_core": 7
+      }
+    },
+    {
+      "order": 5,
+      "genre": "sakhi",
+      "file": "content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md",
+      "staged_path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md",
+      "volume_title": "कबीर ग्रंथावली: संपूर्ण 59 साखी अंग — 807 मुख्य साखियाँ (Kabir Granthavali: Complete 59 Sakhi Angs — 807 Main Sakhis)",
+      "sha256": "e831f1fdb24772884ff6645d8c9207669551d1b29cab4da4e5278a4fe203efef",
+      "bytes": 1137819,
+      "works": 59,
+      "compositions": 807,
+      "main_lines": 1618,
+      "notes": 177,
+      "variants": 137,
+      "attributions": 0,
+      "editorial_frontmatter_entries": 1,
+      "source_headings": 0,
+      "works_by_scope": {
+        "canonical_core": 59
+      },
+      "compositions_by_scope": {
+        "canonical_core": 807
+      }
+    },
+    {
+      "order": 6,
+      "genre": "pad",
+      "file": "content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md",
+      "staged_path": "data/kabir/canonical/staged/content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md",
+      "volume_title": "कबीर ग्रंथावली: 17 पद राग (404 पद) एवं पद परिशिष्ट (49 अप्रतिरूप पद) (Kabir Granthavali: 17 Pad Raags (404 Pads) and Pad-Parishisht Appendix (49 Unique Pads))",
+      "sha256": "b211382915ab0a028f696126c3dda90d72bf8601052c0aa2e6619d4192f7fb12",
+      "bytes": 2234354,
+      "works": 18,
+      "compositions": 453,
+      "main_lines": 3246,
+      "notes": 30,
+      "variants": 4,
+      "attributions": 0,
+      "editorial_frontmatter_entries": 2,
+      "source_headings": 0,
+      "works_by_scope": {
+        "canonical_core": 17,
+        "parishisht_unique": 1
+      },
+      "compositions_by_scope": {
+        "canonical_core": 404,
+        "parishisht_unique": 49
+      }
+    }
+  ],
+  "totals": {
+    "volumes": 6,
+    "works": 563,
+    "compositions": 1746,
+    "main_lines": 7752,
+    "notes": 209,
+    "variants": 141,
+    "editorial_frontmatter_entries": 4,
+    "attributions": 4,
+    "source_headings": 7
+  },
+  "checks": {
+    "canonical_source_pinned": true,
+    "volumes_match_published_metadata": true,
+    "corrected_titles_and_counts": true,
+    "toc_anchor_links_resolve": true,
+    "footnote_references_resolve": true,
+    "attribution_footnotes_present": true,
+    "supplemental_scope_labels_present": true,
+    "notes_rendered_as_footnotes": true,
+    "variants_rendered_as_footnotes": true,
+    "editorial_frontmatter_rendered": true,
+    "source_headings_rendered": true,
+    "stale_claims_absent": true,
+    "canonical_content_parity": true
+  }
+}
