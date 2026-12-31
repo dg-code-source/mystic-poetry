@@ -10,8 +10,11 @@ Generates ``data/kabir/canonical/legacy_uid_map.json`` mapping every one of the
 
 The module also verifies the two new canonical UIDs (``kabir_shabad_26`` and
 ``kabir_pad_18``) are not legacy keys, validates the pinned migration map and
-canonical compatibility metadata, and audits all six staged Markdown volumes
-for unique work anchors, resolving table-of-contents/relative links, and
+canonical compatibility metadata against the frozen legacy baseline
+snapshot ``data/kabir/canonical/legacy_baseline.json`` (byte-identical to
+the pre-Phase-5 ``data/kabir/kabir_data.json``), and audits all six staged
+Markdown volumes for unique work anchors, resolving
+table-of-contents/relative links, and
 one-to-one footnote references/definitions. It additionally re-runs the Phase
 4.2 staged web check and Phase 4.3 staged content check.
 
@@ -48,7 +51,9 @@ CANONICAL_PATH = (
 MIGRATION_MAP_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "migration_map.json"
 )
-LEGACY_BASELINE_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
+LEGACY_BASELINE_PATH = (
+    ROOT / "data" / "kabir" / "canonical" / "legacy_baseline.json"
+)
 LEGACY_UID_MAP_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "legacy_uid_map.json"
 )

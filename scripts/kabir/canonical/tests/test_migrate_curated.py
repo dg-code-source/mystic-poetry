@@ -123,7 +123,11 @@ class MigrationMapArtifactTests(unittest.TestCase):
                 hashlib.sha256(raw_path.read_bytes()).hexdigest(),
                 entry["sha256"],
             )
-        legacy_bytes = (ROOT / "data" / "kabir" / "kabir_data.json").read_bytes()
+        self.assertEqual(
+            migrate_curated.LEGACY_PATH.relative_to(ROOT).as_posix(),
+            "data/kabir/canonical/legacy_baseline.json",
+        )
+        legacy_bytes = migrate_curated.LEGACY_PATH.read_bytes()
         self.assertEqual(
             hashlib.sha256(legacy_bytes).hexdigest(),
             migrate_curated.LEGACY_BASELINE_SHA256,

@@ -4,7 +4,9 @@
 Phase 3.7 produces the complete set of seven clean Ramainis in
 ``data/kabir/canonical/curated/ramainis.json`` from three pinned inputs:
 
-* the committed legacy baseline ``data/kabir/kabir_data.json`` (8 cumulative
+* the frozen legacy baseline snapshot
+  ``data/kabir/canonical/legacy_baseline.json`` (byte-identical to the
+  original ``data/kabir/kabir_data.json`` preserved before Phase 5) (8 cumulative
   legacy Ramaini works / 2,604 legacy rows; never migrated as verse);
 * the deterministic ``data/kabir/canonical/migration_map.json`` from Step 3.1;
 * the immutable raw ``data/kabir/canonical/raw/granthavali_ramainis.json``
@@ -47,7 +49,7 @@ from scripts.kabir.canonical import ramaini_content_batch_a as CONTENT  # noqa: 
 from scripts.kabir.canonical import ramaini_content_batch_b as CONTENT_B  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
 
-LEGACY_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
+LEGACY_PATH = M.LEGACY_PATH
 MIGRATION_MAP_PATH = ROOT / "data" / "kabir" / "canonical" / "migration_map.json"
 RAW_RAMAINIS_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "raw" / "granthavali_ramainis.json"

@@ -4,7 +4,9 @@
 Phase 3.3 produces ``data/kabir/canonical/curated/saloks.json`` from three
 pinned inputs:
 
-* the committed legacy baseline ``data/kabir/kabir_data.json`` (245 saloks);
+* the frozen legacy baseline snapshot
+  ``data/kabir/canonical/legacy_baseline.json`` (byte-identical to the
+  original ``data/kabir/kabir_data.json`` preserved before Phase 5) (245 saloks);
 * the deterministic ``data/kabir/canonical/migration_map.json`` from Step 3.1;
 * the immutable raw ``data/kabir/canonical/raw/sggs_saloks.json`` (243
   canonical saloks plus 2 supplemental SGGS appendix saloks).
@@ -49,7 +51,7 @@ from scripts.sant_ravidas.translation_alignment import (  # noqa: E402
     align_translation,
 )
 
-LEGACY_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
+LEGACY_PATH = M.LEGACY_PATH
 MIGRATION_MAP_PATH = ROOT / "data" / "kabir" / "canonical" / "migration_map.json"
 RAW_SALOKS_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "raw" / "sggs_saloks.json"

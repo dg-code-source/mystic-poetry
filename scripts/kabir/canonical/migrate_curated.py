@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 """Deterministic legacy-content migration map for the Kabir canonical core.
 
-Phase 3.1 reads the committed legacy baseline ``data/kabir/kabir_data.json``,
+Phase 3.1 reads the frozen legacy baseline snapshot
+``data/kabir/canonical/legacy_baseline.json`` (byte-identical to the original
+``data/kabir/kabir_data.json`` baseline preserved before Phase 5 publication),
 the immutable extracted raw collections under ``data/kabir/canonical/raw``,
 and the frozen ``data/kabir/canonical/reconciliation.json`` census. It writes a
 deterministic ``data/kabir/canonical/migration_map.json`` that:
@@ -46,7 +48,9 @@ if str(ROOT) not in sys.path:
 from scripts.kabir.canonical import reconcile as R  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
 
-LEGACY_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
+LEGACY_PATH = (
+    ROOT / "data" / "kabir" / "canonical" / "legacy_baseline.json"
+)
 RECONCILIATION_PATH = ROOT / "data" / "kabir" / "canonical" / "reconciliation.json"
 RAW_DIR = ROOT / "data" / "kabir" / "canonical" / "raw"
 OUTPUT_PATH = ROOT / "data" / "kabir" / "canonical" / "migration_map.json"

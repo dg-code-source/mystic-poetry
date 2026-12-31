@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ALLOWLIST = ROOT / "scripts" / "audit_all_translations_allowlist.json"
 MAX_SAMPLES = 5
-EXPECTED_TOTAL_WORKS = 1691
+EXPECTED_TOTAL_WORKS = 1692
 
 POETS = {
     "bulleh_shah": {
@@ -81,7 +81,7 @@ POETS = {
     },
     "kabir": {
         "label": "Kabir",
-        "expected_works": 562,
+        "expected_works": 563,
         "manifest": "data/kabir/kabir_manifest.js",
         "manifest_global": "KABIR_MANIFEST",
         "data_js": "data/kabir/kabir_data.js",

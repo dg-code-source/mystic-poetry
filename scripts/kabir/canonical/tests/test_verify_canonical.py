@@ -31,7 +31,9 @@ CANONICAL_PATH = (
 MIGRATION_MAP_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "migration_map.json"
 )
-LEGACY_BASELINE_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
+LEGACY_BASELINE_PATH = (
+    ROOT / "data" / "kabir" / "canonical" / "legacy_baseline.json"
+)
 LEGACY_MAP_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "legacy_uid_map.json"
 )
@@ -56,12 +58,14 @@ ALIAS = {"kabir_ramaini_1": "kabir_pad_16"}
 NEW_UIDS = ("kabir_shabad_26", "kabir_pad_18")
 
 LIVE_BASELINES = {
-    "data/kabir/kabir_data.json": LEGACY_BASELINE_SHA256,
+    "data/kabir/kabir_data.json": (
+        "aabd6be1b83f463af67ed849800ccd24a90b605a2142957b54af6ce81f18587c"
+    ),
     "data/kabir/kabir_data.js": (
-        "03d93607a7969d2cd667edbaddd5d8c2710208b76350f3c9ecff2e491f2b34d9"
+        "46beba0f7aed8d084500c994ff6c1075bb90238aa24980fb68ca609043dcc9a4"
     ),
     "data/kabir/kabir_manifest.js": (
-        "e82bcc4f5044f48a80b24e637a55d2b480cbe5fc4edadf8d978048de1e29a8b6"
+        "9596715e8cd7d575c785e1f6985876218fafa8616c83a33bdfa509e9d65726f7"
     ),
     "content/kabir/Sant_Kabir_Shabad_Trilingual.md": (
         "246225adab0b5725230cd53ef7180da9139b6c29952130e1f23b8c2eab7348e4"
@@ -476,7 +480,7 @@ class VerifyCanonicalTests(unittest.TestCase):
         self.assertEqual(
             report["legacy_baseline"],
             {
-                "path": "data/kabir/kabir_data.json",
+                "path": "data/kabir/canonical/legacy_baseline.json",
                 "sha256": LEGACY_BASELINE_SHA256,
                 "works": 562,
             },

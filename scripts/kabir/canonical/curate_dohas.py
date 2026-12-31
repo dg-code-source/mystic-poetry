@@ -4,7 +4,9 @@
 Phase 3.9 produces ``data/kabir/canonical/curated/popular_dohas.json`` from
 three pinned inputs:
 
-* the committed legacy baseline ``data/kabir/kabir_data.json`` (84 dohas);
+* the frozen legacy baseline snapshot
+  ``data/kabir/canonical/legacy_baseline.json`` (byte-identical to the
+  original ``data/kabir/kabir_data.json`` preserved before Phase 5) (84 dohas);
 * the deterministic ``data/kabir/canonical/migration_map.json`` from Step 3.1;
 * the immutable raw ``data/kabir/canonical/raw/popular_dohas.json`` (84
   supplemental popular dohas extracted in Step 1.7).
@@ -43,7 +45,7 @@ from scripts import audit_all_translations as AUDIT  # noqa: E402
 from scripts.kabir.canonical import migrate_curated as M  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
 
-LEGACY_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
+LEGACY_PATH = M.LEGACY_PATH
 MIGRATION_MAP_PATH = ROOT / "data" / "kabir" / "canonical" / "migration_map.json"
 RAW_DOHAS_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "raw" / "popular_dohas.json"

@@ -60,13 +60,13 @@ STAGED_SHA256 = {
 }
 LIVE_BASELINES = {
     "data/kabir/kabir_data.json": (
-        "77c103f2376c41716cd3823a2bf84f64312e9ef4e1f184fb5a9823effba79789"
+        "aabd6be1b83f463af67ed849800ccd24a90b605a2142957b54af6ce81f18587c"
     ),
     "data/kabir/kabir_data.js": (
-        "03d93607a7969d2cd667edbaddd5d8c2710208b76350f3c9ecff2e491f2b34d9"
+        "46beba0f7aed8d084500c994ff6c1075bb90238aa24980fb68ca609043dcc9a4"
     ),
     "data/kabir/kabir_manifest.js": (
-        "e82bcc4f5044f48a80b24e637a55d2b480cbe5fc4edadf8d978048de1e29a8b6"
+        "9596715e8cd7d575c785e1f6985876218fafa8616c83a33bdfa509e9d65726f7"
     ),
     "content/kabir/Sant_Kabir_Shabad_Trilingual.md": (
         "246225adab0b5725230cd53ef7180da9139b6c29952130e1f23b8c2eab7348e4"

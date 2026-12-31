@@ -4,7 +4,9 @@
 Phase 3.4 produces ``data/kabir/canonical/curated/pads.json`` from four
 pinned inputs:
 
-* the committed legacy baseline ``data/kabir/kabir_data.json`` (17 grouped
+* the frozen legacy baseline snapshot
+  ``data/kabir/canonical/legacy_baseline.json`` (byte-identical to the
+  original ``data/kabir/kabir_data.json`` preserved before Phase 5) (17 grouped
   GV raag works / 3,072 legacy rows);
 * the deterministic ``data/kabir/canonical/migration_map.json`` from Step 3.1;
 * immutable raw ``data/kabir/canonical/raw/granthavali_pads.json`` (404 main
@@ -67,7 +69,7 @@ from scripts.kabir.canonical import (
 from scripts.kabir.canonical import migrate_curated as M  # noqa: E402
 from scripts.kabir.canonical import schema as S  # noqa: E402
 
-LEGACY_PATH = ROOT / "data" / "kabir" / "kabir_data.json"
+LEGACY_PATH = M.LEGACY_PATH
 MIGRATION_MAP_PATH = ROOT / "data" / "kabir" / "canonical" / "migration_map.json"
 RAW_GV_PADS_PATH = (
     ROOT / "data" / "kabir" / "canonical" / "raw" / "granthavali_pads.json"
