@@ -14,14 +14,14 @@
 
 ## Current Status
 
-- **Overall state:** Phase 6 in progress (`3/4` steps; `41/42` total) — Step 6.3 final report recorded in tracker; all canonical counts, provenance decisions, and accepted exclusions documented; final checkpoint 6.4 pending
-- **Current phase:** Phase 6 — Legacy pipeline cleanup and final report (in progress)
-- **Current step:** `6.3` complete (`[x]`); next Step 6.4 final checkpoint and user acceptance pending
-- **Step status:** `1.1`–`1.9`, `2.1`–`2.4`, `3.1`–`3.11`, `4.1`–`4.5`, `5.1`–`5.5`, `6.1`–`6.3` `[x]` done; `6.4` `[ ]` pending
-- **Next action:** Begin Step 6.4 — final checkpoint verification, commit/push tracker, stop for user acceptance
+- **Overall state:** Phase 6 complete (`4/4` steps; `42/42` total) at final checkpoint — all phases 0–6 complete; canonical Kabir corpus, legacy cleanup, reproducibility check, and final report verified; **awaiting user acceptance**
+- **Current phase:** Phase 6 — Legacy pipeline cleanup and final report (complete; final checkpoint)
+- **Current step:** `6.4` complete (`[x]`); final checkpoint committed/pushed and stopped for user acceptance
+- **Step status:** `0.1`–`0.4`, `1.1`–`1.9`, `2.1`–`2.4`, `3.1`–`3.11`, `4.1`–`4.5`, `5.1`–`5.5`, `6.1`–`6.4` `[x]` done; none pending
+- **Next action:** User acceptance of final checkpoint; no further automated steps (project complete unless user requests changes)
 - **Blockers:** none
 - **Last updated:** 2026-12-31
-- **Working tree note:** Step 6.3 tracker final report staged for commit to `origin/main`; code/content/data artifacts unchanged from Step 6.2 verified state
+- **Working tree note:** Step 6.4 checkpoint tracker update staged for commit/push; code/content/data artifacts unchanged from Step 6.2 verified state; Phase 6 commits on `origin/main`: `9529630`, `98840cb`, `797f670`
 
 ### Pause / Resume Protocol
 
@@ -43,8 +43,8 @@
 | Phase 3 — Curated content migration/completion | 11 | 11 | Complete — committed/pushed; Checkpoint 3 awaiting user review |
 | Phase 4 — Staged build & parity | 5 | 5 | Complete — committed/pushed; Checkpoint 4 awaiting user review |
 | Phase 5 — Publish & verification | 5 | 5 | Complete — Steps 5.1–5.5 done; Checkpoint 5 awaiting user review |
-| Phase 6 — Legacy cleanup & final report | 3 | 4 | In progress — Steps 6.1–6.3 complete; `6.4` final checkpoint pending |
-| **Total** | **41** | **42** | **Phase 6 in progress (3/4); Step 6.3 final report complete** |
+| Phase 6 — Legacy cleanup & final report | 4 | 4 | Complete — Steps 6.1–6.4 done; final checkpoint awaiting user acceptance |
+| **Total** | **42** | **42** | **Phase 6 complete (4/4) — final checkpoint awaiting user acceptance** |
 
 ---
 
@@ -437,6 +437,15 @@
 - **Attribution handling:** the 4 non-Kabir attributed saloks (Nama 212/213, Guru Amar Das 220, Ravidas 242) are retained in canonical salok sequence with explicit attribution, not excluded or attributed to Kabir.
 - **Historical legacy claims:** old published 562-work baseline and 149/245/8/935/407 claims are preserved only in dated historical docs/baseline snapshots and legacy git history; active README, hub, app, index, AGENTS, and canonical artifacts use the final 563/1,746/7,752 counts.
 
+### Step 6.4 — Final checkpoint
+
+**Status:** Step 6.4 complete — final checkpoint verified and **stopped for user acceptance**. All phases 0–6 are complete (`42/42` checklist items); no further automated steps remain.
+
+- **Repository state before checkpoint update:** `HEAD == origin/main == 797f670` (`docs(kabir): record final canonical report (6.3)`); working tree clean. Phase 6 commits pushed to `origin/main`: `9529630` (6.1 legacy rebuilders retired), `98840cb` (6.2 clean reproducibility check), `797f670` (6.3 final report); checkpoint tracker update committed/pushed separately.
+- **Final verification snapshot:** `verify_canonical.py --check` PASS (562 legacy UID map = 561 preserved + 1 alias; 6 staged Markdown volumes; 563 anchors/TOC links; 354 footnotes); `audit_content_gaps.py --check` PASS (563 works / 1,746 compositions / 7,752 main lines; 1,746 complete / 0 pending / 0 issues); strict whole-site translation audit PASS **1,692/1,692** across 6 poets (Kabir 563 works, 7,752 lines, 0 failing); archive verifier PASS (1,692/1,692; README archive 1,674); full canonical suite from Step 6.2 **320 OK** (0 expected failures); canonical verification artifacts and published bytes unchanged.
+- **Published artifact hashes verified:** web `kabir_data.json` `aabd6be1…`, `kabir_data.js` `46beba0f…`, `kabir_manifest.js` `9596715e…`; content Shabad `03ac2a15…`, Salok `782b2ae7…`, Dohe `839df66d…`, Ramaini `8ebe4c96…`, Sakhi `e831f1fd…`, Pad `b2113829…`; canonical dataset `e980aeaf…`; reconciliation `3dd4815e…`. Active docs/site claims remain synchronized (archive 1,674; hub/audit 1,692; Kabir 563/1,746/7,752); no code/content/data changes in Steps 6.3–6.4.
+- **Acceptance:** deliverable is ready for user acceptance. Canonical pipeline is the only rebuild path; legacy defects cannot regenerate bad data; final report records counts, provenance decisions, and accepted exclusions. **Stopped for user review/acceptance.**
+
 ---
 
 ## Checklist
@@ -504,7 +513,7 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 - [x] **6.1** Converted eight named legacy rebuilders (plus legacy doha builder) to canonical wrappers/disabled stubs; removed 11 unused hand-authored data modules; made one-off inspection scripts read-only; documented canonical commands in `README.md`/tracker; added 7 cleanup safety tests; full suite 320 OK, audits/checks and live hashes unchanged; committed/pushed.
 - [x] **6.2** Reproducibility check: deleted/regenerated all 30 generated canonical artifacts through extraction → reconciliation → migration → curators → build → staging → UID verification; zero diff vs pre-run hashes and published artifacts; full suite 320 OK; all audits/checks PASS; committed/pushed.
 - [x] **6.3** Final report recorded in tracker: frozen 563 works/1,746 compositions/7,752 lines/209 notes/141 variants by genre/scope/provenance; SGGS 150, saloks 243+2 with 4 attributions, 404 GV pads+49 PP appendices across 17 raags+1 PP work, 807 sakhis/59 angs, 7 Ramainis, 221 PP/192 SP reconciliation, 84 supplemental dohas, migration accounting and accepted exclusions documented; committed/pushed.
-- [ ] **6.4** Final checkpoint: acceptance, committed/pushed, stop for user review.
+- [x] **6.4** Final checkpoint: Step 6.3 verified on `origin/main` (`797f670`), final audits/hashes/checks PASS, 42/42 checklist items complete; committed/pushed checkpoint tracker and **stopped for user acceptance**.
 
 ---
 
@@ -559,3 +568,4 @@ Status legend: `[ ]` pending, `[~]` in progress, `[x]` done, `[!]` blocked, `[-]
 | 2026-12-31 | 6.1 | Done | Converted legacy rebuilders to canonical wrappers: `02_parse_kabir_raw.py`→`extract_sources`; `build_shabads_dataset.py`→`curate_shabads`; `build_saloks_dataset.py`→`curate_saloks`; `build_granthavali_dataset.py`→`curate_pads`+`curate_sakhis`+`curate_ramainis`; `build_dohas_dataset.py`→`curate_dohas`; `05_build_kabir_manifest.py` and `07_format_kabir_web_data.py`→`publish_web_stage`; kept `06_compile_kabir_markdown.py` canonical wrapper. Disabled live-mutating legacy helpers as exit-2 stubs (`04_build_kabir_translations.py`, `align_kabir_translations.py`, `repair_kabir_glosses.py`). Removed 11 unused hand-authored modules (`kabir_shabad_data.py`, `kabir_salok_data.py`, `kabir_granthavali_data.py`, `kabir_doha_data.py`, `saloks_part1..4.py`, `saloks_001_060.py`, `dohas_21_50.py`, `dohas_51_84.py`); made `01_inspect_kabir.py` and `inspect_sggs_and_popular.py` read-only; documented canonical commands in `README.md` + tracker; added `test_legacy_pipeline_cleanup.py` (7 tests). Verification: full canonical suite **320 OK** (662.573s, 0 expected failures); extraction audit PASS (`f1291373…` unchanged), reconciliation PASS (`3dd4815e…` unchanged); migrate/all six curate/content-gap/build/web-stage/content-stage/verify-canonical and live-publisher `--check` all PASS; Kabir audit PASS 563/7,752/0 failing; strict whole-site audit PASS 1,692/1,692; archive verifier PASS 1,674; `py_compile`/`git diff --check` PASS; live web/Markdown/canonical hashes unchanged. Phase 6 in progress (1/4; 39/42); committed/pushed Step 6.1; next Step 6.2. |
 | 2026-12-31 | 6.2 | Done | Clean-input reproducibility check: deleted all 30 generated files under `data/kabir/canonical/` (kept frozen input `legacy_baseline.json`), reran `extract_sources` → `reconcile` → `migrate_curated.py` → six `curate_*` → `audit_content_gaps.py` → `build_canonical.py` → `publish_web_stage.py` → `publish_content_stage.py` → `verify_canonical.py` with no `--check` shortcuts; before/after hash diffs for all 30 canonical files empty; published web (3) and Markdown (6) hashes unchanged and equal staged bytes; `git diff --exit-code -- data/kabir content/kabir` and `git status --short` clean. Full canonical suite **320 OK** (529.537s, 0 expected failures); extraction audit PASS (`f1291373…` unchanged); reconciliation PASS (`3dd4815e…` unchanged); all `--check` gates (migrate, six curators, gap audit 563/1,746/7,752/0 issues, build, web/content stage, module+direct verify, web/content live, legacy wrappers) PASS; Kabir audit PASS 563/7,752/0 failing; full strict whole-site audit PASS 1,692/1,692; archive verifier PASS 1,674; `py_compile`/`git diff --check` PASS. Phase 6 in progress (2/4; 40/42); committed/pushed Step 6.2; next Step 6.3 final report. |
 | 2026-12-31 | 6.3 | Done | Recorded final report in tracker `Phase 6` Step 6.3: frozen counts 563 works/1,746 compositions/7,752 main lines/209 notes/141 variants/4 frontmatter/7 source headings, full genre/scope/content-origin tables; SGGS 150 shabads (#26 authored), 243 canonical saloks + 4 attributions (Nama 212/213, Guru Amar Das 220, Ravidas 242) + 2 supplemental, 17 GV raags/404 pads/29 notes/4 Kha-prati variants + 49 unique PP in `kabir_pad_18`, 59 angs/807 sakhis/177 notes/137 variants, 7 authored Ramainis/541 lines, 84 supplemental popular dohas; 221 PP/192 SP reconciliation and 76 PP-only dispositions (27 linked +49 unique, 0 duplicate/excluded); legacy baseline 562 works/10,824 lines fully accounted (zero unmapped, 554 retained migrated + 7 superseded + alias); UID map 561 identity +1 alias; accepted exclusions documented (Suho duplicate/truncated appendix, cumulative Ramainis, 364 linked PP/SP records, structural/chrome rows, non-core scopes, attributed saloks); no code/content/data changes; `git diff --check` PASS; Phase 6 in progress (3/4; 41/42); committed/pushed Step 6.3; next Step 6.4 final checkpoint. |
+| 2026-12-31 | 6.4 | Done | Final checkpoint verified: `HEAD == origin/main == 797f670` and working tree clean before tracker update; Phase 6 commits `9529630` (6.1), `98840cb` (6.2), `797f670` (6.3) on origin/main; `verify_canonical.py --check` PASS (562 legacy UID map = 561 preserved + 1 alias; 6 volumes; 563 anchors/TOC links; 354 footnotes); `audit_content_gaps.py --check` PASS (563/1,746/7,752; 0 pending/0 issues); strict whole-site audit PASS 1,692/1,692 across 6 poets (Kabir 563/7,752/0 failing); archive verifier PASS (1,692/1,692; README 1,674); full suite from Step 6.2 320 OK; published web/Markdown and canonical hashes unchanged (`aabd6be1…`/`46beba0f…`/`9596715e…`; `03ac2a15…`, `782b2ae7…`, `839df66d…`, `8ebe4c96…`, `e831f1fd…`, `b2113829…`; `e980aeaf…`, `3dd4815e…`); 42/42 checklist items complete; checkpoint tracker committed/pushed and **stopped for user acceptance**. |
