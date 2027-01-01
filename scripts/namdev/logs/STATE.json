@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "3",
-  "current_step": "3.1",
+  "current_step": "3.2",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -17,7 +17,8 @@
     "2.1",
     "2.2",
     "2.3",
-    "2.4"
+    "2.4",
+    "3.1"
   ],
   "blocked": {
     "step": null,
@@ -25,9 +26,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "Checkpoint 2 full suite (scope 12 files, cache ignored, 28 baseline hashes, candidates --check, parse_sggs --check, hygiene/provenance 8/8, state --validate, unittest 39/39, build_site_data --check, verify_site_structure, git diff --check)",
+    "command": "MediaWiki API lock + audit_guard.py --hygiene --provenance (9/9) && state.py --validate && unittest discover (39/39) && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:44:07Z"
+    "finished_at": "2027-01-01T11:48:14Z"
   },
   "metrics": {
     "baseline": {
@@ -76,13 +77,13 @@
       "tracked_source_snapshots": 0
     },
     "anomalies": {
-      "total": 12,
+      "total": 14,
       "open_rows": 3,
       "open_unresolved": 2,
       "resolved_by_update": [
         "ANOM-0.2-001->ANOM-2.1-001"
       ],
-      "accepted": 7,
+      "accepted": 9,
       "resolved": 1,
       "excluded": 1,
       "unresolved_ids": [
@@ -228,9 +229,22 @@
         "verify_site_structure": "pass",
         "git_diff_check": "pass"
       }
+    },
+    "step_3_1": {
+      "timestamp": "2027-01-01T11:48:14Z",
+      "wikisource_pageid": 5055,
+      "wikisource_revid": 173076,
+      "wikisource_wrapper_sha256": "12cabd22f4c50b8792cf3f53f9a6facf91521f718b124e35f346e6876bec8140",
+      "wikisource_content_sha256": "25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666",
+      "wikisource_pages_locked": 1,
+      "wikisource_subpages": 0,
+      "wikisource_redirects": 0,
+      "provenance_entries_total": 9,
+      "provenance_locked": 2,
+      "provenance_ephemeral": 7
     }
   },
-  "next_action": "Await user review and approval of Checkpoint 2 (final), then execute step 3.1 — Fetch and lock Wikisource pages",
-  "resume_hint": "Phase 2 (2.1-2.4) complete at Checkpoint 2: data/namdev/raw/sggs.json deterministic, schema-valid, 61/61 hymns (699 lines, 33 angs, 18 raags, 61 rahaao lines) reconciled from locked SHA-256 witness (5761995d...e156). 39/39 tests, 28/28 baseline hashes, build_site_data --check, and verify_site_structure PASS. Stop for user review before Phase 3.1. Open Phase 4 gaps: ANOM-0.2-004, ANOM-0.2-005.",
-  "last_updated": "2027-01-01T11:44:22Z"
+  "next_action": "Execute step 3.2 — Extract abhang units into data/namdev/raw/abhangagatha.json",
+  "resume_hint": "Step 3.1 complete: Wikisource revid=173076 locked in gitignored data/namdev/.cache/wikisource_abhangagatha_rev173076.json (sha256 12cabd22...8140). Next: Step 3.2 extraction.",
+  "last_updated": "2027-01-01T11:48:14Z"
 }

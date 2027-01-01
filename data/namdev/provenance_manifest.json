@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "poet_id": "sant-namdev",
-  "phase": "2",
-  "step": "2.1",
-  "status": "sggs_locked_others_probe",
-  "updated_at": "2027-01-01T11:35:45Z",
+  "phase": "3",
+  "step": "3.1",
+  "status": "sggs_and_wikisource_locked_others_probe",
+  "updated_at": "2027-01-01T11:46:57Z",
   "notes": [
-    "SGGS witness sggs_banidb_writer13_locked is SHA-256 locked in gitignored data/namdev/.cache/ (Gurmukhi original verse + factual metadata only; zero BaniDB modern translations/transliterations stored).",
-    "Remaining 7 entries carry lock_status='probe_ephemeral' because /tmp/opencode/namdev-probe/ is ephemeral; verify or re-fetch into gitignored cache directories before locking Phases 3-4 witnesses.",
+    "SGGS witness sggs_banidb_writer13_locked and Marathi Wikisource witness wikisource_mr_abhangagatha_locked are SHA-256 locked in gitignored data/namdev/.cache/.",
+    "Remaining 7 entries carry lock_status='probe_ephemeral' because /tmp/opencode/namdev-probe/ is ephemeral; verify or re-fetch into gitignored cache directories before locking Phase 4 witnesses.",
     "Import only public-domain Namdev original verse and factual metadata; all glosses, line translations, poetic translations, commentary, themes, and tags must be freshly authored (content_origin='authored_fresh').",
-    "SGGS candidate index (61 hymns from 60 BaniDB shabadIds via shabadId=2754 split) written to data/namdev/canonical/sggs_candidates.json; no raw, curated, or site data published yet."
+    "data/namdev/raw/sggs.json (61 hymns, 699 lines) extracted; Wikisource Abhangagatha extraction happens in Step 3.2."
   ],
   "not_captured_pending_gaps": [
     "SantNamdev.pdf (Archive.org metadata referenced 205610264 bytes, sha1 5adb020330f922291d65162e0c3c4b113ed49974; not downloaded or SHA-256 captured locally)",
@@ -61,6 +61,51 @@
         "ANOM-2.1-001",
         "ANOM-2.1-002",
         "ANOM-2.1-003"
+      ]
+    },
+    {
+      "id": "wikisource_mr_abhangagatha_locked",
+      "source_family": "wikisource_abhangagatha",
+      "role": "locked_partial_witness",
+      "source_url": "https://mr.wikisource.org/wiki/नामदेव_अभंगगाथा",
+      "revision": {
+        "pageid": 5055,
+        "revid": 173076,
+        "timestamp": "2023-04-08T12:28:01Z",
+        "content_bytes": 106878,
+        "content_sha256": "25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666"
+      },
+      "coverage": "Sole Abhangagatha page on mr.wikisource.org (0 subpages, 0 redirects); 100 numbered abhangs (1-100), uncited partial witness",
+      "local_snapshot_path": "data/namdev/.cache/wikisource_abhangagatha_rev173076.json",
+      "format": "mediawiki_api_json_utf8",
+      "bytes": 108848,
+      "sha256": "12cabd22f4c50b8792cf3f53f9a6facf91521f718b124e35f346e6876bec8140",
+      "sha1": "71ff74dc44493f3c28e8afd6bfc843c0f53c419a",
+      "captured_at": "2027-01-01T11:46:57Z",
+      "verified_at": "2027-01-01T11:46:57Z",
+      "ephemeral": false,
+      "lock_status": "locked",
+      "reverify_before_lock": false,
+      "copyright_status": "pd_india_template_uncited_partial_witness",
+      "license_note": "Original Namdev Marathi abhangs are public domain; Wikisource page carries PD-India templates/categories without cited source. Strip all MediaWiki templates, categories, empty wikilinks, invisible LRM marks, and any editorial prose.",
+      "contains_excluded_fields": true,
+      "allowed_fields": [
+        "original_marathi_verse",
+        "source_numbering"
+      ],
+      "excluded_fields": [
+        "mediawiki_templates",
+        "categories",
+        "empty_wikilinks",
+        "author_page_biography_prose",
+        "editorial_prose_if_any"
+      ],
+      "disposition": "locked_partial_witness_uncited",
+      "linked_anomalies": [
+        "ANOM-0.2-002",
+        "ANOM-0.3-001",
+        "ANOM-3.1-001",
+        "ANOM-3.1-002"
       ]
     },
     {

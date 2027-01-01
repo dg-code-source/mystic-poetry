@@ -411,3 +411,13 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Existing site/corpus files changed: none.
 - Next pending step: **User review & approval of Checkpoint 2**, then **3.1 — Fetch and lock Wikisource pages** (Marathi *Abhangagatha*).
+
+### 2027-01-01 — Step 3.1: Fetch and lock Marathi Wikisource pages
+
+- Prerequisite: user approved Checkpoint 2 and authorized full Phase 3 (`3.1`–`3.4`).
+- Actions: queried `mr.wikisource.org/w/api.php` (polite UA/pacing) for `वर्ग:नामदेव महाराज साहित्य`, `allpages` prefixes (`नामदेव`, `संत नामदेव`, `नामदेव अभंगगाथा`), fulltext search (`नामदेव अभंगगाथा` across ns `0|104|106`, `नामा म्हणे`, `नामदेव अभंग`), and `pageid=5055` revision/metadata/links/templates/categories/redirects; confirmed `नामदेव अभंगगाथा` (`pageid=5055`, `revid=173076`, `2023-04-08T12:28:01Z`, `106,878` bytes) is the sole *Abhangagatha* page (`0` subpages, `0` redirects) and is **byte-identical** to the Step 0.2 probe (`25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666`). Saved locked MediaWiki JSON wrapper to gitignored `data/namdev/.cache/wikisource_abhangagatha_rev173076.json` (`108,848` bytes, sha256 `12cabd22f4c50b8792cf3f53f9a6facf91521f718b124e35f346e6876bec8140`, sha1 `71ff74dc44493f3c28e8afd6bfc843c0f53c419a`). Locked `wikisource_mr_abhangagatha_locked` in `data/namdev/provenance_manifest.json` (`9` entries: `2 locked`, `7 probe_ephemeral`). Followed author redirect `साहित्यिक:नामदेव` → `साहित्यिक:नामदेव दामाजी रेळेकर` (`revid=53375`): logged missing redlink `हरिपाठ/श्री नामदेव हरिपाठ` (`ANOM-3.1-001`) and out-of-scope anthology/prayer mentions (`ANOM-3.1-002`); excluded author biography prose.
+- Files changed: `data/namdev/provenance_manifest.json`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`. (Gitignored cache: `data/namdev/.cache/wikisource_abhangagatha_rev173076.json`.)
+- Existing site/corpus files changed: none.
+- Anomalies: `2` appended (`ANOM-3.1-001` missing redlink, `ANOM-3.1-002` anthology/prayer scope note). Ledger totals: `14` rows (`3 open` raw rows, `2` unresolved `ANOM-0.2-004`/`ANOM-0.2-005`; `9 accepted`, `1 resolved`, `1 excluded`).
+- Verification: `audit_guard.py --hygiene --provenance` PASS (`0` violations, `9/9` verified); `state.py --validate` PASS; `unittest discover` PASS (`39/39`); `git diff --check` PASS.
+- State: step `3.1` completed via `state.complete_step` + `state.save_state`; next pending step `3.2` (extract abhang units).
