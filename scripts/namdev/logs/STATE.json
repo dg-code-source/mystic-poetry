@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "6",
-  "current_step": "6.3",
+  "current_step": "6.4",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -31,7 +31,8 @@
     "5.3",
     "5.4",
     "6.1",
-    "6.2"
+    "6.2",
+    "6.3"
   ],
   "blocked": {
     "step": null,
@@ -39,9 +40,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated/shabad && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
+    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated/abhang && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
     "exit_code": 0,
-    "finished_at": "2027-01-01T12:46:06Z"
+    "finished_at": "2027-01-01T12:56:37Z"
   },
   "metrics": {
     "baseline": {
@@ -356,9 +357,13 @@
     "curated_shabad_works": 61,
     "curated_shabad_lines": 699,
     "shabad_001_030_sha256": "c7a3c093868983a5681fa33461937486abaaba4e4f1575b0ef5d25d3ad045c5b",
-    "shabad_031_061_sha256": "70bdc9c9caf6c68c4e1eb35572951c48d55006ada7cee03d62e85cedde451a97"
+    "shabad_031_061_sha256": "70bdc9c9caf6c68c4e1eb35572951c48d55006ada7cee03d62e85cedde451a97",
+    "curated_abhang_works": 100,
+    "curated_abhang_lines": 710,
+    "abhang_001_050_sha256": "b07c4eae8c6ee457303550e04c45628af2cc9a8ca636fa76c6e705c28512133d",
+    "abhang_051_100_sha256": "c9dbfa3262343559bb9e51311f7974a060a0ad1ca8646ef97f272447a62414ea"
   },
-  "next_action": "Complete Step 6.3 Marathi Abhangagatha wave (verify abhang_001_050.json and author abhang 51-100), then 6.4 Padavali (44-128) and 6.5 audit",
-  "resume_hint": "Step 6.2 complete: shabad_001_030.json + shabad_031_061.json (61/61 hymns, 699/699 lines) validated PASS. Untracked partial drafts ready: abhang 1-50 (301L), padavali 1-43 (194L), padavali 129-170 (328L). Remaining: abhang 51-100 (50 works, 409L) and padavali 44-128 (85 works, 534L).",
-  "last_updated": "2027-01-01T12:46:06Z"
+  "next_action": "Complete Step 6.4 Hindi Padavali wave (verify 1-43 & 129-170 and author 44-128), then 6.5 whole-Namdev audit / Checkpoint 6",
+  "resume_hint": "Step 6.3 complete: shabad (61/61, 699L) and abhang (100/100, 710L) validated and pushed. Untracked partial padavali drafts ready: 1-43 (194L), 129-170 (328L). Remaining: padavali 44-128 (85 works, 534L).",
+  "last_updated": "2027-01-01T12:56:37Z"
 }
