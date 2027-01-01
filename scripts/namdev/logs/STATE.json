@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "6",
-  "current_step": "6.4",
+  "current_step": "6.5",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -32,7 +32,8 @@
     "5.4",
     "6.1",
     "6.2",
-    "6.3"
+    "6.3",
+    "6.4"
   ],
   "blocked": {
     "step": null,
@@ -40,9 +41,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated/abhang && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
+    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated --require-full-census && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
     "exit_code": 0,
-    "finished_at": "2027-01-01T12:56:37Z"
+    "finished_at": "2027-01-01T13:05:08Z"
   },
   "metrics": {
     "baseline": {
@@ -361,9 +362,18 @@
     "curated_abhang_works": 100,
     "curated_abhang_lines": 710,
     "abhang_001_050_sha256": "b07c4eae8c6ee457303550e04c45628af2cc9a8ca636fa76c6e705c28512133d",
-    "abhang_051_100_sha256": "c9dbfa3262343559bb9e51311f7974a060a0ad1ca8646ef97f272447a62414ea"
+    "abhang_051_100_sha256": "c9dbfa3262343559bb9e51311f7974a060a0ad1ca8646ef97f272447a62414ea",
+    "curated_padavali_works": 170,
+    "curated_padavali_lines": 1056,
+    "curated_total_works": 331,
+    "curated_total_lines": 2465,
+    "curated_files": 8,
+    "padavali_001_043_sha256": "e1a0c90c8fa4039e96920c13d6dae253b6d84c9ce4219b12dbd03b58b6ed2fd3",
+    "padavali_044_083_sha256": "007942333e87f2cee1038c19408ad600a3cace03d33e414d6cdca28210a3b9b2",
+    "padavali_084_128_sha256": "6d5408fdb2b217c94f420ea16985ff237125e0f9f0ebd0a7dab6af408f022311",
+    "padavali_129_170_sha256": "9668b3dbe893ba894828e484d1534fd6efa211c6df0b4db2e381e98e09354667"
   },
-  "next_action": "Complete Step 6.4 Hindi Padavali wave (verify 1-43 & 129-170 and author 44-128), then 6.5 whole-Namdev audit / Checkpoint 6",
-  "resume_hint": "Step 6.3 complete: shabad (61/61, 699L) and abhang (100/100, 710L) validated and pushed. Untracked partial padavali drafts ready: 1-43 (194L), 129-170 (328L). Remaining: padavali 44-128 (85 works, 534L).",
-  "last_updated": "2027-01-01T12:56:37Z"
+  "next_action": "Run Step 6.5 whole-Namdev content audit and Checkpoint 6 (final) review",
+  "resume_hint": "Steps 6.1-6.4 complete: all 331/331 Namdev works (2,465/2,465 lines) curated across 8 files (shabad 61/699L, abhang 100/710L, padavali 170/1056L) and passing --require-full-census with 0 deep-audit issues. Ready for Step 6.5 Checkpoint 6.",
+  "last_updated": "2027-01-01T13:05:08Z"
 }
