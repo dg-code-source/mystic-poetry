@@ -1,0 +1,70 @@
+{
+  "fixture_id": "ocr_padavali_repair_fixture",
+  "poet_id": "sant-namdev",
+  "source_family": "hindi_padavali",
+  "locked_source_sha256": "b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7",
+  "expected_raw_sha256": "a2be77528e8f56e13c2685054e6f29d5cd5c87626b34de76ac4db47e6e5057df",
+  "expected_raw_counts": {
+    "records": 230,
+    "lines": 1533,
+    "header_repairs": 12,
+    "stripped_noise_lines": 170
+  },
+  "expected_section_counts": {
+    "core_ragas": 164,
+    "poona_only": 14,
+    "pandharpur_only": 14,
+    "ghuman_only": 5,
+    "granth_sahib_only": 25,
+    "sabangi_only": 3,
+    "other_sources": 4,
+    "sakhi": 1
+  },
+  "expected_repaired_counts": {
+    "records": 230,
+    "lines_before": 1533,
+    "lines_after": 1525,
+    "deleted_noise_lines": 8,
+    "repaired_records": 183,
+    "applied_replacements": 370,
+    "header_rules_documented": 14,
+    "unresolved_count": 12
+  },
+  "forbidden_after_repair_patterns": [
+    "॥।",
+    "।॥",
+    "।।",
+    "॥॥",
+    "\\|",
+    "1\\s*[१-९]",
+    "[०-९]1",
+    "॥\\?",
+    "91",
+    "1!",
+    "गाथा",
+    "मामदेव",
+    "नामवेव",
+    "नामदेब"
+  ],
+  "deleted_noise_samples": [
+    {"uid": "namdev_padavali_190", "forbidden_substring": "शशश ४४?"},
+    {"uid": "namdev_padavali_114", "forbidden_exact_line": "9"},
+    {"uid": "namdev_padavali_53", "forbidden_substring": "मामदेव गाथा"},
+    {"uid": "namdev_padavali_61", "forbidden_substring": "नामवेव गाथा"},
+    {"uid": "namdev_padavali_137", "forbidden_substring": "नामवेव गाथा"},
+    {"uid": "namdev_padavali_140", "forbidden_substring": "नामवेव गाथा"},
+    {"uid": "namdev_padavali_181", "forbidden_exact_line": "ी"},
+    {"uid": "namdev_padavali_186", "forbidden_substring": "नामदेब गाथा"}
+  ],
+  "expected_repaired_lines": [
+    {"uid": "namdev_padavali_25", "line_index": 1, "must_contain": "॥१॥"},
+    {"uid": "namdev_padavali_183", "line_index": 9, "must_contain": "॥५॥"},
+    {"uid": "namdev_padavali_217", "line_index": 20, "must_end_with": "धरी ॥"},
+    {"uid": "namdev_padavali_218", "line_index": 13, "must_end_with": "लगाइआ ॥"},
+    {"uid": "namdev_padavali_166", "line_index": 9, "must_end_with": "॥९॥"},
+    {"uid": "namdev_padavali_228", "line_index": 3, "must_end_with": "॥४॥"},
+    {"uid": "namdev_padavali_200", "line_index": 6, "must_end_with": "नह॒लपटावऊ ॥"},
+    {"uid": "namdev_padavali_193", "line_index": 4, "must_end_with": "॥३॥"},
+    {"uid": "namdev_padavali_181", "line_index": 0, "must_contain": "जपी राम नाम"}
+  ]
+}

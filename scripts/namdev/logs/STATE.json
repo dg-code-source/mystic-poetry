@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "4",
-  "current_step": "4.3",
+  "current_step": "4.4",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -23,7 +23,8 @@
     "3.3",
     "3.4",
     "4.1",
-    "4.2"
+    "4.2",
+    "4.3"
   ],
   "blocked": {
     "step": null,
@@ -31,9 +32,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "py_compile parse_padavali.py && parse_padavali.py --check && audit_guard.py --hygiene --provenance (11/11) && state.py --validate && unittest discover (43/43) && git diff --check",
+    "command": "python3 scripts/namdev/parse_padavali.py --check && python3 scripts/namdev/apply_ocr_repairs.py --check && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/namdev/state.py --validate && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:59:29Z"
+    "finished_at": "2027-01-01T12:07:01Z"
   },
   "metrics": {
     "baseline": {
@@ -315,9 +316,14 @@
       "stripped_noise_lines": 170,
       "editorial_leaks": 0,
       "appendix_v4_records": 0
-    }
+    },
+    "padavali_repaired_records": 230,
+    "padavali_repaired_lines": 1525,
+    "padavali_deleted_noise_lines": 8,
+    "padavali_applied_replacements": 370,
+    "padavali_unresolved_readings": 12
   },
-  "next_action": "Execute step 4.3 — OCR/transcription repair pipeline (data/namdev/repair_map.json)",
+  "next_action": "Execute step 4.4 — Checkpoint 4 (final)",
   "resume_hint": "Step 4.2 complete: data/namdev/raw/padavali.json (230 pads [2108]-[2337], 1533 lines, sha256 a2be7752...57df, 0 header leaks); padavali_v4_appendix.json stays empty omitted sentinel. Next: Step 4.3 OCR repair map & tests.",
-  "last_updated": "2027-01-01T11:59:29Z"
+  "last_updated": "2027-01-01T12:07:01Z"
 }
