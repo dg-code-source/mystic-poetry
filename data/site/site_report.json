@@ -9,7 +9,7 @@
     "lines": 29703,
     "json_chunk_files": 2005,
     "files": 2030,
-    "bytes": 60134663
+    "bytes": 60135553
   },
   "kabir": {
     "works": 563,
@@ -167,8 +167,8 @@
       "works": 331,
       "compositions": 331,
       "lines": 2465,
-      "manifest_sha256": "1628a54d054ff3f44d6cad0199bee425656148b274d59573a3305a391bbdbe19",
-      "manifest_version": "1628a54d054f",
+      "manifest_sha256": "d9a547f1cbdfca883150f55a0942c03781bf59e88977024d679a342bc909fde2",
+      "manifest_version": "d9a547f1cbdf",
       "manifest_sharded": true,
       "manifest_shards": [
         {
@@ -179,9 +179,9 @@
           "works": 61,
           "compositions": 61,
           "lines": 699,
-          "url": "data/site/poets/sant-namdev/manifests/shabad.json?v=f07110cbbedf",
-          "version": "f07110cbbedf",
-          "sha256": "f07110cbbedf27c2274c04f4ff36a00927e74d94db84f78f69ee9900f6fe6823",
+          "url": "data/site/poets/sant-namdev/manifests/shabad.json?v=f9d407dd4e98",
+          "version": "f9d407dd4e98",
+          "sha256": "f9d407dd4e9823d5fcc13a9d712d669cdf4e3c34c20168a656c5ac002980b350",
           "bytes": 64103
         },
         {
@@ -192,9 +192,9 @@
           "works": 100,
           "compositions": 100,
           "lines": 710,
-          "url": "data/site/poets/sant-namdev/manifests/abhang.json?v=55a567310f09",
-          "version": "55a567310f09",
-          "sha256": "55a567310f091e199ef055fee8cf71c8b59cabae35c41b78b18a6efbadbaa2d7",
+          "url": "data/site/poets/sant-namdev/manifests/abhang.json?v=fdd2b0ac393d",
+          "version": "fdd2b0ac393d",
+          "sha256": "fdd2b0ac393d0c0b707944c29025b98261b29bdbda43c1dac7bf8ab352f70b82",
           "bytes": 109264
         },
         {
@@ -205,9 +205,9 @@
           "works": 85,
           "compositions": 85,
           "lines": 478,
-          "url": "data/site/poets/sant-namdev/manifests/padavali-1.json?v=2f5c65f0ff22",
-          "version": "2f5c65f0ff22",
-          "sha256": "2f5c65f0ff22e80226c76cb37473ece2598566f97b7473d554de6781f4f428bc",
+          "url": "data/site/poets/sant-namdev/manifests/padavali-1.json?v=f05fcf1dfebd",
+          "version": "f05fcf1dfebd",
+          "sha256": "f05fcf1dfebda2465a4114b78e583552b6398a465fa8d6eede6afe507465cd00",
           "bytes": 91354
         },
         {
@@ -218,9 +218,9 @@
           "works": 85,
           "compositions": 85,
           "lines": 578,
-          "url": "data/site/poets/sant-namdev/manifests/padavali-2.json?v=1c1d0b170ea3",
-          "version": "1c1d0b170ea3",
-          "sha256": "1c1d0b170ea394d7839a68b945b569080bdc571f047e4cbb62dec2e0dbdfdd4d",
+          "url": "data/site/poets/sant-namdev/manifests/padavali-2.json?v=5989d2f882b4",
+          "version": "5989d2f882b4",
+          "sha256": "5989d2f882b47725e1bbea6b31e6b96e0037ea82ecbaa3da28fe66d11a4311eb",
           "bytes": 90810
         }
       ],
@@ -234,51 +234,51 @@
       "directory_groups": 26,
       "landing_featured": 4,
       "search_entries": 331,
-      "search_index_url": "data/site/search/sant-namdev.json?v=0a2b95d2e7fb",
-      "search_index_version": "0a2b95d2e7fb",
-      "search_index_sha256": "0a2b95d2e7fb2e80b89dcc0b8004690bdaaa1a3ca888e9e2939e4e45acd1edec",
+      "search_index_url": "data/site/search/sant-namdev.json?v=c6bc6f3734d2",
+      "search_index_version": "c6bc6f3734d2",
+      "search_index_sha256": "c6bc6f3734d2550e9a24c64683f77d278045611df8e30ce43fca650a99058de4",
       "search_index_bytes": 1113,
       "search_sharded": true,
       "search_shards": [
         {
           "id": "shabad",
           "genre": "shabad",
-          "url": "data/site/search/sant-namdev/shabad.json?v=d75bf8cb07b0",
-          "version": "d75bf8cb07b0",
-          "sha256": "d75bf8cb07b0596a0adc478a40440779aa044982e2c11ede72221bce6408a8dc",
+          "url": "data/site/search/sant-namdev/shabad.json?v=92048579fd86",
+          "version": "92048579fd86",
+          "sha256": "92048579fd86c932bb4cf89e5a9164fee0504ab3dde43fed55c413c4300ae470",
           "entries": 61,
           "works": 61,
-          "bytes": 613385
+          "bytes": 613497
         },
         {
           "id": "abhang",
           "genre": "abhang",
-          "url": "data/site/search/sant-namdev/abhang.json?v=cfdf1d016684",
-          "version": "cfdf1d016684",
-          "sha256": "cfdf1d016684aa17a64041bc53675a3d732ce0ff28403c4d2038d94654037725",
+          "url": "data/site/search/sant-namdev/abhang.json?v=891f3ac81a06",
+          "version": "891f3ac81a06",
+          "sha256": "891f3ac81a06179eee6bde432c02f292ca719bae1fb06e8a40ad425526532050",
           "entries": 100,
           "works": 100,
-          "bytes": 812158
+          "bytes": 812215
         },
         {
           "id": "padavali-1",
           "genre": "padavali",
-          "url": "data/site/search/sant-namdev/padavali-1.json?v=ecd4dee058df",
-          "version": "ecd4dee058df",
-          "sha256": "ecd4dee058df8a93201e4adebc61161af97a84b996cf758fc7c727a454130b96",
+          "url": "data/site/search/sant-namdev/padavali-1.json?v=0b1cdeb33f32",
+          "version": "0b1cdeb33f32",
+          "sha256": "0b1cdeb33f325faa26fa04cdbb7255cff8aa81472c219fa920b92ed6bc50dd8e",
           "entries": 85,
           "works": 85,
-          "bytes": 555738
+          "bytes": 555935
         },
         {
           "id": "padavali-2",
           "genre": "padavali",
-          "url": "data/site/search/sant-namdev/padavali-2.json?v=f3d609f4d4e4",
-          "version": "f3d609f4d4e4",
-          "sha256": "f3d609f4d4e40059d4455f3993a3876561c623c1cf39a5309ad435b6922303ac",
+          "url": "data/site/search/sant-namdev/padavali-2.json?v=450e60369f93",
+          "version": "450e60369f93",
+          "sha256": "450e60369f933dd286c735437c4d889b3bf73845d7449f5c2d247aebb9738658",
           "entries": 85,
           "works": 85,
-          "bytes": 628852
+          "bytes": 628931
         }
       ],
       "budget_checks": {
@@ -296,8 +296,8 @@
       }
     }
   },
-  "catalog_version": "1ddb53c1c639",
-  "catalog_sha256": "a4f763b5e672c9e2836f92c823401e44cd04cb4686641050ca28cfa6acab61c3",
+  "catalog_version": "0f1de99ba922",
+  "catalog_sha256": "103193c7f2ecb8477dbb375ca220468acf8e82f6c9a049c5dbf6a9c5b87496e2",
   "search": {
     "schema_version": 1,
     "scopes": [
@@ -310,7 +310,7 @@
     "total_entries": 5510,
     "total_poet_entries": 5426,
     "total_stotra_entries": 84,
-    "total_bytes": 27426201,
+    "total_bytes": 27426646,
     "poets": {
       "bulleh-shah": {
         "url": "data/site/search/bulleh-shah.json?v=dc6b1266e095",
@@ -361,12 +361,12 @@
         "sha256": "c272e753825f02bf93c86dc9447a590886dd10a70a6a2b6410267e7ca7e3d9e9"
       },
       "sant-namdev": {
-        "url": "data/site/search/sant-namdev.json?v=0a2b95d2e7fb",
-        "version": "0a2b95d2e7fb",
+        "url": "data/site/search/sant-namdev.json?v=c6bc6f3734d2",
+        "version": "c6bc6f3734d2",
         "entries": 331,
         "works": 331,
-        "bytes": 2611246,
-        "sha256": "0a2b95d2e7fb2e80b89dcc0b8004690bdaaa1a3ca888e9e2939e4e45acd1edec",
+        "bytes": 2611691,
+        "sha256": "c6bc6f3734d2550e9a24c64683f77d278045611df8e30ce43fca650a99058de4",
         "sharded": true,
         "shards": 4
       }

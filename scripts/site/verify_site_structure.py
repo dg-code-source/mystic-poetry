@@ -40,11 +40,11 @@ STOTRAM_CSS_PATH = ROOT / "assets" / "css" / "bhaj-govindam.css"
 REPORT_PATH = ROOT / "data" / "site" / "site_report.json"
 
 EXPECTED_COUNTS = {
-    "poets": 6,
+    "poets": 7,
     "stotras": 3,
-    "works": 1692,
-    "compositions": 5095,
-    "lines": 27238,
+    "works": 2023,
+    "compositions": 5426,
+    "lines": 29703,
 }
 EXPECTED_SEARCH_SCOPES = ["all", "original", "gloss", "translation", "commentary"]
 EXPECTED_STOTRA_VERSES = {
@@ -62,7 +62,9 @@ EXPECTED_POET_WORKS = {
     "meerabai": 418,
     "sant-kabir": 563,
     "saami": 18,
+    "sant-namdev": 331,
 }
+SHARDED_POETS = frozenset({"sant-namdev"})
 
 
 def fail(problems: list[str], message: str) -> None:
@@ -304,9 +306,21 @@ def main() -> int:
                 if int(report_kabir.get(key, -1)) != expected:
                     fail(problems, f"report kabir {key}={report_kabir.get(key)} != {expected}")
 
+    namdev_scripts = str(ROOT / "scripts" / "namdev")
+    if namdev_scripts not in sys.path:
+        sys.path.insert(0, namdev_scripts)
+    import shard_contract  # noqa: E402
+
+    catalog_bytes = CATALOG_PATH.read_bytes()
+    if len(catalog_bytes) > shard_contract.BUDGET_CATALOG_BYTES:
+        fail(
+            problems,
+            f"catalog.js size {len(catalog_bytes)} exceeds budget {shard_contract.BUDGET_CATALOG_BYTES}",
+        )
+
     poets = catalog.get("poets") or []
-    if len(poets) != 6:
-        fail(problems, f"catalog poets={len(poets)} != 6")
+    if len(poets) != EXPECTED_COUNTS["poets"]:
+        fail(problems, f"catalog poets={len(poets)} != {EXPECTED_COUNTS['poets']}")
 
     search_meta = catalog.get("search")
     if not isinstance(search_meta, dict):
@@ -355,10 +369,46 @@ def main() -> int:
         if not manifest_path.is_file():
             fail(problems, f"{poet_id}: missing manifest {manifest_path}")
             continue
-        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        if not isinstance(manifest, list):
-            fail(problems, f"{poet_id}: manifest is not a JSON list")
+        manifest_raw_bytes = manifest_path.read_bytes()
+        manifest_doc = json.loads(manifest_raw_bytes.decode("utf-8"))
+        try:
+            manifest_kind = shard_contract.detect_manifest_kind(manifest_doc)
+        except shard_contract.ShardContractError as exc:
+            fail(problems, f"{poet_id}: {exc}")
             continue
+        is_sharded_poet = poet_id in SHARDED_POETS
+        manifest_shards_docs: dict[str, Any] = {}
+        if is_sharded_poet:
+            if manifest_kind != "sharded":
+                fail(problems, f"{poet_id}: expected sharded manifest index, got {manifest_kind}")
+                continue
+            if poet.get("manifest_sharded") is not True:
+                fail(problems, f"{poet_id}: catalog manifest_sharded must be true")
+            manifest = []
+            for smeta in manifest_doc.get("shards") or []:
+                sid = str(smeta.get("id") or "")
+                s_url = str(smeta.get("url") or "")
+                s_path = ROOT / s_url.split("?", 1)[0]
+                if not s_path.is_file():
+                    fail(problems, f"{poet_id}: missing manifest shard file {s_path}")
+                    continue
+                s_raw = s_path.read_bytes()
+                s_sha = hashlib.sha256(s_raw).hexdigest()
+                if s_sha != smeta.get("sha256") or len(s_raw) != smeta.get("bytes"):
+                    fail(problems, f"{poet_id}: manifest shard {sid} byte/sha256 mismatch")
+                if f"?v={s_sha[:12]}" not in s_url or smeta.get("version") != s_sha[:12]:
+                    fail(problems, f"{poet_id}: manifest shard {sid} version URL mismatch")
+                s_doc = json.loads(s_raw.decode("utf-8"))
+                manifest_shards_docs[sid] = s_doc
+                if isinstance(s_doc, list):
+                    manifest.extend(s_doc)
+        else:
+            if manifest_kind != "flat":
+                fail(problems, f"{poet_id}: legacy poet must keep flat array manifest")
+                continue
+            if poet.get("manifest_sharded") is True:
+                fail(problems, f"{poet_id}: legacy poet must not set manifest_sharded=true")
+            manifest = manifest_doc
         if len(manifest) != EXPECTED_POET_WORKS[poet_id]:
             fail(problems, f"{poet_id}: manifest works={len(manifest)} != {EXPECTED_POET_WORKS[poet_id]}")
 
@@ -623,71 +673,146 @@ def main() -> int:
                     fail(problems, f"{poet_id}: cannot parse search index: {exc}")
                     search_doc = {}
                 if isinstance(search_doc, dict):
-                    if search_doc.get("kind") != "poet_search_index":
-                        fail(problems, f"{poet_id}: unexpected search index kind {search_doc.get('kind')!r}")
-                    if search_doc.get("poet") != poet_id:
-                        fail(problems, f"{poet_id}: search index poet field mismatch")
-                    if int((search_doc.get("schema_version") or -1)) != 1:
-                        fail(problems, f"{poet_id}: search index schema_version mismatch")
-                    entries = search_doc.get("entries")
-                    if not isinstance(entries, list):
-                        fail(problems, f"{poet_id}: search index entries not a list")
-                        entries = []
-                    if len(entries) != poet_comps:
-                        fail(problems, f"{poet_id}: search index length={len(entries)} != compositions={poet_comps}")
-                    by_uid: dict[str, list[Any]] = {}
-                    for entry in entries:
-                        if not isinstance(entry, dict):
-                            fail(problems, f"{poet_id}: search index has non-object entry")
-                            continue
-                        uid = str(entry.get("uid") or "")
-                        item = manifest_by_uid.get(uid)
-                        if item is None:
-                            fail(problems, f"{poet_id}: search entry unknown uid {uid!r}")
-                            continue
-                        if str(entry.get("genre")) != str(item.get("genre")):
-                            fail(problems, f"{poet_id}:{uid}: search entry genre mismatch")
-                        if not isinstance(entry.get("original"), str) or not entry["original"].strip():
-                            fail(problems, f"{poet_id}:{uid}: search entry missing original text")
-                        for field in ("gloss", "translation", "commentary"):
-                            if field in entry and not isinstance(entry.get(field), str):
-                                fail(problems, f"{poet_id}:{uid}: search field {field} is not a string")
-                        by_uid.setdefault(uid, []).append(entry.get("comp"))
-                    if set(by_uid) != set(manifest_by_uid):
-                        fail(problems, f"{poet_id}: search entries do not cover manifest works")
-                    for uid, comps in by_uid.items():
-                        item = manifest_by_uid.get(uid)
-                        if item is None:
-                            continue
-                        expected_comps = int(item.get("composition_count", 1))
-                        if expected_comps > 1:
-                            if sorted(c for c in comps if isinstance(c, int)) != list(range(1, expected_comps + 1)):
-                                fail(problems, f"{poet_id}:{uid}: non-contiguous search composition indices")
-                        elif any(c is not None for c in comps):
-                            fail(problems, f"{poet_id}:{uid}: single-composition search entry sets comp")
-                    counts = search_doc.get("counts") or {}
-                    if int(counts.get("entries", -1)) != len(entries):
-                        fail(problems, f"{poet_id}: search index internal entries count mismatch")
-                    if int(counts.get("works", -1)) != len(by_uid):
-                        fail(problems, f"{poet_id}: search index internal works count mismatch")
-                    search_entries_total += len(entries)
-                report_search_poet = search_report_poets.get(poet_id)
-                if not isinstance(report_search_poet, dict):
-                    fail(problems, f"{poet_id}: missing report search metadata")
-                else:
-                    for key, expected in (
-                        ("url", search_url),
-                        ("version", search_version),
-                        ("entries", search_catalog_entries),
-                        ("works", search_catalog_works),
-                        ("bytes", len(search_raw)),
-                        ("sha256", search_sha),
-                    ):
-                        if report_search_poet.get(key) != expected:
-                            fail(
-                                problems,
-                                f"{poet_id}: report search {key}={report_search_poet.get(key)!r} != {expected!r}",
-                            )
+                    try:
+                        search_kind = shard_contract.detect_search_kind(search_doc)
+                    except shard_contract.ShardContractError as exc:
+                        fail(problems, f"{poet_id}: {exc}")
+                        search_kind = ""
+                    if is_sharded_poet:
+                        if search_kind != "sharded":
+                            fail(problems, f"{poet_id}: expected sharded search index, got {search_kind}")
+                        if search_poet_meta.get("sharded") is not True:
+                            fail(problems, f"{poet_id}: catalog search sharded must be true")
+                        search_shards_docs: dict[str, Any] = {}
+                        work_chunks_loaded: dict[str, Any] = {}
+                        shard_entries_all: list[Any] = []
+                        shard_bytes_sum = 0
+                        for smeta in search_doc.get("shards") or []:
+                            sid = str(smeta.get("id") or "")
+                            ss_url = str(smeta.get("url") or "")
+                            ss_path = ROOT / ss_url.split("?", 1)[0]
+                            if not ss_path.is_file():
+                                fail(problems, f"{poet_id}: missing search shard file {ss_path}")
+                                continue
+                            ss_raw = ss_path.read_bytes()
+                            ss_sha = hashlib.sha256(ss_raw).hexdigest()
+                            shard_bytes_sum += len(ss_raw)
+                            if ss_sha != smeta.get("sha256") or len(ss_raw) != smeta.get("bytes"):
+                                fail(problems, f"{poet_id}: search shard {sid} byte/sha256 mismatch")
+                            if f"?v={ss_sha[:12]}" not in ss_url or smeta.get("version") != ss_sha[:12]:
+                                fail(problems, f"{poet_id}: search shard {sid} version URL mismatch")
+                            ss_doc = json.loads(ss_raw.decode("utf-8"))
+                            search_shards_docs[sid] = ss_doc
+                            if isinstance(ss_doc, dict) and isinstance(ss_doc.get("entries"), list):
+                                shard_entries_all.extend(ss_doc["entries"])
+                        search_bytes_total += shard_bytes_sum
+                        search_entries_total += len(shard_entries_all)
+                        for item in manifest:
+                            uid = str(item["uid"])
+                            c_path = ROOT / str(item["chunk"]).split("?", 1)[0]
+                            if c_path.is_file():
+                                c_raw = c_path.read_bytes()
+                                if len(c_raw) > shard_contract.BUDGET_WORK_CHUNK_BYTES:
+                                    fail(problems, f"{poet_id}:{uid}: work chunk exceeds budget")
+                                work_chunks_loaded[uid] = json.loads(c_raw.decode("utf-8"))
+                        bundle_errs = shard_contract.validate_sharded_bundle(
+                            manifest_index=manifest_doc,
+                            manifest_shards=manifest_shards_docs,
+                            search_index=search_doc,
+                            search_shards=search_shards_docs,
+                            work_chunks=work_chunks_loaded,
+                            catalog_poet_entry=poet,
+                            catalog_search_entry=search_poet_meta,
+                            poet_id=poet_id,
+                        )
+                        for b_err in bundle_errs:
+                            fail(problems, f"{poet_id}: shard contract: {b_err}")
+                        report_search_poet = search_report_poets.get(poet_id)
+                        if not isinstance(report_search_poet, dict):
+                            fail(problems, f"{poet_id}: missing report search metadata")
+                        else:
+                            for key, expected in (
+                                ("url", search_url),
+                                ("version", search_version),
+                                ("entries", search_catalog_entries),
+                                ("works", search_catalog_works),
+                                ("bytes", len(search_raw) + shard_bytes_sum),
+                                ("sha256", search_sha),
+                                ("sharded", True),
+                            ):
+                                if report_search_poet.get(key) != expected:
+                                    fail(
+                                        problems,
+                                        f"{poet_id}: report search {key}={report_search_poet.get(key)!r} != {expected!r}",
+                                    )
+                    else:
+                        if search_kind != "flat":
+                            fail(problems, f"{poet_id}: legacy poet must keep flat poet_search_index")
+                        if search_poet_meta.get("sharded") is True:
+                            fail(problems, f"{poet_id}: legacy poet search must not set sharded=true")
+                        if search_doc.get("poet") != poet_id:
+                            fail(problems, f"{poet_id}: search index poet field mismatch")
+                        if int((search_doc.get("schema_version") or -1)) != 1:
+                            fail(problems, f"{poet_id}: search index schema_version mismatch")
+                        entries = search_doc.get("entries")
+                        if not isinstance(entries, list):
+                            fail(problems, f"{poet_id}: search index entries not a list")
+                            entries = []
+                        if len(entries) != poet_comps:
+                            fail(problems, f"{poet_id}: search index length={len(entries)} != compositions={poet_comps}")
+                        by_uid: dict[str, list[Any]] = {}
+                        for entry in entries:
+                            if not isinstance(entry, dict):
+                                fail(problems, f"{poet_id}: search index has non-object entry")
+                                continue
+                            uid = str(entry.get("uid") or "")
+                            item = manifest_by_uid.get(uid)
+                            if item is None:
+                                fail(problems, f"{poet_id}: search entry unknown uid {uid!r}")
+                                continue
+                            if str(entry.get("genre")) != str(item.get("genre")):
+                                fail(problems, f"{poet_id}:{uid}: search entry genre mismatch")
+                            if not isinstance(entry.get("original"), str) or not entry["original"].strip():
+                                fail(problems, f"{poet_id}:{uid}: search entry missing original text")
+                            for field in ("gloss", "translation", "commentary"):
+                                if field in entry and not isinstance(entry.get(field), str):
+                                    fail(problems, f"{poet_id}:{uid}: search field {field} is not a string")
+                            by_uid.setdefault(uid, []).append(entry.get("comp"))
+                        if set(by_uid) != set(manifest_by_uid):
+                            fail(problems, f"{poet_id}: search entries do not cover manifest works")
+                        for uid, comps in by_uid.items():
+                            item = manifest_by_uid.get(uid)
+                            if item is None:
+                                continue
+                            expected_comps = int(item.get("composition_count", 1))
+                            if expected_comps > 1:
+                                if sorted(c for c in comps if isinstance(c, int)) != list(range(1, expected_comps + 1)):
+                                    fail(problems, f"{poet_id}:{uid}: non-contiguous search composition indices")
+                            elif any(c is not None for c in comps):
+                                fail(problems, f"{poet_id}:{uid}: single-composition search entry sets comp")
+                        counts = search_doc.get("counts") or {}
+                        if int(counts.get("entries", -1)) != len(entries):
+                            fail(problems, f"{poet_id}: search index internal entries count mismatch")
+                        if int(counts.get("works", -1)) != len(by_uid):
+                            fail(problems, f"{poet_id}: search index internal works count mismatch")
+                        search_entries_total += len(entries)
+                        report_search_poet = search_report_poets.get(poet_id)
+                        if not isinstance(report_search_poet, dict):
+                            fail(problems, f"{poet_id}: missing report search metadata")
+                        else:
+                            for key, expected in (
+                                ("url", search_url),
+                                ("version", search_version),
+                                ("entries", search_catalog_entries),
+                                ("works", search_catalog_works),
+                                ("bytes", len(search_raw)),
+                                ("sha256", search_sha),
+                            ):
+                                if report_search_poet.get(key) != expected:
+                                    fail(
+                                        problems,
+                                        f"{poet_id}: report search {key}={report_search_poet.get(key)!r} != {expected!r}",
+                                    )
 
         if poet_comps != int(poet.get("composition_total", -1)):
             fail(problems, f"{poet_id}: composition_total mismatch")

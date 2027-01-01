@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ALLOWLIST = ROOT / "scripts" / "audit_all_translations_allowlist.json"
 MAX_SAMPLES = 5
-EXPECTED_TOTAL_WORKS = 1692
+EXPECTED_TOTAL_WORKS = 2023
 
 POETS = {
     "bulleh_shah": {
@@ -104,6 +104,18 @@ POETS = {
         "schema": "flat",
         "full_globals": ("hi", "en"),
     },
+    "namdev": {
+        "label": "Sant Namdev",
+        "expected_works": 331,
+        "manifest": "data/namdev/namdev_manifest.js",
+        "manifest_global": "NAMDEV_MANIFEST",
+        "data_js": "data/namdev/namdev_data.js",
+        "data_js_global": "NAMDEV_DATA",
+        "data_json": "data/namdev/namdev_data.json",
+        "content_dir": "content/namdev",
+        "schema": "flat",
+        "full_globals": ("hi", "en"),
+    },
 }
 
 POET_ALIASES = {
@@ -121,6 +133,9 @@ POET_ALIASES = {
     "saami": "saami",
     "sami": "saami",
     "sant_saami": "saami",
+    "namdev": "namdev",
+    "sant_namdev": "namdev",
+    "sant-namdev": "namdev",
 }
 
 TRANSLATION_KEYS = {

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Whole archive (1,674 works) quality verification.
+"""Whole archive (2,023 works) quality verification.
 
 Legacy entry point retained for compatibility. It now delegates to the shared
 whole-site quality gate (scripts/audit_all_translations.py) instead of using
@@ -22,7 +22,7 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     if hasattr(sys.stderr, "reconfigure"):
         sys.stderr.reconfigure(encoding="utf-8", errors="replace")
-    print("Whole archive (1,674 works): delegating to scripts/audit_all_translations.py")
+    print("Whole archive (2,023 works): delegating to scripts/audit_all_translations.py")
     argv = ["--summary", *[]]
     return run_translation_audit(argv)
 

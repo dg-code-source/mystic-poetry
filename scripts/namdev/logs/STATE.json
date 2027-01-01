@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "7",
-  "current_step": "7.3",
+  "current_step": "7.4",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -36,7 +36,8 @@
     "6.4",
     "6.5",
     "7.1",
-    "7.2"
+    "7.2",
+    "7.3"
   ],
   "blocked": {
     "step": null,
@@ -44,9 +45,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/site/build_site_data.py && python3 scripts/site/build_site_data.py --check && python3 scripts/namdev/audit_guard.py --hygiene --provenance",
+    "command": "python3 scripts/audit_all_translations.py --strict --summary && python3 scripts/verify_entire_archive.py && python3 scripts/site/verify_site_structure.py && python3 scripts/namdev/publish.py --check && python3 -m unittest discover -s scripts/namdev/tests",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:28:19Z"
+    "finished_at": "2027-01-01T13:35:48Z"
   },
   "metrics": {
     "baseline": {
@@ -389,20 +390,23 @@
     "published_notes": 34,
     "published_variants": 60,
     "namdev_manifest_js_sha256": "3ee0876977448ec0c3b672f7cc10fe80364df23096ee4fd5a7d4c8334c4be976",
-    "namdev_data_json_sha256": "96de0bbf6e21a3ba74fc10767adedb11123ac253f0224387de8ccd91c0f54639",
-    "namdev_data_js_sha256": "becaebf2ac774ece00e5189d366d3473d023e1871925fc56c6dcce964506840f",
+    "namdev_data_json_sha256": "adb68e85248f2fee25a0a1ffbf6ea27eb2c0501a5537fe3b0d0bce8235835650",
+    "namdev_data_js_sha256": "48199676799bc7c9ac16947d98813aba2fd97d9829ced827c35f5b96e46e5591",
     "site_works": 2023,
     "site_compositions": 5426,
     "site_lines": 29703,
     "site_files": 2030,
-    "site_bytes": 60134663,
+    "site_bytes": 60135553,
     "catalog_bytes_after_namdev": 97142,
     "namdev_manifest_index_bytes": 1303,
     "namdev_search_index_bytes": 1113,
     "namdev_max_work_chunk_bytes": 59769,
-    "six_poet_stotra_invariance": "23/23"
+    "six_poet_stotra_invariance": "23/23",
+    "audit_all_translations_7_poets": "PASS",
+    "verify_site_structure_7_poets": "PASS",
+    "circular_hi_gloss_fixes_7_3": 12
   },
-  "next_action": "Execute Phase 7 step 7.3: update audit_all_translations.py, verify_site_structure.py, and llms.txt",
-  "resume_hint": "Step 7.2 complete: build_site_data.py emits sharded sant-namdev (2023w/5426c/29703L/2030 files), all 11/11 shard budgets PASS, 23/23 six-poet+stotra hashes identical. Next: 7.3 audit & discovery integration (will make verify_site_structure.py and audit_all_translations.py PASS on 7 poets).",
-  "last_updated": "2027-01-01T13:28:19Z"
+  "next_action": "Execute Phase 7 step 7.4: shard-aware manifest/search loaders in assets/js/app.js and static meta updates in index.html",
+  "resume_hint": "Step 7.3 complete: fixed 12 HI circular glosses at source and regenerated publish+site data; ALL 7 poets / 2,023 works PASS audit_all_translations.py --strict, verify_entire_archive.py, verify_site_structure.py, 23/23 invariance, 52/52 tests. Next: 7.4 frontend integration.",
+  "last_updated": "2027-01-01T13:35:48Z"
 }

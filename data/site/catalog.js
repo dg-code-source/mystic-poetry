@@ -1809,8 +1809,8 @@ window.MYSTIC_SITE_CATALOG = {
       ],
       "composition_total": 331,
       "line_total": 2465,
-      "manifest_url": "data/site/poets/sant-namdev/manifest.json?v=1628a54d054f",
-      "manifest_version": "1628a54d054f",
+      "manifest_url": "data/site/poets/sant-namdev/manifest.json?v=d9a547f1cbdf",
+      "manifest_version": "d9a547f1cbdf",
       "manifest_sharded": true,
       "directory": {
         "genres": [
@@ -2144,8 +2144,8 @@ window.MYSTIC_SITE_CATALOG = {
           }
         ]
       },
-      "search_index_url": "data/site/search/sant-namdev.json?v=0a2b95d2e7fb",
-      "search_index_version": "0a2b95d2e7fb",
+      "search_index_url": "data/site/search/sant-namdev.json?v=c6bc6f3734d2",
+      "search_index_version": "c6bc6f3734d2",
       "search_entry_count": 331
     }
   ],
@@ -2258,8 +2258,8 @@ window.MYSTIC_SITE_CATALOG = {
         "works": 18
       },
       "sant-namdev": {
-        "url": "data/site/search/sant-namdev.json?v=0a2b95d2e7fb",
-        "version": "0a2b95d2e7fb",
+        "url": "data/site/search/sant-namdev.json?v=c6bc6f3734d2",
+        "version": "c6bc6f3734d2",
         "entries": 331,
         "works": 331,
         "sharded": true
@@ -2271,5 +2271,5 @@ window.MYSTIC_SITE_CATALOG = {
       "entries": 84
     }
   },
-  "version": "1ddb53c1c639"
+  "version": "0f1de99ba922"
 };

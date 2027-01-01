@@ -787,3 +787,19 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Verification: `py_compile` PASS; `build_site_data.py` PASS; `build_site_data.py --check` PASS; `23/23` invariance PASS; `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `git diff --check` clean.
 - Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
 - State: step `7.2` completed via `state.complete_step` + `state.save_state`; next pending step `7.3` (update `audit_all_translations.py`, `verify_site_structure.py`, and `llms.txt`).
+
+### 2027-01-01 — Step 7.3: Integrate whole-site audits & static discovery (7 poets / 2,023 works PASS)
+
+- Actions:
+  - Updated `scripts/audit_all_translations.py` (`EXPECTED_TOTAL_WORKS = 2023`, added `namdev` config and `namdev`/`sant_namdev`/`sant-namdev` aliases).
+  - Updated `scripts/verify_entire_archive.py` banner/docstring to `2,023 works`.
+  - Updated `scripts/site/verify_site_structure.py` to `EXPECTED_COUNTS = {poets: 7, stotras: 3, works: 2023, compositions: 5426, lines: 29703}`, added `catalog.js` ≤ `256 KiB` budget check, and branched on `shard_contract.detect_manifest_kind` / `detect_search_kind` (enforcing flat arrays/indexes on the 6 legacy poets and full `shard_contract.validate_sharded_bundle` + byte/SHA-256/version/chunk-budget checks on `sant-namdev`).
+  - Updated `llms.txt` top summary (`2,023 works / 5,426 compositions / 29,703 lines across seven Indian mystic poets`), home link description, and links to `data/site/poets/sant-namdev/manifest.json` and `data/site/search/sant-namdev.json`.
+  - First strict audit caught **`12` Hindi `circular_definition_hi_lines` hits** (0 EN hits) where `audit_all_translations.is_circular_pair` strips meta words (`है`/`का`/`ही`/`भी`): fixed all `12` directly in their curated source files (`abhang_86` L9, `abhang_98` L1, `padavali_1` L2, `padavali_2` L3, `padavali_8` L3, `padavali_16` L2, `padavali_52` L2, `padavali_108` L1, `padavali_118` L0, `shabad_13` L7, `shabad_46` L12, `shabad_54` L3), then regenerated via `publish.py` and `build_site_data.py` (`2,023` works, `5,426` comps, `29,703` lines, `2,030` files, `60,135,553` B).
+- Verification:
+  - `audit_all_translations.py --strict --summary`: **`RESULT: PASS (7 passed, 0 failed)`** (`2023/2023` works, `0` failing checks on all 7 poets incl. `namdev: 331 works, 2465 lines`).
+  - `verify_entire_archive.py`: **`RESULT: PASS (7 passed, 0 failed)`**.
+  - `verify_site_structure.py`: **`PASS (2023 works, 5426 compositions, 29703 lines, 7 poets, 3 stotras, 3495 collection entries checked)`**.
+  - `publish.py --check` PASS (`331w, 2465L, 34n, 60v, 6 files`); `verify_namdev.py --validate-curated --require-full-census` PASS; `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `23/23` existing six-poet + stotra invariance PASS; `unittest` PASS (`52/52` in `11.344s`); `git diff --check` clean.
+- Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
+- State: step `7.3` completed via `state.complete_step` + `state.save_state`; next pending step `7.4` (frontend integration in `assets/js/app.js` and `index.html`).

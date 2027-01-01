@@ -1,9 +1,9 @@
 # Mystic Poetry Archive (रहस्यवादी काव्य महाकोश)
 
-> A public trilingual archive of 1,692 works (5,095 compositions / 27,238 lines) across six Indian mystic poets — Bulleh Shah, Sant Ravidas, Sheikh Farid, Mirabai, Sant Kabir, and Sant Saami — plus three classical stotras. Original text, Hindi gloss, Hindi and English translation, commentary, notes, and variants are available as static Markdown editions and static JSON data without executing JavaScript.
+> A public trilingual archive of 2,023 works (5,426 compositions / 29,703 lines) across seven Indian mystic poets — Bulleh Shah, Sant Ravidas, Sheikh Farid, Mirabai, Sant Kabir, Sant Saami, and Sant Namdev — plus three classical stotras. Original text, Hindi gloss, Hindi and English translation, commentary, notes, and variants are available as static Markdown editions and static JSON data without executing JavaScript.
 
 ## Canonical pages
-- [Mystic Poetry Archive home](https://dg-code-source.github.io/mystic-poetry/): Hub for all six poets and stotras; browsable with JavaScript, backed by the static files below.
+- [Mystic Poetry Archive home](https://dg-code-source.github.io/mystic-poetry/): Hub for all seven poets and stotras; browsable with JavaScript, backed by the static files below.
 - [Bhaja Govindam (भज गोविन्दम्)](https://dg-code-source.github.io/mystic-poetry/bhaj-govindam.html): Complete 33 verses of Adi Shankaracharya in Devanagari, IAST, Hindi, and English (static HTML).
 - [Shuddhosi Buddhosi (शुद्धोऽसि बुद्धोऽसि)](https://dg-code-source.github.io/mystic-poetry/shuddhosi-buddhosi.html): Complete 8 verses of the Madalasa Upadesha in Devanagari, IAST, Hindi, and English (static HTML).
 - [Hanuman Chalisa (श्री हनुमान चालीसा)](https://dg-code-source.github.io/mystic-poetry/hanuman-chalisa.html): Complete 40 chaupais and 3 dohas of Tulsidas in Devanagari, IAST, Hindi, and English (static HTML).
@@ -78,6 +78,7 @@ Raw source-language editions are in `content/<poet>/raw/` in the repository.
 - [Mirabai manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/meerabai/manifest.json)
 - [Sant Kabir manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sant-kabir/manifest.json)
 - [Sant Saami manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/saami/manifest.json)
+- [Sant Namdev manifest index (sharded)](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sant-namdev/manifest.json)
 
 ### Search indexes
 - [Bulleh Shah search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/bulleh-shah.json)
@@ -86,6 +87,7 @@ Raw source-language editions are in `content/<poet>/raw/` in the repository.
 - [Mirabai search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/meerabai.json)
 - [Sant Kabir search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/sant-kabir.json)
 - [Sant Saami search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/saami.json)
+- [Sant Namdev search index (sharded)](https://dg-code-source.github.io/mystic-poetry/data/site/search/sant-namdev.json)
 - [Stotras search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/stotras.json)
 
 ### Per-work JSON
