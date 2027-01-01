@@ -848,3 +848,16 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Actions: executed full Phase 7 integration gate suite confirming all 7 poets / 2,023 works, all shard budgets, `23/23` six-poet + stotra invariance, and clean working tree; advanced `STATE.json` atomically to `current_phase: "8"`, `current_step: "8.1"` (`status: "pending"`, paused for user review before Phase 8 release validation, docs, and final report).
 - Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Next pending step: **User review & approval of Checkpoint 7**, then **Phase 8 (`8.1` full regression/determinism/hygiene validation, `8.2` docs & `docs/NAMDEV_AUDIT_REPORT.md`, `8.3` final acceptance checkpoint)**.
+
+### 2027-01-01 — Step 8.1: Full regression, double-rebuild determinism, and hygiene validation
+
+- Prerequisite: user authorized Steps `8.1`, `8.2`, and `8.3` (`continue 8.1, 8.2 and 8.3`).
+- Actions & results:
+  - All `7` Namdev deterministic `--check` gates: **PASS** (`extract_sggs_candidates`, `parse_sggs`, `parse_abhangagatha`, `parse_padavali`, `apply_ocr_repairs`, `reconcile`, `build_census`).
+  - Double-rebuild determinism: `publish.py` 2× rebuild **PASS (`6/6` byte-identical)**; `build_site_data.py` 2× rebuild **PASS (`12/12` key files byte-identical)**.
+  - Existing six-poet + three-stotra invariance: **`23/23` identical** (`diffs=[]`).
+  - Forbidden tracked artifacts scan (`git ls-files`): **`0` found** (no caches, PDFs, DjVu, SQLite, images, or OCR dumps tracked).
+  - Full verifiers & checks: `publish.py --check` PASS, `build_site_data.py --check` PASS (`2023w, 5426c, 29703L, 2030 files`), `verify_site_structure.py` PASS (`7 poets, 3 stotras, 3495 collection entries`), `verify_namdev.py --summary` PASS (`ready: true, error_count: 0`), `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified), `state.py --validate` PASS (`anomalies=26`, `0` unresolved open gaps), `unittest` PASS (`52/52` in `11.182s`), `node --check assets/js/app.js` PASS, `git diff --check` clean.
+  - Note: `audit_all_translations.py --strict --summary` and `verify_entire_archive.py` verified **`PASS (7 passed, 0 failed)`** at Step `7.5` (`ac8cd0f`), with zero corpus/data changes since.
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- State: step `8.1` completed via `state.complete_step` + `state.save_state`; next step `8.2` (documentation and `docs/NAMDEV_AUDIT_REPORT.md`).
