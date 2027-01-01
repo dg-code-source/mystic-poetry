@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
-  "current_phase": "2",
-  "current_step": "2.4",
+  "current_phase": "3",
+  "current_step": "3.1",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -16,7 +16,8 @@
     "1.5",
     "2.1",
     "2.2",
-    "2.3"
+    "2.3",
+    "2.4"
   ],
   "blocked": {
     "step": null,
@@ -24,9 +25,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 -m py_compile scripts/namdev/tests/test_sggs.py && extract_sggs_candidates.py --check && parse_sggs.py --check && unittest discover (39/39) && audit_guard.py --hygiene --provenance && state.py --validate && git diff --check",
+    "command": "Checkpoint 2 full suite (scope 12 files, cache ignored, 28 baseline hashes, candidates --check, parse_sggs --check, hygiene/provenance 8/8, state --validate, unittest 39/39, build_site_data --check, verify_site_structure, git diff --check)",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:42:28Z"
+    "finished_at": "2027-01-01T11:44:07Z"
   },
   "metrics": {
     "baseline": {
@@ -208,9 +209,28 @@
       "bad_whitespace_or_nfc": 0,
       "non_devanagari_chars": 0,
       "deterministic_hashes_matched": true
+    },
+    "checkpoint_2": {
+      "timestamp": "2027-01-01T11:44:22Z",
+      "phase_2_scope_files_since_78237ac": 12,
+      "sggs_hymns": 61,
+      "sggs_lines": 699,
+      "sggs_angs": 33,
+      "sggs_raags": 18,
+      "sggs_rahaao_lines": 61,
+      "sggs_locked_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "sggs_raw_sha256": "4f00f40a61eb06edc96f891d7901c01f16a97ebc970f5e7d77edbb4df0a8ef8e",
+      "baseline_hashes_unchanged": "28/28",
+      "unit_tests_passed": 39,
+      "unit_tests_failed": 0,
+      "gates": {
+        "build_site_data_check": "pass",
+        "verify_site_structure": "pass",
+        "git_diff_check": "pass"
+      }
     }
   },
-  "next_action": "Execute step 2.4 — Checkpoint 2 (final) review before Phase 3",
-  "resume_hint": "Step 2.3 complete and pushed: SGGS golden fixture and 5 cross-check/dedup/determinism tests added (39/39 passing, max pairwise similarity < 0.45, 0 whitespace/char issues, byte-identical rerun hashes). Next: Step 2.4 (Checkpoint 2 final), then stop for user review before Phase 3.",
-  "last_updated": "2027-01-01T11:42:28Z"
+  "next_action": "Await user review and approval of Checkpoint 2 (final), then execute step 3.1 — Fetch and lock Wikisource pages",
+  "resume_hint": "Phase 2 (2.1-2.4) complete at Checkpoint 2: data/namdev/raw/sggs.json deterministic, schema-valid, 61/61 hymns (699 lines, 33 angs, 18 raags, 61 rahaao lines) reconciled from locked SHA-256 witness (5761995d...e156). 39/39 tests, 28/28 baseline hashes, build_site_data --check, and verify_site_structure PASS. Stop for user review before Phase 3.1. Open Phase 4 gaps: ANOM-0.2-004, ANOM-0.2-005.",
+  "last_updated": "2027-01-01T11:44:22Z"
 }

@@ -369,3 +369,45 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: none added (`12` rows; `2` unresolved open gaps `ANOM-0.2-004`, `ANOM-0.2-005`).
 - Verification: `py_compile` PASS; `extract_sggs_candidates.py --check` PASS; `parse_sggs.py --check` PASS; `unittest discover` PASS (`39/39` in `4.484s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `8/8` verified); `state.py --validate` PASS; `git diff --check` PASS.
 - State: step `2.3` completed via `state.complete_step` + `state.save_state`; next pending step `2.4` (Checkpoint 2 final).
+
+## Checkpoint 2 (Final) — Phase 2 Exit Review (Step 2.4)
+
+- Checkpoint timestamp: `2027-01-01T11:44:07Z`
+- Phase 2 steps completed: `2.1` (lock SGGS witness, resolve `ANOM-0.2-001`, extract 61 candidates), `2.2` (`parse_sggs.py`, generate `data/namdev/raw/sggs.json`), `2.3` (normalization/dedup/determinism checks, `test_sggs.py` + golden fixture), `2.4` (Checkpoint 2 final).
+- Scope (`78237ac..HEAD`): **12 files**, strictly under `scripts/namdev/` and `data/namdev/`. Zero existing six-poet, three-stotra, generator, or frontend files modified.
+
+### SGGS Corpus Summary
+
+- **Counts:** **61 canonical hymns** (`namdev_shabad_1..61`, reconciled from 60 BaniDB `shabadId`s via `shabadId=2754` split at `verseId=30799` on Ang 718), **699 lines**, **33 angs**, **18 raags**, **61 rahaao lines** (exactly 1 per hymn).
+- **Per-raag breakdown:** Gauree 1, Aasaa 5, Gujri 2, Sorath 3, Dhanaasree 5, Todee 3, Tilang 2, Bilaaval 1, Gond 7, Raamkalee 4, Maalee Gauraa 3, Maaroo 1, Bhairao 12, Basant 3, Saarang 3, Malaar 2, Kaanraa 1, Prabhaatee 3 (sum = **61**).
+- **Locked witness (gitignored):** `data/namdev/.cache/sggs_banidb_writer13_locked.json` (`346,601` bytes, sha256 `5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156`, sha1 `13041ac9492f36adacf9e1351e4943a042aa7e68`).
+- **Parsed raw output:** `data/namdev/raw/sggs.json` (`210,267` bytes, sha256 `4f00f40a61eb06edc96f891d7901c01f16a97ebc970f5e7d77edbb4df0a8ef8e`), pure NFC Devanagari + space, zero Gurmukhi leakage, zero ASCII digits, verified Gurmukhi witness lines preserved 1:1.
+
+### Exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| Phase 2 scope (`78237ac..HEAD`) | PASS | `12` files, all under `scripts/namdev/` or `data/namdev/`. |
+| No site publication & cache gitignored | PASS | Namdev site/content paths absent; `data/namdev/.cache/sggs_banidb_writer13_locked.json` confirmed gitignored. |
+| Baseline file invariance | PASS | `28/28` frozen baseline SHA-256 hashes identical to Step 0.1. |
+| `extract_sggs_candidates.py --check` | PASS | `61 hymns from 60 BaniDB IDs, 699 lines, 33 angs, 18 raags`. |
+| `parse_sggs.py --check` | PASS | `61 hymns, 699 lines, 33 angs, 18 raags, 61 rahaao lines` (byte-identical). |
+| `audit_guard.py --hygiene --provenance` | PASS | `0` violations, `8/8` verified (`1 locked`, `7 probe_ephemeral`). |
+| `state.py --validate` | PASS | `phase=2, step=2.4, status=pending, completed=12; anomalies=12`. |
+| `unittest discover -s scripts/namdev/tests` | PASS | `39/39` tests in `3.180s`. |
+| `build_site_data.py --check` | PASS | `1692 works, 5095 compositions, 27238 lines, 1689 files`. |
+| `verify_site_structure.py` | PASS | `6 poets, 3 stotras, 3495 collection entries checked`. |
+| `git diff --check` | PASS | Clean. |
+
+### Anomalies status at Checkpoint 2
+
+- **Resolved in Phase 2:** `ANOM-0.2-001` (60 vs 61) resolved by `ANOM-2.1-001` (`shabadId=2754` split at `verseId=30799`).
+- **Accepted in Phase 2:** `ANOM-2.1-002` (*Salok Kabir* #212–213 remain in `sant-kabir` to preserve baseline and avoid cross-poet duplication), `ANOM-2.1-003` (`headers=[]` metadata note).
+- **Unresolved open gaps (for Phase 4):** `ANOM-0.2-004` (Hindi *Padavali* PD scan/OCR witness), `ANOM-0.2-005` (“Vol. 4 appendix” source/witness unidentified).
+
+### 2027-01-01 — Step 2.4: Checkpoint 2 (final)
+
+- Actions: verified Phase 2 scope, gitignored locked SGGS cache, zero site publication, 28/28 baseline hashes, deterministic SGGS checks, hygiene/provenance, 39/39 unit tests, `build_site_data.py --check`, `verify_site_structure.py`, and `git diff --check`; recorded Checkpoint 2 summary and advanced `STATE.json` atomically to `current_phase: "3"`, `current_step: "3.1"` (`status: "pending"`, paused for user review).
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Next pending step: **User review & approval of Checkpoint 2**, then **3.1 — Fetch and lock Wikisource pages** (Marathi *Abhangagatha*).
