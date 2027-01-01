@@ -241,8 +241,10 @@ class SchemaTests(unittest.TestCase):
 
     def test_live_provenance_manifest_validates(self) -> None:
         manifest = ag.load_provenance_manifest(ag.DEFAULT_PROVENANCE_PATH)
-        self.assertEqual(len(manifest["sources"]), 7)
-        # Strict require_locked must reject ephemeral probe entries.
+        self.assertGreaterEqual(len(manifest["sources"]), 8)
+        locked = [s for s in manifest["sources"] if s["lock_status"] == "locked"]
+        self.assertGreaterEqual(len(locked), 1)
+        # Strict require_locked still rejects remaining ephemeral probe entries.
         errs = sc.validate_provenance_manifest(manifest, require_locked=True)
         self.assertTrue(any("not locked" in e for e in errs), errs)
 

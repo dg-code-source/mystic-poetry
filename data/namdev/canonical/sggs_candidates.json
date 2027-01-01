@@ -1,0 +1,1294 @@
+{
+  "schema_version": 1,
+  "poet_id": "sant-namdev",
+  "source_family": "sggs",
+  "provenance_id": "sggs_banidb_writer13_locked",
+  "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+  "counts": {
+    "banidb_shabad_ids": 60,
+    "canonical_hymns": 61,
+    "lines": 699,
+    "angs": 33,
+    "raags": 18
+  },
+  "raag_counts": {
+    "Raag Gauree": 1,
+    "Raag Aasaa": 5,
+    "Raag Gujri": 2,
+    "Raag Sorath": 3,
+    "Raag Dhanaasree": 5,
+    "Raag Todee": 3,
+    "Raag Tilang": 2,
+    "Raag Bilaaval": 1,
+    "Raag Gond": 7,
+    "Raag Raamkalee": 4,
+    "Raag Maalee Gauraa": 3,
+    "Raag Maaroo": 1,
+    "Raag Bhairao": 12,
+    "Raag Basant": 3,
+    "Raag Saarang": 3,
+    "Raag Malaar": 2,
+    "Raag Kaanraa": 1,
+    "Raag Prabhaatee": 3
+  },
+  "merged_splits": {
+    "2754": [
+      {
+        "end_verse_id": 30799,
+        "part": "a"
+      },
+      {
+        "end_verse_id": 30805,
+        "part": "b"
+      }
+    ]
+  },
+  "extra_attributions_excluded": [
+    {
+      "ref": "SGGS Ang 1375-1376, Salok Bhagat Kabir Ji #212-213 (shabadId=5180, verseIds 58469-58472)",
+      "banidb_writer_id": 12,
+      "existing_repo_uids": [
+        "kabir_salok_212",
+        "kabir_salok_213"
+      ],
+      "disposition": "excluded_from_sggs_shabad_count_kept_in_kabir",
+      "linked_anomaly": "ANOM-2.1-002"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_order": 1,
+      "candidate_uid": "namdev_shabad_1",
+      "banidb_shabad_id": 1363,
+      "split_part": null,
+      "angs": [
+        345
+      ],
+      "raag_id": 7,
+      "raag_en": "Raag Gauree",
+      "raag_gurmukhi": "ਰਾਗੁ ਗਉੜੀ",
+      "line_count": 7,
+      "verse_id_min": 15712,
+      "verse_id_max": 15718,
+      "end_marker": "॥੨॥੧॥",
+      "first_line_gurmukhi": "ਦੇਵਾ ਪਾਹਨ ਤਾਰੀਅਲੇ ॥",
+      "source_ref": "SGGS Ang 345, BaniDB shabadId=1363",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 2,
+      "candidate_uid": "namdev_shabad_2",
+      "banidb_shabad_id": 1805,
+      "split_part": null,
+      "angs": [
+        485
+      ],
+      "raag_id": 8,
+      "raag_en": "Raag Aasaa",
+      "raag_gurmukhi": "ਰਾਗੁ ਆਸਾ",
+      "line_count": 10,
+      "verse_id_min": 21799,
+      "verse_id_max": 21808,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਏਕ ਅਨੇਕ ਬਿਆਪਕ ਪੂਰਕ ਜਤ ਦੇਖਉ ਤਤ ਸੋਈ ॥",
+      "source_ref": "SGGS Ang 485, BaniDB shabadId=1805",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 3,
+      "candidate_uid": "namdev_shabad_3",
+      "banidb_shabad_id": 1806,
+      "split_part": null,
+      "angs": [
+        485
+      ],
+      "raag_id": 8,
+      "raag_en": "Raag Aasaa",
+      "raag_gurmukhi": "ਰਾਗੁ ਆਸਾ",
+      "line_count": 10,
+      "verse_id_min": 21810,
+      "verse_id_max": 21819,
+      "end_marker": "॥੪॥੨॥",
+      "first_line_gurmukhi": "ਆਨੀਲੇ ਕੁੰਭ ਭਰਾਈਲੇ ਊਦਕ ਠਾਕੁਰ ਕਉ ਇਸਨਾਨੁ ਕਰਉ ॥",
+      "source_ref": "SGGS Ang 485, BaniDB shabadId=1806",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 4,
+      "candidate_uid": "namdev_shabad_4",
+      "banidb_shabad_id": 1807,
+      "split_part": null,
+      "angs": [
+        485
+      ],
+      "raag_id": 8,
+      "raag_en": "Raag Aasaa",
+      "raag_gurmukhi": "ਰਾਗੁ ਆਸਾ",
+      "line_count": 10,
+      "verse_id_min": 21821,
+      "verse_id_max": 21830,
+      "end_marker": "॥੪॥੩॥",
+      "first_line_gurmukhi": "ਮਨੁ ਮੇਰੋ ਗਜੁ ਜਿਹਬਾ ਮੇਰੀ ਕਾਤੀ ॥",
+      "source_ref": "SGGS Ang 485, BaniDB shabadId=1807",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 5,
+      "candidate_uid": "namdev_shabad_5",
+      "banidb_shabad_id": 1808,
+      "split_part": null,
+      "angs": [
+        485,
+        486
+      ],
+      "raag_id": 8,
+      "raag_en": "Raag Aasaa",
+      "raag_gurmukhi": "ਰਾਗੁ ਆਸਾ",
+      "line_count": 8,
+      "verse_id_min": 21832,
+      "verse_id_max": 21839,
+      "end_marker": "॥੩॥੪॥",
+      "first_line_gurmukhi": "ਸਾਪੁ ਕੁੰਚ ਛੋਡੈ ਬਿਖੁ ਨਹੀ ਛਾਡੈ ॥",
+      "source_ref": "SGGS Ang 485-486, BaniDB shabadId=1808",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 6,
+      "candidate_uid": "namdev_shabad_6",
+      "banidb_shabad_id": 1809,
+      "split_part": null,
+      "angs": [
+        486
+      ],
+      "raag_id": 8,
+      "raag_en": "Raag Aasaa",
+      "raag_gurmukhi": "ਰਾਗੁ ਆਸਾ",
+      "line_count": 6,
+      "verse_id_min": 21841,
+      "verse_id_max": 21846,
+      "end_marker": "॥੨॥੫॥",
+      "first_line_gurmukhi": "ਪਾਰਬ੍ਰਹਮੁ ਜਿ ਚੀਨੑਸੀ ਆਸਾ ਤੇ ਨ ਭਾਵਸੀ ॥",
+      "source_ref": "SGGS Ang 486, BaniDB shabadId=1809",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 7,
+      "candidate_uid": "namdev_shabad_7",
+      "banidb_shabad_id": 2008,
+      "split_part": null,
+      "angs": [
+        525
+      ],
+      "raag_id": 9,
+      "raag_en": "Raag Gujri",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੂਜਰੀ",
+      "line_count": 12,
+      "verse_id_min": 23357,
+      "verse_id_max": 23368,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਜੌ ਰਾਜੁ ਦੇਹਿ ਤ ਕਵਨ ਬਡਾਈ ॥",
+      "source_ref": "SGGS Ang 525, BaniDB shabadId=2008",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 8,
+      "candidate_uid": "namdev_shabad_8",
+      "banidb_shabad_id": 2009,
+      "split_part": null,
+      "angs": [
+        525
+      ],
+      "raag_id": 9,
+      "raag_en": "Raag Gujri",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੂਜਰੀ",
+      "line_count": 7,
+      "verse_id_min": 23370,
+      "verse_id_max": 23376,
+      "end_marker": "॥੩॥੨॥",
+      "first_line_gurmukhi": "ਮਲੈ ਨ ਲਾਛੈ ਪਾਰ ਮਲੋ ਪਰਮਲੀਓ ਬੈਠੋ ਰੀ ਆਈ ॥",
+      "source_ref": "SGGS Ang 525, BaniDB shabadId=2009",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 9,
+      "candidate_uid": "namdev_shabad_9",
+      "banidb_shabad_id": 2514,
+      "split_part": null,
+      "angs": [
+        656,
+        657
+      ],
+      "raag_id": 13,
+      "raag_en": "Raag Sorath",
+      "raag_gurmukhi": "ਰਾਗੁ ਸੋਰਠਿ",
+      "line_count": 15,
+      "verse_id_min": 28414,
+      "verse_id_max": 28428,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਜਬ ਦੇਖਾ ਤਬ ਗਾਵਾ ॥",
+      "source_ref": "SGGS Ang 656-657, BaniDB shabadId=2514",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 10,
+      "candidate_uid": "namdev_shabad_10",
+      "banidb_shabad_id": 2515,
+      "split_part": null,
+      "angs": [
+        657
+      ],
+      "raag_id": 13,
+      "raag_en": "Raag Sorath",
+      "raag_gurmukhi": "ਰਾਗੁ ਸੋਰਠਿ",
+      "line_count": 11,
+      "verse_id_min": 28430,
+      "verse_id_max": 28440,
+      "end_marker": "॥੪॥੨॥",
+      "first_line_gurmukhi": "ਪਾੜ ਪੜੋਸਣਿ ਪੂਛਿ ਲੇ ਨਾਮਾ ਕਾ ਪਹਿ ਛਾਨਿ ਛਵਾਈ ਹੋ ॥",
+      "source_ref": "SGGS Ang 657, BaniDB shabadId=2515",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 11,
+      "candidate_uid": "namdev_shabad_11",
+      "banidb_shabad_id": 2516,
+      "split_part": null,
+      "angs": [
+        657
+      ],
+      "raag_id": 13,
+      "raag_en": "Raag Sorath",
+      "raag_gurmukhi": "ਰਾਗੁ ਸੋਰਠਿ",
+      "line_count": 14,
+      "verse_id_min": 28442,
+      "verse_id_max": 28455,
+      "end_marker": "॥੩॥੩॥",
+      "first_line_gurmukhi": "ਅਣਮੜਿਆ ਮੰਦਲੁ ਬਾਜੈ ॥",
+      "source_ref": "SGGS Ang 657, BaniDB shabadId=2516",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 12,
+      "candidate_uid": "namdev_shabad_12",
+      "banidb_shabad_id": 2631,
+      "split_part": null,
+      "angs": [
+        692,
+        693
+      ],
+      "raag_id": 14,
+      "raag_en": "Raag Dhanaasree",
+      "raag_gurmukhi": "ਰਾਗੁ ਧਨਾਸਰੀ",
+      "line_count": 10,
+      "verse_id_min": 29825,
+      "verse_id_max": 29834,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਗਹਰੀ ਕਰਿ ਕੈ ਨੀਵ ਖੁਦਾਈ ਊਪਰਿ ਮੰਡਪ ਛਾਏ ॥",
+      "source_ref": "SGGS Ang 692-693, BaniDB shabadId=2631",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 13,
+      "candidate_uid": "namdev_shabad_13",
+      "banidb_shabad_id": 2632,
+      "split_part": null,
+      "angs": [
+        693
+      ],
+      "raag_id": 14,
+      "raag_en": "Raag Dhanaasree",
+      "raag_gurmukhi": "ਰਾਗੁ ਧਨਾਸਰੀ",
+      "line_count": 10,
+      "verse_id_min": 29835,
+      "verse_id_max": 29844,
+      "end_marker": "॥੪॥੨॥",
+      "first_line_gurmukhi": "ਦਸ ਬੈਰਾਗਨਿ ਮੋਹਿ ਬਸਿ ਕੀਨੑੀ ਪੰਚਹੁ ਕਾ ਮਿਟ ਨਾਵਉ ॥",
+      "source_ref": "SGGS Ang 693, BaniDB shabadId=2632",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 14,
+      "candidate_uid": "namdev_shabad_14",
+      "banidb_shabad_id": 2633,
+      "split_part": null,
+      "angs": [
+        693
+      ],
+      "raag_id": 14,
+      "raag_en": "Raag Dhanaasree",
+      "raag_gurmukhi": "ਰਾਗੁ ਧਨਾਸਰੀ",
+      "line_count": 11,
+      "verse_id_min": 29845,
+      "verse_id_max": 29855,
+      "end_marker": "॥੫॥੩॥",
+      "first_line_gurmukhi": "ਮਾਰਵਾੜਿ ਜੈਸੇ ਨੀਰੁ ਬਾਲਹਾ ਬੇਲਿ ਬਾਲਹਾ ਕਰਹਲਾ ॥",
+      "source_ref": "SGGS Ang 693, BaniDB shabadId=2633",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 15,
+      "candidate_uid": "namdev_shabad_15",
+      "banidb_shabad_id": 2634,
+      "split_part": null,
+      "angs": [
+        693,
+        694
+      ],
+      "raag_id": 14,
+      "raag_en": "Raag Dhanaasree",
+      "raag_gurmukhi": "ਰਾਗੁ ਧਨਾਸਰੀ",
+      "line_count": 17,
+      "verse_id_min": 29856,
+      "verse_id_max": 29872,
+      "end_marker": "॥੩॥੪॥",
+      "first_line_gurmukhi": "ਪਹਿਲ ਪੁਰੀਏ ਪੁੰਡਰਕ ਵਨਾ ॥",
+      "source_ref": "SGGS Ang 693-694, BaniDB shabadId=2634",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 16,
+      "candidate_uid": "namdev_shabad_16",
+      "banidb_shabad_id": 2635,
+      "split_part": null,
+      "angs": [
+        694
+      ],
+      "raag_id": 14,
+      "raag_en": "Raag Dhanaasree",
+      "raag_gurmukhi": "ਰਾਗੁ ਧਨਾਸਰੀ",
+      "line_count": 6,
+      "verse_id_min": 29873,
+      "verse_id_max": 29878,
+      "end_marker": "॥੨॥੫॥",
+      "first_line_gurmukhi": "ਪਤਿਤ ਪਾਵਨ ਮਾਧਉ ਬਿਰਦੁ ਤੇਰਾ ॥",
+      "source_ref": "SGGS Ang 694, BaniDB shabadId=2635",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 17,
+      "candidate_uid": "namdev_shabad_17",
+      "banidb_shabad_id": 2754,
+      "split_part": "a",
+      "angs": [
+        718
+      ],
+      "raag_id": 16,
+      "raag_en": "Raag Todee",
+      "raag_gurmukhi": "ਰਾਗੁ ਟੋਡੀ",
+      "line_count": 6,
+      "verse_id_min": 30794,
+      "verse_id_max": 30799,
+      "end_marker": "॥੨॥੧॥",
+      "first_line_gurmukhi": "ਕੋਈ ਬੋਲੈ ਨਿਰਵਾ ਕੋਈ ਬੋਲੈ ਦੂਰਿ ॥",
+      "source_ref": "SGGS Ang 718, BaniDB shabadId=2754 (a)",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 18,
+      "candidate_uid": "namdev_shabad_18",
+      "banidb_shabad_id": 2754,
+      "split_part": "b",
+      "angs": [
+        718
+      ],
+      "raag_id": 16,
+      "raag_en": "Raag Todee",
+      "raag_gurmukhi": "ਰਾਗੁ ਟੋਡੀ",
+      "line_count": 6,
+      "verse_id_min": 30800,
+      "verse_id_max": 30805,
+      "end_marker": "॥੨॥੨॥",
+      "first_line_gurmukhi": "ਕਉਨ ਕੋ ਕਲੰਕੁ ਰਹਿਓ ਰਾਮ ਨਾਮੁ ਲੇਤ ਹੀ ॥",
+      "source_ref": "SGGS Ang 718, BaniDB shabadId=2754 (b)",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 19,
+      "candidate_uid": "namdev_shabad_19",
+      "banidb_shabad_id": 2755,
+      "split_part": null,
+      "angs": [
+        718
+      ],
+      "raag_id": 16,
+      "raag_en": "Raag Todee",
+      "raag_gurmukhi": "ਰਾਗੁ ਟੋਡੀ",
+      "line_count": 9,
+      "verse_id_min": 30806,
+      "verse_id_max": 30814,
+      "end_marker": "॥੪॥੩॥",
+      "first_line_gurmukhi": "ਤੀਨਿ ਛੰਦੇ ਖੇਲੁ ਆਛੈ ॥੧॥ ਰਹਾਉ ॥",
+      "source_ref": "SGGS Ang 718, BaniDB shabadId=2755",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 20,
+      "candidate_uid": "namdev_shabad_20",
+      "banidb_shabad_id": 2781,
+      "split_part": null,
+      "angs": [
+        727
+      ],
+      "raag_id": 18,
+      "raag_en": "Raag Tilang",
+      "raag_gurmukhi": "ਰਾਗੁ ਤਿਲੰਗ",
+      "line_count": 8,
+      "verse_id_min": 31119,
+      "verse_id_max": 31126,
+      "end_marker": "॥੩॥੧॥੨॥",
+      "first_line_gurmukhi": "ਮੈ ਅੰਧੁਲੇ ਕੀ ਟੇਕ ਤੇਰਾ ਨਾਮੁ ਖੁੰਦਕਾਰਾ ॥",
+      "source_ref": "SGGS Ang 727, BaniDB shabadId=2781",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 21,
+      "candidate_uid": "namdev_shabad_21",
+      "banidb_shabad_id": 2782,
+      "split_part": null,
+      "angs": [
+        727
+      ],
+      "raag_id": 18,
+      "raag_en": "Raag Tilang",
+      "raag_gurmukhi": "ਰਾਗੁ ਤਿਲੰਗ",
+      "line_count": 11,
+      "verse_id_min": 31127,
+      "verse_id_max": 31137,
+      "end_marker": "॥੪॥੨॥੩॥",
+      "first_line_gurmukhi": "ਹਲੇ ਯਾਰਾਂ ਹਲੇ ਯਾਰਾਂ ਖੁਸਿਖਬਰੀ ॥",
+      "source_ref": "SGGS Ang 727, BaniDB shabadId=2782",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 22,
+      "candidate_uid": "namdev_shabad_22",
+      "banidb_shabad_id": 3216,
+      "split_part": null,
+      "angs": [
+        857,
+        858
+      ],
+      "raag_id": 20,
+      "raag_en": "Raag Bilaaval",
+      "raag_gurmukhi": "ਰਾਗੁ ਬਿਲਾਵਲ",
+      "line_count": 6,
+      "verse_id_min": 36350,
+      "verse_id_max": 36355,
+      "end_marker": "॥੨॥੧॥",
+      "first_line_gurmukhi": "ਸਫਲ ਜਨਮੁ ਮੋ ਕਉ ਗੁਰ ਕੀਨਾ ॥",
+      "source_ref": "SGGS Ang 857-858, BaniDB shabadId=3216",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 23,
+      "candidate_uid": "namdev_shabad_23",
+      "banidb_shabad_id": 3262,
+      "split_part": null,
+      "angs": [
+        873
+      ],
+      "raag_id": 21,
+      "raag_en": "Raag Gond",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੋਂਡ",
+      "line_count": 15,
+      "verse_id_min": 37086,
+      "verse_id_max": 37100,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਅਸੁਮੇਧ ਜਗਨੇ ॥",
+      "source_ref": "SGGS Ang 873, BaniDB shabadId=3262",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 24,
+      "candidate_uid": "namdev_shabad_24",
+      "banidb_shabad_id": 3263,
+      "split_part": null,
+      "angs": [
+        873
+      ],
+      "raag_id": 21,
+      "raag_en": "Raag Gond",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੋਂਡ",
+      "line_count": 10,
+      "verse_id_min": 37102,
+      "verse_id_max": 37111,
+      "end_marker": "॥੪॥੨॥",
+      "first_line_gurmukhi": "ਨਾਦ ਭ੍ਰਮੇ ਜੈਸੇ ਮਿਰਗਾਏ ॥",
+      "source_ref": "SGGS Ang 873, BaniDB shabadId=3263",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 25,
+      "candidate_uid": "namdev_shabad_25",
+      "banidb_shabad_id": 3264,
+      "split_part": null,
+      "angs": [
+        873
+      ],
+      "raag_id": 21,
+      "raag_en": "Raag Gond",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੋਂਡ",
+      "line_count": 6,
+      "verse_id_min": 37113,
+      "verse_id_max": 37118,
+      "end_marker": "॥੨॥੩॥",
+      "first_line_gurmukhi": "ਮੋ ਕਉ ਤਾਰਿ ਲੇ ਰਾਮਾ ਤਾਰਿ ਲੇ ॥",
+      "source_ref": "SGGS Ang 873, BaniDB shabadId=3264",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 26,
+      "candidate_uid": "namdev_shabad_26",
+      "banidb_shabad_id": 3265,
+      "split_part": null,
+      "angs": [
+        874
+      ],
+      "raag_id": 21,
+      "raag_en": "Raag Gond",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੋਂਡ",
+      "line_count": 12,
+      "verse_id_min": 37120,
+      "verse_id_max": 37131,
+      "end_marker": "॥੫॥੪॥",
+      "first_line_gurmukhi": "ਮੋਹਿ ਲਾਗਤੀ ਤਾਲਾਬੇਲੀ ॥",
+      "source_ref": "SGGS Ang 874, BaniDB shabadId=3265",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 27,
+      "candidate_uid": "namdev_shabad_27",
+      "banidb_shabad_id": 3266,
+      "split_part": null,
+      "angs": [
+        874
+      ],
+      "raag_id": 21,
+      "raag_en": "Raag Gond",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੋਂਡ",
+      "line_count": 18,
+      "verse_id_min": 37134,
+      "verse_id_max": 37151,
+      "end_marker": "॥੪॥੧॥੫॥",
+      "first_line_gurmukhi": "ਹਰਿ ਹਰਿ ਕਰਤ ਮਿਟੇ ਸਭਿ ਭਰਮਾ ॥",
+      "source_ref": "SGGS Ang 874, BaniDB shabadId=3266",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 28,
+      "candidate_uid": "namdev_shabad_28",
+      "banidb_shabad_id": 3267,
+      "split_part": null,
+      "angs": [
+        874
+      ],
+      "raag_id": 21,
+      "raag_en": "Raag Gond",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੋਂਡ",
+      "line_count": 12,
+      "verse_id_min": 37153,
+      "verse_id_max": 37164,
+      "end_marker": "॥੫॥੨॥੬॥",
+      "first_line_gurmukhi": "ਭੈਰਉ ਭੂਤ ਸੀਤਲਾ ਧਾਵੈ ॥",
+      "source_ref": "SGGS Ang 874, BaniDB shabadId=3267",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 29,
+      "candidate_uid": "namdev_shabad_29",
+      "banidb_shabad_id": 3268,
+      "split_part": null,
+      "angs": [
+        874,
+        875
+      ],
+      "raag_id": 21,
+      "raag_en": "Raag Gond",
+      "raag_gurmukhi": "ਰਾਗੁ ਗੋਂਡ",
+      "line_count": 11,
+      "verse_id_min": 37166,
+      "verse_id_max": 37176,
+      "end_marker": "॥੪॥੩॥੭॥",
+      "first_line_gurmukhi": "ਆਜੁ ਨਾਮੇ ਬੀਠਲੁ ਦੇਖਿਆ ਮੂਰਖ ਕੋ ਸਮਝਾਊ ਰੇ ॥ ਰਹਾਉ ॥",
+      "source_ref": "SGGS Ang 874-875, BaniDB shabadId=3268",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 30,
+      "candidate_uid": "namdev_shabad_30",
+      "banidb_shabad_id": 3604,
+      "split_part": null,
+      "angs": [
+        972
+      ],
+      "raag_id": 22,
+      "raag_en": "Raag Raamkalee",
+      "raag_gurmukhi": "ਰਾਗੁ ਰਾਮਕਲੀ",
+      "line_count": 10,
+      "verse_id_min": 41581,
+      "verse_id_max": 41590,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਆਨੀਲੇ ਕਾਗਦੁ ਕਾਟੀਲੇ ਗੂਡੀ ਆਕਾਸ ਮਧੇ ਭਰਮੀਅਲੇ ॥",
+      "source_ref": "SGGS Ang 972, BaniDB shabadId=3604",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 31,
+      "candidate_uid": "namdev_shabad_31",
+      "banidb_shabad_id": 3605,
+      "split_part": null,
+      "angs": [
+        972,
+        973
+      ],
+      "raag_id": 22,
+      "raag_en": "Raag Raamkalee",
+      "raag_gurmukhi": "ਰਾਗੁ ਰਾਮਕਲੀ",
+      "line_count": 10,
+      "verse_id_min": 41591,
+      "verse_id_max": 41600,
+      "end_marker": "॥੪॥੨॥",
+      "first_line_gurmukhi": "ਬੇਦ ਪੁਰਾਨ ਸਾਸਤ੍ਰ ਆਨੰਤਾ ਗੀਤ ਕਬਿਤ ਨ ਗਾਵਉਗੋ ॥",
+      "source_ref": "SGGS Ang 972-973, BaniDB shabadId=3605",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 32,
+      "candidate_uid": "namdev_shabad_32",
+      "banidb_shabad_id": 3606,
+      "split_part": null,
+      "angs": [
+        973
+      ],
+      "raag_id": 22,
+      "raag_en": "Raag Raamkalee",
+      "raag_gurmukhi": "ਰਾਗੁ ਰਾਮਕਲੀ",
+      "line_count": 8,
+      "verse_id_min": 41601,
+      "verse_id_max": 41608,
+      "end_marker": "॥੩॥੩॥",
+      "first_line_gurmukhi": "ਮਾਇ ਨ ਹੋਤੀ ਬਾਪੁ ਨ ਹੋਤਾ ਕਰਮੁ ਨ ਹੋਤੀ ਕਾਇਆ ॥",
+      "source_ref": "SGGS Ang 973, BaniDB shabadId=3606",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 33,
+      "candidate_uid": "namdev_shabad_33",
+      "banidb_shabad_id": 3607,
+      "split_part": null,
+      "angs": [
+        973
+      ],
+      "raag_id": 22,
+      "raag_en": "Raag Raamkalee",
+      "raag_gurmukhi": "ਰਾਗੁ ਰਾਮਕਲੀ",
+      "line_count": 10,
+      "verse_id_min": 41610,
+      "verse_id_max": 41619,
+      "end_marker": "॥੪॥੪॥",
+      "first_line_gurmukhi": "ਬਾਨਾਰਸੀ ਤਪੁ ਕਰੈ ਉਲਟਿ ਤੀਰਥ ਮਰੈ ਅਗਨਿ ਦਹੈ ਕਾਇਆ ਕਲਪੁ ਕੀਜੈ ॥",
+      "source_ref": "SGGS Ang 973, BaniDB shabadId=3607",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 34,
+      "candidate_uid": "namdev_shabad_34",
+      "banidb_shabad_id": 3650,
+      "split_part": null,
+      "angs": [
+        988
+      ],
+      "raag_id": 24,
+      "raag_en": "Raag Maalee Gauraa",
+      "raag_gurmukhi": "ਰਾਗੁ ਮਾਲੀ ਗਉੜਾ",
+      "line_count": 10,
+      "verse_id_min": 42141,
+      "verse_id_max": 42150,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਧਨਿ ਧੰਨਿ ਓ ਰਾਮ ਬੇਨੁ ਬਾਜੈ ॥",
+      "source_ref": "SGGS Ang 988, BaniDB shabadId=3650",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 35,
+      "candidate_uid": "namdev_shabad_35",
+      "banidb_shabad_id": 3651,
+      "split_part": null,
+      "angs": [
+        988
+      ],
+      "raag_id": 24,
+      "raag_en": "Raag Maalee Gauraa",
+      "raag_gurmukhi": "ਰਾਗੁ ਮਾਲੀ ਗਉੜਾ",
+      "line_count": 5,
+      "verse_id_min": 42151,
+      "verse_id_max": 42155,
+      "end_marker": "॥੨॥੨॥",
+      "first_line_gurmukhi": "ਮੇਰੋ ਬਾਪੁ ਮਾਧਉ ਤੂ ਧਨੁ ਕੇਸੌ ਸਾਂਵਲੀਓ ਬੀਠੁਲਾਇ ॥੧॥ ਰਹਾਉ ॥",
+      "source_ref": "SGGS Ang 988, BaniDB shabadId=3651",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 36,
+      "candidate_uid": "namdev_shabad_36",
+      "banidb_shabad_id": 3652,
+      "split_part": null,
+      "angs": [
+        988
+      ],
+      "raag_id": 24,
+      "raag_en": "Raag Maalee Gauraa",
+      "raag_gurmukhi": "ਰਾਗੁ ਮਾਲੀ ਗਉੜਾ",
+      "line_count": 6,
+      "verse_id_min": 42156,
+      "verse_id_max": 42161,
+      "end_marker": "॥੨॥੩॥",
+      "first_line_gurmukhi": "ਸਭੈ ਘਟ ਰਾਮੁ ਬੋਲੈ ਰਾਮਾ ਬੋਲੈ ॥",
+      "source_ref": "SGGS Ang 988, BaniDB shabadId=3652",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 37,
+      "candidate_uid": "namdev_shabad_37",
+      "banidb_shabad_id": 3969,
+      "split_part": null,
+      "angs": [
+        1105
+      ],
+      "raag_id": 25,
+      "raag_en": "Raag Maaroo",
+      "raag_gurmukhi": "ਰਾਗੁ ਮਾਰੂ",
+      "line_count": 10,
+      "verse_id_min": 47274,
+      "verse_id_max": 47283,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਚਾਰਿ ਮੁਕਤਿ ਚਾਰੈ ਸਿਧਿ ਮਿਲਿ ਕੈ ਦੂਲਹ ਪ੍ਰਭ ਕੀ ਸਰਨਿ ਪਰਿਓ ॥",
+      "source_ref": "SGGS Ang 1105, BaniDB shabadId=3969",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 38,
+      "candidate_uid": "namdev_shabad_38",
+      "banidb_shabad_id": 4146,
+      "split_part": null,
+      "angs": [
+        1163
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 10,
+      "verse_id_min": 49822,
+      "verse_id_max": 49831,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਰੇ ਜਿਹਬਾ ਕਰਉ ਸਤ ਖੰਡ ॥",
+      "source_ref": "SGGS Ang 1163, BaniDB shabadId=4146",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 39,
+      "candidate_uid": "namdev_shabad_39",
+      "banidb_shabad_id": 4147,
+      "split_part": null,
+      "angs": [
+        1163
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 8,
+      "verse_id_min": 49832,
+      "verse_id_max": 49839,
+      "end_marker": "॥੩॥੨॥",
+      "first_line_gurmukhi": "ਪਰ ਧਨ ਪਰ ਦਾਰਾ ਪਰਹਰੀ ॥",
+      "source_ref": "SGGS Ang 1163, BaniDB shabadId=4147",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 40,
+      "candidate_uid": "namdev_shabad_40",
+      "banidb_shabad_id": 4148,
+      "split_part": null,
+      "angs": [
+        1163,
+        1164
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 9,
+      "verse_id_min": 49840,
+      "verse_id_max": 49848,
+      "end_marker": "॥੪॥੩॥",
+      "first_line_gurmukhi": "ਦੂਧੁ ਕਟੋਰੈ ਗਡਵੈ ਪਾਨੀ ॥ ਕਪਲ ਗਾਇ ਨਾਮੈ ਦੁਹਿ ਆਨੀ ॥੧॥",
+      "source_ref": "SGGS Ang 1163-1164, BaniDB shabadId=4148",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 41,
+      "candidate_uid": "namdev_shabad_41",
+      "banidb_shabad_id": 4149,
+      "split_part": null,
+      "angs": [
+        1164
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 10,
+      "verse_id_min": 49849,
+      "verse_id_max": 49858,
+      "end_marker": "॥੪॥੪॥",
+      "first_line_gurmukhi": "ਮੈ ਬਉਰੀ ਮੇਰਾ ਰਾਮੁ ਭਤਾਰੁ ॥",
+      "source_ref": "SGGS Ang 1164, BaniDB shabadId=4149",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 42,
+      "candidate_uid": "namdev_shabad_42",
+      "banidb_shabad_id": 4150,
+      "split_part": null,
+      "angs": [
+        1164
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 11,
+      "verse_id_min": 49859,
+      "verse_id_max": 49869,
+      "end_marker": "॥੪॥੫॥",
+      "first_line_gurmukhi": "ਕਬਹੂ ਖੀਰਿ ਖਾਡ ਘੀਉ ਨ ਭਾਵੈ ॥",
+      "source_ref": "SGGS Ang 1164, BaniDB shabadId=4150",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 43,
+      "candidate_uid": "namdev_shabad_43",
+      "banidb_shabad_id": 4151,
+      "split_part": null,
+      "angs": [
+        1164
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 8,
+      "verse_id_min": 49870,
+      "verse_id_max": 49877,
+      "end_marker": "॥੩॥੬॥",
+      "first_line_gurmukhi": "ਹਸਤ ਖੇਲਤ ਤੇਰੇ ਦੇਹੁਰੇ ਆਇਆ ॥",
+      "source_ref": "SGGS Ang 1164, BaniDB shabadId=4151",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 44,
+      "candidate_uid": "namdev_shabad_44",
+      "banidb_shabad_id": 4152,
+      "split_part": null,
+      "angs": [
+        1164
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 18,
+      "verse_id_min": 49880,
+      "verse_id_max": 49897,
+      "end_marker": "॥੪॥੧॥੭॥",
+      "first_line_gurmukhi": "ਜੈਸੀ ਭੂਖੇ ਪ੍ਰੀਤਿ ਅਨਾਜ ॥",
+      "source_ref": "SGGS Ang 1164, BaniDB shabadId=4152",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 45,
+      "candidate_uid": "namdev_shabad_45",
+      "banidb_shabad_id": 4153,
+      "split_part": null,
+      "angs": [
+        1164,
+        1165
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 18,
+      "verse_id_min": 49898,
+      "verse_id_max": 49915,
+      "end_marker": "॥੪॥੨॥੮॥",
+      "first_line_gurmukhi": "ਘਰ ਕੀ ਨਾਰਿ ਤਿਆਗੈ ਅੰਧਾ ॥",
+      "source_ref": "SGGS Ang 1164-1165, BaniDB shabadId=4153",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 46,
+      "candidate_uid": "namdev_shabad_46",
+      "banidb_shabad_id": 4154,
+      "split_part": null,
+      "angs": [
+        1165
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 13,
+      "verse_id_min": 49916,
+      "verse_id_max": 49928,
+      "end_marker": "॥੫॥੩॥੯॥",
+      "first_line_gurmukhi": "ਸੰਡਾ ਮਰਕਾ ਜਾਇ ਪੁਕਾਰੇ ॥",
+      "source_ref": "SGGS Ang 1165, BaniDB shabadId=4154",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 47,
+      "candidate_uid": "namdev_shabad_47",
+      "banidb_shabad_id": 4155,
+      "split_part": null,
+      "angs": [
+        1165,
+        1166
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 58,
+      "verse_id_min": 49929,
+      "verse_id_max": 49986,
+      "end_marker": "॥੨੮॥੧॥੧੦॥",
+      "first_line_gurmukhi": "ਸੁਲਤਾਨੁ ਪੂਛੈ ਸੁਨੁ ਬੇ ਨਾਮਾ ॥",
+      "source_ref": "SGGS Ang 1165-1166, BaniDB shabadId=4155",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 48,
+      "candidate_uid": "namdev_shabad_48",
+      "banidb_shabad_id": 4156,
+      "split_part": null,
+      "angs": [
+        1166,
+        1167
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 38,
+      "verse_id_min": 49988,
+      "verse_id_max": 50025,
+      "end_marker": "॥੯॥੧॥੨॥੧੧॥",
+      "first_line_gurmukhi": "ਜਉ ਗੁਰਦੇਉ ਤ ਮਿਲੈ ਮੁਰਾਰਿ ॥",
+      "source_ref": "SGGS Ang 1166-1167, BaniDB shabadId=4156",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 49,
+      "candidate_uid": "namdev_shabad_49",
+      "banidb_shabad_id": 4158,
+      "split_part": null,
+      "angs": [
+        1167
+      ],
+      "raag_id": 28,
+      "raag_en": "Raag Bhairao",
+      "raag_gurmukhi": "ਰਾਗੁ  ਭੈਰੳ",
+      "line_count": 10,
+      "verse_id_min": 50047,
+      "verse_id_max": 50056,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਆਉ ਕਲੰਦਰ ਕੇਸਵਾ ॥",
+      "source_ref": "SGGS Ang 1167, BaniDB shabadId=4158",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 50,
+      "candidate_uid": "namdev_shabad_50",
+      "banidb_shabad_id": 4244,
+      "split_part": null,
+      "angs": [
+        1195,
+        1196
+      ],
+      "raag_id": 29,
+      "raag_en": "Raag Basant",
+      "raag_gurmukhi": "ਰਾਗੁ ਬਸੰਤ",
+      "line_count": 8,
+      "verse_id_min": 51446,
+      "verse_id_max": 51453,
+      "end_marker": "॥੩॥੧॥",
+      "first_line_gurmukhi": "ਸਾਹਿਬੁ ਸੰਕਟਵੈ ਸੇਵਕੁ ਭਜੈ ॥",
+      "source_ref": "SGGS Ang 1195-1196, BaniDB shabadId=4244",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 51,
+      "candidate_uid": "namdev_shabad_51",
+      "banidb_shabad_id": 4245,
+      "split_part": null,
+      "angs": [
+        1196
+      ],
+      "raag_id": 29,
+      "raag_en": "Raag Basant",
+      "raag_gurmukhi": "ਰਾਗੁ ਬਸੰਤ",
+      "line_count": 10,
+      "verse_id_min": 51454,
+      "verse_id_max": 51463,
+      "end_marker": "॥੪॥੨॥",
+      "first_line_gurmukhi": "ਲੋਭ ਲਹਰਿ ਅਤਿ ਨੀਝਰ ਬਾਜੈ ॥",
+      "source_ref": "SGGS Ang 1196, BaniDB shabadId=4245",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 52,
+      "candidate_uid": "namdev_shabad_52",
+      "banidb_shabad_id": 4246,
+      "split_part": null,
+      "angs": [
+        1196
+      ],
+      "raag_id": 29,
+      "raag_en": "Raag Basant",
+      "raag_gurmukhi": "ਰਾਗੁ ਬਸੰਤ",
+      "line_count": 8,
+      "verse_id_min": 51464,
+      "verse_id_max": 51471,
+      "end_marker": "॥੩॥੩॥",
+      "first_line_gurmukhi": "ਸਹਜ ਅਵਲਿ ਧੂੜਿ ਮਣੀ ਗਾਡੀ ਚਾਲਤੀ ॥",
+      "source_ref": "SGGS Ang 1196, BaniDB shabadId=4246",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 53,
+      "candidate_uid": "namdev_shabad_53",
+      "banidb_shabad_id": 4528,
+      "split_part": null,
+      "angs": [
+        1252
+      ],
+      "raag_id": 30,
+      "raag_en": "Raag Saarang",
+      "raag_gurmukhi": "ਰਾਗੁ ਸਾਰੰਗ",
+      "line_count": 18,
+      "verse_id_min": 53652,
+      "verse_id_max": 53669,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਕਾਏਂ ਰੇ ਮਨ ਬਿਖਿਆ ਬਨ ਜਾਇ ॥",
+      "source_ref": "SGGS Ang 1252, BaniDB shabadId=4528",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 54,
+      "candidate_uid": "namdev_shabad_54",
+      "banidb_shabad_id": 4529,
+      "split_part": null,
+      "angs": [
+        1252
+      ],
+      "raag_id": 30,
+      "raag_en": "Raag Saarang",
+      "raag_gurmukhi": "ਰਾਗੁ ਸਾਰੰਗ",
+      "line_count": 6,
+      "verse_id_min": 53670,
+      "verse_id_max": 53675,
+      "end_marker": "॥੨॥੨॥",
+      "first_line_gurmukhi": "ਬਦਹੁ ਕੀ ਨ ਹੋਡ ਮਾਧਉ ਮੋ ਸਿਉ ॥",
+      "source_ref": "SGGS Ang 1252, BaniDB shabadId=4529",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 55,
+      "candidate_uid": "namdev_shabad_55",
+      "banidb_shabad_id": 4530,
+      "split_part": null,
+      "angs": [
+        1252,
+        1253
+      ],
+      "raag_id": 30,
+      "raag_en": "Raag Saarang",
+      "raag_gurmukhi": "ਰਾਗੁ ਸਾਰੰਗ",
+      "line_count": 6,
+      "verse_id_min": 53676,
+      "verse_id_max": 53681,
+      "end_marker": "॥੨॥੩॥",
+      "first_line_gurmukhi": "ਦਾਸ ਅਨਿੰਨ ਮੇਰੋ ਨਿਜ ਰੂਪ ॥",
+      "source_ref": "SGGS Ang 1252-1253, BaniDB shabadId=4530",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 56,
+      "candidate_uid": "namdev_shabad_56",
+      "banidb_shabad_id": 4689,
+      "split_part": null,
+      "angs": [
+        1292
+      ],
+      "raag_id": 31,
+      "raag_en": "Raag Malaar",
+      "raag_gurmukhi": "ਰਾਗੁ ਮਲਾਰ",
+      "line_count": 27,
+      "verse_id_min": 55273,
+      "verse_id_max": 55299,
+      "end_marker": "॥੫॥੧॥",
+      "first_line_gurmukhi": "ਸੇਵੀਲੇ ਗੋਪਾਲ ਰਾਇ ਅਕੁਲ ਨਿਰੰਜਨ ॥",
+      "source_ref": "SGGS Ang 1292, BaniDB shabadId=4689",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 57,
+      "candidate_uid": "namdev_shabad_57",
+      "banidb_shabad_id": 4690,
+      "split_part": null,
+      "angs": [
+        1292
+      ],
+      "raag_id": 31,
+      "raag_en": "Raag Malaar",
+      "raag_gurmukhi": "ਰਾਗੁ ਮਲਾਰ",
+      "line_count": 8,
+      "verse_id_min": 55301,
+      "verse_id_max": 55308,
+      "end_marker": "॥੩॥੨॥",
+      "first_line_gurmukhi": "ਮੋ ਕਉ ਤੂੰ ਨ ਬਿਸਾਰਿ ਤੂ ਨ ਬਿਸਾਰਿ ॥",
+      "source_ref": "SGGS Ang 1292, BaniDB shabadId=4690",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 58,
+      "candidate_uid": "namdev_shabad_58",
+      "banidb_shabad_id": 4808,
+      "split_part": null,
+      "angs": [
+        1318
+      ],
+      "raag_id": 32,
+      "raag_en": "Raag Kaanraa",
+      "raag_gurmukhi": "ਰਾਗੁ ਕਾਨੜਾ",
+      "line_count": 6,
+      "verse_id_min": 56236,
+      "verse_id_max": 56241,
+      "end_marker": "॥੨॥੧॥",
+      "first_line_gurmukhi": "ਐਸੋ ਰਾਮ ਰਾਇ ਅੰਤਰਜਾਮੀ ॥",
+      "source_ref": "SGGS Ang 1318, BaniDB shabadId=4808",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 59,
+      "candidate_uid": "namdev_shabad_59",
+      "banidb_shabad_id": 4895,
+      "split_part": null,
+      "angs": [
+        1350,
+        1351
+      ],
+      "raag_id": 34,
+      "raag_en": "Raag Prabhaatee",
+      "raag_gurmukhi": "ਰਾਗੁ ਪ੍ਰਭਾਤੀ",
+      "line_count": 10,
+      "verse_id_min": 57520,
+      "verse_id_max": 57529,
+      "end_marker": "॥੪॥੧॥",
+      "first_line_gurmukhi": "ਮਨ ਕੀ ਬਿਰਥਾ ਮਨੁ ਹੀ ਜਾਨੈ ਕੈ ਬੂਝਲ ਆਗੈ ਕਹੀਐ ॥",
+      "source_ref": "SGGS Ang 1350-1351, BaniDB shabadId=4895",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 60,
+      "candidate_uid": "namdev_shabad_60",
+      "banidb_shabad_id": 4896,
+      "split_part": null,
+      "angs": [
+        1351
+      ],
+      "raag_id": 34,
+      "raag_en": "Raag Prabhaatee",
+      "raag_gurmukhi": "ਰਾਗੁ ਪ੍ਰਭਾਤੀ",
+      "line_count": 8,
+      "verse_id_min": 57531,
+      "verse_id_max": 57538,
+      "end_marker": "॥੩॥੨॥",
+      "first_line_gurmukhi": "ਆਦਿ ਜੁਗਾਦਿ ਜੁਗਾਦਿ ਜੁਗੋ ਜੁਗੁ ਤਾ ਕਾ ਅੰਤੁ ਨ ਜਾਨਿਆ ॥",
+      "source_ref": "SGGS Ang 1351, BaniDB shabadId=4896",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    },
+    {
+      "candidate_order": 61,
+      "candidate_uid": "namdev_shabad_61",
+      "banidb_shabad_id": 4897,
+      "split_part": null,
+      "angs": [
+        1351
+      ],
+      "raag_id": 34,
+      "raag_en": "Raag Prabhaatee",
+      "raag_gurmukhi": "ਰਾਗੁ ਪ੍ਰਭਾਤੀ",
+      "line_count": 10,
+      "verse_id_min": 57540,
+      "verse_id_max": 57549,
+      "end_marker": "॥੪॥੩॥",
+      "first_line_gurmukhi": "ਅਕੁਲ ਪੁਰਖ ਇਕੁ ਚਲਿਤੁ ਉਪਾਇਆ ॥",
+      "source_ref": "SGGS Ang 1351, BaniDB shabadId=4897",
+      "source_sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "provenance_id": "sggs_banidb_writer13_locked"
+    }
+  ]
+}

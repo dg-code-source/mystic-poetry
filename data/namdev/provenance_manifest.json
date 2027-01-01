@@ -1,24 +1,68 @@
 {
   "schema_version": 1,
   "poet_id": "sant-namdev",
-  "phase": "0",
-  "step": "0.3",
-  "status": "first_pass_probe_inventory",
-  "updated_at": "2027-01-01T11:00:59Z",
+  "phase": "2",
+  "step": "2.1",
+  "status": "sggs_locked_others_probe",
+  "updated_at": "2027-01-01T11:35:45Z",
   "notes": [
-    "First-pass provenance inventory recording only snapshots actually captured and SHA-256 verified in /tmp/opencode/namdev-probe/ as of 2027-01-01T11:00:59Z.",
-    "All entries currently carry lock_status='probe_ephemeral' because /tmp/opencode/namdev-probe/ is ephemeral; verify or re-fetch into gitignored cache directories (data/namdev/.cache/ or scripts/namdev/.cache/) before locking Phase 2-4 witnesses.",
+    "SGGS witness sggs_banidb_writer13_locked is SHA-256 locked in gitignored data/namdev/.cache/ (Gurmukhi original verse + factual metadata only; zero BaniDB modern translations/transliterations stored).",
+    "Remaining 7 entries carry lock_status='probe_ephemeral' because /tmp/opencode/namdev-probe/ is ephemeral; verify or re-fetch into gitignored cache directories before locking Phases 3-4 witnesses.",
     "Import only public-domain Namdev original verse and factual metadata; all glosses, line translations, poetic translations, commentary, themes, and tags must be freshly authored (content_origin='authored_fresh').",
-    "No raw, canonical, curated, or site data has been generated from these probe snapshots yet."
+    "SGGS candidate index (61 hymns from 60 BaniDB shabadIds via shabadId=2754 split) written to data/namdev/canonical/sggs_candidates.json; no raw, curated, or site data published yet."
   ],
   "not_captured_pending_gaps": [
     "SantNamdev.pdf (Archive.org metadata referenced 205610264 bytes, sha1 5adb020330f922291d65162e0c3c4b113ed49974; not downloaded or SHA-256 captured locally)",
-    "SGGS 61st hymn witness / ang 1293 reconciliation (ANOM-0.2-001)",
     "Public-domain scan/OCR of 1964 Hindi Padavali edition or earlier witness (ANOM-0.2-004)",
     "Vol. 4 appendix source identification and witness (ANOM-0.2-005)",
     "Modern Hindi Padavali editions and online pad collections excluded without clear reuse rights (ANOM-0.2-007)"
   ],
   "sources": [
+    {
+      "id": "sggs_banidb_writer13_locked",
+      "source_family": "sggs",
+      "role": "locked_witness",
+      "source_url": "https://api.banidb.com/v2/angs/{pageNo}",
+      "coverage": "33 angs (345..1351), 699 Gurmukhi lines, 60 BaniDB shabadIds = 61 canonical SGGS hymns after splitting shabadId=2754 (Ang 718, verseId 30799), 18 raags, writerId=13",
+      "local_snapshot_path": "data/namdev/.cache/sggs_banidb_writer13_locked.json",
+      "format": "json",
+      "bytes": 346601,
+      "sha256": "5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156",
+      "sha1": "13041ac9492f36adacf9e1351e4943a042aa7e68",
+      "captured_at": "2027-01-01T11:35:45Z",
+      "verified_at": "2027-01-01T11:35:45Z",
+      "ephemeral": false,
+      "lock_status": "locked",
+      "reverify_before_lock": false,
+      "copyright_status": "pd_original_verse_with_factual_metadata",
+      "license_note": "Original SGGS Gurmukhi verse is public domain; factual metadata attributed per BaniDB NPOSL (http://www.banidb.com/nposl). Zero modern translations, transliterations, larivaar, or visraam fields stored.",
+      "attribution_required": true,
+      "contains_excluded_fields": false,
+      "allowed_fields": [
+        "ang",
+        "shabadId",
+        "verseId",
+        "lineNo",
+        "unicode",
+        "raag",
+        "writer"
+      ],
+      "excluded_fields": [
+        "translation",
+        "transliteration",
+        "larivaar",
+        "visraam"
+      ],
+      "disposition": "locked_witness",
+      "linked_anomalies": [
+        "ANOM-0.2-001",
+        "ANOM-0.2-006",
+        "ANOM-0.3-002",
+        "ANOM-2.1-001",
+        "ANOM-2.1-002",
+        "ANOM-2.1-003"
+      ]
+    },
     {
       "id": "banidb_openapi_v2",
       "source_family": "sggs",

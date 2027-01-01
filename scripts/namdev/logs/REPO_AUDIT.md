@@ -335,3 +335,19 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Existing site/corpus files changed: none.
 - Next pending step: **User review & approval of Checkpoint 1**, then **2.1 — Lock SGGS witness** (also note open `ANOM-0.2-001` 60-vs-61 reconciliation scheduled for Phase 2).
+
+### 2027-01-01 — Step 2.1: Lock SGGS witness
+
+- Prerequisite: user approved Checkpoint 1 (`continue`), authorizing Phase 2.
+- Actions:
+  - Re-fetched all **33 SGGS angs** (`345, 485, 486, 525, 656, 657, 692–694, 718, 727, 857–858, 873–875, 972–973, 988, 1105, 1163–1167, 1195–1196, 1252–1253, 1292, 1318, 1350–1351`) from BaniDB `/v2/angs/{pageNo}` with polite pacing (`0.35s` sleep + retry/backoff), saving **only** `writerId=13` Gurmukhi `unicode` lines and factual metadata (`ang`, `shabadId`, `verseId`, `lineNo`, `raag`, `writer`; zero modern translations/transliterations/larivaar/visraam) to gitignored `data/namdev/.cache/sggs_banidb_writer13_locked.json` (`346,601` bytes, sha256 `5761995ddac0c85e0f275c2b7d45b2942f892238ed793c2e7c5ccff5f16ce156`, sha1 `13041ac9492f36adacf9e1351e4943a042aa7e68`).
+  - Confirmed exact 699-line parity with Step 0.2 probe.
+  - **Resolved `ANOM-0.2-001` (60 vs 61) via `ANOM-2.1-001`:** end-marker scan across all 60 BaniDB `shabadId`s found exactly one merged entry — **`shabadId=2754` (Raag Todee, Ang 718)** contains two complete hymns ending at `verseId=30799` (`॥੨॥੧॥`) and `verseId=30805` (`॥੨॥੨॥`), followed by `shabadId=2755` (`॥੪॥੩॥`). Splitting `2754` yields **61 canonical SGGS Namdev hymns** (`1+5+2+3+5+3+2+1+7+4+3+1+12+3+3+2+1+3 = 61`, 699 lines, 33 angs, 18 raags).
+  - Checked Ang `1375–1376` (*Salok Bhagat Kabir Ji* #212–213, `shabadId=5180`): BaniDB tags both `writerId=12` (Kabir); already live in `sant-kabir` (`kabir_salok_212`, `kabir_salok_213`) with `attribution.author="Nama"`. Logged as `ANOM-2.1-002` (`accepted`; excluded from Namdev's 61 shabads to preserve baseline and avoid cross-poet duplication).
+  - Locked `sggs_banidb_writer13_locked` in `data/namdev/provenance_manifest.json` (now `8` entries: `1 locked`, `7 probe_ephemeral`); updated `scripts/namdev/tests/test_schema_and_guard.py` count assertion accordingly.
+  - Added deterministic `scripts/namdev/extract_sggs_candidates.py` and generated `data/namdev/canonical/sggs_candidates.json` (`61` candidates `namdev_shabad_1..61`).
+- Files changed: `data/namdev/provenance_manifest.json`, `data/namdev/canonical/sggs_candidates.json`, `scripts/namdev/extract_sggs_candidates.py`, `scripts/namdev/tests/test_schema_and_guard.py`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`. (Gitignored cache: `data/namdev/.cache/sggs_banidb_writer13_locked.json`.)
+- Existing site/corpus files changed: none.
+- Anomalies: `3` appended (`ANOM-2.1-001` resolved `ANOM-0.2-001`; `ANOM-2.1-002` accepted extra-attribution Kabir saloks #212–213; `ANOM-2.1-003` accepted `headers=[]` metadata note). Ledger totals: `12` rows (`3 open` raw rows, of which `ANOM-0.2-001` is resolved by `ANOM-2.1-001`, leaving `2` unresolved open gaps: `ANOM-0.2-004`, `ANOM-0.2-005`; `7 accepted`, `1 resolved`, `1 excluded`).
+- Verification: `py_compile` PASS; `extract_sggs_candidates.py --check` PASS (`61 hymns from 60 BaniDB IDs, 699 lines, 33 angs, 18 raags`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `8/8` verified); `state.py --validate` PASS; `unittest discover` PASS (`34/34` in `2.555s`); `git diff --check` PASS.
+- State: step `2.1` completed via `state.complete_step` + `state.save_state`; next pending step `2.2` (parse 61 SGGS hymns into `data/namdev/raw/sggs.json`).
