@@ -764,3 +764,26 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Verification: idempotent 2× publish + `publish.py --check` PASS (`331 works, 2465 lines, 34 notes, 60 variants, 6 files`); `verify_namdev.py --summary` PASS (`ready: true, error_count: 0`); `unittest discover -s scripts/namdev/tests` PASS (`52/52` in `12.749s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `build_site_data.py --check` PASS (`1692 works, 5095 compositions, 27238 lines, 1689 files`); `verify_site_structure.py` PASS (`6 poets, 3 stotras, 3495 collection entries checked`); `git diff --check` clean.
 - Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
 - State: step `7.1` completed via `state.complete_step` + `state.save_state`; next pending step `7.2` (extend `scripts/site/build_site_data.py` with sharded `sant-namdev` output).
+
+### 2027-01-01 — Step 7.2: Extend `build_site_data.py` with sharded `sant-namdev` output
+
+- Actions:
+  - Snapshotted `23` baseline SHA-256 hashes covering all six existing poets' `manifest.json`, `search/<poet>.json`, `works/*.json` aggregates, and `search/stotras.json` prior to regeneration.
+  - Added `sant-namdev` metadata and genre counts (`331` works) and updated `total_compositions: 2023` in `data/hub_manifest.js`.
+  - Extended `scripts/site/build_site_data.py` per `docs/NAMDEV_SHARDING_CONTRACT.md` §4:
+    - Added `sant-namdev` (`sharded: True`) to `POETS`, `EXPECTED_WORK_TOTALS["sant-namdev"] = 331`, `EXPECTED_SITE_TOTAL = 2023`, `supplemental_padavali_v4_appendix` to `SCOPE_ORDER`/`SCOPE_LABELS`, and `SEARCH_FILE_NAMES["sant-namdev"]`.
+    - Preserved frozen census grouping (`raag-*`, `abhangagatha-wikisource`, `padavali` section groups, plus `appendix-v4` support) in `_assign_group_metadata`.
+    - Added `_extract_namdev_entries` indexing both Devanagari `lines` and SGGS `gurmukhi_lines`.
+    - Added `cfg.get("sharded")` emission branch emitting `manifests/<id>.json`, `manifest.json` (`poet_manifest_index`), `search/sant-namdev/<id>.json`, `search/sant-namdev.json` (`poet_search_index_shards`), `works/<uid>.json`, catalog `manifest_sharded: true` / `sharded: true` flags, and `site_report.json` shard/budget metadata — validated inline against `scripts/namdev/shard_contract.py`.
+  - Rebuilt `data/site/`: **`2,023` works, `5,426` compositions, `29,703` lines, `2,030` files (`60,134,663` B)** — matching frozen Phase 5 `census.json` exactly (`+341` files = `331` work chunks + `2` indexes + `8` shards).
+- Budget & invariance metrics:
+  - Existing 6 poets + 3 stotras invariance: **`23/23` identical** (`diffs=[]`).
+  - `catalog.js`: `97,142` B / `262,144` B; `manifest_index`: `1,303` B / `102,400` B; `search_index`: `1,113` B / `102,400` B; max work chunk: `59,769` B / `256,000` B.
+  - Manifest shards (≤ `307,200` B): `shabad` `64,103` B, `abhang` `109,264` B, `padavali-1` `91,354` B, `padavali-2` `90,810` B.
+  - Search shards (≤ `1,048,576` B): `shabad` `613,385` B, `abhang` `812,158` B, `padavali-1` `555,738` B, `padavali-2` `628,852` B.
+  - `budget_checks`: all `11/11` `True`; `shard_contract.validate_sharded_bundle`: `0` errors.
+- Files changed: `data/hub_manifest.js`, `scripts/site/build_site_data.py`, `data/site/catalog.js`, `data/site/site_report.json`, `data/site/poets/sant-namdev/**` (`336` files), `data/site/search/sant-namdev.json`, `data/site/search/sant-namdev/**` (`4` files), `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Note: `verify_site_structure.py` and `audit_all_translations.py` still expect `6` poets / `1,692` works until Step `7.3` updates them as scheduled in `docs/NAMDEV_PLAN.md`.
+- Verification: `py_compile` PASS; `build_site_data.py` PASS; `build_site_data.py --check` PASS; `23/23` invariance PASS; `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `git diff --check` clean.
+- Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
+- State: step `7.2` completed via `state.complete_step` + `state.save_state`; next pending step `7.3` (update `audit_all_translations.py`, `verify_site_structure.py`, and `llms.txt`).

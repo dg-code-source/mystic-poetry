@@ -7,13 +7,13 @@ window.MYSTIC_SITE_CATALOG = {
   "generated_by": "scripts/site/build_site_data.py",
   "title": "रहस्यवादी काव्य महाकोश | Mystic Poetry Archive",
   "subtitle": "भारतीय उपमहाद्वीप के सूफी, संत एवं रहस्यवादी कवियों का प्रामाणिक त्रिभाषी संकलन",
-  "total_compositions": 1692,
+  "total_compositions": 2023,
   "counts": {
-    "poets": 6,
+    "poets": 7,
     "stotras": 3,
-    "works": 1692,
-    "compositions": 5095,
-    "lines": 27238
+    "works": 2023,
+    "compositions": 5426,
+    "lines": 29703
   },
   "poets": [
     {
@@ -1771,6 +1771,382 @@ window.MYSTIC_SITE_CATALOG = {
       "search_index_url": "data/site/search/saami.json?v=c272e753825f",
       "search_index_version": "c272e753825f",
       "search_entry_count": 2238
+    },
+    {
+      "id": "sant-namdev",
+      "name": "संत नामदेव",
+      "name_en": "Sant Namdev",
+      "era": "1270–1350 ई.",
+      "tradition": "वारकरी एवं निर्गुण संत भक्ति परंपरा (Varkari & Nirguna Bhakti)",
+      "region": "पंढरपुर / नरसी बामनी / घुमाण (Maharashtra & Punjab)",
+      "total_works": 331,
+      "emblem": "ना",
+      "color": "hsl(28, 86%, 52%)",
+      "accent": "rgba(234, 138, 30, 0.15)",
+      "quote": "सभु गोबिंदु है सभु गोबिंदु है गोबिंद बिनु नही कोई । सूतु एकु मणि सत सहंस जैसे ओति पोति प्रभु सोई ॥",
+      "quote_en": "All is Govind, all is Govind; without Govind there is none. Like a single thread holding hundreds and thousands of beads, the Lord is woven warp and woof.",
+      "quote_source": "आदि ग्रंथ शब्द 2 (राग आसा, अंग 485)",
+      "description": "13वीं-14वीं सदी के शिरोमणि वारकरी एवं निर्गुण संत कवि, जिनकी वाणी महाराष्ट्र की अभंग-परंपरा और उत्तर भारत की संत-भाषा को जोड़ती है। प्रकाशित 331 अद्वितीय कार्य (2,465 पंक्तियाँ): 61 आदि ग्रंथ शब्द, मराठी विकिस्रोत के 100 अभंग (आंशिक साक्षी) एवं 1970 श्रीनामदेव गाथा से समन्वित 170 हिंदी पदावली पद (खंड 4 परिशिष्ट साक्षी अप्राप्त)।",
+      "genres": [
+        {
+          "id": "shabad",
+          "label": "आदि ग्रंथ शब्द",
+          "count": 61,
+          "desc": "श्री गुरु ग्रंथ साहिब जी के 18 रागों (33 अंग) में संकलित 61 शब्द (699 पंक्तियाँ)"
+        },
+        {
+          "id": "abhang",
+          "label": "अभंग",
+          "count": 100,
+          "desc": "मराठी विकिस्रोत के आंशिक साक्षी से संकलित 100 मराठी अभंग (710 पंक्तियाँ; अभंग 82 मूल में अधूरा)"
+        },
+        {
+          "id": "padavali",
+          "label": "हिंदी पदावली",
+          "count": 170,
+          "desc": "1970 श्रीनामदेव गाथा से समन्वित 170 अद्वितीय हिंदी पद (1,056 पंक्तियाँ; 39 पुनरावृत्ति व 21 पाठांतर संबद्ध)"
+        }
+      ],
+      "composition_total": 331,
+      "line_total": 2465,
+      "manifest_url": "data/site/poets/sant-namdev/manifest.json?v=1628a54d054f",
+      "manifest_version": "1628a54d054f",
+      "manifest_sharded": true,
+      "directory": {
+        "genres": [
+          {
+            "id": "shabad",
+            "label": "आदि ग्रंथ शब्द",
+            "description": "श्री गुरु ग्रंथ साहिब जी के 18 रागों (33 अंग) में संकलित 61 शब्द (699 पंक्तियाँ)",
+            "count": 61,
+            "composition_count": 61,
+            "line_count": 699,
+            "groups": [
+              {
+                "id": "raag-gauree",
+                "label": "राग गउड़ी",
+                "order": 1,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 1,
+                "last_id": 1
+              },
+              {
+                "id": "raag-aasaa",
+                "label": "राग आसा",
+                "order": 2,
+                "count": 5,
+                "composition_count": 5,
+                "first_id": 2,
+                "last_id": 6
+              },
+              {
+                "id": "raag-gujri",
+                "label": "राग गूजरी",
+                "order": 3,
+                "count": 2,
+                "composition_count": 2,
+                "first_id": 7,
+                "last_id": 8
+              },
+              {
+                "id": "raag-sorath",
+                "label": "राग सोरठि",
+                "order": 4,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 9,
+                "last_id": 11
+              },
+              {
+                "id": "raag-dhanaasree",
+                "label": "राग धनासरी",
+                "order": 5,
+                "count": 5,
+                "composition_count": 5,
+                "first_id": 12,
+                "last_id": 16
+              },
+              {
+                "id": "raag-todee",
+                "label": "राग टोडी",
+                "order": 6,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 17,
+                "last_id": 19
+              },
+              {
+                "id": "raag-tilang",
+                "label": "राग तिलंग",
+                "order": 7,
+                "count": 2,
+                "composition_count": 2,
+                "first_id": 20,
+                "last_id": 21
+              },
+              {
+                "id": "raag-bilaaval",
+                "label": "राग बिलावल",
+                "order": 8,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 22,
+                "last_id": 22
+              },
+              {
+                "id": "raag-gond",
+                "label": "राग गोंड",
+                "order": 9,
+                "count": 7,
+                "composition_count": 7,
+                "first_id": 23,
+                "last_id": 29
+              },
+              {
+                "id": "raag-raamkalee",
+                "label": "राग रामकली",
+                "order": 10,
+                "count": 4,
+                "composition_count": 4,
+                "first_id": 30,
+                "last_id": 33
+              },
+              {
+                "id": "raag-maalee-gauraa",
+                "label": "राग माली गउड़ा",
+                "order": 11,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 34,
+                "last_id": 36
+              },
+              {
+                "id": "raag-maaroo",
+                "label": "राग मारू",
+                "order": 12,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 37,
+                "last_id": 37
+              },
+              {
+                "id": "raag-bhairao",
+                "label": "राग भैरउ",
+                "order": 13,
+                "count": 12,
+                "composition_count": 12,
+                "first_id": 38,
+                "last_id": 49
+              },
+              {
+                "id": "raag-basant",
+                "label": "राग बसंत",
+                "order": 14,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 50,
+                "last_id": 52
+              },
+              {
+                "id": "raag-saarang",
+                "label": "राग सारंग",
+                "order": 15,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 53,
+                "last_id": 55
+              },
+              {
+                "id": "raag-malaar",
+                "label": "राग मलार",
+                "order": 16,
+                "count": 2,
+                "composition_count": 2,
+                "first_id": 56,
+                "last_id": 57
+              },
+              {
+                "id": "raag-kaanraa",
+                "label": "राग कानड़ा",
+                "order": 17,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 58,
+                "last_id": 58
+              },
+              {
+                "id": "raag-prabhaatee",
+                "label": "राग प्रभाती",
+                "order": 18,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 59,
+                "last_id": 61
+              }
+            ]
+          },
+          {
+            "id": "abhang",
+            "label": "अभंग",
+            "description": "मराठी विकिस्रोत के आंशिक साक्षी से संकलित 100 मराठी अभंग (710 पंक्तियाँ; अभंग 82 मूल में अधूरा)",
+            "count": 100,
+            "composition_count": 100,
+            "line_count": 710,
+            "groups": [
+              {
+                "id": "abhangagatha-wikisource",
+                "label": "अभंगगाथा (विकिस्रोत)",
+                "order": 1,
+                "count": 100,
+                "composition_count": 100,
+                "first_id": 1,
+                "last_id": 100
+              }
+            ]
+          },
+          {
+            "id": "padavali",
+            "label": "हिंदी पदावली",
+            "description": "1970 श्रीनामदेव गाथा से समन्वित 170 अद्वितीय हिंदी पद (1,056 पंक्तियाँ; 39 पुनरावृत्ति व 21 पाठांतर संबद्ध)",
+            "count": 170,
+            "composition_count": 170,
+            "line_count": 1056,
+            "groups": [
+              {
+                "id": "core-ragas",
+                "label": "मुख्य राग पदावली",
+                "order": 1,
+                "count": 130,
+                "composition_count": 130,
+                "first_id": 1,
+                "last_id": 130
+              },
+              {
+                "id": "poona-only",
+                "label": "पूना प्रति (अतिरिक्त)",
+                "order": 2,
+                "count": 14,
+                "composition_count": 14,
+                "first_id": 131,
+                "last_id": 144
+              },
+              {
+                "id": "pandharpur-only",
+                "label": "पंढरपुर प्रति (अतिरिक्त)",
+                "order": 3,
+                "count": 13,
+                "composition_count": 13,
+                "first_id": 145,
+                "last_id": 157
+              },
+              {
+                "id": "ghuman-only",
+                "label": "घुमान प्रति (अतिरिक्त)",
+                "order": 4,
+                "count": 5,
+                "composition_count": 5,
+                "first_id": 158,
+                "last_id": 162
+              },
+              {
+                "id": "sabangi-only",
+                "label": "सबंगी प्रति (अतिरिक्त)",
+                "order": 5,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 163,
+                "last_id": 165
+              },
+              {
+                "id": "other-sources",
+                "label": "अन्य स्रोत (अतिरिक्त)",
+                "order": 6,
+                "count": 4,
+                "composition_count": 4,
+                "first_id": 166,
+                "last_id": 169
+              },
+              {
+                "id": "sakhi",
+                "label": "साखी",
+                "order": 7,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 170,
+                "last_id": 170
+              }
+            ]
+          }
+        ],
+        "landing_groups": [],
+        "scope_groups": [
+          {
+            "id": "canonical_core",
+            "label": "मुख्य संकलन (canonical कोर)",
+            "count": 331,
+            "composition_count": 331,
+            "line_count": 2465
+          }
+        ],
+        "attributions": [],
+        "supplemental_work_count": 0,
+        "start_reading": {
+          "uid": "namdev_shabad_1",
+          "genre": "shabad",
+          "genre_label": "आदि ग्रंथ शब्द",
+          "id": 1,
+          "title": "आदि ग्रंथ शब्द 1: देवा पाहन तारीअले",
+          "first_line": "देवा पाहन तारीअले ॥",
+          "comp_index": null,
+          "is_collection": false
+        },
+        "featured": [
+          {
+            "uid": "namdev_shabad_1",
+            "genre": "shabad",
+            "genre_label": "आदि ग्रंथ शब्द",
+            "id": 1,
+            "title": "आदि ग्रंथ शब्द 1: देवा पाहन तारीअले",
+            "first_line": "देवा पाहन तारीअले ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "namdev_abhang_1",
+            "genre": "abhang",
+            "genre_label": "अभंग",
+            "id": 1,
+            "title": "अभंग 1: प्रथम नमन करुं गणनाथा",
+            "first_line": "प्रथम नमन करुं गणनाथा । उमाशंकराचिया सुता । चरणावरी ठेवूनि माथा । साष्टांगीं आंता दंडवत ॥१॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "namdev_padavali_1",
+            "genre": "padavali",
+            "genre_label": "हिंदी पदावली",
+            "id": 1,
+            "title": "हिंदी पदावली 1: हरि नांव हीरा",
+            "first_line": "हरि नांव हीरा हरि नांव हीरा । हरि नांव लेत मिटे सब पीरा ॥ टेक ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "namdev_shabad_2",
+            "genre": "shabad",
+            "genre_label": "आदि ग्रंथ शब्द",
+            "id": 2,
+            "title": "आदि ग्रंथ शब्द 2: एक अनेक बिआपक पूरक",
+            "first_line": "एक अनेक बिआपक पूरक जत देखउ तत सोई ॥",
+            "comp_index": null,
+            "is_collection": false
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/sant-namdev.json?v=0a2b95d2e7fb",
+      "search_index_version": "0a2b95d2e7fb",
+      "search_entry_count": 331
     }
   ],
   "stotras": [
@@ -1880,6 +2256,13 @@ window.MYSTIC_SITE_CATALOG = {
         "version": "c272e753825f",
         "entries": 2238,
         "works": 18
+      },
+      "sant-namdev": {
+        "url": "data/site/search/sant-namdev.json?v=0a2b95d2e7fb",
+        "version": "0a2b95d2e7fb",
+        "entries": 331,
+        "works": 331,
+        "sharded": true
       }
     },
     "stotras": {
@@ -1888,5 +2271,5 @@ window.MYSTIC_SITE_CATALOG = {
       "entries": 84
     }
   },
-  "version": "8a4a8db26a14"
+  "version": "1ddb53c1c639"
 };

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "7",
-  "current_step": "7.2",
+  "current_step": "7.3",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -35,7 +35,8 @@
     "6.3",
     "6.4",
     "6.5",
-    "7.1"
+    "7.1",
+    "7.2"
   ],
   "blocked": {
     "step": null,
@@ -43,9 +44,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/namdev/publish.py --check && python3 scripts/namdev/verify_namdev.py --summary && python3 -m unittest discover -s scripts/namdev/tests && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
+    "command": "python3 scripts/site/build_site_data.py && python3 scripts/site/build_site_data.py --check && python3 scripts/namdev/audit_guard.py --hygiene --provenance",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:15:13Z"
+    "finished_at": "2027-01-01T13:28:19Z"
   },
   "metrics": {
     "baseline": {
@@ -389,9 +390,19 @@
     "published_variants": 60,
     "namdev_manifest_js_sha256": "3ee0876977448ec0c3b672f7cc10fe80364df23096ee4fd5a7d4c8334c4be976",
     "namdev_data_json_sha256": "96de0bbf6e21a3ba74fc10767adedb11123ac253f0224387de8ccd91c0f54639",
-    "namdev_data_js_sha256": "becaebf2ac774ece00e5189d366d3473d023e1871925fc56c6dcce964506840f"
+    "namdev_data_js_sha256": "becaebf2ac774ece00e5189d366d3473d023e1871925fc56c6dcce964506840f",
+    "site_works": 2023,
+    "site_compositions": 5426,
+    "site_lines": 29703,
+    "site_files": 2030,
+    "site_bytes": 60134663,
+    "catalog_bytes_after_namdev": 97142,
+    "namdev_manifest_index_bytes": 1303,
+    "namdev_search_index_bytes": 1113,
+    "namdev_max_work_chunk_bytes": 59769,
+    "six_poet_stotra_invariance": "23/23"
   },
-  "next_action": "Execute Phase 7 step 7.2: extend scripts/site/build_site_data.py for sharded sant-namdev output",
-  "resume_hint": "Step 7.1 complete: publish.py published 6 deterministic files (namdev_manifest.js, namdev_data.json, namdev_data.js, 3 content/namdev/*_Trilingual.md) with 331w/2465L/34n/60v, llms.txt MD links added, 52/52 tests PASS. Next: 7.2 build_site_data.py sharded integration.",
-  "last_updated": "2027-01-01T13:15:13Z"
+  "next_action": "Execute Phase 7 step 7.3: update audit_all_translations.py, verify_site_structure.py, and llms.txt",
+  "resume_hint": "Step 7.2 complete: build_site_data.py emits sharded sant-namdev (2023w/5426c/29703L/2030 files), all 11/11 shard budgets PASS, 23/23 six-poet+stotra hashes identical. Next: 7.3 audit & discovery integration (will make verify_site_structure.py and audit_all_translations.py PASS on 7 poets).",
+  "last_updated": "2027-01-01T13:28:19Z"
 }

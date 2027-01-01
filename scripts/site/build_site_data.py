@@ -55,8 +55,9 @@ EXPECTED_WORK_TOTALS = {
     "meerabai": 418,
     "sant-kabir": 563,
     "saami": 18,
+    "sant-namdev": 331,
 }
-EXPECTED_SITE_TOTAL = 1692
+EXPECTED_SITE_TOTAL = 2023
 EXPECTED_KABIR = {
     "works": 563,
     "compositions": 1746,
@@ -102,6 +103,13 @@ POETS: tuple[dict[str, Any], ...] = (
         "data_json": "data/saami/saami_data.json",
         "data_layout": "by_uid_key",
         "chunk_type": "js",
+    },
+    {
+        "id": "sant-namdev",
+        "manifest": "data/namdev/namdev_manifest.js",
+        "data_json": "data/namdev/namdev_data.json",
+        "data_layout": "by_uid_key",
+        "sharded": True,
     },
 )
 
@@ -499,12 +507,14 @@ SCOPE_ORDER = {
     "parishisht_unique": 2,
     "supplemental_sggs_appendix": 3,
     "supplemental_popular": 4,
+    "supplemental_padavali_v4_appendix": 5,
 }
 SCOPE_LABELS = {
     "canonical_core": "मुख्य संकलन (canonical कोर)",
     "parishisht_unique": "पद परिशिष्ट (अप्रतिरूप)",
     "supplemental_sggs_appendix": "परिशिष्ट सलोक",
     "supplemental_popular": "पूरक / लोकप्रिय चयन",
+    "supplemental_padavali_v4_appendix": "परिशिष्ट पदावली (खंड 4 पूरक)",
 }
 ATTRIBUTION_LABELS = {
     "Nama": "नामा",
@@ -670,6 +680,25 @@ def _assign_group_metadata(poet_id: str, manifest_entries: list[dict[str, Any]])
 
         elif poet_id == "sant-kabir" and genre == "doha":
             assignments = _range_group_assignments(items, "दोहा", RANGE_GROUP_SIZE)
+
+        elif poet_id == "sant-namdev":
+            for item in items:
+                if item.get("supplemental") or str(item.get("scope")) == "supplemental_padavali_v4_appendix":
+                    assignments.append(
+                        {
+                            "group_id": "appendix-v4",
+                            "group_label": "परिशिष्ट (खंड 4)",
+                            "group_order": 99,
+                        }
+                    )
+                else:
+                    assignments.append(
+                        {
+                            "group_id": str(item.get("group_id") or "all"),
+                            "group_label": str(item.get("group_label") or genre_label),
+                            "group_order": int(item.get("group_order") or 1),
+                        }
+                    )
 
         elif count > RANGE_GROUP_THRESHOLD:
             prefix = RANGE_PREFIX.get((poet_id, genre), genre_label)
@@ -899,6 +928,7 @@ SEARCH_FILE_NAMES = {
     "meerabai": "data/site/search/meerabai.json",
     "sant-kabir": "data/site/search/sant-kabir.json",
     "saami": "data/site/search/saami.json",
+    "sant-namdev": "data/site/search/sant-namdev.json",
 }
 STOTRA_SEARCH_FILE = "data/site/search/stotras.json"
 
@@ -1164,6 +1194,38 @@ def _extract_saami_entries(item: Mapping[str, Any], record: Mapping[str, Any]) -
     return entries
 
 
+def _extract_namdev_entries(item: Mapping[str, Any], record: Mapping[str, Any]) -> list[dict[str, Any]]:
+    original = _joined_text([record.get("lines"), record.get("gurmukhi_lines")])
+    gloss = _joined_text([record.get("hindi_gloss"), record.get("english_gloss")])
+    translation = _joined_text(
+        [
+            record.get("hindi_line_translations"),
+            record.get("english_line_translations"),
+            record.get("hindi_translation"),
+            record.get("english_translation"),
+        ]
+    )
+    commentary = _joined_text(
+        [
+            record.get("commentary"),
+            record.get("notes"),
+            record.get("variants"),
+        ]
+    )
+    return [
+        _make_search_entry(
+            uid=str(item["uid"]),
+            genre=str(item.get("genre") or record.get("genre") or ""),
+            work_id=item.get("id"),
+            comp=None,
+            original=original,
+            gloss=gloss,
+            translation=translation,
+            commentary=commentary,
+        )
+    ]
+
+
 def _build_poet_search_entries(
     poet_id: str,
     manifest_entries: Sequence[Mapping[str, Any]],
@@ -1178,6 +1240,8 @@ def _build_poet_search_entries(
             own = [_extract_bulleh_entry(item, record)]
         elif poet_id == "sant-kabir":
             own = _extract_kabir_entries(item, record)
+        elif poet_id == "sant-namdev":
+            own = _extract_namdev_entries(item, record)
         elif poet_id == "saami":
             own = _extract_saami_entries(item, record)
         else:
@@ -1430,77 +1494,286 @@ def _build_expected() -> tuple[dict[str, bytes], dict[str, Any]]:
             len(search_entries) == poet_comps,
             f"{poet_id}: search entries {len(search_entries)} != poet compositions {poet_comps}",
         )
-        search_doc = {
-            "schema_version": SEARCH_SCHEMA_VERSION,
-            "kind": "poet_search_index",
-            "poet": poet_id,
-            "counts": {
+
+        is_sharded = bool(cfg.get("sharded"))
+        if is_sharded:
+            namdev_scripts = str(ROOT / "scripts" / "namdev")
+            if namdev_scripts not in sys.path:
+                sys.path.insert(0, namdev_scripts)
+            import shard_contract  # noqa: E402
+
+            census_path = ROOT / "data" / "namdev" / "canonical" / "census.json"
+            _require(census_path.is_file(), f"{poet_id}: missing census file {census_path}")
+            census_doc = json.loads(census_path.read_text(encoding="utf-8"))
+            shard_specs = list(census_doc["shard_plan"]["shards"])
+
+            entry_by_uid = {str(e["uid"]): e for e in search_entries}
+            manifest_shards_meta: list[dict[str, Any]] = []
+            manifest_shards_docs: dict[str, Any] = {}
+            search_shards_meta: list[dict[str, Any]] = []
+            search_shards_docs: dict[str, Any] = {}
+            covered_uids: set[str] = set()
+            budget_checks: dict[str, bool] = {}
+
+            for sp in shard_specs:
+                sid = str(sp["id"])
+                sgenre = str(sp["genre"])
+                id_min = int(sp["id_min"])
+                id_max = int(sp["id_max"])
+                s_items = [
+                    e for e in manifest_entries
+                    if e.get("genre") == sgenre and id_min <= int(e.get("id") or 0) <= id_max
+                ]
+                _require(s_items, f"{poet_id}: empty shard {sid}")
+                s_comps = sum(int(e.get("composition_count", 1)) for e in s_items)
+                s_lines = sum(int(e.get("line_count", 0)) for e in s_items)
+                _require(
+                    len(s_items) == int(sp["works"]) and s_lines == int(sp["lines"]),
+                    f"{poet_id}: shard {sid} disagrees with frozen census.json",
+                )
+
+                m_rel = f"data/site/poets/{poet_id}/manifests/{sid}.json"
+                m_bytes = _compact_json(s_items)
+                m_sha = _sha256_bytes(m_bytes)
+                m_ver = m_sha[:12]
+                files[m_rel] = m_bytes
+                manifest_shards_docs[sid] = s_items
+                budget_checks[f"manifest_shard:{sid}"] = len(m_bytes) <= shard_contract.BUDGET_MANIFEST_SHARD_BYTES
+                manifest_shards_meta.append(
+                    {
+                        "id": sid,
+                        "genre": sgenre,
+                        "id_min": id_min,
+                        "id_max": id_max,
+                        "works": len(s_items),
+                        "compositions": s_comps,
+                        "lines": s_lines,
+                        "url": f"{m_rel}?v={m_ver}",
+                        "version": m_ver,
+                        "sha256": m_sha,
+                        "bytes": len(m_bytes),
+                    }
+                )
+
+                s_entries = [entry_by_uid[str(e["uid"])] for e in s_items]
+                covered_uids.update(str(e["uid"]) for e in s_items)
+                ss_doc = {
+                    "schema_version": SEARCH_SCHEMA_VERSION,
+                    "kind": "poet_search_index",
+                    "poet": poet_id,
+                    "counts": {
+                        "works": len(s_items),
+                        "compositions": s_comps,
+                        "entries": len(s_entries),
+                    },
+                    "entries": s_entries,
+                }
+                ss_rel = f"data/site/search/{poet_id}/{sid}.json"
+                ss_bytes = _compact_json(ss_doc)
+                ss_sha = _sha256_bytes(ss_bytes)
+                ss_ver = ss_sha[:12]
+                files[ss_rel] = ss_bytes
+                search_shards_docs[sid] = ss_doc
+                budget_checks[f"search_shard:{sid}"] = len(ss_bytes) <= shard_contract.BUDGET_SEARCH_SHARD_BYTES
+                search_shards_meta.append(
+                    {
+                        "id": sid,
+                        "genre": sgenre,
+                        "url": f"{ss_rel}?v={ss_ver}",
+                        "version": ss_ver,
+                        "sha256": ss_sha,
+                        "entries": len(s_entries),
+                        "works": len(s_items),
+                        "bytes": len(ss_bytes),
+                    }
+                )
+
+            _require(
+                covered_uids == {str(e["uid"]) for e in manifest_entries},
+                f"{poet_id}: shards do not cover all manifest entries exactly",
+            )
+
+            manifest_index_doc = {
+                "schema_version": SCHEMA_VERSION,
+                "kind": shard_contract.MANIFEST_INDEX_KIND,
+                "poet": poet_id,
+                "counts": {
+                    "works": expected_count,
+                    "compositions": poet_comps,
+                    "lines": poet_lines,
+                },
+                "shards": manifest_shards_meta,
+            }
+            manifest_bytes = _compact_json(manifest_index_doc)
+            manifest_sha = _sha256_bytes(manifest_bytes)
+            manifest_hash = manifest_sha[:12]
+            manifest_out = f"data/site/poets/{poet_id}/manifest.json"
+            files[manifest_out] = manifest_bytes
+            budget_checks["manifest_index"] = len(manifest_bytes) <= shard_contract.BUDGET_MANIFEST_INDEX_BYTES
+
+            search_doc = {
+                "schema_version": SEARCH_SCHEMA_VERSION,
+                "kind": shard_contract.SEARCH_SHARD_INDEX_KIND,
+                "poet": poet_id,
+                "counts": {
+                    "works": expected_count,
+                    "compositions": poet_comps,
+                    "entries": len(search_entries),
+                },
+                "shards": search_shards_meta,
+            }
+            search_bytes = _compact_json(search_doc)
+            search_sha = _sha256_bytes(search_bytes)
+            search_hash = search_sha[:12]
+            search_out = SEARCH_FILE_NAMES[poet_id]
+            search_url = f"{search_out}?v={search_hash}"
+            files[search_out] = search_bytes
+            budget_checks["search_index"] = len(search_bytes) <= shard_contract.BUDGET_SEARCH_INDEX_BYTES
+            work_chunk_max = max(len(files[f"{works_dir}/{e['uid']}.json"]) for e in manifest_entries)
+            budget_checks["work_chunk_max"] = work_chunk_max <= shard_contract.BUDGET_WORK_CHUNK_BYTES
+
+            search_catalog_poets[poet_id] = {
+                "url": search_url,
+                "version": search_hash,
+                "entries": len(search_entries),
+                "works": expected_count,
+                "sharded": True,
+            }
+            search_report_poets[poet_id] = {
+                "url": search_url,
+                "version": search_hash,
+                "entries": len(search_entries),
+                "works": expected_count,
+                "bytes": len(search_bytes) + sum(s["bytes"] for s in search_shards_meta),
+                "sha256": search_sha,
+                "sharded": True,
+                "shards": len(search_shards_meta),
+            }
+            search_total_entries += len(search_entries)
+            search_total_bytes += len(search_bytes) + sum(s["bytes"] for s in search_shards_meta)
+
+            catalog_poet = dict(hub_poet)
+            catalog_poet["total_works"] = expected_count
+            catalog_poet["composition_total"] = poet_comps
+            catalog_poet["line_total"] = poet_lines
+            catalog_poet["manifest_url"] = f"{manifest_out}?v={manifest_hash}"
+            catalog_poet["manifest_version"] = manifest_hash
+            catalog_poet["manifest_sharded"] = True
+            catalog_poet["directory"] = directory
+            catalog_poet["search_index_url"] = search_url
+            catalog_poet["search_index_version"] = search_hash
+            catalog_poet["search_entry_count"] = len(search_entries)
+            catalog_poets.append(catalog_poet)
+
+            bundle_errors = shard_contract.validate_sharded_bundle(
+                manifest_index=manifest_index_doc,
+                manifest_shards=manifest_shards_docs,
+                search_index=search_doc,
+                search_shards=search_shards_docs,
+                work_chunks={str(e["uid"]): records[str(e["uid"])] for e in manifest_entries},
+                catalog_poet_entry=catalog_poet,
+                catalog_search_entry=search_catalog_poets[poet_id],
+                poet_id=poet_id,
+            )
+            _require(not bundle_errors, f"{poet_id}: shard contract failed: {bundle_errors[:10]}")
+            _require(all(budget_checks.values()), f"{poet_id}: byte budget failed: {budget_checks}")
+
+            report_poets[poet_id] = {
                 "works": expected_count,
                 "compositions": poet_comps,
+                "lines": poet_lines,
+                "manifest_sha256": manifest_sha,
+                "manifest_version": manifest_hash,
+                "manifest_sharded": True,
+                "manifest_shards": manifest_shards_meta,
+                "genres": dict(sorted(genre_counts.items())),
+                "chunk_type": cfg.get("chunk_type", "json"),
+                "chunk_files": expected_count,
+                "directory_groups": sum(
+                    len(genre.get("groups") or []) for genre in directory["genres"]
+                ),
+                "landing_featured": len(directory["featured"]),
+                "search_entries": len(search_entries),
+                "search_index_url": search_url,
+                "search_index_version": search_hash,
+                "search_index_sha256": search_sha,
+                "search_index_bytes": len(search_bytes),
+                "search_sharded": True,
+                "search_shards": search_shards_meta,
+                "budget_checks": budget_checks,
+            }
+        else:
+            search_doc = {
+                "schema_version": SEARCH_SCHEMA_VERSION,
+                "kind": "poet_search_index",
+                "poet": poet_id,
+                "counts": {
+                    "works": expected_count,
+                    "compositions": poet_comps,
+                    "entries": len(search_entries),
+                },
+                "entries": search_entries,
+            }
+            search_bytes = _compact_json(search_doc)
+            search_hash = _sha256_bytes(search_bytes)[:12]
+            search_out = SEARCH_FILE_NAMES[poet_id]
+            search_url = f"{search_out}?v={search_hash}"
+            files[search_out] = search_bytes
+            search_catalog_poets[poet_id] = {
+                "url": search_url,
+                "version": search_hash,
                 "entries": len(search_entries),
-            },
-            "entries": search_entries,
-        }
-        search_bytes = _compact_json(search_doc)
-        search_hash = _sha256_bytes(search_bytes)[:12]
-        search_out = SEARCH_FILE_NAMES[poet_id]
-        search_url = f"{search_out}?v={search_hash}"
-        files[search_out] = search_bytes
-        search_catalog_poets[poet_id] = {
-            "url": search_url,
-            "version": search_hash,
-            "entries": len(search_entries),
-            "works": expected_count,
-        }
-        search_report_poets[poet_id] = {
-            "url": search_url,
-            "version": search_hash,
-            "entries": len(search_entries),
-            "works": expected_count,
-            "bytes": len(search_bytes),
-            "sha256": _sha256_bytes(search_bytes),
-        }
-        search_total_entries += len(search_entries)
-        search_total_bytes += len(search_bytes)
+                "works": expected_count,
+            }
+            search_report_poets[poet_id] = {
+                "url": search_url,
+                "version": search_hash,
+                "entries": len(search_entries),
+                "works": expected_count,
+                "bytes": len(search_bytes),
+                "sha256": _sha256_bytes(search_bytes),
+            }
+            search_total_entries += len(search_entries)
+            search_total_bytes += len(search_bytes)
 
-        manifest_bytes = (
-            json.dumps(manifest_entries, ensure_ascii=False, separators=(",", ":")) + "\n"
-        ).encode("utf-8")
-        manifest_hash = _sha256_bytes(manifest_bytes)[:12]
-        manifest_out = f"data/site/poets/{poet_id}/manifest.json"
-        files[manifest_out] = manifest_bytes
+            manifest_bytes = (
+                json.dumps(manifest_entries, ensure_ascii=False, separators=(",", ":")) + "\n"
+            ).encode("utf-8")
+            manifest_hash = _sha256_bytes(manifest_bytes)[:12]
+            manifest_out = f"data/site/poets/{poet_id}/manifest.json"
+            files[manifest_out] = manifest_bytes
 
-        catalog_poet = dict(hub_poet)
-        catalog_poet["total_works"] = expected_count
-        catalog_poet["composition_total"] = poet_comps
-        catalog_poet["line_total"] = poet_lines
-        catalog_poet["manifest_url"] = f"{manifest_out}?v={manifest_hash}"
-        catalog_poet["manifest_version"] = manifest_hash
-        catalog_poet["directory"] = directory
-        catalog_poet["search_index_url"] = search_url
-        catalog_poet["search_index_version"] = search_hash
-        catalog_poet["search_entry_count"] = len(search_entries)
-        catalog_poets.append(catalog_poet)
+            catalog_poet = dict(hub_poet)
+            catalog_poet["total_works"] = expected_count
+            catalog_poet["composition_total"] = poet_comps
+            catalog_poet["line_total"] = poet_lines
+            catalog_poet["manifest_url"] = f"{manifest_out}?v={manifest_hash}"
+            catalog_poet["manifest_version"] = manifest_hash
+            catalog_poet["directory"] = directory
+            catalog_poet["search_index_url"] = search_url
+            catalog_poet["search_index_version"] = search_hash
+            catalog_poet["search_entry_count"] = len(search_entries)
+            catalog_poets.append(catalog_poet)
 
-        report_poets[poet_id] = {
-            "works": expected_count,
-            "compositions": poet_comps,
-            "lines": poet_lines,
-            "manifest_sha256": _sha256_bytes(manifest_bytes),
-            "manifest_version": manifest_hash,
-            "genres": dict(sorted(genre_counts.items())),
-            "chunk_type": cfg.get("chunk_type", "json"),
-            "chunk_files": 0 if cfg.get("chunk_type") == "js" else expected_count,
-            "directory_groups": sum(
-                len(genre.get("groups") or []) for genre in directory["genres"]
-            ),
-            "landing_featured": len(directory["featured"]),
-            "search_entries": len(search_entries),
-            "search_index_url": search_url,
-            "search_index_version": search_hash,
-            "search_index_sha256": _sha256_bytes(search_bytes),
-            "search_index_bytes": len(search_bytes),
-        }
+            report_poets[poet_id] = {
+                "works": expected_count,
+                "compositions": poet_comps,
+                "lines": poet_lines,
+                "manifest_sha256": _sha256_bytes(manifest_bytes),
+                "manifest_version": manifest_hash,
+                "genres": dict(sorted(genre_counts.items())),
+                "chunk_type": cfg.get("chunk_type", "json"),
+                "chunk_files": 0 if cfg.get("chunk_type") == "js" else expected_count,
+                "directory_groups": sum(
+                    len(genre.get("groups") or []) for genre in directory["genres"]
+                ),
+                "landing_featured": len(directory["featured"]),
+                "search_entries": len(search_entries),
+                "search_index_url": search_url,
+                "search_index_version": search_hash,
+                "search_index_sha256": _sha256_bytes(search_bytes),
+                "search_index_bytes": len(search_bytes),
+            }
         total_works += expected_count
         total_compositions += poet_comps
         total_lines += poet_lines
