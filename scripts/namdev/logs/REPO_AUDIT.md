@@ -141,3 +141,87 @@ Namdev integration must preserve these exactly (counts, per-poet manifest/search
 - Verification: probe counts/hashes recorded above; source snapshots kept only in `/tmp/opencode/namdev-probe/`; `git diff --check` and working-tree scope checked.
 - State: step `0.2` completed; next pending step `0.3` (freeze public identity and integration defaults review).
 - Follow-up: simplified copyright/fallback policy wording; import/exclusion rules, anomalies, and state unchanged.
+
+## Public Identity and Integration Defaults (Step 0.3)
+
+- Recorded timestamp: `2027-01-01T11:00:59Z`
+- Scope: confirm default public identity, genres/labels, appendix scope naming, content volume names, route examples, gitignore rules, and first-pass provenance inventory without creating Namdev site data or altering existing six-poet/three-stotra files.
+
+### Confirmed public identity defaults
+
+| Field | Frozen default | Notes |
+|---|---|---|
+| Public poet ID / slug | `sant-namdev` | Matches `sant-kabir` / `sant-ravidas`; hub card appended last in `data/hub_manifest.js` in Phase 7. |
+| Hindi display name | `संत नामदेव` | Matches `docs/NAMDEV_PLAN.md` §3.3 (`poet_name`). |
+| English display name | `Sant Namdev` | SGGS context notes attribution `Bhagat Namdev Ji` where applicable. |
+| Emblem (provisional) | `ना` | Unique vs existing emblems (`ब`, `र`, `फ`, `मी`, `क`, `सा`); era/color/accent/quote/description finalized in Phase 7 from verified originals. |
+| Pipeline directories | `scripts/namdev/`, `data/namdev/`, `content/namdev/` | Internal workspace paths per `docs/NAMDEV_PLAN.md` §2.1 & §3.1. |
+| Gitignored cache dirs | `data/namdev/.cache/`, `scripts/namdev/.cache/` (plus `cache/`, `downloads/`, `scans/`, `ocr/`) | Raw downloads, PDFs, DjVu/OCR dumps, SQLite, images, archives stay outside git. |
+| Site data paths (planned, not created yet) | `data/site/poets/sant-namdev/manifest.json`, `manifests/<shard>.json`, `works/<uid>.json`; `data/site/search/sant-namdev.json`, `search/sant-namdev/<shard>.json` | Additive sharded contract per `docs/NAMDEV_PLAN.md` §3.4–3.5; existing six poets keep flat files. |
+
+### Genre IDs, labels, source families, and UID grammar
+
+| Genre ID | Hindi label | Source family | UID grammar | Scope default | Status |
+|---|---|---|---|---|---|
+| `shabad` | `आदि ग्रंथ शब्द` | `sggs` | `namdev_shabad_<n>` | `canonical_core` | Provisional count pending `ANOM-0.2-001` (60 vs 61). |
+| `abhang` | `अभंग` | `wikisource_abhangagatha` (+ locked PD fallback once cleared) | `namdev_abhang_<n>` | `canonical_core` | Provisional count pending Phase 3 extraction/PD fallback (`ANOM-0.2-002`). |
+| `padavali` | `हिंदी पदावली` | `hindi_padavali` | `namdev_padavali_<n>` | `canonical_core` | Provisional count pending `ANOM-0.2-004` (PD witness decision). |
+| `padavali` (appendix scope) | `हिंदी पदावली` (group: `परिशिष्ट (खंड 4)`) | `padavali_v4_appendix` | `namdev_padavali_appendix_<n>` (provisional) | `supplemental_padavali_v4_appendix` | Conditional — blocked pending source identification (`ANOM-0.2-005`). |
+
+- Note: `shabad` / `"आदि ग्रंथ शब्द"` matches `sant-ravidas` and `sant-kabir`. Exact counts, canonical ordering, and single-vs-collection grouping remain provisional until Phase 5 `census.json` freeze.
+
+### Appendix scope naming
+
+Follows the existing `SCOPE_LABELS` / `supplemental_*` pattern in `scripts/site/build_site_data.py` without modifying existing Kabir scopes:
+
+- `canonical_core` → `"मुख्य संकलन (canonical कोर)"` (reused from existing `build_site_data.py`) — main SGGS, Abhangagatha, and main Hindi Padavali works.
+- `supplemental_padavali_v4_appendix` → `"परिशिष्ट पदावली (खंड 4 पूरक)"` (proposed Namdev label for Phase 7) — isolated Vol. 4 appendix entries within `genre: "padavali"`, `group_id: "appendix-v4"`, `group_label: "परिशिष्ट (खंड 4)"`, counted separately from main Padavali totals.
+- Do not merge Vol. 4 appendix into `canonical_core` or confuse it with 1970 Gatha Appendices A–C (excluded modern editorial/other-author material per `ANOM-0.2-003` and `ANOM-0.2-005`).
+
+### Content volume names (planned, not generated yet)
+
+Follows the existing `Sant_<Poet>_<Section>_Trilingual.md` pattern under `content/namdev/`:
+
+- `content/namdev/Sant_Namdev_Shabad_Trilingual.md` — SGGS hymns
+- `content/namdev/Sant_Namdev_Abhang_Trilingual.md` — Abhangagatha (Phase 5 may split into deterministic suffixed parts if volume size warrants it)
+- `content/namdev/Sant_Namdev_Padavali_Trilingual.md` — main Hindi Padavali
+- `content/namdev/Sant_Namdev_Padavali_Appendix_V4_Trilingual.md` — conditional; emitted only if Vol. 4 appendix is identified, cleared, and approved (`ANOM-0.2-005`)
+
+### Hash-SPA route examples (existing router unchanged)
+
+- `#/sant-namdev/` — poet landing (catalog `directory` metadata only; no manifest shard fetch)
+- `#/sant-namdev/shabad/` — SGGS shabad genre browse
+- `#/sant-namdev/shabad-1` — single SGGS shabad reader (`namdev_shabad_1`)
+- `#/sant-namdev/abhang/` — Abhang genre browse
+- `#/sant-namdev/abhang-1` — abhang work reader or collection TOC (shape frozen in Phase 5)
+- `#/sant-namdev/abhang-1/1` — first composition reader if `abhang-1` is a collection work
+- `#/sant-namdev/padavali/` — Hindi Padavali browse (appendix entries remain under `padavali` with separate `supplemental_padavali_v4_appendix` / `appendix-v4` filter)
+- `#/sant-namdev/padavali-1` — Padavali work reader or collection TOC
+- `#/sant-namdev/padavali-1/1` — first composition reader if `padavali-1` is a collection work
+- `#/sant-namdev/?view=all` — all-works view (loads remaining shards on demand)
+
+### First-pass provenance manifest (`data/namdev/provenance_manifest.json`)
+
+All 7 entries correspond strictly to ephemeral probe snapshots currently present and freshly SHA-256/SHA-1 verified in `/tmp/opencode/namdev-probe/` on `2027-01-01T11:00:59Z`. Every entry is marked `lock_status: "probe_ephemeral"`, `ephemeral: true`, `reverify_before_lock: true` and must be re-verified or re-fetched into gitignored cache before locking in Phases 2–4. No entry was invented for `SantNamdev.pdf` (metadata-only reference, not downloaded locally) or for unidentified `padavali_v4_appendix`.
+
+| Provenance ID | Local probe file | Bytes | SHA-256 | Role / status |
+|---|---|---:|---|---|
+| `banidb_openapi_v2` | `banidb_openapi.json` | 48,272 | `4b0d81cd0aa778430cf7563230058d50fd9f1acdf096b3492bee4140318afcbc` | `api_spec` / `accepted_reference` (declares NPOSL license) |
+| `sggs_banidb_writer13_search` | `sggs_namdev_search.json` | 1,155,633 | `ebba0360fc7789062e80d19add12b276f8565745105cbc4b54413135c82a5d31` | `probe_search_index` / contains excluded `translation`, `transliteration` fields |
+| `sggs_banidb_writer13_ang_lines` | `sggs_namdev_ang_lines.json` | 297,423 | `7637ec0b75926b7cf3119e98259e53a2feae2fa9f5a332f4bf3f12939e8fdb1f` | `probe_verse_witness` / 699 lines, 60 shabads, 33 angs, 18 raags, `writerId=13` |
+| `wikisource_mr_abhangagatha_rev173076` | `wikisource_abhangagatha.txt` | 106,878 | `25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666` | `probe_partial_witness` / 100 abhangs, uncited; `revid=173076` |
+| `archive_1970_gatha_namdevgatha_djvu` | `SantNamdev_djvu.txt` | 4,089,931 | `fd66157b75f4c47fa4160410a3f845751dcd2b419fe3d3c79b352445ea1418d7` | `probe_ocr_derivative` / 1970 Gatha OCR; editorial matter excluded |
+| `archive_1970_gatha_202406_djvu` | `SantNamdev_202406_djvu.txt` | 3,976,077 | `b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7` | `probe_ocr_derivative` / alternate 1970 OCR; editorial matter excluded |
+| `archive_old_gatha_djvu` | `Namdev_gatha_old_djvu.txt` | 3,838,767 | `2ab029bf67b008a8d71ba11f43a6113f7886a474a19424b362197145f423283a` | `probe_ocr_candidate` / older 1894 Tattvavivechak candidate, unaudited |
+
+### `.gitignore` hygiene updates
+
+Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, `scripts/namdev/.cache/`, `data/namdev/cache/`, `scripts/namdev/cache/`, `data/namdev/downloads/`, `data/namdev/scans/`, `data/namdev/ocr/`) and binary/transient extensions scoped under `data/namdev/` and `scripts/namdev/` (`.pdf`, `.djvu`, `*_djvu.txt`, `.ocr.txt`, `.sqlite`, `.sqlite3`, `.db`, `.png`, `.jpg`, `.jpeg`, `.webp`, `.tif`, `.tiff`, `.zip`, `.tar`, `.tar.gz`, `.gz`). Tracked JSON/JS/Markdown files remain unignored.
+
+### 2027-01-01 — Step 0.3: Freeze public identity and integration defaults review
+
+- Actions: confirmed public poet ID (`sant-namdev`), genre IDs/labels (`shabad`, `abhang`, `padavali`), appendix scope naming (`supplemental_padavali_v4_appendix` / `group_id: appendix-v4`), content volume names (`content/namdev/Sant_Namdev_*_Trilingual.md`), and hash-SPA route examples; re-verified all 7 ephemeral probe snapshots in `/tmp/opencode/namdev-probe/` (bytes, SHA-256, SHA-1) and created first-pass `data/namdev/provenance_manifest.json`; added 41 targeted Namdev `.gitignore` patterns (7 dirs + 34 scoped extensions); logged 2 accepted informational findings (`ANOM-0.3-001`, `ANOM-0.3-002`).
+- Files changed: `.gitignore`, `data/namdev/provenance_manifest.json`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none (28/28 baseline file hashes identical to Step 0.1).
+- Verification: `provenance_manifest.json` 7/7 snapshots hash-verified (no missing/extra); `ANOMALIES.jsonl` 9 rows valid (`3 open`, `5 accepted`, `1 excluded`); `.gitignore` check 19 ignored / 7 unignored; `build_site_data.py --check` PASS (`1692 works, 5095 compositions, 27238 lines, 1689 files`); `verify_site_structure.py` PASS (`6 poets, 3 stotras, 3495 collection entries checked`); `git diff --check` PASS.
+- State: step `0.3` completed; next pending step `0.4` (Checkpoint 0 final). Pausing for user review before `0.4`.

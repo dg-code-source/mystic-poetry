@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "poet_id": "sant-namdev",
+  "phase": "0",
+  "step": "0.3",
+  "status": "first_pass_probe_inventory",
+  "updated_at": "2027-01-01T11:00:59Z",
+  "notes": [
+    "First-pass provenance inventory recording only snapshots actually captured and SHA-256 verified in /tmp/opencode/namdev-probe/ as of 2027-01-01T11:00:59Z.",
+    "All entries currently carry lock_status='probe_ephemeral' because /tmp/opencode/namdev-probe/ is ephemeral; verify or re-fetch into gitignored cache directories (data/namdev/.cache/ or scripts/namdev/.cache/) before locking Phase 2-4 witnesses.",
+    "Import only public-domain Namdev original verse and factual metadata; all glosses, line translations, poetic translations, commentary, themes, and tags must be freshly authored (content_origin='authored_fresh').",
+    "No raw, canonical, curated, or site data has been generated from these probe snapshots yet."
+  ],
+  "not_captured_pending_gaps": [
+    "SantNamdev.pdf (Archive.org metadata referenced 205610264 bytes, sha1 5adb020330f922291d65162e0c3c4b113ed49974; not downloaded or SHA-256 captured locally)",
+    "SGGS 61st hymn witness / ang 1293 reconciliation (ANOM-0.2-001)",
+    "Public-domain scan/OCR of 1964 Hindi Padavali edition or earlier witness (ANOM-0.2-004)",
+    "Vol. 4 appendix source identification and witness (ANOM-0.2-005)",
+    "Modern Hindi Padavali editions and online pad collections excluded without clear reuse rights (ANOM-0.2-007)"
+  ],
+  "sources": [
+    {
+      "id": "banidb_openapi_v2",
+      "source_family": "sggs",
+      "role": "api_spec",
+      "source_url": "https://api.banidb.com/v2/openapi.json",
+      "revision": {
+        "openapi": "3.0.0",
+        "info_version": "3.0.0"
+      },
+      "local_snapshot_path": "/tmp/opencode/namdev-probe/banidb_openapi.json",
+      "format": "json",
+      "bytes": 48272,
+      "sha256": "4b0d81cd0aa778430cf7563230058d50fd9f1acdf096b3492bee4140318afcbc",
+      "sha1": "c1182f4e2db03c569faec3ef5c5c1272a888853a",
+      "captured_at": "2027-01-01T10:13:56Z",
+      "verified_at": "2027-01-01T11:00:59Z",
+      "ephemeral": true,
+      "lock_status": "probe_ephemeral",
+      "reverify_before_lock": true,
+      "copyright_status": "api_specification_metadata",
+      "license_note": "BaniDB API v2 OpenAPI declares data license NPOSL (http://www.banidb.com/nposl) and 100/250 req/min/IP rate limits.",
+      "contains_excluded_fields": false,
+      "allowed_fields": [],
+      "excluded_fields": [],
+      "disposition": "accepted_reference",
+      "linked_anomalies": [
+        "ANOM-0.2-006",
+        "ANOM-0.3-002"
+      ]
+    },
+    {
+      "id": "sggs_banidb_writer13_search",
+      "source_family": "sggs",
+      "role": "probe_search_index",
+      "source_url": "https://api.banidb.com/v2/search/{query}",
+      "query_note": "writer=13&source=G&searchtype=1&results=50; 272 matched rows across 60 unique shabads (Gurmukhi search probe)",
+      "local_snapshot_path": "/tmp/opencode/namdev-probe/sggs_namdev_search.json",
+      "format": "json",
+      "bytes": 1155633,
+      "sha256": "ebba0360fc7789062e80d19add12b276f8565745105cbc4b54413135c82a5d31",
+      "sha1": "2d52dcc9bb382736ce0822f7550c155bd1182630",
+      "captured_at": "2027-01-01T10:15:45Z",
+      "verified_at": "2027-01-01T11:00:59Z",
+      "ephemeral": true,
+      "lock_status": "probe_ephemeral",
+      "reverify_before_lock": true,
+      "copyright_status": "mixed_pd_verse_and_excluded_modern_fields",
+      "license_note": "Original SGGS Gurmukhi verse is public domain; BaniDB metadata references NPOSL (http://www.banidb.com/nposl). Snapshot contains modern translation and transliteration fields that must NOT be imported.",
+      "contains_excluded_fields": true,
+      "allowed_fields": [],
+      "excluded_fields": [
+        "translation",
+        "transliteration"
+      ],
+      "disposition": "probe_only_not_for_direct_import",
+      "linked_anomalies": [
+        "ANOM-0.2-001",
+        "ANOM-0.2-006",
+        "ANOM-0.3-002"
+      ]
+    },
+    {
+      "id": "sggs_banidb_writer13_ang_lines",
+      "source_family": "sggs",
+      "role": "probe_verse_witness",
+      "source_url": "https://api.banidb.com/v2/angs/{pageNo}",
+      "coverage": "699 lines, 60 unique shabads, 33 angs, 18 raags, writerId=13",
+      "local_snapshot_path": "/tmp/opencode/namdev-probe/sggs_namdev_ang_lines.json",
+      "format": "json",
+      "bytes": 297423,
+      "sha256": "7637ec0b75926b7cf3119e98259e53a2feae2fa9f5a332f4bf3f12939e8fdb1f",
+      "sha1": "fb1a4a3cb1bef6bc95078558fddef2786bff5d90",
+      "captured_at": "2027-01-01T10:18:28Z",
+      "verified_at": "2027-01-01T11:00:59Z",
+      "ephemeral": true,
+      "lock_status": "probe_ephemeral",
+      "reverify_before_lock": true,
+      "copyright_status": "pd_original_verse_with_factual_metadata",
+      "license_note": "Original SGGS Gurmukhi verse is public domain; retain attribution note for BaniDB NPOSL (http://www.banidb.com/nposl) if factual metadata is reused. Reconcile 60 vs 61 count in Phase 2.",
+      "attribution_required": true,
+      "contains_excluded_fields": false,
+      "allowed_fields": [
+        "ang",
+        "lineNo",
+        "raag",
+        "shabadId",
+        "unicode",
+        "verseId",
+        "writer"
+      ],
+      "excluded_fields": [],
+      "disposition": "probe_candidate_reconcile_60_vs_61",
+      "linked_anomalies": [
+        "ANOM-0.2-001",
+        "ANOM-0.2-006",
+        "ANOM-0.3-002"
+      ]
+    },
+    {
+      "id": "wikisource_mr_abhangagatha_rev173076",
+      "source_family": "wikisource_abhangagatha",
+      "role": "probe_partial_witness",
+      "source_url": "https://mr.wikisource.org/wiki/नामदेव_अभंगगाथा",
+      "revision": {
+        "pageid": 5055,
+        "revid": 173076,
+        "timestamp": "2023-04-08T12:28:01Z"
+      },
+      "coverage": "100 numbered abhangs (1-100), no gaps or duplicates; source citation missing",
+      "local_snapshot_path": "/tmp/opencode/namdev-probe/wikisource_abhangagatha.txt",
+      "format": "wikitext_utf8",
+      "bytes": 106878,
+      "sha256": "25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666",
+      "sha1": "b570547e90c7a57a0126780cc94146acbbc7a24a",
+      "captured_at": "2027-01-01T10:13:00Z",
+      "verified_at": "2027-01-01T11:00:59Z",
+      "ephemeral": true,
+      "lock_status": "probe_ephemeral",
+      "reverify_before_lock": true,
+      "copyright_status": "pd_india_template_uncited_partial_witness",
+      "license_note": "Original Namdev abhangs are public domain; page bears PD-India template/category but lacks source citation. Strip MediaWiki templates, categories, LRM/empty wikilinks, and any editorial prose.",
+      "contains_excluded_fields": true,
+      "allowed_fields": [
+        "original_marathi_verse",
+        "source_numbering"
+      ],
+      "excluded_fields": [
+        "mediawiki_templates",
+        "categories",
+        "empty_wikilinks",
+        "editorial_prose_if_any"
+      ],
+      "disposition": "accepted_partial_witness_uncited",
+      "linked_anomalies": [
+        "ANOM-0.2-002",
+        "ANOM-0.3-001"
+      ]
+    },
+    {
+      "id": "archive_1970_gatha_namdevgatha_djvu",
+      "source_family": "hindi_padavali",
+      "secondary_source_families": [
+        "wikisource_abhangagatha"
+      ],
+      "role": "probe_ocr_derivative",
+      "source_url": "https://archive.org/details/Namdevgatha",
+      "coverage": "DjVu OCR derivative of 1970 Shri Namdev Gatha (Marathi abhangs through [2107]; Hindi Padavali pp. 805-872; Appendices A-C excluded)",
+      "local_snapshot_path": "/tmp/opencode/namdev-probe/SantNamdev_djvu.txt",
+      "format": "djvu_ocr_txt_utf8",
+      "bytes": 4089931,
+      "sha256": "fd66157b75f4c47fa4160410a3f845751dcd2b419fe3d3c79b352445ea1418d7",
+      "sha1": "2322c183b04660a025ff84580ba3b2cdcd6cc0c0",
+      "captured_at": "2027-01-01T10:22:37Z",
+      "verified_at": "2027-01-01T11:00:59Z",
+      "ephemeral": true,
+      "lock_status": "probe_ephemeral",
+      "reverify_before_lock": true,
+      "copyright_status": "pd_original_verse_modern_editorial_excluded",
+      "license_note": "Archive.org item carries CC PD Mark, which does NOT clear modern 1970 government-edition editorial matter (60-year term not expired before 2031). Access witness for original Namdev verse only, pending page-image verification.",
+      "contains_excluded_fields": true,
+      "allowed_fields": [
+        "original_namdev_verse",
+        "page_and_item_numbers"
+      ],
+      "excluded_fields": [
+        "introductions",
+        "editorial_notes",
+        "selection_arrangement_commentary",
+        "appendices_A_B_C",
+        "kabir_granth_sahib_pads",
+        "modern_translations"
+      ],
+      "disposition": "probe_ocr_only_verse_access_witness",
+      "linked_anomalies": [
+        "ANOM-0.2-003",
+        "ANOM-0.2-004"
+      ]
+    },
+    {
+      "id": "archive_1970_gatha_202406_djvu",
+      "source_family": "hindi_padavali",
+      "role": "probe_ocr_derivative",
+      "source_url": "https://archive.org/details/sant-namdev_202406",
+      "coverage": "Alternate DjVu OCR derivative of the 1970 Shri Namdev Gatha (item has no license field)",
+      "local_snapshot_path": "/tmp/opencode/namdev-probe/SantNamdev_202406_djvu.txt",
+      "format": "djvu_ocr_txt_utf8",
+      "bytes": 3976077,
+      "sha256": "b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7",
+      "sha1": "2c7e9949c674ad5e2dab501d0230613cfb05bfbb",
+      "captured_at": "2027-01-01T10:22:59Z",
+      "verified_at": "2027-01-01T11:00:59Z",
+      "ephemeral": true,
+      "lock_status": "probe_ephemeral",
+      "reverify_before_lock": true,
+      "copyright_status": "pd_original_verse_modern_editorial_excluded",
+      "license_note": "No license field on Archive.org item; same 1970 editorial exclusions apply as archive_1970_gatha_namdevgatha_djvu.",
+      "contains_excluded_fields": true,
+      "allowed_fields": [
+        "original_namdev_verse",
+        "page_and_item_numbers"
+      ],
+      "excluded_fields": [
+        "introductions",
+        "editorial_notes",
+        "selection_arrangement_commentary",
+        "appendices_A_B_C",
+        "kabir_granth_sahib_pads",
+        "modern_translations"
+      ],
+      "disposition": "probe_ocr_alternate_derivative",
+      "linked_anomalies": [
+        "ANOM-0.2-003",
+        "ANOM-0.2-004"
+      ]
+    },
+    {
+      "id": "archive_old_gatha_djvu",
+      "source_family": "wikisource_abhangagatha",
+      "role": "probe_ocr_candidate",
+      "source_url": "https://archive.org/details/sant-namdev-gatha",
+      "coverage": "DjVu OCR text of older Tattvavivechak witness (title page shows 1894; not yet audited page-by-page)",
+      "local_snapshot_path": "/tmp/opencode/namdev-probe/Namdev_gatha_old_djvu.txt",
+      "format": "djvu_ocr_txt_utf8",
+      "bytes": 3838767,
+      "sha256": "2ab029bf67b008a8d71ba11f43a6113f7886a474a19424b362197145f423283a",
+      "sha1": "605f58aa219b44e3eda4a000cab53f8b8eae61a5",
+      "captured_at": "2027-01-01T10:22:41Z",
+      "verified_at": "2027-01-01T11:00:59Z",
+      "ephemeral": true,
+      "lock_status": "probe_ephemeral",
+      "reverify_before_lock": true,
+      "copyright_status": "unaudited_candidate_likely_pd_original",
+      "license_note": "No license field on Archive.org item; edition date, non-Namdev family/contemporary entries, and OCR quality remain unaudited.",
+      "contains_excluded_fields": true,
+      "allowed_fields": [],
+      "excluded_fields": [
+        "editorial_matter_unaudited",
+        "non_namdev_authors_until_verified"
+      ],
+      "disposition": "unaudited_candidate_not_locked",
+      "linked_anomalies": []
+    }
+  ]
+}
