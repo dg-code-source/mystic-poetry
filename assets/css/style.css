@@ -5443,6 +5443,28 @@ body[data-poet="sant-kabir"] .translation-verse.english-verse {
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
   background: var(--bg-surface);
+  color: inherit;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: var(--transition-smooth);
+}
+
+.landing-stat:hover {
+  border-color: var(--gold-primary);
+  background: var(--bg-surface-elevated);
+  transform: translateY(-2px);
+}
+
+.landing-stat:focus-visible {
+  outline: 2px solid var(--gold-primary);
+  outline-offset: 2px;
+}
+
+.landing-stat:active {
+  transform: translateY(0);
 }
 
 .landing-stat-num {
@@ -6006,6 +6028,14 @@ body[data-poet="sant-kabir"] .translation-verse.english-verse {
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
   overflow: hidden;
+  transition: transform 0.24s ease, opacity 0.18s ease;
+  will-change: transform;
+}
+
+.reader-toolbar.reader-toolbar-hidden {
+  transform: translateY(calc(-100% - var(--header-height) - 12px));
+  opacity: 0;
+  pointer-events: none;
 }
 
 [data-theme="light"] .reader-toolbar {
@@ -6608,6 +6638,14 @@ body[data-poet="sant-kabir"] .translation-verse.english-verse {
     box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.35);
     -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
+    transition: transform 0.24s ease, opacity 0.18s ease;
+    will-change: transform;
+  }
+
+  .reader-mobile-bar.reader-mobile-bar-hidden {
+    transform: translateY(calc(100% + 24px));
+    opacity: 0;
+    pointer-events: none;
   }
 
   [data-theme="light"] .reader-mobile-bar {

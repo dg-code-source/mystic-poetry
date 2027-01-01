@@ -877,6 +877,16 @@ def main() -> int:
         "search-load-more",
         "data-search-kind",
         "stotra-hit",
+        "data-stat-action",
+        "handleLandingStatAction",
+        "isAllWorks",
+        "updateReaderToolbarVisibility",
+        "setReaderToolbarHidden",
+        "resetReaderToolbar",
+        "reader-toolbar-hidden",
+        "reader-mobile-bar-hidden",
+        "setReaderMobileBarHidden",
+        "READER_BOTTOM_BAR_REVEAL_STEPS",
     ]:
         if required not in app:
             fail(problems, f"app.js missing required symbol: {required}")
@@ -926,6 +936,8 @@ def main() -> int:
         ".kafi-bookmark-btn",
         ".sidebar-more-row",
         ".poet-landing-stats",
+        ".landing-stat:hover",
+        ".landing-stat:focus-visible",
         ".landing-group-grid",
         ".genre-subgroup-chip",
         ".poet-continue-slot",
@@ -941,6 +953,7 @@ def main() -> int:
     for hook in [
         ".reader-progress",
         ".reader-toolbar",
+        ".reader-toolbar-hidden",
         ".reader-section-nav",
         ".reader-section-link",
         ".section-collapse-btn",
@@ -954,6 +967,7 @@ def main() -> int:
         ".toc-jump-form",
         ".toc-badge",
         ".reader-mobile-bar",
+        ".reader-mobile-bar-hidden",
         ".mobile-bar-btn",
     ]:
         if hook not in css:

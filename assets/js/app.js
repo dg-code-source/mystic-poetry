@@ -75,6 +75,11 @@
   const COLLECTION_BATCH = 30;
   const SIDEBAR_SEARCH_DEBOUNCE = 200;
   const TOC_SEARCH_DEBOUNCE = 200;
+  const READER_TOOLBAR_TOP_ZONE = 96;
+  const READER_TOOLBAR_HIDE_DELTA = 8;
+  const READER_TOOLBAR_REVEAL_DELTA = 6;
+  const READER_BOTTOM_BAR_REVEAL_STEPS = 2;
+  const READER_UP_SCROLL_GAP_MS = 300;
   const VALID_VIEW_MODES = ['all', 'verses', 'gloss', 'trans'];
   const SEARCH_PAGE_SIZE = 50;
   const SEARCH_SCOPES = ['all', 'original', 'gloss', 'translation', 'commentary'];
@@ -282,7 +287,13 @@
     routePrev: null,
     mobileDrawerOpen: false,
     lastFocusBeforeDrawer: null,
-    pendingSidebarScroll: null
+    pendingSidebarScroll: null,
+    lastReaderScrollY: 0,
+    readerScrollDirection: null,
+    readerUpwardScrolls: 0,
+    readerLastScrollAt: 0,
+    readerToolbarHidden: false,
+    readerBottomBarHidden: false
   };
 
   let wordPopoverReturnFocus = null;
@@ -447,6 +458,7 @@
     fontIncBtn: document.getElementById('font-increase'),
     compactModeToggle: document.getElementById('compact-mode-toggle'),
     readerThemeBtn: document.getElementById('reader-theme-btn'),
+    readerToolbar: document.getElementById('reader-toolbar'),
     readerProgress: document.getElementById('reader-progress'),
     readerProgressBar: document.getElementById('reader-progress-bar'),
     readerSectionNav: document.getElementById('reader-section-nav'),
@@ -1595,6 +1607,43 @@
     }, SIDEBAR_SEARCH_DEBOUNCE);
   }
 
+  function handleLandingStatAction(action) {
+    if (!state.currentPoet || !action) return;
+    const poetId = state.currentPoet;
+    if (action === 'works') {
+      const hash = `#/${poetId}/all/`;
+      if (window.location.hash === hash) handleRoute();
+      else window.location.hash = hash;
+      return;
+    }
+    if (action === 'compositions') {
+      const hash = buildSearchHash('', poetId, '');
+      if (window.location.hash === hash) handleRoute();
+      else window.location.hash = hash;
+      return;
+    }
+    if (action === 'lines') {
+      const hash = buildSearchHash('', poetId, '', '', 'original');
+      if (window.location.hash === hash) handleRoute();
+      else window.location.hash = hash;
+      return;
+    }
+    if (action === 'genres') {
+      const grid = document.getElementById('welcome-genres-grid');
+      if (grid && typeof grid.scrollIntoView === 'function') {
+        grid.scrollIntoView({ behavior: smoothBehavior(), block: 'start' });
+      }
+      const firstCard = grid && typeof grid.querySelector === 'function'
+        ? grid.querySelector('.genre-highlight-card')
+        : null;
+      if (firstCard && typeof firstCard.focus === 'function') {
+        try { firstCard.focus({ preventScroll: true }); } catch (_) {
+          try { firstCard.focus(); } catch (__) {}
+        }
+      }
+    }
+  }
+
   function showPoetWelcome() {
     state.currentUid = null;
     state.currentWorkItem = null;
@@ -1641,16 +1690,40 @@
 
     if (el.welcomeStatsRow) {
       const stats = [
-        [totalWorks.toLocaleString('en-US'), 'कार्य'],
-        [totalCompositions.toLocaleString('en-US'), 'रचनाएं'],
-        [totalLines.toLocaleString('en-US'), 'पंक्तियाँ'],
-        [String(genreMetaList.length), genreWord]
+        {
+          num: totalWorks.toLocaleString('en-US'),
+          label: 'कार्य',
+          action: 'works',
+          title: 'सभी कार्य देखें',
+          ariaLabel: `${totalWorks} कार्य देखें`
+        },
+        {
+          num: totalCompositions.toLocaleString('en-US'),
+          label: 'रचनाएं',
+          action: 'compositions',
+          title: 'इस कवि की सभी रचनाएं खोजें',
+          ariaLabel: `${totalCompositions} रचनाएं देखें`
+        },
+        {
+          num: totalLines.toLocaleString('en-US'),
+          label: 'पंक्तियाँ',
+          action: 'lines',
+          title: 'मूल पंक्तियों में खोजें',
+          ariaLabel: `${totalLines} पंक्तियों में खोजें`
+        },
+        {
+          num: String(genreMetaList.length),
+          label: genreWord,
+          action: 'genres',
+          title: 'विधाएं एवं संग्रह देखें',
+          ariaLabel: `${genreMetaList.length} ${genreWord} देखें`
+        }
       ];
-      el.welcomeStatsRow.innerHTML = stats.map(([num, label]) => `
-        <div class="landing-stat">
-          <span class="landing-stat-num">${escapeHTML(num)}</span>
-          <span class="landing-stat-label">${escapeHTML(label)}</span>
-        </div>
+      el.welcomeStatsRow.innerHTML = stats.map(stat => `
+        <button type="button" class="landing-stat" data-stat-action="${escapeHTML(stat.action)}" title="${escapeHTML(stat.title)}" aria-label="${escapeHTML(stat.ariaLabel)}">
+          <span class="landing-stat-num">${escapeHTML(stat.num)}</span>
+          <span class="landing-stat-label">${escapeHTML(stat.label)}</span>
+        </button>
       `).join('');
     }
 
@@ -2127,6 +2200,7 @@
         window.scrollTo({ top: 0, behavior: smoothBehavior() });
       }
     }
+    resetReaderToolbar();
   }
 
   function loadWork(uid, updateHash) {
@@ -2151,10 +2225,15 @@
     const meta = poet.meta || {};
     const genres = Array.isArray(meta.genres) ? meta.genres : [];
     const wanted = normalizeGenre(genreId);
-    const genreMeta = genres.find(g => g.id === genreId) || genres.find(g => genreAlias(g.id) === wanted) ||
-      { id: genreId, label: genreId, desc: '' };
+    const isAllWorks = wanted === 'all';
+    const genreMeta = isAllWorks
+      ? { id: 'all', label: 'सभी कार्य', desc: `${poet.name} के सभी कार्य — विधा चुनकर या सूची से पढ़ें।` }
+      : (genres.find(g => g.id === genreId) || genres.find(g => genreAlias(g.id) === wanted) ||
+        { id: genreId, label: genreId, desc: '' });
     const targetGenre = genreMeta.id;
-    const items = (poet.manifest || []).filter(item => genreAlias(item.genre) === normalizeGenre(targetGenre));
+    const items = isAllWorks
+      ? (poet.manifest || []).slice()
+      : (poet.manifest || []).filter(item => genreAlias(item.genre) === normalizeGenre(targetGenre));
 
     state.currentUid = null;
     state.currentWorkItem = null;
@@ -2167,7 +2246,7 @@
 
     const header = `
       <div class="browse-header">
-        <div class="browse-eyebrow">${escapeHTML(poet.name)} • विधा</div>
+        <div class="browse-eyebrow">${escapeHTML(poet.name)} • ${isAllWorks ? 'सभी कार्य' : 'विधा'}</div>
         <h2>${escapeHTML(genreMeta.label)}</h2>
         <p class="browse-desc">${escapeHTML(genreMeta.desc || '')}</p>
         <div class="browse-stats">${items.length} कार्य • ${items.reduce((sum, it) => sum + (Number(it.composition_count) || 1), 0)} रचनाएं</div>
@@ -3379,8 +3458,11 @@
     if (!workMatch) {
       const wanted = normalizeGenre(first);
       const genres = Array.isArray(poet.meta.genres) ? poet.meta.genres : [];
-      const genreMeta = genres.find(g => g.id === first) || genres.find(g => genreAlias(g.id) === wanted) ||
-        ((poet.manifest || []).some(item => genreAlias(item.genre) === wanted) ? { id: wanted } : null);
+      const isAllWorks = wanted === 'all';
+      const genreMeta = isAllWorks
+        ? { id: 'all', label: 'सभी कार्य' }
+        : (genres.find(g => g.id === first) || genres.find(g => genreAlias(g.id) === wanted) ||
+          ((poet.manifest || []).some(item => genreAlias(item.genre) === wanted) ? { id: wanted } : null));
       if (!genreMeta) {
         showPoetLandingRoute(poetId, poet, new URLSearchParams());
         return;
@@ -3869,6 +3951,97 @@
     syncReaderSectionNav();
   }
 
+  function setReaderToolbarHidden(hidden) {
+    const toolbar = el.readerToolbar;
+    if (!toolbar || !toolbar.classList) return;
+    if (hidden) {
+      const active = document.activeElement;
+      if (active && active !== document.body &&
+          typeof toolbar.contains === 'function' && toolbar.contains(active)) {
+        return;
+      }
+    }
+    const next = Boolean(hidden);
+    toolbar.classList.toggle('reader-toolbar-hidden', next);
+    if (toolbar.setAttribute) toolbar.setAttribute('data-reader-toolbar', next ? 'hidden' : 'visible');
+    state.readerToolbarHidden = next;
+  }
+
+  function setReaderMobileBarHidden(hidden) {
+    const mobileBar = el.readerMobileBar;
+    if (!mobileBar || !mobileBar.classList) return;
+    if (hidden) {
+      const active = document.activeElement;
+      if (active && active !== document.body &&
+          typeof mobileBar.contains === 'function' && mobileBar.contains(active)) {
+        return;
+      }
+    }
+    const next = Boolean(hidden);
+    mobileBar.classList.toggle('reader-mobile-bar-hidden', next);
+    if (mobileBar.setAttribute) mobileBar.setAttribute('data-reader-mobile-bar', next ? 'hidden' : 'visible');
+    state.readerBottomBarHidden = next;
+  }
+
+  function resetReaderToolbar() {
+    state.readerToolbarHidden = false;
+    state.readerBottomBarHidden = false;
+    state.readerScrollDirection = null;
+    state.readerUpwardScrolls = 0;
+    state.readerLastScrollAt = 0;
+    state.lastReaderScrollY = Math.max(0, Number(window.scrollY || window.pageYOffset || 0) || 0);
+    const toolbar = el.readerToolbar;
+    if (toolbar && toolbar.classList) {
+      toolbar.classList.remove('reader-toolbar-hidden');
+      if (toolbar.removeAttribute) toolbar.removeAttribute('data-reader-toolbar');
+    }
+    const mobileBar = el.readerMobileBar;
+    if (mobileBar && mobileBar.classList) {
+      mobileBar.classList.remove('reader-mobile-bar-hidden');
+      if (mobileBar.removeAttribute) mobileBar.removeAttribute('data-reader-mobile-bar');
+    }
+  }
+
+  function updateReaderToolbarVisibility() {
+    const toolbar = el.readerToolbar;
+    const mobileBar = el.readerMobileBar;
+    if (!toolbar && !mobileBar) return;
+    const now = Date.now();
+    const y = Math.max(0, Number(window.scrollY || window.pageYOffset || 0) || 0);
+    const lastY = Number(state.lastReaderScrollY) || 0;
+    const idle = now - (Number(state.readerLastScrollAt) || 0);
+    state.readerLastScrollAt = now;
+    if (y <= READER_TOOLBAR_TOP_ZONE) {
+      state.lastReaderScrollY = y;
+      state.readerScrollDirection = null;
+      state.readerUpwardScrolls = 0;
+      setReaderToolbarHidden(false);
+      setReaderMobileBarHidden(false);
+      return;
+    }
+    const delta = y - lastY;
+    if (delta > READER_TOOLBAR_HIDE_DELTA) {
+      state.lastReaderScrollY = y;
+      state.readerScrollDirection = 'down';
+      state.readerUpwardScrolls = 0;
+      setReaderToolbarHidden(true);
+      setReaderMobileBarHidden(true);
+      return;
+    }
+    if (delta < -READER_TOOLBAR_REVEAL_DELTA) {
+      state.lastReaderScrollY = y;
+      const isNewUpGesture = state.readerScrollDirection !== 'up' || idle > READER_UP_SCROLL_GAP_MS;
+      if (isNewUpGesture) {
+        state.readerUpwardScrolls = (Number(state.readerUpwardScrolls) || 0) + 1;
+      }
+      state.readerScrollDirection = 'up';
+      setReaderToolbarHidden(false);
+      if (state.readerUpwardScrolls >= READER_BOTTOM_BAR_REVEAL_STEPS) {
+        setReaderMobileBarHidden(false);
+      }
+    }
+  }
+
   function updateReadingProgress() {
     const docEl = document.documentElement || {};
     const body = document.body || {};
@@ -4054,6 +4227,7 @@
     }
     if (el.readerProgressBar) el.readerProgressBar.style.width = '0%';
     if (el.readerProgress) el.readerProgress.setAttribute('aria-valuenow', '0');
+    resetReaderToolbar();
   }
 
   function buildCurrentDeepLink() {
@@ -5001,6 +5175,19 @@
       });
     }
 
+    if (el.welcomeStatsRow) {
+      el.welcomeStatsRow.addEventListener('click', (e) => {
+        const target = e.target;
+        const statBtn = target && typeof target.closest === 'function'
+          ? target.closest('[data-stat-action]')
+          : null;
+        if (!statBtn) return;
+        const action = statBtn.getAttribute('data-stat-action') ||
+          (statBtn.dataset && statBtn.dataset.statAction) || '';
+        handleLandingStatAction(action);
+      });
+    }
+
     if (el.themeBtn) el.themeBtn.addEventListener('click', toggleTheme);
 
     if (el.sidebarToggleBtn) {
@@ -5046,12 +5233,20 @@
       if (state.currentRouteType === 'poet' && state.poetView === 'work') updateReaderScrollSpy();
     });
 
-    // Reader scroll: progress bar, scroll-spy, and per-route scroll save
+    // Reader scroll: progress bar, scroll-spy, toolbar auto-hide, and per-route scroll save
     window.addEventListener('scroll', () => {
       if (state.currentRouteType !== 'poet' || state.poetView !== 'work') return;
       updateReaderScrollSpy();
+      updateReaderToolbarVisibility();
       scheduleReaderScrollSave();
     }, { passive: true });
+
+    if (el.readerToolbar) {
+      el.readerToolbar.addEventListener('focusin', () => setReaderToolbarHidden(false));
+    }
+    if (el.readerMobileBar) {
+      el.readerMobileBar.addEventListener('focusin', () => setReaderMobileBarHidden(false));
+    }
 
     // Clickable words inside original text and gloss cards
     if (el.poemView) {
