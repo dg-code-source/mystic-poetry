@@ -989,6 +989,146 @@ def main() -> int:
             if hook not in stotram_css:
                 fail(problems, f"bhaj-govindam.css missing Phase 4 stotram hook: {hook}")
 
+    # ---- Phase 5: accessibility, resilience, print & performance hooks ----
+    if html.count("<main") != 1 or html.count("</main>") != 1:
+        fail(problems, "index.html must contain exactly one <main> landmark")
+    for required in [
+        'class="skip-link"',
+        'href="#main-content"',
+        'id="main-content"',
+        'class="site-main"',
+        'tabindex="-1"',
+        'id="shortcuts-help-btn"',
+        'aria-haspopup="dialog"',
+        'aria-controls="shortcuts-dialog"',
+        'id="shortcuts-dialog"',
+        'role="dialog"',
+        'aria-modal="true"',
+        'id="shortcuts-close-btn"',
+        'role="tablist"',
+        'role="tab"',
+        'aria-selected="true"',
+        'id="word-popover"',
+    ]:
+        if required not in html:
+            fail(problems, f"index.html missing Phase 5 accessibility hook: {required}")
+    if re.search(r'<main[^>]*class="[^"]*main-reader', html):
+        fail(problems, "index.html still has a nested <main class=\"main-reader\">")
+    view_tabs = re.findall(r'<button[^>]*class="view-tab[^"]*"[^>]*data-mode="', html)
+    if len(view_tabs) != 4:
+        fail(problems, f"index.html expected 4 role=tab view tabs, found {len(view_tabs)}")
+    for required in [
+        "prefersReducedMotion",
+        "smoothBehavior",
+        "focusElement",
+        "getFocusable",
+        "trapFocus",
+        "openShortcutsDialog",
+        "closeShortcutsDialog",
+        "focusGlobalSearch",
+        "loadingStatusHtml",
+        "role=\"alert\"",
+        "role=\"status\"",
+        "aria-live",
+        "aria-busy",
+        "TOC_SEARCH_DEBOUNCE",
+        "tocSearchTimer",
+        "aria-selected",
+        "tabindex",
+        "ArrowRight",
+        "ArrowLeft",
+        "ctrlKey",
+        "metaKey",
+    ]:
+        if required not in app:
+            fail(problems, f"app.js missing Phase 5 resilience hook: {required}")
+    if re.search(r"behavior\s*:\s*['\"]smooth['\"]", app):
+        fail(problems, "app.js contains raw smooth scrolling; use smoothBehavior()")
+    search_start = app.find("function showSearchPage")
+    bookmarks_start = app.find("function showBookmarksPage")
+    if search_start >= 0 and bookmarks_start > search_start:
+        search_body = app[search_start:bookmarks_start]
+        if "ensureAllManifestsLoaded" in search_body:
+            fail(problems, "showSearchPage still eagerly loads all manifests")
+        if "ensureManifestLoaded(poetId)" not in search_body:
+            fail(problems, "showSearchPage missing selective manifest loading")
+    else:
+        fail(problems, "could not locate showSearchPage/showBookmarksPage boundaries")
+    for hook in [
+        ".skip-link",
+        ".site-main",
+        ".shortcuts-dialog",
+        ".shortcuts-card",
+        ".shortcuts-list",
+        ".site-loading-state",
+        ".site-loading-spinner",
+        ".site-error-card",
+        ".site-main:focus",
+        "@media print",
+        "@media (prefers-reduced-motion: reduce)",
+        "@media (pointer: coarse)",
+        "scroll-behavior: auto",
+    ]:
+        if hook not in css:
+            fail(problems, f"style.css missing Phase 5 hook: {hook}")
+
+    stotra_shells = [
+        "bhaj-govindam.html",
+        "shuddhosi-buddhosi.html",
+        "hanuman-chalisa.html",
+    ]
+    stotra_scripts = [
+        "assets/js/bhaj-govindam.js",
+        "assets/js/shuddhosi-buddhosi.js",
+        "assets/js/hanuman-chalisa.js",
+    ]
+    for name in stotra_shells:
+        page = (ROOT / name).read_text(encoding="utf-8")
+        for required in [
+            'class="skip-link"',
+            'href="#bg-main"',
+            'id="bg-main"',
+            'tabindex="-1"',
+            'id="shortcuts-help-btn"',
+            'aria-haspopup="dialog"',
+            'aria-controls="shortcuts-dialog"',
+            'id="shortcuts-dialog"',
+            'role="dialog"',
+            'aria-modal="true"',
+            'id="shortcuts-close-btn"',
+            'id="word-popover"',
+        ]:
+            if required not in page:
+                fail(problems, f"{name} missing Phase 5 accessibility hook: {required}")
+        if page.count("<main") != 1:
+            fail(problems, f"{name} must contain exactly one <main> landmark")
+    for rel in stotra_scripts:
+        script = (ROOT / rel).read_text(encoding="utf-8")
+        for required in [
+            "prefersReducedMotion",
+            "smoothBehavior",
+            "focusElement",
+            "getFocusable",
+            "trapFocus",
+            "openShortcutsDialog",
+            "closeShortcutsDialog",
+            "isEditableTarget",
+        ]:
+            if required not in script:
+                fail(problems, f"{rel} missing Phase 5 shortcut/popover hook: {required}")
+        if re.search(r"behavior\s*:\s*['\"]smooth['\"]", script):
+            fail(problems, f"{rel} contains raw smooth scrolling; use smoothBehavior()")
+    for hook in (
+        "@media print",
+        "@media (prefers-reduced-motion: reduce)",
+        "@media (pointer: coarse)",
+        ".bg-main:focus",
+        ".bg-page .skip-link",
+        ".bg-page .shortcuts-dialog",
+    ):
+        if hook not in stotram_css:
+            fail(problems, f"bhaj-govindam.css missing Phase 5 stotram hook: {hook}")
+
     if problems:
         print(f"Site structure check: FAIL ({len(problems)} problems)")
         for problem in problems[:50]:

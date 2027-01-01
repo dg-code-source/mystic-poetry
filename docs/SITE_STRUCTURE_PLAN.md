@@ -1,6 +1,6 @@
 # Whole-Site Structure & Navigation Improvement Plan
 
-**Status:** Finalized v2 — Phase 1–4 complete (2026-12-31); Phase 5 pending  
+**Status:** Finalized v2 — Phases 1–5 complete (2027-01-01); awaiting final user review  
 **Scope:** `index.html` (6 poets, 1,692 works) + the 3 standalone stotram pages (`bhaj-govindam.html`, `shuddhosi-buddhosi.html`, `hanuman-chalisa.html`)  
 **Related:** `docs/KABIR_CANONICAL_TRACKER.md` (canonical corpus completed), `README.md`
 
@@ -447,3 +447,52 @@ All eight questions were answered on 2026-12-31; see **Confirmed decisions** at 
 
 ### Deferred to Phase 5 (as planned)
 - Accessibility/performance/print polish, loading/error/retry refinements, payload/list-pagination review, README command updates, final canonical/audit gates, and manual desktop/mobile review.
+
+---
+
+## 14. Phase 5 implementation record
+
+**Completed:** 2027-01-01  
+**Status:** Final phase implemented; all automated gates pass; awaiting user review before commit/push
+
+### Accessibility and keyboard navigation
+- Added a visible-on-focus skip link (`#main-content` / `#bg-main`) on `index.html` and all three stotram pages.
+- Converted the SPA to a single `<main id="main-content" class="site-main" tabindex="-1">` landmark wrapping hub/workspace/library views; replaced the nested reader `<main class="main-reader">` with a `<div>`. Stotra `#bg-main` also receives `tabindex="-1"`.
+- Added a header keyboard-shortcuts button (`#shortcuts-help-btn`, `aria-haspopup="dialog"`, `aria-controls`, `aria-expanded`) and a static accessible shortcuts dialog (`#shortcuts-dialog`, `role="dialog"`, `aria-modal="true"`) on all four pages. `?` opens help, `Ctrl/Cmd+K` and `/` focus the appropriate search input, `Esc` closes; dialogs trap Tab, restore focus to the trigger, and close on backdrop click. Shortcuts ignore editable targets.
+- SPA view-mode tabs now use `role="tablist"` / `role="tab"` / `aria-selected` with roving `tabindex` and ArrowLeft/ArrowRight/Home/End activation; stotra view tabs retain `aria-pressed`.
+- Word popovers on all pages declare `aria-modal="true"`, move focus to `#wp-close` on open, trap Tab, close on Escape, and restore focus to the originating word.
+- Added shared focus helpers (`prefersReducedMotion`, `smoothBehavior`, `focusElement`, `getFocusable`, `trapFocus`, `isEditableTarget`) and replaced programmatic smooth scrolling with reduced-motion-aware behavior in SPA and stotra scripts.
+- Raised faint-text contrast tokens (`#8b9bb4` dark, `#6b6255` light) and added `:focus-visible`/touch-target polish.
+
+### Loading, error, and retry states
+- Added accessible loading shells (`role="status"`, `aria-live`, `aria-busy="true"`, spinner) for the sidebar list, search page, and bookmarks shell; preserved existing loading text.
+- Route error cards now expose `role="alert"` / `aria-live="assertive"` and move focus to the retry button.
+- Search page now loads only what the current query/filters need:
+  - no criteria → no manifest/index fetches;
+  - query search → manifests + search indexes only for the requested poet(s) (or all six when unfiltered; none for `poet=stotras`), plus the stotra index only for stotras/unfiltered non-genre searches;
+  - metadata-only filters → selected poet manifest, all manifests when unfiltered, and catalog-only for `poet=stotras`.
+- TOC search is debounced (200 ms) with immediate filtering when cleared and stale-timer guards.
+
+### Print, touch, and reduced motion
+- Replaced the minimal print rule with comprehensive SPA print styling: hides chrome/controls/popovers/dialogs, flattens view containers, removes backgrounds/shadows, prints cards with page-break protection, and keeps original/gloss/translation text black on white.
+- Extended stotra print styles to hide skip link, shortcuts dialog, controls, word hints, and popovers while keeping verse text printable.
+- Added coarse-pointer / ≤850 px touch target rules (≥44 px) across SPA and stotra controls, plus stotra reduced-motion styles.
+
+### Performance and payload review
+- List pagination, debounced sidebar/TOC search, on-demand manifest/chunk/index fetching, and cache-busted asset versions (`?v=20261231-site4`) remain in place. No corpus files are eager-loaded from `index.html`.
+- Measured pre-commit payloads: `index.html` 34,338 B (gzip 8,118), `style.css` 154,598 B (gzip 23,489), `bhaj-govindam.css` 18,153 B (gzip 3,555), `app.js` 233,551 B (gzip 50,441), `catalog.js` 81,485 B (gzip 11,701). Generated `data/site/` remains 1,689 files / 52,606,802 B and unchanged by Phase 5.
+- Note: this environment has no browser/visual runtime, so final manual desktop/mobile visual review is deferred to the user's review; responsive CSS breakpoints and interactions were verified statically and through the Node mock-DOM harness.
+
+### Verification and docs
+- Extended `scripts/site/verify_site_structure.py` with Phase 5 static checks: single `<main>`, skip links, shortcuts dialog/button ARIA, tab ARIA, popover `aria-modal`, loading/error semantics, reduced-motion/print/touch CSS, debounce and selective manifest loading, and no raw smooth scroll behavior.
+- Updated `README.md` to reflect canonical site counts (1,692 works / 5,095 compositions / 27,238 lines; classical archive 1,674), Sant Saami/3 stotras, site architecture, and the site generator/verifier/audit commands.
+- Extended `/tmp/opencode/test_all.js` from 343 to **441 assertions**, adding Phase 5 coverage for static shell accessibility, stotram shells/scripts, CSS hooks/contrast/braces, view-tab ARIA/keyboard, selective manifest/index loading, loading/error/retry semantics and focus, shortcuts dialog focus/backdrop/Escape, `Ctrl/Cmd+K`/`/` behavior with editable guard, word popover focus trap/restore, and reduced-motion scroll behavior; updated TOC search test for debounce.
+- Gate results:
+  - `python3 scripts/site/build_site_data.py --check` → `PASS (1692 works, 5095 compositions, 27238 lines, 1689 files)`.
+  - `python3 scripts/site/verify_site_structure.py` → `PASS (1692 works, 5095 compositions, 27238 lines, 6 poets, 3 stotras, 3495 collection entries checked)`.
+  - `node --check` on `assets/js/app.js` and all three stotra scripts → syntax OK.
+  - `node /tmp/opencode/test_all.js` → `ALL CHECKS PASSED: 441`.
+  - `python3 scripts/audit_all_translations.py --summary` → `RESULT: PASS (6 passed, 0 failed)` (1,692/1,692 canonical works).
+  - CSS brace balance: `style.css` 1,077/1,077, `bhaj-govindam.css` 113/113.
+  - `git diff --check` → clean.
+- Changed files: `index.html`, `bhaj-govindam.html`, `shuddhosi-buddhosi.html`, `hanuman-chalisa.html`, `assets/css/style.css`, `assets/css/bhaj-govindam.css`, `assets/js/app.js`, `assets/js/bhaj-govindam.js`, `assets/js/shuddhosi-buddhosi.js`, `assets/js/hanuman-chalisa.js`, `scripts/site/verify_site_structure.py`, `README.md`, `docs/SITE_STRUCTURE_PLAN.md`. No corpus, `*_data.js`, JSON content, Markdown content, or generated `data/site/` files modified; no commit/push made.

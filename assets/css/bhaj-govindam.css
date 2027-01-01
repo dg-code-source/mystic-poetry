@@ -776,8 +776,51 @@
   }
 }
 
+
+.bg-main:focus {
+  outline: none;
+}
+
+@media (pointer: coarse), (max-width: 850px) {
+  .bg-page .icon-btn,
+  .bg-page .text-btn,
+  .bg-page .shortcuts-help-btn,
+  .bg-page .wp-close-btn,
+  .bg-page .shortcuts-close-btn,
+  .bg-page .view-tab,
+  .bg-page .bg-filter-btn,
+  .bg-page .bg-jump-link,
+  .bg-page .bg-stotra-nav-link,
+  .bg-page .back-to-top-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .bg-page .wp-close-btn,
+  .bg-page .shortcuts-close-btn {
+    width: auto;
+    height: auto;
+    padding: 0.45rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 @media print {
   .bg-page .masthead,
+  .bg-page .skip-link,
   .bg-page .bg-stotra-subnav,
   .bg-page .bg-controls-card,
   .bg-page .bg-jump-card,
@@ -785,9 +828,18 @@
   .bg-page .bg-bottom-nav,
   .bg-page .back-to-top-btn,
   .bg-page .word-popover,
+  .bg-page .word-click-hint,
+  .bg-page .shortcuts-dialog,
   .bg-page .toast-notice,
   .bg-page .app-footer {
     display: none !important;
+  }
+  .bg-page .g-word {
+    border-bottom: none !important;
+    background: none !important;
+    padding: 0 !important;
+    display: inline !important;
+    color: #000 !important;
   }
   body.bg-page {
     background: #fff !important;

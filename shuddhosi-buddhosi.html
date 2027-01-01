@@ -23,11 +23,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
 
   <!-- Shared & Stotram Stylesheets -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261231-site3">
-  <link rel="stylesheet" href="assets/css/bhaj-govindam.css?v=20261231-site3">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261231-site4">
+  <link rel="stylesheet" href="assets/css/bhaj-govindam.css?v=20261231-site4">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>ॐ</text></svg>">
 </head>
 <body class="bg-page" data-stotra-id="shuddhosi-buddhosi">
+
+  <a class="skip-link" href="#bg-main">मुख्य सामग्री पर जाएं</a>
 
   <!-- Masthead Navigation -->
   <header class="masthead">
@@ -40,6 +42,9 @@
     </a>
 
     <div class="header-actions">
+      <button class="icon-btn shortcuts-help-btn" id="shortcuts-help-btn" title="कीबोर्ड शॉर्टकट (?)" aria-label="कीबोर्ड शॉर्टकट देखें" aria-haspopup="dialog" aria-controls="shortcuts-dialog" aria-expanded="false">
+        <span aria-hidden="true">?</span>
+      </button>
       <a class="text-btn" href="index.html#/search" title="महाकोश में पूर्ण-पाठ खोज" style="text-decoration: none;">
         <span>🔎</span> <span>खोज</span>
       </a>
@@ -65,7 +70,7 @@
     </div>
   </nav>
 
-  <main class="bg-main" id="bg-main" data-view="all">
+  <main class="bg-main" id="bg-main" data-view="all" tabindex="-1">
 
     <!-- Hero Banner -->
     <section class="bg-hero">
@@ -115,7 +120,7 @@
       </div>
 
       <div class="bg-controls-bottom">
-        <span class="bg-search-status" id="bg-search-status">सम्पूर्ण 8 श्लोक</span>
+        <span class="bg-search-status" id="bg-search-status" role="status" aria-live="polite">सम्पूर्ण 8 श्लोक</span>
 
         <div class="bg-search-wrap">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -371,7 +376,7 @@
   </button>
 
   <!-- Word Meaning Popover -->
-  <div id="word-popover" class="word-popover" role="dialog" aria-label="शब्दार्थ" aria-live="polite" hidden>
+  <div id="word-popover" class="word-popover" role="dialog" aria-modal="true" aria-label="शब्दार्थ" aria-live="polite" hidden>
     <div class="wp-head">
       <span id="wp-dev" class="wp-dev"></span>
       <button type="button" id="wp-close" class="wp-close-btn" aria-label="शब्दार्थ बंद करें">✕</button>
@@ -381,6 +386,22 @@
     <div class="wp-row" id="wp-hi-row"><span class="wp-lbl">हिन्दी</span><span id="wp-hi" class="wp-val"></span></div>
     <div class="wp-row" id="wp-en-row"><span class="wp-lbl">English</span><span id="wp-en" class="wp-val"></span></div>
     <div id="wp-freq" class="wp-freq" hidden></div>
+  </div>
+
+  <!-- Keyboard Shortcuts Help Dialog -->
+  <div id="shortcuts-dialog" class="shortcuts-dialog" role="dialog" aria-modal="true" aria-labelledby="shortcuts-dialog-title" hidden>
+    <div class="shortcuts-card">
+      <div class="shortcuts-header">
+        <h3 id="shortcuts-dialog-title">कीबोर्ड शॉर्टकट</h3>
+        <button type="button" id="shortcuts-close-btn" class="wp-close-btn" aria-label="शॉर्टकट सहायता बंद करें">✕</button>
+      </div>
+      <dl class="shortcuts-list">
+        <div><dt><kbd>/</kbd></dt><dd>श्लोक / अर्थ खोज फ़ोकस करें</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>यह शॉर्टकट सहायता खोलें</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>पॉपअर या डायलॉग बंद करें</dd></div>
+        <div><dt><kbd>Tab</kbd></dt><dd>अगला फ़ोकस तत्व</dd></div>
+      </dl>
+    </div>
   </div>
 
   <!-- Toast Notification -->

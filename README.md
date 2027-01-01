@@ -1,14 +1,14 @@
 # रहस्यवादी काव्य महाकोश (Mystic Poetry Archive)
-## The Grand Scholarly Trilingual Compendium of Indian Mystic Traditions (1,674 Masterpieces)
+## The Grand Scholarly Trilingual Compendium of Indian Mystic Traditions (1,692 Works · 5,095 Compositions · 27,238 Lines)
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Portal-Mystic_Poetry_Hub-f59e0b?style=for-the-badge&logo=github)](https://dg-code-source.github.io/mystic-poetry/)
-[![Total Compositions](https://img.shields.io/badge/Total_Works-1%2C674_Masterpieces-10b981?style=for-the-badge)](#)
+[![Total Works](https://img.shields.io/badge/Site_Works-1%2C692_%7C_5%2C095_Compositions-10b981?style=for-the-badge)](#)
 [![Trilingual Dimensions](https://img.shields.io/badge/Trilingual-Devanagari_%7C_Hindi_%7C_English-3b82f6?style=for-the-badge)](#)
 
 भारतीय उपमहाद्वीप के अमर सूफी दर्शन, निर्गुण भक्ति और समतावादी चेतना के महानतम संतों की अमर वाणी का प्रामाणिक, त्रिभाषी और दार्शनिक शोध महाकोश।
 
 🌐 **लाइव इंटरैक्टिव वेब पोर्टल (Live Grand Heritage Hub)**: [https://dg-code-source.github.io/mystic-poetry/](https://dg-code-source.github.io/mystic-poetry/)  
-*(सम्पूर्ण 1,674 रचनाओं में त्वरित खोज, पद-वार शब्दार्थ, छंदोबद्ध काव्यात्मक अनुवाद, दार्शनिक मीमांसा, डार्क/लाइट थीम एवं बुकमार्क संग्रह सहित)*
+*(सम्पूर्ण साइट: 1,692 कार्य / 5,095 रचनाएँ / 27,238 पंक्तियाँ; शास्त्रीय संकलन 1,674 कार्य — संत सामी के 18 अध्याय/2,238 श्लोक एवं 3 स्तोत्र सहित — त्वरित खोज, पद-वार शब्दार्थ, छंदोबद्ध काव्यात्मक अनुवाद, दार्शनिक मीमांसा, डार्क/लाइट थीम एवं बुकमार्क संग्रह सहित)*
 
 ---
 
@@ -21,7 +21,9 @@
 | **बाबा शेख फरीद** | 1173–1266 | चिश्ती सूफी, आदि पंजाबी काव्य | **134** | [Sheikh_Farid_Salok_Trilingual.md](content/sheikh_farid/Sheikh_Farid_Salok_Trilingual.md) |
 | **संत शिरोमणि मीराबाई** | 1498–1547 | माधुर्य भाव, प्रेम-भक्ति | **418** | [Sant_Mirabai_Padavali_Trilingual.md](content/meerabai/Sant_Mirabai_Padavali_Trilingual.md) |
 | **संत कबीर दास** | 1398–1518 | निर्गुण ज्ञानमार्गी, सधुक्कड़ी | **563** | [Sant_Kabir_Shabad_Trilingual.md](content/kabir/Sant_Kabir_Shabad_Trilingual.md) |
-| **कुल संकलन (Archive Total)** | — | — | **1,674** | **सम्पूर्ण 18 शोध ग्रंथ उपलब्ध** |
+| **संत सामी** | 17वीं शताब्दी | सिंधी वेदान्त, सूफी-भक्ति | **18 अध्याय / 2,238 श्लोक** | [content/saami/](content/saami/) |
+| **कुल शास्त्रीय संकलन (Classical Archive)** | — | — | **1,674** | **18+ शोध ग्रंथ उपलब्ध** |
+| **सम्पूर्ण साइट (Site Total)** | — | — | **1,692 कार्य · 5,095 रचनाएँ · 27,238 पंक्तियाँ** | **6 कवि + 3 स्तोत्र** (भज गोविन्दम्, शुद्धोऽसि बुद्धोऽसि, श्री हनुमान चालीसा) |
 
 ---
 
@@ -107,8 +109,25 @@
 - **Strict Verification Standards**:
   - English Verse & English Gloss Definitions: **0 Devanagari characters** (Regex `[\u0900-\u097F]` strict check)
   - Hindi Gloss Definitions: **0 Self-repeating words** (Clean distinctive synonyms)
-  - 100% translation coverage across all 1,674 canonical works
-- **Auditing Suite**: `python scripts/verify_entire_archive.py`
+  - 100% translation coverage across all 1,692 site works / 5,095 compositions / 27,238 lines (1,674-work classical archive + Sant Saami + 3 stotras; Kabir 563 works / 1,746 compositions / 7,752 lines)
+- **Auditing Suite**: `python3 scripts/audit_all_translations.py --summary`, `python3 scripts/verify_entire_archive.py`
+
+### 🗺️ Site Architecture & Verification
+
+- **Shared shell + generated catalog**: `data/site/catalog.js` holds compact poet/genre/work metadata and chunk search URLs. Full poet manifests, per-work chunks, and full-text indexes (`data/site/`) are loaded on demand; `index.html` no longer eager-loads any corpus file.
+- **Route-driven views**: hub, poet landing, genre browse, collection TOC, work/composition reader, global search, bookmarks, and recent items all use hash routes while preserving legacy routes (`#kafi-21`, `#shabad-1`, etc.).
+- **Stotram pages**: `bhaj-govindam.html`, `shuddhosi-buddhosi.html`, and `hanuman-chalisa.html` share the unified header/navigation shell, theme, search, word popovers, and stotra search integration.
+- **Accessibility & resilience (Phase 5)**: skip links, single `<main>` landmark, keyboard shortcuts (`/`, `Ctrl/Cmd+K`, `?`, `Esc`), focus-trapped popovers/dialogs, ARIA tab/live/loading/error states, reduced-motion handling, print-friendly reader styles, and ≥44px touch targets.
+- **Site data gates**:
+
+```bash
+python3 scripts/site/build_site_data.py --check
+python3 scripts/site/verify_site_structure.py
+python3 scripts/audit_all_translations.py --summary
+python3 scripts/verify_entire_archive.py
+```
+
+- **Canonical manifest counts**: 1,692 site works / 5,095 compositions / 27,238 lines (classical archive 1,674 works; Kabir 563 works / 1,746 compositions / 7,752 lines).
 
 ### 🔁 Canonical Kabir Rebuild Pipeline (Option A)
 

@@ -30,6 +30,9 @@
   const wpEnRow = document.getElementById('wp-en-row');
   const wpEn = document.getElementById('wp-en');
   const wpFreq = document.getElementById('wp-freq');
+  const shortcutsHelpBtn = document.getElementById('shortcuts-help-btn');
+  const shortcutsDialog = document.getElementById('shortcuts-dialog');
+  const shortcutsCloseBtn = document.getElementById('shortcuts-close-btn');
 
   const glossary = window.HANUMAN_CHALISA_GLOSSARY || {};
   const PUNCT_EDGE_RE = /^([।॥,.;:!?"'“”‘’()[\]{}–—]*)(.*?)([।॥,.;:!?"'“”‘’()[\]{}–—]*)$/;
@@ -47,6 +50,8 @@
   let currentSection = 'all';
   let fontScale = 1.0;
   let toastTimer = null;
+  let shortcutsReturnFocus = null;
+  let popoverReturnFocus = null;
   let activeWordEl = null;
   const tokenCounts = new Map();
 
@@ -74,6 +79,91 @@
     toastTimer = setTimeout(() => {
       toastEl.classList.remove('show');
     }, 2600);
+  }
+
+  function prefersReducedMotion() {
+    try {
+      return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function smoothBehavior() {
+    return prefersReducedMotion() ? 'auto' : 'smooth';
+  }
+
+  function isEditableTarget(target) {
+    if (!target) return false;
+    const tag = target.tagName ? target.tagName.toLowerCase() : '';
+    return tag === 'input' || tag === 'textarea' || tag === 'select' || Boolean(target.isContentEditable);
+  }
+
+  function focusElement(node) {
+    if (!node || typeof node.focus !== 'function') return;
+    try { node.focus({ preventScroll: true }); } catch (_) {
+      try { node.focus(); } catch (__) { /* ignore */ }
+    }
+  }
+
+  function getFocusable(container) {
+    if (!container || typeof container.querySelectorAll !== 'function') return [];
+    try {
+      return Array.from(container.querySelectorAll(
+        'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )).filter(node => {
+        if (!node || node.hidden) return false;
+        if (typeof node.closest === 'function' && node.closest('[hidden]')) return false;
+        if (typeof node.getClientRects === 'function') {
+          try { return node.getClientRects().length > 0; } catch (_) { /* fall through */ }
+        }
+        return true;
+      });
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function trapFocus(container, event) {
+    const focusable = getFocusable(container);
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    const active = document.activeElement;
+    const inside = Boolean(container && active && (
+      active === container || (typeof container.contains === 'function' && container.contains(active))
+    ));
+    if (event.shiftKey && (active === first || !inside)) {
+      event.preventDefault();
+      focusElement(last);
+    } else if (!event.shiftKey && (active === last || !inside)) {
+      event.preventDefault();
+      focusElement(first);
+    }
+  }
+
+  function isShortcutsDialogOpen() {
+    return Boolean(shortcutsDialog && !shortcutsDialog.hidden);
+  }
+
+  function isWordPopoverOpen() {
+    return Boolean(wordPopover && !wordPopover.hidden);
+  }
+
+  function openShortcutsDialog() {
+    if (!shortcutsDialog) return;
+    shortcutsReturnFocus = document.activeElement || shortcutsHelpBtn || null;
+    shortcutsDialog.hidden = false;
+    if (shortcutsHelpBtn) shortcutsHelpBtn.setAttribute('aria-expanded', 'true');
+    focusElement(shortcutsCloseBtn || getFocusable(shortcutsDialog)[0]);
+  }
+
+  function closeShortcutsDialog() {
+    if (!shortcutsDialog || shortcutsDialog.hidden) return;
+    shortcutsDialog.hidden = true;
+    if (shortcutsHelpBtn) shortcutsHelpBtn.setAttribute('aria-expanded', 'false');
+    focusElement(shortcutsReturnFocus || shortcutsHelpBtn);
+    shortcutsReturnFocus = null;
   }
 
   function escapeHTML(str) {
@@ -195,20 +285,32 @@
     container.innerHTML = wrappedLines.join('<br>');
   }
 
-  function hideWordPopover() {
+  function hideWordPopover(options) {
+    const wasOpen = isWordPopoverOpen();
+    const focusInside = Boolean(wasOpen && wordPopover && document.activeElement && (
+      document.activeElement === wordPopover ||
+      (typeof wordPopover.contains === 'function' && wordPopover.contains(document.activeElement))
+    ));
+    const restoreTarget = activeWordEl || popoverReturnFocus;
     if (wordPopover) wordPopover.hidden = true;
     if (activeWordEl) {
       activeWordEl.classList.remove('active-word');
       activeWordEl = null;
     }
+    popoverReturnFocus = null;
+    if (wasOpen && focusInside && (!options || options.restoreFocus !== false)) {
+      focusElement(restoreTarget);
+    }
   }
 
   function showWordPopover(anchorEl) {
     if (!wordPopover || !anchorEl) return;
-    if (activeWordEl === anchorEl && !wordPopover.hidden) {
+    if (activeWordEl === anchorEl && isWordPopoverOpen()) {
       hideWordPopover();
       return;
     }
+    const wasOpen = isWordPopoverOpen();
+    if (!wasOpen) popoverReturnFocus = document.activeElement || anchorEl;
     const word = anchorEl.dataset.word || cleanToken(anchorEl.textContent);
     const row = glossary[word];
     if (!row) return;
@@ -252,6 +354,7 @@
     const top = below + ph > window.innerHeight - 12 ? Math.max(12, r.top - ph - 8) : below;
     wordPopover.style.left = `${left}px`;
     wordPopover.style.top = `${top}px`;
+    focusElement(wpClose || getFocusable(wordPopover)[0]);
   }
 
   applyTheme(currentTheme);
@@ -262,6 +365,19 @@
   if (themeBtn) {
     themeBtn.addEventListener('click', () => {
       applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+    });
+  }
+
+  if (shortcutsHelpBtn) {
+    shortcutsHelpBtn.addEventListener('click', () => {
+      if (isShortcutsDialogOpen()) closeShortcutsDialog();
+      else openShortcutsDialog();
+    });
+  }
+  if (shortcutsCloseBtn) shortcutsCloseBtn.addEventListener('click', closeShortcutsDialog);
+  if (shortcutsDialog) {
+    shortcutsDialog.addEventListener('click', (e) => {
+      if (e.target === shortcutsDialog) closeShortcutsDialog();
     });
   }
 
@@ -300,10 +416,11 @@
       applyFilters();
     });
     window.addEventListener('keydown', (e) => {
-      if (e.key === '/' && document.activeElement !== searchInput) {
-        e.preventDefault();
-        searchInput.focus();
-      }
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (isShortcutsDialogOpen() || isWordPopoverOpen()) return;
+      if (document.activeElement === searchInput || isEditableTarget(document.activeElement)) return;
+      e.preventDefault();
+      searchInput.focus();
     });
   }
 
@@ -392,8 +509,32 @@
   });
 
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && wordPopover && !wordPopover.hidden) {
-      hideWordPopover();
+    if (isShortcutsDialogOpen()) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeShortcutsDialog();
+        return;
+      }
+      if (e.key === 'Tab') {
+        trapFocus(shortcutsDialog, e);
+        return;
+      }
+      return;
+    }
+    if (isWordPopoverOpen()) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        hideWordPopover();
+        return;
+      }
+      if (e.key === 'Tab') {
+        trapFocus(wordPopover, e);
+        return;
+      }
+    }
+    if (e.key === '?' && !e.ctrlKey && !e.metaKey && !e.altKey && !isEditableTarget(document.activeElement)) {
+      e.preventDefault();
+      openShortcutsDialog();
     }
   });
 
@@ -406,7 +547,7 @@
     window.addEventListener('scroll', updateBackToTop, { passive: true });
     updateBackToTop();
     backToTopBtn.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: smoothBehavior() });
     });
   }
 

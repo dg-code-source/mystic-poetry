@@ -23,11 +23,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
   
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261231-site3">
-  <link rel="stylesheet" href="assets/css/bhaj-govindam.css?v=20261231-site3">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261231-site4">
+  <link rel="stylesheet" href="assets/css/bhaj-govindam.css?v=20261231-site4">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
 </head>
 <body>
+
+  <a class="skip-link" href="#main-content">मुख्य सामग्री पर जाएं</a>
 
   <!-- Masthead Navigation -->
   <header class="masthead">
@@ -72,6 +74,9 @@
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
         </svg>
       </button>
+      <button class="icon-btn shortcuts-help-btn" id="shortcuts-help-btn" title="कीबोर्ड शॉर्टकट (?)" aria-label="कीबोर्ड शॉर्टकट देखें" aria-haspopup="dialog" aria-controls="shortcuts-dialog" aria-expanded="false">
+        <span aria-hidden="true">?</span>
+      </button>
       <button class="icon-btn" id="theme-toggle-btn" title="थीम बदलें (Dark / Light)" aria-label="थीम बदलें">
         <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none">
           <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -92,6 +97,8 @@
 
   <!-- Shared Breadcrumb Navigation -->
   <nav class="site-breadcrumb" id="site-breadcrumb" aria-label="ब्रेडक्रम्ब"></nav>
+
+  <main id="main-content" class="site-main" tabindex="-1">
 
   <!-- VIEW 1: GRAND HERITAGE HUB (Multi-Poet Portal) -->
   <div id="hub-view" class="hub-view-container">
@@ -209,7 +216,7 @@
     </aside>
 
     <!-- Main Reader Workspace -->
-    <main class="main-reader">
+    <div class="main-reader">
 
       <!-- Poet Overview Welcome View -->
       <section class="welcome-card" id="welcome-hero-view">
@@ -282,11 +289,11 @@
         <div class="reader-toolbar" id="reader-toolbar">
           <div class="poem-actions-toolbar reader-toolbar-row">
             <!-- View Mode Switcher -->
-            <div class="view-mode-tabs">
-              <button class="view-tab active" data-mode="all">सम्पूर्ण पाठ</button>
-              <button class="view-tab" data-mode="verses">केवल मूल पाठ</button>
-              <button class="view-tab" data-mode="gloss">शब्दार्थ सहित</button>
-              <button class="view-tab" data-mode="trans">काव्यानुवाद एवं भावार्थ</button>
+            <div class="view-mode-tabs" role="tablist" aria-label="पठन दृश्य मोड">
+              <button class="view-tab active" role="tab" aria-selected="true" data-mode="all">सम्पूर्ण पाठ</button>
+              <button class="view-tab" role="tab" aria-selected="false" data-mode="verses">केवल मूल पाठ</button>
+              <button class="view-tab" role="tab" aria-selected="false" data-mode="gloss">शब्दार्थ सहित</button>
+              <button class="view-tab" role="tab" aria-selected="false" data-mode="trans">काव्यानुवाद एवं भावार्थ</button>
             </div>
 
             <!-- Utilities -->
@@ -438,7 +445,7 @@
 
       </article>
 
-    </main>
+    </div>
 
   </div>
 
@@ -447,13 +454,15 @@
     <div class="library-page-inner" id="library-page-content"></div>
   </section>
 
+  </main>
+
   <!-- Back to Top -->
   <button class="back-to-top-btn" id="back-to-top-btn" title="ऊपर जाएं" aria-label="ऊपर जाएं">
     <span aria-hidden="true">↑</span>
   </button>
 
   <!-- Word Meaning Popover -->
-  <div id="word-popover" class="word-popover" role="dialog" aria-label="शब्दार्थ" aria-live="polite" hidden>
+  <div id="word-popover" class="word-popover" role="dialog" aria-modal="true" aria-label="शब्दार्थ" aria-live="polite" hidden>
     <div class="wp-head">
       <span id="wp-dev" class="wp-dev"></span>
       <button type="button" id="wp-close" class="wp-close-btn" aria-label="शब्दार्थ बंद करें">✕</button>
@@ -469,6 +478,23 @@
       <div id="wp-line-en" class="wp-line-en"></div>
     </div>
     <div id="wp-freq" class="wp-freq" hidden></div>
+  </div>
+
+  <!-- Keyboard Shortcuts Help Dialog -->
+  <div id="shortcuts-dialog" class="shortcuts-dialog" role="dialog" aria-modal="true" aria-labelledby="shortcuts-dialog-title" hidden>
+    <div class="shortcuts-card">
+      <div class="shortcuts-header">
+        <h3 id="shortcuts-dialog-title">कीबोर्ड शॉर्टकट</h3>
+        <button type="button" id="shortcuts-close-btn" class="wp-close-btn" aria-label="शॉर्टकट सहायता बंद करें">✕</button>
+      </div>
+      <dl class="shortcuts-list">
+        <div><dt><kbd>/</kbd></dt><dd>खोज फ़ोकस करें</dd></div>
+        <div><dt><kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>K</kbd></dt><dd>वैश्विक खोज फ़ोकस करें</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>यह शॉर्टकट सहायता खोलें</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>पॉपअर, डायलॉग या ड्रॉअर बंद करें</dd></div>
+        <div><dt><kbd>Tab</kbd></dt><dd>अगला फ़ोकस तत्व</dd></div>
+      </dl>
+    </div>
   </div>
 
   <!-- Toast Notification -->
@@ -501,7 +527,7 @@
   </footer>
 
   <!-- Web Application Scripts (catalog + lazy-loaded manifests/chunks) -->
-  <script src="data/site/catalog.js?v=20261231-site3"></script>
-  <script src="assets/js/app.js?v=20261231-site3"></script>
+  <script src="data/site/catalog.js?v=20261231-site4"></script>
+  <script src="assets/js/app.js?v=20261231-site4"></script>
 </body>
 </html>

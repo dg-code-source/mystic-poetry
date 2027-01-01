@@ -19,7 +19,7 @@
 
   --text-main: #f8fafc;
   --text-muted: #94a3b8;
-  --text-faint: #64748b;
+  --text-faint: #8b9bb4;
   
   --gold-primary: #f59e0b;
   --gold-glow: #fbbf24;
@@ -111,7 +111,7 @@
 
   --text-main: #1f1d1a;
   --text-muted: #5c554a;
-  --text-faint: #8a8174;
+  --text-faint: #6b6255;
 
   --gold-primary: #b45309;
   --gold-glow: #d97706;
@@ -6734,6 +6734,439 @@ body[data-poet="sant-kabir"] .translation-verse.english-verse {
   .reader-mobile-bar {
     transition: none !important;
     animation: none !important;
+  }
+}
+
+
+/* ==========================================================================
+   Whole-Site Structure Phase 5: Accessibility, resilience, print & touch
+   ========================================================================== */
+
+.site-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}
+
+.site-main:focus {
+  outline: none;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2000;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.6rem 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--gold-primary);
+  color: #070a12;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transform: translateY(-180%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+  outline: 2px solid var(--text-main);
+  outline-offset: 2px;
+}
+
+.shortcuts-help-btn {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.shortcuts-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(4, 7, 15, 0.68);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.shortcuts-dialog[hidden] {
+  display: none !important;
+}
+
+[data-theme="light"] .shortcuts-dialog {
+  background: rgba(31, 29, 26, 0.42);
+}
+
+.shortcuts-card {
+  width: min(480px, 100%);
+  max-height: min(85vh, 560px);
+  overflow-y: auto;
+  padding: 1.35rem 1.4rem;
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface-elevated);
+  color: var(--text-main);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="light"] .shortcuts-card {
+  background: #fffdf8;
+  box-shadow: 0 16px 40px rgba(44, 24, 16, 0.24);
+}
+
+.shortcuts-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.shortcuts-header h3 {
+  font-family: var(--font-serif-dev);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  margin: 0;
+}
+
+.shortcuts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.shortcuts-list > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.shortcuts-list dt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0;
+  color: var(--text-main);
+  font-size: 0.8rem;
+}
+
+.shortcuts-list dd {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  text-align: right;
+  line-height: 1.45;
+}
+
+.shortcuts-list kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  padding: 0.08rem 0.4rem;
+  border: 1px solid var(--border-subtle);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--bg-surface);
+  color: var(--gold-primary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.site-loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 2.25rem 1.25rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.site-loading-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border: 2px solid var(--border-subtle);
+  border-top-color: var(--gold-primary);
+  border-radius: 50%;
+  animation: siteSpin 0.8s linear infinite;
+}
+
+@keyframes siteSpin {
+  to { transform: rotate(360deg); }
+}
+
+.sidebar-loading-line {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sidebar-loading-line .site-loading-spinner {
+  width: 14px;
+  height: 14px;
+}
+
+.sidebar-loading-item .site-loading-spinner {
+  width: 16px;
+  height: 16px;
+}
+
+.site-error-card {
+  border-color: rgba(244, 63, 94, 0.42);
+}
+
+.site-error-card .site-message-icon {
+  color: var(--accent-rose);
+}
+
+.site-error-card .welcome-cta {
+  margin-top: 0.25rem;
+}
+
+/* Print-friendly reader */
+@media print {
+  @page {
+    margin: 1.4cm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    scroll-behavior: auto !important;
+  }
+
+  .masthead,
+  .skip-link,
+  .sidebar,
+  .sidebar-backdrop,
+  .site-breadcrumb,
+  .app-footer,
+  .reader-progress,
+  .reader-toolbar,
+  .reader-mobile-bar,
+  .reader-bottom-nav,
+  .reader-work-nav,
+  .reader-section-nav,
+  .reader-section-jump,
+  .toc-toolbar,
+  .browse-actions,
+  .hub-hero-section,
+  .hub-continue-section,
+  .hub-search-bar,
+  .hub-quick-links,
+  .welcome-cta-row,
+  .search-page-form,
+  .search-suggestions-row,
+  .list-more-row,
+  .section-collapse-btn,
+  .line-anchor-btn,
+  .kafi-star-btn,
+  .word-popover,
+  .word-click-hint,
+  .shortcuts-dialog,
+  .toast-notice,
+  .back-to-top-btn,
+  .site-message-card button,
+  .reader-extra-actions,
+  .poem-extra-actions {
+    display: none !important;
+  }
+
+  .site-main,
+  #poet-workspace-view,
+  .main-reader,
+  .library-page-view,
+  .hub-view-container,
+  .poem-view,
+  .poem-view.active {
+    display: block !important;
+    position: static !important;
+    width: auto !important;
+    max-width: none !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    visibility: visible !important;
+    transform: none !important;
+  }
+
+  .reader-card,
+  .poem-header-card,
+  .verse-group-card,
+  .gloss-block,
+  .line-translation-block,
+  .translation-block,
+  .search-result-card,
+  .toc-row,
+  .browse-item-card,
+  .poet-card,
+  .sacred-stotram-section,
+  .welcome-card,
+  .site-loading-state,
+  .site-message-card,
+  .empty-state {
+    background: #fff !important;
+    color: #000 !important;
+    border: 1px solid #bbb !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .poem-title-dev,
+  .poem-title-en,
+  .section-badge,
+  .original-text-line,
+  .verse-devanagari,
+  .gloss-line,
+  .line-translation-text,
+  .translation-verse,
+  .commentary-content,
+  .poem-header-card *,
+  .reader-card *,
+  .search-result-card *,
+  .toc-row *,
+  .browse-item-card *,
+  .poet-card * {
+    color: #000 !important;
+    text-shadow: none !important;
+  }
+
+  .g-word {
+    border-bottom: none !important;
+    background: none !important;
+    padding: 0 !important;
+    color: #000 !important;
+  }
+
+  a,
+  a:visited {
+    color: #000 !important;
+    text-decoration: underline;
+  }
+
+  .page-break {
+    break-before: page;
+  }
+}
+
+/* Touch target sizing for coarse pointers and small screens */
+@media (pointer: coarse), (max-width: 850px) {
+  .icon-btn,
+  .header-actions .text-btn,
+  .shortcuts-help-btn,
+  .wp-close-btn,
+  .shortcuts-close-btn,
+  .mobile-bar-btn,
+  .nav-prev-btn,
+  .nav-next-btn,
+  .nav-work-btn,
+  .secondary-cta,
+  .welcome-cta,
+  .small-cta,
+  .sidebar-hub-btn,
+  .sidebar-collapse-btn,
+  .sidebar-close-btn,
+  .sidebar-search-clear,
+  .sidebar-jump-btn,
+  .kafi-star-btn,
+  .line-anchor-btn,
+  .section-collapse-btn,
+  .back-to-top-btn,
+  .toc-bookmark-btn,
+  .copy-poem-btn,
+  .bookmark-toggle-btn,
+  .ctrl-btn,
+  .reader-section-link,
+  .view-tab,
+  .sidebar-genre-select,
+  .search-page-input,
+  .search-page-form select,
+  .sidebar-search-input,
+  .toc-jump-input,
+  .toc-jump-input + .secondary-cta,
+  .filter-pill,
+  .hub-quick-links a,
+  .hub-search-submit,
+  .suggested-queries a,
+  .search-suggestions-row a {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .kafi-star-btn,
+  .line-anchor-btn,
+  .sidebar-search-clear,
+  .wp-close-btn,
+  .shortcuts-close-btn {
+    min-width: 44px;
+    min-height: 44px;
+    width: auto;
+    height: auto;
+    padding: 0.45rem;
+  }
+
+  .kafi-item,
+  .toc-row,
+  .browse-item-card,
+  .search-result-card {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .bg-stotra-nav-link,
+  .bg-filter-btn,
+  .bg-jump-link {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .shortcuts-card {
+    padding: 1.15rem 1rem;
+  }
+
+  .shortcuts-list > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
+
+  .shortcuts-list dd {
+    text-align: left;
   }
 }
 

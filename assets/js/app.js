@@ -74,6 +74,7 @@
   const SIDEBAR_BATCH = 30;
   const COLLECTION_BATCH = 30;
   const SIDEBAR_SEARCH_DEBOUNCE = 200;
+  const TOC_SEARCH_DEBOUNCE = 200;
   const VALID_VIEW_MODES = ['all', 'verses', 'gloss', 'trans'];
   const SEARCH_PAGE_SIZE = 50;
   const SEARCH_SCOPES = ['all', 'original', 'gloss', 'translation', 'commentary'];
@@ -275,6 +276,7 @@
     collectionLimit: COLLECTION_BATCH,
     sidebarSearchTimer: null,
     sidebarScrollTimer: null,
+    tocSearchTimer: null,
     jumpHighlightUid: null,
     sidebarStateMap: readSidebarStateMap(),
     routePrev: null,
@@ -282,6 +284,74 @@
     lastFocusBeforeDrawer: null,
     pendingSidebarScroll: null
   };
+
+  let wordPopoverReturnFocus = null;
+  let shortcutsReturnFocus = null;
+
+  function prefersReducedMotion() {
+    try {
+      return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function smoothBehavior() {
+    return prefersReducedMotion() ? 'auto' : 'smooth';
+  }
+
+  function isEditableTarget(target) {
+    if (!target) return false;
+    const tag = target.tagName ? target.tagName.toLowerCase() : '';
+    return tag === 'input' || tag === 'textarea' || tag === 'select' || Boolean(target.isContentEditable);
+  }
+
+  function focusElement(node) {
+    if (!node || typeof node.focus !== 'function') return;
+    try { node.focus({ preventScroll: true }); } catch (_) {
+      try { node.focus(); } catch (__) { /* ignore */ }
+    }
+  }
+
+  function getFocusable(container) {
+    if (!container || typeof container.querySelectorAll !== 'function') return [];
+    try {
+      return Array.from(container.querySelectorAll(
+        'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      )).filter(node => {
+        if (!node || node.hidden) return false;
+        if (typeof node.closest === 'function' && node.closest('[hidden]')) return false;
+        if (typeof node.getClientRects === 'function') {
+          try { return node.getClientRects().length > 0; } catch (_) { /* fall through */ }
+        }
+        return true;
+      });
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function trapFocus(container, event) {
+    const focusable = getFocusable(container);
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    const active = document.activeElement;
+    const inside = Boolean(container && active && (
+      active === container || (typeof container.contains === 'function' && container.contains(active))
+    ));
+    if (event.shiftKey && (active === first || !inside)) {
+      event.preventDefault();
+      focusElement(last);
+    } else if (!event.shiftKey && (active === last || !inside)) {
+      event.preventDefault();
+      focusElement(first);
+    }
+  }
+
+  function loadingStatusHtml(message, extraClass) {
+    return `<div class="site-loading-state${extraClass ? ' ' + extraClass : ''}" role="status" aria-live="polite" aria-busy="true"><span class="site-loading-spinner" aria-hidden="true"></span><span>${escapeHTML(message)}</span></div>`;
+  }
 
   // DOM Elements
   const el = {
@@ -409,6 +479,9 @@
     // Toast & Word Popover
     toast: document.getElementById('toast-notification'),
     toastMsg: document.getElementById('toast-message'),
+    shortcutsHelpBtn: document.getElementById('shortcuts-help-btn'),
+    shortcutsDialog: document.getElementById('shortcuts-dialog'),
+    shortcutsCloseBtn: document.getElementById('shortcuts-close-btn'),
     wordPopover: document.getElementById('word-popover'),
     wpDev: document.getElementById('wp-dev'),
     wpClose: document.getElementById('wp-close'),
@@ -825,7 +898,7 @@
     }
     renderContinueReading();
     setBreadcrumb([]);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: smoothBehavior() });
   }
 
   function showPoetWorkspace(poetId) {
@@ -875,11 +948,11 @@
       renderSidebarList();
     } else {
       if (el.sidebarTabsContainer) {
-        el.sidebarTabsContainer.innerHTML = '<div class="sidebar-loading-line">सूची लोड हो रही है…</div>';
+        el.sidebarTabsContainer.innerHTML = '<div class="sidebar-loading-line" role="status" aria-live="polite" aria-busy="true"><span class="site-loading-spinner" aria-hidden="true"></span><span>सूची लोड हो रही है…</span></div>';
       }
       if (el.filteredCountBadge) el.filteredCountBadge.textContent = 'लोड हो रहा है…';
       if (el.kafiList) {
-        el.kafiList.innerHTML = '<li style="padding:2.5rem 1rem;text-align:center;color:var(--text-faint);font-size:0.9rem;">सूची लोड हो रही है…</li>';
+        el.kafiList.innerHTML = '<li class="sidebar-loading-item" role="status" aria-live="polite" aria-busy="true" style="padding:2.5rem 1rem;text-align:center;color:var(--text-faint);font-size:0.9rem;list-style:none;display:flex;align-items:center;justify-content:center;gap:0.5rem;"><span class="site-loading-spinner" aria-hidden="true"></span><span>सूची लोड हो रही है…</span></li>';
       }
     }
   }
@@ -1483,7 +1556,7 @@
     const itemEl = document.getElementById(`item-${target.uid}`);
     if (itemEl) {
       if (itemEl.scrollIntoView) {
-        try { itemEl.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (_) { itemEl.scrollIntoView(); }
+        try { itemEl.scrollIntoView({ block: 'center', behavior: smoothBehavior() }); } catch (_) { itemEl.scrollIntoView(); }
       }
       if (itemEl.focus) {
         try { itemEl.focus({ preventScroll: true }); } catch (_) { try { itemEl.focus(); } catch (_) {} }
@@ -1762,7 +1835,7 @@
       el.kafiList.querySelectorAll('.kafi-item').forEach(i => i.classList.remove('active'));
     }
     setBreadcrumb([{ label: poet.name, href: `#/${poet.id}/` }]);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: smoothBehavior() });
   }
 
   // Lazy data loading
@@ -1877,8 +1950,8 @@
 
   function showRouteError(message) {
     const html = `
-      <div class="site-message-card">
-        <div class="site-message-icon">⚠️</div>
+      <div class="site-message-card site-error-card" role="alert" aria-live="assertive">
+        <div class="site-message-icon" aria-hidden="true">⚠️</div>
         <h3>डेटा लोड नहीं हो सका</h3>
         <p>${escapeHTML(message || 'कृपया कनेक्शन जांचकर पुनः प्रयास करें।')}</p>
         <button type="button" class="welcome-cta small-cta" id="route-retry-btn">पुनः प्रयास करें</button>
@@ -1894,7 +1967,10 @@
       }
     }
     const retry = document.getElementById('route-retry-btn');
-    if (retry) retry.addEventListener('click', () => handleRoute());
+    if (retry) {
+      retry.addEventListener('click', () => handleRoute());
+      focusElement(retry);
+    }
   }
 
   function buildCompositionRecord(rec, compIndex) {
@@ -2048,7 +2124,7 @@
       if (saveKey && Number(state.readerScrollMap[saveKey]) > 0) {
         restoreReaderScrollForCurrent();
       } else {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: smoothBehavior() });
       }
     }
   }
@@ -2145,7 +2221,7 @@
       { label: poet.name, href: `#/${poetId}/` },
       { label: genreMeta.label, href: null }
     ]);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: smoothBehavior() });
   }
 
   function showCollectionToc(poetId, item, params) {
@@ -2221,6 +2297,10 @@
     const input = document.getElementById('toc-search-input');
     let limit = 60;
     let currentQuery = '';
+    if (state.tocSearchTimer) {
+      clearTimeout(state.tocSearchTimer);
+      state.tocSearchTimer = null;
+    }
 
     function filteredToc() {
       const q = foldSearchText(currentQuery.trim());
@@ -2269,9 +2349,25 @@
 
     if (input) {
       setElementEventAction(input, 'input', 'oninput', () => {
-        currentQuery = input.value;
-        limit = 60;
-        renderToc();
+        if (state.tocSearchTimer) {
+          clearTimeout(state.tocSearchTimer);
+          state.tocSearchTimer = null;
+        }
+        const nextValue = String(input.value || '');
+        if (!nextValue.trim()) {
+          currentQuery = '';
+          limit = 60;
+          renderToc();
+          return;
+        }
+        state.tocSearchTimer = setTimeout(() => {
+          state.tocSearchTimer = null;
+          const liveInput = document.getElementById('toc-search-input');
+          if (liveInput !== input) return;
+          currentQuery = nextValue;
+          limit = 60;
+          renderToc();
+        }, TOC_SEARCH_DEBOUNCE);
       });
     }
 
@@ -2319,7 +2415,7 @@
       { label: genreLabel, href: genreHash(poetId, item.genre) },
       { label: item.title, href: null }
     ]);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: smoothBehavior() });
   }
 
   // Library pages (search / bookmarks / recent)
@@ -2884,21 +2980,31 @@
     const hasQuery = terms.length > 0;
 
     state.currentRouteType = 'library';
-    showLibraryPageShell(`<div class="empty-state">खोज तैयार हो रही है…</div>`);
+    showLibraryPageShell(loadingStatusHtml('खोज तैयार हो रही है…'));
     setBreadcrumb([{ label: 'खोज', href: null }]);
 
-    return ensureAllManifestsLoaded()
-      .then(() => {
-        if (token !== state.routeToken) return null;
-        if (!hasQuery) return null;
-        const poetIds = poetFilter === 'stotras'
-          ? []
-          : (poetFilter ? (POET_META[poetFilter] ? [poetFilter] : []) : POET_ORDER);
-        const loads = poetIds.map(poetId => ensurePoetSearchIndexLoaded(poetId));
-        const needStotras = !poetFilter || poetFilter === 'stotras';
-        if (needStotras) loads.push(ensureStotraSearchIndexLoaded());
-        return Promise.all(loads);
-      })
+    const hasCriteria = Boolean(hasQuery || poetFilter || genreFilter || workFilter);
+    const requestedPoetIds = poetFilter === 'stotras'
+      ? []
+      : (poetFilter ? (POET_META[poetFilter] ? [poetFilter] : []) : POET_ORDER);
+    const includeStotras = (!poetFilter || poetFilter === 'stotras') && !genreFilter;
+
+    let loads = [];
+    if (hasQuery) {
+      requestedPoetIds.forEach(poetId => {
+        loads.push(ensureManifestLoaded(poetId));
+        loads.push(ensurePoetSearchIndexLoaded(poetId));
+      });
+      if (includeStotras) loads.push(ensureStotraSearchIndexLoaded());
+    } else if (hasCriteria && poetFilter !== 'stotras') {
+      // Metadata-only filtering needs manifests (all poets if unfiltered,
+      // or just the selected poet). The stotra catalog is already in memory.
+      requestedPoetIds.forEach(poetId => {
+        loads.push(ensureManifestLoaded(poetId));
+      });
+    }
+
+    return Promise.all(loads)
       .then(() => {
         if (token !== state.routeToken) return;
 
@@ -2921,7 +3027,6 @@
           <option value="${escapeHTML(value)}" ${value === scope ? 'selected' : ''}>${escapeHTML(SEARCH_SCOPE_LABELS[value] || value)}</option>
         `).join('');
 
-        const hasCriteria = Boolean(hasQuery || poetFilter || genreFilter || workFilter);
         const filters = { poet: poetFilter, genre: genreFilter, work: workFilter };
         const results = !hasCriteria
           ? []
@@ -3047,7 +3152,7 @@
 
   function showBookmarksPage(token) {
     state.currentRouteType = 'library';
-    showLibraryPageShell(`<div class="empty-state">पसंदीदा रचनाएं लोड हो रही हैं…</div>`);
+    showLibraryPageShell(loadingStatusHtml('पसंदीदा रचनाएं लोड हो रही हैं…'));
     setBreadcrumb([{ label: 'पसंदीदा', href: null }]);
 
     return ensureAllManifestsLoaded()
@@ -3835,7 +3940,7 @@
     } catch (_) { /* ignore */ }
     const target = Math.max(0, (Number(window.scrollY || 0) || 0) + top - 155);
     if (typeof window.scrollTo === 'function') {
-      try { window.scrollTo({ top: target, behavior: 'smooth' }); } catch (_) { try { window.scrollTo(0, target); } catch (__) { /* ignore */ } }
+      try { window.scrollTo({ top: target, behavior: smoothBehavior() }); } catch (_) { try { window.scrollTo(0, target); } catch (__) { /* ignore */ } }
     }
     setActiveReaderSection(sectionId);
   }
@@ -3891,7 +3996,7 @@
     const scrollTarget = () => {
       if (!target.scrollIntoView) return;
       try {
-        target.scrollIntoView({ block: 'center', behavior: options && options.instant ? 'auto' : 'smooth' });
+        target.scrollIntoView({ block: 'center', behavior: options && options.instant ? 'auto' : smoothBehavior() });
       } catch (_) {
         try { target.scrollIntoView(); } catch (__) { /* ignore */ }
       }
@@ -4213,7 +4318,11 @@
   function syncViewModeTabs() {
     if (!el.viewModeTabs || !el.viewModeTabs.length) return;
     el.viewModeTabs.forEach(tab => {
-      tab.classList.toggle('active', tab.dataset.mode === state.viewMode);
+      const active = tab.dataset.mode === state.viewMode;
+      tab.classList.toggle('active', active);
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      tab.setAttribute('tabindex', active ? '0' : '-1');
     });
   }
 
@@ -4568,11 +4677,45 @@
     pop.style.top = `${top}px`;
   }
 
-  function hideWordPopover() {
+  function isWordPopoverOpen() {
+    return Boolean(el.wordPopover && !el.wordPopover.hidden);
+  }
+
+  function isShortcutsDialogOpen() {
+    return Boolean(el.shortcutsDialog && !el.shortcutsDialog.hidden);
+  }
+
+  function openShortcutsDialog() {
+    if (!el.shortcutsDialog) return;
+    shortcutsReturnFocus = document.activeElement || el.shortcutsHelpBtn || null;
+    el.shortcutsDialog.hidden = false;
+    if (el.shortcutsHelpBtn) el.shortcutsHelpBtn.setAttribute('aria-expanded', 'true');
+    focusElement(el.shortcutsCloseBtn || getFocusable(el.shortcutsDialog)[0]);
+  }
+
+  function closeShortcutsDialog() {
+    if (!el.shortcutsDialog || el.shortcutsDialog.hidden) return;
+    el.shortcutsDialog.hidden = true;
+    if (el.shortcutsHelpBtn) el.shortcutsHelpBtn.setAttribute('aria-expanded', 'false');
+    focusElement(shortcutsReturnFocus || el.shortcutsHelpBtn);
+    shortcutsReturnFocus = null;
+  }
+
+  function hideWordPopover(options) {
+    const wasOpen = isWordPopoverOpen();
+    const focusInside = Boolean(wasOpen && el.wordPopover && document.activeElement && (
+      document.activeElement === el.wordPopover ||
+      (typeof el.wordPopover.contains === 'function' && el.wordPopover.contains(document.activeElement))
+    ));
+    const restoreTarget = state.activeWordEl || wordPopoverReturnFocus;
     if (el.wordPopover) el.wordPopover.hidden = true;
     if (state.activeWordEl) {
       state.activeWordEl.classList.remove('active-word');
       state.activeWordEl = null;
+    }
+    wordPopoverReturnFocus = null;
+    if (wasOpen && focusInside && (!options || options.restoreFocus !== false)) {
+      focusElement(restoreTarget);
     }
   }
 
@@ -4584,6 +4727,8 @@
       hideWordPopover();
       return;
     }
+    const wasOpen = isWordPopoverOpen();
+    if (!wasOpen) wordPopoverReturnFocus = document.activeElement || anchorEl;
 
     const word = anchorEl.dataset.word || anchorEl.textContent.trim();
     const lineIdx = parseInt(anchorEl.dataset.lineIdx || '-1', 10);
@@ -4666,6 +4811,7 @@
 
     el.wordPopover.hidden = false;
     positionWordPopover(anchorEl);
+    focusElement(el.wpClose || getFocusable(el.wordPopover)[0]);
   }
 
   function escapeHTML(str) {
@@ -4945,6 +5091,21 @@
       });
     }
 
+    if (el.shortcutsHelpBtn) {
+      el.shortcutsHelpBtn.addEventListener('click', () => {
+        if (isShortcutsDialogOpen()) closeShortcutsDialog();
+        else openShortcutsDialog();
+      });
+    }
+    if (el.shortcutsCloseBtn) {
+      el.shortcutsCloseBtn.addEventListener('click', closeShortcutsDialog);
+    }
+    if (el.shortcutsDialog) {
+      el.shortcutsDialog.addEventListener('click', (e) => {
+        if (e.target === el.shortcutsDialog) closeShortcutsDialog();
+      });
+    }
+
     document.addEventListener('click', (e) => {
       if (!el.wordPopover || el.wordPopover.hidden) return;
       if (!el.wordPopover.contains(e.target) && !e.target.closest('.g-word')) {
@@ -4992,8 +5153,49 @@
       });
     }
 
-    // Keyboard shortcut / for search, Escape closes popover or mobile drawer
+    // Keyboard shortcuts: dialog/popover traps, / and Ctrl/Cmd+K search, ? help, Esc close
+    function focusGlobalSearch() {
+      if (state.currentRouteType === 'hub' && el.hubSearchInput) {
+        el.hubSearchInput.focus();
+      } else if (state.currentRouteType === 'poet' && state.currentPoet) {
+        if (window.innerWidth <= 850) {
+          openMobileSidebar();
+          if (el.sidebarSearchInput) setTimeout(() => focusElement(el.sidebarSearchInput), 120);
+        } else if (el.searchInput) {
+          el.searchInput.focus();
+        }
+      } else {
+        const pageSearch = document.getElementById('search-page-input');
+        if (pageSearch) pageSearch.focus();
+        else if (el.searchInput) el.searchInput.focus();
+      }
+    }
+
     window.addEventListener('keydown', (e) => {
+      if (isShortcutsDialogOpen()) {
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          closeShortcutsDialog();
+          return;
+        }
+        if (e.key === 'Tab') {
+          trapFocus(el.shortcutsDialog, e);
+          return;
+        }
+        return;
+      }
+      if (isWordPopoverOpen()) {
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          hideWordPopover();
+          return;
+        }
+        if (e.key === 'Tab') {
+          trapFocus(el.wordPopover, e);
+          return;
+        }
+        return;
+      }
       if (e.key === 'Tab' && state.mobileDrawerOpen) {
         const focusable = getSidebarFocusable();
         if (focusable.length) {
@@ -5015,10 +5217,6 @@
         return;
       }
       if (e.key === 'Escape') {
-        if (el.wordPopover && !el.wordPopover.hidden) {
-          hideWordPopover();
-          return;
-        }
         if (el.sidebar && el.sidebar.classList.contains('mobile-open')) {
           closeMobileSidebar();
           return;
@@ -5029,33 +5227,21 @@
         }
         return;
       }
-      if (e.key !== '/') return;
-      const active = document.activeElement;
-      const tag = active && active.tagName ? active.tagName.toLowerCase() : '';
-      if (tag === 'input' || tag === 'textarea' || tag === 'select' || (active && active.isContentEditable)) return;
-
-      if (state.currentRouteType === 'hub' && el.hubSearchInput) {
+      if ((e.ctrlKey || e.metaKey) && !e.altKey && String(e.key || '').toLowerCase() === 'k') {
         e.preventDefault();
-        el.hubSearchInput.focus();
-      } else if (state.currentRouteType === 'poet' && state.currentPoet) {
-        if (window.innerWidth <= 850) {
-          e.preventDefault();
-          openMobileSidebar();
-          if (el.sidebarSearchInput) setTimeout(() => el.sidebarSearchInput.focus({ preventScroll: true }), 120);
-        } else if (el.searchInput) {
-          e.preventDefault();
-          el.searchInput.focus();
-        }
-      } else {
-        const pageSearch = document.getElementById('search-page-input');
-        if (pageSearch) {
-          e.preventDefault();
-          pageSearch.focus();
-        } else if (el.searchInput) {
-          e.preventDefault();
-          el.searchInput.focus();
-        }
+        focusGlobalSearch();
+        return;
       }
+      if (isEditableTarget(document.activeElement)) return;
+      if (e.key === '?') {
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        e.preventDefault();
+        openShortcutsDialog();
+        return;
+      }
+      if (e.key !== '/') return;
+      e.preventDefault();
+      focusGlobalSearch();
     });
 
     // Back to top button
@@ -5066,7 +5252,7 @@
       window.addEventListener('scroll', updateBackToTop, { passive: true });
       updateBackToTop();
       el.backToTopBtn.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: smoothBehavior() });
       });
     }
 
@@ -5190,13 +5376,24 @@
       });
     }
 
-    // View Mode Tabs (All / Verses / Gloss / Trans)
+    // View Mode Tabs (All / Verses / Gloss / Trans) with roving tabindex
     if (el.viewModeTabs && el.viewModeTabs.length) {
-      el.viewModeTabs.forEach(tab => {
+      const tabs = Array.from(el.viewModeTabs);
+      tabs.forEach((tab, index) => {
         tab.addEventListener('click', () => {
-          el.viewModeTabs.forEach(t => t.classList.remove('active'));
-          tab.classList.add('active');
           applyViewMode(tab.dataset.mode);
+        });
+        tab.addEventListener('keydown', (e) => {
+          let nextIndex = -1;
+          if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+          else if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') nextIndex = 0;
+          else if (e.key === 'End') nextIndex = tabs.length - 1;
+          else return;
+          e.preventDefault();
+          const target = tabs[nextIndex];
+          applyViewMode(target.dataset.mode);
+          focusElement(target);
         });
       });
     }
@@ -5251,6 +5448,9 @@
   };
 
   function init() {
+    if (el.wordPopover) el.wordPopover.hidden = true;
+    if (el.shortcutsDialog) el.shortcutsDialog.hidden = true;
+    if (el.shortcutsHelpBtn) el.shortcutsHelpBtn.setAttribute('aria-expanded', 'false');
     applyTheme(state.theme);
     setFontScale(state.fontScale, false);
     syncViewModeTabs();
