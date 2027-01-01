@@ -871,3 +871,13 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Files changed: `docs/NAMDEV_AUDIT_REPORT.md`, `README.md`, `AGENTS.md`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Verification: `state.py --validate`, `git diff --check` clean; no corpus/code/site files changed.
 - State: step `8.2` completed via `state.complete_step` + `state.save_state`; next step `8.3` (final review checkpoint and milestone record).
+
+## Final Milestone Record — Step 8.3 (ALL PHASES 0–8 COMPLETE)
+
+- Finalized timestamp: `2027-01-01T13:55:00Z`
+- Overall status: **`done` (`38/38` completed steps across Phases 0–8)**; awaiting final user acceptance.
+- Final site totals: **`7` poets, `3` classical stotras, `2,023` works, `5,426` compositions, `29,703` lines, `2,030` generated site files (`60,135,553` B), `45` Markdown editions.**
+- Sant Namdev (`sant-namdev`): **`331` unique works / `331` compositions / `2,465` lines** (`61` SGGS shabads, `100` Marathi abhangs, `170` Hindi *Padavali* pads; `39` duplicate reprints + `21` recension variants linked; `0` excluded; Vol. 4 appendix omitted pending PD witness).
+- Quality & invariance: **`0` audit defects** (`audit_all_translations.py --strict`: `7/7` PASS, `2,023/2,023` works), **`23/23`** existing six-poet + three-stotra SHA-256 invariance identical, **`11/11`** shard byte budgets PASS, **`6/6`** `publish.py` & **`12/12`** `build_site_data.py` 2× rebuild determinism PASS, **`52/52`** unit tests PASS, **`7/7`** Node.js shard smoke tests PASS, **`0` forbidden tracked artifacts**, **`0` unresolved open anomalies**.
+- Milestone commit chain on `origin/main` (since `47114b0`): Phase 0 (`3395f09..3c7abd5`), Phase 1 (`c62bb06..78237ac`), Phase 2 (`dd83e79..16ab9f3`), Phase 3 (`dfacadc..9c2a966`), Phase 4 (`b86aa05..e0823f5`), Phase 5 (`dc3fdad..c75701c`), Phase 6 (`33a9376..837a3c0`), Phase 7 (`6e5823c..ac8cd0f`), Phase 8 (`7e03717`, `4167cd1`, and this final Step `8.3` milestone commit).
+- Audit report: `docs/NAMDEV_AUDIT_REPORT.md`.

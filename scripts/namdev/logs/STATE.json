@@ -3,7 +3,7 @@
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "8",
   "current_step": "8.3",
-  "status": "pending",
+  "status": "done",
   "completed_steps": [
     "0.1",
     "0.2",
@@ -41,7 +41,8 @@
     "7.4",
     "7.5",
     "8.1",
-    "8.2"
+    "8.2",
+    "8.3"
   ],
   "blocked": {
     "step": null,
@@ -51,7 +52,7 @@
   "last_gate": {
     "command": "python3 scripts/namdev/state.py --validate && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:54:50Z"
+    "finished_at": "2027-01-01T13:55:17Z"
   },
   "metrics": {
     "baseline": {
@@ -419,9 +420,12 @@
     "forbidden_tracked_artifacts": 0,
     "audit_report_written": "docs/NAMDEV_AUDIT_REPORT.md",
     "readme_updated": true,
-    "agents_updated": true
+    "agents_updated": true,
+    "all_phases_complete": true,
+    "completed_total_steps": 38,
+    "release_report": "docs/NAMDEV_AUDIT_REPORT.md"
   },
-  "next_action": "Finalize Step 8.3 milestone record and await user acceptance",
-  "resume_hint": "Step 8.2 complete: docs/NAMDEV_AUDIT_REPORT.md, README.md, and AGENTS.md updated for 7 poets / 2,023 works. Proceeding to final Step 8.3 milestone record.",
-  "last_updated": "2027-01-01T13:54:50Z"
+  "next_action": "All phases 0-8 complete (38/38); awaiting final user acceptance",
+  "resume_hint": "COMPLETE: Sant Namdev (331 works / 2,465 lines) ingested, audited, published, sharded, integrated, and documented (7 poets / 3 stotras / 2,023 works / 5,426 compositions / 29,703 lines). See docs/NAMDEV_AUDIT_REPORT.md.",
+  "last_updated": "2027-01-01T13:55:17Z"
 }
