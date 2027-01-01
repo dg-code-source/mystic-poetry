@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "4",
-  "current_step": "4.2",
+  "current_step": "4.3",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -22,7 +22,8 @@
     "3.2",
     "3.3",
     "3.4",
-    "4.1"
+    "4.1",
+    "4.2"
   ],
   "blocked": {
     "step": null,
@@ -30,9 +31,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "copy/hash-verify 1970 OCR witnesses + audit_guard.py --hygiene --provenance (11/11) && state.py --validate && unittest discover (43/43) && git diff --check",
+    "command": "py_compile parse_padavali.py && parse_padavali.py --check && audit_guard.py --hygiene --provenance (11/11) && state.py --validate && unittest discover (43/43) && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:56:05Z"
+    "finished_at": "2027-01-01T11:59:29Z"
   },
   "metrics": {
     "baseline": {
@@ -81,7 +82,7 @@
       "tracked_source_snapshots": 0
     },
     "anomalies": {
-      "total": 21,
+      "total": 23,
       "open_rows": 3,
       "open_unresolved": 0,
       "resolved_by_update": [
@@ -89,7 +90,7 @@
         "ANOM-0.2-004->ANOM-4.1-001",
         "ANOM-0.2-005->ANOM-4.1-002"
       ],
-      "accepted": 14,
+      "accepted": 16,
       "resolved": 3,
       "excluded": 1,
       "unresolved_ids": []
@@ -303,9 +304,20 @@
       "provenance_entries_total": 11,
       "provenance_locked": 4,
       "provenance_ephemeral": 7
+    },
+    "step_4_2": {
+      "timestamp": "2027-01-01T11:59:29Z",
+      "padavali_raw_sha256": "a2be77528e8f56e13c2685054e6f29d5cd5c87626b34de76ac4db47e6e5057df",
+      "padavali_raw_bytes": 446701,
+      "pads": 230,
+      "lines": 1533,
+      "header_repairs": 12,
+      "stripped_noise_lines": 170,
+      "editorial_leaks": 0,
+      "appendix_v4_records": 0
     }
   },
-  "next_action": "Execute step 4.2 — Extract Hindi Padavali pads into data/namdev/raw/padavali.json",
-  "resume_hint": "Step 4.1 complete: both 1970 Shri Namdev Gatha OCR witnesses locked in gitignored data/namdev/.cache/ (SantNamdev_202406_djvu.txt primary lines 38221-41465, 230 candidate headers [2108]-[2337]; SantNamdev_djvu.txt secondary lines 41331-44622). Vol. 4 appendix omitted per user approval (ANOM-4.1-002). Next: Step 4.2 extraction into data/namdev/raw/padavali.json.",
-  "last_updated": "2027-01-01T11:56:05Z"
+  "next_action": "Execute step 4.3 — OCR/transcription repair pipeline (data/namdev/repair_map.json)",
+  "resume_hint": "Step 4.2 complete: data/namdev/raw/padavali.json (230 pads [2108]-[2337], 1533 lines, sha256 a2be7752...57df, 0 header leaks); padavali_v4_appendix.json stays empty omitted sentinel. Next: Step 4.3 OCR repair map & tests.",
+  "last_updated": "2027-01-01T11:59:29Z"
 }
