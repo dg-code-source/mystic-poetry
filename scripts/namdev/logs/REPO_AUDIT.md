@@ -861,3 +861,13 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
   - Note: `audit_all_translations.py --strict --summary` and `verify_entire_archive.py` verified **`PASS (7 passed, 0 failed)`** at Step `7.5` (`ac8cd0f`), with zero corpus/data changes since.
 - Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - State: step `8.1` completed via `state.complete_step` + `state.save_state`; next step `8.2` (documentation and `docs/NAMDEV_AUDIT_REPORT.md`).
+
+### 2027-01-01 — Step 8.2: Documentation and release report (`docs/NAMDEV_AUDIT_REPORT.md`, `README.md`, `AGENTS.md`)
+
+- Actions:
+  - Authored `docs/NAMDEV_AUDIT_REPORT.md` summarizing source families & SHA-256 locks, frozen `391 -> 331` census & reconciliation, translation/gloss/commentary quality metrics, sharded byte budgets (`11/11` PASS), `23/23` six-poet + stotra invariance, anomalies ledger (`26` rows, `0` unresolved open gaps), verification evidence, residual decisions, and milestone commits.
+  - Updated `README.md` to `7 poets + 3 stotras / 2,023 works / 5,426 compositions / 29,703 lines`, added `भाग 6: संत नामदेव (331 Unique Works)` with all 3 Markdown links, and added the Sant Namdev rebuild pipeline commands.
+  - Updated `AGENTS.md` canonical counts (`2,023` site works), `node` availability note, and Key Files references (`docs/NAMDEV_AUDIT_REPORT.md`, `data/namdev/`, `content/namdev/`, `scripts/audit_all_translations.py`, `verify_site_structure.py`, `verify_namdev.py`).
+- Files changed: `docs/NAMDEV_AUDIT_REPORT.md`, `README.md`, `AGENTS.md`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Verification: `state.py --validate`, `git diff --check` clean; no corpus/code/site files changed.
+- State: step `8.2` completed via `state.complete_step` + `state.save_state`; next step `8.3` (final review checkpoint and milestone record).

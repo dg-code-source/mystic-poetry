@@ -1,14 +1,14 @@
 # रहस्यवादी काव्य महाकोश (Mystic Poetry Archive)
-## The Grand Scholarly Trilingual Compendium of Indian Mystic Traditions (1,692 Works · 5,095 Compositions · 27,238 Lines)
+## The Grand Scholarly Trilingual Compendium of Indian Mystic Traditions (2,023 Works · 5,426 Compositions · 29,703 Lines)
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Portal-Mystic_Poetry_Hub-f59e0b?style=for-the-badge&logo=github)](https://dg-code-source.github.io/mystic-poetry/)
-[![Total Works](https://img.shields.io/badge/Site_Works-1%2C692_%7C_5%2C095_Compositions-10b981?style=for-the-badge)](#)
+[![Total Works](https://img.shields.io/badge/Site_Works-2%2C023_%7C_5%2C426_Compositions-10b981?style=for-the-badge)](#)
 [![Trilingual Dimensions](https://img.shields.io/badge/Trilingual-Devanagari_%7C_Hindi_%7C_English-3b82f6?style=for-the-badge)](#)
 
 भारतीय उपमहाद्वीप के अमर सूफी दर्शन, निर्गुण भक्ति और समतावादी चेतना के महानतम संतों की अमर वाणी का प्रामाणिक, त्रिभाषी और दार्शनिक शोध महाकोश।
 
 🌐 **लाइव इंटरैक्टिव वेब पोर्टल (Live Grand Heritage Hub)**: [https://dg-code-source.github.io/mystic-poetry/](https://dg-code-source.github.io/mystic-poetry/)  
-*(सम्पूर्ण साइट: 1,692 कार्य / 5,095 रचनाएँ / 27,238 पंक्तियाँ; शास्त्रीय संकलन 1,674 कार्य — संत सामी के 18 अध्याय/2,238 श्लोक एवं 3 स्तोत्र सहित — त्वरित खोज, पद-वार शब्दार्थ, छंदोबद्ध काव्यात्मक अनुवाद, दार्शनिक मीमांसा, डार्क/लाइट थीम एवं बुकमार्क संग्रह सहित)*
+*(सम्पूर्ण साइट: 2,023 कार्य / 5,426 रचनाएँ / 29,703 पंक्तियाँ — 7 कवि: बुल्ले शाह, रविदास, शेख फरीद, मीराबाई, कबीर, सामी एवं संत नामदेव + 3 स्तोत्र — त्वरित खोज, पद-वार शब्दार्थ, छंदोबद्ध काव्यात्मक अनुवाद, दार्शनिक मीमांसा, डार्क/लाइट थीम एवं बुकमार्क संग्रह सहित)*
 
 ---
 
@@ -22,8 +22,8 @@
 | **संत शिरोमणि मीराबाई** | 1498–1547 | माधुर्य भाव, प्रेम-भक्ति | **418** | [Sant_Mirabai_Padavali_Trilingual.md](content/meerabai/Sant_Mirabai_Padavali_Trilingual.md) |
 | **संत कबीर दास** | 1398–1518 | निर्गुण ज्ञानमार्गी, सधुक्कड़ी | **563** | [Sant_Kabir_Shabad_Trilingual.md](content/kabir/Sant_Kabir_Shabad_Trilingual.md) |
 | **संत सामी** | 17वीं शताब्दी | सिंधी वेदान्त, सूफी-भक्ति | **18 अध्याय / 2,238 श्लोक** | [content/saami/](content/saami/) |
-| **कुल शास्त्रीय संकलन (Classical Archive)** | — | — | **1,674** | **18+ शोध ग्रंथ उपलब्ध** |
-| **सम्पूर्ण साइट (Site Total)** | — | — | **1,692 कार्य · 5,095 रचनाएँ · 27,238 पंक्तियाँ** | **6 कवि + 3 स्तोत्र** (भज गोविन्दम्, शुद्धोऽसि बुद्धोऽसि, श्री हनुमान चालीसा) |
+| **संत नामदेव** | 1270–1350 | वारकरी एवं निर्गुण संत भक्ति | **331 (2,465 पंक्तियाँ)** | [content/namdev/](content/namdev/) |
+| **सम्पूर्ण साइट (Site Total)** | — | — | **2,023 कार्य · 5,426 रचनाएँ · 29,703 पंक्तियाँ** | **7 कवि + 3 स्तोत्र** (भज गोविन्दम्, शुद्धोऽसि बुद्धोऽसि, श्री हनुमान चालीसा) |
 
 ---
 
@@ -94,6 +94,19 @@
 
 ---
 
+## 🙏 भाग 6: संत नामदेव (Sant Namdev — 331 Unique Works · 2,465 Lines)
+
+13वीं–14वीं सदी के शिरोमणि वारकरी एवं निर्गुण संत कवि, जिनकी वाणी महाराष्ट्र की अभंग-परंपरा और उत्तर भारत की संत-भाषा को जोड़ती है। प्रकाशित **331 अद्वितीय कार्य** (`391` स्रोत अभिलेखों में `39` पुनरावृत्तियाँ व `21` पाठांतर संबद्ध; खंड 4 परिशिष्ट साक्षी अप्राप्त होने से अनुपस्थित), नवनिर्मित शब्दार्थ/अनुवाद/मीमांसा (`authored_fresh`) एवं शार्डेड साइट लोडिंग सहित:
+
+### 📚 त्रिभाषी नामदेव वाङ्मय ग्रंथ (Trilingual Namdev Editions)
+1. **[Sant_Namdev_Shabad_Trilingual.md](content/namdev/Sant_Namdev_Shabad_Trilingual.md)** — **61 आदि ग्रंथ शब्द** (18 राग, 33 अंग; देवनागरी व गुरमुखी साक्षी सहित; 699 पंक्तियाँ)
+2. **[Sant_Namdev_Abhang_Trilingual.md](content/namdev/Sant_Namdev_Abhang_Trilingual.md)** — **100 मराठी अभंग** (विकिस्रोत आंशिक साक्षी `revid=173076`; अभंग 82 मूल में अधूरा; 710 पंक्तियाँ)
+3. **[Sant_Namdev_Padavali_Trilingual.md](content/namdev/Sant_Namdev_Padavali_Trilingual.md)** — **170 हिंदी पदावली पद** (1970 *श्रीनामदेव गाथा* पृ. 805–872 से समन्वित; 1,056 पंक्तियाँ)
+
+ऑडिट रिपोर्ट: [docs/NAMDEV_AUDIT_REPORT.md](docs/NAMDEV_AUDIT_REPORT.md)
+
+---
+
 ## 🔮 आगामी विस्तार (Future Mystic Editions)
 
 - **गुरु नानक देव जी (Guru Nanak Dev Ji, 1469–1539)**: जपुजी साहिब, आसा दी वार, सिद्ध गोष्ठ
@@ -109,7 +122,7 @@
 - **Strict Verification Standards**:
   - English Verse & English Gloss Definitions: **0 Devanagari characters** (Regex `[\u0900-\u097F]` strict check)
   - Hindi Gloss Definitions: **0 Self-repeating words** (Clean distinctive synonyms)
-  - 100% translation coverage across all 1,692 site works / 5,095 compositions / 27,238 lines (1,674-work classical archive + Sant Saami + 3 stotras; Kabir 563 works / 1,746 compositions / 7,752 lines)
+  - 100% translation coverage across all 2,023 site works / 5,426 compositions / 29,703 lines (7 poets + 3 stotras; Kabir 563 works / 1,746 compositions / 7,752 lines; Namdev 331 works / 2,465 lines)
 - **Auditing Suite**: `python3 scripts/audit_all_translations.py --summary`, `python3 scripts/verify_entire_archive.py`
 
 ### 🗺️ Site Architecture & Verification
@@ -127,7 +140,24 @@ python3 scripts/audit_all_translations.py --summary
 python3 scripts/verify_entire_archive.py
 ```
 
-- **Canonical manifest counts**: 1,692 site works / 5,095 compositions / 27,238 lines (classical archive 1,674 works; Kabir 563 works / 1,746 compositions / 7,752 lines).
+- **Canonical manifest counts**: 2,023 site works / 5,426 compositions / 29,703 lines (7 poets + 3 stotras; Kabir 563 works / 1,746 compositions / 7,752 lines; Namdev 331 works / 2,465 lines).
+
+### 🔁 Sant Namdev Rebuild Pipeline (`sant-namdev`)
+
+Namdev (331 published works / 2,465 lines, sharded under `data/site/`) is rebuilt deterministically via:
+
+```bash
+python3 scripts/namdev/reconcile.py --check
+python3 scripts/namdev/build_census.py --check
+python3 scripts/namdev/publish.py            # generates data/namdev/* & content/namdev/*.md
+python3 scripts/namdev/publish.py --check
+python3 scripts/site/build_site_data.py      # emits sharded data/site/poets/sant-namdev & search
+python3 scripts/site/verify_site_structure.py
+python3 scripts/namdev/verify_namdev.py --summary
+python3 scripts/namdev/audit_guard.py --hygiene --provenance
+python3 -m unittest discover -s scripts/namdev/tests
+python3 scripts/audit_all_translations.py --strict --summary
+```
 
 ### 🔁 Canonical Kabir Rebuild Pipeline (Option A)
 

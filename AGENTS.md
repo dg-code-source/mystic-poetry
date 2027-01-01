@@ -63,7 +63,7 @@ The state files are the preferred persistent record of progress, rather than rel
 - Prefer fixing source data/lexicons/generators first, then regenerating JS, JSON, and Markdown outputs, rather than hand-editing generated artifacts to pass a check.
 - Preserve original verse text.
 - Avoid placeholders, circular definitions, and Devanagari in English glosses or English translations.
-- Aim for JS/JSON/content parity and canonical manifest counts (1,674 works).
+- Aim for JS/JSON/content parity and canonical manifest counts (2,023 site works / 5,426 compositions / 29,703 lines across 7 poets + 3 stotras; Sant Namdev 331 works / 2,465 lines complete).
 - Kabir structural blank gloss rows (935 `— [...]` markers + 79 headings/notes) are intentional; excluding them from missing-gloss failures helps.
 - Consider running `python3 scripts/audit_all_translations.py --poet <poet>` after each poet rebuild and `git diff --check` before reporting completion.
 - Note: `scripts/audit_all_5_poets.py` and existing per-poet verifiers currently produce false confidence; implementing the whole-site gate in Phase 0 before corpus edits is recommended.
@@ -77,17 +77,17 @@ The state files are the preferred persistent record of progress, rather than rel
 ## Environment
 
 - Working directory: `/mnt/sdcard/Download/code/mystic-poetry`
-- Node/browser test runtime is unavailable locally; Python works for data/logic verification.
+- `node` is available locally for JS syntax (`node --check`) and VM smoke checks; Python works for data/logic verification.
 - Use `python3`; existing scripts assume repo-root-relative paths unless noted (Bulleh legacy scripts under `scripts/bulleh_shah/` have stale paths that can be repaired in Phase 3).
 
 ## Key Files
 
 - Plan: `docs/TRANSLATION_CORRECTION_PLAN.md`
 - Tracker: `docs/TRANSLATION_CORRECTION_TRACKER.md`
-- Namdev plan: `docs/NAMDEV_PLAN.md`
+- Namdev plan / report: `docs/NAMDEV_PLAN.md`, `docs/NAMDEV_AUDIT_REPORT.md`
 - Namdev state/audit: `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/ANOMALIES.jsonl`
-- Namdev data: `data/namdev/`
+- Namdev data / content: `data/namdev/`, `content/namdev/`
 - Line-translation UI: `assets/js/app.js` (`buildLineTranslations`)
-- Data: `data/bulleh_shah/`, `data/sant_ravidas/`, `data/sheikh_farid/`, `data/meerabai/`, `data/kabir/`
+- Data: `data/bulleh_shah/`, `data/sant_ravidas/`, `data/sheikh_farid/`, `data/meerabai/`, `data/kabir/`, `data/saami/`, `data/namdev/`
 - Content: `content/**/*.md`
-- Audits: `scripts/audit_all_5_poets.py`, `scripts/verify_entire_archive.py`, per-poet `verify_*.py` / `audit_all_glosses.py`
+- Audits: `scripts/audit_all_translations.py`, `scripts/verify_entire_archive.py`, `scripts/site/verify_site_structure.py`, `scripts/namdev/verify_namdev.py`

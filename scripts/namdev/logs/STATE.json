@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "8",
-  "current_step": "8.2",
+  "current_step": "8.3",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -40,7 +40,8 @@
     "7.3",
     "7.4",
     "7.5",
-    "8.1"
+    "8.1",
+    "8.2"
   ],
   "blocked": {
     "step": null,
@@ -48,9 +49,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "7x Namdev --check + 2x publish.py & build_site_data.py determinism + 23/23 invariance + verify_site_structure.py + verify_namdev.py --summary + audit_guard.py + unittest (52/52) + node --check",
+    "command": "python3 scripts/namdev/state.py --validate && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:53:56Z"
+    "finished_at": "2027-01-01T13:54:50Z"
   },
   "metrics": {
     "baseline": {
@@ -415,9 +416,12 @@
     "budget_checks_all_pass": true,
     "determinism_publish_2x": "6/6",
     "determinism_site_2x": "12/12",
-    "forbidden_tracked_artifacts": 0
+    "forbidden_tracked_artifacts": 0,
+    "audit_report_written": "docs/NAMDEV_AUDIT_REPORT.md",
+    "readme_updated": true,
+    "agents_updated": true
   },
-  "next_action": "Execute Phase 8 step 8.2: update README.md, AGENTS.md, and write docs/NAMDEV_AUDIT_REPORT.md",
-  "resume_hint": "Step 8.1 complete: all 7 --check gates, 2x publish/site determinism, 23/23 invariance, 0 forbidden artifacts, 52/52 tests, and site/hygiene/provenance verifiers PASS. Proceeding to Step 8.2 docs & release report.",
-  "last_updated": "2027-01-01T13:53:56Z"
+  "next_action": "Finalize Step 8.3 milestone record and await user acceptance",
+  "resume_hint": "Step 8.2 complete: docs/NAMDEV_AUDIT_REPORT.md, README.md, and AGENTS.md updated for 7 poets / 2,023 works. Proceeding to final Step 8.3 milestone record.",
+  "last_updated": "2027-01-01T13:54:50Z"
 }
