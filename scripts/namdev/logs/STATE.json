@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "3",
-  "current_step": "3.2",
+  "current_step": "3.3",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -18,7 +18,8 @@
     "2.2",
     "2.3",
     "2.4",
-    "3.1"
+    "3.1",
+    "3.2"
   ],
   "blocked": {
     "step": null,
@@ -26,9 +27,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "MediaWiki API lock + audit_guard.py --hygiene --provenance (9/9) && state.py --validate && unittest discover (39/39) && git diff --check",
+    "command": "python3 scripts/namdev/parse_abhangagatha.py && --check && audit_guard.py --hygiene --provenance && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:48:14Z"
+    "finished_at": "2027-01-01T11:50:22Z"
   },
   "metrics": {
     "baseline": {
@@ -77,13 +78,13 @@
       "tracked_source_snapshots": 0
     },
     "anomalies": {
-      "total": 14,
+      "total": 17,
       "open_rows": 3,
       "open_unresolved": 2,
       "resolved_by_update": [
         "ANOM-0.2-001->ANOM-2.1-001"
       ],
-      "accepted": 9,
+      "accepted": 12,
       "resolved": 1,
       "excluded": 1,
       "unresolved_ids": [
@@ -242,9 +243,19 @@
       "provenance_entries_total": 9,
       "provenance_locked": 2,
       "provenance_ephemeral": 7
+    },
+    "step_3_2": {
+      "timestamp": "2027-01-01T11:50:22Z",
+      "abhangagatha_raw_sha256": "9f61b8a8ec8f25c8d10fa1c7ca9624839d78c4f21e7f0287655b61ae25f178e1",
+      "abhangagatha_raw_bytes": 212217,
+      "abhangs": 100,
+      "stanza_lines": 710,
+      "with_signature": 99,
+      "truncated": 1,
+      "ascii_colon_to_visarga_count": 9
     }
   },
-  "next_action": "Execute step 3.2 — Extract abhang units into data/namdev/raw/abhangagatha.json",
-  "resume_hint": "Step 3.1 complete: Wikisource revid=173076 locked in gitignored data/namdev/.cache/wikisource_abhangagatha_rev173076.json (sha256 12cabd22...8140). Next: Step 3.2 extraction.",
-  "last_updated": "2027-01-01T11:48:14Z"
+  "next_action": "Execute step 3.3 — Unicode/orthography normalization, deduplication QA, and tests",
+  "resume_hint": "Step 3.2 complete: data/namdev/raw/abhangagatha.json generated (100 abhangs, 710 stanza lines, sha256 9f61b8a8ec8f...). Next: Step 3.3 QA & tests.",
+  "last_updated": "2027-01-01T11:50:22Z"
 }

@@ -421,3 +421,12 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: `2` appended (`ANOM-3.1-001` missing redlink, `ANOM-3.1-002` anthology/prayer scope note). Ledger totals: `14` rows (`3 open` raw rows, `2` unresolved `ANOM-0.2-004`/`ANOM-0.2-005`; `9 accepted`, `1 resolved`, `1 excluded`).
 - Verification: `audit_guard.py --hygiene --provenance` PASS (`0` violations, `9/9` verified); `state.py --validate` PASS; `unittest discover` PASS (`39/39`); `git diff --check` PASS.
 - State: step `3.1` completed via `state.complete_step` + `state.save_state`; next pending step `3.2` (extract abhang units).
+
+### 2027-01-01 — Step 3.2: Extract Marathi Wikisource abhang units
+
+- Actions: implemented deterministic `scripts/namdev/parse_abhangagatha.py` (`--check` supported) reading locked `data/namdev/.cache/wikisource_abhangagatha_rev173076.json`, stripping all MediaWiki templates/categories/empty wikilinks/LRM marks, joining wrapped continuation lines (`#32`, `#48`), splitting embedded double-dot entries (`#43`–`#48`), splitting spaced stanza markers (`#13`, `#38`, `#43`), normalizing 9 ASCII-colon visargas (`:` → `ः`, rule-logged), preserving ZWNJ (`U+200C`, 7 occurrences), and validating all 100 records via `schema.validate_raw_record` + `audit_guard.verify_record_source_hashes(..., require_locked=True)`; generated `data/namdev/raw/abhangagatha.json` (`212,217` bytes, sha256 `9f61b8a8ec8f25c8d10fa1c7ca9624839d78c4f21e7f0287655b61ae25f178e1`).
+- Files changed: `scripts/namdev/parse_abhangagatha.py`, `data/namdev/raw/abhangagatha.json`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing site/corpus files changed: none.
+- Anomalies: `3` appended (`ANOM-3.2-001` `#82` truncated mid-line/unsigned; `ANOM-3.2-002` layout/punctuation quirks `#1,#9,#21,#24,#32,#43–48,#13,#38`; `ANOM-3.2-003` `#4` inline parenthetical `( म्ह.चारीवेद )`). Ledger totals: `17` rows (`3 open` raw rows, `2` unresolved `ANOM-0.2-004`/`ANOM-0.2-005`; `12 accepted`, `1 resolved`, `1 excluded`).
+- Verification: `py_compile` PASS; `parse_abhangagatha.py --check` PASS (`100 abhangs, 710 stanza lines, 99 with signature, 1 truncated`, `0` merged stanzas); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `9/9` verified); `git diff --check` PASS.
+- State: step `3.2` completed via `state.complete_step` + `state.save_state`; next pending step `3.3` (Unicode/orthography normalization, dedup QA, tests).
