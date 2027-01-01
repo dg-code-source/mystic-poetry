@@ -38,6 +38,25 @@ The tracker is the persistent source of truth for progress; do not rely on chat 
 - `[!]` blocked
 - `[-]` cancelled / accepted with documented reason
 
+## Namdev Ingestion Workflow (Mandatory)
+
+Before doing any Namdev work:
+
+1. Read `docs/NAMDEV_PLAN.md`.
+2. Load `scripts/namdev/logs/STATE.json` and `scripts/namdev/logs/REPO_AUDIT.md`.
+3. Check `git status --short` and recent commits to confirm starting state.
+
+The state files are the persistent source of truth; do not rely on chat history.
+
+- Default mode is **one sub-phase (`X.Y`) per turn**; execute only the next pending/in-progress step.
+- After completing a step: run its exit gate, log every anomaly/missing/duplicate event in `scripts/namdev/logs/ANOMALIES.jsonl`, update `STATE.json` atomically, update `REPO_AUDIT.md`, then report metrics and stop.
+- Continue to the next step automatically **only** when the user explicitly says continue/run a phase/autopilot.
+- Stop for user review at every `*.final` checkpoint and whenever blocked (`[!]` / `blocked`).
+- **Copyright firewall:** publish only Namdev originals and factual metadata. All glosses, line translations, poetic translations, commentary, themes, and tags must be newly authored; never copy modern translations or editorial prose.
+- **Provenance:** lock verified source originals with SHA-256 in `data/namdev/provenance_manifest.json`. Never commit caches, PDFs, scans, SQLite, OCR dumps, PNG/JPG/WebP, or other binary/transient artifacts; keep them in gitignored cache directories.
+- Fix raw/canonical/curated sources and `repair_map.json` first, then regenerate `data/namdev/*` and `data/site/**`; never hand-edit generated artifacts.
+- Default public poet ID is `sant-namdev` (routes `#/sant-namdev/...`); pipeline workspace is `scripts/namdev/` and `data/namdev/`. Namdev must not regress the existing six poets or three stotras.
+
 ## Quality Rules
 
 - Fix source data/lexicons/generators first, then regenerate JS, JSON, and Markdown outputs; never hand-edit generated artifacts just to pass a check.
@@ -64,6 +83,9 @@ The tracker is the persistent source of truth for progress; do not rely on chat 
 
 - Plan: `docs/TRANSLATION_CORRECTION_PLAN.md`
 - Tracker: `docs/TRANSLATION_CORRECTION_TRACKER.md`
+- Namdev plan: `docs/NAMDEV_PLAN.md`
+- Namdev state/audit: `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/ANOMALIES.jsonl`
+- Namdev data: `data/namdev/`
 - Line-translation UI: `assets/js/app.js` (`buildLineTranslations`)
 - Data: `data/bulleh_shah/`, `data/sant_ravidas/`, `data/sheikh_farid/`, `data/meerabai/`, `data/kabir/`
 - Content: `content/**/*.md`
