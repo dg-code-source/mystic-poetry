@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
-  "current_phase": "7",
-  "current_step": "7.5",
+  "current_phase": "8",
+  "current_step": "8.1",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -38,7 +38,8 @@
     "7.1",
     "7.2",
     "7.3",
-    "7.4"
+    "7.4",
+    "7.5"
   ],
   "blocked": {
     "step": null,
@@ -46,9 +47,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "node --check assets/js/app.js && python3 scripts/site/verify_site_structure.py && python3 scripts/namdev/audit_guard.py --hygiene --provenance",
+    "command": "python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py && python3 scripts/audit_all_translations.py --strict --summary && python3 scripts/verify_entire_archive.py && python3 scripts/namdev/publish.py --check && python3 -m unittest discover -s scripts/namdev/tests && node --check assets/js/app.js",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:45:56Z"
+    "finished_at": "2027-01-01T13:50:51Z"
   },
   "metrics": {
     "baseline": {
@@ -407,9 +408,12 @@
     "verify_site_structure_7_poets": "PASS",
     "circular_hi_gloss_fixes_7_3": 12,
     "frontend_node_check": "PASS",
-    "frontend_node_shard_smoke_tests": "7/7"
+    "frontend_node_shard_smoke_tests": "7/7",
+    "checkpoint_7_passed": true,
+    "site_json_chunk_files": 2005,
+    "budget_checks_all_pass": true
   },
-  "next_action": "Run Step 7.5 Phase 7 integration gate and Checkpoint 7 (final) review",
-  "resume_hint": "Steps 7.1-7.4 complete: publish.py, build_site_data.py (sharded), 7-poet audits/llms.txt, and app.js/index.html shard-aware frontend all PASS (incl. 7/7 Node smoke tests). Ready for Step 7.5 Checkpoint 7.",
-  "last_updated": "2027-01-01T13:45:56Z"
+  "next_action": "Await user review of Checkpoint 7, then execute Phase 8 step 8.1 (full regression, determinism, and hygiene validation)",
+  "resume_hint": "Checkpoint 7 PASS: full 7-poet / 2,023-work integration verified across site data, structure, strict translation audit, archive verifier, publish check, 52/52 tests, node --check, 23/23 invariance, and 11/11 budgets. Paused for user review before Phase 8.",
+  "last_updated": "2027-01-01T13:50:51Z"
 }

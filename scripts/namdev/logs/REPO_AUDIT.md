@@ -815,3 +815,36 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Verification: `node --check assets/js/app.js` PASS; `7/7` Node.js VM shard smoke tests PASS (`0` fetches on `#/sant-namdev/`, targeted `shabad`/`padavali-2`/`abhang` shard fetches on browse/work/bookmarks/search, cache reuse on full Namdev search, legacy flat `sheikh-farid` intact); `verify_site_structure.py` PASS (`2023 works, 5426 compositions, 29703 lines, 7 poets, 3 stotras, 3495 collection entries checked`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `git diff --check` clean.
 - Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
 - State: step `7.4` completed via `state.complete_step` + `state.save_state`; next pending step `7.5` (Phase 7 integration gate and Checkpoint 7 final).
+
+## Checkpoint 7 (Final) — Phase 7 Exit Review (Step 7.5)
+
+- Checkpoint timestamp: `2027-01-01T13:50:40Z`
+- Phase 7 commits on `origin/main`:
+  - `6e5823c` — Step `7.1`: `scripts/namdev/publish.py`, `namdev_manifest.js`, `namdev_data.{json,js}`, `3` `content/namdev/*_Trilingual.md` volumes, `test_publish.py`, `llms.txt` MD links
+  - `8979694` — Step `7.2`: `data/hub_manifest.js`, `scripts/site/build_site_data.py` sharded `sant-namdev` output (`2,023` works / `5,426` comps / `29,703` lines / `2,030` files)
+  - `06570a2` — Step `7.3`: `audit_all_translations.py`, `verify_entire_archive.py`, `verify_site_structure.py` sharded contract checks, `llms.txt` 7-poet summary + manifest/search links, `12` source Hindi circular-gloss fixes regenerated
+  - `d1bec48` — Step `7.4`: shard-aware lazy loaders in `assets/js/app.js` (`7/7` Node smoke tests PASS), `index.html` static counts updated to `2,023` (7 poets), cache-busters bumped to `?v=20270101-namdev1`
+
+### Exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| `build_site_data.py --check` | PASS | `2023 works, 5426 compositions, 29703 lines, 2030 files` (`60,135,553` B, `2,005` JSON work chunks). |
+| `verify_site_structure.py` | PASS | `2023 works, 5426 compositions, 29703 lines, 7 poets, 3 stotras, 3495 collection entries checked`. |
+| `audit_all_translations.py --strict --summary` | PASS | **`7 passed, 0 failed`** (`2023/2023` works, `0` failing checks across all 7 poets incl. `namdev: 331w, 2465L`). |
+| `verify_entire_archive.py` | PASS | **`7 passed, 0 failed`** (`2023/2023` works). |
+| `publish.py --check` | PASS | `331 works, 2465 lines, 34 notes, 60 variants, 6 files`. |
+| `verify_namdev.py --summary` / `--validate-lexicon` / `--validate-curated --require-full-census` | PASS | `ready: true, error_count: 0`; `164` lexicon entries; `331 works, 2465 lines across 8 file(s)`. |
+| `audit_guard.py --hygiene --provenance` | PASS | `0` violations, `11/11` verified (`4 locked`, `7 probe_ephemeral`). |
+| `reconcile.py --check` & `build_census.py --check` | PASS | `391 -> 331 unique, 39 dup, 21 var, 0 excluded`; future site totals exact. |
+| `unittest discover -s scripts/namdev/tests` | PASS | `52/52` tests in `13.682s`. |
+| `node --check assets/js/app.js` (+ Step `7.4` Node VM smoke tests) | PASS | Zero syntax issues; `7/7` shard-isolation & cache-reuse tests PASS. |
+| Existing 6-poet + 3-stotra invariance | PASS | **`23/23` identical** (`diffs=[]`). |
+| Payload budgets (`catalog`, indexes, shards, chunks) | PASS | `catalog.js` `97,142 / 262,144` B; `manifest_index` `1,303 / 102,400` B; `search_index` `1,113 / 102,400` B; max work chunk `59,769 / 256,000` B; `11/11` `budget_checks: True`. |
+| `state.py --validate` & `git diff --check` | PASS | `phase=7, step=7.5 -> 8.1, status=pending, completed=35; anomalies=26` (`0` unresolved open gaps). |
+
+### 2027-01-01 — Step 7.5: Checkpoint 7 (final)
+
+- Actions: executed full Phase 7 integration gate suite confirming all 7 poets / 2,023 works, all shard budgets, `23/23` six-poet + stotra invariance, and clean working tree; advanced `STATE.json` atomically to `current_phase: "8"`, `current_step: "8.1"` (`status: "pending"`, paused for user review before Phase 8 release validation, docs, and final report).
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Next pending step: **User review & approval of Checkpoint 7**, then **Phase 8 (`8.1` full regression/determinism/hygiene validation, `8.2` docs & `docs/NAMDEV_AUDIT_REPORT.md`, `8.3` final acceptance checkpoint)**.
