@@ -280,3 +280,12 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
 - Verification: `py_compile` PASS; `python3 scripts/namdev/audit_guard.py --hygiene --provenance` PASS (`0` forbidden artifacts, `7/7` probe snapshots verified; `--require-locked` rightly exits 1 while ephemeral); `python3 scripts/namdev/state.py --validate` PASS; `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`19/19` in `1.314s`); `git diff --check` PASS.
 - State: step `1.2` completed via `state.complete_step` + `state.save_state`; next pending step `1.3` (freeze sharded site contract and generator plan).
+
+### 2027-01-01 — Step 1.3: Freeze sharded site contract and generator plan
+
+- Actions: inspected live `data/site/catalog.js`, `data/site/poets/sant-kabir/manifest.json`, `data/site/search/sant-kabir.json`, and `data/site/site_report.json` shapes plus `build_site_data.py` search extractors; added `scripts/namdev/shard_contract.py` (frozen byte budgets, `poet_manifest_index` / manifest shard / `poet_search_index_shards` / search shard / work chunk / catalog poet & `directory` validators, `detect_manifest_kind`/`detect_search_kind` flat-vs-sharded discriminators, non-overlapping ID-range & `sha256[:12]` URL version checks, exact-once `validate_search_union`, end-to-end `validate_sharded_bundle`), `docs/NAMDEV_SHARDING_CONTRACT.md` (exact JSON shapes, budgets, appendix scope/group additions, flat-manifest fallback policy, and Phase 7 checklists for `build_site_data.py`, `verify_site_structure.py`, and `assets/js/app.js`), and `scripts/namdev/tests/test_shard_contract.py` (6 new tests).
+- Files changed: `scripts/namdev/shard_contract.py`, `docs/NAMDEV_SHARDING_CONTRACT.md`, `scripts/namdev/tests/test_shard_contract.py`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing site/corpus files changed: none.
+- Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
+- Verification: `py_compile` PASS; live flat compatibility check PASS (`6` catalog poets, `sant-kabir` manifest/search flat); `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`25/25` in `1.794s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `7/7` verified); `state.py --validate` PASS; `git diff --check` PASS.
+- State: step `1.3` completed via `state.complete_step` + `state.save_state`; next pending step `1.4` (pipeline skeleton and golden fixtures).

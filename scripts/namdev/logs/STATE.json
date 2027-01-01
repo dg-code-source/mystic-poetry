@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "1",
-  "current_step": "1.3",
+  "current_step": "1.4",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -10,7 +10,8 @@
     "0.3",
     "0.4",
     "1.1",
-    "1.2"
+    "1.2",
+    "1.3"
   ],
   "blocked": {
     "step": null,
@@ -18,9 +19,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 -m py_compile scripts/namdev/schema.py scripts/namdev/audit_guard.py scripts/namdev/tests/test_schema_and_guard.py && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/namdev/state.py --validate && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && git diff --check",
+    "command": "python3 -m py_compile scripts/namdev/shard_contract.py scripts/namdev/tests/test_shard_contract.py && live flat compatibility && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/namdev/state.py --validate && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:21:59Z"
+    "finished_at": "2027-01-01T11:25:48Z"
   },
   "metrics": {
     "baseline": {
@@ -125,9 +126,17 @@
       "unit_tests_failed": 0,
       "hygiene_violations": 0,
       "provenance_verified": "7/7"
+    },
+    "step_1_3": {
+      "timestamp": "2027-01-01T11:25:48Z",
+      "unit_tests_passed": 25,
+      "unit_tests_failed": 0,
+      "live_flat_poets_checked": 6,
+      "hygiene_violations": 0,
+      "provenance_verified": "7/7"
     }
   },
-  "next_action": "Execute step 1.3 — Freeze sharded site contract and generator plan",
-  "resume_hint": "Step 1.2 complete and pushed (scripts/namdev/schema.py, scripts/namdev/audit_guard.py, 19/19 tests passing, hygiene 0 violations, provenance 7/7 verified). Next: freeze sharded manifest/search/chunk schemas, budgets, and build_site_data.py / verify_site_structure.py integration checklist. Open source anomalies remain ANOM-0.2-001, ANOM-0.2-004, ANOM-0.2-005 (needed before Phases 2-4).",
-  "last_updated": "2027-01-01T11:21:59Z"
+  "next_action": "Execute step 1.4 — Pipeline skeleton and golden fixtures",
+  "resume_hint": "Step 1.3 complete and pushed (scripts/namdev/shard_contract.py, docs/NAMDEV_SHARDING_CONTRACT.md, 25/25 tests passing, live flat compatibility confirmed). Next: golden fixtures & negative-case tests under scripts/namdev/tests/. Open source anomalies remain ANOM-0.2-001, ANOM-0.2-004, ANOM-0.2-005.",
+  "last_updated": "2027-01-01T11:25:48Z"
 }
