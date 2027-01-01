@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
-  "current_phase": "3",
-  "current_step": "3.4",
+  "current_phase": "4",
+  "current_step": "4.1",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -20,7 +20,8 @@
     "2.4",
     "3.1",
     "3.2",
-    "3.3"
+    "3.3",
+    "3.4"
   ],
   "blocked": {
     "step": null,
@@ -28,9 +29,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "py_compile test_abhangagatha.py && parse_abhangagatha.py --check && unittest discover (43/43) && audit_guard.py --hygiene --provenance && state.py --validate && git diff --check",
+    "command": "Checkpoint 3 full suite (scope 8 files, cache ignored, 28 baseline hashes, sggs/abhang --check, hygiene/provenance 9/9, state --validate, build_site_data --check, verify_site_structure, git diff --check; 43/43 tests from 3.3)",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:51:24Z"
+    "finished_at": "2027-01-01T11:52:23Z"
   },
   "metrics": {
     "baseline": {
@@ -266,9 +267,30 @@
       "zwnj_preserved": 7,
       "short_e_u090e_preserved": 2,
       "deterministic_hash_matched": true
+    },
+    "checkpoint_3": {
+      "timestamp": "2027-01-01T11:52:42Z",
+      "phase_3_scope_files_since_16ab9f3": 8,
+      "abhangs": 100,
+      "abhang_stanza_lines": 710,
+      "abhang_with_signature": 99,
+      "abhang_truncated": 1,
+      "abhang_duplicates_removed": 0,
+      "wikisource_locked_wrapper_sha256": "12cabd22f4c50b8792cf3f53f9a6facf91521f718b124e35f346e6876bec8140",
+      "abhangagatha_raw_sha256": "9f61b8a8ec8f25c8d10fa1c7ca9624839d78c4f21e7f0287655b61ae25f178e1",
+      "baseline_hashes_unchanged": "28/28",
+      "unit_tests_passed": 43,
+      "unit_tests_failed": 0,
+      "provenance_locked": 2,
+      "provenance_ephemeral": 7,
+      "gates": {
+        "build_site_data_check": "pass",
+        "verify_site_structure": "pass",
+        "git_diff_check": "pass"
+      }
     }
   },
-  "next_action": "Execute step 3.4 — Checkpoint 3 (final) review before Phase 4",
-  "resume_hint": "Step 3.3 complete: 43/43 unit tests, 100/100 unique abhangs/refrains, 0 near-duplicates, byte-identical rerun hash, ANOM-3.3-001 logged. Next: Step 3.4 (Checkpoint 3 final).",
-  "last_updated": "2027-01-01T11:51:24Z"
+  "next_action": "Await user review of Checkpoint 3 and decisions on ANOM-0.2-004 (Hindi Padavali witness) and ANOM-0.2-005 (Vol. 4 appendix) before step 4.1",
+  "resume_hint": "Phase 3 (3.1-3.4) complete at Checkpoint 3: data/namdev/raw/abhangagatha.json deterministic, schema-valid, 100 abhangs / 710 stanza lines / 99 signed / 1 truncated (#82) from locked revid=173076 (sha256 12cabd22...8140). 43/43 tests, 28/28 baseline hashes, build_site_data --check, verify_site_structure PASS. Stop for user review before Phase 4.1 (requires decisions on ANOM-0.2-004 and ANOM-0.2-005).",
+  "last_updated": "2027-01-01T11:52:42Z"
 }

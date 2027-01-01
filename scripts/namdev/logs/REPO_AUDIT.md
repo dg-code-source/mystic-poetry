@@ -439,3 +439,46 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: `1` appended (`ANOM-3.3-001` short-E `U+090E` preserved verbatim). Ledger totals: `18` rows (`3 open` raw rows, `2` unresolved `ANOM-0.2-004`/`ANOM-0.2-005`; `13 accepted`, `1 resolved`, `1 excluded`).
 - Verification: `py_compile` PASS; `parse_abhangagatha.py --check` PASS (`100 abhangs, 710 stanza lines, 99 with signature, 1 truncated`); `unittest discover` PASS (`43/43`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `9/9` verified); `state.py --validate` PASS; `git diff --check` PASS.
 - State: step `3.3` completed via `state.complete_step` + `state.save_state`; next pending step `3.4` (Checkpoint 3 final).
+
+## Checkpoint 3 (Final) — Phase 3 Exit Review (Step 3.4)
+
+- Checkpoint timestamp: `2027-01-01T11:52:23Z`
+- Phase 3 steps completed: `3.1` (fetch & lock `mr.wikisource.org` `pageid=5055`, `revid=173076`, map category/search/author links), `3.2` (`parse_abhangagatha.py` → `data/namdev/raw/abhangagatha.json`), `3.3` (golden fixture, `test_abhangagatha.py`, `ANOM-3.3-001`), `3.4` (Checkpoint 3 final).
+- Scope (`16ab9f3..HEAD`): **8 files**, strictly under `scripts/namdev/` and `data/namdev/`. Zero existing six-poet, three-stotra, generator, or frontend files modified.
+
+### Abhangagatha Corpus Summary (Partial Witness)
+
+- **Counts:** **100 numbered abhangs** (`namdev_abhang_1..100`, `0` missing, `0` duplicates, `0` internal near-duplicates `< 0.50`), **710 stanza lines**, **99 with Namdev signature**, **1 truncated** (`#82`, mid-line after `॥२७॥ हरी म्हणे मज`).
+- **Locked witness (gitignored):** `data/namdev/.cache/wikisource_abhangagatha_rev173076.json` (`108,848` bytes, wrapper sha256 `12cabd22f4c50b8792cf3f53f9a6facf91521f718b124e35f346e6876bec8140`; raw wikitext content `106,878` bytes, sha256 `25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666`).
+- **Parsed raw output:** `data/namdev/raw/abhangagatha.json` (`212,217` bytes, sha256 `9f61b8a8ec8f25c8d10fa1c7ca9624839d78c4f21e7f0287655b61ae25f178e1`).
+- **Normalization & hygiene:** NFC normalized, all MediaWiki templates/categories/empty `[[\u200e]]` stripped, `9` ASCII-colon visargas (`:` → `ः`) normalized and rule-logged, `7` `U+200C` ZWNJ marks preserved, `0` merged stanza markers, `2` short-E `U+090E` occurrences preserved verbatim (`#1` `ऎसें`, `#2` `ऎके`).
+
+### Exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| Phase 3 scope (`16ab9f3..HEAD`) | PASS | `8` files, all under `scripts/namdev/` or `data/namdev/`. |
+| No site publication & cache gitignored | PASS | Namdev site/content paths absent; `wikisource_abhangagatha_rev173076.json` confirmed gitignored. |
+| Baseline file invariance | PASS | `28/28` frozen baseline SHA-256 hashes identical to Step 0.1. |
+| `extract_sggs_candidates.py --check` / `parse_sggs.py --check` | PASS | `61 hymns, 699 lines, 33 angs, 18 raags, 61 rahaao lines`. |
+| `parse_abhangagatha.py --check` | PASS | `100 abhangs, 710 stanza lines, 99 with signature, 1 truncated`. |
+| `audit_guard.py --hygiene --provenance` | PASS | `0` violations, `9/9` verified (`2 locked`, `7 probe_ephemeral`). |
+| `state.py --validate` | PASS | `phase=3, step=3.4, status=pending, completed=16; anomalies=18`. |
+| `unittest discover -s scripts/namdev/tests` (Step 3.3) | PASS | `43/43` tests in `8.426s` (no code modified since Step 3.3). |
+| `build_site_data.py --check` | PASS | `1692 works, 5095 compositions, 27238 lines, 1689 files`. |
+| `verify_site_structure.py` | PASS | `6 poets, 3 stotras, 3495 collection entries checked`. |
+| `git diff --check` | PASS | Clean. |
+
+### Anomalies status at Checkpoint 3
+
+- **Logged in Phase 3 (all `accepted` with documented disposition):** `ANOM-3.1-001` (redlink `हरिपाठ/श्री नामदेव हरिपाठ`), `ANOM-3.1-002` (anthology/prayer mentions out of scope), `ANOM-3.2-001` (`#82` truncated/unsigned), `ANOM-3.2-002` (wikitext layout/punctuation defects `#1,#9,#21,#24,#32,#43–48,#13,#38`), `ANOM-3.2-003` (`#4` parenthetical `( म्ह.चारीवेद )`), `ANOM-3.3-001` (2 short-E `U+090E` preserved verbatim).
+- **Unresolved open gaps blocking Phase 4:**
+  - `ANOM-0.2-004` — No PD scan/OCR of 1964 Hindi *Padavali* located (decision required: use 1970 *Shri Namdev Gatha* pp. 805–872 verse-only access witness with strict editorial exclusions, or locate another PD scan).
+  - `ANOM-0.2-005` — “Vol. 4 appendix” source/witness unidentified (clarify source or approve omitting until identified).
+
+### 2027-01-01 — Step 3.4: Checkpoint 3 (final)
+
+- Actions: verified Phase 3 scope, gitignored Wikisource locked cache, zero site publication, 28/28 baseline hashes, deterministic SGGS & Abhangagatha checks, hygiene/provenance (`9/9`), `build_site_data.py --check`, `verify_site_structure.py`, and `git diff --check`; recorded Checkpoint 3 summary and advanced `STATE.json` atomically to `current_phase: "4"`, `current_step: "4.1"` (`status: "pending"`, paused for user review before Phase 4).
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Next pending step: **User review & approval of Checkpoint 3** + witness decisions for `ANOM-0.2-004` (Hindi *Padavali*) and `ANOM-0.2-005` (Vol. 4 appendix) before **4.1 — Lock Padavali and appendix witnesses**.
