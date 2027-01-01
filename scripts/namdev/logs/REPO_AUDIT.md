@@ -360,3 +360,12 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: none added (`12` rows: `2` unresolved open gaps `ANOM-0.2-004`/`ANOM-0.2-005`, `ANOM-0.2-001` resolved by `ANOM-2.1-001`, `7` accepted, `1` resolved, `1` excluded).
 - Verification: `py_compile` PASS; `parse_sggs.py --check` PASS (`61 hymns, 699 lines, 33 angs, 18 raags, 61 rahaao lines`, zero Gurmukhi leakage, zero ASCII digits, exactly 1 rahaao marker per hymn); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `8/8` verified); `state.py --validate` PASS; `unittest discover` PASS (`34/34` in `2.026s`); `git diff --check` PASS.
 - State: step `2.2` completed via `state.complete_step` + `state.save_state`; next pending step `2.3` (normalize, cross-check, golden tests for parsed SGGS).
+
+### 2027-01-01 — Step 2.3: Normalize, cross-check, and test SGGS
+
+- Actions: audited `data/namdev/raw/sggs.json` for normalization (NFC, trimmed, single-spaced, pure Devanagari + space across all 699 lines), global uniqueness (`699/699` `verse_ids`, `61/61` first lines, `61/61` `source_refs`), and pairwise internal similarity (zero pairs `>= 0.45`); added golden fixture `scripts/namdev/tests/fixtures/sggs_transliteration_fixture.json` (18 edge-case pairs, 18-raag counts, `Raag Todee` split spec, `रहाउगो` non-marker check) and `scripts/namdev/tests/test_sggs.py` (5 new tests covering transliteration edge cases, live schema/counts/lock, candidate cross-check & `2754` split, zero internal duplication, and byte-identical deterministic regeneration SHA-256).
+- Files changed: `scripts/namdev/tests/fixtures/sggs_transliteration_fixture.json`, `scripts/namdev/tests/test_sggs.py`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing site/corpus files changed: none.
+- Anomalies: none added (`12` rows; `2` unresolved open gaps `ANOM-0.2-004`, `ANOM-0.2-005`).
+- Verification: `py_compile` PASS; `extract_sggs_candidates.py --check` PASS; `parse_sggs.py --check` PASS; `unittest discover` PASS (`39/39` in `4.484s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `8/8` verified); `state.py --validate` PASS; `git diff --check` PASS.
+- State: step `2.3` completed via `state.complete_step` + `state.save_state`; next pending step `2.4` (Checkpoint 2 final).

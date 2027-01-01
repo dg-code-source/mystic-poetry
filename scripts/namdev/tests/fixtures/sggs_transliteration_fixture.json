@@ -1,0 +1,56 @@
+{
+  "description": "Golden fixture for SGGS Gurmukhi-to-Devanagari edge cases, Raag Todee split, and canonical 18-raag counts.",
+  "expected_counts": {
+    "records": 61,
+    "lines": 699,
+    "angs": 33,
+    "raags": 18,
+    "rahaao_lines": 61
+  },
+  "expected_raag_counts": {
+    "Raag Gauree": 1,
+    "Raag Aasaa": 5,
+    "Raag Gujri": 2,
+    "Raag Sorath": 3,
+    "Raag Dhanaasree": 5,
+    "Raag Todee": 3,
+    "Raag Tilang": 2,
+    "Raag Bilaaval": 1,
+    "Raag Gond": 7,
+    "Raag Raamkalee": 4,
+    "Raag Maalee Gauraa": 3,
+    "Raag Maaroo": 1,
+    "Raag Bhairao": 12,
+    "Raag Basant": 3,
+    "Raag Saarang": 3,
+    "Raag Malaar": 2,
+    "Raag Kaanraa": 1,
+    "Raag Prabhaatee": 3
+  },
+  "transliteration_pairs": [
+    ["ਜਾੲਂੀ", "जाईं"],
+    ["ਉਜੵਾਰਾ", "उज्यारा"],
+    ["ਗਨਂੀ", "गनीं"],
+    ["ਮਨਂੀ", "मनीं"],
+    ["ਚੰਦਂੀ", "चंदीं"],
+    ["ਸਂੀਗਾਰਾ", "सींगारा"],
+    ["ਚੀਨੑਸੀ", "चीन्हसी"],
+    ["ਕੀਨੑੀ", "कीन्ही"],
+    ["ਅੰਨੑਾ", "अंन्हा"],
+    ["ਨੑਾਉਗੋ", "न्हाउगो"],
+    ["ਨੑਾਈਐ", "न्हाईऐ"],
+    ["ਚੀਨਿੑ", "चीन्हि"],
+    ["ਤੁਮੑਾਰੇ", "तुम्हारे"],
+    ["ਚੜਿੑਓ", "चढ़िओ"],
+    ["ਚੜੑੇ", "चढ़े"],
+    ["ਮੂੜੑ", "मूढ़"],
+    ["ਤੁਮੑ", "तुम्ह"],
+    ["॥੨॥੧॥", "॥२॥१॥"]
+  ],
+  "todee_split": [
+    {"uid": "namdev_shabad_17", "banidb_shabad_id": 2754, "split_part": "a", "line_count": 6, "end_marker": "॥२॥१॥"},
+    {"uid": "namdev_shabad_18", "banidb_shabad_id": 2754, "split_part": "b", "line_count": 6, "end_marker": "॥२॥२॥"},
+    {"uid": "namdev_shabad_19", "banidb_shabad_id": 2755, "split_part": null, "line_count": 9, "end_marker": "॥४॥३॥"}
+  ],
+  "rahaao_non_marker_line": "इड़ा पिंगुला अउरु सुखमना पउनै बंधि रहाउगो ॥"
+}

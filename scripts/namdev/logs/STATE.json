@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "2",
-  "current_step": "2.3",
+  "current_step": "2.4",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -15,7 +15,8 @@
     "1.4",
     "1.5",
     "2.1",
-    "2.2"
+    "2.2",
+    "2.3"
   ],
   "blocked": {
     "step": null,
@@ -23,9 +24,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 -m py_compile scripts/namdev/parse_sggs.py scripts/namdev/tests/test_golden_fixtures.py && python3 scripts/namdev/parse_sggs.py --check && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/namdev/state.py --validate && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' && git diff --check",
+    "command": "python3 -m py_compile scripts/namdev/tests/test_sggs.py && extract_sggs_candidates.py --check && parse_sggs.py --check && unittest discover (39/39) && audit_guard.py --hygiene --provenance && state.py --validate && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:40:38Z"
+    "finished_at": "2027-01-01T11:42:28Z"
   },
   "metrics": {
     "baseline": {
@@ -195,9 +196,21 @@
       "gurmukhi_leakage": 0,
       "ascii_digits": 0,
       "unit_tests_passed": 34
+    },
+    "step_2_3": {
+      "timestamp": "2027-01-01T11:42:28Z",
+      "unit_tests_passed": 39,
+      "unit_tests_failed": 0,
+      "unique_verse_ids": "699/699",
+      "unique_first_lines": "61/61",
+      "unique_source_refs": "61/61",
+      "internal_near_duplicates_ge_045": 0,
+      "bad_whitespace_or_nfc": 0,
+      "non_devanagari_chars": 0,
+      "deterministic_hashes_matched": true
     }
   },
-  "next_action": "Execute step 2.3 — Normalize, cross-check and test parsed SGGS corpus",
-  "resume_hint": "Step 2.2 complete and pushed: data/namdev/raw/sggs.json generated deterministically (61 hymns, 699 lines, 33 angs, 18 raags, 61 rahaao lines, sha256 4f00f40a...ef8e, zero Gurmukhi leakage). Next: Step 2.3 cross-checks, deduplication within SGGS, and dedicated SGGS unit tests.",
-  "last_updated": "2027-01-01T11:40:38Z"
+  "next_action": "Execute step 2.4 — Checkpoint 2 (final) review before Phase 3",
+  "resume_hint": "Step 2.3 complete and pushed: SGGS golden fixture and 5 cross-check/dedup/determinism tests added (39/39 passing, max pairwise similarity < 0.45, 0 whitespace/char issues, byte-identical rerun hashes). Next: Step 2.4 (Checkpoint 2 final), then stop for user review before Phase 3.",
+  "last_updated": "2027-01-01T11:42:28Z"
 }
