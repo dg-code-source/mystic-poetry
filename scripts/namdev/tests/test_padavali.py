@@ -65,9 +65,9 @@ class PadavaliTests(unittest.TestCase):
         self.assertEqual(repair_map["source_sha256"], fx["locked_source_sha256"])
         self.assertEqual(len(repair_map["header_rules"]), 14)
         self.assertEqual(len(repair_map["line_delete_rules"]), 8)
-        self.assertEqual(len(repair_map["targeted_line_rules"]), 15)
-        self.assertEqual(len(repair_map["global_literal_rules"]), 27)
-        self.assertEqual(len(repair_map["unresolved_readings"]), 12)
+        self.assertEqual(len(repair_map["targeted_line_rules"]), 59)
+        self.assertEqual(len(repair_map["global_literal_rules"]), 32)
+        self.assertEqual(len(repair_map["unresolved_readings"]), 14)
 
     def test_repaired_padavali_counts_cleanliness_and_unresolved_notes(self) -> None:
         fx = _load_fixture()
