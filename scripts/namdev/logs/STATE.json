@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
-  "current_phase": "1",
-  "current_step": "1.5",
+  "current_phase": "2",
+  "current_step": "2.1",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -12,7 +12,8 @@
     "1.1",
     "1.2",
     "1.3",
-    "1.4"
+    "1.4",
+    "1.5"
   ],
   "blocked": {
     "step": null,
@@ -20,9 +21,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 -m py_compile scripts/namdev/verify_namdev.py scripts/namdev/tests/test_golden_fixtures.py && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && verify_namdev.py --hygiene --strict && (! --provenance --strict) && (! --strict --summary) && state.py --validate && git diff --check",
+    "command": "Checkpoint 1 full suite (phase 1 scope 21 files, no-Namdev-data, 28 baseline hashes, py_compile 10 files, state --validate, hygiene --strict, provenance 7/7, unittest 34/34, build_site_data --check, verify_site_structure, git diff --check)",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:29:15Z"
+    "finished_at": "2027-01-01T11:31:13Z"
   },
   "metrics": {
     "baseline": {
@@ -144,9 +145,25 @@
       "hygiene_violations": 0,
       "strict_provenance_exit_pre_lock": 1,
       "strict_readiness_exit_pre_data": 1
+    },
+    "checkpoint_1": {
+      "timestamp": "2027-01-01T11:31:27Z",
+      "phase_1_scope_files_since_3c7abd5": 21,
+      "namdev_published_paths_present": 0,
+      "baseline_hashes_unchanged": "28/28",
+      "unit_tests_passed": 34,
+      "unit_tests_failed": 0,
+      "hygiene_violations": 0,
+      "provenance_probe_entries_verified": "7/7",
+      "provenance_locked_witnesses": 0,
+      "gates": {
+        "build_site_data_check": "pass",
+        "verify_site_structure": "pass",
+        "git_diff_check": "pass"
+      }
     }
   },
-  "next_action": "Execute step 1.5 — Checkpoint 1 (final) review before Phase 2",
-  "resume_hint": "Step 1.4 complete and pushed (verify_namdev.py skeleton, 8 golden fixtures, 34/34 unit tests passing; strict provenance/corpus checks fail cleanly before data exists). Next: Step 1.5 (Checkpoint 1 final) then pause for user review before Phase 2.",
-  "last_updated": "2027-01-01T11:29:15Z"
+  "next_action": "Await user review and approval of Checkpoint 1 (final), then execute step 2.1 — Lock SGGS witness",
+  "resume_hint": "Phase 1 (1.1-1.5) complete at Checkpoint 1; 34/34 unit tests, hygiene, provenance (7/7 ephemeral), 28/28 baseline hashes, build_site_data --check, and verify_site_structure all PASS. Stop for user review before Phase 2.1 (Lock SGGS witness into gitignored cache and reconcile ANOM-0.2-001 60 vs 61). Open anomalies: ANOM-0.2-001, ANOM-0.2-004, ANOM-0.2-005.",
+  "last_updated": "2027-01-01T11:31:27Z"
 }

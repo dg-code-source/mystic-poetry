@@ -298,3 +298,40 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
 - Verification: `py_compile` PASS; `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`34/34` in `2.742s`); `verify_namdev.py --hygiene --strict` PASS (`0` forbidden artifacts); `verify_namdev.py --provenance --strict` rightly exited `1` (`probe_ephemeral`); `verify_namdev.py --strict --summary` rightly exited `1` (`8` required corpus artifacts absent); `state.py --validate` PASS; `git diff --check` PASS.
 - State: step `1.4` completed via `state.complete_step` + `state.save_state`; next pending step `1.5` (Checkpoint 1 final).
+
+## Checkpoint 1 (Final) — Phase 1 Exit Review (Step 1.5)
+
+- Checkpoint timestamp: `2027-01-01T11:31:13Z`
+- Phase 1 steps completed: `1.1` (`state.py` + atomic/gate tests), `1.2` (`schema.py`, `audit_guard.py` + tests), `1.3` (`shard_contract.py`, `docs/NAMDEV_SHARDING_CONTRACT.md` + tests), `1.4` (`verify_namdev.py` skeleton, 8 golden JSON fixtures + tests), `1.5` (Checkpoint 1 final).
+- Scope (`3c7abd5..HEAD`): **21 files**, strictly under `scripts/namdev/` and `docs/NAMDEV_SHARDING_CONTRACT.md`. Zero existing six-poet, three-stotra, generator, or frontend files modified.
+
+### Exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| Phase 1 scope (`3c7abd5..HEAD`) | PASS | `21` files, all under `scripts/namdev/` or `docs/NAMDEV_SHARDING_CONTRACT.md`. |
+| No Namdev published/pipeline data | PASS | `data/namdev/` contains only `provenance_manifest.json`; site/content Namdev paths absent. |
+| Baseline file invariance | PASS | `28/28` frozen baseline SHA-256 hashes identical to Step 0.1. |
+| `python3 -m py_compile` (10 modules/tests) | PASS | Clean compilation across `scripts/namdev/*.py` and `scripts/namdev/tests/*.py`. |
+| `python3 scripts/namdev/state.py --validate` | PASS | `phase=1, step=1.5, status=pending, completed=8; anomalies=9`. |
+| `python3 scripts/namdev/verify_namdev.py --hygiene --strict` | PASS | `0` forbidden Namdev artifacts. |
+| `python3 scripts/namdev/audit_guard.py --hygiene --provenance` | PASS | `0` violations, `7/7` ephemeral probe snapshots verified. |
+| `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py'` | PASS | `34/34` tests in `1.999s` (state, schema, guard, shard contract, 8 golden fixtures, pre-data strict failures). |
+| `python3 scripts/site/build_site_data.py --check` | PASS | `1692 works, 5095 compositions, 27238 lines, 1689 files`. |
+| `python3 scripts/site/verify_site_structure.py` | PASS | `6 poets, 3 stotras, 3495 collection entries checked`. |
+| `git diff --check` | PASS | Clean (no whitespace errors). |
+
+### Phase 1 deliverables ready for Phase 2–7
+
+- Control plane: `scripts/namdev/state.py` (atomic writes, step-progression & failed-gate refusal, blocker lifecycle, atomic anomaly append).
+- Schema & copyright firewall: `scripts/namdev/schema.py` (UID grammar, raw editorial-leakage ban, SGGS Gurmukhi witness preservation, 1:1 alignment, `authored_fresh` enforcement, provenance lock validation).
+- Hygiene & hash guard: `scripts/namdev/audit_guard.py` (forbidden artifact scanner + SHA-256/SHA-1 lock & record-hash verification).
+- Sharding contract: `scripts/namdev/shard_contract.py` + `docs/NAMDEV_SHARDING_CONTRACT.md` (budgets, flat-manifest fallback, Phase 7 checklists).
+- Verifier skeleton & fixtures: `scripts/namdev/verify_namdev.py` + 8 golden fixtures under `scripts/namdev/tests/fixtures/`.
+
+### 2027-01-01 — Step 1.5: Checkpoint 1 (final)
+
+- Actions: verified Phase 1 scope, absent published Namdev data, 28/28 baseline hashes, all 10 Python modules/tests compiled, state/hygiene/provenance checks, 34/34 unit tests, `build_site_data.py --check`, `verify_site_structure.py`, and `git diff --check`; advanced `STATE.json` atomically to `current_phase: "2"`, `current_step: "2.1"` (`status: "pending"`, paused for user review).
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Next pending step: **User review & approval of Checkpoint 1**, then **2.1 — Lock SGGS witness** (also note open `ANOM-0.2-001` 60-vs-61 reconciliation scheduled for Phase 2).
