@@ -227,6 +227,9 @@
         meta,
         manifest: null,
         manifestLoaded: false,
+        manifestIndex: null,
+        manifestShardCache: {},
+        manifestLoadedShardIds: new Set(),
         data: {},
         tabs
       };
@@ -247,6 +250,9 @@
     searchResults: null,
     searchQueryTerms: [],
     searchIndexes: {},
+    searchShardIndexes: {},
+    searchShardCache: {},
+    searchShardsLoadedByPoet: {},
     stotraSearchIndex: null,
     viewMode: VALID_VIEW_MODES.includes(readStoredString(PREF_VIEW_MODE_KEY, 'all'))
       ? readStoredString(PREF_VIEW_MODE_KEY, 'all')
@@ -1193,6 +1199,25 @@
         state.pendingSidebarScroll = 0;
         syncSidebarSearchUI(poet);
         syncPoetLandingUrl();
+        if (isShardedManifestPoet(poet) && !poet.manifestLoaded) {
+          const loadToken = state.routeToken;
+          if (el.kafiList) {
+            el.kafiList.innerHTML = `<li class="sidebar-empty-state">सूची लोड हो रही है…</li>`;
+          }
+          const loader = state.currentFilter === 'bookmarks'
+            ? ensureManifestForUids(poet.id, state.bookmarks, { token: loadToken })
+            : ensureManifestForGenre(poet.id, state.currentFilter, { token: loadToken });
+          loader.then(() => {
+            if (loadToken !== state.routeToken || state.currentPoet !== poet.id) return;
+            renderSidebarTabs(poet);
+            renderSidebarList({ resetScroll: true });
+            saveSidebarState();
+          }).catch(err => {
+            if (loadToken !== state.routeToken || state.currentPoet !== poet.id) return;
+            showToast(err && err.message ? err.message : 'सूची लोड नहीं हो सकी');
+          });
+          return;
+        }
         renderSidebarList({ resetScroll: true });
         saveSidebarState();
       };
@@ -1392,8 +1417,13 @@
       }
       if (!list.length) {
         let emptyMsg = 'कोई रचना नहीं मिली।';
-        if (state.currentFilter === 'bookmarks') emptyMsg = 'अभी कोई पसंदीदा नहीं। किसी रचना पर ☆ दबाकर जोड़ें।';
-        else if ((state.searchQuery || '').trim()) emptyMsg = 'खोज से मेल खाती कोई रचना नहीं मिली।';
+        if (isShardedManifestPoet(poet) && !poet.manifestLoaded && state.currentFilter !== 'bookmarks' && !(state.searchQuery || '').trim()) {
+          emptyMsg = 'सूची देखने के लिए ऊपर विधा चुनें या दाईं ओर से कोई संग्रह खोलें।';
+        } else if (state.currentFilter === 'bookmarks') {
+          emptyMsg = 'अभी कोई पसंदीदा नहीं। किसी रचना पर ☆ दबाकर जोड़ें।';
+        } else if ((state.searchQuery || '').trim()) {
+          emptyMsg = 'खोज से मेल खाती कोई रचना नहीं मिली।';
+        }
         el.kafiList.innerHTML = `<li class="sidebar-empty-state">${escapeHTML(emptyMsg)}</li>`;
         return;
       }
@@ -1911,14 +1941,40 @@
     window.scrollTo({ top: 0, behavior: smoothBehavior() });
   }
 
-  // Lazy data loading
-  function ensureManifestLoaded(poetId) {
+  // Lazy data loading (flat legacy + generic sharded manifest/search loaders)
+  function isShardedManifestPoet(poet) {
+    return Boolean(poet && poet.meta && poet.meta.manifest_sharded);
+  }
+
+  function isShardedSearchPoet(poetId) {
+    const entry = catalog && catalog.search && catalog.search.poets && catalog.search.poets[poetId];
+    return Boolean(entry && entry.sharded);
+  }
+
+  function mergePoetManifestEntries(poet, entries) {
+    const byUid = poet.manifestByUid instanceof Map ? poet.manifestByUid : new Map();
+    (entries || []).forEach(item => {
+      if (item && item.uid) byUid.set(item.uid, item);
+    });
+    const merged = Array.from(byUid.values()).sort((a, b) => {
+      const ao = Number(a.canonical_order || 0);
+      const bo = Number(b.canonical_order || 0);
+      if (ao !== bo) return ao - bo;
+      return Number(a.id || 0) - Number(b.id || 0);
+    });
+    poet.manifest = merged;
+    poet.manifestByUid = byUid;
+    return merged;
+  }
+
+  function ensureManifestIndexLoaded(poetId) {
     const poet = state.poets[poetId];
     if (!poet) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
-    if (poet.manifestLoaded) return Promise.resolve(poet.manifest);
+    if (poet.manifestLoaded) return Promise.resolve(poet.manifestIndex || null);
+    if (poet.manifestIndex) return Promise.resolve(poet.manifestIndex);
     const url = poet.meta && poet.meta.manifest_url;
     if (!url) return Promise.reject(new Error(`No manifest URL for ${poetId}`));
-    const key = `manifest:${poetId}`;
+    const key = `manifest-index:${poetId}`;
     if (state.loadingPromises[key]) return state.loadingPromises[key];
 
     const p = fetch(url, { cache: 'no-cache' })
@@ -1926,13 +1982,22 @@
         if (!response.ok) throw new Error(`HTTP ${response.status} while loading ${url}`);
         return response.json();
       })
-      .then(list => {
-        if (!Array.isArray(list)) throw new Error(`Invalid manifest for ${poetId}`);
-        poet.manifest = list;
-        poet.manifestByUid = new Map(list.map(item => [item.uid, item]));
-        poet.manifestLoaded = true;
+      .then(doc => {
         delete state.loadingPromises[key];
-        return list;
+        if (Array.isArray(doc)) {
+          // Legacy flat poet manifest path unchanged.
+          poet.manifest = doc;
+          poet.manifestByUid = new Map(doc.map(item => [item.uid, item]));
+          poet.manifestLoaded = true;
+          return null;
+        }
+        if (doc && doc.kind === 'poet_manifest_index' && Array.isArray(doc.shards)) {
+          poet.manifestIndex = doc;
+          if (!Array.isArray(poet.manifest)) poet.manifest = [];
+          if (!(poet.manifestByUid instanceof Map)) poet.manifestByUid = new Map();
+          return doc;
+        }
+        throw new Error(`Invalid manifest for ${poetId}`);
       })
       .catch(err => {
         delete state.loadingPromises[key];
@@ -1940,6 +2005,141 @@
       });
     state.loadingPromises[key] = p;
     return p;
+  }
+
+  function ensureManifestShardsLoaded(poetId, shardMetas, opts) {
+    const poet = state.poets[poetId];
+    if (!poet) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
+    const options = opts || {};
+    const token = options.token;
+    const onProgress = typeof options.onProgress === 'function' ? options.onProgress : null;
+    const list = Array.isArray(shardMetas) ? shardMetas : [];
+    const total = list.length;
+
+    let done = 0;
+    const loadOne = (meta) => {
+      const cacheKey = `${meta.id}:${meta.version || ''}`;
+      if (poet.manifestShardCache[cacheKey]) {
+        done += 1;
+        if (onProgress) onProgress(done, total, meta);
+        return Promise.resolve(poet.manifestShardCache[cacheKey]);
+      }
+      const pKey = `manifest-shard:${poetId}:${cacheKey}`;
+      if (state.loadingPromises[pKey]) return state.loadingPromises[pKey];
+      const sp = fetch(meta.url, { cache: 'no-cache' })
+        .then(response => {
+          if (!response.ok) throw new Error(`HTTP ${response.status} while loading ${meta.url}`);
+          return response.json();
+        })
+        .then(entries => {
+          delete state.loadingPromises[pKey];
+          if (!Array.isArray(entries)) throw new Error(`Invalid manifest shard ${poetId}:${meta.id}`);
+          poet.manifestShardCache[cacheKey] = entries;
+          poet.manifestLoadedShardIds.add(meta.id);
+          mergePoetManifestEntries(poet, entries);
+          if (poet.manifestIndex && Array.isArray(poet.manifestIndex.shards) &&
+              poet.manifestIndex.shards.every(s => poet.manifestLoadedShardIds.has(s.id))) {
+            poet.manifestLoaded = true;
+          }
+          done += 1;
+          if (onProgress) onProgress(done, total, meta);
+          return entries;
+        })
+        .catch(err => {
+          delete state.loadingPromises[pKey];
+          throw err;
+        });
+      state.loadingPromises[pKey] = sp;
+      return sp;
+    };
+
+    let chain = Promise.resolve();
+    list.forEach(meta => {
+      chain = chain.then(() => {
+        if (token !== undefined && token !== state.routeToken) return null;
+        return loadOne(meta);
+      });
+    });
+    return chain.then(() => poet.manifest || []);
+  }
+
+  function ensureManifestForGenre(poetId, genreId, opts) {
+    const poet = state.poets[poetId];
+    if (!poet) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
+    if (!isShardedManifestPoet(poet)) return ensureManifestLoaded(poetId, opts);
+    return ensureManifestIndexLoaded(poetId).then(index => {
+      if (!index) return poet.manifest || [];
+      if (opts && opts.token !== undefined && opts.token !== state.routeToken) return poet.manifest || [];
+      const wanted = genreId ? normalizeGenre(genreId) : 'all';
+      const matching = (wanted === 'all' || !wanted)
+        ? index.shards
+        : index.shards.filter(s => genreAlias(s.genre) === wanted);
+      return ensureManifestShardsLoaded(poetId, matching.length ? matching : index.shards, opts);
+    });
+  }
+
+  function ensureManifestForWork(poetId, genre, id, opts) {
+    const poet = state.poets[poetId];
+    if (!poet) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
+    if (!isShardedManifestPoet(poet)) return ensureManifestLoaded(poetId, opts);
+    return ensureManifestIndexLoaded(poetId).then(index => {
+      if (!index) return poet.manifest || [];
+      if (opts && opts.token !== undefined && opts.token !== state.routeToken) return poet.manifest || [];
+      const wanted = normalizeGenre(genre);
+      const numId = Number(id);
+      const matching = index.shards.filter(
+        s => genreAlias(s.genre) === wanted && numId >= Number(s.id_min) && numId <= Number(s.id_max)
+      );
+      return ensureManifestShardsLoaded(poetId, matching, opts);
+    });
+  }
+
+  function parsePoetUidParts(poetId, uid) {
+    const s = String(uid || '');
+    const prefix = poetId.startsWith('sant-') ? poetId.slice(5) : poetId;
+    const m = s.match(/^([a-z0-9]+)_([a-z0-9]+)_(\d+)$/);
+    if (!m) return null;
+    if (m[1] !== prefix && m[1] !== poetId.replace(/-/g, '_')) return null;
+    return { genre: normalizeGenre(m[2]), id: parseInt(m[3], 10) };
+  }
+
+  function ensureManifestForUids(poetId, uidIterable, opts) {
+    const poet = state.poets[poetId];
+    if (!poet) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
+    if (!isShardedManifestPoet(poet)) return ensureManifestLoaded(poetId, opts);
+    const targets = [];
+    Array.from(uidIterable || []).forEach(uid => {
+      const parsed = parsePoetUidParts(poetId, uid);
+      if (parsed) targets.push(parsed);
+    });
+    if (!targets.length) return Promise.resolve(poet.manifest || []);
+    return ensureManifestIndexLoaded(poetId).then(index => {
+      if (!index) return poet.manifest || [];
+      if (opts && opts.token !== undefined && opts.token !== state.routeToken) return poet.manifest || [];
+      const seen = new Set();
+      const matching = [];
+      index.shards.forEach(s => {
+        if (seen.has(s.id)) return;
+        const hit = targets.some(
+          t => genreAlias(s.genre) === t.genre && t.id >= Number(s.id_min) && t.id <= Number(s.id_max)
+        );
+        if (hit) {
+          seen.add(s.id);
+          matching.push(s);
+        }
+      });
+      return ensureManifestShardsLoaded(poetId, matching, opts);
+    });
+  }
+
+  function ensureManifestLoaded(poetId, opts) {
+    const poet = state.poets[poetId];
+    if (!poet) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
+    if (poet.manifestLoaded) return Promise.resolve(poet.manifest);
+    return ensureManifestIndexLoaded(poetId).then(index => {
+      if (!index) return poet.manifest || [];
+      return ensureManifestShardsLoaded(poetId, index.shards, opts);
+    });
   }
 
   function ensureAllManifestsLoaded() {
@@ -1951,7 +2151,10 @@
     if (!poet) return Promise.reject(new Error(`Unknown poet: ${poetId}`));
     if (poet.data && poet.data[uid]) return Promise.resolve(poet.data[uid]);
 
-    return ensureManifestLoaded(poetId).then(manifest => {
+    const lookup = (poet.manifestByUid && poet.manifestByUid.has(uid))
+      ? Promise.resolve(poet.manifest || [])
+      : ensureManifestForUids(poetId, [uid]);
+    return lookup.then(manifest => {
       if (poet.data && poet.data[uid]) return poet.data[uid];
       const item = (manifest || []).find(m => m.uid === uid);
       if (!item) throw new Error(`Unknown work ${poetId}:${uid}`);
@@ -2601,11 +2804,11 @@
       : '';
   }
 
-  function ensurePoetSearchIndexLoaded(poetId) {
-    if (state.searchIndexes[poetId]) return Promise.resolve(state.searchIndexes[poetId]);
+  function ensurePoetSearchShardIndexLoaded(poetId) {
+    if (state.searchShardIndexes[poetId]) return Promise.resolve(state.searchShardIndexes[poetId]);
     const url = getSearchIndexUrl(poetId);
     if (!url) return Promise.reject(new Error(`खोज सूचकांक उपलब्ध नहीं: ${poetId}`));
-    const key = `search:${poetId}`;
+    const key = `search-index:${poetId}`;
     if (state.loadingPromises[key]) return state.loadingPromises[key];
     const promise = fetch(url, { cache: 'no-cache' })
       .then(response => {
@@ -2613,10 +2816,18 @@
         return response.json();
       })
       .then(doc => {
-        if (!doc || !Array.isArray(doc.entries)) throw new Error(`Invalid search index: ${poetId}`);
-        state.searchIndexes[poetId] = doc;
         delete state.loadingPromises[key];
-        return doc;
+        if (doc && Array.isArray(doc.entries)) {
+          // Legacy flat poet search index.
+          state.searchIndexes[poetId] = doc;
+          return null;
+        }
+        if (doc && doc.kind === 'poet_search_index_shards' && Array.isArray(doc.shards)) {
+          state.searchShardIndexes[poetId] = doc;
+          if (!state.searchShardsLoadedByPoet[poetId]) state.searchShardsLoadedByPoet[poetId] = new Set();
+          return doc;
+        }
+        throw new Error(`Invalid search index: ${poetId}`);
       })
       .catch(err => {
         delete state.loadingPromises[key];
@@ -2624,6 +2835,114 @@
       });
     state.loadingPromises[key] = promise;
     return promise;
+  }
+
+  function ensurePoetSearchIndexLoaded(poetId, opts) {
+    const options = opts || {};
+    const genreFilter = options.genre ? genreAlias(options.genre) : '';
+    const token = options.token;
+    const onProgress = typeof options.onProgress === 'function' ? options.onProgress : null;
+    if (state.searchIndexes[poetId]) return Promise.resolve(state.searchIndexes[poetId]);
+    if (!isShardedSearchPoet(poetId)) {
+      const url = getSearchIndexUrl(poetId);
+      if (!url) return Promise.reject(new Error(`खोज सूचकांक उपलब्ध नहीं: ${poetId}`));
+      const key = `search:${poetId}`;
+      if (state.loadingPromises[key]) return state.loadingPromises[key];
+      const promise = fetch(url, { cache: 'no-cache' })
+        .then(response => {
+          if (!response.ok) throw new Error(`HTTP ${response.status} while loading ${url}`);
+          return response.json();
+        })
+        .then(doc => {
+          if (!doc || !Array.isArray(doc.entries)) throw new Error(`Invalid search index: ${poetId}`);
+          state.searchIndexes[poetId] = doc;
+          delete state.loadingPromises[key];
+          return doc;
+        })
+        .catch(err => {
+          delete state.loadingPromises[key];
+          throw err;
+        });
+      state.loadingPromises[key] = promise;
+      return promise;
+    }
+
+    return ensurePoetSearchShardIndexLoaded(poetId).then(index => {
+      if (!index) return state.searchIndexes[poetId];
+      if (token !== undefined && token !== state.routeToken) return null;
+      const targetShards = genreFilter
+        ? index.shards.filter(s => genreAlias(s.genre) === genreFilter)
+        : index.shards;
+      const loadedSet = state.searchShardsLoadedByPoet[poetId];
+      const mergedEntries = [];
+      let done = 0;
+      const total = targetShards.length;
+      let chain = Promise.resolve();
+      targetShards.forEach(meta => {
+        chain = chain.then(() => {
+          if (token !== undefined && token !== state.routeToken) return null;
+          const cacheKey = `${poetId}:${meta.id}:${meta.version || ''}`;
+          if (state.searchShardCache[cacheKey]) {
+            mergedEntries.push(...state.searchShardCache[cacheKey].entries);
+            done += 1;
+            if (onProgress) onProgress(done, total, meta);
+            return state.searchShardCache[cacheKey];
+          }
+          const pKey = `search-shard:${cacheKey}`;
+          if (!state.loadingPromises[pKey]) {
+            state.loadingPromises[pKey] = fetch(meta.url, { cache: 'no-cache' })
+              .then(response => {
+                if (!response.ok) throw new Error(`HTTP ${response.status} while loading ${meta.url}`);
+                return response.json();
+              })
+              .then(doc => {
+                delete state.loadingPromises[pKey];
+                if (!doc || !Array.isArray(doc.entries)) {
+                  throw new Error(`Invalid search shard: ${poetId}:${meta.id}`);
+                }
+                state.searchShardCache[cacheKey] = doc;
+                loadedSet.add(meta.id);
+                return doc;
+              })
+              .catch(err => {
+                delete state.loadingPromises[pKey];
+                throw err;
+              });
+          }
+          return state.loadingPromises[pKey].then(doc => {
+            mergedEntries.push(...doc.entries);
+            done += 1;
+            if (onProgress) onProgress(done, total, meta);
+            return doc;
+          });
+        });
+      });
+      return chain.then(() => {
+        if (token !== undefined && token !== state.routeToken) return null;
+        const synthetic = {
+          schema_version: index.schema_version || 1,
+          kind: 'poet_search_index',
+          poet: poetId,
+          counts: { entries: mergedEntries.length },
+          entries: mergedEntries
+        };
+        if (index.shards.every(s => loadedSet.has(s.id))) {
+          const allEntries = [];
+          index.shards.forEach(s => {
+            const c = state.searchShardCache[`${poetId}:${s.id}:${s.version || ''}`];
+            if (c && Array.isArray(c.entries)) allEntries.push(...c.entries);
+          });
+          state.searchIndexes[poetId] = {
+            schema_version: index.schema_version || 1,
+            kind: 'poet_search_index',
+            poet: poetId,
+            counts: index.counts || { entries: allEntries.length },
+            entries: allEntries
+          };
+        }
+        return synthetic;
+      });
+    });
   }
 
   function ensureStotraSearchIndexLoaded() {
@@ -2860,7 +3179,7 @@
     };
   }
 
-  function collectQuerySearchResults(terms, scope, filters) {
+  function collectQuerySearchResults(terms, scope, filters, overrideSearchDocs) {
     const poetFilter = filters.poet || '';
     const genreFilter = filters.genre || '';
     const workFolded = foldSearchText(filters.work || '');
@@ -2874,7 +3193,7 @@
     else poetIds = POET_ORDER;
 
     poetIds.forEach(poetId => {
-      const doc = state.searchIndexes[poetId];
+      const doc = (overrideSearchDocs && overrideSearchDocs[poetId]) || state.searchIndexes[poetId];
       if (!doc || !Array.isArray(doc.entries)) return;
       const manifestMap = getManifestMap(poetId);
       if (!manifestMap) return;
@@ -3069,17 +3388,28 @@
     const includeStotras = (!poetFilter || poetFilter === 'stotras') && !genreFilter;
 
     let loads = [];
+    const loadedSearchDocs = {};
+    const searchOpts = {
+      genre: genreFilter,
+      token,
+      onProgress: (done, total) => {
+        if (token !== state.routeToken) return;
+        const msgEl = el.libraryPageContent && el.libraryPageContent.querySelector('.loading-status-text, p');
+        if (msgEl && total > 1) msgEl.textContent = `खोज सूचकांक लोड हो रहा है… (${done}/${total})`;
+      }
+    };
     if (hasQuery) {
       requestedPoetIds.forEach(poetId => {
-        loads.push(ensureManifestLoaded(poetId));
-        loads.push(ensurePoetSearchIndexLoaded(poetId));
+        loads.push(ensureManifestForGenre(poetId, genreFilter, { token }));
+        loads.push(ensurePoetSearchIndexLoaded(poetId, searchOpts).then(doc => {
+          if (doc) loadedSearchDocs[poetId] = doc;
+        }));
       });
       if (includeStotras) loads.push(ensureStotraSearchIndexLoaded());
     } else if (hasCriteria && poetFilter !== 'stotras') {
-      // Metadata-only filtering needs manifests (all poets if unfiltered,
-      // or just the selected poet). The stotra catalog is already in memory.
+      // Metadata-only filtering needs manifests (targeted by genre shard for sharded poets).
       requestedPoetIds.forEach(poetId => {
-        loads.push(ensureManifestLoaded(poetId));
+        loads.push(ensureManifestForGenre(poetId, genreFilter, { token }));
       });
     }
 
@@ -3110,7 +3440,7 @@
         const results = !hasCriteria
           ? []
           : (hasQuery
-              ? collectQuerySearchResults(terms, scope, filters)
+              ? collectQuerySearchResults(terms, scope, filters, loadedSearchDocs)
               : collectFilteredWorkResults(filters));
         state.searchResults = results;
         state.searchQueryTerms = terms;
@@ -3234,7 +3564,7 @@
     showLibraryPageShell(loadingStatusHtml('पसंदीदा रचनाएं लोड हो रही हैं…'));
     setBreadcrumb([{ label: 'पसंदीदा', href: null }]);
 
-    return ensureAllManifestsLoaded()
+    return Promise.all(POET_ORDER.map(id => ensureManifestForUids(id, state.bookmarks, { token })))
       .then(() => {
         if (token !== state.routeToken) return;
         const entries = [];
@@ -3438,17 +3768,28 @@
     state.currentPoet = poetId;
     showPoetWorkspace(poetId);
 
-    try {
-      await ensureManifestLoaded(poetId);
-    } catch (err) {
-      if (token !== state.routeToken) return;
-      showRouteError(err && err.message);
-      return;
-    }
-    if (token !== state.routeToken) return;
-    cancelSidebarScrollSave(true);
-
     if (!segs.length) {
+      const genreParam = params && params.get ? params.get('genre') : null;
+      const qParam = params && params.get ? params.get('q') : null;
+      if (isShardedManifestPoet(poet) && !poet.manifestLoaded && !genreParam && !qParam) {
+        // Landing route uses catalog.directory only (zero manifest/search fetches).
+        cancelSidebarScrollSave(true);
+        showPoetLandingRoute(poetId, poet, params);
+        return;
+      }
+      try {
+        if (isShardedManifestPoet(poet) && genreParam && !qParam) {
+          await ensureManifestForGenre(poetId, genreParam, { token });
+        } else {
+          await ensureManifestLoaded(poetId, { token });
+        }
+      } catch (err) {
+        if (token !== state.routeToken) return;
+        showRouteError(err && err.message);
+        return;
+      }
+      if (token !== state.routeToken) return;
+      cancelSidebarScrollSave(true);
       showPoetLandingRoute(poetId, poet, params);
       return;
     }
@@ -3457,8 +3798,34 @@
     const workMatch = first.match(/^([a-zA-Z_]+)-(\d+)$/);
     if (!workMatch) {
       const wanted = normalizeGenre(first);
-      const genres = Array.isArray(poet.meta.genres) ? poet.meta.genres : [];
       const isAllWorks = wanted === 'all';
+      try {
+        if (isAllWorks) {
+          if (isShardedManifestPoet(poet) && !poet.manifestLoaded && el.genreBrowseView) {
+            hideAllMainViews();
+            el.genreBrowseView.style.display = 'block';
+            el.genreBrowseView.innerHTML = loadingStatusHtml('सभी विधाएँ लोड हो रही हैं…');
+          }
+          await ensureManifestLoaded(poetId, {
+            token,
+            onProgress: (done, total) => {
+              if (token !== state.routeToken || !el.genreBrowseView) return;
+              const p = el.genreBrowseView.querySelector('p');
+              if (p && total > 1) p.textContent = `सभी विधाएँ लोड हो रही हैं… (${done}/${total})`;
+            }
+          });
+        } else {
+          await ensureManifestForGenre(poetId, wanted, { token });
+        }
+      } catch (err) {
+        if (token !== state.routeToken) return;
+        showRouteError(err && err.message);
+        return;
+      }
+      if (token !== state.routeToken) return;
+      cancelSidebarScrollSave(true);
+
+      const genres = Array.isArray(poet.meta.genres) ? poet.meta.genres : [];
       const genreMeta = isAllWorks
         ? { id: 'all', label: 'सभी कार्य' }
         : (genres.find(g => g.id === first) || genres.find(g => genreAlias(g.id) === wanted) ||
@@ -3487,6 +3854,15 @@
 
     const genre = normalizeGenre(workMatch[1]);
     const id = parseInt(workMatch[2], 10);
+    try {
+      await ensureManifestForWork(poetId, genre, id, { token });
+    } catch (err) {
+      if (token !== state.routeToken) return;
+      showRouteError(err && err.message);
+      return;
+    }
+    if (token !== state.routeToken) return;
+    cancelSidebarScrollSave(true);
     const item = findManifestItem(poetId, genre, id);
     if (!item) {
       showPoetLandingRoute(poetId, poet, new URLSearchParams());

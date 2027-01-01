@@ -1029,13 +1029,17 @@ def main() -> int:
     )
     if eager:
         fail(problems, f"index.html still eager-loads corpus scripts: {eager}")
-    if "महाकोश" not in html or "1,692" not in html:
+    if "महाकोश" not in html or "2,023" not in html:
         fail(problems, "index.html hub shell metadata missing")
 
     app = APP_PATH.read_text(encoding="utf-8")
     for required in [
         "window.MYSTIC_SITE_CATALOG",
         "ensureManifestLoaded",
+        "ensureManifestIndexLoaded",
+        "ensureManifestForGenre",
+        "ensureManifestForWork",
+        "ensurePoetSearchShardIndexLoaded",
         "ensureWorkLoaded",
         "buildCompositionRecord",
         "showCollectionToc",
@@ -1274,7 +1278,7 @@ def main() -> int:
         search_body = app[search_start:bookmarks_start]
         if "ensureAllManifestsLoaded" in search_body:
             fail(problems, "showSearchPage still eagerly loads all manifests")
-        if "ensureManifestLoaded(poetId)" not in search_body:
+        if "ensureManifestForGenre(poetId" not in search_body and "ensureManifestLoaded(poetId)" not in search_body:
             fail(problems, "showSearchPage missing selective manifest loading")
     else:
         fail(problems, "could not locate showSearchPage/showBookmarksPage boundaries")

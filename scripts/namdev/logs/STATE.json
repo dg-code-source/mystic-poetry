@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "7",
-  "current_step": "7.4",
+  "current_step": "7.5",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -37,7 +37,8 @@
     "6.5",
     "7.1",
     "7.2",
-    "7.3"
+    "7.3",
+    "7.4"
   ],
   "blocked": {
     "step": null,
@@ -45,9 +46,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/audit_all_translations.py --strict --summary && python3 scripts/verify_entire_archive.py && python3 scripts/site/verify_site_structure.py && python3 scripts/namdev/publish.py --check && python3 -m unittest discover -s scripts/namdev/tests",
+    "command": "node --check assets/js/app.js && python3 scripts/site/verify_site_structure.py && python3 scripts/namdev/audit_guard.py --hygiene --provenance",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:35:48Z"
+    "finished_at": "2027-01-01T13:45:56Z"
   },
   "metrics": {
     "baseline": {
@@ -404,9 +405,11 @@
     "six_poet_stotra_invariance": "23/23",
     "audit_all_translations_7_poets": "PASS",
     "verify_site_structure_7_poets": "PASS",
-    "circular_hi_gloss_fixes_7_3": 12
+    "circular_hi_gloss_fixes_7_3": 12,
+    "frontend_node_check": "PASS",
+    "frontend_node_shard_smoke_tests": "7/7"
   },
-  "next_action": "Execute Phase 7 step 7.4: shard-aware manifest/search loaders in assets/js/app.js and static meta updates in index.html",
-  "resume_hint": "Step 7.3 complete: fixed 12 HI circular glosses at source and regenerated publish+site data; ALL 7 poets / 2,023 works PASS audit_all_translations.py --strict, verify_entire_archive.py, verify_site_structure.py, 23/23 invariance, 52/52 tests. Next: 7.4 frontend integration.",
-  "last_updated": "2027-01-01T13:35:48Z"
+  "next_action": "Run Step 7.5 Phase 7 integration gate and Checkpoint 7 (final) review",
+  "resume_hint": "Steps 7.1-7.4 complete: publish.py, build_site_data.py (sharded), 7-poet audits/llms.txt, and app.js/index.html shard-aware frontend all PASS (incl. 7/7 Node smoke tests). Ready for Step 7.5 Checkpoint 7.",
+  "last_updated": "2027-01-01T13:45:56Z"
 }

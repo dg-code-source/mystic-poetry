@@ -803,3 +803,15 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
   - `publish.py --check` PASS (`331w, 2465L, 34n, 60v, 6 files`); `verify_namdev.py --validate-curated --require-full-census` PASS; `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `23/23` existing six-poet + stotra invariance PASS; `unittest` PASS (`52/52` in `11.344s`); `git diff --check` clean.
 - Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
 - State: step `7.3` completed via `state.complete_step` + `state.save_state`; next pending step `7.4` (frontend integration in `assets/js/app.js` and `index.html`).
+
+### 2027-01-01 — Step 7.4: Frontend shard-aware loader integration (`assets/js/app.js`, `index.html`)
+
+- Actions:
+  - Extended `assets/js/app.js` with generic flat + sharded manifest/search loaders (`isShardedManifestPoet`, `isShardedSearchPoet`, `mergePoetManifestEntries`, `ensureManifestIndexLoaded`, `ensureManifestShardsLoaded`, `ensureManifestForGenre`, `ensureManifestForWork`, `ensureManifestForUids`, `ensurePoetSearchShardIndexLoaded`), leaving all 6 legacy flat poets' execution paths unchanged.
+  - Wired per-route lazy loading with `state.routeToken` cancellation and progress reporting: `#/sant-namdev/` landing renders from `catalog.directory` (`0` fetches); genre browse fetches only matching genre shards; work routes fetch only the covering shard + 1 work chunk (also fixed `ensureWorkLoaded` to call `ensureManifestForUids` instead of `ensureManifestLoaded`); sidebar dropdown triggers targeted shard loads on demand; bookmarks resolve saved UIDs via targeted shards; search loads only matching genre search shards with cache reuse across queries.
+  - Updated `index.html` static metadata/title/description/OG/header/search placeholder/footer counts from `1,692` (6 poets) to `2,023` (7 poets incl. Sant Namdev), added `#/sant-namdev/` footer link, and bumped script cache-busters to `?v=20270101-namdev1` (eager scripts remain only `catalog.js` + `app.js`).
+  - Updated `scripts/site/verify_site_structure.py` string checks (`"2,023"` + sharded loader hook names + selective `ensureManifestForGenre` check in `showSearchPage`).
+- Files changed: `assets/js/app.js`, `index.html`, `scripts/site/verify_site_structure.py`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Verification: `node --check assets/js/app.js` PASS; `7/7` Node.js VM shard smoke tests PASS (`0` fetches on `#/sant-namdev/`, targeted `shabad`/`padavali-2`/`abhang` shard fetches on browse/work/bookmarks/search, cache reuse on full Namdev search, legacy flat `sheikh-farid` intact); `verify_site_structure.py` PASS (`2023 works, 5426 compositions, 29703 lines, 7 poets, 3 stotras, 3495 collection entries checked`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `git diff --check` clean.
+- Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
+- State: step `7.4` completed via `state.complete_step` + `state.save_state`; next pending step `7.5` (Phase 7 integration gate and Checkpoint 7 final).
