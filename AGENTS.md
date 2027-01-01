@@ -50,6 +50,7 @@ The state files are the preferred persistent record of progress, rather than rel
 
 - Default approach is one sub-phase (`X.Y`) per turn, working on the next pending/in-progress step.
 - After completing a step: run its exit gate, log anomaly/missing/duplicate events in `scripts/namdev/logs/ANOMALIES.jsonl`, update `STATE.json` atomically, update `REPO_AUDIT.md`, then report metrics and stop.
+- After each completed sub-phase (`X.Y`) passes its exit gate and state/audit logs are updated, commit the intended files and push upstream to git (unless blocked or the user says not to); never commit caches, PDFs, OCR dumps, or other transient/binary artifacts.
 - Continuing to the next step automatically is best reserved for when the user explicitly says continue/run a phase/autopilot.
 - Pausing for user review at every `*.final` checkpoint and when blocked (`[!]` / `blocked`) is recommended.
 - **Copyright note:** Prefer publishing Namdev originals and factual metadata. Glosses, line translations, poetic translations, commentary, themes, and tags can be freshly authored; avoid copying modern translations or editorial prose.

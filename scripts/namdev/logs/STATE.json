@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "plan": "docs/NAMDEV_PLAN.md",
+  "current_phase": "0",
+  "current_step": "0.3",
+  "status": "pending",
+  "completed_steps": [
+    "0.1",
+    "0.2"
+  ],
+  "blocked": {
+    "step": null,
+    "reason": null,
+    "needed": null
+  },
+  "last_gate": {
+    "command": "python3 - <<'PY' (validate ANOMALIES.jsonl fields/dispositions) && git diff --check",
+    "exit_code": 0,
+    "finished_at": "2027-01-01T10:35:06Z"
+  },
+  "metrics": {
+    "baseline": {
+      "poets": 6,
+      "stotras": 3,
+      "works": 1692,
+      "compositions": 5095,
+      "lines": 27238,
+      "json_chunk_files": 1674,
+      "site_files": 1689,
+      "site_bytes_report": 52606792,
+      "site_bytes_disk": 52606802,
+      "catalog_bytes": 81485,
+      "content_md_files": 42,
+      "kabir_works": 563,
+      "kabir_compositions": 1746,
+      "kabir_lines": 7752,
+      "kabir_notes": 209,
+      "kabir_variants": 141
+    },
+    "baseline_gates": {
+      "build_site_data_check": "pass",
+      "verify_site_structure": "pass",
+      "audit_all_translations_summary": "pass_6_of_6",
+      "verify_entire_archive": "pass",
+      "git_diff_check": "pass"
+    },
+    "source_audit": {
+      "audit_timestamp": "2027-01-01T10:33:48Z",
+      "sggs_banidb_writer_id": 13,
+      "sggs_banidb_shabads": 60,
+      "sggs_banidb_lines": 699,
+      "sggs_banidb_angs": 33,
+      "sggs_banidb_raags": 18,
+      "sggs_expected_canonical_hymns": 61,
+      "wikisource_pageid": 5055,
+      "wikisource_revid": 173076,
+      "wikisource_numbered_entries": 100,
+      "wikisource_snapshot_sha256": "25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666",
+      "hindi_padavali_witness": "1970 Shri Namdev Gatha pp. 805-872 (Archive.org OCR derivative)",
+      "padavali_v4_appendix": "unidentified",
+      "anomalies_total": 7,
+      "anomalies_open": 3,
+      "anomalies_accepted": 3,
+      "anomalies_excluded": 1,
+      "tracked_source_snapshots": 0
+    }
+  },
+  "next_action": "Execute step 0.3 — Freeze public identity and integration defaults review",
+  "resume_hint": "Phase 0.2 complete; only scripts/namdev/logs/ changed. Open gaps: SGGS 60 vs 61 (ANOM-0.2-001), Hindi Padavali PD scan (ANOM-0.2-004), Vol. 4 appendix (ANOM-0.2-005). Next: confirm identity/defaults, add provenance entries only for captured/locked snapshots, add Namdev gitignore entries.",
+  "last_updated": "2027-01-01T10:35:06Z"
+}

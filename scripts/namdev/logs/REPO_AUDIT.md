@@ -1,0 +1,143 @@
+# Namdev Repository Audit Log
+
+Plan: `docs/NAMDEV_PLAN.md` (sha256 `fe8f99b9a082ec5e466defb35989d30849efe8fb363730bf59a7d16626f6bb01`).
+
+## Baseline Environment (Step 0.1)
+
+- Working directory: `/mnt/sdcard/Download/code/mystic-poetry-kabir`
+- Branch: `kabir-plan-a` tracking `origin/main`
+- HEAD: `44335d5bf65ddba3ac989d4b84a2efeac3b1d0e4` (`docs(agents): soften mandatory and restrictive wording`)
+  - Contains plan commit `3395f09` (`docs(namdev): add ingestion plan and agent workflow`) on top of site baseline `47114b0` (`feat(site): add crawler sitemap, llms index and metadata`).
+- Initial `git status --short`: clean (no modifications or untracked files).
+- Audit timestamp: `2027-01-01T10:08:12Z`
+
+## Baseline Site Census
+
+From `data/site/site_report.json` (sha256 `d26be2855e276b2d0f78e20d98118c3a5e8db816ef49048d71f2d0b49aee46e4`):
+
+- Poets: **6**; Stotras: **3**
+- Works: **1,692**; Compositions: **5,095**; Lines: **27,238**
+- JSON chunk files: **1,674**; generated site files: **1,689**
+- Site bytes in report: **52,606,792**; on-disk measured: **52,606,802** (1,689 files)
+- Catalog: `data/site/catalog.js`, **81,485 bytes**, sha256 `b2716296763303ff0e16d5c1ac897ef9f4e176bc4a4a7506dfc7aa7205c701eb`
+- Generated content Markdown files: **42** under `content/`
+
+### Per-poet baseline payloads
+
+| Poet ID | Works | Comps | Lines | Manifest bytes | Manifest sha256 | Search bytes | Search sha256 |
+|---|---:|---:|---:|---:|---|---:|---|
+| `bulleh-shah` | 351 | 351 | 3,729 | 218,757 | `5f82d13c85133b22729efd685403b22f4eb576b3088fcdaa3c26f15871f98e68` | 2,807,293 | `dc6b1266e0957046849ac3a7636b9980cf8da248b99e9ef2a8866ecfd0c5ce81` |
+| `sant-ravidas` | 208 | 208 | 1,663 | 163,802 | `415e9da2480dd78d9793c304092f29005c02738e80a36c8ed8ae6ea4b1d2fe1a` | 1,670,992 | `854051a1290096d5a2c6b08f0f4373c6e282955cd1742dfde87b667c1b8704e6` |
+| `sheikh-farid` | 134 | 134 | 341 | 110,045 | `c3a79d567f28e1389433cd59171cab4165ecb2a6d15d959e6075593e0aec00a6` | 312,647 | `2295e4f2825466cf126f25674c8ed785d258a5d9b63c65fe6e174f1ed930f6a6` |
+| `meerabai` | 418 | 418 | 2,966 | 332,340 | `669d033d1f939b117d70e9cee9d7a276a26f1fc9b9fa11bda5b45c9b30edef16` | 1,896,362 | `296c315c0d3f3a9f83d7681e2b5eae3fb428cbe2612cfd3520892354f999e4b9` |
+| `sant-kabir` | 563 | 1,746 | 7,752 | 981,153 | `c0af64dbd54731cbda7891e0dae2400fd0ee03f2082f8f59e81322ffd5bab3c0` | 7,482,338 | `60ef00c58c422aca0f429817985abe64bc409ef23a864db0b441339b223dcc13` |
+| `saami` | 18 | 2,238 | 10,787 | 639,964 | `410f2eb36d3a419dc0a28cd5fca2f418efec6997c3e07b2a439e868c770da035` | 10,543,449 | `c272e753825f02bf93c86dc9447a590886dd10a70a6a2b6410267e7ca7e3d9e9` |
+| `stotras` (search) | 3 pages | 84 entries | — | — | — | 101,874 | `f95f06723490fa3abab0d7993c24af8aff5cc56edf4239204b92c36e058ab99b` |
+
+Largest payloads (problem statement for sharding): `saami` search index **10,543,449 bytes (~10.05 MiB)** and `sant-kabir` manifest **981,153 bytes (~958.2 KiB)**; `sant-kabir` search index **7,482,338 bytes (~7.13 MiB)**.
+
+### Kabir frozen totals
+
+- Works: **563**; Compositions: **1,746**; Lines: **7,752**; Notes: **209**; Variants: **141**
+- `data/kabir/kabir_manifest.js` sha256 `9596715e8cd7d575c785e1f6985876218fafa8616c83a33bdfa509e9d65726f7`
+- `data/kabir/kabir_data.json` sha256 `aabd6be1b83f463af67ed849800ccd24a90b605a2142957b54af6ce81f18587c`
+- `data/kabir/kabir_data.js` sha256 `46beba0f7aed8d084500c994ff6c1075bb90238aa24980fb68ca609043dcc9a4`
+- Site manifest/search hashes as in per-poet table above.
+
+### Key baseline file hashes
+
+| File | sha256 |
+|---|---|
+| `data/hub_manifest.js` | `eaeae72a8378bc8bfca5df9e056d7aff2b71a4463f0a28ec35614c81b6de84ba` |
+| `index.html` | `15bb9c91a2632b7837bfd4b810ce25ce39cb5d1274858922d9dfea3be7e84dcd` |
+| `llms.txt` | `354f81efb337a322ce67c03d0544f9ed3592c533ae01b2a45edff06c5f92b42b` |
+| `README.md` | `9c7945a012746b34070b4e034348efd6ec3be360a407bb6d1839bd5fa9e6c596` |
+| `AGENTS.md` | `f2fc0ad47280f148a43d0cb8374b9b2ea89839f8a63ca1898e4ec50ef4a9525c` |
+| `docs/NAMDEV_PLAN.md` | `fe8f99b9a082ec5e466defb35989d30849efe8fb363730bf59a7d16626f6bb01` |
+| `scripts/site/build_site_data.py` | `9ab7b1ff086f08c05d35b1565a3ef6b1ea7b9ccfbe6e0f8afdde6dc8a3978fb2` |
+| `scripts/site/verify_site_structure.py` | `90d27ac8a3afe5dbe4dc1f34e2c8dc697beaa8afdfaff62ef292663c0d2768af` |
+| `scripts/audit_all_translations.py` | `fd47afddb7be6b5a96ef0cbd3a21905b8b0a0a14add6b759d992a79f37dc65af` |
+| `scripts/verify_entire_archive.py` | `9e90acf70585b2e846d257f8fc9e935b196dd1deeb7980730547f8367704e3d7` |
+| `data/saami/saami_data.json` | `04b2772a07db6dade92e4fd529a55b95f2c0065bc0a260ba24ef2b8348661dfe` |
+
+## Baseline Gate Results
+
+All baseline gates passed before any Namdev files were added.
+
+| Command | Exit | Result |
+|---|---:|---|
+| `python3 scripts/site/build_site_data.py --check` | 0 | `Site data check: PASS (1692 works, 5095 compositions, 27238 lines, 1689 files)` |
+| `python3 scripts/site/verify_site_structure.py` | 0 | `Site structure check: PASS (1692 works, 5095 compositions, 27238 lines, 6 poets, 3 stotras, 3495 collection entries checked)` |
+| `python3 scripts/audit_all_translations.py --summary` | 0 | `Translation audit: 1692/1692 canonical works across 6 poet(s)`; all six PASS (`bullah_shah` 351, `sant_ravidas` 208, `sheikh_farid` 134, `meerabai` 418, `kabir` 563, `saami` 18); `RESULT: PASS (6 passed, 0 failed)` |
+| `python3 scripts/verify_entire_archive.py` | 0 | Delegates to shared gate; same 6-poet PASS result |
+| `git diff --check` | 0 | No whitespace errors |
+
+## Frozen Existing-Poet Invariants
+
+Namdev integration must preserve these exactly (counts, per-poet manifest/search bytes and sha256, and existing poet data hashes). Global generated artifacts (`catalog.js`, `site_report.json`, hub totals, docs counts) are expected to change only when Namdev content is added in Phases 5/7.
+
+- Poets remain `bulleh-shah`, `sant-ravidas`, `sheikh-farid`, `meerabai`, `sant-kabir`, `saami` with baseline counts and hashes above.
+- Stotras remain 3 pages / 84 search entries; baseline search hash above.
+- Kabir totals (563 works / 1,746 compositions / 7,752 lines / 209 notes / 141 variants) and data hashes above remain unchanged.
+- Baseline audit PASS across all six poets with zero failing checks.
+- Site baseline remains 1,692 works / 5,095 compositions / 27,238 lines until the frozen Namdev census in Phase 5 authorizes new totals.
+
+## Session Log
+
+### 2027-01-01 — Step 0.1: Baseline audit and state initialization
+
+- Actions: captured baseline environment, site census, payload sizes, file hashes, and gate results; created `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`, and empty `scripts/namdev/logs/ANOMALIES.jsonl`.
+- Existing site/corpus files changed: none.
+- Anomalies: none.
+- State: step `0.1` completed; next pending step `0.2` (source access and copyright audit).
+
+## Source Access and Copyright Audit (Step 0.2)
+
+- Audit timestamp: `2027-01-01T10:33:48Z`
+- Scope: three source families required by the plan — SGGS 61 Namdev hymns, Marathi Wikisource *Abhangagatha*, and Hindi *Padavali* + Vol. 4 appendix.
+- Probe snapshots are ephemeral and live only in `/tmp/opencode/namdev-probe/` (not tracked, not yet locked in `data/namdev/provenance_manifest.json`). No Namdev data, site files, or provenance files were added in this step.
+
+### Source access findings
+
+| Family / witness | URLs and revision identifiers | Accessed | Format | Counts / coverage / access notes | Copyright disposition |
+|---|---|---|---|---|---|
+| **SGGS — BaniDB API v2** | `https://api.banidb.com/v2/openapi.json`; `/v2/angs/{pageNo}`; `/v2/search/{query}`; `/v2/writers` | 2027-01-01 | JSON API | Writer ID `13` = `Bhagat Naam Dev Ji` confirmed via `/v2/writers` (`/v2/writers/13` returns 404). Search `ਨ` with `writer=13&source=G&searchtype=1&results=50` returns `totalResults: 272` (6 pages); fetching each hit ang ±1 yields **60 unique shabads / 699 lines / 33 angs / 18 raags** (angs 345, 485, 486, 525, 656, 657, 692, 693, 694, 718, 727, 857, 858, 873, 874, 875, 972, 973, 988, 1105, 1163, 1164, 1165, 1166, 1167, 1195, 1196, 1252, 1253, 1292, 1318, 1350, 1351). Thirteen common-character searches (`ਨ`, `ਾ`, `ਰ`, `ਹ`, `ਕ`, `ਸ`, `ਦ`, `ਮ`, `ਤ`, `ਇ`, `ਉ`, `ੈ`, `ੋ`) all converge on the same 60; angs 1400–1430 have no writer-13 lines. **Gap:** canonical plan expects 61; BaniDB ang 1293 contains only Ravi Das lines (shabads 4691–4693), no writer-13 line. Secondary references claim 61 and mention ang 1293 — unresolved (see `ANOM-0.2-001`). No auth required; OpenAPI documents 100 requests/minute/IP (`429` beyond); transient `IncompleteRead` occurred and succeeded on retry. | Original SGGS Gurmukhi verse is public domain. Import **only original Gurmukhi lines + factual raga/ang/writer/shabad metadata**; exclude BaniDB English translations, transliterations, notes, UI chrome, and other editorial matter (modern copyrighted content). |
+| **Marathi Wikisource — *Abhangagatha*** | `https://mr.wikisource.org/wiki/नामदेव_अभंगगाथा`; MediaWiki API `pageid=5055`, latest `revid=173076` (2023-04-08T12:28:01Z, 106,878 bytes), 10 revisions total, earliest `revid=13646` (2016-10-10T14:56:03Z, 17,918 bytes) | 2027-01-01 | MediaWiki wikitext / HTML (UTF-8) | Snapshot `wikisource_abhangagatha.txt`: 106,878 bytes, sha256 `25a9242c795058f96f3b5ff309c08a198374435d92d6f9cea49ba0215a3fe666`. Contains **100 numbered entries** (`१`–`१००`, all present, no duplicates), 1,414 danda characters (`॥`). Templates include `साचा:प्रताधिकार मुक्त साहित्य` and `साचा:स्त्रोत नसलेली पाने`; categories include `वर्ग:प्रताधिकार मुक्त साहित्य-भारत`, `वर्ग:स्त्रोत नसलेली पाने`, `वर्ग:तपासणी करायचे साहित्य`, `वर्ग:नामदेव महाराज साहित्य`, `वर्ग:संतसाहित्य`. Only page in the Namdev category at probe time. **Gap:** no explicit source citation; only 100 abhangs, hence a **partial witness** (not the complete Gatha). No auth; standard Wikimedia API access. | Original Namdev abhangs are public domain; page carries PD-India templates/categories but lacks cited source. Treat as partial witness with provenance caveat; extract only original verse, strip wiki markup/templates/editorial prose, and cross-check/fallback to locked PD scan where needed (see `ANOM-0.2-002`). |
+| **Archive.org — 1970 *Shri Namdev Gatha*** | `https://archive.org/details/Namdevgatha` (added 2020-10-28; `licenseurl` CC Public Domain Mark) and `https://archive.org/details/sant-namdev_202406` (added 2024-06-19; creator “The department of literature and tradition of Maharashtra”; metadata date `1970-11-01`; **no license field**). Same PDF `SantNamdev.pdf`: 205,610,264 bytes, sha1 `5adb020330f922291d65162e0c3c4b113ed49974`. OCR text `SantNamdev_djvu.txt`: 4,089,931 bytes, sha1 `2322c183b04660a025ff84580ba3b2cdcd6cc0c0`, sha256 `fd66157b75f4c47fa4160410a3f845751dcd2b419fe3d3c79b352445ea1418d7`; `sant-namdev_202406` OCR: 3,976,077 bytes, sha256 `b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7`. Item description links upstream `https://sahitya.marathi.gov.in/scans/Shri%20Namdev%20Gatha.pdf` (197 MB); that host failed DNS resolution in this environment on 2027-01-01 (Archive.org derivatives accessible without auth). | 2027-01-01 | PDF scan + DjVu OCR text (UTC-8 text, OCR noise present) | Front matter: *श्रीनामदेव गाथा*, Maharashtra State Literature and Culture Board, Mumbai; first published **9 November 1970**, reprints **1982** and **June 2008**. Structure from OCR: Marathi abhangs through `[२१०७]`; **Hindi Padavali pp. 805–872** (begins p. 807 at `[२१०८]` under `राग टोडी`, explicitly states it reproduces the Pune University / Dr Bhagirath Mishra edition with pad #15 excepted); **Kabir Granth Sahib pads pp. 862–865**; **Appendix A** family/other abhangs pp. 873–1012; **Appendix B** unpublished abhangs; **Appendix C** pilgrimage/indices/dictionaries. Full scan is large; OCR has substantial errors needing page-image repair. | Namdev originals are public domain, but 1970 government edition’s introductions, selection/arrangement, notes, appendices, and editorial prose are modern editorial matter still protected under India’s 60-year government-work term (1970 + 60; not expired before 2031). Archive.org PD Mark is **not** conclusive clearance for editorial matter. Use only as **access witness for public-domain Namdev original verse** with page-level refs; exclude all introductions, notes, appendices, modern translations, and editorial prose (see `ANOM-0.2-003`). |
+| **Archive.org — older witness candidate** | `https://archive.org/details/sant-namdev-gatha` (`Sant Namdev gatha old`, Tattvavivechak; OCR title page shows 1894; no license field) | 2027-01-01 | DjVu OCR text | Snapshot `Namdev_gatha_old_djvu.txt`: 3,838,767 bytes, sha256 `2ab029bf67b008a8d71ba11f43a6113f7886a474a19424b362197145f423283a`. Not yet audited page-by-page; potential older PD fallback witness for Marathi verses. | Original verse likely public domain; scan/edition still needs copyright and OCR-quality verification before use. Do not count as locked source yet. |
+| **Hindi Padavali — modern editions / online texts** | *Sant Namdeva ki Hindi Padavali*, ed. Bhagirath Mishra & Rajnarain Maurya, Poona University, pp. 77+132, Rs 15 (publication year **1964** per secondary references; to confirm). *The Hindi Padavali of Namdev*, Winand M. Callewaert & Mukund Lath, Motilal Banarsidass 1989, 430/438 pp, ISBN 9788120806078. Online pad texts: Kavishala (2020), Kavitakosh (2015), TransLiteral (2015, pads 1–229). | 2027-01-01 | Bibliographic/web probes; no cleared scan of the 1964 edition located | No accessible public-domain scan/OCR of the 1964 Hindi Padavali located on Archive.org or web probes. 1989 Callewaert & Lath is a modern critical edition/translation; online text pages lack clear provenance/license; no reuse rights assumed. The 1970 Gatha pp. 805–872 reproduces the 1964 edition with one exception and is the only located full-text witness for Hindi pad originals. **No public-domain witness for Vol. 4 appendix identified** (see `ANOM-0.2-004`, `ANOM-0.2-005`, `ANOM-0.2-007`). | Modern editions/translations/commentary are copyrighted and excluded. Original Hindi pads by Namdev are public domain; extract only original verse from a cleared witness with page-level provenance. |
+| **Other Archive.org items screened** | `sant-namdev_202509`; `001SantNaamDevachiAbhangGathaMarathi`; `sant-namdev-hindi-l.-g.-jog`; `Namdev` (modern English monograph) | 2027-01-01 | Metadata / item listing | No clear license fields; `sant-namdev-hindi-l.-g.-jog` is a modern NBT Hindi book and `Namdev` a modern English monograph with copyrighted translations/editorial matter; multi-part `001SantNaamDevachiAbhangGathaMarathi` not verified. | Excluded from import pool unless later cleared for original verse only; modern translations/editorial prose excluded. |
+
+### Copyright rules for later phases
+
+- **Import:** Namdev original verse plus factual metadata (raga, ang, page, numbering, source ref/revision/URL, SHA-256).
+- **Exclude:** modern translations/transliterations, introductions, notes, commentary, editorial prose, non-Namdev appendices, wiki markup/prose, and BaniDB UI/English fields. Archive PD Mark does not cover the 1970 edition’s editorial matter.
+- **Author fresh:** all glosses, translations, commentary, themes, tags, and descriptions (`content_origin: authored_fresh`); do not adapt modern translations or editor prose.
+- **Lock provenance:** add only captured/locked snapshots to `data/namdev/provenance_manifest.json` in later steps; none created in 0.2.
+
+### Fallback witness policy
+
+- **SGGS:** Use BaniDB v2 for original Gurmukhi verse and raga/ang metadata; retry/cache within the 100 req/min limit. If the 60-vs-61 or attribution gap remains in Phase 2, cross-check a locked public-domain SGGS scan and log differences; never copy BaniDB translations/notes or silently change counts.
+- **Wikisource Abhangagatha:** Treat revid `173076` as a partial PD-India witness (100 abhangs, source uncited). For missing or uncertain text, use a locked PD scan of the 1970 Gatha or older 1894 witness for original Marathi verse with page-level refs; exclude editorial prose/notes and log unresolved items.
+- **Hindi Padavali + Vol. 4 appendix:** Use 1970 Gatha pp. 805–872 only as a partial witness for original Namdev pads, verified against page images and SHA-256 locked; exclude editorial frontmatter/notes/commentary, Kabir pads, and Appendices A–C. Vol. 4 appendix remains unidentified: resolve/clear before Phase 4 or mark blocked; do not invent or substitute text. Caches/PDFs/OCR stay gitignored.
+- **General:** log blocked/partial gaps in `ANOMALIES.jsonl`, keep page-level provenance, and never substitute modern translations/editorial prose or change counts without review.
+
+### Open source gaps logged in Step 0.2
+
+- `ANOM-0.2-001` — SGGS BaniDB witness yields 60 shabads / 699 lines vs canonical 61; ang 1293 has no writer-13 lines (`open`; reconcile in Phase 2).
+- `ANOM-0.2-002` — Wikisource page lacks source citation and contains only 100 numbered abhangs (`accepted` partial witness with caveat/fallback).
+- `ANOM-0.2-003` — Archive.org 1970 Gatha license/PD Mark does not clear modern editorial matter; government edition term unresolved for editorial content (`accepted` with strict verse-only extraction and exclusions).
+- `ANOM-0.2-004` — No public-domain scan/OCR of Hindi Padavali (1964 edition or earlier) located (`open`; Phase 4 witness decision required).
+- `ANOM-0.2-005` — “Vol. 4 appendix” source/witness not identified in probes or 1970 Gatha contents (`open`; clarify before Phase 4).
+- `ANOM-0.2-006` — BaniDB API transient `IncompleteRead` and 100 req/min rate limit (`accepted`; retries/caching, request budgeting).
+- `ANOM-0.2-007` — Modern Hindi Padavali editions and online pad texts have no clear reuse rights (`excluded`; only original verse from cleared PD witness).
+
+### 2027-01-01 — Step 0.2: Source access and copyright audit
+
+- Actions: probed BaniDB API v2 (SGGS writer 13, angs, search, OpenAPI), Marathi Wikisource MediaWiki API/page snapshot/revisions/categories/templates, Archive.org metadata and OCR derivatives for 1970 *Shri Namdev Gatha* and older witness, and bibliographic/web availability for Hindi Padavali editions and online pad collections; verified copyright/exclusion rules and documented fallback witness policy.
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/STATE.json` (logs only).
+- Existing site/corpus files changed: none; no tracked snapshots, PDFs, OCR dumps, or provenance entries added.
+- Anomalies logged: 7 (`ANOM-0.2-001` through `ANOM-0.2-007`); 3 open, 3 accepted with documented constraints, 1 excluded. Critical unresolved items: SGGS 60-vs-61 reconciliation; Hindi Padavali public-domain witness; Vol. 4 appendix identity/witness.
+- Verification: probe counts/hashes recorded above; source snapshots kept only in `/tmp/opencode/namdev-probe/`; `git diff --check` and working-tree scope checked.
+- State: step `0.2` completed; next pending step `0.3` (freeze public identity and integration defaults review).
+- Follow-up: simplified copyright/fallback policy wording; import/exclusion rules, anomalies, and state unchanged.
