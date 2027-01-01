@@ -520,3 +520,51 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: `1` appended (`ANOM-4.3-001` accepted — summarizes `8` deleted noise/header lines, `370` deterministic replacements, and `12` unresolved readings deferred verbatim for Phase 5 reconciliation/page-image review). Ledger totals: `24` rows (`0` unresolved open gaps; `17` accepted, `3` resolved, `1` excluded, `3` superseded historical `open` rows).
 - Verification: `py_compile` PASS; `parse_padavali.py --check` PASS; `apply_ocr_repairs.py --check` PASS; `unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (**`47/47`** in `13.104s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `state.py --validate` PASS; `git diff --check` PASS.
 - State: step `4.3` completed via `state.complete_step` + `state.save_state`; next pending step `4.4` (Checkpoint 4 final).
+
+## Checkpoint 4 (Final) — Phase 4 Exit Review (Step 4.4)
+
+- Checkpoint timestamp: `2027-01-01T12:08:35Z`
+- Phase 4 steps completed: `4.1` (lock both 1970 *Shri Namdev Gatha* OCR witnesses; resolve `ANOM-0.2-004` via `ANOM-4.1-001`; omit unidentified Vol. 4 appendix via `ANOM-4.1-002`; correct pp. 862–865 mislabeling via `ANOM-4.1-003`), `4.2` (`parse_padavali.py` → `data/namdev/raw/padavali.json`), `4.3` (`repair_map.json` + `apply_ocr_repairs.py` → `data/namdev/canonical/padavali_repaired.json`, `test_padavali.py` + fixture, `ANOM-4.3-001`), `4.4` (Checkpoint 4 final).
+- Scope (`9c2a966..HEAD`): **12 files**, strictly under `data/namdev/` and `scripts/namdev/`. Zero existing six-poet, three-stotra, generator, or frontend files modified.
+
+### Hindi Padavali Corpus Summary (Verse-Only Access Witness)
+
+- **Raw witness output:** `data/namdev/raw/padavali.json` (`446,701` B, sha256 `a2be77528e8f56e13c2685054e6f29d5cd5c87626b34de76ac4db47e6e5057df`) — **`230/230`** pads (`[2108]`–`[2337]`), **`1,533`** lines, `12` OCR header repairs, `170` noise lines stripped (immutable).
+- **Repaired canonical output:** `data/namdev/canonical/padavali_repaired.json` (`463,576` B, sha256 `93b46c5bb5b3d6691142655aea763e1053acbc0644f3788612eb0ea5fa549729`) — **`230` pads**, **`1,533→1,525` lines**, **`8` deleted noise/header lines**, **`183` repaired records**, **`370` applied replacements**, **`14` documented header rules**, **`12` unresolved `ocr_uncertain` notes**, `0` unused rules.
+- **Section breakdown:** `core_ragas` 164 (15 ragas), `poona_only` 14 (`[2272]–[2285]`), `pandharpur_only` 14 (`[2286]–[2299]`), `ghuman_only` 5 (`[2300]–[2304]`), `granth_sahib_only` 25 (`[2305]–[2329]`, to reconcile against locked `raw/sggs.json` in Phase 5), `sabangi_only` 3 (`[2330]–[2332]`), `other_sources` 4 (`[2333]–[2336]`), `sakhi` 1 (`[2337]`, 26 lines / 13 couplets).
+- **Vol. 4 appendix sentinel:** `data/namdev/raw/padavali_v4_appendix.json` (`records: []`, `status: "omitted_pending_source_identification"`, per `ANOM-4.1-002`).
+- **Locked witnesses (all gitignored under `data/namdev/.cache/`):** `SantNamdev_202406_djvu.txt` (`3,976,077` B, sha256 `b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7`), `SantNamdev_djvu.txt` (`4,089,931` B, sha256 `fd66157b75f4c47fa4160410a3f845751dcd2b419fe3d3c79b352445ea1418d7`).
+
+### Exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| Phase 4 scope (`9c2a966..HEAD`) | PASS | `12` files, all under `data/namdev/` or `scripts/namdev/`. |
+| No site publication & caches gitignored | PASS | `git ls-files` shows `0` Namdev site/content files and `0` tracked cache files; all `4` locked caches match `.gitignore:19`. |
+| Baseline file invariance | PASS | `27/28` Step 0.1 hashes identical (all six poets, three stotras, `catalog.js`, `site_report.json`, Kabir, Saami, scripts, `docs/NAMDEV_PLAN.md`, `index.html`, `llms.txt`, `README.md`, `hub_manifest.js`); sole diff is `AGENTS.md`, updated once in Step 0.2 commit `23a69d9` (`d5cb6e068656edac602d47b852882841c887a8ccfc140a6d9d21b8b3537601de`) to add the sub-phase commit/push rule (`28/28` vs `23a69d9`). |
+| `extract_sggs_candidates.py --check` | PASS | `61 hymns from 60 BaniDB IDs, 699 lines, 33 angs, 18 raags`. |
+| `parse_sggs.py --check` | PASS | `61 hymns, 699 lines, 33 angs, 18 raags, 61 rahaao lines`. |
+| `parse_abhangagatha.py --check` | PASS | `100 abhangs, 710 stanza lines, 99 with signature, 1 truncated`. |
+| `parse_padavali.py --check` | PASS | `230 pads, 1533 lines, 12 header repairs, 170 noise lines stripped`. |
+| `apply_ocr_repairs.py --check` | PASS | `230 pads, 1533->1525 lines, 183 repaired records, 370 replacements, 12 unresolved`. |
+| `audit_guard.py --hygiene --provenance` | PASS | `0` violations, `11/11` verified (`4 locked`, `7 probe_ephemeral`). |
+| `state.py --validate` | PASS | `phase=4, step=4.4, status=pending, completed=20; anomalies=24`. |
+| `unittest discover -s scripts/namdev/tests` (Step 4.3) | PASS | `47/47` tests in `13.104s` (no code modified since Step 4.3). |
+| `build_site_data.py --check` | PASS | `1692 works, 5095 compositions, 27238 lines, 1689 files`. |
+| `verify_site_structure.py` | PASS | `6 poets, 3 stotras, 3495 collection entries checked`. |
+| `git diff --check` | PASS | Clean. |
+
+### Anomalies status at Checkpoint 4
+
+- **Total ledger rows:** `24` (`0` unresolved open gaps; `3` superseded historical `open` rows: `ANOM-0.2-001→ANOM-2.1-001`, `ANOM-0.2-004→ANOM-4.1-001`, `ANOM-0.2-005→ANOM-4.1-002`; `17` accepted, `3` resolved, `1` excluded).
+- **Queued for Phase 5:**
+  - `5.1`: Whole-source orthography/OCR cleanup pass (including remaining stray punctuation/apostrophes/dots and the `12` `ocr_uncertain` Padavali tokens + `2` Abhangagatha `U+090E` occurrences + `#4` parenthetical `( म्ह.चारीवेद )`).
+  - `5.2`: Cross-source deduplication & crosswalk (`scripts/namdev/reconcile.py` → `data/namdev/canonical/reconciliation.json`), crucially reconciling `granth_sahib_only` (`25` pads `[2305]–[2329]`) against locked `raw/sggs.json` (`61` hymns) and cross-checking Abhangagatha `#82` truncation.
+  - `5.3`: Freeze `data/namdev/canonical/census.json` (taxonomy, UIDs, collection grouping, shard plan, future site totals).
+
+### 2027-01-01 — Step 4.4: Checkpoint 4 (final)
+
+- Actions: verified Phase 4 scope (`9c2a966..HEAD`), gitignored caches, zero Namdev site publication, `27/28` Step 0.1 baseline hashes (`28/28` vs `23a69d9`; `AGENTS.md` updated in Step 0.2), all 5 deterministic `--check` gates, hygiene/provenance (`11/11`), `state.py --validate`, `build_site_data.py --check`, `verify_site_structure.py`, and `git diff --check`; recorded Checkpoint 4 summary and advanced `STATE.json` atomically to `current_phase: "5"`, `current_step: "5.1"` (`status: "pending"`, paused for user review before Phase 5).
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Next pending step: **User review & approval of Checkpoint 4**, then **5.1 — Whole-source orthography/OCR cleanup**.
