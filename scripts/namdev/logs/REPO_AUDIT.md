@@ -225,3 +225,39 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Existing site/corpus files changed: none (28/28 baseline file hashes identical to Step 0.1).
 - Verification: `provenance_manifest.json` 7/7 snapshots hash-verified (no missing/extra); `ANOMALIES.jsonl` 9 rows valid (`3 open`, `5 accepted`, `1 excluded`); `.gitignore` check 19 ignored / 7 unignored; `build_site_data.py --check` PASS (`1692 works, 5095 compositions, 27238 lines, 1689 files`); `verify_site_structure.py` PASS (`6 poets, 3 stotras, 3495 collection entries checked`); `git diff --check` PASS.
 - State: step `0.3` completed; next pending step `0.4` (Checkpoint 0 final). Pausing for user review before `0.4`.
+
+## Checkpoint 0 (Final) — Phase 0 Exit Review (Step 0.4)
+
+- Checkpoint timestamp: `2027-01-01T11:07:18Z`
+- Phase 0 steps completed: `0.1` (baseline audit), `0.2` (source/copyright audit), `0.3` (defaults, first-pass provenance, `.gitignore`), `0.4` (Checkpoint 0 final).
+- Branch / baseline: `kabir-plan-a` tracking `origin/main`; only 7 files changed across `47114b0..HEAD`, all strictly within Phase 0 scope (`.gitignore`, `AGENTS.md`, `docs/NAMDEV_PLAN.md`, `data/namdev/provenance_manifest.json`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`).
+
+### Exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| No Namdev site/pipeline data published | PASS | All 11 target paths absent (`data/site/poets/sant-namdev`, `data/site/search/sant-namdev*`, `data/namdev/{raw,canonical,curated,namdev_*,repair_map.json}`, `content/namdev`); `data/namdev/` contains only `provenance_manifest.json`. |
+| Forbidden-artifact hygiene | PASS | `0` forbidden tracked files in `git ls-files`; tracked Namdev files limited to `data/namdev/provenance_manifest.json` and `scripts/namdev/logs/{ANOMALIES.jsonl,REPO_AUDIT.md,STATE.json}`. |
+| Baseline file invariance | PASS | `28/28` frozen baseline SHA-256 hashes identical to Step 0.1. |
+| Provenance manifest integrity | PASS | `7/7` ephemeral probe snapshots in `/tmp/opencode/namdev-probe/` match recorded bytes, SHA-256, and SHA-1 (`lock_status: "probe_ephemeral"`, `0` locked witnesses). |
+| Anomaly ledger integrity | PASS | `9` rows valid (`3 open`, `5 accepted`, `1 excluded`), `0` unexplained anomalies. |
+| `python3 scripts/site/build_site_data.py --check` | PASS | `1692 works, 5095 compositions, 27238 lines, 1689 files`. |
+| `python3 scripts/site/verify_site_structure.py` | PASS | `1692 works, 5095 compositions, 27238 lines, 6 poets, 3 stotras, 3495 collection entries checked`. |
+| `python3 scripts/audit_all_translations.py --summary` | PASS | `1692/1692` works across `6` poets (`bulleh_shah` 351, `sant_ravidas` 208, `sheikh_farid` 134, `meerabai` 418, `kabir` 563, `saami` 18); `6 passed, 0 failed`. |
+| `python3 scripts/verify_entire_archive.py` | PASS | Delegated whole-site gate: `6 passed, 0 failed`. |
+| `git diff --check` | PASS | Clean (no whitespace errors). |
+
+### Source disposition & copyright firewall summary
+
+- **SGGS (`sggs`):** Public-domain Gurmukhi original verse + factual raga/ang/writer/shabad metadata via BaniDB v2 (NPOSL attribution noted per `ANOM-0.3-002`; rate-limit/retry per `ANOM-0.2-006`). Modern `translation`/`transliteration` fields in `sggs_namdev_search.json` are excluded from import. Open gap: `ANOM-0.2-001` (60 shabads / 699 lines vs canonical 61; ang 1293 discrepancy).
+- **Marathi Wikisource (`wikisource_abhangagatha`):** `revid=173076` (100 numbered abhangs) accepted as a partial uncited PD-India witness (`ANOM-0.2-002`); MediaWiki templates, categories, empty `[[\u200e]]` link, and LRM marks (`ANOM-0.3-001`) must be stripped in Phase 3; locked PD scan fallback needed for complete corpus.
+- **Hindi Padavali (`hindi_padavali`):** Modern editions/online sites excluded (`ANOM-0.2-007`). 1970 *Shri Namdev Gatha* OCR derivatives are verse-only access witnesses with modern editorial matter, introductions, notes, Kabir pads, and Appendices A–C excluded (`ANOM-0.2-003`). Open gap: `ANOM-0.2-004` (no PD scan/OCR of 1964 edition or earlier located).
+- **Vol. 4 appendix (`padavali_v4_appendix`):** Unidentified (`ANOM-0.2-005`); no raw data or provenance entry created; must be identified/cleared before Phase 4.
+- **Authorship rule:** Only Namdev original verse and factual metadata imported; all glosses, line translations, poetic translations, commentary, themes, and tags authored fresh (`content_origin: "authored_fresh"`).
+
+### 2027-01-01 — Step 0.4: Checkpoint 0 (final)
+
+- Actions: verified Phase 0 exit criteria across git scope (`47114b0..HEAD`), absent Namdev published/pipeline paths, forbidden tracked files, 7/7 probe manifest hashes, 9/9 explained anomalies, 28/28 frozen baseline hashes, and all four whole-site verification gates; recorded Checkpoint 0 summary and advanced `STATE.json` atomically to `current_phase: "1"`, `current_step: "1.1"` (`status: "pending"`, paused for user review).
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Next pending step: **User review & approval of Checkpoint 0**, then **1.1 — Implement state/control plane** (`scripts/namdev/state.py`).

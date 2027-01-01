@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
-  "current_phase": "0",
-  "current_step": "0.4",
+  "current_phase": "1",
+  "current_step": "1.1",
   "status": "pending",
   "completed_steps": [
     "0.1",
     "0.2",
-    "0.3"
+    "0.3",
+    "0.4"
   ],
   "blocked": {
     "step": null,
@@ -15,9 +16,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 (provenance/anomalies/gitignore/28 baseline hashes) && build_site_data.py --check && verify_site_structure.py && git diff --check",
+    "command": "Checkpoint 0 full suite (no-Namdev-data, forbidden-artifacts, scope 47114b0..HEAD, provenance 7/7, anomalies 9/9, 28 baseline hashes, build_site_data.py --check, verify_site_structure.py, audit_all_translations.py --summary, verify_entire_archive.py, git diff --check)",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:02:36Z"
+    "finished_at": "2027-01-01T11:07:18Z"
   },
   "metrics": {
     "baseline": {
@@ -91,9 +92,26 @@
       "provenance_locked": 0,
       "gitignore_patterns_added": 41,
       "baseline_hashes_verified": 28
+    },
+    "checkpoint_0": {
+      "timestamp": "2027-01-01T11:07:18Z",
+      "phase_0_scope_files_since_47114b0": 7,
+      "namdev_published_paths_present": 0,
+      "forbidden_tracked_files": 0,
+      "baseline_hashes_unchanged": "28/28",
+      "provenance_probe_entries_verified": "7/7",
+      "provenance_locked_witnesses": 0,
+      "anomalies_unexplained": 0,
+      "gates": {
+        "build_site_data_check": "pass",
+        "verify_site_structure": "pass",
+        "audit_all_translations_summary": "pass_6_of_6",
+        "verify_entire_archive": "pass_6_of_6",
+        "git_diff_check": "pass"
+      }
     }
   },
-  "next_action": "Review Step 0.3 defaults/provenance/hygiene, then execute step 0.4 — Checkpoint 0 (final)",
-  "resume_hint": "Step 0.3 complete and pushed; defaults frozen in REPO_AUDIT.md, 7 ephemeral probe entries recorded in data/namdev/provenance_manifest.json, 41 targeted .gitignore patterns added. Baseline preserved (28/28 hashes, build_site_data.py --check, verify_site_structure.py pass). Open anomalies: ANOM-0.2-001 (SGGS 60 vs 61), ANOM-0.2-004 (Hindi Padavali PD witness), ANOM-0.2-005 (Vol. 4 appendix unidentified). Stop for review before 0.4.",
-  "last_updated": "2027-01-01T11:02:52Z"
+  "next_action": "Await user review and approval of Checkpoint 0 (final), then execute step 1.1 — Implement state/control plane",
+  "resume_hint": "Phase 0 (0.1-0.4) complete at Checkpoint 0; baseline untouched (28/28 hashes, all 4 site gates pass), zero Namdev published data, zero forbidden tracked artifacts. Stop for user review before Phase 1.1. Open source anomalies for Phases 2-4 (non-blocking for Phase 1): ANOM-0.2-001 (SGGS 60 vs 61), ANOM-0.2-004 (Hindi Padavali PD witness), ANOM-0.2-005 (Vol. 4 appendix unidentified).",
+  "last_updated": "2027-01-01T11:07:34Z"
 }
