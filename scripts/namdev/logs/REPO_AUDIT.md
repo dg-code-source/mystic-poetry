@@ -584,3 +584,66 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: `1` appended (`ANOM-5.1-001` accepted — whole-source orthography audit summary + `2` newly flagged unresolved Padavali tokens `169[1]` and `72[0]`). Ledger totals: `25` rows (`0` unresolved open gaps; `18` accepted, `3` resolved, `1` excluded, `3` superseded historical `open` rows).
 - Verification: all `5` `--check` generators PASS (`extract_sggs_candidates`, `parse_sggs`, `parse_abhangagatha`, `parse_padavali`, `apply_ocr_repairs`); `unittest discover` PASS (**`47/47`** in `13.613s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `state.py --validate` PASS; `git diff --check` PASS.
 - State: step `5.1` completed via `state.complete_step` + `state.save_state`; next pending step `5.2` (deduplicate and crosswalk sources via `scripts/namdev/reconcile.py`).
+
+### 2027-01-01 — Step 5.2: Cross-source deduplication and crosswalk (`reconcile.py`)
+
+- Actions:
+  - Implemented deterministic `scripts/namdev/reconcile.py` (`--check` supported) using NFD-stripped Devanagari consonant-skeleton (`ळ→ल, ण→न, श→स, ष→ख, व→ब`) 3-gram Jaccard, containment overlap, and `SequenceMatcher` ratio across all `391` locked source records (`61` SGGS, `100` Marathi *Abhangagatha*, `230` repaired Hindi *Padavali*, `0` omitted Vol. 4 appendix), supplemented by `21` manually verified recension-variant overrides and `4` manually reviewed distinct-pair notes.
+  - Generated `data/namdev/canonical/reconciliation.json` (`251,582` B, sha256 `73ebb482e05a267757d60d1a4e402a3394f3d1eb86812bd3438fb119f5ddb3b4`):
+    - **`unique`: `331`** (`61` SGGS, `100` Abhangagatha, `170` Hindi *Padavali* assigned compact canonical UIDs `namdev_padavali_1..170`).
+    - **`duplicate_of`: `39`** — all `25/25` `granth_sahib_only` pads (`[2305]–[2329]`, `jac 0.725–0.935`, `ov 0.849–0.970`) + all `14/14` contiguous `core_ragas` SGGS reprints (`padavali_148..161`, `jac 0.781–0.937`, `ov 0.898–0.978`), mapping 1-to-1 to `39` distinct SGGS hymns.
+    - **`variant_of`: `21`** — `20` Hindi/Rajasthani recension variants of SGGS hymns (including manually verified `padavali_60→shabad_3`, `padavali_130→shabad_57`, `padavali_69→shabad_50`; `shabad_33` and `shabad_50` each hold both a reprint and a recension variant) + `1` Pandharpur recension variant (`padavali_181→padavali_118`, remapped to canonical `namdev_padavali_101`).
+    - **`excluded`: `0`**; **distinct SGGS hymns with at least one Padavali parallel: `57/61`** (only `shabad_17, 56, 58, 59` lack a Padavali parallel).
+    - **Marathi *Abhangagatha* independence:** max 3-gram Jaccard vs SGGS = `0.0656`, vs Padavali = `0.0806` (`100/100` unique).
+  - Every entry passes `verify_namdev.validate_reconciliation_entry`; zero dangling or chained `linked_uid` targets; `331 + 39 + 21 + 0 == 391`.
+- Anomalies: `1` appended (`ANOM-5.2-001` accepted — documents the `39` SGGS reprints, `21` recension variants, and `4` reviewed distinct pairs). Ledger totals: `26` rows (`0` unresolved open gaps; `19` accepted, `3` resolved, `1` excluded, `3` superseded historical `open` rows).
+- State: step `5.2` completed via `state.complete_step` + `state.save_state`; next pending step `5.3`.
+
+### 2027-01-01 — Step 5.3: Freeze census, taxonomy, UIDs, and shard plan (`build_census.py`)
+
+- Actions:
+  - Implemented deterministic `scripts/namdev/build_census.py` (`--check` supported) and generated `data/namdev/canonical/census.json` (`225,936` B, sha256 `a1ab72b1811824a66ace3c3c4314df1c20fdc8ee2d406224814cc929f5908e0b`).
+  - **Frozen canonical census (`331` unique works / `331` compositions / `2,465` lines):**
+    - `shabad` (`आदि ग्रंथ शब्द`, `sggs`): **`61`** works, **`699`** lines, `18` raags (`39` linked duplicate reprints, `20` linked recension variants).
+    - `abhang` (`अभंग`, `wikisource_abhangagatha`): **`100`** works, **`710`** lines (partial witness).
+    - `padavali` (`हिंदी पदावली`, `hindi_padavali`): **`170`** works, **`1,056`** lines (`core_ragas` 130, `poona_only` 14, `pandharpur_only` 13, `ghuman_only` 5, `sabangi_only` 3, `other_sources` 4, `sakhi` 1; `1` linked variant).
+    - `supplemental_padavali_v4_appendix`: `0` works (omitted sentinel per `ANOM-4.1-002`).
+  - **Frozen shard plan (4 shards, matching `docs/NAMDEV_SHARDING_CONTRACT.md` budgets):** `shabad` (`1..61`, 699 L), `abhang` (`1..100`, 710 L), `padavali-1` (`1..85`, 478 L), `padavali-2` (`86..170`, 578 L).
+  - **Exact arithmetic:** `331` published + `39` duplicates + `21` variants + `0` exclusions = **`391`** source records (`invariant_holds: true`).
+  - **Future site totals (existing 6 poets untouched):** **`7` poets, `3` stotras, `2,023` works, `5,426` compositions, `29,703` lines**.
+  - **Alternative noted for Checkpoint 5 review:** publishing the `20` Hindi/Rajasthani SGGS recensions separately would expand `padavali` from `170` to `190` works (`351` total) instead of linking them as variants on their primary SGGS hymns (`331` total).
+  - Added unit tests in `scripts/namdev/tests/test_reconciliation_and_census.py` (`3` new tests).
+- State: step `5.3` completed via `state.complete_step` + `state.save_state`; next pending step `5.4` (Checkpoint 5 final).
+
+## Checkpoint 5 (Final) — Phase 5 Exit Review (Step 5.4)
+
+- Checkpoint timestamp: `2027-01-01T12:18:40Z`
+- Phase 5 steps completed: `5.1` (whole-source orthography/OCR cleanup, commit `dc3fdad`), `5.2` (`reconcile.py` → `reconciliation.json`), `5.3` (`build_census.py` → `census.json`, `test_reconciliation_and_census.py`), `5.4` (Checkpoint 5 final).
+- Scope (`e0823f5..HEAD`): strictly under `data/namdev/` and `scripts/namdev/`. Zero existing six-poet, three-stotra, generator, or frontend files modified.
+
+### Exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| No site publication & caches gitignored | PASS | `0` Namdev published site/content files; `0` tracked cache files; `4/4` locked caches gitignored. |
+| Baseline file invariance | PASS | `27/28` Step 0.1 hashes unchanged (`AGENTS.md` updated once in Step 0.2 `23a69d9`; `28/28` unchanged vs `23a69d9`). |
+| `extract_sggs_candidates.py --check` | PASS | `61 hymns from 60 BaniDB IDs, 699 lines, 33 angs, 18 raags`. |
+| `parse_sggs.py --check` | PASS | `61 hymns, 699 lines, 33 angs, 18 raags, 61 rahaao lines`. |
+| `parse_abhangagatha.py --check` | PASS | `100 abhangs, 710 stanza lines, 99 with signature, 1 truncated`. |
+| `parse_padavali.py --check` | PASS | `230 pads, 1533 lines, 12 header repairs, 170 noise lines stripped`. |
+| `apply_ocr_repairs.py --check` | PASS | `230 pads, 1533->1525 lines, 195 repaired records, 435 replacements, 14 unresolved`. |
+| `reconcile.py --check` | PASS | `391 entries: unique=331, duplicate_of=39, variant_of=21, excluded=0; SGGS w/ parallel=57/61`. |
+| `build_census.py --check` | PASS | `331 works, 331 comps, 2465 lines; 391 accounted; future site=7 poets, 2023 works, 5426 comps, 29703 lines`. |
+| `unittest discover -s scripts/namdev/tests` | PASS | **`50/50`** tests in `14.013s`. |
+| `audit_guard.py --hygiene --provenance` | PASS | `0` violations, `11/11` verified (`4 locked`, `7 probe_ephemeral`). |
+| `state.py --validate` | PASS | `phase=5, step=5.4 -> 6.1, status=pending, completed=25; anomalies=26`. |
+| `build_site_data.py --check` | PASS | `1692 works, 5095 compositions, 27238 lines, 1689 files`. |
+| `verify_site_structure.py` | PASS | `6 poets, 3 stotras, 3495 collection entries checked`. |
+| `git diff --check` | PASS | Clean. |
+
+### 2027-01-01 — Step 5.4: Checkpoint 5 (final)
+
+- Actions: verified all 7 deterministic `--check` generators, `50/50` unit tests, hygiene/provenance (`11/11`), baseline invariance, `build_site_data.py --check`, `verify_site_structure.py`, and `git diff --check`; recorded Checkpoint 5 summary and advanced `STATE.json` atomically to `current_phase: "6"`, `current_step: "6.1"` (`status: "pending"`, paused for user approval of the frozen `census.json` / `reconciliation.json` before authoring Phase 6 translations).
+- Files changed: `scripts/namdev/reconcile.py`, `scripts/namdev/build_census.py`, `scripts/namdev/tests/test_reconciliation_and_census.py`, `data/namdev/canonical/reconciliation.json`, `data/namdev/canonical/census.json`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Next pending step: **User review & approval of Checkpoint 5 (frozen census: `331` unique works / `2,465` lines vs optional `351` if publishing the `20` SGGS Hindi/Rajasthani recensions separately)**, then **6.1 — Lexicon, style spec, and wave schedule**.

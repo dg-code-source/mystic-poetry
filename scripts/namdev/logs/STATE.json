@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
-  "current_phase": "5",
-  "current_step": "5.2",
+  "current_phase": "6",
+  "current_step": "6.1",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -26,7 +26,10 @@
     "4.2",
     "4.3",
     "4.4",
-    "5.1"
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4"
   ],
   "blocked": {
     "step": null,
@@ -34,9 +37,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "5x --check && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/namdev/state.py --validate && git diff --check",
+    "command": "Checkpoint 5 exit audit: 7x --check, 50/50 tests, audit_guard 11/11, state --validate, build_site_data --check, verify_site_structure, git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T12:13:21Z"
+    "finished_at": "2027-01-01T12:19:02Z"
   },
   "metrics": {
     "baseline": {
@@ -332,9 +335,21 @@
     "raw_padavali_pads": 230,
     "padavali_v4_appendix_records": 0,
     "repair_targeted_rules": 59,
-    "repair_global_rules": 32
+    "repair_global_rules": 32,
+    "reconciliation_total_entries": 391,
+    "reconciliation_unique": 331,
+    "reconciliation_duplicates": 39,
+    "reconciliation_variants": 21,
+    "sggs_with_padavali_parallel": 57,
+    "census_works": 331,
+    "census_compositions": 331,
+    "census_lines": 2465,
+    "future_site_works": 2023,
+    "future_site_compositions": 5426,
+    "future_site_lines": 29703,
+    "checkpoint_5_passed": true
   },
-  "next_action": "Execute step 5.2 — deduplicate and crosswalk sources (scripts/namdev/reconcile.py)",
+  "next_action": "Await user approval of Checkpoint 5 frozen census (331 works vs optional 351), then execute step 6.1 (lexicon, style spec, wave schedule)",
   "resume_hint": "Step 4.2 complete: data/namdev/raw/padavali.json (230 pads [2108]-[2337], 1533 lines, sha256 a2be7752...57df, 0 header leaks); padavali_v4_appendix.json stays empty omitted sentinel. Next: Step 4.3 OCR repair map & tests.",
-  "last_updated": "2027-01-01T12:13:21Z"
+  "last_updated": "2027-01-01T12:19:02Z"
 }
