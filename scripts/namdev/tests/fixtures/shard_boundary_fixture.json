@@ -1,0 +1,19 @@
+{
+  "description": "Golden fixture for shard boundary ranges (contiguous non-overlapping IDs) and byte budget enforcement.",
+  "ranges": [
+    {"id": "abhang-1-50", "genre": "abhang", "id_min": 1, "id_max": 50},
+    {"id": "abhang-51-100", "genre": "abhang", "id_min": 51, "id_max": 100}
+  ],
+  "overlapping_pair": [
+    {"id": "abhang-1-50", "genre": "abhang", "id_min": 1, "id_max": 50},
+    {"id": "abhang-50-100", "genre": "abhang", "id_min": 50, "id_max": 100}
+  ],
+  "budgets": {
+    "catalog_bytes": 262144,
+    "manifest_index_bytes": 102400,
+    "search_index_bytes": 102400,
+    "manifest_shard_bytes": 307200,
+    "work_chunk_bytes": 256000,
+    "search_shard_bytes": 1048576
+  }
+}

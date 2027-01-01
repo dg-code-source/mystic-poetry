@@ -289,3 +289,12 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
 - Verification: `py_compile` PASS; live flat compatibility check PASS (`6` catalog poets, `sant-kabir` manifest/search flat); `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`25/25` in `1.794s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `7/7` verified); `state.py --validate` PASS; `git diff --check` PASS.
 - State: step `1.3` completed via `state.complete_step` + `state.save_state`; next pending step `1.4` (pipeline skeleton and golden fixtures).
+
+### 2027-01-01 — Step 1.4: Pipeline skeleton and golden fixtures
+
+- Actions: added verifier skeleton `scripts/namdev/verify_namdev.py` (`--hygiene [--strict]`, `--provenance [--strict]`, `--strict --summary` readiness check, plus reusable `validate_repair_entry` and `validate_reconciliation_entry` helpers), 8 golden JSON fixtures under `scripts/namdev/tests/fixtures/` (`sggs_rahaao_fixture.json`, `marathi_abhang_fixture.json`, `ocr_repair_fixture.json`, `duplicates_variants_fixture.json`, `appendix_scope_fixture.json`, `shard_boundary_fixture.json`, `provenance_mismatch_fixture.json`, `forbidden_artifacts_fixture.json`), and `scripts/namdev/tests/test_golden_fixtures.py` (9 new tests).
+- Files changed: `scripts/namdev/verify_namdev.py`, `scripts/namdev/tests/fixtures/*.json` (8 files), `scripts/namdev/tests/test_golden_fixtures.py`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing site/corpus files changed: none.
+- Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
+- Verification: `py_compile` PASS; `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`34/34` in `2.742s`); `verify_namdev.py --hygiene --strict` PASS (`0` forbidden artifacts); `verify_namdev.py --provenance --strict` rightly exited `1` (`probe_ephemeral`); `verify_namdev.py --strict --summary` rightly exited `1` (`8` required corpus artifacts absent); `state.py --validate` PASS; `git diff --check` PASS.
+- State: step `1.4` completed via `state.complete_step` + `state.save_state`; next pending step `1.5` (Checkpoint 1 final).

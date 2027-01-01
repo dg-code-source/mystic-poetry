@@ -1,0 +1,100 @@
+{
+  "description": "Golden fixture for SGGS line markers, rahaao structural row, Gurmukhi witness preservation, and negative cases.",
+  "valid_raw": {
+    "uid": "namdev_shabad_1",
+    "id": 1,
+    "genre": "shabad",
+    "source_family": "sggs",
+    "scope": "canonical_core",
+    "source_ref": "SGGS Ang 345, Shabad 1",
+    "source_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "content_origin": "source_extracted",
+    "raga": "गउड़ी",
+    "ang": 345,
+    "gurmukhi_lines": [
+      "ਦੇਵਾ ਪਾਹਨ ਤਾਰੀਅਲੇ ॥",
+      "ਰਹਾਉ ॥",
+      "ਕਹਤ ਨਾਮਦੇਉ ਭਗਤਿ ਕਰੀ ॥੧॥"
+    ],
+    "lines": [
+      "देवा पाहन तारीअले ॥",
+      "— [रहाउ]",
+      "कहत नामदेउ भगति करी ॥१॥"
+    ],
+    "sources": [{"collection": "sggs", "ref": "Ang 345"}],
+    "attribution": null,
+    "notes": [],
+    "variants": []
+  },
+  "valid_canonical": {
+    "uid": "namdev_shabad_1",
+    "id": 1,
+    "poet": "sant-namdev",
+    "poet_name": "संत नामदेव",
+    "genre": "shabad",
+    "genre_label": "आदि ग्रंथ शब्द",
+    "scope": "canonical_core",
+    "canonical_order": 1,
+    "title": "देवा पाहन तारीअले",
+    "theme": "ईश्वरीय कृपा",
+    "theme_en": "Divine grace",
+    "first_line": "देवा पाहन तारीअले ॥",
+    "raga": "गउड़ी",
+    "lines": [
+      "देवा पाहन तारीअले ॥",
+      "— [रहाउ]",
+      "कहत नामदेउ भगति करी ॥१॥"
+    ],
+    "hindi_gloss": [
+      "देवा (हे प्रभु), पाहन (पत्थर), तारीअले (तार दिए)",
+      "",
+      "कहत (कहते हैं), नामदेउ (नामदेव), भगति (भक्ति), करी (की)"
+    ],
+    "english_gloss": [
+      "deva (O Lord), pahan (stones), tariale (carried across)",
+      "",
+      "kahat (says), namdeu (Namdev), bhagati (devotion), kari (practiced)"
+    ],
+    "hindi_line_translations": [
+      "हे प्रभु, तुमने पत्थर भी भवसागर के पार उतार दिए।",
+      "",
+      "नामदेव कहते हैं कि मैंने अनन्य भक्ति की।"
+    ],
+    "english_line_translations": [
+      "O Lord, You carried even stones across.",
+      "",
+      "Namdev says: I practiced steadfast devotion."
+    ],
+    "hindi_translation": "हे प्रभु, तेरी कृपा से जड़ पत्थर भी तर गए; नामदेव अनन्य भक्ति की साखी देते हैं।",
+    "english_translation": "O Lord, by Your grace even inert stones crossed over; Namdev bears witness to steadfast devotion.",
+    "translation_hindi": "हे प्रभु, तेरी कृपा से जड़ पत्थर भी तर गए; नामदेव अनन्य भक्ति की साखी देते हैं।",
+    "translation_english": "O Lord, by Your grace even inert stones crossed over; Namdev bears witness to steadfast devotion.",
+    "commentary": "गउड़ी राग के इस शब्द में नामदेव प्रभु की करुणा का स्मरण करते हैं और रहाउ पंक्ति को संरचनात्मक विराम के रूप में रखा गया है।",
+    "tags": ["भक्ति", "कृपा", "गउड़ी"],
+    "sources": [{"collection": "sggs", "ref": "Ang 345"}],
+    "source_ref": "SGGS Ang 345, Shabad 1",
+    "source_family": "sggs",
+    "source_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "content_origin": "authored_fresh",
+    "attribution": null,
+    "notes": [{"kind": "rahaao_marker", "text": "रहाउ विराम पंक्ति संरचनात्मक है।", "source_ref": "SGGS Ang 345"}],
+    "variants": []
+  },
+  "invalid_raw_cases": [
+    {
+      "name": "missing_gurmukhi_witness",
+      "patch": {"gurmukhi_lines": []},
+      "expected_error_substring": "gurmukhi_lines"
+    },
+    {
+      "name": "gurmukhi_leakage_in_devanagari_lines",
+      "patch": {"lines": ["ਦੇਵਾ ਪਾਹਨ", "— [रहाउ]", "कहत नामदेउ ॥१॥"]},
+      "expected_error_substring": "Gurmukhi script leakage"
+    },
+    {
+      "name": "leaked_modern_translation_in_raw",
+      "patch": {"translation": "Copied modern English rendering"},
+      "expected_error_substring": "forbidden authored/editorial fields"
+    }
+  ]
+}

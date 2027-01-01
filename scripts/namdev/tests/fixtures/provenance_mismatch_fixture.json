@@ -1,0 +1,48 @@
+{
+  "description": "Golden fixture for provenance lock entries, /tmp/ rejection, hash/family mismatch, and disallowed dispositions.",
+  "valid_locked_entry": {
+    "id": "sggs_locked_fixture",
+    "source_family": "sggs",
+    "role": "locked_witness",
+    "source_url": "https://api.banidb.com/v2/angs/{pageNo}",
+    "local_snapshot_path": "data/namdev/.cache/sggs_locked_fixture.json",
+    "format": "json",
+    "bytes": 128,
+    "sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+    "sha1": "6666666666666666666666666666666666666666",
+    "captured_at": "2027-01-01T11:30:00Z",
+    "verified_at": "2027-01-01T11:30:00Z",
+    "ephemeral": false,
+    "lock_status": "locked",
+    "reverify_before_lock": false,
+    "copyright_status": "pd_original_verse_with_factual_metadata",
+    "license_note": "Original SGGS verse PD; factual metadata attributed per NPOSL.",
+    "contains_excluded_fields": false,
+    "allowed_fields": ["ang", "lineNo", "raag", "shabadId", "unicode", "verseId", "writer"],
+    "excluded_fields": [],
+    "disposition": "locked_witness",
+    "linked_anomalies": []
+  },
+  "invalid_entry_cases": [
+    {
+      "name": "locked_entry_in_tmp",
+      "patch": {"local_snapshot_path": "/tmp/opencode/namdev-probe/sggs.json"},
+      "expected_error_substring": "/tmp/"
+    },
+    {
+      "name": "locked_entry_still_ephemeral",
+      "patch": {"ephemeral": true},
+      "expected_error_substring": "ephemeral=false"
+    },
+    {
+      "name": "locked_entry_reverify_true",
+      "patch": {"reverify_before_lock": true},
+      "expected_error_substring": "reverify_before_lock=false"
+    },
+    {
+      "name": "contains_excluded_fields_without_list",
+      "patch": {"contains_excluded_fields": true, "excluded_fields": []},
+      "expected_error_substring": "excluded_fields must be non-empty"
+    }
+  ]
+}

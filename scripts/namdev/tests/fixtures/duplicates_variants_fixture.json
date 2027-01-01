@@ -1,0 +1,87 @@
+{
+  "description": "Golden fixture for cross-source reconciliation dispositions (duplicates, variants, exclusions) and reader notes/variants.",
+  "valid_reconciliation": [
+    {
+      "source_record_id": "sggs:345:1",
+      "source_family": "sggs",
+      "source_ref": "SGGS Ang 345",
+      "disposition": "unique",
+      "rationale": "Distinct canonical hymn in Raag Gauri.",
+      "linked_uid": "namdev_shabad_1"
+    },
+    {
+      "source_record_id": "ws:173076:15",
+      "source_family": "wikisource_abhangagatha",
+      "source_ref": "Wikisource revid=173076 #15",
+      "disposition": "variant_of",
+      "rationale": "High consonant-skeleton overlap with minor orthographic variation.",
+      "linked_uid": "namdev_abhang_1"
+    },
+    {
+      "source_record_id": "ws:173076:dup99",
+      "source_family": "wikisource_abhangagatha",
+      "source_ref": "Wikisource transclusion duplicate",
+      "disposition": "duplicate_of",
+      "rationale": "Exact normalized line match with primary entry.",
+      "linked_uid": "namdev_abhang_2"
+    },
+    {
+      "source_record_id": "pad:1970:862",
+      "source_family": "hindi_padavali",
+      "source_ref": "1970 Gatha p. 862",
+      "disposition": "excluded",
+      "rationale": "Non-Namdev Kabir Granth Sahib section per ANOM-0.2-003.",
+      "linked_uid": null
+    }
+  ],
+  "invalid_reconciliation": [
+    {
+      "name": "duplicate_missing_linked_uid",
+      "entry": {
+        "source_record_id": "ws:dup:1",
+        "source_family": "wikisource_abhangagatha",
+        "source_ref": "Wikisource #99",
+        "disposition": "duplicate_of",
+        "rationale": "Duplicate without link target.",
+        "linked_uid": null
+      },
+      "expected_error_substring": "requires a valid linked_uid"
+    },
+    {
+      "name": "unknown_disposition",
+      "entry": {
+        "source_record_id": "pad:1",
+        "source_family": "hindi_padavali",
+        "source_ref": "p. 807",
+        "disposition": "dropped_silently",
+        "rationale": "Should be rejected.",
+        "linked_uid": null
+      },
+      "expected_error_substring": "disposition invalid"
+    }
+  ],
+  "valid_extras": {
+    "note": {
+      "kind": "textual",
+      "text": "पाठ-क्रम में भणिता अंतिम पंक्ति में आती है।",
+      "source_ref": "Wikisource revid=173076 #1"
+    },
+    "variant": {
+      "kind": "orthography",
+      "note": "अन्य पाठ में 'करुं' के स्थान पर 'करूं' मिलता है।",
+      "source_ref": "1970 Gatha p. 1"
+    }
+  },
+  "invalid_extras": [
+    {
+      "name": "missing_source_ref",
+      "item": {"kind": "textual", "text": "स्रोत रहित टिप्पणी"},
+      "expected_error_substring": "source_ref"
+    },
+    {
+      "name": "missing_text_and_note",
+      "item": {"kind": "textual", "source_ref": "SGGS Ang 345"},
+      "expected_error_substring": "text' or 'note"
+    }
+  ]
+}

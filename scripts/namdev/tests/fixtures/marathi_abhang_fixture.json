@@ -1,0 +1,128 @@
+{
+  "description": "Golden fixture for Marathi abhang punctuation, refrain (टेक), signature line (नामा म्हणे), and collection grouping.",
+  "valid_collection_work": {
+    "uid": "namdev_abhang_1",
+    "id": 1,
+    "poet": "sant-namdev",
+    "poet_name": "संत नामदेव",
+    "genre": "abhang",
+    "genre_label": "अभंग",
+    "scope": "canonical_core",
+    "canonical_order": 1,
+    "title": "मंगलाचरण अभंग संग्रह",
+    "theme": "ईश्वर वंदना",
+    "theme_en": "Opening invocation",
+    "first_line": "प्रथम नमन करुं गणनाथा ।",
+    "lines": [],
+    "hindi_gloss": [],
+    "english_gloss": [],
+    "hindi_line_translations": [],
+    "english_line_translations": [],
+    "hindi_translation": "",
+    "english_translation": "",
+    "translation_hindi": "",
+    "translation_english": "",
+    "commentary": "",
+    "tags": ["अभंग", "वंदना"],
+    "sources": [{"collection": "wikisource_abhangagatha", "ref": "revid=173076 #1-2"}],
+    "source_ref": "Wikisource revid=173076 #1-2",
+    "source_family": "wikisource_abhangagatha",
+    "source_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "content_origin": "authored_fresh",
+    "attribution": null,
+    "notes": [],
+    "variants": [],
+    "compositions": [
+      {
+        "composition_id": "namdev_abhang_1_c1",
+        "order": 1,
+        "title": "अभंग 1 (टेक व नमन)",
+        "first_line": "प्रथम नमन करुं गणनाथा ।",
+        "lines": [
+          "प्रथम नमन करुं गणनाथा ।",
+          "नामा म्हणे विठ्ठल पायीं माथा ॥१॥"
+        ],
+        "hindi_gloss": [
+          "प्रथम (सबसे पहले), नमन (प्रणाम), करुं (करूँ)",
+          "नामा म्हणे (नामदेव कहते हैं), विठ्ठल (प्रभु विठ्ठल), पायीं (चरणों में), माथा (मस्तक)"
+        ],
+        "english_gloss": [
+          "pratham (first), naman (bow), karun (I offer)",
+          "nama mhane (Namdev says), vitthal (Lord Vitthal), payin (at the feet), matha (forehead)"
+        ],
+        "hindi_line_translations": [
+          "सबसे पहले मैं गणनाथा को प्रणाम करता हूँ।",
+          "नामदेव कहते हैं कि मेरा मस्तक विठ्ठल के चरणों में है।"
+        ],
+        "english_line_translations": [
+          "First I bow to Gananatha.",
+          "Namdev says: my head rests at Vitthal's feet."
+        ],
+        "hindi_translation": "आरंभिक मंगलाचरण में नामदेव विठ्ठल के चरणों में विनम्र समर्पण करते हैं।",
+        "english_translation": "In the opening invocation Namdev bows humbly at the feet of Vitthal.",
+        "translation_hindi": "आरंभिक मंगलाचरण में नामदेव विठ्ठल के चरणों में विनम्र समर्पण करते हैं।",
+        "translation_english": "In the opening invocation Namdev bows humbly at the feet of Vitthal.",
+        "commentary": "दण्ड (।) व युगलदण्ड (॥१॥) सहित अभंग संरचना एवं भणिता 'नामा म्हणे' का उदाहरण।",
+        "tags": ["वंदना", "विठ्ठल"],
+        "source_ref": "Wikisource revid=173076 #1",
+        "source_family": "wikisource_abhangagatha",
+        "source_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "content_origin": "authored_fresh",
+        "attribution": null,
+        "notes": [],
+        "variants": []
+      },
+      {
+        "composition_id": "namdev_abhang_1_c2",
+        "order": 2,
+        "title": "अभंग 2 (नामस्मरण)",
+        "first_line": "विठ्ठल विठ्ठल जपे मन ।",
+        "lines": [
+          "विठ्ठल विठ्ठल जपे मन ।",
+          "नामा म्हणे धन्य जीवन ॥२॥"
+        ],
+        "hindi_gloss": [
+          "विठ्ठल (प्रभु नाम), जपे (स्मरण करे), मन (हृदय)",
+          "नामा म्हणे (नामदेव कहते हैं), धन्य (सार्थक), जीवन (जीना)"
+        ],
+        "english_gloss": [
+          "vitthal (Lord's name), jape (recites), man (mind)",
+          "nama mhane (Namdev says), dhanya (blessed), jivan (life)"
+        ],
+        "hindi_line_translations": [
+          "मेरा मन निरंतर विठ्ठल नाम का स्मरण करे।",
+          "नामदेव कहते हैं कि वही जीवन सार्थक है।"
+        ],
+        "english_line_translations": [
+          "May my mind continuously repeat Vitthal's name.",
+          "Namdev says: blessed indeed is that life."
+        ],
+        "hindi_translation": "नामस्मरण की सरलता ही जीवन की सार्थकता है।",
+        "english_translation": "The simplicity of remembering the Name fulfills human life.",
+        "translation_hindi": "नामस्मरण की सरलता ही जीवन की सार्थकता है।",
+        "translation_english": "The simplicity of remembering the Name fulfills human life.",
+        "commentary": "वारकरी परंपरा की टेक व भणिता पद्धति के साथ नामस्मरण की महिमा।",
+        "tags": ["नामस्मरण"],
+        "source_ref": "Wikisource revid=173076 #2",
+        "source_family": "wikisource_abhangagatha",
+        "source_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "content_origin": "authored_fresh",
+        "attribution": null,
+        "notes": [],
+        "variants": []
+      }
+    ]
+  },
+  "invalid_composition_cases": [
+    {
+      "name": "wrong_parent_uid_prefix",
+      "patch": {"composition_id": "namdev_abhang_9_c1"},
+      "expected_error_substring": "does not belong to work"
+    },
+    {
+      "name": "non_contiguous_order",
+      "patch": {"order": 3, "composition_id": "namdev_abhang_1_c3"},
+      "expected_error_substring": "!= expected"
+    }
+  ]
+}

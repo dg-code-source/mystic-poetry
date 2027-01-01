@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "1",
-  "current_step": "1.4",
+  "current_step": "1.5",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -11,7 +11,8 @@
     "0.4",
     "1.1",
     "1.2",
-    "1.3"
+    "1.3",
+    "1.4"
   ],
   "blocked": {
     "step": null,
@@ -19,9 +20,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 -m py_compile scripts/namdev/shard_contract.py scripts/namdev/tests/test_shard_contract.py && live flat compatibility && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/namdev/state.py --validate && git diff --check",
+    "command": "python3 -m py_compile scripts/namdev/verify_namdev.py scripts/namdev/tests/test_golden_fixtures.py && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && verify_namdev.py --hygiene --strict && (! --provenance --strict) && (! --strict --summary) && state.py --validate && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:25:48Z"
+    "finished_at": "2027-01-01T11:29:15Z"
   },
   "metrics": {
     "baseline": {
@@ -134,9 +135,18 @@
       "live_flat_poets_checked": 6,
       "hygiene_violations": 0,
       "provenance_verified": "7/7"
+    },
+    "step_1_4": {
+      "timestamp": "2027-01-01T11:29:15Z",
+      "golden_fixtures": 8,
+      "unit_tests_passed": 34,
+      "unit_tests_failed": 0,
+      "hygiene_violations": 0,
+      "strict_provenance_exit_pre_lock": 1,
+      "strict_readiness_exit_pre_data": 1
     }
   },
-  "next_action": "Execute step 1.4 — Pipeline skeleton and golden fixtures",
-  "resume_hint": "Step 1.3 complete and pushed (scripts/namdev/shard_contract.py, docs/NAMDEV_SHARDING_CONTRACT.md, 25/25 tests passing, live flat compatibility confirmed). Next: golden fixtures & negative-case tests under scripts/namdev/tests/. Open source anomalies remain ANOM-0.2-001, ANOM-0.2-004, ANOM-0.2-005.",
-  "last_updated": "2027-01-01T11:25:48Z"
+  "next_action": "Execute step 1.5 — Checkpoint 1 (final) review before Phase 2",
+  "resume_hint": "Step 1.4 complete and pushed (verify_namdev.py skeleton, 8 golden fixtures, 34/34 unit tests passing; strict provenance/corpus checks fail cleanly before data exists). Next: Step 1.5 (Checkpoint 1 final) then pause for user review before Phase 2.",
+  "last_updated": "2027-01-01T11:29:15Z"
 }

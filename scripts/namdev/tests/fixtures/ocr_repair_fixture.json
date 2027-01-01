@@ -1,0 +1,74 @@
+{
+  "description": "Golden fixture for deterministic OCR repair_map.json entries and rejected silent/incomplete repairs.",
+  "valid_entries": [
+    {
+      "rule_id": "OCR-PAD-001",
+      "source_family": "hindi_padavali",
+      "source_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "page_ref": "1970 Gatha p. 807",
+      "line_ref": "pad 2108 line 1",
+      "old": "श्रीनामदेत",
+      "new": "श्रीनामदेव",
+      "reason": "Devanagari व misread as त in DjVu OCR output; confirmed against printed page image.",
+      "deterministic": true
+    },
+    {
+      "rule_id": "OCR-ABH-002",
+      "source_family": "wikisource_abhangagatha",
+      "source_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "page_ref": "Wikisource revid=173076",
+      "line_ref": "tail category markup",
+      "old": "साहित्य\u200e",
+      "new": "साहित्य",
+      "reason": "Strip stray invisible U+200E LRM mark per ANOM-0.3-001.",
+      "deterministic": true
+    }
+  ],
+  "invalid_entries": [
+    {
+      "name": "missing_page_ref_and_reason",
+      "entry": {
+        "rule_id": "OCR-BAD-1",
+        "source_family": "hindi_padavali",
+        "source_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+        "page_ref": "",
+        "line_ref": "line 1",
+        "old": "अ",
+        "new": "आ",
+        "reason": "",
+        "deterministic": true
+      },
+      "expected_error_substring": "must be a non-empty string"
+    },
+    {
+      "name": "noop_repair",
+      "entry": {
+        "rule_id": "OCR-BAD-2",
+        "source_family": "hindi_padavali",
+        "source_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+        "page_ref": "p. 808",
+        "line_ref": "line 2",
+        "old": "राम",
+        "new": "राम",
+        "reason": "no change",
+        "deterministic": true
+      },
+      "expected_error_substring": "no-op repair"
+    },
+    {
+      "name": "non_deterministic_flag",
+      "entry": {
+        "rule_id": "OCR-BAD-3",
+        "source_family": "hindi_padavali",
+        "source_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+        "page_ref": "p. 808",
+        "line_ref": "line 2",
+        "old": "ह",
+        "new": "हे",
+        "reason": "guess",
+        "deterministic": false
+      },
+      "expected_error_substring": "deterministic must be true"
+    }
+  ]
+}
