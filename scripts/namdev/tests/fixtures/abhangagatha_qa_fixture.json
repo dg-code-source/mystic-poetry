@@ -1,0 +1,19 @@
+{
+  "description": "Golden fixture for Marathi Wikisource Abhangagatha extraction, layout repair, normalization rules, and QA invariants.",
+  "expected_counts": {
+    "records": 100,
+    "lines": 710,
+    "with_signature": 99,
+    "truncated": 1,
+    "duplicates_removed": 0
+  },
+  "expected_truncated_ids": [82],
+  "expected_visarga_normalizations": 9,
+  "expected_zwnj_count": 7,
+  "short_e_preserved": [
+    {"uid": "namdev_abhang_1", "line_index": 5, "word_hint": "ऎसें"},
+    {"uid": "namdev_abhang_2", "line_index": 1, "word_hint": "ऎके"}
+  ],
+  "synthetic_wikitext": "{{शीर्ष|शीर्षक=चाचणी}}\n<poem>\n१       प्रथम नमन । दु:ख हरण ॥१॥ नामा म्हणे शरण ॥२॥\n२.       ओळ पहिली । अद्\u200cभुत लीला ॥१॥\nओळ दुसरी । नामा म्हणे धन्य ॥२॥\n३.       आरंभ ॥ १॥ नामा म्हणे ॥२॥ ४.. \tदुसरा अभंग । प्रात:काळी\u200e ॥१॥ नामा म्हणे ॥२॥\n</poem>\n{{प्रताधिकार मुक्त साहित्य}}\n[[वर्ग:नामदेव महाराज साहित्य]]\n[[‎]]",
+  "leaking_wikitext": "<poem>\n१. नमन {{साचा:चुकीचा}} ॥१॥\n</poem>"
+}

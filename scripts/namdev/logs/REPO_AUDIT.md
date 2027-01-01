@@ -430,3 +430,12 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: `3` appended (`ANOM-3.2-001` `#82` truncated mid-line/unsigned; `ANOM-3.2-002` layout/punctuation quirks `#1,#9,#21,#24,#32,#43–48,#13,#38`; `ANOM-3.2-003` `#4` inline parenthetical `( म्ह.चारीवेद )`). Ledger totals: `17` rows (`3 open` raw rows, `2` unresolved `ANOM-0.2-004`/`ANOM-0.2-005`; `12 accepted`, `1 resolved`, `1 excluded`).
 - Verification: `py_compile` PASS; `parse_abhangagatha.py --check` PASS (`100 abhangs, 710 stanza lines, 99 with signature, 1 truncated`, `0` merged stanzas); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `9/9` verified); `git diff --check` PASS.
 - State: step `3.2` completed via `state.complete_step` + `state.save_state`; next pending step `3.3` (Unicode/orthography normalization, dedup QA, tests).
+
+### 2027-01-01 — Step 3.3: Unicode/orthography normalization and QA
+
+- Actions: added golden fixture `scripts/namdev/tests/fixtures/abhangagatha_qa_fixture.json` and `scripts/namdev/tests/test_abhangagatha.py` (4 new tests verifying synthetic extraction/joins/splits, visarga & LRM rules, ZWNJ preservation, markup-leak rejection, live schema/lock/counts/no-merged-stanzas, zero internal duplicates/near-duplicates `< 0.50`, and byte-identical deterministic SHA-256 rerun); logged `ANOM-3.3-001` (`accepted`, preserving 2 Devanagari short-E `U+090E` occurrences verbatim: `#1` `ऎसें`, `#2` `ऎके`).
+- Files changed: `scripts/namdev/tests/fixtures/abhangagatha_qa_fixture.json`, `scripts/namdev/tests/test_abhangagatha.py`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing site/corpus files changed: none.
+- Anomalies: `1` appended (`ANOM-3.3-001` short-E `U+090E` preserved verbatim). Ledger totals: `18` rows (`3 open` raw rows, `2` unresolved `ANOM-0.2-004`/`ANOM-0.2-005`; `13 accepted`, `1 resolved`, `1 excluded`).
+- Verification: `py_compile` PASS; `parse_abhangagatha.py --check` PASS (`100 abhangs, 710 stanza lines, 99 with signature, 1 truncated`); `unittest discover` PASS (`43/43`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `9/9` verified); `state.py --validate` PASS; `git diff --check` PASS.
+- State: step `3.3` completed via `state.complete_step` + `state.save_state`; next pending step `3.4` (Checkpoint 3 final).

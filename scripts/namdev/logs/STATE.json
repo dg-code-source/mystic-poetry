@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "3",
-  "current_step": "3.3",
+  "current_step": "3.4",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -19,7 +19,8 @@
     "2.3",
     "2.4",
     "3.1",
-    "3.2"
+    "3.2",
+    "3.3"
   ],
   "blocked": {
     "step": null,
@@ -27,9 +28,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/namdev/parse_abhangagatha.py && --check && audit_guard.py --hygiene --provenance && git diff --check",
+    "command": "py_compile test_abhangagatha.py && parse_abhangagatha.py --check && unittest discover (43/43) && audit_guard.py --hygiene --provenance && state.py --validate && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:50:22Z"
+    "finished_at": "2027-01-01T11:51:24Z"
   },
   "metrics": {
     "baseline": {
@@ -78,13 +79,13 @@
       "tracked_source_snapshots": 0
     },
     "anomalies": {
-      "total": 17,
+      "total": 18,
       "open_rows": 3,
       "open_unresolved": 2,
       "resolved_by_update": [
         "ANOM-0.2-001->ANOM-2.1-001"
       ],
-      "accepted": 12,
+      "accepted": 13,
       "resolved": 1,
       "excluded": 1,
       "unresolved_ids": [
@@ -253,9 +254,21 @@
       "with_signature": 99,
       "truncated": 1,
       "ascii_colon_to_visarga_count": 9
+    },
+    "step_3_3": {
+      "timestamp": "2027-01-01T11:51:24Z",
+      "unit_tests_passed": 43,
+      "unit_tests_failed": 0,
+      "unique_abhangs": "100/100",
+      "unique_refrains": "100/100",
+      "internal_near_duplicates_ge_050": 0,
+      "ascii_colon_to_visarga_u0903": 9,
+      "zwnj_preserved": 7,
+      "short_e_u090e_preserved": 2,
+      "deterministic_hash_matched": true
     }
   },
-  "next_action": "Execute step 3.3 — Unicode/orthography normalization, deduplication QA, and tests",
-  "resume_hint": "Step 3.2 complete: data/namdev/raw/abhangagatha.json generated (100 abhangs, 710 stanza lines, sha256 9f61b8a8ec8f...). Next: Step 3.3 QA & tests.",
-  "last_updated": "2027-01-01T11:50:22Z"
+  "next_action": "Execute step 3.4 — Checkpoint 3 (final) review before Phase 4",
+  "resume_hint": "Step 3.3 complete: 43/43 unit tests, 100/100 unique abhangs/refrains, 0 near-duplicates, byte-identical rerun hash, ANOM-3.3-001 logged. Next: Step 3.4 (Checkpoint 3 final).",
+  "last_updated": "2027-01-01T11:51:24Z"
 }
