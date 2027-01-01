@@ -261,3 +261,13 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Existing site/corpus files changed: none.
 - Next pending step: **User review & approval of Checkpoint 0**, then **1.1 — Implement state/control plane** (`scripts/namdev/state.py`).
+
+### 2027-01-01 — Step 1.1: Implement state/control plane
+
+- Prerequisite: user approved Checkpoint 0 (`apptove`), authorizing Phase 1.
+- Actions: added stdlib-only `scripts/namdev/state.py` (frozen `STATE.json` v1 schema, canonical base step & Phase 6 wave step progression validation, atomic temp+`fsync`+`os.replace` writes with temp cleanup and sdcard-safe directory-`fsync` fallback, gate recording, strict refusal to advance on failed gate/skipped step/active blocker, blocker mark/clear lifecycle, atomic `ANOMALIES.jsonl` validation/append with duplicate-ID guard, `--validate`/`--summary` CLI), `scripts/namdev/__init__.py`, and `scripts/namdev/tests/test_state.py` (11 unit tests).
+- Files changed: `scripts/namdev/__init__.py`, `scripts/namdev/state.py`, `scripts/namdev/tests/test_state.py`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing site/corpus files changed: none.
+- Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
+- Verification: `py_compile` PASS; `python3 scripts/namdev/state.py --validate --summary` PASS (`phase=1, step=1.1, status=pending, completed=4; anomalies=9`); `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`11/11` in `0.227s`); `git diff --check` PASS.
+- State: step `1.1` completed via `state.complete_step` + `state.save_state`; next pending step `1.2` (`schema.py` and `audit_guard.py`).
