@@ -60,6 +60,11 @@ Full trilingual editions (original Devanagari, word-by-word gloss, poetic transl
 - [Saami_Upadesh_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Upadesh_Trilingual.md)
 - [Saami_Visasi_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Visasi_Trilingual.md)
 
+### Sant Namdev (संत नामदेव)
+- [Sant_Namdev_Abhang_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/namdev/Sant_Namdev_Abhang_Trilingual.md)
+- [Sant_Namdev_Padavali_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/namdev/Sant_Namdev_Padavali_Trilingual.md)
+- [Sant_Namdev_Shabad_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/namdev/Sant_Namdev_Shabad_Trilingual.md)
+
 Raw source-language editions are in `content/<poet>/raw/` in the repository.
 
 ## Machine-readable JSON data

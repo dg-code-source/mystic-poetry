@@ -744,3 +744,23 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Existing site/corpus files changed: none.
 - Next pending step: **User review & approval of Checkpoint 6**, then **7.1 — Namdev publisher (`scripts/namdev/publish.py`)**.
+
+### 2027-01-01 — Step 7.1: Deterministic Namdev publisher (`scripts/namdev/publish.py`)
+
+- Prerequisite: user approved Checkpoint 6 (`continue`).
+- Actions:
+  - Implemented deterministic, atomic publisher `scripts/namdev/publish.py` (`--check`, `--summary`) joining `data/namdev/canonical/census.json` with all `8` curated files under `data/namdev/curated/` (strictly verified via `verify_namdev.validate_curated_paths(..., require_full_census=True)` + `schema.validate_canonical_work`).
+  - Published `6` deterministic outputs (`331` works, `331` compositions, `2,465` lines, `34` notes, `60` variants):
+    - `data/namdev/namdev_manifest.js`: `368,597` B, sha256 `3ee0876977448ec0c3b672f7cc10fe80364df23096ee4fd5a7d4c8334c4be976`
+    - `data/namdev/namdev_data.json`: `4,760,745` B, sha256 `96de0bbf6e21a3ba74fc10767adedb11123ac253f0224387de8ccd91c0f54639`
+    - `data/namdev/namdev_data.js`: `4,760,854` B, sha256 `becaebf2ac774ece00e5189d366d3473d023e1871925fc56c6dcce964506840f` (exact JSON parity)
+    - `content/namdev/Sant_Namdev_Shabad_Trilingual.md`: `721,992` B, sha256 `686ede794f82bdf0653a900a76fcef544824abb7fb884223d00fb02783bceeb2`
+    - `content/namdev/Sant_Namdev_Abhang_Trilingual.md`: `971,664` B, sha256 `dad43fd900c22d0dfcac15cfb7a771feb0a4cb4d862b088e466e326206f7ef97`
+    - `content/namdev/Sant_Namdev_Padavali_Trilingual.md`: `1,452,288` B, sha256 `9624d5b829d212b264f010e23957dfebf501780fa95d55d49621ce51541dc4bf`
+  - Added `scripts/namdev/tests/test_publish.py` (`2` new tests: idempotency/JS-JSON parity + Markdown anchor/placeholder check) and updated `scripts/namdev/tests/test_golden_fixtures.py` (`test_verifier_readiness_and_provenance_strict_checks`) to assert `vn.main(["--strict", "--summary"]) == 0` now that all `8/8` required corpus artifacts exist (keeping the empty-root failure check intact).
+  - Added the `3` static `content/namdev/*_Trilingual.md` edition links to `llms.txt` (leaving top archive summary and manifest/search links at 6 poets until Steps `7.2`–`7.3`).
+- Files changed: `scripts/namdev/publish.py`, `scripts/namdev/tests/test_publish.py`, `scripts/namdev/tests/test_golden_fixtures.py`, `data/namdev/namdev_manifest.js`, `data/namdev/namdev_data.json`, `data/namdev/namdev_data.js`, `content/namdev/Sant_Namdev_Shabad_Trilingual.md`, `content/namdev/Sant_Namdev_Abhang_Trilingual.md`, `content/namdev/Sant_Namdev_Padavali_Trilingual.md`, `llms.txt`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing six-poet / three-stotra / `data/site/` files changed: none.
+- Verification: idempotent 2× publish + `publish.py --check` PASS (`331 works, 2465 lines, 34 notes, 60 variants, 6 files`); `verify_namdev.py --summary` PASS (`ready: true, error_count: 0`); `unittest discover -s scripts/namdev/tests` PASS (`52/52` in `12.749s`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `build_site_data.py --check` PASS (`1692 works, 5095 compositions, 27238 lines, 1689 files`); `verify_site_structure.py` PASS (`6 poets, 3 stotras, 3495 collection entries checked`); `git diff --check` clean.
+- Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
+- State: step `7.1` completed via `state.complete_step` + `state.save_state`; next pending step `7.2` (extend `scripts/site/build_site_data.py` with sharded `sant-namdev` output).

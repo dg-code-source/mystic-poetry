@@ -197,7 +197,7 @@ class GoldenFixtureTests(unittest.TestCase):
         violations = ag.scan_paths_for_forbidden(forbidden + allowed)
         self.assertEqual({p for p, _ in violations}, set(forbidden))
 
-    def test_verifier_skeleton_fails_appropriately_before_data_exists(self) -> None:
+    def test_verifier_readiness_and_provenance_strict_checks(self) -> None:
         import tempfile
 
         # Hygiene must pass cleanly now.
@@ -209,8 +209,8 @@ class GoldenFixtureTests(unittest.TestCase):
             empty_readiness = vn.check_corpus_readiness(Path(empty_root))
             self.assertFalse(empty_readiness["ready"])
             self.assertEqual(len(empty_readiness["missing"]), len(vn.REQUIRED_CORPUS_ARTIFACTS))
-        # Live repo is also not fully ready until Phases 3-7 complete.
-        self.assertEqual(vn.main(["--strict", "--summary"]), 1)
+        # Live repo now has all published Namdev corpus artifacts (Phase 7.1).
+        self.assertEqual(vn.main(["--strict", "--summary"]), 0)
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "7",
-  "current_step": "7.1",
+  "current_step": "7.2",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -34,7 +34,8 @@
     "6.2",
     "6.3",
     "6.4",
-    "6.5"
+    "6.5",
+    "7.1"
   ],
   "blocked": {
     "step": null,
@@ -42,9 +43,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated --require-full-census && python3 scripts/namdev/verify_namdev.py --validate-lexicon && python3 -m unittest discover -s scripts/namdev/tests && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
+    "command": "python3 scripts/namdev/publish.py --check && python3 scripts/namdev/verify_namdev.py --summary && python3 -m unittest discover -s scripts/namdev/tests && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:07:59Z"
+    "finished_at": "2027-01-01T13:15:13Z"
   },
   "metrics": {
     "baseline": {
@@ -381,9 +382,16 @@
     "curated_truncated_works": 1,
     "curated_commentary_len_min": 261,
     "curated_commentary_len_avg": 452,
-    "curated_commentary_len_max": 918
+    "curated_commentary_len_max": 918,
+    "published_works": 331,
+    "published_lines": 2465,
+    "published_notes": 34,
+    "published_variants": 60,
+    "namdev_manifest_js_sha256": "3ee0876977448ec0c3b672f7cc10fe80364df23096ee4fd5a7d4c8334c4be976",
+    "namdev_data_json_sha256": "96de0bbf6e21a3ba74fc10767adedb11123ac253f0224387de8ccd91c0f54639",
+    "namdev_data_js_sha256": "becaebf2ac774ece00e5189d366d3473d023e1871925fc56c6dcce964506840f"
   },
-  "next_action": "Await user review of Checkpoint 6, then execute Phase 7 step 7.1 (scripts/namdev/publish.py)",
-  "resume_hint": "Checkpoint 6 PASS: all 331/331 Namdev works (2,465/2,465 lines, 8 files) audited with 0 defects, 50/50 tests PASS, 7/7 deterministic checks PASS, 11/11 provenance verified, site baseline untouched. Paused for user approval before Phase 7.",
-  "last_updated": "2027-01-01T13:07:59Z"
+  "next_action": "Execute Phase 7 step 7.2: extend scripts/site/build_site_data.py for sharded sant-namdev output",
+  "resume_hint": "Step 7.1 complete: publish.py published 6 deterministic files (namdev_manifest.js, namdev_data.json, namdev_data.js, 3 content/namdev/*_Trilingual.md) with 331w/2465L/34n/60v, llms.txt MD links added, 52/52 tests PASS. Next: 7.2 build_site_data.py sharded integration.",
+  "last_updated": "2027-01-01T13:15:13Z"
 }
