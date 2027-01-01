@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "6",
-  "current_step": "6.2",
+  "current_step": "6.3",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -30,7 +30,8 @@
     "5.2",
     "5.3",
     "5.4",
-    "6.1"
+    "6.1",
+    "6.2"
   ],
   "blocked": {
     "step": null,
@@ -38,9 +39,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/namdev/verify_namdev.py --validate-lexicon && python3 scripts/namdev/export_wave_packets.py && python3 -m unittest discover -s scripts/namdev/tests -p 'test_golden_fixtures.py'",
+    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated/shabad && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
     "exit_code": 0,
-    "finished_at": "2027-01-01T12:22:47Z"
+    "finished_at": "2027-01-01T12:46:06Z"
   },
   "metrics": {
     "baseline": {
@@ -351,9 +352,13 @@
     "checkpoint_5_passed": true,
     "lexicon_entries": 164,
     "phase6_target_works": 331,
-    "phase6_target_lines": 2465
+    "phase6_target_lines": 2465,
+    "curated_shabad_works": 61,
+    "curated_shabad_lines": 699,
+    "shabad_001_030_sha256": "c7a3c093868983a5681fa33461937486abaaba4e4f1575b0ef5d25d3ad045c5b",
+    "shabad_031_061_sha256": "70bdc9c9caf6c68c4e1eb35572951c48d55006ada7cee03d62e85cedde451a97"
   },
-  "next_action": "Execute Phase 6 translation waves (6.2, 6.3a, 6.3b, 6.4a, 6.4b) and 6.5 audit",
-  "resume_hint": "Step 4.2 complete: data/namdev/raw/padavali.json (230 pads [2108]-[2337], 1533 lines, sha256 a2be7752...57df, 0 header leaks); padavali_v4_appendix.json stays empty omitted sentinel. Next: Step 4.3 OCR repair map & tests.",
-  "last_updated": "2027-01-01T12:22:47Z"
+  "next_action": "Complete Step 6.3 Marathi Abhangagatha wave (verify abhang_001_050.json and author abhang 51-100), then 6.4 Padavali (44-128) and 6.5 audit",
+  "resume_hint": "Step 6.2 complete: shabad_001_030.json + shabad_031_061.json (61/61 hymns, 699/699 lines) validated PASS. Untracked partial drafts ready: abhang 1-50 (301L), padavali 1-43 (194L), padavali 129-170 (328L). Remaining: abhang 51-100 (50 works, 409L) and padavali 44-128 (85 works, 534L).",
+  "last_updated": "2027-01-01T12:46:06Z"
 }

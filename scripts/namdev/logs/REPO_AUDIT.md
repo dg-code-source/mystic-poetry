@@ -660,3 +660,17 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Existing site/corpus files changed: none.
 - Verification: `py_compile` PASS; `verify_namdev.py --validate-lexicon` PASS; `export_wave_packets.py` PASS (`331` works, `2,465` lines); `test_golden_fixtures.py` PASS (`9/9`); `state.py --validate` PASS; `git diff --check` clean.
 - State: step `6.1` completed via `state.complete_step` + `state.save_state`; next pending step `6.2` (SGGS translation wave, followed by `6.3a`, `6.3b`, `6.4a`, `6.4b`, and `6.5` whole-Namdev audit / Checkpoint 6).
+
+### 2027-01-01 — Step 6.2: Complete SGGS shabad translation wave (61/61 hymns, 699/699 lines)
+
+- Actions:
+  - Verified pre-existing untracked `data/namdev/curated/shabad/shabad_001_030.json` (`30` works, `304` lines, `492,382` B, sha256 `c7a3c093868983a5681fa33461937486abaaba4e4f1575b0ef5d25d3ad045c5b`).
+  - Freshly authored SGGS shabads `31–61` (`31` works, `395` lines) across three balanced slices (`31–46`, `47–48`, `49–61`) directly from locked Devanagari/Gurmukhi originals per `docs/NAMDEV_STYLE_SPEC.md` and `data/namdev/lexicon.json`, then merged into `data/namdev/curated/shabad/shabad_031_061.json` (`wave_id: "6.2b"`, `622,431` B, sha256 `70bdc9c9caf6c68c4e1eb35572951c48d55006ada7cee03d62e85cedde451a97`).
+  - Caught and repaired `1` case-insensitive circular gloss in `namdev_shabad_47` `english_gloss[27]` (`hari (Hari)` -> `hari (the Lord Hari)`); verified `0` empty glosses, `0` case-insensitive circular glosses, `0` placeholders, `0` Devanagari in English fields, `0` Gurmukhi leakage in Hindi fields, exact `lines`/`gurmukhi_lines`/`verse_ids`/`rahaao_indices`/`end_marker`/`source_sha256` equality against `data/namdev/raw/sggs.json` across all `61/61` hymns (including preserved spellings `सोुइन`, `गोुबिंदे`, `सोु`, `गोुसाई`).
+  - Note: verified `data/namdev/lexicon.json` contains `164` entries (matching `STATE.json` `lexicon_entries: 164`; Step `6.1` prose above wrote `166`).
+- Files changed (committed for Step `6.2`): `data/namdev/curated/shabad/shabad_001_030.json`, `data/namdev/curated/shabad/shabad_031_061.json`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Left untracked (for Steps `6.3`–`6.4`): `data/namdev/curated/abhang/abhang_001_050.json` (`50` works, `301` lines), `data/namdev/curated/padavali/padavali_001_043.json` (`43` works, `194` lines), `data/namdev/curated/padavali/padavali_129_170.json` (`42` works, `328` lines) — cross-checked together with `shabad/` (`196` works, `1,522` lines PASS).
+- Existing site/corpus files changed: none.
+- Verification: `verify_namdev.py --validate-curated data/namdev/curated/shabad` PASS (`61 works, 699 lines across 2 file(s)`); `verify_namdev.py --validate-curated data/namdev/curated` PASS (`196 works, 1522 lines across 5 file(s)`); `verify_namdev.py --validate-lexicon` PASS; `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `build_site_data.py --check` PASS (`1692 works, 5095 compositions, 27238 lines, 1689 files`); `verify_site_structure.py` PASS (`6 poets, 3 stotras, 3495 collection entries checked`); `git diff --check` clean.
+- Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
+- State: step `6.2` completed via `state.complete_step` + `state.save_state`; next pending step `6.3` (Marathi Abhangagatha translation wave — `1–50` drafted untracked, `51–100` remaining).
