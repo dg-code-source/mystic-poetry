@@ -198,14 +198,18 @@ class GoldenFixtureTests(unittest.TestCase):
         self.assertEqual({p for p, _ in violations}, set(forbidden))
 
     def test_verifier_skeleton_fails_appropriately_before_data_exists(self) -> None:
+        import tempfile
+
         # Hygiene must pass cleanly now.
         self.assertEqual(vn.main(["--hygiene", "--strict"]), 0)
-        # Strict provenance must fail while entries remain probe_ephemeral.
+        # Strict provenance must fail while ephemeral probe entries remain.
         self.assertEqual(vn.main(["--provenance", "--strict"]), 1)
-        # Corpus readiness must fail cleanly before Phases 2-7 generate artifacts.
-        readiness = vn.check_corpus_readiness()
-        self.assertFalse(readiness["ready"])
-        self.assertEqual(len(readiness["missing"]), len(vn.REQUIRED_CORPUS_ARTIFACTS))
+        # Readiness check must report all required artifacts missing on an empty root.
+        with tempfile.TemporaryDirectory() as empty_root:
+            empty_readiness = vn.check_corpus_readiness(Path(empty_root))
+            self.assertFalse(empty_readiness["ready"])
+            self.assertEqual(len(empty_readiness["missing"]), len(vn.REQUIRED_CORPUS_ARTIFACTS))
+        # Live repo is also not fully ready until Phases 3-7 complete.
         self.assertEqual(vn.main(["--strict", "--summary"]), 1)
 
 
