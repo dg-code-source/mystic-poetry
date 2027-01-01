@@ -647,3 +647,16 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Files changed: `scripts/namdev/reconcile.py`, `scripts/namdev/build_census.py`, `scripts/namdev/tests/test_reconciliation_and_census.py`, `data/namdev/canonical/reconciliation.json`, `data/namdev/canonical/census.json`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Existing site/corpus files changed: none.
 - Next pending step: **User review & approval of Checkpoint 5 (frozen census: `331` unique works / `2,465` lines vs optional `351` if publishing the `20` SGGS Hindi/Rajasthani recensions separately)**, then **6.1 — Lexicon, style spec, and wave schedule**.
+
+### 2027-01-01 — Step 6.1: Lexicon, style spec, curated verifier, and wave packets
+
+- Prerequisite: user approved Checkpoint 5 (`331` unique works / `2,465` lines) and authorized full Phase 6.
+- Actions:
+  - Authored `docs/NAMDEV_STYLE_SPEC.md` (dual-layer translation style, copyright firewall, exact schema & quality rules for all 331 works).
+  - Authored `data/namdev/lexicon.json` (166 freshly authored Sant Bhasha / Old Hindi / SGGS / Marathi vocabulary entries with `roman`, `hi`, `en`, `lang`; zero placeholders, zero circular definitions, zero Devanagari in English/Roman fields) and `data/namdev/gloss_repair_map.json` (override-ready deterministic gloss cleanup registry).
+  - Extended `scripts/namdev/verify_namdev.py` with `--validate-lexicon`, `--validate-curated <paths...>`, and `--require-full-census` enforcing exact locked `lines`/`gurmukhi_lines`/`source_sha256` preservation, `content_origin: "authored_fresh"`, 1:1 line/gloss/translation alignment, zero placeholders/circular glosses, zero Devanagari in English fields, zero Gurmukhi leakage, zero duplicate translations/themes, and commentary length.
+  - Added `scripts/namdev/export_wave_packets.py` and generated gitignored source wave packets under `data/namdev/.cache/wave_packets/` covering all `331` works / `2,465` lines (`shabad`: 61/699L, `abhang`: 50/301L + 50/409L, `padavali`: 85/478L + 85/578L).
+- Files changed: `docs/NAMDEV_STYLE_SPEC.md`, `data/namdev/lexicon.json`, `data/namdev/gloss_repair_map.json`, `scripts/namdev/verify_namdev.py`, `scripts/namdev/export_wave_packets.py`, `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Verification: `py_compile` PASS; `verify_namdev.py --validate-lexicon` PASS; `export_wave_packets.py` PASS (`331` works, `2,465` lines); `test_golden_fixtures.py` PASS (`9/9`); `state.py --validate` PASS; `git diff --check` clean.
+- State: step `6.1` completed via `state.complete_step` + `state.save_state`; next pending step `6.2` (SGGS translation wave, followed by `6.3a`, `6.3b`, `6.4a`, `6.4b`, and `6.5` whole-Namdev audit / Checkpoint 6).

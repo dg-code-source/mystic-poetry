@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "6",
-  "current_step": "6.1",
+  "current_step": "6.2",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -29,7 +29,8 @@
     "5.1",
     "5.2",
     "5.3",
-    "5.4"
+    "5.4",
+    "6.1"
   ],
   "blocked": {
     "step": null,
@@ -37,9 +38,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "Checkpoint 5 exit audit: 7x --check, 50/50 tests, audit_guard 11/11, state --validate, build_site_data --check, verify_site_structure, git diff --check",
+    "command": "python3 scripts/namdev/verify_namdev.py --validate-lexicon && python3 scripts/namdev/export_wave_packets.py && python3 -m unittest discover -s scripts/namdev/tests -p 'test_golden_fixtures.py'",
     "exit_code": 0,
-    "finished_at": "2027-01-01T12:19:02Z"
+    "finished_at": "2027-01-01T12:22:47Z"
   },
   "metrics": {
     "baseline": {
@@ -347,9 +348,12 @@
     "future_site_works": 2023,
     "future_site_compositions": 5426,
     "future_site_lines": 29703,
-    "checkpoint_5_passed": true
+    "checkpoint_5_passed": true,
+    "lexicon_entries": 164,
+    "phase6_target_works": 331,
+    "phase6_target_lines": 2465
   },
-  "next_action": "Await user approval of Checkpoint 5 frozen census (331 works vs optional 351), then execute step 6.1 (lexicon, style spec, wave schedule)",
+  "next_action": "Execute Phase 6 translation waves (6.2, 6.3a, 6.3b, 6.4a, 6.4b) and 6.5 audit",
   "resume_hint": "Step 4.2 complete: data/namdev/raw/padavali.json (230 pads [2108]-[2337], 1533 lines, sha256 a2be7752...57df, 0 header leaks); padavali_v4_appendix.json stays empty omitted sentinel. Next: Step 4.3 OCR repair map & tests.",
-  "last_updated": "2027-01-01T12:19:02Z"
+  "last_updated": "2027-01-01T12:22:47Z"
 }
