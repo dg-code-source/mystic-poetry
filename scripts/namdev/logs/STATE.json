@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "4",
-  "current_step": "4.1",
+  "current_step": "4.2",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -21,7 +21,8 @@
     "3.1",
     "3.2",
     "3.3",
-    "3.4"
+    "3.4",
+    "4.1"
   ],
   "blocked": {
     "step": null,
@@ -29,9 +30,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "Checkpoint 3 full suite (scope 8 files, cache ignored, 28 baseline hashes, sggs/abhang --check, hygiene/provenance 9/9, state --validate, build_site_data --check, verify_site_structure, git diff --check; 43/43 tests from 3.3)",
+    "command": "copy/hash-verify 1970 OCR witnesses + audit_guard.py --hygiene --provenance (11/11) && state.py --validate && unittest discover (43/43) && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:52:23Z"
+    "finished_at": "2027-01-01T11:56:05Z"
   },
   "metrics": {
     "baseline": {
@@ -80,19 +81,18 @@
       "tracked_source_snapshots": 0
     },
     "anomalies": {
-      "total": 18,
+      "total": 21,
       "open_rows": 3,
-      "open_unresolved": 2,
+      "open_unresolved": 0,
       "resolved_by_update": [
-        "ANOM-0.2-001->ANOM-2.1-001"
+        "ANOM-0.2-001->ANOM-2.1-001",
+        "ANOM-0.2-004->ANOM-4.1-001",
+        "ANOM-0.2-005->ANOM-4.1-002"
       ],
-      "accepted": 13,
-      "resolved": 1,
+      "accepted": 14,
+      "resolved": 3,
       "excluded": 1,
-      "unresolved_ids": [
-        "ANOM-0.2-004",
-        "ANOM-0.2-005"
-      ]
+      "unresolved_ids": []
     },
     "step_0_3": {
       "timestamp": "2027-01-01T11:00:59Z",
@@ -288,9 +288,24 @@
         "verify_site_structure": "pass",
         "git_diff_check": "pass"
       }
+    },
+    "step_4_1": {
+      "timestamp": "2027-01-01T11:56:05Z",
+      "primary_ocr_sha256": "b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7",
+      "primary_ocr_bytes": 3976077,
+      "primary_padavali_lines": "38221-41465",
+      "primary_candidate_headers": 230,
+      "secondary_ocr_sha256": "fd66157b75f4c47fa4160410a3f845751dcd2b419fe3d3c79b352445ea1418d7",
+      "secondary_ocr_bytes": 4089931,
+      "secondary_padavali_lines": "41331-44622",
+      "secondary_candidate_headers": 212,
+      "padavali_v4_appendix_status": "omitted_pending_source_identification",
+      "provenance_entries_total": 11,
+      "provenance_locked": 4,
+      "provenance_ephemeral": 7
     }
   },
-  "next_action": "Await user review of Checkpoint 3 and decisions on ANOM-0.2-004 (Hindi Padavali witness) and ANOM-0.2-005 (Vol. 4 appendix) before step 4.1",
-  "resume_hint": "Phase 3 (3.1-3.4) complete at Checkpoint 3: data/namdev/raw/abhangagatha.json deterministic, schema-valid, 100 abhangs / 710 stanza lines / 99 signed / 1 truncated (#82) from locked revid=173076 (sha256 12cabd22...8140). 43/43 tests, 28/28 baseline hashes, build_site_data --check, verify_site_structure PASS. Stop for user review before Phase 4.1 (requires decisions on ANOM-0.2-004 and ANOM-0.2-005).",
-  "last_updated": "2027-01-01T11:52:42Z"
+  "next_action": "Execute step 4.2 — Extract Hindi Padavali pads into data/namdev/raw/padavali.json",
+  "resume_hint": "Step 4.1 complete: both 1970 Shri Namdev Gatha OCR witnesses locked in gitignored data/namdev/.cache/ (SantNamdev_202406_djvu.txt primary lines 38221-41465, 230 candidate headers [2108]-[2337]; SantNamdev_djvu.txt secondary lines 41331-44622). Vol. 4 appendix omitted per user approval (ANOM-4.1-002). Next: Step 4.2 extraction into data/namdev/raw/padavali.json.",
+  "last_updated": "2027-01-01T11:56:05Z"
 }

@@ -482,3 +482,19 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
 - Existing site/corpus files changed: none.
 - Next pending step: **User review & approval of Checkpoint 3** + witness decisions for `ANOM-0.2-004` (Hindi *Padavali*) and `ANOM-0.2-005` (Vol. 4 appendix) before **4.1 — Lock Padavali and appendix witnesses**.
+
+### 2027-01-01 — Step 4.1: Lock Padavali and appendix witnesses
+
+- Prerequisite: user replied `approove all` — approving Checkpoint 3, keeping Wikisource's 100 abhangs as the locked Marathi Wikisource witness, approving 1970 *Shri Namdev Gatha* pp. 805–872 as a verse-only access witness for Hindi *Padavali* (`ANOM-0.2-004`), and approving omission of the unidentified Vol. 4 appendix until identified (`ANOM-0.2-005`).
+- Actions:
+  - Copied and SHA-256/SHA-1 verified both 1970 *Shri Namdev Gatha* DjVu OCR derivatives into gitignored `data/namdev/.cache/`:
+    - Primary witness: `SantNamdev_202406_djvu.txt` (`3,976,077` bytes, sha256 `b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7`, sha1 `2c7e9949c674ad5e2dab501d0230613cfb05bfbb`). Hindi *Padavali* spans lines **`38221`–`41465`** (`[२१०८]`–`[२३३७]`, **230 candidate headers**, Appendix A excluded from line `41466`).
+    - Secondary cross-check witness: `SantNamdev_djvu.txt` (`4,089,931` bytes, sha256 `fd66157b75f4c47fa4160410a3f845751dcd2b419fe3d3c79b352445ea1418d7`, sha1 `2322c183b04660a025ff84580ba3b2cdcd6cc0c0`). Hindi *Padavali* spans lines **`41331`–`44622`** (`212` clean candidate headers, Appendix A excluded from line `44623`).
+  - **Correction (`ANOM-4.1-003`):** direct inspection of pp. 862–865 (`SantNamdev_202406_djvu.txt` lines `40920`–`41095`) shows **Namdev's own *Guru Granth Sahib* hymns** (`[२३०८]` *मारवाडि जैसे नीरु*, `[२३०९]` *पहिल पुरिए पुंडरक वना*, `[२३१८]` OCR `[२१३१८]` *रे जिहबा करऊ सत खंड*, `[२३१९]` *दूध कठोरे गड़वै पानी*), **not** Kabir Granth Sahib pads as noted in Step 0.2. These will be cross-checked/reconciled against locked `data/namdev/raw/sggs.json` in Phase 5.
+  - Locked `archive_1970_gatha_202406_locked` and `archive_1970_gatha_namdevgatha_locked` in `data/namdev/provenance_manifest.json` (`11` entries: **`4 locked`**, `7 probe_ephemeral`).
+  - Created explicit omitted-scope sentinel `data/namdev/raw/padavali_v4_appendix.json` (`records: []`, `status: "omitted_pending_source_identification"`, linked to `ANOM-4.1-002`; zero invented verses).
+- Files changed: `data/namdev/provenance_manifest.json`, `data/namdev/raw/padavali_v4_appendix.json`, `scripts/namdev/logs/ANOMALIES.jsonl`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`. (Gitignored caches: `data/namdev/.cache/SantNamdev_202406_djvu.txt`, `data/namdev/.cache/SantNamdev_djvu.txt`.)
+- Existing site/corpus files changed: none.
+- Anomalies: `3` appended (`ANOM-4.1-001` resolved `ANOM-0.2-004` via user decision; `ANOM-4.1-002` accepted/deferred `ANOM-0.2-005` as omitted pending source ID; `ANOM-4.1-003` resolved Step 0.2 pp. 862–865 mislabeling). Ledger totals: `21` rows (`0` unresolved open gaps remaining; `3` historical `open` rows superseded/addressed by `ANOM-2.1-001`, `ANOM-4.1-001`, `ANOM-4.1-002`; `14 accepted`, `3 resolved`, `1 excluded`).
+- Verification: `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `state.py --validate` PASS; `unittest discover` PASS (`43/43`); `git diff --check` PASS.
+- State: step `4.1` completed via `state.complete_step` + `state.save_state`; next pending step `4.2` (extract Hindi *Padavali* pads into `data/namdev/raw/padavali.json`).

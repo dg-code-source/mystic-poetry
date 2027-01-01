@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
   "poet_id": "sant-namdev",
-  "phase": "3",
-  "step": "3.1",
-  "status": "sggs_and_wikisource_locked_others_probe",
-  "updated_at": "2027-01-01T11:46:57Z",
+  "phase": "4",
+  "step": "4.1",
+  "status": "sggs_wikisource_padavali_ocr_locked",
+  "updated_at": "2027-01-01T11:55:30Z",
   "notes": [
-    "SGGS witness sggs_banidb_writer13_locked and Marathi Wikisource witness wikisource_mr_abhangagatha_locked are SHA-256 locked in gitignored data/namdev/.cache/.",
-    "Remaining 7 entries carry lock_status='probe_ephemeral' because /tmp/opencode/namdev-probe/ is ephemeral; verify or re-fetch into gitignored cache directories before locking Phase 4 witnesses.",
-    "Import only public-domain Namdev original verse and factual metadata; all glosses, line translations, poetic translations, commentary, themes, and tags must be freshly authored (content_origin='authored_fresh').",
-    "data/namdev/raw/sggs.json (61 hymns, 699 lines) extracted; Wikisource Abhangagatha extraction happens in Step 3.2."
+    "SGGS (sggs_banidb_writer13_locked), Marathi Wikisource (wikisource_mr_abhangagatha_locked), and both 1970 Shri Namdev Gatha OCR derivatives (archive_1970_gatha_202406_locked primary, archive_1970_gatha_namdevgatha_locked secondary) are SHA-256 locked in gitignored data/namdev/.cache/.",
+    "Remaining 7 entries carry lock_status='probe_ephemeral' because /tmp/opencode/namdev-probe/ is ephemeral.",
+    "User approved using 1970 Shri Namdev Gatha pp. 805-872 strictly as a verse-only access witness for Hindi Padavali (ANOM-4.1-001), excluding all introductions, notes, editorial commentary, and Appendices A-C.",
+    "User approved omitting the unidentified Vol. 4 appendix scope until a source/witness is identified (ANOM-4.1-002).",
+    "Correction logged in ANOM-4.1-003: pp. 862-865 contain Namdev's own Guru Granth Sahib hymns ([2308]-[2337] range), not Kabir Granth Sahib pads; reconcile against locked raw/sggs.json in Phase 5."
   ],
   "not_captured_pending_gaps": [
     "SantNamdev.pdf (Archive.org metadata referenced 205610264 bytes, sha1 5adb020330f922291d65162e0c3c4b113ed49974; not downloaded or SHA-256 captured locally)",
@@ -106,6 +107,84 @@
         "ANOM-0.3-001",
         "ANOM-3.1-001",
         "ANOM-3.1-002"
+      ]
+    },
+    {
+      "id": "archive_1970_gatha_202406_locked",
+      "source_family": "hindi_padavali",
+      "role": "locked_primary_ocr_witness",
+      "source_url": "https://archive.org/details/sant-namdev_202406",
+      "coverage": "Primary DjVu OCR witness for Hindi Padavali pp. 805-872 (lines 38221-41465; 230 candidate headers [2108]-[2337] before Appendix A at line 41466). Appendices A-C and all editorial matter excluded.",
+      "local_snapshot_path": "data/namdev/.cache/SantNamdev_202406_djvu.txt",
+      "format": "djvu_ocr_txt_utf8",
+      "bytes": 3976077,
+      "sha256": "b46ae08f275940942cf8d2118929e66b417c1b11d8bd01ae6815b2f600ee97c7",
+      "sha1": "2c7e9949c674ad5e2dab501d0230613cfb05bfbb",
+      "captured_at": "2027-01-01T11:55:30Z",
+      "verified_at": "2027-01-01T11:55:30Z",
+      "ephemeral": false,
+      "lock_status": "locked",
+      "reverify_before_lock": false,
+      "copyright_status": "pd_original_verse_modern_editorial_excluded",
+      "license_note": "No license field on Archive.org item; 1970 government-edition editorial matter remains protected (60-year term not expired before 2031). Approved by user as verse-only access witness for public-domain Namdev original Hindi pads (ANOM-4.1-001).",
+      "contains_excluded_fields": true,
+      "allowed_fields": [
+        "original_namdev_verse",
+        "page_and_item_numbers"
+      ],
+      "excluded_fields": [
+        "introductions",
+        "editorial_notes",
+        "selection_arrangement_commentary",
+        "appendices_A_B_C",
+        "indices",
+        "modern_translations"
+      ],
+      "disposition": "locked_verse_only_ocr_witness",
+      "linked_anomalies": [
+        "ANOM-0.2-003",
+        "ANOM-0.2-004",
+        "ANOM-4.1-001",
+        "ANOM-4.1-003"
+      ]
+    },
+    {
+      "id": "archive_1970_gatha_namdevgatha_locked",
+      "source_family": "hindi_padavali",
+      "role": "locked_secondary_ocr_witness",
+      "source_url": "https://archive.org/details/Namdevgatha",
+      "coverage": "Secondary cross-check DjVu OCR witness for Hindi Padavali pp. 805-872 (lines 41331-44622; 212 clean candidate headers before Appendix A at line 44623). Appendices A-C and all editorial matter excluded.",
+      "local_snapshot_path": "data/namdev/.cache/SantNamdev_djvu.txt",
+      "format": "djvu_ocr_txt_utf8",
+      "bytes": 4089931,
+      "sha256": "fd66157b75f4c47fa4160410a3f845751dcd2b419fe3d3c79b352445ea1418d7",
+      "sha1": "2322c183b04660a025ff84580ba3b2cdcd6cc0c0",
+      "captured_at": "2027-01-01T11:55:30Z",
+      "verified_at": "2027-01-01T11:55:30Z",
+      "ephemeral": false,
+      "lock_status": "locked",
+      "reverify_before_lock": false,
+      "copyright_status": "pd_original_verse_modern_editorial_excluded",
+      "license_note": "Archive.org CC PD Mark does NOT clear modern 1970 government-edition editorial matter. Locked as secondary cross-check OCR witness for original Namdev verse only (ANOM-4.1-001).",
+      "contains_excluded_fields": true,
+      "allowed_fields": [
+        "original_namdev_verse",
+        "page_and_item_numbers"
+      ],
+      "excluded_fields": [
+        "introductions",
+        "editorial_notes",
+        "selection_arrangement_commentary",
+        "appendices_A_B_C",
+        "indices",
+        "modern_translations"
+      ],
+      "disposition": "locked_secondary_ocr_crosscheck",
+      "linked_anomalies": [
+        "ANOM-0.2-003",
+        "ANOM-0.2-004",
+        "ANOM-4.1-001",
+        "ANOM-4.1-003"
       ]
     },
     {

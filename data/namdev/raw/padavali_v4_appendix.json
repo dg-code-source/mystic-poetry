@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "poet_id": "sant-namdev",
+  "source_family": "padavali_v4_appendix",
+  "status": "omitted_pending_source_identification",
+  "linked_anomaly": "ANOM-4.1-002",
+  "supersedes_open_gap": "ANOM-0.2-005",
+  "decision_note": "User approved omitting the unidentified 'Vol. 4 appendix' scope until a cleared public-domain witness is identified. Zero appendix verses are invented or substituted.",
+  "counts": {
+    "records": 0,
+    "lines": 0
+  },
+  "records": []
+}
