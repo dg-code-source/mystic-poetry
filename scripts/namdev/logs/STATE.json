@@ -2,14 +2,15 @@
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
   "current_phase": "1",
-  "current_step": "1.2",
+  "current_step": "1.3",
   "status": "pending",
   "completed_steps": [
     "0.1",
     "0.2",
     "0.3",
     "0.4",
-    "1.1"
+    "1.1",
+    "1.2"
   ],
   "blocked": {
     "step": null,
@@ -17,9 +18,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 -m py_compile scripts/namdev/__init__.py scripts/namdev/state.py scripts/namdev/tests/test_state.py && python3 scripts/namdev/state.py --validate --summary && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && git diff --check",
+    "command": "python3 -m py_compile scripts/namdev/schema.py scripts/namdev/audit_guard.py scripts/namdev/tests/test_schema_and_guard.py && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/namdev/state.py --validate && python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v && git diff --check",
     "exit_code": 0,
-    "finished_at": "2027-01-01T11:18:21Z"
+    "finished_at": "2027-01-01T11:21:59Z"
   },
   "metrics": {
     "baseline": {
@@ -117,9 +118,16 @@
       "state_schema_version": 1,
       "unit_tests_passed": 11,
       "unit_tests_failed": 0
+    },
+    "step_1_2": {
+      "timestamp": "2027-01-01T11:21:59Z",
+      "unit_tests_passed": 19,
+      "unit_tests_failed": 0,
+      "hygiene_violations": 0,
+      "provenance_verified": "7/7"
     }
   },
-  "next_action": "Execute step 1.2 — Canonical schema and ID policy",
-  "resume_hint": "Checkpoint 0 approved; Step 1.1 complete and pushed (scripts/namdev/state.py + 11/11 unit tests passing). Next: implement scripts/namdev/schema.py and scripts/namdev/audit_guard.py. Open source anomalies for Phases 2-4: ANOM-0.2-001 (SGGS 60 vs 61), ANOM-0.2-004 (Hindi Padavali PD witness), ANOM-0.2-005 (Vol. 4 appendix unidentified).",
-  "last_updated": "2027-01-01T11:18:21Z"
+  "next_action": "Execute step 1.3 — Freeze sharded site contract and generator plan",
+  "resume_hint": "Step 1.2 complete and pushed (scripts/namdev/schema.py, scripts/namdev/audit_guard.py, 19/19 tests passing, hygiene 0 violations, provenance 7/7 verified). Next: freeze sharded manifest/search/chunk schemas, budgets, and build_site_data.py / verify_site_structure.py integration checklist. Open source anomalies remain ANOM-0.2-001, ANOM-0.2-004, ANOM-0.2-005 (needed before Phases 2-4).",
+  "last_updated": "2027-01-01T11:21:59Z"
 }

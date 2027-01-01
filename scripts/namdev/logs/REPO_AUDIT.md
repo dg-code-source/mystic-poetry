@@ -271,3 +271,12 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
 - Verification: `py_compile` PASS; `python3 scripts/namdev/state.py --validate --summary` PASS (`phase=1, step=1.1, status=pending, completed=4; anomalies=9`); `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`11/11` in `0.227s`); `git diff --check` PASS.
 - State: step `1.1` completed via `state.complete_step` + `state.save_state`; next pending step `1.2` (`schema.py` and `audit_guard.py`).
+
+### 2027-01-01 — Step 1.2: Canonical schema and ID policy
+
+- Actions: added stdlib-only `scripts/namdev/schema.py` (identity/genre/scope/source-family constants matching frozen Step 0.3 defaults, UID & composition-ID grammar including `namdev_padavali_appendix_<n>`, raw verse validator blocking leaked authored/editorial fields and requiring SGGS Gurmukhi witness + raga, canonical/curated work and collection `compositions[]` validators aligned with `renderReaderExtras` `kind`/`text`/`note`/`source_ref`, line/gloss/line-translation alignment and script-leakage guards, global `canonical_order` and `(genre, id)` route-collision checks, and provenance manifest/entry validators supporting both `probe_ephemeral` and `locked`), `scripts/namdev/audit_guard.py` (forbidden-artifact detection matching `.gitignore`, git tracked/staged/working-tree hygiene scanner, SHA-256/SHA-1 snapshot verification, record-to-provenance hash/family/disposition lock checks, and `--hygiene`/`--provenance` CLI), and `scripts/namdev/tests/test_schema_and_guard.py` (8 new tests).
+- Files changed: `scripts/namdev/schema.py`, `scripts/namdev/audit_guard.py`, `scripts/namdev/tests/test_schema_and_guard.py`, `scripts/namdev/logs/STATE.json`, `scripts/namdev/logs/REPO_AUDIT.md`.
+- Existing site/corpus files changed: none.
+- Anomalies: none added (`9` total: `3 open`, `5 accepted`, `1 excluded`).
+- Verification: `py_compile` PASS; `python3 scripts/namdev/audit_guard.py --hygiene --provenance` PASS (`0` forbidden artifacts, `7/7` probe snapshots verified; `--require-locked` rightly exits 1 while ephemeral); `python3 scripts/namdev/state.py --validate` PASS; `python3 -m unittest discover -s scripts/namdev/tests -p 'test_*.py' -v` PASS (`19/19` in `1.314s`); `git diff --check` PASS.
+- State: step `1.2` completed via `state.complete_step` + `state.save_state`; next pending step `1.3` (freeze sharded site contract and generator plan).
