@@ -8,7 +8,9 @@ Checks:
 * every collected work's composition TOC resolves to a real composition
   (the exact lookup used by ``assets/js/app.js``);
 * ``index.html`` loads only the compact catalog + app shell (no eager corpus);
-* required Phase 1 app routes/views and CSS hooks are present.
+* required Phase 1 app routes/views and CSS hooks are present;
+* crawler metadata is unrestricted, with valid ``sitemap.xml`` and
+  ``llms.txt`` static content links.
 
 Usage:
     python3 scripts/site/verify_site_structure.py
@@ -65,6 +67,89 @@ EXPECTED_POET_WORKS = {
 
 def fail(problems: list[str], message: str) -> None:
     problems.append(message)
+
+
+CRAWL_BASE_URL = "https://dg-code-source.github.io/mystic-poetry"
+CRAWL_PAGES = tuple(sorted(path.name for path in ROOT.glob("*.html")))
+CANONICAL_PAGES = ("index.html",) + tuple(name for name in CRAWL_PAGES if name != "index.html")
+SITEMAP_PATH = ROOT / "sitemap.xml"
+LLMS_PATH = ROOT / "llms.txt"
+
+
+def verify_crawlability(problems: list[str]) -> None:
+    """Verify clean crawler metadata, sitemap, and static llms.txt index."""
+    restrictive = re.compile(
+        r"\b(?:noindex|nofollow|nosnippet|noarchive|noimageindex|noai|notranslate|none)\b",
+        re.I,
+    )
+    for name in CRAWL_PAGES:
+        text = (ROOT / name).read_text(encoding="utf-8")
+        for tag in re.findall(r"<meta\b[^>]*>", text, re.I):
+            if re.search(r"name\s*=\s*['\"]?(?:robots|googlebot)\b", tag, re.I) and restrictive.search(tag):
+                fail(problems, f"{name} contains restrictive robots meta: {tag}")
+        if 'rel="alternate" type="text/plain" href="llms.txt"' not in text:
+            fail(problems, f"{name} missing llms.txt alternate link")
+        if 'rel="sitemap" type="application/xml" href="sitemap.xml"' not in text:
+            fail(problems, f"{name} missing sitemap link")
+
+    if not SITEMAP_PATH.is_file():
+        fail(problems, "missing sitemap.xml")
+    else:
+        import xml.etree.ElementTree as ET
+
+        try:
+            tree = ET.parse(SITEMAP_PATH)
+        except Exception as exc:  # noqa: BLE001
+            fail(problems, f"sitemap.xml is not valid XML: {exc}")
+        else:
+            ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+            locs = [
+                str(node.text).strip()
+                for node in tree.getroot().findall("s:url/s:loc", ns)
+                if node.text
+            ]
+            expected_urls = [f"{CRAWL_BASE_URL}/"] + [
+                f"{CRAWL_BASE_URL}/{name}" for name in CANONICAL_PAGES[1:]
+            ]
+            for url in expected_urls:
+                if url not in locs:
+                    fail(problems, f"sitemap.xml missing canonical URL: {url}")
+
+    if not LLMS_PATH.is_file():
+        fail(problems, "missing llms.txt")
+    else:
+        text = LLMS_PATH.read_text(encoding="utf-8")
+        if f"{CRAWL_BASE_URL}/" not in text:
+            fail(problems, "llms.txt missing canonical site URL")
+        urls = re.findall(
+            r"https://dg-code-source\.github\.io/mystic-poetry/[^\s)\]>\"']+", text
+        )
+        linked_paths: set[str] = set()
+        for url in urls:
+            rel = url[len(CRAWL_BASE_URL) + 1 :].split("#", 1)[0].split("?", 1)[0]
+            if not rel:
+                continue
+            if not (ROOT / rel).exists():
+                fail(problems, f"llms.txt links missing path: {rel}")
+            linked_paths.add(rel)
+        for name in CANONICAL_PAGES[1:]:
+            if name not in linked_paths:
+                fail(problems, f"llms.txt missing canonical page: {name}")
+        for md in sorted((ROOT / "content").glob("*/*_Trilingual.md")):
+            rel = md.relative_to(ROOT).as_posix()
+            if rel not in linked_paths:
+                fail(problems, f"llms.txt missing Markdown edition: {rel}")
+        for manifest in sorted((ROOT / "data" / "site" / "poets").glob("*/manifest.json")):
+            rel = manifest.relative_to(ROOT).as_posix()
+            if rel not in linked_paths:
+                fail(problems, f"llms.txt missing poet manifest: {rel}")
+        for index in sorted((ROOT / "data" / "site" / "search").glob("*.json")):
+            rel = index.relative_to(ROOT).as_posix()
+            if rel not in linked_paths:
+                fail(problems, f"llms.txt missing search index: {rel}")
+        sample_work = "data/site/poets/sant-kabir/works/kabir_shabad_1.json"
+        if sample_work not in linked_paths:
+            fail(problems, "llms.txt missing sample per-work JSON link")
 
 
 def parse_catalog() -> dict[str, Any]:
@@ -1142,6 +1227,8 @@ def main() -> int:
     ):
         if hook not in stotram_css:
             fail(problems, f"bhaj-govindam.css missing Phase 5 stotram hook: {hook}")
+
+    verify_crawlability(problems)
 
     if problems:
         print(f"Site structure check: FAIL ({len(problems)} problems)")

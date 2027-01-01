@@ -1,0 +1,92 @@
+# Mystic Poetry Archive (रहस्यवादी काव्य महाकोश)
+
+> A public trilingual archive of 1,692 works (5,095 compositions / 27,238 lines) across six Indian mystic poets — Bulleh Shah, Sant Ravidas, Sheikh Farid, Mirabai, Sant Kabir, and Sant Saami — plus three classical stotras. Original text, Hindi gloss, Hindi and English translation, commentary, notes, and variants are available as static Markdown editions and static JSON data without executing JavaScript.
+
+## Canonical pages
+- [Mystic Poetry Archive home](https://dg-code-source.github.io/mystic-poetry/): Hub for all six poets and stotras; browsable with JavaScript, backed by the static files below.
+- [Bhaja Govindam (भज गोविन्दम्)](https://dg-code-source.github.io/mystic-poetry/bhaj-govindam.html): Complete 33 verses of Adi Shankaracharya in Devanagari, IAST, Hindi, and English (static HTML).
+- [Shuddhosi Buddhosi (शुद्धोऽसि बुद्धोऽसि)](https://dg-code-source.github.io/mystic-poetry/shuddhosi-buddhosi.html): Complete 8 verses of the Madalasa Upadesha in Devanagari, IAST, Hindi, and English (static HTML).
+- [Hanuman Chalisa (श्री हनुमान चालीसा)](https://dg-code-source.github.io/mystic-poetry/hanuman-chalisa.html): Complete 40 chaupais and 3 dohas of Tulsidas in Devanagari, IAST, Hindi, and English (static HTML).
+- [Sitemap](https://dg-code-source.github.io/mystic-poetry/sitemap.xml): XML sitemap for the canonical HTML pages.
+
+## Static Markdown editions
+Full trilingual editions (original Devanagari, word-by-word gloss, poetic translation, commentary) grouped by poet:
+
+### Bulleh Shah (बाबा बुल्ले शाह)
+- [Bulleh_Shah_Athwara_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/bulleh_shah/Bulleh_Shah_Athwara_Trilingual.md)
+- [Bulleh_Shah_Baranmah_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/bulleh_shah/Bulleh_Shah_Baranmah_Trilingual.md)
+- [Bulleh_Shah_Dohre_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/bulleh_shah/Bulleh_Shah_Dohre_Trilingual.md)
+- [Bulleh_Shah_Gandhan_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/bulleh_shah/Bulleh_Shah_Gandhan_Trilingual.md)
+- [Bulleh_Shah_Kafian_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/bulleh_shah/Bulleh_Shah_Kafian_Trilingual.md)
+- [Bulleh_Shah_Siharfian_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/bulleh_shah/Bulleh_Shah_Siharfian_Trilingual.md)
+
+### Sant Ravidas (संत रविदास)
+- [Sant_Ravidas_Dohe_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/sant_ravidas/Sant_Ravidas_Dohe_Trilingual.md)
+- [Sant_Ravidas_Padaavali_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/sant_ravidas/Sant_Ravidas_Padaavali_Trilingual.md)
+- [Sant_Ravidas_Shabad_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/sant_ravidas/Sant_Ravidas_Shabad_Trilingual.md)
+
+### Sheikh Farid (बाबा शेख फरीद)
+- [Sheikh_Farid_Salok_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/sheikh_farid/Sheikh_Farid_Salok_Trilingual.md)
+- [Sheikh_Farid_Shabad_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/sheikh_farid/Sheikh_Farid_Shabad_Trilingual.md)
+
+### Mirabai (संत मीराबाई)
+- [Sant_Mirabai_Padavali_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/meerabai/Sant_Mirabai_Padavali_Trilingual.md)
+
+### Sant Kabir (संत कबीर दास)
+- [Sant_Kabir_Dohe_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/kabir/Sant_Kabir_Dohe_Trilingual.md)
+- [Sant_Kabir_Granthavali_Pad_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/kabir/Sant_Kabir_Granthavali_Pad_Trilingual.md)
+- [Sant_Kabir_Granthavali_Sakhi_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/kabir/Sant_Kabir_Granthavali_Sakhi_Trilingual.md)
+- [Sant_Kabir_Ramaini_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/kabir/Sant_Kabir_Ramaini_Trilingual.md)
+- [Sant_Kabir_Salok_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/kabir/Sant_Kabir_Salok_Trilingual.md)
+- [Sant_Kabir_Shabad_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/kabir/Sant_Kabir_Shabad_Trilingual.md)
+
+### Sant Saami (संत सामी)
+- [Saami_Agyani_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Agyani_Trilingual.md)
+- [Saami_Avidya_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Avidya_Trilingual.md)
+- [Saami_Bhakti_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Bhakti_Trilingual.md)
+- [Saami_Bhavna_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Bhavna_Trilingual.md)
+- [Saami_Gurmukh_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Gurmukh_Trilingual.md)
+- [Saami_IshqAshiq_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_IshqAshiq_Trilingual.md)
+- [Saami_IshwarMahima_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_IshwarMahima_Trilingual.md)
+- [Saami_Mahabbat_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Mahabbat_Trilingual.md)
+- [Saami_Maya_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Maya_Trilingual.md)
+- [Saami_Murkha_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Murkha_Trilingual.md)
+- [Saami_Nehu_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Nehu_Trilingual.md)
+- [Saami_Prema_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Prema_Trilingual.md)
+- [Saami_SadhMahima_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_SadhMahima_Trilingual.md)
+- [Saami_SatsangMahima_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_SatsangMahima_Trilingual.md)
+- [Saami_Sika_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Sika_Trilingual.md)
+- [Saami_Suhagani_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Suhagani_Trilingual.md)
+- [Saami_Upadesh_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Upadesh_Trilingual.md)
+- [Saami_Visasi_Trilingual](https://dg-code-source.github.io/mystic-poetry/content/saami/Saami_Visasi_Trilingual.md)
+
+Raw source-language editions are in `content/<poet>/raw/` in the repository.
+
+## Machine-readable JSON data
+- [Site report](https://dg-code-source.github.io/mystic-poetry/data/site/site_report.json): Canonical counts, hashes, and generation checks.
+- [Site catalog script](https://dg-code-source.github.io/mystic-poetry/data/site/catalog.js): Browser catalog (poet metadata, counts, chunk URLs, stotra cards, search metadata).
+
+### Poet manifests
+- [Bulleh Shah manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/bulleh-shah/manifest.json)
+- [Sant Ravidas manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sant-ravidas/manifest.json)
+- [Sheikh Farid manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sheikh-farid/manifest.json)
+- [Mirabai manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/meerabai/manifest.json)
+- [Sant Kabir manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sant-kabir/manifest.json)
+- [Sant Saami manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/saami/manifest.json)
+
+### Search indexes
+- [Bulleh Shah search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/bulleh-shah.json)
+- [Sant Ravidas search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/sant-ravidas.json)
+- [Sheikh Farid search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/sheikh-farid.json)
+- [Mirabai search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/meerabai.json)
+- [Sant Kabir search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/sant-kabir.json)
+- [Sant Saami search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/saami.json)
+- [Stotras search index](https://dg-code-source.github.io/mystic-poetry/data/site/search/stotras.json)
+
+### Per-work JSON
+Each manifest entry links to a static JSON work file, for example:
+- [Kabir Shabad 1](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sant-kabir/works/kabir_shabad_1.json): `uid`, `poet`, `genre`, `title`, `theme`, `lines`, `hindi_gloss`, `english_gloss`, `hindi_translation`, `english_translation`, `commentary`, `notes`, and `variants`.
+
+## Access
+- Crawlers are allowed via [robots.txt](https://dg-code-source.github.io/robots.txt) at the host root (including `Google-Extended: Allow: /`).
+- Crawlers may also read the [sitemap](https://dg-code-source.github.io/mystic-poetry/sitemap.xml).
