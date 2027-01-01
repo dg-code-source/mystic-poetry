@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "plan": "docs/NAMDEV_PLAN.md",
-  "current_phase": "6",
-  "current_step": "6.5",
+  "current_phase": "7",
+  "current_step": "7.1",
   "status": "pending",
   "completed_steps": [
     "0.1",
@@ -33,7 +33,8 @@
     "6.1",
     "6.2",
     "6.3",
-    "6.4"
+    "6.4",
+    "6.5"
   ],
   "blocked": {
     "step": null,
@@ -41,9 +42,9 @@
     "needed": null
   },
   "last_gate": {
-    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated --require-full-census && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
+    "command": "python3 scripts/namdev/verify_namdev.py --validate-curated data/namdev/curated --require-full-census && python3 scripts/namdev/verify_namdev.py --validate-lexicon && python3 -m unittest discover -s scripts/namdev/tests && python3 scripts/namdev/audit_guard.py --hygiene --provenance && python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py",
     "exit_code": 0,
-    "finished_at": "2027-01-01T13:05:08Z"
+    "finished_at": "2027-01-01T13:07:59Z"
   },
   "metrics": {
     "baseline": {
@@ -371,9 +372,18 @@
     "padavali_001_043_sha256": "e1a0c90c8fa4039e96920c13d6dae253b6d84c9ce4219b12dbd03b58b6ed2fd3",
     "padavali_044_083_sha256": "007942333e87f2cee1038c19408ad600a3cace03d33e414d6cdca28210a3b9b2",
     "padavali_084_128_sha256": "6d5408fdb2b217c94f420ea16985ff237125e0f9f0ebd0a7dab6af408f022311",
-    "padavali_129_170_sha256": "9668b3dbe893ba894828e484d1534fd6efa211c6df0b4db2e381e98e09354667"
+    "padavali_129_170_sha256": "9668b3dbe893ba894828e484d1534fd6efa211c6df0b4db2e381e98e09354667",
+    "checkpoint_6_passed": true,
+    "curated_audit_defects": 0,
+    "curated_total_bytes": 4821055,
+    "curated_variant_linked_works": 58,
+    "curated_ocr_uncertain_works": 5,
+    "curated_truncated_works": 1,
+    "curated_commentary_len_min": 261,
+    "curated_commentary_len_avg": 452,
+    "curated_commentary_len_max": 918
   },
-  "next_action": "Run Step 6.5 whole-Namdev content audit and Checkpoint 6 (final) review",
-  "resume_hint": "Steps 6.1-6.4 complete: all 331/331 Namdev works (2,465/2,465 lines) curated across 8 files (shabad 61/699L, abhang 100/710L, padavali 170/1056L) and passing --require-full-census with 0 deep-audit issues. Ready for Step 6.5 Checkpoint 6.",
-  "last_updated": "2027-01-01T13:05:08Z"
+  "next_action": "Await user review of Checkpoint 6, then execute Phase 7 step 7.1 (scripts/namdev/publish.py)",
+  "resume_hint": "Checkpoint 6 PASS: all 331/331 Namdev works (2,465/2,465 lines, 8 files) audited with 0 defects, 50/50 tests PASS, 7/7 deterministic checks PASS, 11/11 provenance verified, site baseline untouched. Paused for user approval before Phase 7.",
+  "last_updated": "2027-01-01T13:07:59Z"
 }

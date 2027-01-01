@@ -703,3 +703,44 @@ Added targeted Namdev rules covering cache/staging dirs (`data/namdev/.cache/`, 
 - Verification: `verify_namdev.py --validate-curated data/namdev/curated/padavali` PASS (`170 works, 1056 lines across 4 file(s)`); `verify_namdev.py --validate-curated data/namdev/curated --require-full-census` PASS (`331 works, 2465 lines across 8 file(s)`); `audit_guard.py --hygiene --provenance` PASS (`0` violations, `11/11` verified); `build_site_data.py --check` PASS (`1692 works, 5095 compositions, 27238 lines, 1689 files`); `verify_site_structure.py` PASS (`6 poets, 3 stotras, 3495 collection entries checked`); `git diff --check` clean.
 - Anomalies: none new (ledger remains `26` rows, `0` unresolved open gaps).
 - State: step `6.4` completed via `state.complete_step` + `state.save_state`; next pending step `6.5` (whole-Namdev content audit and Checkpoint 6 final).
+
+## Checkpoint 6 (Final) — Phase 6 Exit Review (Step 6.5)
+
+- Checkpoint timestamp: `2027-01-01T13:07:44Z`
+- Phase 6 steps completed: `6.1` (`33a9376` — style spec, `164`-entry lexicon, gloss repair map, verifier, wave packets), `6.2` (`d41d799` — SGGS `61/61` hymns, `699` lines), `6.3` (`b8addfc` — Marathi *Abhangagatha* `100/100` abhangs, `710` lines), `6.4` (`ec734ba` — Hindi *Padavali* `170/170` pads, `1,056` lines), `6.5` (Checkpoint 6 final).
+- Scope (`33a9376..HEAD`): strictly `8` curated JSON files under `data/namdev/curated/` + `scripts/namdev/logs/STATE.json` + `scripts/namdev/logs/REPO_AUDIT.md`. `git diff --name-only 47114b0..HEAD` outside `data/namdev/`, `scripts/namdev/`, `docs/NAMDEV_*`, `AGENTS.md`, `.gitignore`: **`NONE`**. Zero Namdev site/content publication files exist yet (scheduled for Phase 7).
+
+### Curated corpus summary (`331` works / `2,465` lines / `8` files / `4,821,055` B)
+
+| File | Works | Lines | Bytes | SHA-256 |
+|---|---:|---:|---:|---|
+| `data/namdev/curated/shabad/shabad_001_030.json` | 30 | 304 | 492,382 | `c7a3c093868983a5681fa33461937486abaaba4e4f1575b0ef5d25d3ad045c5b` |
+| `data/namdev/curated/shabad/shabad_031_061.json` | 31 | 395 | 622,431 | `70bdc9c9caf6c68c4e1eb35572951c48d55006ada7cee03d62e85cedde451a97` |
+| `data/namdev/curated/abhang/abhang_001_050.json` | 50 | 301 | 677,746 | `b07c4eae8c6ee457303550e04c45628af2cc9a8ca636fa76c6e705c28512133d` |
+| `data/namdev/curated/abhang/abhang_051_100.json` | 50 | 409 | 824,700 | `c9dbfa3262343559bb9e51311f7974a060a0ad1ca8646ef97f272447a62414ea` |
+| `data/namdev/curated/padavali/padavali_001_043.json` | 43 | 194 | 462,421 | `e1a0c90c8fa4039e96920c13d6dae253b6d84c9ce4219b12dbd03b58b6ed2fd3` |
+| `data/namdev/curated/padavali/padavali_044_083.json` | 40 | 270 | 547,068 | `007942333e87f2cee1038c19408ad600a3cace03d33e414d6cdca28210a3b9b2` |
+| `data/namdev/curated/padavali/padavali_084_128.json` | 45 | 264 | 568,384 | `6d5408fdb2b217c94f420ea16985ff237125e0f9f0ebd0a7dab6af408f022311` |
+| `data/namdev/curated/padavali/padavali_129_170.json` | 42 | 328 | 625,923 | `9668b3dbe893ba894828e484d1534fd6efa211c6df0b4db2e381e98e09354667` |
+
+### Strict quality & exit-gate summary
+
+| Check | Result | Evidence |
+|---|---|---|
+| Full 331-work strict Python audit | PASS | `0` defects: `canonical_order` `1..331` contiguous; `331/331` exact `lines`/`first_line`/`source_sha256`/`notes` preservation; `61/61` SGGS `gurmukhi_lines`/`verse_ids`/`rahaao_indices`/`end_marker`/`raga`/`ang`/`banidb_shabad_id`; `58` variant-linked works (`57` SGGS + `namdev_padavali_101`) match `reconciliation.json`; `0` empty/circular/placeholder/script-leak defects; `hi_tr=331`, `en_tr=331`, `theme_hi=331`, `theme_en=331`, `titles=331` unique; `commentary` `min=261` / `avg=452` / `max=918` chars (all `### `); `tags` `4–5` per work; `5/5` `ocr_uncertain` pads (`16, 60, 135, 150, 161`) noted in commentary; `namdev_abhang_82` truncated (`ANOM-3.2-001`) preserved without invented ending. |
+| `verify_namdev.py --validate-curated data/namdev/curated --require-full-census` | PASS | `331 works, 2465 lines across 8 file(s)`. |
+| `verify_namdev.py --validate-lexicon` | PASS | `164` freshly authored entries. |
+| 7 deterministic generator `--check` gates | PASS | `extract_sggs_candidates`, `parse_sggs`, `parse_abhangagatha`, `parse_padavali`, `apply_ocr_repairs`, `reconcile`, `build_census`. |
+| `unittest discover -s scripts/namdev/tests` | PASS | `50/50` tests in `11.247s`. |
+| `audit_guard.py --hygiene --provenance` | PASS | `0` violations, `11/11` verified (`4 locked`, `7 probe_ephemeral`). |
+| Baseline file invariance | PASS | `15/16` key Step 0.1 hashes unchanged (`AGENTS.md` updated once in Step `0.2` `23a69d9`; `16/16` unchanged vs `23a69d9`). |
+| `build_site_data.py --check` | PASS | `1692 works, 5095 compositions, 27238 lines, 1689 files`. |
+| `verify_site_structure.py` | PASS | `6 poets, 3 stotras, 3495 collection entries checked`. |
+| `state.py --validate` & `git diff --check` | PASS | `phase=6, step=6.5 -> 7.1, status=pending, completed=30; anomalies=26` (`0` unresolved open gaps). |
+
+### 2027-01-01 — Step 6.5: Checkpoint 6 (final)
+
+- Actions: executed full 331-work strict audit, all 7 deterministic `--check` gates, `50/50` unit tests, hygiene/provenance (`11/11`), baseline invariance check, site-data/structure gates, and scope isolation check; note that `namdev_manifest.js`, `namdev_data.json`, `namdev_data.js`, and Markdown/site outputs are intentionally deferred to Phase 7 (`7.1–7.5`).
+- Files changed: `scripts/namdev/logs/REPO_AUDIT.md`, `scripts/namdev/logs/STATE.json`.
+- Existing site/corpus files changed: none.
+- Next pending step: **User review & approval of Checkpoint 6**, then **7.1 — Namdev publisher (`scripts/namdev/publish.py`)**.
