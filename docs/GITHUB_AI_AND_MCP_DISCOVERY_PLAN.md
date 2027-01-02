@@ -298,15 +298,15 @@ jobs:
 - **Status legend:** `[ ]` pending · `[~]` in progress · `[x]` done · `[!]` blocked · `[-]` skipped/deferred.
 
 ### Current Status
-- **Phase / Step:** `0` / `0.1` (not started)
-- **Next action:** Inventory all public GitHub Pages repos under `dg-code-source`
+- **Phase / Step:** `0` / `0.2 (final)` (awaiting user review)
+- **Next action:** Review [GITHUB_AI_INVENTORY.md](file:///root/code/mystic-poetry-kabir/docs/GITHUB_AI_INVENTORY.md) — confirm Tier 1 vs. Tier 2 scope, license wording, and whether to proceed to Step `2.1`
 - **Blockers:** None
 
 ### Step-by-Step Atomic Commit Checklist
 
 | Status | Step | Repo | Atomic Deliverable (Files Touched) | Verification Command | Suggested Commit | Rollback |
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| [ ] | **0.1** | `mystic-poetry` | Inventory all `dg-code-source` Pages repos in `docs/GITHUB_AI_INVENTORY.md` | `git diff --check` + confirm live URLs (`curl -I`) | `docs: inventory dg-code-source GitHub Pages repos (0.1)` | `git revert` |
+| [x] | **0.1** | `mystic-poetry` | Inventory all `dg-code-source` Pages repos in `docs/GITHUB_AI_INVENTORY.md` | `git diff --check` + confirm live URLs (`curl -I`) | `docs: inventory dg-code-source GitHub Pages repos (0.1)` | `git revert` |
 | [ ] | **0.2 (final)** | `mystic-poetry` | User review of repo list, license wording, and phase order | User sign-off | *(checkpoint — pause)* | — |
 | [ ] | **2.1** | `mystic-poetry` | Emit pure `data/site/catalog.json` (no JS wrapper) alongside `catalog.js` in `scripts/site/build_site_data.py` (+ parity check in `verify_site_structure.py`) | `python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py && python3 -m json.tool data/site/catalog.json >/dev/null` | `feat(ai): emit pure data/site/catalog.json with parity check (2.1)` | `git revert` |
 | [ ] | **2.2** | `mystic-poetry` | Add `data/site/schema.json` documenting flat vs. sharded shapes & work fields | `python3 -m json.tool data/site/schema.json >/dev/null` | `docs(ai): add data/site/schema.json contract (2.2)` | `git revert` |
