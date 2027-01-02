@@ -298,8 +298,8 @@ jobs:
 - **Status legend:** `[ ]` pending · `[~]` in progress · `[x]` done · `[!]` blocked · `[-]` skipped/deferred.
 
 ### Current Status
-- **Phase / Step:** `2` / `2.2` (in progress — autopilot active)
-- **Next action:** Add `data/site/schema.json` contract (`2.2`)
+- **Phase / Step:** `2` / `2.3` (in progress — autopilot active)
+- **Next action:** Generate `sitemap-content.xml` for all static `.md` editions and manifests (`2.3`)
 - **Blockers:** None
 
 ### Step-by-Step Atomic Commit Checklist
@@ -309,7 +309,7 @@ jobs:
 | [x] | **0.1** | `mystic-poetry` | Inventory all `dg-code-source` Pages repos in `docs/GITHUB_AI_INVENTORY.md` | `git diff --check` + confirm live URLs (`curl -I`) | `docs: inventory dg-code-source GitHub Pages repos (0.1)` | `git revert` |
 | [x] | **0.2 (final)** | `mystic-poetry` | User review of repo list, license wording, and phase order | User sign-off (`Tier 1` primary + `Tier 2` lightweight; PD originals + freshly authored prose attribution wording) | *(checkpoint — autopilot approved)* | — |
 | [x] | **2.1** | `mystic-poetry` | Emit pure `data/site/catalog.json` (no JS wrapper) alongside `catalog.js` in `scripts/site/build_site_data.py` (+ parity check in `verify_site_structure.py`) | `python3 scripts/site/build_site_data.py --check && python3 scripts/site/verify_site_structure.py && python3 -m json.tool data/site/catalog.json >/dev/null` | `feat(ai): emit pure data/site/catalog.json with parity check (2.1)` | `git revert` |
-| [ ] | **2.2** | `mystic-poetry` | Add `data/site/schema.json` documenting flat vs. sharded shapes & work fields | `python3 -m json.tool data/site/schema.json >/dev/null` | `docs(ai): add data/site/schema.json contract (2.2)` | `git revert` |
+| [x] | **2.2** | `mystic-poetry` | Add `data/site/schema.json` documenting flat vs. sharded shapes & work fields | `python3 -m json.tool data/site/schema.json >/dev/null` | `docs(ai): add data/site/schema.json contract (2.2)` | `git revert` |
 | [ ] | **2.3** | `mystic-poetry` | Generate `sitemap-content.xml` covering all 45 static `.md` editions + JSON manifests; link from `sitemap.xml` | XML parse check + `curl`/file-exists check for every `<loc>` | `feat(seo): add sitemap-content.xml for static Markdown and JSON (2.3)` | `git revert` |
 | [ ] | **2.4** | `mystic-poetry` | Add `<link rel="alternate" type="application/json" href="data/site/catalog.json">` + `application/ld+json` (`Dataset`) to `index.html` (and static stotras) | JSON-LD parse check + `verify_site_structure.py` | `feat(seo): add catalog.json link and JSON-LD metadata (2.4)` | `git revert` |
 | [ ] | **2.5** | `mystic-poetry` | Add `CITATION.cff` and update `llms.txt` to link `catalog.json`, `schema.json`, and `sitemap-content.xml` (no `?v=` params) | `git diff --check` + URL/file-exists check on `llms.txt` | `docs(ai): add CITATION.cff and link catalog/schema in llms.txt (2.5)` | `git revert` |

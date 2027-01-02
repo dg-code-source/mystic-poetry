@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "site_id": "mystic-poetry",
+  "base_url": "https://dg-code-source.github.io/mystic-poetry/",
+  "description": "Machine-readable contract for static JSON manifests, search indexes, work chunks, and Markdown editions hosted on GitHub Pages.",
+  "entrypoints": {
+    "llms_txt": "llms.txt",
+    "catalog_json": "data/site/catalog.json",
+    "catalog_js": "data/site/catalog.js",
+    "site_report": "data/site/site_report.json",
+    "sitemap": "sitemap.xml",
+    "sitemap_content": "sitemap-content.xml",
+    "citation_cff": "CITATION.cff"
+  },
+  "license_and_attribution": {
+    "originals": "Public-domain classical/historical mystic verse.",
+    "authored_content": "Freshly authored Hindi and English glosses, translations, themes, tags, and commentary.",
+    "citation_format": "Cite uid, source_ref (where present), and canonical URL (e.g., https://dg-code-source.github.io/mystic-poetry/#/<poet_id>/<genre>-<id> or static JSON URL)."
+  },
+  "manifest_formats": {
+    "flat": {
+      "applies_to": ["bulleh-shah", "sant-ravidas", "sheikh-farid", "meerabai", "sant-kabir", "saami"],
+      "json_type": "array",
+      "item_fields": [
+        "uid", "genre", "genre_label", "id", "title", "title_english",
+        "section", "raga", "first_line", "line_count", "composition_count",
+        "note_count", "variant_count", "chunk", "chunk_type",
+        "group_id", "group_label", "group_order"
+      ]
+    },
+    "sharded": {
+      "applies_to": ["sant-namdev"],
+      "json_type": "object",
+      "discriminator": { "kind": "poet_manifest_index" },
+      "index_fields": ["schema_version", "kind", "poet", "counts", "shards"],
+      "shard_fields": ["id", "genre", "id_min", "id_max", "works", "compositions", "lines", "url", "version", "sha256"],
+      "shard_payload_note": "Each shard JSON holds manifest entries for its genre/id range; each work entry links to data/site/poets/<poet>/works/<uid>.json."
+    }
+  },
+  "search_index_formats": {
+    "flat": {
+      "top_fields": ["schema_version", "kind", "poet", "counts", "entries"],
+      "entry_fields": ["uid", "genre", "id", "original", "gloss", "translation"],
+      "scopes": ["original", "gloss", "translation"]
+    },
+    "sharded": {
+      "discriminator": { "kind": "poet_search_index_shards" },
+      "catalog_flag": "catalog.search.poets[<poet_id>].sharded === true",
+      "index_fields": ["schema_version", "kind", "poet", "counts", "shards"],
+      "shard_entry_fields": ["uid", "genre", "id", "original", "gloss", "translation"]
+    }
+  },
+  "work_chunk": {
+    "path_pattern": "data/site/poets/<poet_id>/works/<uid>.json",
+    "core_fields": [
+      "uid", "id", "poet", "poet_name", "genre", "genre_label", "scope",
+      "canonical_order", "content_origin", "title", "theme", "theme_en",
+      "first_line", "lines", "hindi_gloss", "english_gloss",
+      "hindi_line_translations", "english_line_translations",
+      "hindi_translation", "english_translation",
+      "commentary", "tags", "sources"
+    ],
+    "optional_fields": [
+      "raga", "raga_en", "ang", "gurmukhi_lines", "section",
+      "source_family", "source_record_id", "source_ref", "source_sha256",
+      "attribution", "notes", "variants", "compositions", "truncated"
+    ]
+  },
+  "url_notes": {
+    "cache_busters": "Optional ?v=<sha256[:12]> query parameters are emitted in catalog.js/catalog.json for browser cache invalidation; static GitHub Pages files resolve cleanly without query strings.",
+    "hash_routes": "SPA routes use #/<poet_id>/<genre>-<id>. Non-JS agents and crawlers should read data/site/** JSON and content/**/*.md directly."
+  }
+}
