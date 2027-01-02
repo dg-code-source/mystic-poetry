@@ -1861,6 +1861,7 @@ def _build_expected() -> tuple[dict[str, bytes], dict[str, Any]]:
         + ";\n"
     ).encode("utf-8")
     files["data/site/catalog.js"] = catalog_bytes
+    files["data/site/catalog.json"] = (json.dumps(catalog, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
     report = {
         "schema_version": SCHEMA_VERSION,

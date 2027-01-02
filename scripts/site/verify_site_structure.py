@@ -33,6 +33,7 @@ from build_site_data import check_site_data  # noqa: E402
 
 ROOT = HERE.parents[1]
 CATALOG_PATH = ROOT / "data" / "site" / "catalog.js"
+CATALOG_JSON_PATH = ROOT / "data" / "site" / "catalog.json"
 INDEX_PATH = ROOT / "index.html"
 APP_PATH = ROOT / "assets" / "js" / "app.js"
 CSS_PATH = ROOT / "assets" / "css" / "style.css"
@@ -317,6 +318,15 @@ def main() -> int:
             problems,
             f"catalog.js size {len(catalog_bytes)} exceeds budget {shard_contract.BUDGET_CATALOG_BYTES}",
         )
+    if not CATALOG_JSON_PATH.is_file():
+        fail(problems, "missing data/site/catalog.json")
+    else:
+        try:
+            catalog_json = json.loads(CATALOG_JSON_PATH.read_text(encoding="utf-8"))
+            if catalog_json != catalog:
+                fail(problems, "data/site/catalog.json disagrees with data/site/catalog.js")
+        except Exception as exc:  # noqa: BLE001
+            fail(problems, f"cannot parse data/site/catalog.json: {exc}")
 
     poets = catalog.get("poets") or []
     if len(poets) != EXPECTED_COUNTS["poets"]:

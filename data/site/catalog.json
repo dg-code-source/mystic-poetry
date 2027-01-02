@@ -1,0 +1,2271 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/site/build_site_data.py",
+  "title": "रहस्यवादी काव्य महाकोश | Mystic Poetry Archive",
+  "subtitle": "भारतीय उपमहाद्वीप के सूफी, संत एवं रहस्यवादी कवियों का प्रामाणिक त्रिभाषी संकलन",
+  "total_compositions": 2023,
+  "counts": {
+    "poets": 7,
+    "stotras": 3,
+    "works": 2023,
+    "compositions": 5426,
+    "lines": 29703
+  },
+  "poets": [
+    {
+      "id": "bulleh-shah",
+      "name": "बाबा बुल्ले शाह",
+      "name_en": "Baba Bulleh Shah",
+      "era": "1680–1757 ई.",
+      "tradition": "पंजाबी सूफी काव्य परंपरा (Punjabi Sufi Tradition)",
+      "region": "कसूर, पंजाब (Kasur, Punjab)",
+      "total_works": 351,
+      "emblem": "ब",
+      "color": "hsl(38, 92%, 50%)",
+      "accent": "rgba(230, 160, 30, 0.15)",
+      "quote": "बुल्ला की जाणा मैं कौण... ना मैं मोमन विच मसीतां, ना मैं विच कुफ़र दीआं रीतां ।",
+      "quote_en": "Bulleh! to me, I am not known... Not a believer inside the mosque, am I, Nor a pagan disciple of false rites, am I.",
+      "quote_source": "काफ़ी 21 (की जाणा मैं कौण)",
+      "description": "17वीं-18वीं सदी के महानतम पंजाबी सूफी संत, जिन्होंने धार्मिक पाखंड, जातिगत अहंकार और संकीर्ण रूढ़िवादिता को ध्वस्त कर 'इश्क हकीकी' (परम ईश्वरीय प्रेम) और 'वहदत-उल-वुजूद' (सर्व-अद्वैत) का शंखनाद किया।",
+      "genres": [
+        {
+          "id": "kafi",
+          "label": "काफ़ियां",
+          "count": 160,
+          "desc": "राग, ताल एवं पदच्छेद सहित 160 अमर काफ़ियां"
+        },
+        {
+          "id": "dohre",
+          "label": "दोहरे",
+          "count": 56,
+          "desc": "घट-घट में रव्या आटे में नमक जैसे 56 कालजयी दोहे"
+        },
+        {
+          "id": "baranmah",
+          "label": "बारहमाह",
+          "count": 12,
+          "desc": "12 महीनों की रूहानी विरह-मिलन यात्रा"
+        },
+        {
+          "id": "athwara",
+          "label": "अठवारा",
+          "count": 7,
+          "desc": "सप्ताह के 7 दिनों की आध्यात्मिक साधना"
+        },
+        {
+          "id": "gandhan",
+          "label": "गन्धां",
+          "count": 40,
+          "desc": "विरह-अग्नि से मिलन तक 40 रूहानी ग्रंथियां"
+        },
+        {
+          "id": "siharfian",
+          "label": "सीहरफ़ियां",
+          "count": 76,
+          "desc": "अलिफ-अल्लाह से ये तक 3 सम्पूर्ण सीहरफ़ियां"
+        }
+      ],
+      "composition_total": 351,
+      "line_total": 3729,
+      "manifest_url": "data/site/poets/bulleh-shah/manifest.json?v=5f82d13c8513",
+      "manifest_version": "5f82d13c8513",
+      "directory": {
+        "genres": [
+          {
+            "id": "kafi",
+            "label": "काफ़ियां",
+            "description": "राग, ताल एवं पदच्छेद सहित 160 अमर काफ़ियां",
+            "count": 160,
+            "composition_count": 160,
+            "line_count": 2779,
+            "groups": [
+              {
+                "id": "section-1",
+                "label": "भाग 1 (काफ़ियां 1–50)",
+                "order": 1,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 1,
+                "last_id": 50
+              },
+              {
+                "id": "section-2",
+                "label": "भाग 2 (काफ़ियां 51–100)",
+                "order": 2,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 51,
+                "last_id": 100
+              },
+              {
+                "id": "section-3",
+                "label": "भाग 3 (काफ़ियां 101–160)",
+                "order": 3,
+                "count": 60,
+                "composition_count": 60,
+                "first_id": 101,
+                "last_id": 160
+              }
+            ]
+          },
+          {
+            "id": "dohre",
+            "label": "दोहरे",
+            "description": "घट-घट में रव्या आटे में नमक जैसे 56 कालजयी दोहे",
+            "count": 56,
+            "composition_count": 56,
+            "line_count": 142,
+            "groups": [
+              {
+                "id": "all",
+                "label": "दोहरे",
+                "order": 1,
+                "count": 56,
+                "composition_count": 56,
+                "first_id": 1,
+                "last_id": 56
+              }
+            ]
+          },
+          {
+            "id": "baranmah",
+            "label": "बारहमाह",
+            "description": "12 महीनों की रूहानी विरह-मिलन यात्रा",
+            "count": 12,
+            "composition_count": 12,
+            "line_count": 96,
+            "groups": [
+              {
+                "id": "all",
+                "label": "बारहमाह",
+                "order": 1,
+                "count": 12,
+                "composition_count": 12,
+                "first_id": 1,
+                "last_id": 12
+              }
+            ]
+          },
+          {
+            "id": "athwara",
+            "label": "अठवारा",
+            "description": "सप्ताह के 7 दिनों की आध्यात्मिक साधना",
+            "count": 7,
+            "composition_count": 7,
+            "line_count": 61,
+            "groups": [
+              {
+                "id": "all",
+                "label": "अठवारा",
+                "order": 1,
+                "count": 7,
+                "composition_count": 7,
+                "first_id": 1,
+                "last_id": 7
+              }
+            ]
+          },
+          {
+            "id": "gandhan",
+            "label": "गन्धां",
+            "description": "विरह-अग्नि से मिलन तक 40 रूहानी ग्रंथियां",
+            "count": 40,
+            "composition_count": 40,
+            "line_count": 166,
+            "groups": [
+              {
+                "id": "all",
+                "label": "गन्धां",
+                "order": 1,
+                "count": 40,
+                "composition_count": 40,
+                "first_id": 1,
+                "last_id": 40
+              }
+            ]
+          },
+          {
+            "id": "siharfian",
+            "label": "सीहरफ़ियां",
+            "description": "अलिफ-अल्लाह से ये तक 3 सम्पूर्ण सीहरफ़ियां",
+            "count": 76,
+            "composition_count": 76,
+            "line_count": 485,
+            "groups": [
+              {
+                "id": "section-1",
+                "label": "सीहरफ़ी 1 (पहली सीहरफ़ी)",
+                "order": 1,
+                "count": 30,
+                "composition_count": 30,
+                "first_id": 1,
+                "last_id": 30
+              },
+              {
+                "id": "section-2",
+                "label": "सीहरफ़ी 2 (दूजी सीहरफ़ी)",
+                "order": 2,
+                "count": 29,
+                "composition_count": 29,
+                "first_id": 31,
+                "last_id": 59
+              },
+              {
+                "id": "section-3",
+                "label": "सीहरफ़ी 3 (तीजी सीहरफ़ी)",
+                "order": 3,
+                "count": 17,
+                "composition_count": 17,
+                "first_id": 60,
+                "last_id": 76
+              }
+            ]
+          }
+        ],
+        "landing_groups": [],
+        "scope_groups": [],
+        "attributions": [],
+        "supplemental_work_count": 0,
+        "start_reading": {
+          "uid": "kafi_1",
+          "genre": "kafi",
+          "genre_label": "काफ़ियां",
+          "id": 1,
+          "title": "1. आ मिल यार सार लै मेरी",
+          "first_line": "आ मिल यार सार लै मेरी, मेरी जान दुक्खां ने घेरी ।",
+          "comp_index": null,
+          "is_collection": false
+        },
+        "featured": [
+          {
+            "uid": "kafi_1",
+            "genre": "kafi",
+            "genre_label": "काफ़ियां",
+            "id": 1,
+            "title": "1. आ मिल यार सार लै मेरी",
+            "first_line": "आ मिल यार सार लै मेरी, मेरी जान दुक्खां ने घेरी ।",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "dohre_1",
+            "genre": "dohre",
+            "genre_label": "दोहरे",
+            "id": 1,
+            "title": "दोहरा 1",
+            "first_line": "आपने तन दी ख़बर ना काई, साजन दी ख़बर ल्यावे कौण।",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "baranmah_1",
+            "genre": "baranmah",
+            "genre_label": "बारहमाह",
+            "id": 1,
+            "title": "बारहमाह: अस्सू",
+            "first_line": "अस्सू लिखूं सन्देसवा वाचे मेरा पी ।",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "athwara_1",
+            "genre": "athwara",
+            "genre_label": "अठवारा",
+            "id": 1,
+            "title": "अठवारा: छनिछरवार",
+            "first_line": "छनिछरवार उतावले, वेख सज्जन दी सो।",
+            "comp_index": null,
+            "is_collection": false
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/bulleh-shah.json?v=dc6b1266e095",
+      "search_index_version": "dc6b1266e095",
+      "search_entry_count": 351
+    },
+    {
+      "id": "sant-ravidas",
+      "name": "संत शिरोमणि रविदास जी",
+      "name_en": "Sant Ravidas Ji",
+      "era": "1377–1528 ई.",
+      "tradition": "सधुक्कड़ी / निर्गुण भक्ति एवं समता आंदोलन (Sant Bhasha / Nirguna Bhakti)",
+      "region": "वाराणसी, काशी (Kashi, Banaras)",
+      "total_works": 208,
+      "emblem": "र",
+      "color": "hsl(14, 88%, 55%)",
+      "accent": "rgba(235, 94, 40, 0.15)",
+      "quote": "बेगम पुरा सहर को नाउ, दूखु अंदोहु नही तिहि ठाउ... ऐसा चाहूँ राज मैं जहाँ मिलै सबन को अन्न ।",
+      "quote_en": "Begampura is that celestial realm's name, where sorrow and grief never stake a claim... I yearn for such an egalitarian realm where all are fed.",
+      "quote_source": "शब्द 1 (बेगमपुरा) एवं दोहा 1 (स्वराज्य)",
+      "description": "15वीं सदी के भक्ति आंदोलन के युगदृष्टा संत, जिन्होंने 'बेगमपुरा' के रूप में विश्व के प्रथम शोषणमुक्त, जातिविहीन समतावादी समाज का स्वप्न दिया और 'मन चंगा तो कठौती में गंगा' के द्वारा श्रम और अंतःकरण की सर्वोच्च प्रतिष्ठा स्थापित की।",
+      "genres": [
+        {
+          "id": "shabad",
+          "label": "आदि ग्रंथ शब्द",
+          "count": 40,
+          "desc": "श्री गुरु ग्रंथ साहिब जी में 16 रागों में संकलित 40 पावन शब्द"
+        },
+        {
+          "id": "padaavali",
+          "label": "अमर पद (भजन)",
+          "count": 117,
+          "desc": "प्रभु जी तुम चंदन हम पानी सहित 117 अमर भक्ति पद"
+        },
+        {
+          "id": "dohe",
+          "label": "साखी दोहे",
+          "count": 51,
+          "desc": "ऐसा चाहूँ राज मैं एवं जाति-विनाश के 51 क्रांतिकारी दोहे"
+        }
+      ],
+      "composition_total": 208,
+      "line_total": 1663,
+      "manifest_url": "data/site/poets/sant-ravidas/manifest.json?v=415e9da2480d",
+      "manifest_version": "415e9da2480d",
+      "directory": {
+        "genres": [
+          {
+            "id": "shabad",
+            "label": "आदि ग्रंथ शब्द",
+            "description": "श्री गुरु ग्रंथ साहिब जी में 16 रागों में संकलित 40 पावन शब्द",
+            "count": 40,
+            "composition_count": 40,
+            "line_count": 412,
+            "groups": [
+              {
+                "id": "all",
+                "label": "आदि ग्रंथ शब्द",
+                "order": 1,
+                "count": 40,
+                "composition_count": 40,
+                "first_id": 1,
+                "last_id": 40
+              }
+            ]
+          },
+          {
+            "id": "padaavali",
+            "label": "अमर पद (भजन)",
+            "description": "प्रभु जी तुम चंदन हम पानी सहित 117 अमर भक्ति पद",
+            "count": 117,
+            "composition_count": 117,
+            "line_count": 1149,
+            "groups": [
+              {
+                "id": "range-1-50",
+                "label": "पद 1–50",
+                "order": 1,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 1,
+                "last_id": 50
+              },
+              {
+                "id": "range-51-100",
+                "label": "पद 51–100",
+                "order": 2,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 51,
+                "last_id": 100
+              },
+              {
+                "id": "range-101-117",
+                "label": "पद 101–117",
+                "order": 3,
+                "count": 17,
+                "composition_count": 17,
+                "first_id": 101,
+                "last_id": 117
+              }
+            ]
+          },
+          {
+            "id": "dohe",
+            "label": "साखी दोहे",
+            "description": "ऐसा चाहूँ राज मैं एवं जाति-विनाश के 51 क्रांतिकारी दोहे",
+            "count": 51,
+            "composition_count": 51,
+            "line_count": 102,
+            "groups": [
+              {
+                "id": "all",
+                "label": "साखी दोहे",
+                "order": 1,
+                "count": 51,
+                "composition_count": 51,
+                "first_id": 1,
+                "last_id": 51
+              }
+            ]
+          }
+        ],
+        "landing_groups": [],
+        "scope_groups": [],
+        "attributions": [],
+        "supplemental_work_count": 0,
+        "start_reading": {
+          "uid": "ravidas_shabad_1",
+          "genre": "shabad",
+          "genre_label": "आदि ग्रंथ शब्द",
+          "id": 1,
+          "title": "शब्द 1: बेगम पुरा सहर को नाउ",
+          "first_line": "बेगम पुरा सहर को नाउ ॥",
+          "comp_index": null,
+          "is_collection": false
+        },
+        "featured": [
+          {
+            "uid": "ravidas_shabad_1",
+            "genre": "shabad",
+            "genre_label": "आदि ग्रंथ शब्द",
+            "id": 1,
+            "title": "शब्द 1: बेगम पुरा सहर को नाउ",
+            "first_line": "बेगम पुरा सहर को नाउ ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "ravidas_padaavali_1",
+            "genre": "padaavali",
+            "genre_label": "अमर पद",
+            "id": 1,
+            "title": "पद 1: अखि लखि लै नहीं का कहि पंडित, कोई न कहै समझाई",
+            "first_line": "अखि लखि लै नहीं का कहि पंडित, कोई न कहै समझाई।",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "ravidas_dohe_1",
+            "genre": "dohe",
+            "genre_label": "साखी दोहे",
+            "id": 1,
+            "title": "दोहा 1: ऐसा चाहूँ राज मैं जहाँ मिलै सबन को अन्न",
+            "first_line": "ऐसा चाहूँ राज मैं जहाँ मिलै सबन को अन्न",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "ravidas_shabad_2",
+            "genre": "shabad",
+            "genre_label": "आदि ग्रंथ शब्द",
+            "id": 2,
+            "title": "शब्द 2: दूधु त बछरै थनहु बिटारिओ",
+            "first_line": "दूधु त बछरै थनहु बिटारिओ ॥",
+            "comp_index": null,
+            "is_collection": false
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/sant-ravidas.json?v=854051a12900",
+      "search_index_version": "854051a12900",
+      "search_entry_count": 208
+    },
+    {
+      "id": "sheikh-farid",
+      "name": "बाबा शेख फरीद",
+      "name_en": "Baba Sheikh Farid",
+      "era": "1173–1266 ई.",
+      "tradition": "चिश्ती सूफी परंपरा एवं आदि पंजाबी काव्य (Chishti Sufi Tradition)",
+      "region": "पाकपट्टन, पंजाब (Pakpattan, Punjab)",
+      "total_works": 134,
+      "emblem": "फ",
+      "color": "hsl(165, 80%, 42%)",
+      "accent": "rgba(16, 185, 129, 0.15)",
+      "quote": "फरीदा जे तू अकलि लतीफु काले लिखु न लेख... आपनड़े गिरीवान महि सिरु नींवां करि देखु ।",
+      "quote_en": "Farid, if thou hast refined intellect, write not dark deeds against others; bow thy head into thine own collar and search thine own self.",
+      "quote_source": "सलोक 6 (गिरेबान में झांकना)",
+      "description": "12वीं-13वीं सदी के महानतम चिश्ती सूफी संत और पंजाबी साहित्य के आदि-कवि। श्री गुरु ग्रंथ साहिब जी में 130 सलोक और 4 शब्द संकलित हैं, जो नश्वरता, आत्म-संयम, क्षमा और परवरदिगार के अनन्य प्रेम का संदेश देते हैं।",
+      "genres": [
+        {
+          "id": "salok",
+          "label": "सलोक",
+          "count": 130,
+          "desc": "श्री गुरु ग्रंथ साहिब जी के 130 अमर सलोक (अंग 1377-1384)"
+        },
+        {
+          "id": "shabad",
+          "label": "शब्द",
+          "count": 4,
+          "desc": "राग आसा एवं राग सूही के 4 पावन शब्द"
+        }
+      ],
+      "composition_total": 134,
+      "line_total": 341,
+      "manifest_url": "data/site/poets/sheikh-farid/manifest.json?v=c3a79d567f28",
+      "manifest_version": "c3a79d567f28",
+      "directory": {
+        "genres": [
+          {
+            "id": "salok",
+            "label": "सलोक",
+            "description": "श्री गुरु ग्रंथ साहिब जी के 130 अमर सलोक (अंग 1377-1384)",
+            "count": 130,
+            "composition_count": 130,
+            "line_count": 288,
+            "groups": [
+              {
+                "id": "range-1-50",
+                "label": "सलोक 1–50",
+                "order": 1,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 1,
+                "last_id": 50
+              },
+              {
+                "id": "range-51-100",
+                "label": "सलोक 51–100",
+                "order": 2,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 51,
+                "last_id": 100
+              },
+              {
+                "id": "range-101-130",
+                "label": "सलोक 101–130",
+                "order": 3,
+                "count": 30,
+                "composition_count": 30,
+                "first_id": 101,
+                "last_id": 130
+              }
+            ]
+          },
+          {
+            "id": "shabad",
+            "label": "शब्द",
+            "description": "राग आसा एवं राग सूही के 4 पावन शब्द",
+            "count": 4,
+            "composition_count": 4,
+            "line_count": 53,
+            "groups": [
+              {
+                "id": "all",
+                "label": "शब्द",
+                "order": 1,
+                "count": 4,
+                "composition_count": 4,
+                "first_id": 1,
+                "last_id": 4
+              }
+            ]
+          }
+        ],
+        "landing_groups": [],
+        "scope_groups": [],
+        "attributions": [],
+        "supplemental_work_count": 0,
+        "start_reading": {
+          "uid": "farid_salok_1",
+          "genre": "salok",
+          "genre_label": "सलोक",
+          "id": 1,
+          "title": "सलोक 1: सलोक सेख फरीद के",
+          "first_line": "जितु दिहाड़ै धन वरी साहे लए लिखाइ ॥",
+          "comp_index": null,
+          "is_collection": false
+        },
+        "featured": [
+          {
+            "uid": "farid_salok_1",
+            "genre": "salok",
+            "genre_label": "सलोक",
+            "id": 1,
+            "title": "सलोक 1: सलोक सेख फरीद के",
+            "first_line": "जितु दिहाड़ै धन वरी साहे लए लिखाइ ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "farid_shabad_1",
+            "genre": "shabad",
+            "genre_label": "शब्द",
+            "id": 1,
+            "title": "शब्द 1: शब्द 1 (राग आसा (Raag Aasa))",
+            "first_line": "दिलहु मुहबति जिंन्ह सेई सचिआ ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "farid_salok_2",
+            "genre": "salok",
+            "genre_label": "सलोक",
+            "id": 2,
+            "title": "सलोक 2: फरीदा दर दरवेसी गाखड़ी चलां दुनीआं भति ॥",
+            "first_line": "फरीदा दर दरवेसी गाखड़ी चलां दुनीआं भति ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "farid_salok_3",
+            "genre": "salok",
+            "genre_label": "सलोक",
+            "id": 3,
+            "title": "सलोक 3: किझु न बुझै किझु न सुझै दुनीआ गुझी भाहि ॥",
+            "first_line": "किझु न बुझै किझु न सुझै दुनीआ गुझी भाहि ॥",
+            "comp_index": null,
+            "is_collection": false
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/sheikh-farid.json?v=2295e4f28254",
+      "search_index_version": "2295e4f28254",
+      "search_entry_count": 134
+    },
+    {
+      "id": "meerabai",
+      "name": "संत शिरोमणि मीराबाई",
+      "name_en": "Sant Mirabai",
+      "era": "1498–1547 ई.",
+      "tradition": "माधुर्य भाव / प्रेम-लक्षणा भक्ति (Madhurya Bhakti)",
+      "region": "मेवाड़ / वृंदावन / द्वारका (Rajasthan & Gujarat)",
+      "total_works": 418,
+      "emblem": "मी",
+      "color": "hsl(330, 85%, 60%)",
+      "accent": "rgba(244, 63, 94, 0.15)",
+      "quote": "मेरे तो गिरधर गोपाल दूसरो न कोई... जाके सिर मोर मुकुट मेरो पति सोई ।",
+      "quote_en": "Mine is only Girdhar Gopal, none other... He who wears the peacock crown is my true Lord.",
+      "quote_source": "अमर पद (गिरधर गोपाल)",
+      "description": "16वीं सदी की अमर प्रेमावतार संत कवयित्री, जिन्होंने राजसी वैभव, सामाजिक विषमताओं और रूढ़िवादी कुल-मर्यादाओं को त्यागकर 'गिरधर नागर' के चरणों में संपूर्ण समर्पण किया और प्रेम-भक्ति की अमर मंदाकिनी प्रवाहित की।",
+      "genres": [
+        {
+          "id": "padaavali",
+          "label": "अमर पद",
+          "count": 418,
+          "desc": "राजस्थानी, डिंगल एवं ब्रजभाषा के 418 अमर भक्ति पद"
+        }
+      ],
+      "composition_total": 418,
+      "line_total": 2966,
+      "manifest_url": "data/site/poets/meerabai/manifest.json?v=669d033d1f93",
+      "manifest_version": "669d033d1f93",
+      "directory": {
+        "genres": [
+          {
+            "id": "padaavali",
+            "label": "अमर पद",
+            "description": "राजस्थानी, डिंगल एवं ब्रजभाषा के 418 अमर भक्ति पद",
+            "count": 418,
+            "composition_count": 418,
+            "line_count": 2966,
+            "groups": [
+              {
+                "id": "part-1",
+                "label": "भाग 1",
+                "order": 1,
+                "count": 34,
+                "composition_count": 34,
+                "first_id": 1,
+                "last_id": 34
+              },
+              {
+                "id": "part-2",
+                "label": "भाग 2",
+                "order": 2,
+                "count": 51,
+                "composition_count": 51,
+                "first_id": 35,
+                "last_id": 85
+              },
+              {
+                "id": "part-3",
+                "label": "भाग 3",
+                "order": 3,
+                "count": 43,
+                "composition_count": 43,
+                "first_id": 86,
+                "last_id": 128
+              },
+              {
+                "id": "part-4",
+                "label": "भाग 4",
+                "order": 4,
+                "count": 47,
+                "composition_count": 47,
+                "first_id": 129,
+                "last_id": 175
+              },
+              {
+                "id": "part-5",
+                "label": "भाग 5",
+                "order": 5,
+                "count": 54,
+                "composition_count": 54,
+                "first_id": 176,
+                "last_id": 229
+              },
+              {
+                "id": "part-6",
+                "label": "भाग 6",
+                "order": 6,
+                "count": 74,
+                "composition_count": 74,
+                "first_id": 230,
+                "last_id": 303
+              },
+              {
+                "id": "part-7",
+                "label": "भाग 7",
+                "order": 7,
+                "count": 45,
+                "composition_count": 45,
+                "first_id": 304,
+                "last_id": 348
+              },
+              {
+                "id": "part-8",
+                "label": "भाग 8",
+                "order": 8,
+                "count": 35,
+                "composition_count": 35,
+                "first_id": 349,
+                "last_id": 383
+              },
+              {
+                "id": "part-9",
+                "label": "भाग 9",
+                "order": 9,
+                "count": 35,
+                "composition_count": 35,
+                "first_id": 384,
+                "last_id": 418
+              }
+            ]
+          }
+        ],
+        "landing_groups": [],
+        "scope_groups": [],
+        "attributions": [],
+        "supplemental_work_count": 0,
+        "start_reading": {
+          "uid": "meerabai_pada_1",
+          "genre": "padaavali",
+          "genre_label": "अमर पद",
+          "id": 1,
+          "title": "पद 1: अखयाँ तरसा दरसण प्यासी",
+          "first_line": "अखयाँ तरसा दरसण प्यासी।।टेक।।",
+          "comp_index": null,
+          "is_collection": false
+        },
+        "featured": [
+          {
+            "uid": "meerabai_pada_1",
+            "genre": "padaavali",
+            "genre_label": "अमर पद",
+            "id": 1,
+            "title": "पद 1: अखयाँ तरसा दरसण प्यासी",
+            "first_line": "अखयाँ तरसा दरसण प्यासी।।टेक।।",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "meerabai_pada_2",
+            "genre": "padaavali",
+            "genre_label": "अमर पद",
+            "id": 2,
+            "title": "पद 2: अच्छे मीठे फल चाख चाख",
+            "first_line": "अच्छे मीठे फल चाख चाख, बेर लाई भीलणी।",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "meerabai_pada_3",
+            "genre": "padaavali",
+            "genre_label": "अमर पद",
+            "id": 3,
+            "title": "पद 3: अजब सलुनी प्यारी मृगया नैनों",
+            "first_line": "अजब सलुनी प्यारी मृगया नैनों। तें मोहन वश कीधोरे॥टेक॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "meerabai_pada_4",
+            "genre": "padaavali",
+            "genre_label": "अमर पद",
+            "id": 4,
+            "title": "पद 4: अपणे करम को वै छै दोस",
+            "first_line": "अपणे करम को वै छै दोस, काकूं दीजै रे ऊधो अपणे।।टेक।।",
+            "comp_index": null,
+            "is_collection": false
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/meerabai.json?v=296c315c0d3f",
+      "search_index_version": "296c315c0d3f",
+      "search_entry_count": 418
+    },
+    {
+      "id": "sant-kabir",
+      "name": "संत कबीर दास",
+      "name_en": "Sant Kabir Das",
+      "era": "1398–1518 ई.",
+      "tradition": "निर्गुण ज्ञानमार्गी एवं सधुक्कड़ी परंपरा (Nirguna Bhakti Tradition)",
+      "region": "वाराणसी / मगहर (Kashi & Maghar)",
+      "total_works": 563,
+      "emblem": "क",
+      "color": "hsl(215, 90%, 55%)",
+      "accent": "rgba(59, 130, 246, 0.15)",
+      "quote": "अवलि अलह नूरु उपाइआ कुदरति के सभ बंदे... एक नूर ते सभु जगु उपजिआ कउन भले को मंदे ।",
+      "quote_en": "First, the Divine created the primordial Light, and all beings of Nature were born; From that single Light the entire cosmos emerged—who then is noble, and who to scorn?",
+      "quote_source": "शब्द 107 (अवलि अलह नूरु उपाइआ)",
+      "description": "15वीं सदी के महानतम निर्गुण संत, दार्शनिक और युगप्रवर्तक समाज-सुधारक, जिन्होंने बाह्य आडंबरों, धार्मिक पाखंडों और जाति-पांति के बंधनों को तोड़कर 'घट-घट वासी' राम और सहज अद्वैत ज्ञान की अमर वाणी प्रवाहित की। प्रकाशित 563 कार्य (1,746 रचनाएँ): 476 canonical core कार्य (1,611 रचनाएँ), 1 पद परिशिष्ट कार्य (49 अप्रतिरूप पद), 2 परिशिष्ट सलोक एवं पूरक रूप में 84 प्रचलित दोहे (canonical कोर से बाहर)।",
+      "genres": [
+        {
+          "id": "shabad",
+          "label": "आदि ग्रंथ शब्द",
+          "count": 150,
+          "desc": "श्री गुरु ग्रंथ साहिब जी में दर्ज संपूर्ण 150 रागबद्ध शब्द (अनुक्रमांक रहित शब्द 26 सहित; 1,689 मुख्य पंक्तियाँ)"
+        },
+        {
+          "id": "salok",
+          "label": "आदि ग्रंथ सलोक (243 मूल + 2 परिशिष्ट)",
+          "count": 245,
+          "desc": "243 मूल सलोक (239 कबीर-रचित तथा नामा 212/213, गुरु अमर दास 220 एवं रविदास 242 श्रेय-सहित) एवं पृथक् परिशिष्ट में 2 अतिरिक्त सलोक (कुल 490 मुख्य पंक्तियाँ)"
+        },
+        {
+          "id": "doha",
+          "label": "पूरक प्रचलित दोहे",
+          "count": 84,
+          "desc": "84 प्रचलित दोहे (168 पंक्तियाँ) — पूरक/लोकप्रिय चयन, canonical कोर गणना से बाहर; सम्पूर्ण या अंतिम संग्रह का दावा नहीं"
+        },
+        {
+          "id": "ramaini",
+          "label": "रमैणी",
+          "count": 7,
+          "desc": "ग्रंथ बावनी, सतपदी, बड़ी अष्टपदी, दुपदी, अष्टपदी, बारहपदी, चौपदी — 7 canonical रमैणी (541 मुख्य पंक्तियाँ); राग सूहौ पद खंड (kabir_pad_16) में एक बार"
+        },
+        {
+          "id": "sakhi",
+          "label": "ग्रंथावली साखी अंग",
+          "count": 59,
+          "desc": "ग्रंथावली के 59 साखी अंग — 807 मुख्य साखियाँ (1,618 मुख्य पंक्तियाँ); 177 टिप्पणियाँ एवं 137 पाठांतर पृथक् संरक्षित"
+        },
+        {
+          "id": "pad",
+          "label": "ग्रंथावली पद राग + परिशिष्ट",
+          "count": 18,
+          "desc": "17 पद रागों में 404 मुख्य पद (2,907 पंक्तियाँ) एवं पद परिशिष्ट का 1 कार्य kabir_pad_18 — 49 अप्रतिरूप पद (339 पंक्तियाँ); कुल 18 पद कार्य, 453 पद, 3,246 मुख्य पंक्तियाँ"
+        }
+      ],
+      "composition_total": 1746,
+      "line_total": 7752,
+      "manifest_url": "data/site/poets/sant-kabir/manifest.json?v=c0af64dbd547",
+      "manifest_version": "c0af64dbd547",
+      "directory": {
+        "genres": [
+          {
+            "id": "shabad",
+            "label": "आदि ग्रंथ शब्द",
+            "description": "श्री गुरु ग्रंथ साहिब जी में दर्ज संपूर्ण 150 रागबद्ध शब्द (अनुक्रमांक रहित शब्द 26 सहित; 1,689 मुख्य पंक्तियाँ)",
+            "count": 150,
+            "composition_count": 150,
+            "line_count": 1689,
+            "groups": [
+              {
+                "id": "range-1-50",
+                "label": "शब्द 1–50",
+                "order": 1,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 1,
+                "last_id": 50
+              },
+              {
+                "id": "range-51-100",
+                "label": "शब्द 51–100",
+                "order": 2,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 51,
+                "last_id": 100
+              },
+              {
+                "id": "range-101-150",
+                "label": "शब्द 101–150",
+                "order": 3,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 101,
+                "last_id": 150
+              }
+            ]
+          },
+          {
+            "id": "salok",
+            "label": "आदि ग्रंथ सलोक (243 मूल + 2 परिशिष्ट)",
+            "description": "243 मूल सलोक (239 कबीर-रचित तथा नामा 212/213, गुरु अमर दास 220 एवं रविदास 242 श्रेय-सहित) एवं पृथक् परिशिष्ट में 2 अतिरिक्त सलोक (कुल 490 मुख्य पंक्तियाँ)",
+            "count": 245,
+            "composition_count": 245,
+            "line_count": 490,
+            "groups": [
+              {
+                "id": "range-1-50",
+                "label": "सलोक 1–50",
+                "order": 1,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 1,
+                "last_id": 50
+              },
+              {
+                "id": "range-51-100",
+                "label": "सलोक 51–100",
+                "order": 2,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 51,
+                "last_id": 100
+              },
+              {
+                "id": "range-101-150",
+                "label": "सलोक 101–150",
+                "order": 3,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 101,
+                "last_id": 150
+              },
+              {
+                "id": "range-151-200",
+                "label": "सलोक 151–200",
+                "order": 4,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 151,
+                "last_id": 200
+              },
+              {
+                "id": "range-201-243",
+                "label": "सलोक 201–243",
+                "order": 5,
+                "count": 39,
+                "composition_count": 39,
+                "first_id": 201,
+                "last_id": 243
+              },
+              {
+                "id": "attribution",
+                "label": "श्रेय-सहित सलोक",
+                "order": 6,
+                "count": 4,
+                "composition_count": 4,
+                "first_id": 212,
+                "last_id": 242
+              },
+              {
+                "id": "appendix",
+                "label": "परिशिष्ट सलोक",
+                "order": 7,
+                "count": 2,
+                "composition_count": 2,
+                "first_id": 244,
+                "last_id": 245
+              }
+            ]
+          },
+          {
+            "id": "doha",
+            "label": "पूरक प्रचलित दोहे",
+            "description": "84 प्रचलित दोहे (168 पंक्तियाँ) — पूरक/लोकप्रिय चयन, canonical कोर गणना से बाहर; सम्पूर्ण या अंतिम संग्रह का दावा नहीं",
+            "count": 84,
+            "composition_count": 84,
+            "line_count": 168,
+            "groups": [
+              {
+                "id": "range-1-50",
+                "label": "दोहा 1–50",
+                "order": 1,
+                "count": 50,
+                "composition_count": 50,
+                "first_id": 1,
+                "last_id": 50
+              },
+              {
+                "id": "range-51-84",
+                "label": "दोहा 51–84",
+                "order": 2,
+                "count": 34,
+                "composition_count": 34,
+                "first_id": 51,
+                "last_id": 84
+              }
+            ]
+          },
+          {
+            "id": "ramaini",
+            "label": "रमैणी",
+            "description": "ग्रंथ बावनी, सतपदी, बड़ी अष्टपदी, दुपदी, अष्टपदी, बारहपदी, चौपदी — 7 canonical रमैणी (541 मुख्य पंक्तियाँ); राग सूहौ पद खंड (kabir_pad_16) में एक बार",
+            "count": 7,
+            "composition_count": 7,
+            "line_count": 541,
+            "groups": [
+              {
+                "id": "all",
+                "label": "रमैणी",
+                "order": 1,
+                "count": 7,
+                "composition_count": 7,
+                "first_id": 2,
+                "last_id": 8
+              }
+            ]
+          },
+          {
+            "id": "sakhi",
+            "label": "ग्रंथावली साखी अंग",
+            "description": "ग्रंथावली के 59 साखी अंग — 807 मुख्य साखियाँ (1,618 मुख्य पंक्तियाँ); 177 टिप्पणियाँ एवं 137 पाठांतर पृथक् संरक्षित",
+            "count": 59,
+            "composition_count": 807,
+            "line_count": 1618,
+            "groups": [
+              {
+                "id": "ang-1-15",
+                "label": "अंग 1–15",
+                "order": 1,
+                "count": 15,
+                "composition_count": 236,
+                "first_id": 1,
+                "last_id": 15
+              },
+              {
+                "id": "ang-16-30",
+                "label": "अंग 16–30",
+                "order": 2,
+                "count": 15,
+                "composition_count": 165,
+                "first_id": 16,
+                "last_id": 30
+              },
+              {
+                "id": "ang-31-45",
+                "label": "अंग 31–45",
+                "order": 3,
+                "count": 15,
+                "composition_count": 232,
+                "first_id": 31,
+                "last_id": 45
+              },
+              {
+                "id": "ang-46-59",
+                "label": "अंग 46–59",
+                "order": 4,
+                "count": 14,
+                "composition_count": 174,
+                "first_id": 46,
+                "last_id": 59
+              }
+            ]
+          },
+          {
+            "id": "pad",
+            "label": "ग्रंथावली पद राग + परिशिष्ट",
+            "description": "17 पद रागों में 404 मुख्य पद (2,907 पंक्तियाँ) एवं पद परिशिष्ट का 1 कार्य kabir_pad_18 — 49 अप्रतिरूप पद (339 पंक्तियाँ); कुल 18 पद कार्य, 453 पद, 3,246 मुख्य पंक्तियाँ",
+            "count": 18,
+            "composition_count": 453,
+            "line_count": 3246,
+            "groups": [
+              {
+                "id": "core",
+                "label": "मुख्य राग-पद",
+                "order": 1,
+                "count": 17,
+                "composition_count": 404,
+                "first_id": 1,
+                "last_id": 17
+              },
+              {
+                "id": "parishisht",
+                "label": "पद परिशिष्ट (अप्रतिरूप)",
+                "order": 2,
+                "count": 1,
+                "composition_count": 49,
+                "first_id": 18,
+                "last_id": 18
+              }
+            ]
+          }
+        ],
+        "landing_groups": [],
+        "scope_groups": [
+          {
+            "id": "canonical_core",
+            "label": "मुख्य संकलन (canonical कोर)",
+            "count": 476,
+            "composition_count": 1611,
+            "line_count": 7241
+          },
+          {
+            "id": "parishisht_unique",
+            "label": "पद परिशिष्ट (अप्रतिरूप)",
+            "count": 1,
+            "composition_count": 49,
+            "line_count": 339
+          },
+          {
+            "id": "supplemental_sggs_appendix",
+            "label": "परिशिष्ट सलोक",
+            "count": 2,
+            "composition_count": 2,
+            "line_count": 4
+          },
+          {
+            "id": "supplemental_popular",
+            "label": "पूरक / लोकप्रिय चयन",
+            "count": 84,
+            "composition_count": 84,
+            "line_count": 168
+          }
+        ],
+        "attributions": [
+          {
+            "author": "Nama",
+            "label": "नामा",
+            "count": 2
+          },
+          {
+            "author": "Guru Amar Das (Mahalla 3)",
+            "label": "गुरु अमर दास (महला 3)",
+            "count": 1
+          },
+          {
+            "author": "Ravidas",
+            "label": "रविदास",
+            "count": 1
+          }
+        ],
+        "supplemental_work_count": 87,
+        "start_reading": {
+          "uid": "kabir_shabad_1",
+          "genre": "shabad",
+          "genre_label": "शब्द",
+          "id": 1,
+          "title": "शब्द 1: जननी जानत सुतु बडा होतु है इतना कु न जानै जि दिन दिन अवध घटतु है",
+          "first_line": "जननी जानत सुतु बडा होतु है इतना कु न जानै जि दिन दिन अवध घटतु है ॥",
+          "comp_index": null,
+          "is_collection": false
+        },
+        "featured": [
+          {
+            "uid": "kabir_shabad_1",
+            "genre": "shabad",
+            "genre_label": "शब्द",
+            "id": 1,
+            "title": "शब्द 1: जननी जानत सुतु बडा होतु है इतना कु न जानै जि दिन दिन अवध घटतु है",
+            "first_line": "जननी जानत सुतु बडा होतु है इतना कु न जानै जि दिन दिन अवध घटतु है ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "kabir_salok_1",
+            "genre": "salok",
+            "genre_label": "सलोक",
+            "id": 1,
+            "title": "सलोक 1: कबीर मेरी सिमरनी रसना ऊपरि रामु ॥...",
+            "first_line": "कबीर मेरी सिमरनी रसना ऊपरि रामु ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "kabir_doha_1",
+            "genre": "doha",
+            "genre_label": "दोहा",
+            "id": 1,
+            "title": "दोहा 1: अन्तर्यामी एक तुम, आत्मा के आधार ।...",
+            "first_line": "अन्तर्यामी एक तुम, आत्मा के आधार ।",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "kabir_ramaini_2",
+            "genre": "ramaini",
+            "genre_label": "रमैणी",
+            "id": 2,
+            "title": "रमैणी 2: ग्रंथ बावनी",
+            "first_line": "बावन आखिर लोकत्री, सब कुछ इनहीं माँहि॥",
+            "comp_index": null,
+            "is_collection": false
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/sant-kabir.json?v=60ef00c58c42",
+      "search_index_version": "60ef00c58c42",
+      "search_entry_count": 1746
+    },
+    {
+      "id": "saami",
+      "name": "संत सामी (भाई चैनराई)",
+      "name_en": "Sant Saami (Chainrai Bachomal)",
+      "era": "1743–1850 ई.",
+      "tradition": "सिंधी अद्वैत वेदांत एवं सूफी-भक्ति समन्वय (Sindhi Vedanta)",
+      "region": "शिकारपुर, सिंध (Shikarpur, Sindh)",
+      "total_works": 18,
+      "emblem": "सा",
+      "color": "hsl(265, 78%, 65%)",
+      "accent": "rgba(139, 92, 246, 0.15)",
+      "quote": "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी, कलिपत जी कलंक सां, सामी तो साजी।",
+      "quote_en": "An un-existent play has been rendered real by your own doing; O Saami, with the blemish of imagination you have fashioned it.",
+      "quote_source": "माया प्रकरण 1, श्लोक 1 (san_0570)",
+      "description": "सिंध के कालजयी त्रिमूर्ति कवियों (शाह, सचल, सामी) में से एक—जिन्होंने स्वामी मेघराज की कृपा से अद्वैत वेदांत, माया-निरसन, भक्ति और प्रेम के श्लोक सरल सिंधी वाणी में रचे। वर्तमान में 18 प्रमाणिक अध्यायों (2,238 श्लोकों; 18/22 अध्याय सम्पूर्ण — खंड 1 + भगती + सिक + प्रेम + नेहु + महब्बत + इश्क़/आशिक़ + सुहागणि पूर्ण!; मूल स्रोत san_0570) सहित लाइव।",
+      "genres": [
+        {
+          "id": "maya",
+          "label": "माया",
+          "count": 1,
+          "desc": "माया (अलिफ़ #1–36 व बे #1–71) — 107 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "avidya",
+          "label": "अविदिया",
+          "count": 1,
+          "desc": "अविदिया (अलिफ़ #1–57 व बे #1–25; #31/#40 स्थगित) — 80 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "murkha",
+          "label": "मूरख",
+          "count": 1,
+          "desc": "मूरख (अलिफ़ #1–69 व बे #1–51) — 120 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "agyani",
+          "label": "अज्ञानी",
+          "count": 1,
+          "desc": "अज्ञानी (अलिफ़ #1–55 व बे #1–158; #154 स्थगित) — 212 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "visasi",
+          "label": "विसासी",
+          "count": 1,
+          "desc": "विसासी (अलिफ़ #1–39 व बे #1–31; 11 धुँधले स्थगित) — 59 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "bhavna",
+          "label": "भावना",
+          "count": 1,
+          "desc": "भावना (अलिफ़ #1–2 व बे #1–8) — 10 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "sadh_mahima",
+          "label": "साध महिमा",
+          "count": 1,
+          "desc": "साध महिमा (अलिफ़ #1–35 व बे #1–30) — 65 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "satsang_mahima",
+          "label": "सतसंग महिमा",
+          "count": 1,
+          "desc": "सतसंग महिमा (153) एवं साध संगत महिमा (82) — 235 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "gurmukh",
+          "label": "गुरमुख",
+          "count": 1,
+          "desc": "गुरमुख (अलिफ़/बे पूर्ण; 11 धुँधले स्थगित, #50 द्विरुक्ति टिप्पणी) — 265 प्रमाणित श्लोक"
+        },
+        {
+          "id": "ishwar_mahima",
+          "label": "ईश्वर महिमा",
+          "count": 1,
+          "desc": "ईश्वर महिमा (अलिफ़ #1–36 व बे #1–34; #29 स्थगित, #30 मुद्रण-अंतर) — 68 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "upadesh",
+          "label": "उपदेश",
+          "count": 1,
+          "desc": "उपदेश (भाग 1 व 2 सम्पूर्ण; 1 स्थगित, 2 द्विरुक्ति टिप्पणी) — 193 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "sika",
+          "label": "सिक",
+          "count": 1,
+          "desc": "सिक (अलिफ़ 1–65 + बे 1–24; 1 द्विरुक्ति टिप्पणी) — 89 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "prema",
+          "label": "प्रेम",
+          "count": 1,
+          "desc": "प्रेम (अलिफ़ 1–87 + बे 1–46; 1 द्विरुक्ति टिप्पणी) — 132 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "nehu",
+          "label": "नेहु",
+          "count": 1,
+          "desc": "नेहु / नेही (अलिफ़ 1–62 + बे 1–37) — 99 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "bhakti",
+          "label": "भगती",
+          "count": 1,
+          "desc": "भगती (अलिफ़ 1–30 + बे 1–57) — 85 प्रमाणित श्लोक (पूर्ण)"
+        },
+        {
+          "id": "mahabbat",
+          "label": "महब्बत",
+          "count": 1,
+          "desc": "महब्बत (अलिफ़ 1–108 व बे 1–33; #42/#54 स्थगित, बे #23 द्विरुक्ति टिप्पणी) — 138 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "ishq_ashiq",
+          "label": "इश्क़ / आशिक़",
+          "count": 1,
+          "desc": "इश्क़ (87) व आशिक़ (151; #49–51 स्थगित) — 238 प्रमाणित श्लोक (सम्पूर्ण)"
+        },
+        {
+          "id": "suhagani",
+          "label": "सुहागणि",
+          "count": 1,
+          "desc": "सुहागणि (अलिफ़ 1–32 व बे 1–11) — 43 प्रमाणित श्लोक (सम्पूर्ण)"
+        }
+      ],
+      "composition_total": 2238,
+      "line_total": 10787,
+      "manifest_url": "data/site/poets/saami/manifest.json?v=410f2eb36d3a",
+      "manifest_version": "410f2eb36d3a",
+      "directory": {
+        "genres": [
+          {
+            "id": "maya",
+            "label": "माया",
+            "description": "माया (अलिफ़ #1–36 व बे #1–71) — 107 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 107,
+            "line_count": 530,
+            "groups": [
+              {
+                "id": "all",
+                "label": "माया (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 107,
+                "first_id": 1,
+                "last_id": 1
+              }
+            ]
+          },
+          {
+            "id": "avidya",
+            "label": "अविदिया",
+            "description": "अविदिया (अलिफ़ #1–57 व बे #1–25; #31/#40 स्थगित) — 80 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 80,
+            "line_count": 389,
+            "groups": [
+              {
+                "id": "all",
+                "label": "अविदिया (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 80,
+                "first_id": 6,
+                "last_id": 6
+              }
+            ]
+          },
+          {
+            "id": "murkha",
+            "label": "मूरख",
+            "description": "मूरख (अलिफ़ #1–69 व बे #1–51) — 120 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 120,
+            "line_count": 585,
+            "groups": [
+              {
+                "id": "all",
+                "label": "मूरख (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 120,
+                "first_id": 7,
+                "last_id": 7
+              }
+            ]
+          },
+          {
+            "id": "agyani",
+            "label": "अज्ञानी",
+            "description": "अज्ञानी (अलिफ़ #1–55 व बे #1–158; #154 स्थगित) — 212 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 212,
+            "line_count": 1049,
+            "groups": [
+              {
+                "id": "all",
+                "label": "अज्ञानी (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 212,
+                "first_id": 8,
+                "last_id": 8
+              }
+            ]
+          },
+          {
+            "id": "visasi",
+            "label": "विसासी",
+            "description": "विसासी (अलिफ़ #1–39 व बे #1–31; 11 धुँधले स्थगित) — 59 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 59,
+            "line_count": 286,
+            "groups": [
+              {
+                "id": "all",
+                "label": "विसासी (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 59,
+                "first_id": 2,
+                "last_id": 2
+              }
+            ]
+          },
+          {
+            "id": "bhavna",
+            "label": "भावना",
+            "description": "भावना (अलिफ़ #1–2 व बे #1–8) — 10 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 10,
+            "line_count": 49,
+            "groups": [
+              {
+                "id": "all",
+                "label": "भावना (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 10,
+                "first_id": 9,
+                "last_id": 9
+              }
+            ]
+          },
+          {
+            "id": "sadh_mahima",
+            "label": "साध महिमा",
+            "description": "साध महिमा (अलिफ़ #1–35 व बे #1–30) — 65 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 65,
+            "line_count": 316,
+            "groups": [
+              {
+                "id": "all",
+                "label": "साध महिमा (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 65,
+                "first_id": 10,
+                "last_id": 10
+              }
+            ]
+          },
+          {
+            "id": "satsang_mahima",
+            "label": "सतसंग महिमा",
+            "description": "सतसंग महिमा (153) एवं साध संगत महिमा (82) — 235 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 235,
+            "line_count": 1110,
+            "groups": [
+              {
+                "id": "all",
+                "label": "सतसंग महिमा (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 235,
+                "first_id": 11,
+                "last_id": 11
+              }
+            ]
+          },
+          {
+            "id": "gurmukh",
+            "label": "गुरमुख",
+            "description": "गुरमुख (अलिफ़/बे पूर्ण; 11 धुँधले स्थगित, #50 द्विरुक्ति टिप्पणी) — 265 प्रमाणित श्लोक",
+            "count": 1,
+            "composition_count": 265,
+            "line_count": 1243,
+            "groups": [
+              {
+                "id": "all",
+                "label": "गुरमुख (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 265,
+                "first_id": 12,
+                "last_id": 12
+              }
+            ]
+          },
+          {
+            "id": "ishwar_mahima",
+            "label": "ईश्वर महिमा",
+            "description": "ईश्वर महिमा (अलिफ़ #1–36 व बे #1–34; #29 स्थगित, #30 मुद्रण-अंतर) — 68 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 68,
+            "line_count": 335,
+            "groups": [
+              {
+                "id": "all",
+                "label": "ईश्वर महिमा (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 68,
+                "first_id": 13,
+                "last_id": 13
+              }
+            ]
+          },
+          {
+            "id": "upadesh",
+            "label": "उपदेश",
+            "description": "उपदेश (भाग 1 व 2 सम्पूर्ण; 1 स्थगित, 2 द्विरुक्ति टिप्पणी) — 193 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 193,
+            "line_count": 917,
+            "groups": [
+              {
+                "id": "all",
+                "label": "उपदेश (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 193,
+                "first_id": 14,
+                "last_id": 14
+              }
+            ]
+          },
+          {
+            "id": "sika",
+            "label": "सिक",
+            "description": "सिक (अलिफ़ 1–65 + बे 1–24; 1 द्विरुक्ति टिप्पणी) — 89 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 89,
+            "line_count": 421,
+            "groups": [
+              {
+                "id": "all",
+                "label": "सिक (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 89,
+                "first_id": 15,
+                "last_id": 15
+              }
+            ]
+          },
+          {
+            "id": "prema",
+            "label": "प्रेम",
+            "description": "प्रेम (अलिफ़ 1–87 + बे 1–46; 1 द्विरुक्ति टिप्पणी) — 132 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 132,
+            "line_count": 643,
+            "groups": [
+              {
+                "id": "all",
+                "label": "प्रेम (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 132,
+                "first_id": 16,
+                "last_id": 16
+              }
+            ]
+          },
+          {
+            "id": "nehu",
+            "label": "नेहु",
+            "description": "नेहु / नेही (अलिफ़ 1–62 + बे 1–37) — 99 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 99,
+            "line_count": 485,
+            "groups": [
+              {
+                "id": "all",
+                "label": "नेहु / नेही (अलिफ़/बे)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 99,
+                "first_id": 17,
+                "last_id": 17
+              }
+            ]
+          },
+          {
+            "id": "bhakti",
+            "label": "भगती",
+            "description": "भगती (अलिफ़ 1–30 + बे 1–57) — 85 प्रमाणित श्लोक (पूर्ण)",
+            "count": 1,
+            "composition_count": 85,
+            "line_count": 407,
+            "groups": [
+              {
+                "id": "all",
+                "label": "भगती",
+                "order": 1,
+                "count": 1,
+                "composition_count": 85,
+                "first_id": 3,
+                "last_id": 3
+              }
+            ]
+          },
+          {
+            "id": "mahabbat",
+            "label": "महब्बत",
+            "description": "महब्बत (अलिफ़ 1–108 व बे 1–33; #42/#54 स्थगित, बे #23 द्विरुक्ति टिप्पणी) — 138 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 138,
+            "line_count": 668,
+            "groups": [
+              {
+                "id": "all",
+                "label": "महब्बत",
+                "order": 1,
+                "count": 1,
+                "composition_count": 138,
+                "first_id": 4,
+                "last_id": 4
+              }
+            ]
+          },
+          {
+            "id": "ishq_ashiq",
+            "label": "इश्क़ / आशिक़",
+            "description": "इश्क़ (87) व आशिक़ (151; #49–51 स्थगित) — 238 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 238,
+            "line_count": 1146,
+            "groups": [
+              {
+                "id": "all",
+                "label": "इश्क़ / आशिक़ (Ishq / Ashiq)",
+                "order": 1,
+                "count": 1,
+                "composition_count": 238,
+                "first_id": 18,
+                "last_id": 18
+              }
+            ]
+          },
+          {
+            "id": "suhagani",
+            "label": "सुहागणि",
+            "description": "सुहागणि (अलिफ़ 1–32 व बे 1–11) — 43 प्रमाणित श्लोक (सम्पूर्ण)",
+            "count": 1,
+            "composition_count": 43,
+            "line_count": 208,
+            "groups": [
+              {
+                "id": "all",
+                "label": "सुहागणि",
+                "order": 1,
+                "count": 1,
+                "composition_count": 43,
+                "first_id": 5,
+                "last_id": 5
+              }
+            ]
+          }
+        ],
+        "landing_groups": [
+          {
+            "id": "part-1",
+            "label": "भाग 1",
+            "genre_ids": [
+              "maya",
+              "avidya",
+              "murkha",
+              "agyani",
+              "visasi",
+              "bhavna",
+              "sadh_mahima",
+              "satsang_mahima",
+              "ishwar_mahima",
+              "upadesh"
+            ],
+            "count": 10
+          },
+          {
+            "id": "part-2",
+            "label": "भाग 2",
+            "genre_ids": [
+              "sika",
+              "prema",
+              "nehu",
+              "bhakti",
+              "mahabbat",
+              "ishq_ashiq",
+              "suhagani"
+            ],
+            "count": 7
+          },
+          {
+            "id": "other",
+            "label": "अन्य अध्याय",
+            "genre_ids": [
+              "gurmukh"
+            ],
+            "count": 1
+          }
+        ],
+        "scope_groups": [],
+        "attributions": [],
+        "supplemental_work_count": 0,
+        "start_reading": {
+          "uid": "saami_ang_01_maya",
+          "genre": "maya",
+          "genre_label": "माया (अलिफ़/बे)",
+          "id": 1,
+          "title": "माया प्रकरण 1: अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी",
+          "first_line": "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी,",
+          "comp_index": 1,
+          "is_collection": true
+        },
+        "featured": [
+          {
+            "uid": "saami_ang_01_maya",
+            "genre": "maya",
+            "genre_label": "माया (अलिफ़/बे)",
+            "id": 1,
+            "title": "माया प्रकरण 1: अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी",
+            "first_line": "अण हूंदी बाज़ी, तुंहिंजी करे सिधि थी,",
+            "comp_index": 1,
+            "is_collection": true
+          },
+          {
+            "uid": "saami_ang_06_avidya",
+            "genre": "avidya",
+            "genre_label": "अविदिया (अलिफ़/बे)",
+            "id": 6,
+            "title": "अविदिया प्रकरण 1: हीअ कंहिं लाई आहे, अविदिया ॾाइणि जीअ खे",
+            "first_line": "हीअ कंहिं लाई आहे, अविदिया ॾाइणि जीअ खे,",
+            "comp_index": 1,
+            "is_collection": true
+          },
+          {
+            "uid": "saami_ang_07_murkha",
+            "genre": "murkha",
+            "genre_label": "मूरख (अलिफ़/बे)",
+            "id": 7,
+            "title": "मूरख प्रकरण 1: अमोलकु आहे, माणकु देही दीप रतनु",
+            "first_line": "अमोलकु आहे, माणकु देही दीप रतनु,",
+            "comp_index": 1,
+            "is_collection": true
+          },
+          {
+            "uid": "saami_ang_08_agyani",
+            "genre": "agyani",
+            "genre_label": "अज्ञानी (अलिफ़/बे)",
+            "id": 8,
+            "title": "अज्ञानी प्रकरण 1: अचरजु हिकु आहे, सामीअ खे हिन जीअ जो",
+            "first_line": "अचरजु हिकु आहे, सामीअ खे हिन जीअ जो,",
+            "comp_index": 1,
+            "is_collection": true
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/saami.json?v=c272e753825f",
+      "search_index_version": "c272e753825f",
+      "search_entry_count": 2238
+    },
+    {
+      "id": "sant-namdev",
+      "name": "संत नामदेव",
+      "name_en": "Sant Namdev",
+      "era": "1270–1350 ई.",
+      "tradition": "वारकरी एवं निर्गुण संत भक्ति परंपरा (Varkari & Nirguna Bhakti)",
+      "region": "पंढरपुर / नरसी बामनी / घुमाण (Maharashtra & Punjab)",
+      "total_works": 331,
+      "emblem": "ना",
+      "color": "hsl(28, 86%, 52%)",
+      "accent": "rgba(234, 138, 30, 0.15)",
+      "quote": "सभु गोबिंदु है सभु गोबिंदु है गोबिंद बिनु नही कोई । सूतु एकु मणि सत सहंस जैसे ओति पोति प्रभु सोई ॥",
+      "quote_en": "All is Govind, all is Govind; without Govind there is none. Like a single thread holding hundreds and thousands of beads, the Lord is woven warp and woof.",
+      "quote_source": "आदि ग्रंथ शब्द 2 (राग आसा, अंग 485)",
+      "description": "13वीं-14वीं सदी के शिरोमणि वारकरी एवं निर्गुण संत कवि, जिनकी वाणी महाराष्ट्र की अभंग-परंपरा और उत्तर भारत की संत-भाषा को जोड़ती है। प्रकाशित 331 अद्वितीय कार्य (2,465 पंक्तियाँ): 61 आदि ग्रंथ शब्द, मराठी विकिस्रोत के 100 अभंग (आंशिक साक्षी) एवं 1970 श्रीनामदेव गाथा से समन्वित 170 हिंदी पदावली पद (खंड 4 परिशिष्ट साक्षी अप्राप्त)।",
+      "genres": [
+        {
+          "id": "shabad",
+          "label": "आदि ग्रंथ शब्द",
+          "count": 61,
+          "desc": "श्री गुरु ग्रंथ साहिब जी के 18 रागों (33 अंग) में संकलित 61 शब्द (699 पंक्तियाँ)"
+        },
+        {
+          "id": "abhang",
+          "label": "अभंग",
+          "count": 100,
+          "desc": "मराठी विकिस्रोत के आंशिक साक्षी से संकलित 100 मराठी अभंग (710 पंक्तियाँ; अभंग 82 मूल में अधूरा)"
+        },
+        {
+          "id": "padavali",
+          "label": "हिंदी पदावली",
+          "count": 170,
+          "desc": "1970 श्रीनामदेव गाथा से समन्वित 170 अद्वितीय हिंदी पद (1,056 पंक्तियाँ; 39 पुनरावृत्ति व 21 पाठांतर संबद्ध)"
+        }
+      ],
+      "composition_total": 331,
+      "line_total": 2465,
+      "manifest_url": "data/site/poets/sant-namdev/manifest.json?v=cb54ab6a1853",
+      "manifest_version": "cb54ab6a1853",
+      "manifest_sharded": true,
+      "directory": {
+        "genres": [
+          {
+            "id": "shabad",
+            "label": "आदि ग्रंथ शब्द",
+            "description": "श्री गुरु ग्रंथ साहिब जी के 18 रागों (33 अंग) में संकलित 61 शब्द (699 पंक्तियाँ)",
+            "count": 61,
+            "composition_count": 61,
+            "line_count": 699,
+            "groups": [
+              {
+                "id": "raag-gauree",
+                "label": "राग गउड़ी",
+                "order": 1,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 1,
+                "last_id": 1
+              },
+              {
+                "id": "raag-aasaa",
+                "label": "राग आसा",
+                "order": 2,
+                "count": 5,
+                "composition_count": 5,
+                "first_id": 2,
+                "last_id": 6
+              },
+              {
+                "id": "raag-gujri",
+                "label": "राग गूजरी",
+                "order": 3,
+                "count": 2,
+                "composition_count": 2,
+                "first_id": 7,
+                "last_id": 8
+              },
+              {
+                "id": "raag-sorath",
+                "label": "राग सोरठि",
+                "order": 4,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 9,
+                "last_id": 11
+              },
+              {
+                "id": "raag-dhanaasree",
+                "label": "राग धनासरी",
+                "order": 5,
+                "count": 5,
+                "composition_count": 5,
+                "first_id": 12,
+                "last_id": 16
+              },
+              {
+                "id": "raag-todee",
+                "label": "राग टोडी",
+                "order": 6,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 17,
+                "last_id": 19
+              },
+              {
+                "id": "raag-tilang",
+                "label": "राग तिलंग",
+                "order": 7,
+                "count": 2,
+                "composition_count": 2,
+                "first_id": 20,
+                "last_id": 21
+              },
+              {
+                "id": "raag-bilaaval",
+                "label": "राग बिलावल",
+                "order": 8,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 22,
+                "last_id": 22
+              },
+              {
+                "id": "raag-gond",
+                "label": "राग गोंड",
+                "order": 9,
+                "count": 7,
+                "composition_count": 7,
+                "first_id": 23,
+                "last_id": 29
+              },
+              {
+                "id": "raag-raamkalee",
+                "label": "राग रामकली",
+                "order": 10,
+                "count": 4,
+                "composition_count": 4,
+                "first_id": 30,
+                "last_id": 33
+              },
+              {
+                "id": "raag-maalee-gauraa",
+                "label": "राग माली गउड़ा",
+                "order": 11,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 34,
+                "last_id": 36
+              },
+              {
+                "id": "raag-maaroo",
+                "label": "राग मारू",
+                "order": 12,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 37,
+                "last_id": 37
+              },
+              {
+                "id": "raag-bhairao",
+                "label": "राग भैरउ",
+                "order": 13,
+                "count": 12,
+                "composition_count": 12,
+                "first_id": 38,
+                "last_id": 49
+              },
+              {
+                "id": "raag-basant",
+                "label": "राग बसंत",
+                "order": 14,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 50,
+                "last_id": 52
+              },
+              {
+                "id": "raag-saarang",
+                "label": "राग सारंग",
+                "order": 15,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 53,
+                "last_id": 55
+              },
+              {
+                "id": "raag-malaar",
+                "label": "राग मलार",
+                "order": 16,
+                "count": 2,
+                "composition_count": 2,
+                "first_id": 56,
+                "last_id": 57
+              },
+              {
+                "id": "raag-kaanraa",
+                "label": "राग कानड़ा",
+                "order": 17,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 58,
+                "last_id": 58
+              },
+              {
+                "id": "raag-prabhaatee",
+                "label": "राग प्रभाती",
+                "order": 18,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 59,
+                "last_id": 61
+              }
+            ]
+          },
+          {
+            "id": "abhang",
+            "label": "अभंग",
+            "description": "मराठी विकिस्रोत के आंशिक साक्षी से संकलित 100 मराठी अभंग (710 पंक्तियाँ; अभंग 82 मूल में अधूरा)",
+            "count": 100,
+            "composition_count": 100,
+            "line_count": 710,
+            "groups": [
+              {
+                "id": "abhangagatha-wikisource",
+                "label": "अभंगगाथा (विकिस्रोत)",
+                "order": 1,
+                "count": 100,
+                "composition_count": 100,
+                "first_id": 1,
+                "last_id": 100
+              }
+            ]
+          },
+          {
+            "id": "padavali",
+            "label": "हिंदी पदावली",
+            "description": "1970 श्रीनामदेव गाथा से समन्वित 170 अद्वितीय हिंदी पद (1,056 पंक्तियाँ; 39 पुनरावृत्ति व 21 पाठांतर संबद्ध)",
+            "count": 170,
+            "composition_count": 170,
+            "line_count": 1056,
+            "groups": [
+              {
+                "id": "core-ragas",
+                "label": "मुख्य राग पदावली",
+                "order": 1,
+                "count": 130,
+                "composition_count": 130,
+                "first_id": 1,
+                "last_id": 130
+              },
+              {
+                "id": "poona-only",
+                "label": "पूना प्रति (अतिरिक्त)",
+                "order": 2,
+                "count": 14,
+                "composition_count": 14,
+                "first_id": 131,
+                "last_id": 144
+              },
+              {
+                "id": "pandharpur-only",
+                "label": "पंढरपुर प्रति (अतिरिक्त)",
+                "order": 3,
+                "count": 13,
+                "composition_count": 13,
+                "first_id": 145,
+                "last_id": 157
+              },
+              {
+                "id": "ghuman-only",
+                "label": "घुमान प्रति (अतिरिक्त)",
+                "order": 4,
+                "count": 5,
+                "composition_count": 5,
+                "first_id": 158,
+                "last_id": 162
+              },
+              {
+                "id": "sabangi-only",
+                "label": "सबंगी प्रति (अतिरिक्त)",
+                "order": 5,
+                "count": 3,
+                "composition_count": 3,
+                "first_id": 163,
+                "last_id": 165
+              },
+              {
+                "id": "other-sources",
+                "label": "अन्य स्रोत (अतिरिक्त)",
+                "order": 6,
+                "count": 4,
+                "composition_count": 4,
+                "first_id": 166,
+                "last_id": 169
+              },
+              {
+                "id": "sakhi",
+                "label": "साखी",
+                "order": 7,
+                "count": 1,
+                "composition_count": 1,
+                "first_id": 170,
+                "last_id": 170
+              }
+            ]
+          }
+        ],
+        "landing_groups": [],
+        "scope_groups": [
+          {
+            "id": "canonical_core",
+            "label": "मुख्य संकलन (canonical कोर)",
+            "count": 331,
+            "composition_count": 331,
+            "line_count": 2465
+          }
+        ],
+        "attributions": [],
+        "supplemental_work_count": 0,
+        "start_reading": {
+          "uid": "namdev_shabad_1",
+          "genre": "shabad",
+          "genre_label": "आदि ग्रंथ शब्द",
+          "id": 1,
+          "title": "आदि ग्रंथ शब्द 1: देवा पाहन तारीअले",
+          "first_line": "देवा पाहन तारीअले ॥",
+          "comp_index": null,
+          "is_collection": false
+        },
+        "featured": [
+          {
+            "uid": "namdev_shabad_1",
+            "genre": "shabad",
+            "genre_label": "आदि ग्रंथ शब्द",
+            "id": 1,
+            "title": "आदि ग्रंथ शब्द 1: देवा पाहन तारीअले",
+            "first_line": "देवा पाहन तारीअले ॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "namdev_abhang_1",
+            "genre": "abhang",
+            "genre_label": "अभंग",
+            "id": 1,
+            "title": "अभंग 1: प्रथम नमन करुं गणनाथा",
+            "first_line": "प्रथम नमन करुं गणनाथा । उमाशंकराचिया सुता । चरणावरी ठेवूनि माथा । साष्टांगीं आंता दंडवत ॥१॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "namdev_padavali_1",
+            "genre": "padavali",
+            "genre_label": "हिंदी पदावली",
+            "id": 1,
+            "title": "हिंदी पदावली 1: हरि नांव हीरा",
+            "first_line": "हरि नांव हीरा हरि नांव हीरा । हरि नांव लेत मिटै सब पीरा ॥टेक॥",
+            "comp_index": null,
+            "is_collection": false
+          },
+          {
+            "uid": "namdev_shabad_2",
+            "genre": "shabad",
+            "genre_label": "आदि ग्रंथ शब्द",
+            "id": 2,
+            "title": "आदि ग्रंथ शब्द 2: एक अनेक बिआपक पूरक",
+            "first_line": "एक अनेक बिआपक पूरक जत देखउ तत सोई ॥",
+            "comp_index": null,
+            "is_collection": false
+          }
+        ]
+      },
+      "search_index_url": "data/site/search/sant-namdev.json?v=f5746a3863ec",
+      "search_index_version": "f5746a3863ec",
+      "search_entry_count": 331
+    }
+  ],
+  "stotras": [
+    {
+      "id": "bhaj-govindam",
+      "title": "भज गोविन्दम् (मोहमुद्गरः)",
+      "subtitle": "श्री आदि शंकराचार्य विरचित • सम्पूर्ण 33 श्लोक",
+      "emblem": "ॐ",
+      "count_label": "33 श्लोक",
+      "description": "देवनागरी संस्कृत, क्लिक-शब्दार्थ पॉपअप, IAST लिप्यन्तरण, हिन्दी अर्थ एवं English meaning सहित सम्पूर्ण भज गोविन्दम् स्तोत्र — खोज, खण्ड-फिल्टर एवं प्रिंट सुविधा के साथ।",
+      "url": "bhaj-govindam.html"
+    },
+    {
+      "id": "shuddhosi-buddhosi",
+      "title": "शुद्धोऽसि बुद्धोऽसि (मदालसोपदेशः)",
+      "subtitle": "श्री मार्कण्डेयपुराण (अध्याय 25) • सम्पूर्ण 8 श्लोक",
+      "emblem": "म",
+      "count_label": "8 श्लोक",
+      "description": "रानी मदालसा की अमर अद्वैत लोरी — देवनागरी संस्कृत, संधि-विच्छेद शब्दार्थ पॉपअप, IAST लिप्यन्तरण, हिन्दी अर्थ एवं English meaning सहित।",
+      "url": "shuddhosi-buddhosi.html"
+    },
+    {
+      "id": "hanuman-chalisa",
+      "title": "श्री हनुमान चालीसा",
+      "subtitle": "गोस्वामी तुलसीदास विरचित • 40 चौपाइयाँ एवं 3 दोहे",
+      "emblem": "ह",
+      "count_label": "40 चौपाइयाँ + 3 दोहे",
+      "description": "मूल अवधी पाठ, क्लिक-शब्दार्थ पॉपअप, IAST लिप्यन्तरण, हिन्दी भावार्थ एवं English meaning सहित सम्पूर्ण श्री हनुमान चालीसा — खोज, खण्ड-फिल्टर एवं प्रिंट सुविधा के साथ।",
+      "url": "hanuman-chalisa.html"
+    }
+  ],
+  "stotra_group": {
+    "id": "stotras",
+    "label": "स्तोत्र एवं पवित्र ग्रंथ"
+  },
+  "future_poets": [
+    {
+      "name": "गुरु नानक देव जी",
+      "name_en": "Guru Nanak Dev Ji",
+      "era": "1469–1539 ई.",
+      "tradition": "गुरमत एवं एक ओंकार",
+      "region": "करतारपुर, पंजाब",
+      "emblem": "ੴ",
+      "highlight": "जपुजी साहिब, आसा दी वार, सिद्ध गोष्ठ"
+    },
+    {
+      "name": "वारिस शाह",
+      "name_en": "Waris Shah",
+      "era": "1722–1798 ई.",
+      "tradition": "किस्सा हीर वारिस शाह एवं पंजाबी सूफी काव्य",
+      "region": "जांडियाला शेर खां, पंजाब",
+      "emblem": "व",
+      "highlight": "हीर वारिस शाह, पंजाबी भाषा का शेक्सपियर"
+    },
+    {
+      "name": "हज़रत अमीर खुसरो",
+      "name_en": "Amir Khusrau",
+      "era": "1253–1325 ई.",
+      "tradition": "हिंदवी एवं सूफी कव्वाली",
+      "region": "दिल्ली / पटियाली",
+      "emblem": "ख",
+      "highlight": "छाप तिलक सब छीनी, दोहे, कव्वालियां"
+    }
+  ],
+  "search": {
+    "schema_version": 1,
+    "scopes": [
+      "all",
+      "original",
+      "gloss",
+      "translation",
+      "commentary"
+    ],
+    "poets": {
+      "bulleh-shah": {
+        "url": "data/site/search/bulleh-shah.json?v=dc6b1266e095",
+        "version": "dc6b1266e095",
+        "entries": 351,
+        "works": 351
+      },
+      "sant-ravidas": {
+        "url": "data/site/search/sant-ravidas.json?v=854051a12900",
+        "version": "854051a12900",
+        "entries": 208,
+        "works": 208
+      },
+      "sheikh-farid": {
+        "url": "data/site/search/sheikh-farid.json?v=2295e4f28254",
+        "version": "2295e4f28254",
+        "entries": 134,
+        "works": 134
+      },
+      "meerabai": {
+        "url": "data/site/search/meerabai.json?v=296c315c0d3f",
+        "version": "296c315c0d3f",
+        "entries": 418,
+        "works": 418
+      },
+      "sant-kabir": {
+        "url": "data/site/search/sant-kabir.json?v=60ef00c58c42",
+        "version": "60ef00c58c42",
+        "entries": 1746,
+        "works": 563
+      },
+      "saami": {
+        "url": "data/site/search/saami.json?v=c272e753825f",
+        "version": "c272e753825f",
+        "entries": 2238,
+        "works": 18
+      },
+      "sant-namdev": {
+        "url": "data/site/search/sant-namdev.json?v=f5746a3863ec",
+        "version": "f5746a3863ec",
+        "entries": 331,
+        "works": 331,
+        "sharded": true
+      }
+    },
+    "stotras": {
+      "url": "data/site/search/stotras.json?v=f95f06723490",
+      "version": "f95f06723490",
+      "entries": 84
+    }
+  },
+  "version": "6fafcf7bce1b"
+}
