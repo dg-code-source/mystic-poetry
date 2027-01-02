@@ -1,0 +1,36 @@
+name: Export Bulk JSONL Release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "data-*"
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build corpus.jsonl.gz and SHA256SUMS.txt
+        run: |
+          python3 scripts/site/export_jsonl.py --out-dir dist-export
+          (cd dist-export && sha256sum -c SHA256SUMS.txt)
+      - name: Publish rolling latest-data release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view latest-data >/dev/null 2>&1; then
+            gh release upload latest-data dist-export/corpus.jsonl.gz dist-export/SHA256SUMS.txt --clobber
+          else
+            gh release create latest-data dist-export/corpus.jsonl.gz dist-export/SHA256SUMS.txt \
+              --title "Latest Bulk JSONL Corpus Export" \
+              --notes "Auto-generated bulk RAG snapshot (corpus.jsonl.gz + SHA256SUMS.txt) from main."
+          fi
