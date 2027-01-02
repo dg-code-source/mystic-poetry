@@ -47,8 +47,10 @@ def validate_repair_map(repair_map: dict[str, Any]) -> list[str]:
     if repair_map.get("poet_id") != schema.POET_ID:
         errors.append(f"repair_map.poet_id must be {schema.POET_ID!r}")
     seen_ids: set[str] = set()
-    for section in ("header_rules", "line_delete_rules", "targeted_line_rules", "global_literal_rules"):
+    for section in ("header_rules", "line_delete_rules", "targeted_line_rules", "global_literal_rules", "page_ref_rules"):
         rules = repair_map.get(section)
+        if section == "page_ref_rules" and rules is None:
+            continue
         if not isinstance(rules, list):
             errors.append(f"repair_map.{section} must be a list")
             continue
@@ -104,6 +106,12 @@ def build_repaired_padavali_document(
     unresolved_by_uid: dict[str, list[dict[str, Any]]] = {}
     for item in repair_map["unresolved_readings"]:
         unresolved_by_uid.setdefault(item["uid"], []).append(item)
+
+    page_ref_by_uid: dict[str, dict[str, Any]] = {}
+    for rule in repair_map.get("page_ref_rules") or []:
+        if rule["uid"] in page_ref_by_uid:
+            raise RuntimeError(f"duplicate page_ref_rule for {rule['uid']}")
+        page_ref_by_uid[rule["uid"]] = rule
 
     global_rules = repair_map["global_literal_rules"]
 
@@ -171,6 +179,18 @@ def build_repaired_padavali_document(
         rec["repair_refs"] = applied_refs
         lines_after += len(final_lines)
 
+        prule = page_ref_by_uid.get(uid)
+        if prule is not None:
+            if rec.get("page_ref") != prule["old"]:
+                raise RuntimeError(
+                    f"page_ref rule {prule['rule_id']} failed match on {uid}: {rec.get('page_ref')!r} != {prule['old']!r}"
+                )
+            rec["page_ref"] = prule["new"]
+            applied_replacements += 1
+            applied_refs.append(prule["rule_id"])
+            rule_hit_counts[prule["rule_id"]] = rule_hit_counts.get(prule["rule_id"], 0) + 1
+            repaired_uids.add(uid)
+
         for item in unresolved_by_uid.get(uid, []):
             rec["notes"].append(
                 {
@@ -189,9 +209,9 @@ def build_repaired_padavali_document(
     if lock_errs:
         raise RuntimeError(f"provenance lock check failed: {lock_errs[:5]}")
 
-    # Sanity-check every targeted/delete rule fired at least once.
-    for section in ("line_delete_rules", "targeted_line_rules"):
-        for rule in repair_map[section]:
+    # Sanity-check every targeted/delete/page_ref rule fired at least once.
+    for section in ("line_delete_rules", "targeted_line_rules", "page_ref_rules"):
+        for rule in repair_map.get(section) or []:
             if rule_hit_counts.get(rule["rule_id"], 0) != 1:
                 raise RuntimeError(f"expected rule {rule['rule_id']} to fire exactly once")
 

@@ -28,7 +28,7 @@
     "distinct_sggs_with_any_padavali_parallel": 57,
     "padavali_unique_canonical": 170,
     "max_abhang_sggs_jaccard": 0.0656,
-    "max_abhang_padavali_jaccard": 0.0806
+    "max_abhang_padavali_jaccard": 0.0781
   },
   "reviewed_distinct_notes": [
     {
@@ -664,14 +664,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #1",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.061, vs Padavali=0.064).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.061, vs Padavali=0.066).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_1",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_2",
         "best_sggs_jaccard": 0.0606,
         "best_padavali_uid": "namdev_padavali_94",
-        "best_padavali_jaccard": 0.0636
+        "best_padavali_jaccard": 0.0661
       }
     },
     {
@@ -679,14 +679,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #2",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.062, vs Padavali=0.081).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.062, vs Padavali=0.078).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_2",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_56",
         "best_sggs_jaccard": 0.062,
         "best_padavali_uid": "namdev_padavali_90",
-        "best_padavali_jaccard": 0.0806
+        "best_padavali_jaccard": 0.0781
       }
     },
     {
@@ -709,14 +709,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #4",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.056, vs Padavali=0.056).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.056, vs Padavali=0.057).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_4",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_15",
         "best_sggs_jaccard": 0.0562,
-        "best_padavali_uid": "namdev_padavali_148",
-        "best_padavali_jaccard": 0.0561
+        "best_padavali_uid": "namdev_padavali_136",
+        "best_padavali_jaccard": 0.0571
       }
     },
     {
@@ -805,8 +805,8 @@
       "metrics": {
         "best_sggs_uid": "namdev_shabad_18",
         "best_sggs_jaccard": 0.0437,
-        "best_padavali_uid": "namdev_padavali_85",
-        "best_padavali_jaccard": 0.051
+        "best_padavali_uid": "namdev_padavali_27",
+        "best_padavali_jaccard": 0.0506
       }
     },
     {
@@ -829,14 +829,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #12",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.042, vs Padavali=0.047).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.042, vs Padavali=0.043).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_12",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_37",
         "best_sggs_jaccard": 0.0417,
         "best_padavali_uid": "namdev_padavali_194",
-        "best_padavali_jaccard": 0.0472
+        "best_padavali_jaccard": 0.0433
       }
     },
     {
@@ -851,7 +851,7 @@
         "best_sggs_uid": "namdev_shabad_3",
         "best_sggs_jaccard": 0.0417,
         "best_padavali_uid": "namdev_padavali_96",
-        "best_padavali_jaccard": 0.0442
+        "best_padavali_jaccard": 0.044
       }
     },
     {
@@ -866,7 +866,7 @@
         "best_sggs_uid": "namdev_shabad_13",
         "best_sggs_jaccard": 0.0447,
         "best_padavali_uid": "namdev_padavali_13",
-        "best_padavali_jaccard": 0.0474
+        "best_padavali_jaccard": 0.0472
       }
     },
     {
@@ -880,7 +880,7 @@
       "metrics": {
         "best_sggs_uid": "namdev_shabad_25",
         "best_sggs_jaccard": 0.0234,
-        "best_padavali_uid": "namdev_padavali_204",
+        "best_padavali_uid": "namdev_padavali_227",
         "best_padavali_jaccard": 0.0296
       }
     },
@@ -956,7 +956,7 @@
         "best_sggs_uid": "namdev_shabad_28",
         "best_sggs_jaccard": 0.0402,
         "best_padavali_uid": "namdev_padavali_13",
-        "best_padavali_jaccard": 0.0508
+        "best_padavali_jaccard": 0.0505
       }
     },
     {
@@ -979,14 +979,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #22",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.054, vs Padavali=0.051).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.054, vs Padavali=0.053).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_22",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_56",
         "best_sggs_jaccard": 0.0538,
-        "best_padavali_uid": "namdev_padavali_230",
-        "best_padavali_jaccard": 0.0512
+        "best_padavali_uid": "namdev_padavali_200",
+        "best_padavali_jaccard": 0.0526
       }
     },
     {
@@ -1030,7 +1030,7 @@
       "metrics": {
         "best_sggs_uid": "namdev_shabad_60",
         "best_sggs_jaccard": 0.0342,
-        "best_padavali_uid": "namdev_padavali_100",
+        "best_padavali_uid": "namdev_padavali_88",
         "best_padavali_jaccard": 0.0356
       }
     },
@@ -1039,14 +1039,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #26",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.051, vs Padavali=0.071).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.051, vs Padavali=0.058).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_26",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_2",
         "best_sggs_jaccard": 0.0509,
         "best_padavali_uid": "namdev_padavali_2",
-        "best_padavali_jaccard": 0.0714
+        "best_padavali_jaccard": 0.0581
       }
     },
     {
@@ -1061,7 +1061,7 @@
         "best_sggs_uid": "namdev_shabad_2",
         "best_sggs_jaccard": 0.0426,
         "best_padavali_uid": "namdev_padavali_229",
-        "best_padavali_jaccard": 0.0609
+        "best_padavali_jaccard": 0.061
       }
     },
     {
@@ -1076,7 +1076,7 @@
         "best_sggs_uid": "namdev_shabad_41",
         "best_sggs_jaccard": 0.0376,
         "best_padavali_uid": "namdev_padavali_124",
-        "best_padavali_jaccard": 0.0437
+        "best_padavali_jaccard": 0.0439
       }
     },
     {
@@ -1084,14 +1084,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #29",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.062, vs Padavali=0.060).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.062, vs Padavali=0.062).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_29",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_2",
         "best_sggs_jaccard": 0.0616,
-        "best_padavali_uid": "namdev_padavali_27",
-        "best_padavali_jaccard": 0.0605
+        "best_padavali_uid": "namdev_padavali_230",
+        "best_padavali_jaccard": 0.0621
       }
     },
     {
@@ -1099,14 +1099,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #30",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.043, vs Padavali=0.056).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.043, vs Padavali=0.057).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_30",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_12",
         "best_sggs_jaccard": 0.0431,
         "best_padavali_uid": "namdev_padavali_136",
-        "best_padavali_jaccard": 0.0564
+        "best_padavali_jaccard": 0.0567
       }
     },
     {
@@ -1159,14 +1159,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #34",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.033, vs Padavali=0.042).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.033, vs Padavali=0.043).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_34",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_22",
         "best_sggs_jaccard": 0.0331,
         "best_padavali_uid": "namdev_padavali_203",
-        "best_padavali_jaccard": 0.0424
+        "best_padavali_jaccard": 0.0427
       }
     },
     {
@@ -1196,7 +1196,7 @@
         "best_sggs_uid": "namdev_shabad_43",
         "best_sggs_jaccard": 0.0348,
         "best_padavali_uid": "namdev_padavali_147",
-        "best_padavali_jaccard": 0.0462
+        "best_padavali_jaccard": 0.0463
       }
     },
     {
@@ -1211,7 +1211,7 @@
         "best_sggs_uid": "namdev_shabad_1",
         "best_sggs_jaccard": 0.0437,
         "best_padavali_uid": "namdev_padavali_85",
-        "best_padavali_jaccard": 0.0491
+        "best_padavali_jaccard": 0.0488
       }
     },
     {
@@ -1279,14 +1279,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #42",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.039, vs Padavali=0.052).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.039, vs Padavali=0.051).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_42",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_38",
         "best_sggs_jaccard": 0.0394,
-        "best_padavali_uid": "namdev_padavali_1",
-        "best_padavali_jaccard": 0.052
+        "best_padavali_uid": "namdev_padavali_187",
+        "best_padavali_jaccard": 0.0506
       }
     },
     {
@@ -1301,7 +1301,7 @@
         "best_sggs_uid": "namdev_shabad_23",
         "best_sggs_jaccard": 0.029,
         "best_padavali_uid": "namdev_padavali_90",
-        "best_padavali_jaccard": 0.0331
+        "best_padavali_jaccard": 0.033
       }
     },
     {
@@ -1354,14 +1354,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #47",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.032, vs Padavali=0.036).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.032, vs Padavali=0.034).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_47",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_19",
         "best_sggs_jaccard": 0.0319,
-        "best_padavali_uid": "namdev_padavali_86",
-        "best_padavali_jaccard": 0.0365
+        "best_padavali_uid": "namdev_padavali_119",
+        "best_padavali_jaccard": 0.034
       }
     },
     {
@@ -1391,7 +1391,7 @@
         "best_sggs_uid": "namdev_shabad_18",
         "best_sggs_jaccard": 0.0503,
         "best_padavali_uid": "namdev_padavali_230",
-        "best_padavali_jaccard": 0.0506
+        "best_padavali_jaccard": 0.0509
       }
     },
     {
@@ -1414,14 +1414,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #51",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.039, vs Padavali=0.040).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.039, vs Padavali=0.041).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_51",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_9",
         "best_sggs_jaccard": 0.0386,
-        "best_padavali_uid": "namdev_padavali_98",
-        "best_padavali_jaccard": 0.0399
+        "best_padavali_uid": "namdev_padavali_124",
+        "best_padavali_jaccard": 0.0412
       }
     },
     {
@@ -1474,14 +1474,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #55",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.054, vs Padavali=0.057).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.054, vs Padavali=0.056).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_55",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
         "best_sggs_jaccard": 0.0544,
         "best_padavali_uid": "namdev_padavali_217",
-        "best_padavali_jaccard": 0.0573
+        "best_padavali_jaccard": 0.0559
       }
     },
     {
@@ -1519,14 +1519,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #58",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.054, vs Padavali=0.056).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.054, vs Padavali=0.054).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_58",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_1",
         "best_sggs_jaccard": 0.0536,
-        "best_padavali_uid": "namdev_padavali_90",
-        "best_padavali_jaccard": 0.0557
+        "best_padavali_uid": "namdev_padavali_158",
+        "best_padavali_jaccard": 0.0544
       }
     },
     {
@@ -1534,14 +1534,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #59",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.040, vs Padavali=0.043).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.040, vs Padavali=0.040).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_59",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_39",
         "best_sggs_jaccard": 0.0404,
-        "best_padavali_uid": "namdev_padavali_124",
-        "best_padavali_jaccard": 0.0426
+        "best_padavali_uid": "namdev_padavali_47",
+        "best_padavali_jaccard": 0.04
       }
     },
     {
@@ -1579,14 +1579,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #62",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.038, vs Padavali=0.039).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.038, vs Padavali=0.037).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_62",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_41",
         "best_sggs_jaccard": 0.0377,
         "best_padavali_uid": "namdev_padavali_230",
-        "best_padavali_jaccard": 0.0392
+        "best_padavali_jaccard": 0.0373
       }
     },
     {
@@ -1600,8 +1600,8 @@
       "metrics": {
         "best_sggs_uid": "namdev_shabad_56",
         "best_sggs_jaccard": 0.0535,
-        "best_padavali_uid": "namdev_padavali_194",
-        "best_padavali_jaccard": 0.0472
+        "best_padavali_uid": "namdev_padavali_45",
+        "best_padavali_jaccard": 0.0468
       }
     },
     {
@@ -1616,7 +1616,7 @@
         "best_sggs_uid": "namdev_shabad_30",
         "best_sggs_jaccard": 0.0327,
         "best_padavali_uid": "namdev_padavali_230",
-        "best_padavali_jaccard": 0.0409
+        "best_padavali_jaccard": 0.0412
       }
     },
     {
@@ -1631,7 +1631,7 @@
         "best_sggs_uid": "namdev_shabad_44",
         "best_sggs_jaccard": 0.0556,
         "best_padavali_uid": "namdev_padavali_141",
-        "best_padavali_jaccard": 0.0587
+        "best_padavali_jaccard": 0.0588
       }
     },
     {
@@ -1661,7 +1661,7 @@
         "best_sggs_uid": "namdev_shabad_2",
         "best_sggs_jaccard": 0.0338,
         "best_padavali_uid": "namdev_padavali_141",
-        "best_padavali_jaccard": 0.0377
+        "best_padavali_jaccard": 0.0378
       }
     },
     {
@@ -1676,7 +1676,7 @@
         "best_sggs_uid": "namdev_shabad_32",
         "best_sggs_jaccard": 0.0526,
         "best_padavali_uid": "namdev_padavali_166",
-        "best_padavali_jaccard": 0.0608
+        "best_padavali_jaccard": 0.0606
       }
     },
     {
@@ -1691,7 +1691,7 @@
         "best_sggs_uid": "namdev_shabad_56",
         "best_sggs_jaccard": 0.0298,
         "best_padavali_uid": "namdev_padavali_229",
-        "best_padavali_jaccard": 0.043
+        "best_padavali_jaccard": 0.0431
       }
     },
     {
@@ -1729,14 +1729,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #72",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.048, vs Padavali=0.044).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.048, vs Padavali=0.045).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_72",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_32",
         "best_sggs_jaccard": 0.0482,
-        "best_padavali_uid": "namdev_padavali_85",
-        "best_padavali_jaccard": 0.0444
+        "best_padavali_uid": "namdev_padavali_208",
+        "best_padavali_jaccard": 0.0445
       }
     },
     {
@@ -1759,14 +1759,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #74",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.040, vs Padavali=0.043).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.040, vs Padavali=0.042).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_74",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_50",
         "best_sggs_jaccard": 0.0402,
-        "best_padavali_uid": "namdev_padavali_94",
-        "best_padavali_jaccard": 0.0435
+        "best_padavali_uid": "namdev_padavali_142",
+        "best_padavali_jaccard": 0.0424
       }
     },
     {
@@ -1774,14 +1774,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #75",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.065, vs Padavali=0.057).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.065, vs Padavali=0.063).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_75",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_39",
         "best_sggs_jaccard": 0.0649,
-        "best_padavali_uid": "namdev_padavali_30",
-        "best_padavali_jaccard": 0.0571
+        "best_padavali_uid": "namdev_padavali_194",
+        "best_padavali_jaccard": 0.0633
       }
     },
     {
@@ -1789,14 +1789,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #76",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.042, vs Padavali=0.044).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.042, vs Padavali=0.045).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_76",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_12",
         "best_sggs_jaccard": 0.0418,
-        "best_padavali_uid": "namdev_padavali_211",
-        "best_padavali_jaccard": 0.0444
+        "best_padavali_uid": "namdev_padavali_210",
+        "best_padavali_jaccard": 0.0455
       }
     },
     {
@@ -1826,7 +1826,7 @@
         "best_sggs_uid": "namdev_shabad_2",
         "best_sggs_jaccard": 0.0616,
         "best_padavali_uid": "namdev_padavali_229",
-        "best_padavali_jaccard": 0.0513
+        "best_padavali_jaccard": 0.0514
       }
     },
     {
@@ -1841,7 +1841,7 @@
         "best_sggs_uid": "namdev_shabad_31",
         "best_sggs_jaccard": 0.0443,
         "best_padavali_uid": "namdev_padavali_69",
-        "best_padavali_jaccard": 0.0438
+        "best_padavali_jaccard": 0.044
       }
     },
     {
@@ -1871,7 +1871,7 @@
         "best_sggs_uid": "namdev_shabad_49",
         "best_sggs_jaccard": 0.046,
         "best_padavali_uid": "namdev_padavali_230",
-        "best_padavali_jaccard": 0.0569
+        "best_padavali_jaccard": 0.0571
       }
     },
     {
@@ -1879,14 +1879,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #82",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.066, vs Padavali=0.072).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.066, vs Padavali=0.071).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_82",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_56",
         "best_sggs_jaccard": 0.0656,
         "best_padavali_uid": "namdev_padavali_230",
-        "best_padavali_jaccard": 0.0721
+        "best_padavali_jaccard": 0.0711
       }
     },
     {
@@ -1894,14 +1894,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #83",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.046, vs Padavali=0.051).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.046, vs Padavali=0.048).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_83",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
         "best_sggs_jaccard": 0.0462,
-        "best_padavali_uid": "namdev_padavali_124",
-        "best_padavali_jaccard": 0.0507
+        "best_padavali_uid": "namdev_padavali_179",
+        "best_padavali_jaccard": 0.048
       }
     },
     {
@@ -1916,7 +1916,7 @@
         "best_sggs_uid": "namdev_shabad_13",
         "best_sggs_jaccard": 0.0449,
         "best_padavali_uid": "namdev_padavali_141",
-        "best_padavali_jaccard": 0.0491
+        "best_padavali_jaccard": 0.0493
       }
     },
     {
@@ -1939,14 +1939,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #86",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.045, vs Padavali=0.045).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.045, vs Padavali=0.048).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_86",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_56",
         "best_sggs_jaccard": 0.0449,
         "best_padavali_uid": "namdev_padavali_36",
-        "best_padavali_jaccard": 0.0449
+        "best_padavali_jaccard": 0.0484
       }
     },
     {
@@ -1954,14 +1954,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #87",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.051, vs Padavali=0.054).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.051, vs Padavali=0.051).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_87",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_27",
         "best_sggs_jaccard": 0.0508,
-        "best_padavali_uid": "namdev_padavali_195",
-        "best_padavali_jaccard": 0.0543
+        "best_padavali_uid": "namdev_padavali_205",
+        "best_padavali_jaccard": 0.051
       }
     },
     {
@@ -1969,14 +1969,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #88",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.047, vs Padavali=0.051).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.047, vs Padavali=0.049).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_88",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
         "best_sggs_jaccard": 0.047,
-        "best_padavali_uid": "namdev_padavali_217",
-        "best_padavali_jaccard": 0.0505
+        "best_padavali_uid": "namdev_padavali_230",
+        "best_padavali_jaccard": 0.049
       }
     },
     {
@@ -2021,7 +2021,7 @@
         "best_sggs_uid": "namdev_shabad_4",
         "best_sggs_jaccard": 0.0347,
         "best_padavali_uid": "namdev_padavali_101",
-        "best_padavali_jaccard": 0.047
+        "best_padavali_jaccard": 0.0473
       }
     },
     {
@@ -2035,8 +2035,8 @@
       "metrics": {
         "best_sggs_uid": "namdev_shabad_39",
         "best_sggs_jaccard": 0.0573,
-        "best_padavali_uid": "namdev_padavali_205",
-        "best_padavali_jaccard": 0.0476
+        "best_padavali_uid": "namdev_padavali_124",
+        "best_padavali_jaccard": 0.0482
       }
     },
     {
@@ -2059,14 +2059,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #94",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.041, vs Padavali=0.049).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.041, vs Padavali=0.047).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_94",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_16",
         "best_sggs_jaccard": 0.0407,
         "best_padavali_uid": "namdev_padavali_98",
-        "best_padavali_jaccard": 0.0491
+        "best_padavali_jaccard": 0.0468
       }
     },
     {
@@ -2104,14 +2104,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #97",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.040, vs Padavali=0.041).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.040, vs Padavali=0.042).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_97",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_35",
         "best_sggs_jaccard": 0.0404,
-        "best_padavali_uid": "namdev_padavali_159",
-        "best_padavali_jaccard": 0.0406
+        "best_padavali_uid": "namdev_padavali_94",
+        "best_padavali_jaccard": 0.0422
       }
     },
     {
@@ -2134,14 +2134,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #99",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.034, vs Padavali=0.039).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.034, vs Padavali=0.044).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_99",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_41",
         "best_sggs_jaccard": 0.0345,
-        "best_padavali_uid": "namdev_padavali_93",
-        "best_padavali_jaccard": 0.0394
+        "best_padavali_uid": "namdev_padavali_89",
+        "best_padavali_jaccard": 0.0437
       }
     },
     {
@@ -2149,14 +2149,14 @@
       "source_family": "wikisource_abhangagatha",
       "source_ref": "mr.wikisource.org नामदेव अभंगगाथा revid=173076 #100",
       "disposition": "unique",
-      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.058, vs Padavali=0.066).",
+      "rationale": "Distinct Marathi abhang from locked Wikisource revid=173076 (max jaccard vs SGGS=0.058, vs Padavali=0.061).",
       "linked_uid": null,
       "canonical_uid": "namdev_abhang_100",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_30",
         "best_sggs_jaccard": 0.0584,
         "best_padavali_uid": "namdev_padavali_130",
-        "best_padavali_jaccard": 0.0658
+        "best_padavali_jaccard": 0.0615
       }
     },
     {
@@ -2171,7 +2171,7 @@
         "best_sggs_uid": "namdev_shabad_38",
         "jaccard_3gram": 0.068,
         "containment": 0.1562,
-        "skeleton_ratio": 0.2353,
+        "skeleton_ratio": 0.2365,
         "section": "core_ragas"
       }
     },
@@ -2180,14 +2180,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 807 [2109] (SantNamdev_202406 lines 38238-38244)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.069 (namdev_shabad_44). Assigned canonical UID namdev_padavali_2.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.067 (namdev_shabad_55). Assigned canonical UID namdev_padavali_2.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_2",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_44",
-        "jaccard_3gram": 0.0688,
-        "containment": 0.1807,
-        "skeleton_ratio": 0.2985,
+        "best_sggs_uid": "namdev_shabad_55",
+        "jaccard_3gram": 0.0674,
+        "containment": 0.1446,
+        "skeleton_ratio": 0.3349,
         "section": "core_ragas"
       }
     },
@@ -2196,14 +2196,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 807 [2110] (SantNamdev_202406 lines 38245-38251)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.058 (namdev_shabad_18). Assigned canonical UID namdev_padavali_3.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.066 (namdev_shabad_11). Assigned canonical UID namdev_padavali_3.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_3",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_18",
-        "jaccard_3gram": 0.0578,
-        "containment": 0.1235,
-        "skeleton_ratio": 0.2525,
+        "best_sggs_uid": "namdev_shabad_11",
+        "jaccard_3gram": 0.066,
+        "containment": 0.1359,
+        "skeleton_ratio": 0.2845,
         "section": "core_ragas"
       }
     },
@@ -2298,9 +2298,9 @@
       "canonical_uid": "namdev_padavali_8",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_18",
-        "jaccard_3gram": 0.057,
+        "jaccard_3gram": 0.0566,
         "containment": 0.1111,
-        "skeleton_ratio": 0.3034,
+        "skeleton_ratio": 0.3128,
         "section": "core_ragas"
       }
     },
@@ -2357,14 +2357,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 809 [2120] (SantNamdev_202406 lines 38351-38359)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.063 (namdev_shabad_32). Assigned canonical UID namdev_padavali_12.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.062 (namdev_shabad_32). Assigned canonical UID namdev_padavali_12.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_12",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_32",
-        "jaccard_3gram": 0.0628,
+        "jaccard_3gram": 0.0625,
         "containment": 0.1238,
-        "skeleton_ratio": 0.24,
+        "skeleton_ratio": 0.239,
         "section": "core_ragas"
       }
     },
@@ -2373,14 +2373,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 809-810 [2121] (SantNamdev_202406 lines 38360-38376)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.057 (namdev_shabad_32). Assigned canonical UID namdev_padavali_13.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.068 (namdev_shabad_39). Assigned canonical UID namdev_padavali_13.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_13",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_32",
-        "jaccard_3gram": 0.0568,
-        "containment": 0.1235,
-        "skeleton_ratio": 0.3271,
+        "best_sggs_uid": "namdev_shabad_39",
+        "jaccard_3gram": 0.0685,
+        "containment": 0.1333,
+        "skeleton_ratio": 0.2941,
         "section": "core_ragas"
       }
     },
@@ -2405,14 +2405,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 810 [2123] (SantNamdev_202406 lines 38385-38401)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.051 (namdev_shabad_23). Assigned canonical UID namdev_padavali_15.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.048 (namdev_shabad_23). Assigned canonical UID namdev_padavali_15.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_15",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_23",
-        "jaccard_3gram": 0.0511,
-        "containment": 0.1069,
-        "skeleton_ratio": 0.2193,
+        "jaccard_3gram": 0.0478,
+        "containment": 0.0992,
+        "skeleton_ratio": 0.22,
         "section": "core_ragas"
       }
     },
@@ -2443,9 +2443,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_30",
-        "jaccard_3gram": 0.4147,
-        "containment": 0.6,
-        "skeleton_ratio": 0.6705,
+        "jaccard_3gram": 0.411,
+        "containment": 0.5921,
+        "skeleton_ratio": 0.6686,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_30"
@@ -2455,14 +2455,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 811 [2126] (SantNamdev_202406 lines 38437-38444)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.040 (namdev_shabad_7). Assigned canonical UID namdev_padavali_16.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.039 (namdev_shabad_7). Assigned canonical UID namdev_padavali_16.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_16",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_7",
-        "jaccard_3gram": 0.0396,
-        "containment": 0.0889,
-        "skeleton_ratio": 0.2555,
+        "jaccard_3gram": 0.0394,
+        "containment": 0.0879,
+        "skeleton_ratio": 0.2544,
         "section": "core_ragas"
       }
     },
@@ -2508,8 +2508,8 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_5",
-        "jaccard_3gram": 0.1944,
-        "containment": 0.3333,
+        "jaccard_3gram": 0.2113,
+        "containment": 0.3571,
         "skeleton_ratio": 0.5506,
         "section": "core_ragas"
       },
@@ -2541,9 +2541,9 @@
       "canonical_uid": "namdev_padavali_20",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_4",
-        "jaccard_3gram": 0.0481,
+        "jaccard_3gram": 0.0483,
         "containment": 0.0943,
-        "skeleton_ratio": 0.1223,
+        "skeleton_ratio": 0.1228,
         "section": "core_ragas"
       }
     },
@@ -2552,14 +2552,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 812 [2132] (SantNamdev_202406 lines 38495-38505)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.045 (namdev_shabad_2). Assigned canonical UID namdev_padavali_21.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.048 (namdev_shabad_46). Assigned canonical UID namdev_padavali_21.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_21",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_2",
-        "jaccard_3gram": 0.0447,
-        "containment": 0.141,
-        "skeleton_ratio": 0.0287,
+        "best_sggs_uid": "namdev_shabad_46",
+        "jaccard_3gram": 0.0478,
+        "containment": 0.1711,
+        "skeleton_ratio": 0.0265,
         "section": "core_ragas"
       }
     },
@@ -2729,14 +2729,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 814-815 [2143] (SantNamdev_202406 lines 38602-38619)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.066 (namdev_shabad_24). Assigned canonical UID namdev_padavali_31.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.070 (namdev_shabad_13). Assigned canonical UID namdev_padavali_31.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_31",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_24",
-        "jaccard_3gram": 0.0656,
-        "containment": 0.129,
-        "skeleton_ratio": 0.2897,
+        "best_sggs_uid": "namdev_shabad_13",
+        "jaccard_3gram": 0.0703,
+        "containment": 0.1837,
+        "skeleton_ratio": 0.3041,
         "section": "core_ragas"
       }
     },
@@ -2905,14 +2905,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 817 [2154] (SantNamdev_202406 lines 38721-38735)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.061 (namdev_shabad_47). Assigned canonical UID namdev_padavali_42.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.059 (namdev_shabad_47). Assigned canonical UID namdev_padavali_42.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_42",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
-        "jaccard_3gram": 0.0607,
-        "containment": 0.2022,
-        "skeleton_ratio": 0.0239,
+        "jaccard_3gram": 0.0591,
+        "containment": 0.1989,
+        "skeleton_ratio": 0.0213,
         "section": "core_ragas"
       }
     },
@@ -2975,9 +2975,9 @@
       "canonical_uid": "namdev_padavali_45",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_33",
-        "jaccard_3gram": 0.0648,
-        "containment": 0.1591,
-        "skeleton_ratio": 0.0307,
+        "jaccard_3gram": 0.065,
+        "containment": 0.1603,
+        "skeleton_ratio": 0.0308,
         "section": "core_ragas"
       }
     },
@@ -2986,13 +2986,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 818 [2159] (SantNamdev_202406 lines 38791-38800)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.058 (namdev_shabad_32). Assigned canonical UID namdev_padavali_46.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.063 (namdev_shabad_32). Assigned canonical UID namdev_padavali_46.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_46",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_32",
-        "jaccard_3gram": 0.0577,
-        "containment": 0.1143,
+        "jaccard_3gram": 0.0628,
+        "containment": 0.1238,
         "skeleton_ratio": 0.2791,
         "section": "core_ragas"
       }
@@ -3002,13 +3002,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 818 [2160] (SantNamdev_202406 lines 38801-38815)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.065 (namdev_shabad_46). Assigned canonical UID namdev_padavali_47.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.069 (namdev_shabad_46). Assigned canonical UID namdev_padavali_47.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_47",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_46",
-        "jaccard_3gram": 0.0651,
-        "containment": 0.1695,
+        "jaccard_3gram": 0.0689,
+        "containment": 0.1795,
         "skeleton_ratio": 0.033,
         "section": "core_ragas"
       }
@@ -3121,9 +3121,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_3",
-        "jaccard_3gram": 0.1068,
-        "containment": 0.2357,
-        "skeleton_ratio": 0.3291,
+        "jaccard_3gram": 0.114,
+        "containment": 0.25,
+        "skeleton_ratio": 0.2735,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_3"
@@ -3138,9 +3138,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_53",
-        "jaccard_3gram": 0.3077,
-        "containment": 0.4884,
-        "skeleton_ratio": 0.5637,
+        "jaccard_3gram": 0.3577,
+        "containment": 0.5407,
+        "skeleton_ratio": 0.5956,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_53"
@@ -3155,9 +3155,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_23",
-        "jaccard_3gram": 0.3221,
+        "jaccard_3gram": 0.3237,
         "containment": 0.5115,
-        "skeleton_ratio": 0.6478,
+        "skeleton_ratio": 0.6498,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_23"
@@ -3183,14 +3183,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 822 [2171] (SantNamdev_202406 lines 38951-38963)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.077 (namdev_shabad_31). Assigned canonical UID namdev_padavali_53.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.078 (namdev_shabad_31). Assigned canonical UID namdev_padavali_53.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_53",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_31",
-        "jaccard_3gram": 0.0774,
-        "containment": 0.1445,
-        "skeleton_ratio": 0.3469,
+        "jaccard_3gram": 0.0781,
+        "containment": 0.1471,
+        "skeleton_ratio": 0.3043,
         "section": "core_ragas"
       }
     },
@@ -3268,9 +3268,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_50",
-        "jaccard_3gram": 0.1592,
-        "containment": 0.3137,
-        "skeleton_ratio": 0.4901,
+        "jaccard_3gram": 0.1717,
+        "containment": 0.3333,
+        "skeleton_ratio": 0.494,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_50"
@@ -3296,14 +3296,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 824 [2178] (SantNamdev_202406 lines 39048-39065)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.054 (namdev_shabad_54). Assigned canonical UID namdev_padavali_59.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_54). Assigned canonical UID namdev_padavali_59.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_59",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_54",
-        "jaccard_3gram": 0.0543,
+        "jaccard_3gram": 0.0545,
         "containment": 0.129,
-        "skeleton_ratio": 0.186,
+        "skeleton_ratio": 0.2109,
         "section": "core_ragas"
       }
     },
@@ -3317,9 +3317,9 @@
       "canonical_uid": "namdev_padavali_60",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_59",
-        "jaccard_3gram": 0.038,
-        "containment": 0.0947,
-        "skeleton_ratio": 0.2411,
+        "jaccard_3gram": 0.0381,
+        "containment": 0.0957,
+        "skeleton_ratio": 0.2562,
         "section": "core_ragas"
       }
     },
@@ -3328,14 +3328,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 824-825 [2180] (SantNamdev_202406 lines 39076-39096)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.054 (namdev_shabad_31). Assigned canonical UID namdev_padavali_61.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_31). Assigned canonical UID namdev_padavali_61.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_61",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_31",
-        "jaccard_3gram": 0.0544,
-        "containment": 0.1185,
-        "skeleton_ratio": 0.1346,
+        "jaccard_3gram": 0.0548,
+        "containment": 0.1203,
+        "skeleton_ratio": 0.1354,
         "section": "core_ragas"
       }
     },
@@ -3344,14 +3344,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 825 [2181] (SantNamdev_202406 lines 39097-39112)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.062 (namdev_shabad_47). Assigned canonical UID namdev_padavali_62.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.064 (namdev_shabad_47). Assigned canonical UID namdev_padavali_62.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_62",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
-        "jaccard_3gram": 0.0625,
-        "containment": 0.1852,
-        "skeleton_ratio": 0.0254,
+        "jaccard_3gram": 0.064,
+        "containment": 0.1881,
+        "skeleton_ratio": 0.0228,
         "section": "core_ragas"
       }
     },
@@ -3376,14 +3376,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 825-826 [2183] (SantNamdev_202406 lines 39121-39137)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.045 (namdev_shabad_40). Assigned canonical UID namdev_padavali_64.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_39). Assigned canonical UID namdev_padavali_64.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_64",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_40",
-        "jaccard_3gram": 0.0446,
-        "containment": 0.0968,
-        "skeleton_ratio": 0.1121,
+        "best_sggs_uid": "namdev_shabad_39",
+        "jaccard_3gram": 0.0546,
+        "containment": 0.1333,
+        "skeleton_ratio": 0.2938,
         "section": "core_ragas"
       }
     },
@@ -3392,13 +3392,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 826 [2184] (SantNamdev_202406 lines 39138-39145)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.074 (namdev_shabad_12). Assigned canonical UID namdev_padavali_65.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.066 (namdev_shabad_12). Assigned canonical UID namdev_padavali_65.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_65",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_12",
-        "jaccard_3gram": 0.0744,
-        "containment": 0.1698,
+        "jaccard_3gram": 0.0658,
+        "containment": 0.1524,
         "skeleton_ratio": 0.1272,
         "section": "core_ragas"
       }
@@ -3440,14 +3440,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 826 [2187] (SantNamdev_202406 lines 39163-39169)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.073 (namdev_shabad_13). Assigned canonical UID namdev_padavali_68.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.068 (namdev_shabad_13). Assigned canonical UID namdev_padavali_68.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_68",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_13",
-        "jaccard_3gram": 0.0726,
-        "containment": 0.2267,
-        "skeleton_ratio": 0.2711,
+        "jaccard_3gram": 0.0684,
+        "containment": 0.2162,
+        "skeleton_ratio": 0.2721,
         "section": "core_ragas"
       }
     },
@@ -3488,14 +3488,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 827 [2190] (SantNamdev_202406 lines 39200-39206)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.056 (namdev_shabad_13). Assigned canonical UID namdev_padavali_71.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.057 (namdev_shabad_16). Assigned canonical UID namdev_padavali_71.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_71",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_13",
-        "jaccard_3gram": 0.0563,
-        "containment": 0.1912,
-        "skeleton_ratio": 0.2097,
+        "best_sggs_uid": "namdev_shabad_16",
+        "jaccard_3gram": 0.0571,
+        "containment": 0.1212,
+        "skeleton_ratio": 0.2367,
         "section": "core_ragas"
       }
     },
@@ -3520,14 +3520,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 827-828 [2192] (SantNamdev_202406 lines 39215-39227)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.068 (namdev_shabad_22). Assigned canonical UID namdev_padavali_73.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.067 (namdev_shabad_22). Assigned canonical UID namdev_padavali_73.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_73",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_22",
-        "jaccard_3gram": 0.0677,
+        "jaccard_3gram": 0.0672,
         "containment": 0.1429,
-        "skeleton_ratio": 0.2152,
+        "skeleton_ratio": 0.2138,
         "section": "core_ragas"
       }
     },
@@ -3536,14 +3536,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 828 [2193] (SantNamdev_202406 lines 39228-39237)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.048 (namdev_shabad_39). Assigned canonical UID namdev_padavali_74.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.053 (namdev_shabad_39). Assigned canonical UID namdev_padavali_74.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_74",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_39",
-        "jaccard_3gram": 0.0476,
-        "containment": 0.12,
-        "skeleton_ratio": 0.25,
+        "jaccard_3gram": 0.0535,
+        "containment": 0.1333,
+        "skeleton_ratio": 0.2315,
         "section": "core_ragas"
       }
     },
@@ -3589,9 +3589,9 @@
       "canonical_uid": "namdev_padavali_77",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_44",
-        "jaccard_3gram": 0.0638,
-        "containment": 0.15,
-        "skeleton_ratio": 0.2543,
+        "jaccard_3gram": 0.0641,
+        "containment": 0.1515,
+        "skeleton_ratio": 0.2483,
         "section": "core_ragas"
       }
     },
@@ -3605,9 +3605,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_33",
-        "jaccard_3gram": 0.2408,
+        "jaccard_3gram": 0.2402,
         "containment": 0.4319,
-        "skeleton_ratio": 0.0995,
+        "skeleton_ratio": 0.0996,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_33"
@@ -3633,14 +3633,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 830 [2199] (SantNamdev_202406 lines 39343-39350)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.092 (namdev_shabad_22). Assigned canonical UID namdev_padavali_79.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.093 (namdev_shabad_22). Assigned canonical UID namdev_padavali_79.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_79",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_22",
-        "jaccard_3gram": 0.0917,
-        "containment": 0.1786,
-        "skeleton_ratio": 0.3906,
+        "jaccard_3gram": 0.0926,
+        "containment": 0.1818,
+        "skeleton_ratio": 0.3937,
         "section": "core_ragas"
       }
     },
@@ -3666,14 +3666,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 830-831 [2201] (SantNamdev_202406 lines 39370-39409)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.060 (namdev_shabad_37). Assigned canonical UID namdev_padavali_80.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.062 (namdev_shabad_37). Assigned canonical UID namdev_padavali_80.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_80",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_37",
-        "jaccard_3gram": 0.0597,
-        "containment": 0.135,
-        "skeleton_ratio": 0.0147,
+        "jaccard_3gram": 0.0622,
+        "containment": 0.14,
+        "skeleton_ratio": 0.011,
         "section": "core_ragas"
       }
     },
@@ -3698,14 +3698,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 831-832 [2203] (SantNamdev_202406 lines 39425-39441)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.056 (namdev_shabad_25). Assigned canonical UID namdev_padavali_82.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_25). Assigned canonical UID namdev_padavali_82.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_82",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_25",
-        "jaccard_3gram": 0.0556,
+        "jaccard_3gram": 0.0553,
         "containment": 0.1165,
-        "skeleton_ratio": 0.3102,
+        "skeleton_ratio": 0.302,
         "section": "core_ragas"
       }
     },
@@ -3714,14 +3714,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 832 [2204] (SantNamdev_202406 lines 39442-39451)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.059 (namdev_shabad_4). Assigned canonical UID namdev_padavali_83.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.062 (namdev_shabad_44). Assigned canonical UID namdev_padavali_83.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_83",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_4",
-        "jaccard_3gram": 0.0594,
-        "containment": 0.1226,
-        "skeleton_ratio": 0.2667,
+        "best_sggs_uid": "namdev_shabad_44",
+        "jaccard_3gram": 0.0615,
+        "containment": 0.127,
+        "skeleton_ratio": 0.2422,
         "section": "core_ragas"
       }
     },
@@ -3735,9 +3735,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_31",
-        "jaccard_3gram": 0.2784,
-        "containment": 0.56,
-        "skeleton_ratio": 0.3445,
+        "jaccard_3gram": 0.3061,
+        "containment": 0.6,
+        "skeleton_ratio": 0.3552,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_31"
@@ -3754,7 +3754,7 @@
         "best_sggs_uid": "namdev_shabad_61",
         "jaccard_3gram": 0.061,
         "containment": 0.1316,
-        "skeleton_ratio": 0.3556,
+        "skeleton_ratio": 0.3778,
         "section": "core_ragas"
       }
     },
@@ -3763,14 +3763,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 833 [2207] (SantNamdev_202406 lines 39499-39517)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_44). Assigned canonical UID namdev_padavali_85.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.051 (namdev_shabad_44). Assigned canonical UID namdev_padavali_85.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_85",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_44",
-        "jaccard_3gram": 0.0548,
-        "containment": 0.1067,
-        "skeleton_ratio": 0.2274,
+        "jaccard_3gram": 0.0514,
+        "containment": 0.1,
+        "skeleton_ratio": 0.2222,
         "section": "core_ragas"
       }
     },
@@ -3779,14 +3779,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 833 [2208] (SantNamdev_202406 lines 39518-39528)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.073 (namdev_shabad_55). Assigned canonical UID namdev_padavali_86.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.074 (namdev_shabad_55). Assigned canonical UID namdev_padavali_86.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_86",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_55",
-        "jaccard_3gram": 0.0734,
-        "containment": 0.1566,
-        "skeleton_ratio": 0.2476,
+        "jaccard_3gram": 0.0739,
+        "containment": 0.1585,
+        "skeleton_ratio": 0.2488,
         "section": "core_ragas"
       }
     },
@@ -3795,14 +3795,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 833-834 [2209] (SantNamdev_202406 lines 39529-39552)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.058 (namdev_shabad_27). Assigned canonical UID namdev_padavali_87.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.054 (namdev_shabad_27). Assigned canonical UID namdev_padavali_87.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_87",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_27",
-        "jaccard_3gram": 0.0578,
-        "containment": 0.1194,
-        "skeleton_ratio": 0.0708,
+        "jaccard_3gram": 0.0538,
+        "containment": 0.1111,
+        "skeleton_ratio": 0.0706,
         "section": "core_ragas"
       }
     },
@@ -3811,14 +3811,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 834 [2210] (SantNamdev_202406 lines 39553-39561)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.040 (namdev_shabad_11). Assigned canonical UID namdev_padavali_88.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.041 (namdev_shabad_11). Assigned canonical UID namdev_padavali_88.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_88",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_11",
-        "jaccard_3gram": 0.0404,
-        "containment": 0.0964,
-        "skeleton_ratio": 0.1735,
+        "jaccard_3gram": 0.0406,
+        "containment": 0.0976,
+        "skeleton_ratio": 0.1743,
         "section": "core_ragas"
       }
     },
@@ -3832,9 +3832,9 @@
       "canonical_uid": "namdev_padavali_89",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_18",
-        "jaccard_3gram": 0.055,
+        "jaccard_3gram": 0.0553,
         "containment": 0.1481,
-        "skeleton_ratio": 0.1846,
+        "skeleton_ratio": 0.1853,
         "section": "core_ragas"
       }
     },
@@ -3859,14 +3859,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 834-835 [2213] (SantNamdev_202406 lines 39584-39603)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.054 (namdev_shabad_9). Assigned canonical UID namdev_padavali_91.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.054 (namdev_shabad_52). Assigned canonical UID namdev_padavali_91.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_91",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_9",
-        "jaccard_3gram": 0.0539,
-        "containment": 0.125,
-        "skeleton_ratio": 0.2881,
+        "best_sggs_uid": "namdev_shabad_52",
+        "jaccard_3gram": 0.0542,
+        "containment": 0.1034,
+        "skeleton_ratio": 0.3789,
         "section": "core_ragas"
       }
     },
@@ -3907,14 +3907,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 835 [2216] (SantNamdev_202406 lines 39619-39636)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.048 (namdev_shabad_38). Assigned canonical UID namdev_padavali_94.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_42). Assigned canonical UID namdev_padavali_94.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_94",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_38",
-        "jaccard_3gram": 0.0484,
-        "containment": 0.0968,
-        "skeleton_ratio": 0.1953,
+        "best_sggs_uid": "namdev_shabad_42",
+        "jaccard_3gram": 0.0553,
+        "containment": 0.1111,
+        "skeleton_ratio": 0.2034,
         "section": "core_ragas"
       }
     },
@@ -3930,7 +3930,7 @@
         "best_sggs_uid": "namdev_shabad_26",
         "jaccard_3gram": 0.0515,
         "containment": 0.102,
-        "skeleton_ratio": 0.1629,
+        "skeleton_ratio": 0.1636,
         "section": "core_ragas"
       }
     },
@@ -3939,14 +3939,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 836 [2218] (SantNamdev_202406 lines 39652-39667)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.064 (namdev_shabad_1). Assigned canonical UID namdev_padavali_96.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.066 (namdev_shabad_60). Assigned canonical UID namdev_padavali_96.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_96",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_1",
-        "jaccard_3gram": 0.0642,
-        "containment": 0.1414,
-        "skeleton_ratio": 0.2047,
+        "best_sggs_uid": "namdev_shabad_60",
+        "jaccard_3gram": 0.0661,
+        "containment": 0.1376,
+        "skeleton_ratio": 0.2932,
         "section": "core_ragas"
       }
     },
@@ -3960,8 +3960,8 @@
       "canonical_uid": "namdev_padavali_97",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_27",
-        "jaccard_3gram": 0.059,
-        "containment": 0.1164,
+        "jaccard_3gram": 0.0588,
+        "containment": 0.1156,
         "skeleton_ratio": 0.1481,
         "section": "core_ragas"
       }
@@ -3992,9 +3992,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_44",
-        "jaccard_3gram": 0.4115,
-        "containment": 0.6529,
-        "skeleton_ratio": 0.5629,
+        "jaccard_3gram": 0.4332,
+        "containment": 0.6864,
+        "skeleton_ratio": 0.568,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_44"
@@ -4117,14 +4117,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 839 [2229] (SantNamdev_202406 lines 39803-39809)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.089 (namdev_shabad_18). Assigned canonical UID namdev_padavali_105.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.090 (namdev_shabad_18). Assigned canonical UID namdev_padavali_105.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_105",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_18",
-        "jaccard_3gram": 0.0892,
+        "jaccard_3gram": 0.0897,
         "containment": 0.1728,
-        "skeleton_ratio": 0.3723,
+        "skeleton_ratio": 0.3743,
         "section": "core_ragas"
       }
     },
@@ -4154,9 +4154,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_39",
-        "jaccard_3gram": 0.3551,
-        "containment": 0.6533,
-        "skeleton_ratio": 0.4327,
+        "jaccard_3gram": 0.3778,
+        "containment": 0.68,
+        "skeleton_ratio": 0.4272,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_39"
@@ -4251,9 +4251,9 @@
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_57",
-        "jaccard_3gram": 0.1026,
-        "containment": 0.2105,
-        "skeleton_ratio": 0.4399,
+        "jaccard_3gram": 0.0979,
+        "containment": 0.2018,
+        "skeleton_ratio": 0.469,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_57"
@@ -4343,14 +4343,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 842 [2243] (SantNamdev_202406 lines 39973-39985)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.062 (namdev_shabad_42). Assigned canonical UID namdev_padavali_117.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.057 (namdev_shabad_42). Assigned canonical UID namdev_padavali_117.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_117",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_42",
-        "jaccard_3gram": 0.0622,
-        "containment": 0.1277,
-        "skeleton_ratio": 0.3144,
+        "jaccard_3gram": 0.057,
+        "containment": 0.1183,
+        "skeleton_ratio": 0.3158,
         "section": "core_ragas"
       }
     },
@@ -4359,14 +4359,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 842 [2244] (SantNamdev_202406 lines 39986-40002)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.072 (namdev_shabad_18). Assigned canonical UID namdev_padavali_118.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.073 (namdev_shabad_18). Assigned canonical UID namdev_padavali_118.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_118",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_18",
-        "jaccard_3gram": 0.0718,
+        "jaccard_3gram": 0.0725,
         "containment": 0.1728,
-        "skeleton_ratio": 0.2882,
+        "skeleton_ratio": 0.2907,
         "section": "core_ragas"
       }
     },
@@ -4413,9 +4413,9 @@
       "canonical_uid": "namdev_padavali_120",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_44",
-        "jaccard_3gram": 0.066,
+        "jaccard_3gram": 0.0664,
         "containment": 0.1267,
-        "skeleton_ratio": 0.1667,
+        "skeleton_ratio": 0.1671,
         "section": "core_ragas"
       }
     },
@@ -4424,14 +4424,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 842 [2248] (SantNamdev_202406 lines 40048-40062)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.076 (namdev_shabad_27). Assigned canonical UID namdev_padavali_121.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.077 (namdev_shabad_27). Assigned canonical UID namdev_padavali_121.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_121",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_27",
-        "jaccard_3gram": 0.0765,
+        "jaccard_3gram": 0.0767,
         "containment": 0.1635,
-        "skeleton_ratio": 0.2667,
+        "skeleton_ratio": 0.2673,
         "section": "core_ragas"
       }
     },
@@ -4472,13 +4472,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 845 [2251] (SantNamdev_202406 lines 40101-40109)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.062 (namdev_shabad_56). Assigned canonical UID namdev_padavali_124.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.064 (namdev_shabad_56). Assigned canonical UID namdev_padavali_124.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_124",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_56",
-        "jaccard_3gram": 0.0617,
-        "containment": 0.2479,
+        "jaccard_3gram": 0.064,
+        "containment": 0.2564,
         "skeleton_ratio": 0.0,
         "section": "core_ragas"
       }
@@ -4493,9 +4493,9 @@
       "canonical_uid": "namdev_padavali_125",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_4",
-        "jaccard_3gram": 0.0327,
-        "containment": 0.0962,
-        "skeleton_ratio": 0.2414,
+        "jaccard_3gram": 0.0329,
+        "containment": 0.098,
+        "skeleton_ratio": 0.2428,
         "section": "core_ragas"
       }
     },
@@ -4504,14 +4504,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 845 [2253] (SantNamdev_202406 lines 40116-40126)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.052 (namdev_shabad_42). Assigned canonical UID namdev_padavali_126.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.046 (namdev_shabad_42). Assigned canonical UID namdev_padavali_126.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_126",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_42",
-        "jaccard_3gram": 0.0517,
-        "containment": 0.125,
-        "skeleton_ratio": 0.2816,
+        "jaccard_3gram": 0.0457,
+        "containment": 0.1111,
+        "skeleton_ratio": 0.2621,
         "section": "core_ragas"
       }
     },
@@ -4525,9 +4525,9 @@
       "canonical_uid": "namdev_padavali_127",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_15",
-        "jaccard_3gram": 0.0458,
+        "jaccard_3gram": 0.046,
         "containment": 0.0896,
-        "skeleton_ratio": 0.2081,
+        "skeleton_ratio": 0.2088,
         "section": "core_ragas"
       }
     },
@@ -4570,14 +4570,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 846 [2257] (SantNamdev_202406 lines 40163-40171)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_6 (3-gram Jaccard=0.843, containment=0.925, skeleton_ratio=0.974); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_6 (3-gram Jaccard=0.899, containment=0.957, skeleton_ratio=0.984); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_6",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_6",
-        "jaccard_3gram": 0.8431,
-        "containment": 0.9247,
-        "skeleton_ratio": 0.9741,
+        "jaccard_3gram": 0.899,
+        "containment": 0.957,
+        "skeleton_ratio": 0.9845,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_6"
@@ -4587,14 +4587,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 846-847 [2258] (SantNamdev_202406 lines 40172-40190)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_7 (3-gram Jaccard=0.832, containment=0.908, skeleton_ratio=0.973); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_7 (3-gram Jaccard=0.859, containment=0.932, skeleton_ratio=0.976); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_7",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_7",
-        "jaccard_3gram": 0.8321,
-        "containment": 0.9083,
-        "skeleton_ratio": 0.9725,
+        "jaccard_3gram": 0.8594,
+        "containment": 0.9322,
+        "skeleton_ratio": 0.9764,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_7"
@@ -4604,14 +4604,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 847 [2259] (SantNamdev_202406 lines 40191-40204)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_10 (3-gram Jaccard=0.823, containment=0.906, skeleton_ratio=0.968); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_10 (3-gram Jaccard=0.921, containment=0.968, skeleton_ratio=0.986); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_10",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_10",
-        "jaccard_3gram": 0.8229,
-        "containment": 0.9057,
-        "skeleton_ratio": 0.9685,
+        "jaccard_3gram": 0.9212,
+        "containment": 0.9682,
+        "skeleton_ratio": 0.9856,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_10"
@@ -4638,14 +4638,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 847-848 [2261] (SantNamdev_202406 lines 40215-40226)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_16 (3-gram Jaccard=0.820, containment=0.912, skeleton_ratio=0.967); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_16 (3-gram Jaccard=0.894, containment=0.962, skeleton_ratio=0.972); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_16",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_16",
-        "jaccard_3gram": 0.8202,
-        "containment": 0.9125,
-        "skeleton_ratio": 0.9667,
+        "jaccard_3gram": 0.8941,
+        "containment": 0.962,
+        "skeleton_ratio": 0.9718,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_16"
@@ -4655,14 +4655,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 848 [2262] (SantNamdev_202406 lines 40227-40237)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_19 (3-gram Jaccard=0.862, containment=0.955, skeleton_ratio=0.924); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_19 (3-gram Jaccard=0.892, containment=0.982, skeleton_ratio=0.927); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_19",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_19",
-        "jaccard_3gram": 0.8618,
-        "containment": 0.955,
-        "skeleton_ratio": 0.9237,
+        "jaccard_3gram": 0.8917,
+        "containment": 0.9817,
+        "skeleton_ratio": 0.9272,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_19"
@@ -4672,14 +4672,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 848 [2263] (SantNamdev_202406 lines 40238-40246)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_20 (3-gram Jaccard=0.841, containment=0.918, skeleton_ratio=0.976); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_20 (3-gram Jaccard=0.885, containment=0.948, skeleton_ratio=0.981); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_20",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_20",
-        "jaccard_3gram": 0.8411,
-        "containment": 0.9184,
-        "skeleton_ratio": 0.9763,
+        "jaccard_3gram": 0.8846,
+        "containment": 0.9485,
+        "skeleton_ratio": 0.981,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_20"
@@ -4689,14 +4689,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 848 [2264] (SantNamdev_202406 lines 40247-40255)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_21 (3-gram Jaccard=0.883, containment=0.942, skeleton_ratio=0.978); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_21 (3-gram Jaccard=0.912, containment=0.958, skeleton_ratio=0.985); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_21",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_21",
-        "jaccard_3gram": 0.8828,
-        "containment": 0.9417,
-        "skeleton_ratio": 0.9779,
+        "jaccard_3gram": 0.912,
+        "containment": 0.958,
+        "skeleton_ratio": 0.9853,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_21"
@@ -4706,14 +4706,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 848-849 [2265] (SantNamdev_202406 lines 40256-40278)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_33 (3-gram Jaccard=0.884, containment=0.943, skeleton_ratio=0.942); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_33 (3-gram Jaccard=0.881, containment=0.939, skeleton_ratio=0.924); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_33",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_33",
-        "jaccard_3gram": 0.8844,
-        "containment": 0.9431,
-        "skeleton_ratio": 0.9416,
+        "jaccard_3gram": 0.8805,
+        "containment": 0.9387,
+        "skeleton_ratio": 0.9237,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_33"
@@ -4757,14 +4757,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 849-850 [2268] (SantNamdev_202406 lines 40306-40327)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_60 (3-gram Jaccard=0.781, containment=0.947, skeleton_ratio=0.912); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (core_ragas) reprint of authoritative SGGS hymn namdev_shabad_60 (3-gram Jaccard=0.735, containment=0.915, skeleton_ratio=0.904); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_60",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_60",
-        "jaccard_3gram": 0.7807,
-        "containment": 0.9468,
-        "skeleton_ratio": 0.9123,
+        "jaccard_3gram": 0.735,
+        "containment": 0.9149,
+        "skeleton_ratio": 0.9035,
         "section": "core_ragas"
       },
       "linked_source_record_id": "namdev_shabad_60"
@@ -4806,14 +4806,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 851 [2271] (SantNamdev_202406 lines 40388-40403)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.031 (namdev_shabad_32). Assigned canonical UID namdev_padavali_130.",
+      "rationale": "Unique Hindi Padavali composition (core_ragas); best SGGS 3-gram Jaccard=0.031 (namdev_shabad_55). Assigned canonical UID namdev_padavali_130.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_130",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_32",
-        "jaccard_3gram": 0.0314,
-        "containment": 0.0857,
-        "skeleton_ratio": 0.2485,
+        "best_sggs_uid": "namdev_shabad_55",
+        "jaccard_3gram": 0.0315,
+        "containment": 0.0841,
+        "skeleton_ratio": 0.1925,
         "section": "core_ragas"
       }
     },
@@ -4827,9 +4827,9 @@
       "canonical_uid": "namdev_padavali_131",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_6",
-        "jaccard_3gram": 0.0642,
+        "jaccard_3gram": 0.0644,
         "containment": 0.1789,
-        "skeleton_ratio": 0.2783,
+        "skeleton_ratio": 0.2792,
         "section": "poona_only"
       }
     },
@@ -4843,7 +4843,7 @@
       "canonical_uid": "namdev_padavali_132",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_44",
-        "jaccard_3gram": 0.0608,
+        "jaccard_3gram": 0.0606,
         "containment": 0.1333,
         "skeleton_ratio": 0.2134,
         "section": "poona_only"
@@ -4941,7 +4941,7 @@
         "best_sggs_uid": "namdev_shabad_32",
         "jaccard_3gram": 0.0637,
         "containment": 0.1613,
-        "skeleton_ratio": 0.1885,
+        "skeleton_ratio": 0.178,
         "section": "poona_only"
       }
     },
@@ -4950,14 +4950,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 853 [2280] (SantNamdev_202406 lines 40506-40512)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (poona_only); best SGGS 3-gram Jaccard=0.059 (namdev_shabad_23). Assigned canonical UID namdev_padavali_139.",
+      "rationale": "Unique Hindi Padavali composition (poona_only); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_23). Assigned canonical UID namdev_padavali_139.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_139",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_23",
-        "jaccard_3gram": 0.0593,
-        "containment": 0.1176,
-        "skeleton_ratio": 0.1145,
+        "jaccard_3gram": 0.0551,
+        "containment": 0.1102,
+        "skeleton_ratio": 0.1149,
         "section": "poona_only"
       }
     },
@@ -4966,13 +4966,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 853-854 [2281] (SantNamdev_202406 lines 40513-40531)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (poona_only); best SGGS 3-gram Jaccard=0.055 (namdev_shabad_33). Assigned canonical UID namdev_padavali_140.",
+      "rationale": "Unique Hindi Padavali composition (poona_only); best SGGS 3-gram Jaccard=0.058 (namdev_shabad_33). Assigned canonical UID namdev_padavali_140.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_140",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_33",
-        "jaccard_3gram": 0.0547,
-        "containment": 0.1343,
+        "jaccard_3gram": 0.0581,
+        "containment": 0.1429,
         "skeleton_ratio": 0.0308,
         "section": "poona_only"
       }
@@ -5035,9 +5035,9 @@
       "canonical_uid": "namdev_padavali_144",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_39",
-        "jaccard_3gram": 0.061,
+        "jaccard_3gram": 0.0613,
         "containment": 0.1733,
-        "skeleton_ratio": 0.314,
+        "skeleton_ratio": 0.3237,
         "section": "poona_only"
       }
     },
@@ -5100,9 +5100,9 @@
       "canonical_uid": "namdev_padavali_147",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_2",
-        "jaccard_3gram": 0.0397,
-        "containment": 0.1205,
-        "skeleton_ratio": 0.0803,
+        "jaccard_3gram": 0.0395,
+        "containment": 0.119,
+        "skeleton_ratio": 0.0782,
         "section": "pandharpur_only"
       }
     },
@@ -5111,14 +5111,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 856 [2290] (SantNamdev_202406 lines 40620-40632)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.060 (namdev_shabad_30). Assigned canonical UID namdev_padavali_148.",
+      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.057 (namdev_shabad_44). Assigned canonical UID namdev_padavali_148.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_148",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_30",
-        "jaccard_3gram": 0.0597,
-        "containment": 0.126,
-        "skeleton_ratio": 0.1667,
+        "best_sggs_uid": "namdev_shabad_44",
+        "jaccard_3gram": 0.0573,
+        "containment": 0.1181,
+        "skeleton_ratio": 0.1341,
         "section": "pandharpur_only"
       }
     },
@@ -5143,14 +5143,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 856 [2292] (SantNamdev_202406 lines 40643-40650)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.051 (namdev_shabad_51). Assigned canonical UID namdev_padavali_150.",
+      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.052 (namdev_shabad_51). Assigned canonical UID namdev_padavali_150.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_150",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_51",
-        "jaccard_3gram": 0.0515,
-        "containment": 0.1321,
-        "skeleton_ratio": 0.2907,
+        "jaccard_3gram": 0.0519,
+        "containment": 0.1346,
+        "skeleton_ratio": 0.2924,
         "section": "pandharpur_only"
       }
     },
@@ -5191,14 +5191,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 856 [2295] (SantNamdev_202406 lines 40677-40693)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.054 (namdev_shabad_30). Assigned canonical UID namdev_padavali_153.",
+      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.051 (namdev_shabad_30). Assigned canonical UID namdev_padavali_153.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_153",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_30",
-        "jaccard_3gram": 0.0542,
-        "containment": 0.1039,
-        "skeleton_ratio": 0.2118,
+        "jaccard_3gram": 0.0505,
+        "containment": 0.0968,
+        "skeleton_ratio": 0.2353,
         "section": "pandharpur_only"
       }
     },
@@ -5223,14 +5223,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 856-857 [2297] (SantNamdev_202406 lines 40702-40722)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.037 (namdev_shabad_12). Assigned canonical UID namdev_padavali_155.",
+      "rationale": "Unique Hindi Padavali composition (pandharpur_only); best SGGS 3-gram Jaccard=0.039 (namdev_shabad_22). Assigned canonical UID namdev_padavali_155.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_155",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_12",
-        "jaccard_3gram": 0.0375,
-        "containment": 0.0947,
-        "skeleton_ratio": 0.206,
+        "best_sggs_uid": "namdev_shabad_22",
+        "jaccard_3gram": 0.0395,
+        "containment": 0.0952,
+        "skeleton_ratio": 0.1818,
         "section": "pandharpur_only"
       }
     },
@@ -5244,9 +5244,9 @@
       "canonical_uid": "namdev_padavali_156",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_59",
-        "jaccard_3gram": 0.0608,
+        "jaccard_3gram": 0.0605,
         "containment": 0.1788,
-        "skeleton_ratio": 0.1592,
+        "skeleton_ratio": 0.1586,
         "section": "pandharpur_only"
       }
     },
@@ -5271,14 +5271,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 859 [2300] (SantNamdev_202406 lines 40791-40799)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.053 (namdev_shabad_44). Assigned canonical UID namdev_padavali_158.",
+      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.049 (namdev_shabad_44). Assigned canonical UID namdev_padavali_158.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_158",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_44",
-        "jaccard_3gram": 0.0533,
-        "containment": 0.1215,
-        "skeleton_ratio": 0.2034,
+        "jaccard_3gram": 0.049,
+        "containment": 0.1121,
+        "skeleton_ratio": 0.1153,
         "section": "ghuman_only"
       }
     },
@@ -5287,13 +5287,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 859-860 [2301] (SantNamdev_202406 lines 40800-40823)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.077 (namdev_shabad_56). Assigned canonical UID namdev_padavali_159.",
+      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.079 (namdev_shabad_56). Assigned canonical UID namdev_padavali_159.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_159",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_56",
-        "jaccard_3gram": 0.0766,
-        "containment": 0.2349,
+        "jaccard_3gram": 0.0789,
+        "containment": 0.2424,
         "skeleton_ratio": 0.0062,
         "section": "ghuman_only"
       }
@@ -5303,14 +5303,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 860 [2302] (SantNamdev_202406 lines 40824-40847)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.079 (namdev_shabad_27). Assigned canonical UID namdev_padavali_160.",
+      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.077 (namdev_shabad_33). Assigned canonical UID namdev_padavali_160.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_160",
       "metrics": {
-        "best_sggs_uid": "namdev_shabad_27",
-        "jaccard_3gram": 0.0785,
-        "containment": 0.1887,
-        "skeleton_ratio": 0.167,
+        "best_sggs_uid": "namdev_shabad_33",
+        "jaccard_3gram": 0.0766,
+        "containment": 0.1549,
+        "skeleton_ratio": 0.0333,
         "section": "ghuman_only"
       }
     },
@@ -5319,13 +5319,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 860 [2303] (SantNamdev_202406 lines 40848-40860)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.067 (namdev_shabad_22). Assigned canonical UID namdev_padavali_161.",
+      "rationale": "Unique Hindi Padavali composition (ghuman_only); best SGGS 3-gram Jaccard=0.075 (namdev_shabad_22). Assigned canonical UID namdev_padavali_161.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_161",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_22",
-        "jaccard_3gram": 0.0672,
-        "containment": 0.1429,
+        "jaccard_3gram": 0.0752,
+        "containment": 0.1587,
         "skeleton_ratio": 0.2073,
         "section": "ghuman_only"
       }
@@ -5385,14 +5385,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 861-862 [2307] (SantNamdev_202406 lines 40906-40926)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_13 (3-gram Jaccard=0.770, containment=0.875, skeleton_ratio=0.960); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_13 (3-gram Jaccard=0.877, containment=0.937, skeleton_ratio=0.981); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_13",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_13",
-        "jaccard_3gram": 0.77,
-        "containment": 0.875,
-        "skeleton_ratio": 0.96,
+        "jaccard_3gram": 0.877,
+        "containment": 0.9371,
+        "skeleton_ratio": 0.9812,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_13"
@@ -5419,14 +5419,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 862 [2309] (SantNamdev_202406 lines 40941-40951)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_15 (3-gram Jaccard=0.858, containment=0.945, skeleton_ratio=0.972); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_15 (3-gram Jaccard=0.885, containment=0.961, skeleton_ratio=0.976); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_15",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_15",
-        "jaccard_3gram": 0.8582,
-        "containment": 0.9453,
-        "skeleton_ratio": 0.9724,
+        "jaccard_3gram": 0.8849,
+        "containment": 0.9609,
+        "skeleton_ratio": 0.9759,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_15"
@@ -5436,14 +5436,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 862-864 [2310] (SantNamdev_202406 lines 40952-40970)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_22 (3-gram Jaccard=0.908, containment=0.967, skeleton_ratio=0.985); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_22 (3-gram Jaccard=0.836, containment=0.933, skeleton_ratio=0.971); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_22",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_22",
-        "jaccard_3gram": 0.9077,
-        "containment": 0.9672,
-        "skeleton_ratio": 0.9853,
+        "jaccard_3gram": 0.8358,
+        "containment": 0.9333,
+        "skeleton_ratio": 0.9706,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_22"
@@ -5453,14 +5453,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 864 [2311] (SantNamdev_202406 lines 40971-40979)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_25 (3-gram Jaccard=0.798, containment=0.892, skeleton_ratio=0.968); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_25 (3-gram Jaccard=0.943, containment=0.980, skeleton_ratio=0.991); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_25",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_25",
-        "jaccard_3gram": 0.7982,
-        "containment": 0.8922,
-        "skeleton_ratio": 0.9677,
+        "jaccard_3gram": 0.9429,
+        "containment": 0.9802,
+        "skeleton_ratio": 0.9907,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_25"
@@ -5504,14 +5504,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 864 [2314] (SantNamdev_202406 lines 40999-41026)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_29 (3-gram Jaccard=0.873, containment=0.932, skeleton_ratio=0.982); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_29 (3-gram Jaccard=0.928, containment=0.966, skeleton_ratio=0.991); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_29",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_29",
-        "jaccard_3gram": 0.8734,
-        "containment": 0.9324,
-        "skeleton_ratio": 0.9819,
+        "jaccard_3gram": 0.9281,
+        "containment": 0.966,
+        "skeleton_ratio": 0.9909,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_29"
@@ -5521,14 +5521,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 864 [2315] (SantNamdev_202406 lines 41027-41039)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_32 (3-gram Jaccard=0.874, containment=0.942, skeleton_ratio=0.984); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_32 (3-gram Jaccard=0.917, containment=0.971, skeleton_ratio=0.988); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_32",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_32",
-        "jaccard_3gram": 0.8739,
-        "containment": 0.9417,
-        "skeleton_ratio": 0.9843,
+        "jaccard_3gram": 0.9167,
+        "containment": 0.9706,
+        "skeleton_ratio": 0.9881,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_32"
@@ -5538,14 +5538,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 864 [2316] (SantNamdev_202406 lines 41040-41051)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_34 (3-gram Jaccard=0.828, containment=0.921, skeleton_ratio=0.977); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_34 (3-gram Jaccard=0.876, containment=0.944, skeleton_ratio=0.982); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_34",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_34",
-        "jaccard_3gram": 0.8283,
-        "containment": 0.9213,
-        "skeleton_ratio": 0.977,
+        "jaccard_3gram": 0.8763,
+        "containment": 0.9444,
+        "skeleton_ratio": 0.9817,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_34"
@@ -5555,14 +5555,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 864-865 [2317] (SantNamdev_202406 lines 41052-41081)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_37 (3-gram Jaccard=0.890, containment=0.949, skeleton_ratio=0.754); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_37 (3-gram Jaccard=0.895, containment=0.949, skeleton_ratio=0.757); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_37",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_37",
-        "jaccard_3gram": 0.8905,
-        "containment": 0.9492,
-        "skeleton_ratio": 0.7542,
+        "jaccard_3gram": 0.8952,
+        "containment": 0.9495,
+        "skeleton_ratio": 0.7571,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_37"
@@ -5572,14 +5572,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 865 [2318] (SantNamdev_202406 lines 41082-41091)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_38 (3-gram Jaccard=0.750, containment=0.876, skeleton_ratio=0.931); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_38 (3-gram Jaccard=0.866, containment=0.955, skeleton_ratio=0.970); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_38",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_38",
-        "jaccard_3gram": 0.75,
-        "containment": 0.8764,
-        "skeleton_ratio": 0.9307,
+        "jaccard_3gram": 0.866,
+        "containment": 0.9545,
+        "skeleton_ratio": 0.9703,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_38"
@@ -5589,14 +5589,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 865 [2319] (SantNamdev_202406 lines 41092-41107)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_40 (3-gram Jaccard=0.725, containment=0.849, skeleton_ratio=0.947); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_40 (3-gram Jaccard=0.798, containment=0.892, skeleton_ratio=0.966); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_40",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_40",
-        "jaccard_3gram": 0.7248,
-        "containment": 0.8495,
-        "skeleton_ratio": 0.9474,
+        "jaccard_3gram": 0.7981,
+        "containment": 0.8925,
+        "skeleton_ratio": 0.9662,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_40"
@@ -5606,14 +5606,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 865-866 [2320] (SantNamdev_202406 lines 41108-41127)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_41 (3-gram Jaccard=0.853, containment=0.926, skeleton_ratio=0.956); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_41 (3-gram Jaccard=0.899, containment=0.947, skeleton_ratio=0.961); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_41",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_41",
-        "jaccard_3gram": 0.8529,
-        "containment": 0.9255,
-        "skeleton_ratio": 0.9561,
+        "jaccard_3gram": 0.899,
+        "containment": 0.9468,
+        "skeleton_ratio": 0.9608,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_41"
@@ -5623,14 +5623,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 866 [2321] (SantNamdev_202406 lines 41128-41142)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_42 (3-gram Jaccard=0.897, containment=0.954, skeleton_ratio=0.984); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_42 (3-gram Jaccard=0.947, containment=0.982, skeleton_ratio=0.992); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_42",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_42",
-        "jaccard_3gram": 0.8966,
-        "containment": 0.9541,
-        "skeleton_ratio": 0.984,
+        "jaccard_3gram": 0.9469,
+        "containment": 0.9817,
+        "skeleton_ratio": 0.992,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_42"
@@ -5657,14 +5657,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 866 [2323] (SantNamdev_202406 lines 41153-41171)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_45 (3-gram Jaccard=0.850, containment=0.924, skeleton_ratio=0.967); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_45 (3-gram Jaccard=0.901, containment=0.948, skeleton_ratio=0.975); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_45",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_45",
-        "jaccard_3gram": 0.8503,
-        "containment": 0.9244,
-        "skeleton_ratio": 0.9669,
+        "jaccard_3gram": 0.9006,
+        "containment": 0.9477,
+        "skeleton_ratio": 0.9751,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_45"
@@ -5674,14 +5674,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 866-867 [2324] (SantNamdev_202406 lines 41172-41220)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_47 (3-gram Jaccard=0.890, containment=0.956, skeleton_ratio=0.864); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_47 (3-gram Jaccard=0.934, containment=0.984, skeleton_ratio=0.900); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_47",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
-        "jaccard_3gram": 0.8905,
-        "containment": 0.9557,
-        "skeleton_ratio": 0.8636,
+        "jaccard_3gram": 0.9342,
+        "containment": 0.9843,
+        "skeleton_ratio": 0.8996,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_47"
@@ -5691,14 +5691,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 867-868 [2325] (SantNamdev_202406 lines 41221-41263)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_48 (3-gram Jaccard=0.878, containment=0.939, skeleton_ratio=0.752); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_48 (3-gram Jaccard=0.912, containment=0.969, skeleton_ratio=0.757); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_48",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_48",
-        "jaccard_3gram": 0.8776,
-        "containment": 0.9389,
-        "skeleton_ratio": 0.752,
+        "jaccard_3gram": 0.9118,
+        "containment": 0.9688,
+        "skeleton_ratio": 0.7573,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_48"
@@ -5725,14 +5725,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 868-869 [2327] (SantNamdev_202406 lines 41274-41290)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_52 (3-gram Jaccard=0.730, containment=0.859, skeleton_ratio=0.939); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_52 (3-gram Jaccard=0.706, containment=0.837, skeleton_ratio=0.933); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_52",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_52",
-        "jaccard_3gram": 0.73,
-        "containment": 0.8588,
-        "skeleton_ratio": 0.9385,
+        "jaccard_3gram": 0.7059,
+        "containment": 0.8372,
+        "skeleton_ratio": 0.9333,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_52"
@@ -5742,14 +5742,14 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha p. 869 [2328] (SantNamdev_202406 lines 41291-41299)",
       "disposition": "duplicate_of",
-      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_55 (3-gram Jaccard=0.911, containment=0.953, skeleton_ratio=0.987); linked as duplicate witness rather than republished.",
+      "rationale": "Near-verbatim 1970 Gatha (granth_sahib_only) reprint of authoritative SGGS hymn namdev_shabad_55 (3-gram Jaccard=0.870, containment=0.935, skeleton_ratio=0.983); linked as duplicate witness rather than republished.",
       "linked_uid": "namdev_shabad_55",
       "canonical_uid": null,
       "metrics": {
         "best_sggs_uid": "namdev_shabad_55",
-        "jaccard_3gram": 0.9107,
-        "containment": 0.9533,
-        "skeleton_ratio": 0.9874,
+        "jaccard_3gram": 0.8696,
+        "containment": 0.9346,
+        "skeleton_ratio": 0.9833,
         "section": "granth_sahib_only"
       },
       "linked_source_record_id": "namdev_shabad_55"
@@ -5845,9 +5845,9 @@
       "canonical_uid": "namdev_padavali_167",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_13",
-        "jaccard_3gram": 0.0409,
-        "containment": 0.1058,
-        "skeleton_ratio": 0.2752,
+        "jaccard_3gram": 0.0412,
+        "containment": 0.1078,
+        "skeleton_ratio": 0.2761,
         "section": "other_sources"
       }
     },
@@ -5877,8 +5877,8 @@
       "canonical_uid": "namdev_padavali_169",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
-        "jaccard_3gram": 0.0647,
-        "containment": 0.185,
+        "jaccard_3gram": 0.0648,
+        "containment": 0.1858,
         "skeleton_ratio": 0.01,
         "section": "other_sources"
       }
@@ -5888,13 +5888,13 @@
       "source_family": "hindi_padavali",
       "source_ref": "1970 Shri Namdev Gatha pp. 871-872 [2337] (SantNamdev_202406 lines 41410-41460)",
       "disposition": "unique",
-      "rationale": "Unique Hindi Padavali composition (sakhi); best SGGS 3-gram Jaccard=0.090 (namdev_shabad_47). Assigned canonical UID namdev_padavali_170.",
+      "rationale": "Unique Hindi Padavali composition (sakhi); best SGGS 3-gram Jaccard=0.086 (namdev_shabad_47). Assigned canonical UID namdev_padavali_170.",
       "linked_uid": null,
       "canonical_uid": "namdev_padavali_170",
       "metrics": {
         "best_sggs_uid": "namdev_shabad_47",
-        "jaccard_3gram": 0.0897,
-        "containment": 0.1914,
+        "jaccard_3gram": 0.0857,
+        "containment": 0.1844,
         "skeleton_ratio": 0.0181,
         "section": "sakhi"
       }

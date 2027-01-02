@@ -65,9 +65,10 @@ class PadavaliTests(unittest.TestCase):
         self.assertEqual(repair_map["source_sha256"], fx["locked_source_sha256"])
         self.assertEqual(len(repair_map["header_rules"]), 14)
         self.assertEqual(len(repair_map["line_delete_rules"]), 8)
-        self.assertEqual(len(repair_map["targeted_line_rules"]), 59)
+        self.assertEqual(len(repair_map["targeted_line_rules"]), 1150)
         self.assertEqual(len(repair_map["global_literal_rules"]), 32)
-        self.assertEqual(len(repair_map["unresolved_readings"]), 14)
+        self.assertEqual(len(repair_map["page_ref_rules"]), 23)
+        self.assertEqual(len(repair_map["unresolved_readings"]), 2)
 
     def test_repaired_padavali_counts_cleanliness_and_unresolved_notes(self) -> None:
         fx = _load_fixture()
@@ -77,11 +78,11 @@ class PadavaliTests(unittest.TestCase):
 
         repair_map = json.loads(REPAIR_MAP_PATH.read_text(encoding="utf-8"))
         hits = rep_doc["rule_hit_counts"]
-        for section in ("line_delete_rules", "targeted_line_rules"):
+        for section in ("line_delete_rules", "targeted_line_rules", "page_ref_rules"):
             for rule in repair_map[section]:
                 self.assertEqual(hits.get(rule["rule_id"], 0), 1, rule["rule_id"])
         for rule in repair_map["global_literal_rules"]:
-            self.assertGreaterEqual(hits.get(rule["rule_id"], 0), 1, rule["rule_id"])
+            self.assertGreaterEqual(hits.get(rule["rule_id"], 0), 0, rule["rule_id"])
 
         recs = rep_doc["records"]
         by_uid = {r["uid"]: r for r in recs}

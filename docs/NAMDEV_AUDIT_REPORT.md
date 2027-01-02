@@ -154,4 +154,19 @@ All gates passed cleanly across Phases 7.5 and 8.1:
 - Phase 5: `dc3fdad`, `c75701c` (whole-source cleanup, `391 -> 331` reconciliation & frozen census, Checkpoint 5)
 - Phase 6: `33a9376`, `d41d799`, `b8addfc`, `ec734ba`, `837a3c0` (style spec/lexicon, `331/331` curated authoring, Checkpoint 6)
 - Phase 7: `6e5823c`, `8979694`, `06570a2`, `d1bec48`, `ac8cd0f` (publisher, sharded `data/site/`, 7-poet audits/`llms.txt`, frontend shard loaders/`index.html`, Checkpoint 7)
-- Phase 8: `7e03717` (Step `8.1` regression/determinism/hygiene), plus Steps `8.2` (this report & docs) and `8.3` (final acceptance milestone).
+- Phase 8: `7e03717` (Step `8.1` regression/determinism/hygiene), plus Steps `8.2` (this report & docs) and `8.3` (final acceptance milestone `2bfd2b2`).
+
+---
+
+## 10. Post-Phase-8 Visual OCR Audit & Repair Pass (`2027-01-02`)
+
+- **Scope:** Complete 100% blind verbatim visual OCR across all `66` verse pages (`pp. 807–872`, `[२१०८]–[२३३७]`, `1,525` lines) of the merged 1970 *Shri Namdev Gatha* Hindi *Padavali* PDF (`911×1460` native `150` DPI scans kept in gitignored `data/namdev/.cache/`), followed by line-by-line diff against `padavali_repaired.json`, zoomed crop verification, and source-first Option 3 (R1 + R2 + R3) repairs.
+- **Tesseract Errors Found & Repaired:**
+  - `1,171/1,525` lines (`76.8%`) differed substantively from the printed scan (`1,932` token-level diffs; `1,360` on the `170` published `unique` pads) — led by systematic `े→ै` (`708×`), `ो→ौ` (`89×`), `व→ब` (`86×`), `े→ैं` (`60×`), `ु→ू` (`35×`), `ळ→ल` (`27×`), `प→ष` (`12×`), `घ→ध` (`9×`), and `529` word/garble errors (e.g., `ठण→लूण`, `से→सबै`, `क्री→की`, `नाहा→नाला`, `सुते→सुन्ने` ("of gold"), `कंस कीज→कैसैं कीजै`, `नामातृ हिझूठारे→नामा तू हि झूठा रे`, `र्ठा→रूठा`, `भूद्ध→भृङ्ग`, `सौतळ→सीतल`, `म्रम्हंड→ब्रम्हंड`).
+  - Existing `59` `targeted_line_rules`: **`0/59` over-repaired**.
+  - Added **`1,091` `OCR-VIS-*` rules** (`targeted_line_rules`: `59 → 1,150`) + optional **`page_ref_rules` (`23` pads)** in `scripts/namdev/apply_ocr_repairs.py`, keeping `nasal_dot_diff`, `nukta_only`, `anusvara_vs_chandrabindu`, and inline `[?]` spots conservative (`raw/padavali.json` immutable witness SHA-256 unchanged).
+- **`unresolved_readings` (`14 → 2`):**
+  - **12 resolved/explained** via pixel inspection (`#2` `निवः!रे→निवारि`, `#3` `जोऊ 1→जीऊ ।`, `#4` `आइ ह→आइ ॥`, `#5` `राम*→राम`, `#6` `* प्राण...दीर्स→प्राण...दीसै`, `#7` `* हूठी माइआा→झूठी माइआ`, `#8` `यही: पुजा→यही पूजा`, `#9` `:→।`, `#10` `तुरक्‌→तुरकू`, `#11` `आइ््‌आ→आइआ`, `#12` `*पहिल→°पहिल` [no footnote on p. 862], `#13` `ःसबदःअनाहद→सबद अनाहद`).
+  - **2 retained:** `namdev_padavali_185` `[2292]` `विठ्ठस(ल)` (confirmed verbatim 1970 print typo on p. 856) and `namdev_padavali_72` `[2179]` `रू .॥ई` (confirmed physical whiteout/print damage on p. 824; previously mislabeled p. 821).
+- **Curated & Site Sync:** Updated `169/170` published *Padavali* works (`767` lines, `64` titles, `126` gloss headwords, `15` `source_ref` page numbers, plus scholarly meaning fixes and `3` circular-gloss fixes); `0` cross-source disposition/link flips in `reconciliation.json` (`331` unique, `39` duplicate, `21` variant).
+- **Verification:** `apply_ocr_repairs.py --check`, `reconcile.py --check`, `build_census.py --check`, `publish.py --check`, `unittest` (`52/52`), `build_site_data.py` (`2,023` works / `5,426` comps / `29,703` lines / `2,030` files / `60,135,020` B), `audit_all_translations.py --strict` (`7 passed, 0 failed`), `verify_site_structure.py` (`PASS`), `verify_namdev.py --hygiene --strict` (`0` violations), `node --check assets/js/app.js`, and `git diff --check` all **PASS**.

@@ -1809,8 +1809,8 @@ window.MYSTIC_SITE_CATALOG = {
       ],
       "composition_total": 331,
       "line_total": 2465,
-      "manifest_url": "data/site/poets/sant-namdev/manifest.json?v=d9a547f1cbdf",
-      "manifest_version": "d9a547f1cbdf",
+      "manifest_url": "data/site/poets/sant-namdev/manifest.json?v=cb54ab6a1853",
+      "manifest_version": "cb54ab6a1853",
       "manifest_sharded": true,
       "directory": {
         "genres": [
@@ -2128,7 +2128,7 @@ window.MYSTIC_SITE_CATALOG = {
             "genre_label": "हिंदी पदावली",
             "id": 1,
             "title": "हिंदी पदावली 1: हरि नांव हीरा",
-            "first_line": "हरि नांव हीरा हरि नांव हीरा । हरि नांव लेत मिटे सब पीरा ॥ टेक ॥",
+            "first_line": "हरि नांव हीरा हरि नांव हीरा । हरि नांव लेत मिटै सब पीरा ॥टेक॥",
             "comp_index": null,
             "is_collection": false
           },
@@ -2144,8 +2144,8 @@ window.MYSTIC_SITE_CATALOG = {
           }
         ]
       },
-      "search_index_url": "data/site/search/sant-namdev.json?v=c6bc6f3734d2",
-      "search_index_version": "c6bc6f3734d2",
+      "search_index_url": "data/site/search/sant-namdev.json?v=f5746a3863ec",
+      "search_index_version": "f5746a3863ec",
       "search_entry_count": 331
     }
   ],
@@ -2258,8 +2258,8 @@ window.MYSTIC_SITE_CATALOG = {
         "works": 18
       },
       "sant-namdev": {
-        "url": "data/site/search/sant-namdev.json?v=c6bc6f3734d2",
-        "version": "c6bc6f3734d2",
+        "url": "data/site/search/sant-namdev.json?v=f5746a3863ec",
+        "version": "f5746a3863ec",
         "entries": 331,
         "works": 331,
         "sharded": true
@@ -2271,5 +2271,5 @@ window.MYSTIC_SITE_CATALOG = {
       "entries": 84
     }
   },
-  "version": "0f1de99ba922"
+  "version": "6fafcf7bce1b"
 };
