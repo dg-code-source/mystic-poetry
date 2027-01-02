@@ -1,0 +1,25 @@
+name: Validate AI Discovery Files
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "data/site/**"
+      - "content/**/*.md"
+      - "llms.txt"
+      - "CITATION.cff"
+      - "sitemap*.xml"
+      - "*.html"
+      - "scripts/site/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/site/build_sitemaps.py --check
+      - run: python3 scripts/site/validate_ai_discovery.py
