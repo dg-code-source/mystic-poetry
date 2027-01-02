@@ -94,6 +94,8 @@ def verify_crawlability(problems: list[str]) -> None:
             fail(problems, f"{name} missing llms.txt alternate link")
         if 'rel="sitemap" type="application/xml" href="sitemap.xml"' not in text:
             fail(problems, f"{name} missing sitemap link")
+        if 'rel="alternate" type="application/json" href="data/site/catalog.json"' not in text:
+            fail(problems, f"{name} missing catalog.json alternate link")
 
     if not SITEMAP_PATH.is_file():
         fail(problems, "missing sitemap.xml")
@@ -106,11 +108,35 @@ def verify_crawlability(problems: list[str]) -> None:
             fail(problems, f"sitemap.xml is not valid XML: {exc}")
         else:
             ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-            locs = [
-                str(node.text).strip()
-                for node in tree.getroot().findall("s:url/s:loc", ns)
-                if node.text
-            ]
+            root_el = tree.getroot()
+            if root_el.tag.endswith("sitemapindex"):
+                locs = []
+                for sm_node in root_el.findall("s:sitemap/s:loc", ns):
+                    sm_url = str(sm_node.text or "").strip()
+                    prefix = f"{CRAWL_BASE_URL}/"
+                    if not sm_url.startswith(prefix):
+                        fail(problems, f"sitemap.xml unexpected child sitemap URL: {sm_url}")
+                        continue
+                    child_path = ROOT / sm_url[len(prefix) :]
+                    if not child_path.is_file():
+                        fail(problems, f"sitemap.xml missing child sitemap file: {child_path.name}")
+                        continue
+                    try:
+                        child_tree = ET.parse(child_path)
+                    except Exception as exc:  # noqa: BLE001
+                        fail(problems, f"{child_path.name} is not valid XML: {exc}")
+                        continue
+                    locs.extend(
+                        str(node.text).strip()
+                        for node in child_tree.getroot().findall("s:url/s:loc", ns)
+                        if node.text
+                    )
+            else:
+                locs = [
+                    str(node.text).strip()
+                    for node in root_el.findall("s:url/s:loc", ns)
+                    if node.text
+                ]
             expected_urls = [f"{CRAWL_BASE_URL}/"] + [
                 f"{CRAWL_BASE_URL}/{name}" for name in CANONICAL_PAGES[1:]
             ]
