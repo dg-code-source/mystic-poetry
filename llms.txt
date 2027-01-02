@@ -98,6 +98,10 @@ Raw source-language editions are in `content/<poet>/raw/` in the repository.
 Each manifest entry links to a static JSON work file, for example:
 - [Kabir Shabad 1](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sant-kabir/works/kabir_shabad_1.json): `uid`, `poet`, `genre`, `title`, `theme`, `lines`, `hindi_gloss`, `english_gloss`, `hindi_translation`, `english_translation`, `commentary`, `notes`, and `variants`.
 
+### Bulk download (single file for RAG / offline use)
+- [corpus.jsonl.gz](https://github.com/dg-code-source/mystic-poetry/releases/download/latest-data/corpus.jsonl.gz): Rolling GitHub Release containing all 2,023 works (one self-contained JSON record per line with `canonical_url`, `source_ref`, and license note).
+- [SHA256SUMS.txt](https://github.com/dg-code-source/mystic-poetry/releases/download/latest-data/SHA256SUMS.txt): SHA-256 checksum for `corpus.jsonl.gz`.
+
 ## Access & Attribution
 - Crawlers are allowed via [robots.txt](https://dg-code-source.github.io/robots.txt) at the host root (including `Google-Extended: Allow: /`).
 - Crawlers may also read the [sitemap index](https://dg-code-source.github.io/mystic-poetry/sitemap.xml) and [content sitemap](https://dg-code-source.github.io/mystic-poetry/sitemap-content.xml).
