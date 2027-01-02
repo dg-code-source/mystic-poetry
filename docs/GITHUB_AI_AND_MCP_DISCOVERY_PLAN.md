@@ -298,9 +298,9 @@ jobs:
 - **Status legend:** `[ ]` pending · `[~]` in progress · `[x]` done · `[!]` blocked · `[-]` skipped/deferred.
 
 ### Current Status
-- **Phase / Step:** Phases `0`, `1`, `2`, `4`, and `5.1–5.3` **complete & live**; `3.1–3.2` complete (`export-release.yml` triggered for first Release); remaining optional follow-ups: `3.3` (link Release URL once published), `ROOT_HUB_DISPATCH_TOKEN` secret setup, and `5.4` (sibling-repo rollout PRs)
-- **Next action:** Confirm `latest-data` Release succeeds (`3.3`), optionally configure `ROOT_HUB_DISPATCH_TOKEN`, then onboard sibling repos (`spiritual-translations`, `religious-songs`, `GuruNanak`) one repo per PR (`5.4`)
-- **Blockers:** None (note: `uvx` CLI not installed in this container; Python `ArchiveClient` verified live against all 12 `HTTP 200` endpoints)
+- **Phase / Step:** **ALL PHASES `0–5` COMPLETE & LIVE** (`mystic-poetry`, `dg-code-source.github.io`, `dg-pages-mcp`, `spiritual-translations`, `religious-songs`, `GuruNanak`)
+- **Next action:** Optional — add `ROOT_HUB_DISPATCH_TOKEN` secret for automatic cross-repo `repository_dispatch`, and verify `uvx` install on desktop MCP client
+- **Blockers:** None
 
 ### Step-by-Step Atomic Commit Checklist
 
@@ -320,7 +320,7 @@ jobs:
 | [x] | **1.4 (final)** | `dg-code-source.github.io` | Verify all live root URLs & continue | 12/12 live `HEAD` checks returned `200` | *(checkpoint — live verified)* | — |
 | [x] | **3.1** | `mystic-poetry` | Add `scripts/site/export_jsonl.py` generating `corpus.jsonl.gz` + `SHA256SUMS.txt` | `2,023` works exported (`8,939,131` B) & `sha256sum -c` OK | `feat(ai): add bulk JSONL corpus exporter (3.1)` (`2940fec`) | `git revert` |
 | [x] | **3.2** | `mystic-poetry` | Add `.github/workflows/export-release.yml` publishing rolling `latest-data` GitHub Release | Dispatched for first build | `ci(ai): publish bulk corpus.jsonl.gz via GitHub Releases (3.2)` (`eb2791e`) | `git revert` |
-| [ ] | **3.3 (final)** | `mystic-poetry` | Link Release URL in `llms.txt` once first `latest-data` Release finishes | `curl -IL` Release asset | `docs(ai): link bulk JSONL release export (3.3)` | `git revert` |
+| [x] | **3.3 (final)** | `mystic-poetry` | Link `latest-data/corpus.jsonl.gz` Release URL in `llms.txt` & root `catalog.json` | `latest-data` Release live (`8.52 MiB`, HTTP `302->200`) & `validate_ai_discovery.py` PASS | `docs(ai): link bulk JSONL release export (3.3)` (`89bacb3`) | `git revert` |
 | [x] | **4.1** | `dg-pages-mcp` | Scaffold repo (`pyproject.toml`, `README.md`, read-only HTTPS allowlist fetcher + TTL cache) | `py_compile` + `2/2` unit tests PASS | `feat: scaffold dg-pages-mcp with allowlisted cached fetcher (4.1)` (`fbc5fdb`) | `git revert` |
 | [x] | **4.2** | `dg-pages-mcp` | Implement `list_sites`, `describe_site`, `list_collections`, `search`, `get_item`, `get_markdown` core (flat + sharded + array) | Live `ArchiveClient` smoke test PASS | `feat: add catalog, collection, search, item, and markdown core (4.2)` (`af17a91`) | `git revert` |
 | [x] | **4.3** | `dg-pages-mcp` | Add FastMCP stdio server entrypoint and MCP resources | `py_compile` + pushed to GitHub | `feat: add FastMCP stdio server entrypoint and resources (4.3)` (`23edf62`) | `git revert` |
@@ -328,6 +328,6 @@ jobs:
 | [x] | **5.1** | `mystic-poetry` | Add `scripts/site/validate_ai_discovery.py` + `.github/workflows/validate-ai-discovery.yml` | `validate_ai_discovery.py` PASS | `ci(ai): validate catalog, sitemap, and llms.txt links (5.1)` (`a2fcef9`) | `git revert` |
 | [x] | **5.2** | `dg-code-source.github.io` | Add `scripts/refresh_catalog.py` + `.github/workflows/sync-catalog.yml` (`repository_dispatch`) | `py_compile` + pushed (`82b55e9`) | `ci(ai): auto-refresh root catalog on site_updated dispatch (5.2)` (`82b55e9`) | `git revert` |
 | [x] | **5.3** | `mystic-poetry` | Add `.github/workflows/notify-root.yml` (graceful no-op until `ROOT_HUB_DISPATCH_TOKEN` secret is added) | Pushed (`e80f8dc`) | `ci(ai): notify root hub on main site updates (5.3)` (`e80f8dc`) | `git revert` |
-| [ ] | **5.4 (final)** | Sibling repos | Repeat Phase 2 + `5.3` incrementally for `spiritual-translations`, `religious-songs`, `GuruNanak` (one repo per PR) | Root `catalog.json` lists updated links with HTTP 200 | *(final acceptance checkpoint)* | — |
+| [x] | **5.4 (final)** | Sibling repos | Rolled out `llms.txt`, `sitemap.xml`, `CITATION.cff`, `catalog.json`, discovery `<link>`/JSON-LD to `spiritual-translations`, `religious-songs`, and `GuruNanak` + updated root `sitemap-index.xml`/`catalog.json`/`llms.txt` | All 3 pushed + root hub updated & live verified | *(pushed across all 3 sibling repos + root hub)* | `git revert` |
 
 > **Recommended order:** `0.1–0.2` → `2.1–2.6` (`mystic-poetry` reference first) → `1.1–1.4` (`dg-code-source.github.io` hub) → `3.1–3.3` (optional bulk export) → `4.1–4.4` (`dg-pages-mcp` repo) → `5.1–5.4` (automation & sibling rollout).
