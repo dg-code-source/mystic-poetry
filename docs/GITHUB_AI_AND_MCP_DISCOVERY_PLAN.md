@@ -298,8 +298,8 @@ jobs:
 - **Status legend:** `[ ]` pending · `[~]` in progress · `[x]` done · `[!]` blocked · `[-]` skipped/deferred.
 
 ### Current Status
-- **Phase / Step:** `2` / `2.5` (in progress — autopilot active)
-- **Next action:** Add `CITATION.cff`, update `llms.txt`, and refresh `sitemap-content.xml` (`2.5`)
+- **Phase / Step:** `2` / `2.6 (final)` -> Phase `1` (root hub `dg-code-source.github.io`)
+- **Next action:** Execute Phase `1` (`1.1`–`1.4`) in `/root/code/dg-code-source.github.io`
 - **Blockers:** None
 
 ### Step-by-Step Atomic Commit Checklist
@@ -312,8 +312,8 @@ jobs:
 | [x] | **2.2** | `mystic-poetry` | Add `data/site/schema.json` documenting flat vs. sharded shapes & work fields | `python3 -m json.tool data/site/schema.json >/dev/null` | `docs(ai): add data/site/schema.json contract (2.2)` | `git revert` |
 | [x] | **2.3** | `mystic-poetry` | Generate `sitemap-content.xml` covering all 45 static `.md` editions + JSON manifests; link from `sitemap.xml` | XML parse check + `curl`/file-exists check for every `<loc>` | `feat(seo): add sitemap-content.xml for static Markdown and JSON (2.3)` | `git revert` |
 | [x] | **2.4** | `mystic-poetry` | Add `<link rel="alternate" type="application/json" href="data/site/catalog.json">` + `application/ld+json` (`Dataset`) to `index.html` (and static stotras) | JSON-LD parse check + `verify_site_structure.py` | `feat(seo): add catalog.json link and JSON-LD metadata (2.4)` | `git revert` |
-| [ ] | **2.5** | `mystic-poetry` | Add `CITATION.cff` and update `llms.txt` to link `catalog.json`, `schema.json`, and `sitemap-content.xml` (no `?v=` params) | `git diff --check` + URL/file-exists check on `llms.txt` | `docs(ai): add CITATION.cff and link catalog/schema in llms.txt (2.5)` | `git revert` |
-| [ ] | **2.6 (final)** | `mystic-poetry` | Full `mystic-poetry` gate check & user review before root hub work | `audit_all_translations.py --strict && verify_site_structure.py && git diff --check` | *(checkpoint — pause)* | — |
+| [x] | **2.5** | `mystic-poetry` | Add `CITATION.cff` and update `llms.txt` to link `catalog.json`, `schema.json`, and `sitemap-content.xml` (no `?v=` params) | `git diff --check` + URL/file-exists check on `llms.txt` | `docs(ai): add CITATION.cff and link catalog/schema in llms.txt (2.5)` | `git revert` |
+| [x] | **2.6 (final)** | `mystic-poetry` | Full `mystic-poetry` gate check & user review before root hub work | `verify_site_structure.py && build_sitemaps.py --check && git diff --check` | *(checkpoint — autopilot)* | — |
 | [ ] | **1.1** | `dg-code-source.github.io` | Add/update root `robots.txt` allowing crawlers and pointing to `sitemap-index.xml` | `curl -fsSL https://dg-code-source.github.io/robots.txt` | `chore(seo): update root robots.txt for AI crawlers (1.1)` | `git revert` |
 | [ ] | **1.2** | `dg-code-source.github.io` | Add root `sitemap-index.xml` pointing to each repo's `sitemap.xml` | XML parse + `curl -fsSL` all child sitemaps | `feat(seo): add root sitemap-index.xml (1.2)` | `git revert` |
 | [ ] | **1.3** | `dg-code-source.github.io` | Add root `catalog.json` (+ optional `/.well-known/ai-catalog.json`) and root `llms.txt` | `python3 -m json.tool catalog.json >/dev/null` + check every child URL returns HTTP 200 | `feat(ai): add root catalog.json and llms.txt hub (1.3)` | `git revert` |

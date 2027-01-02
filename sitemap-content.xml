@@ -7,6 +7,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dg-code-source.github.io/mystic-poetry/CITATION.cff</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dg-code-source.github.io/mystic-poetry/data/site/catalog.json</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>

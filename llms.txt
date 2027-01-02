@@ -7,7 +7,9 @@
 - [Bhaja Govindam (भज गोविन्दम्)](https://dg-code-source.github.io/mystic-poetry/bhaj-govindam.html): Complete 33 verses of Adi Shankaracharya in Devanagari, IAST, Hindi, and English (static HTML).
 - [Shuddhosi Buddhosi (शुद्धोऽसि बुद्धोऽसि)](https://dg-code-source.github.io/mystic-poetry/shuddhosi-buddhosi.html): Complete 8 verses of the Madalasa Upadesha in Devanagari, IAST, Hindi, and English (static HTML).
 - [Hanuman Chalisa (श्री हनुमान चालीसा)](https://dg-code-source.github.io/mystic-poetry/hanuman-chalisa.html): Complete 40 chaupais and 3 dohas of Tulsidas in Devanagari, IAST, Hindi, and English (static HTML).
-- [Sitemap](https://dg-code-source.github.io/mystic-poetry/sitemap.xml): XML sitemap for the canonical HTML pages.
+- [Sitemap index](https://dg-code-source.github.io/mystic-poetry/sitemap.xml): XML sitemap index linking `sitemap-pages.xml` (canonical HTML pages) and `sitemap-content.xml` (static Markdown editions and JSON discovery endpoints).
+- [Content sitemap](https://dg-code-source.github.io/mystic-poetry/sitemap-content.xml): Direct URLs for all static Markdown editions, manifests, and search indexes.
+- [Citation metadata](https://dg-code-source.github.io/mystic-poetry/CITATION.cff): Citation format (`uid`, `source_ref`, and canonical URL).
 
 ## Static Markdown editions
 Full trilingual editions (original Devanagari, word-by-word gloss, poetic translation, commentary) grouped by poet:
@@ -68,8 +70,10 @@ Full trilingual editions (original Devanagari, word-by-word gloss, poetic transl
 Raw source-language editions are in `content/<poet>/raw/` in the repository.
 
 ## Machine-readable JSON data
+- [Site catalog JSON](https://dg-code-source.github.io/mystic-poetry/data/site/catalog.json): Pure JSON catalog (poet metadata, counts, manifest/search URLs, stotra cards) — no JS wrapper required.
+- [Data schema contract](https://dg-code-source.github.io/mystic-poetry/data/site/schema.json): Documents flat vs. sharded manifests/search indexes, work JSON fields, and citation policy.
 - [Site report](https://dg-code-source.github.io/mystic-poetry/data/site/site_report.json): Canonical counts, hashes, and generation checks.
-- [Site catalog script](https://dg-code-source.github.io/mystic-poetry/data/site/catalog.js): Browser catalog (poet metadata, counts, chunk URLs, stotra cards, search metadata).
+- [Site catalog script](https://dg-code-source.github.io/mystic-poetry/data/site/catalog.js): Browser catalog wrapper mirroring `catalog.json`.
 
 ### Poet manifests
 - [Bulleh Shah manifest](https://dg-code-source.github.io/mystic-poetry/data/site/poets/bulleh-shah/manifest.json)
@@ -94,6 +98,7 @@ Raw source-language editions are in `content/<poet>/raw/` in the repository.
 Each manifest entry links to a static JSON work file, for example:
 - [Kabir Shabad 1](https://dg-code-source.github.io/mystic-poetry/data/site/poets/sant-kabir/works/kabir_shabad_1.json): `uid`, `poet`, `genre`, `title`, `theme`, `lines`, `hindi_gloss`, `english_gloss`, `hindi_translation`, `english_translation`, `commentary`, `notes`, and `variants`.
 
-## Access
+## Access & Attribution
 - Crawlers are allowed via [robots.txt](https://dg-code-source.github.io/robots.txt) at the host root (including `Google-Extended: Allow: /`).
-- Crawlers may also read the [sitemap](https://dg-code-source.github.io/mystic-poetry/sitemap.xml).
+- Crawlers may also read the [sitemap index](https://dg-code-source.github.io/mystic-poetry/sitemap.xml) and [content sitemap](https://dg-code-source.github.io/mystic-poetry/sitemap-content.xml).
+- Original verses derive from public-domain witnesses; Hindi/English glosses, translations, and commentary are freshly authored. Cite with `uid`, `source_ref` (where present), and canonical URL.

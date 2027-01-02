@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite verses, glosses, translations, or commentary from this archive, please include the work uid, source_ref (where present), and canonical URL."
+title: "Mystic Poetry Archive (रहस्यवादी काव्य महाकोश)"
+url: "https://dg-code-source.github.io/mystic-poetry/"
+repository-code: "https://github.com/dg-code-source/mystic-poetry"
+authors:
+  - name: "Mystic Poetry Heritage Project"
+abstract: "Public trilingual archive of 2,023 works (5,426 compositions / 29,703 lines) across seven Indian mystic poets (Bulleh Shah, Sant Ravidas, Sheikh Farid, Mirabai, Sant Kabir, Sant Saami, Sant Namdev) plus three classical stotras. Original verses are from public-domain witnesses; Hindi/English glosses, translations, and commentary are freshly authored."
+keywords:
+  - mystic-poetry
+  - bhakti
+  - sufi
+  - devanagari
+  - trilingual-archive
+  - sant-kabir
+  - sant-namdev
+  - bulleh-shah
+  - sant-ravidas
+  - sheikh-farid
+  - mirabai
+  - sant-saami
