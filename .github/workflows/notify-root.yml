@@ -1,0 +1,26 @@
+name: Notify Root Hub
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/site/catalog.json"
+      - "data/site/site_report.json"
+      - "llms.txt"
+      - "sitemap*.xml"
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger root catalog refresh (requires ROOT_HUB_DISPATCH_TOKEN secret)
+        env:
+          GH_TOKEN: ${{ secrets.ROOT_HUB_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "ROOT_HUB_DISPATCH_TOKEN not configured; skipping cross-repo dispatch."
+            exit 0
+          fi
+          gh api repos/dg-code-source/dg-code-source.github.io/dispatches \
+            -f event_type=site_updated \
+            -f client_payload[site]="${{ github.event.repository.name }}"
